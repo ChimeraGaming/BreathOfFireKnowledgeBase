@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.4 - 2026-12-30
+
+- Search requests a fresh index when the page loads, so older cached data does not keep the previous section numbers.
+
 ## 0.3.3 - 2026-12-30
 
 - Assigned unique section numbers across the series, with a separate range for each game.

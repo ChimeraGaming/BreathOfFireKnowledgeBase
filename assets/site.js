@@ -205,7 +205,7 @@ if(searchForm) {
     if(!words.length) {status.textContent='Enter a section number, name, file or technical term.';return;}
     status.textContent='Searching...';
     try {
-      indexPromise ??= fetch(`${base}search-index.json`).then(response=>{if(!response.ok)throw Error('index');return response.json();});
+      indexPromise ??= fetch(`${base}search-index.json`,{cache:'no-store'}).then(response=>{if(!response.ok)throw Error('index');return response.json();});
       const index=await indexPromise;
       if(current!==generation)return;
       matches=index.filter(entry=>!game||entry.gameId===game).map(entry=>{
