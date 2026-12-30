@@ -1,0 +1,102 @@
+[
+  {
+    "category": "Official release history",
+    "verification": "verified",
+    "status": "Documentary reference",
+    "lastUpdate": null,
+    "license": "Copyright retained by the credited publisher and author; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof1-capcom-japanese-history",
+    "name": "Breath of Fire: Capcom Japanese series chronology",
+    "author": "Capcom (supplied series history); Famitsu.com (publication)",
+    "originalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "versions": [
+      "Japanese Super Famicom 1993 release",
+      "Japanese GBA 2001 port"
+    ],
+    "platforms": [
+      "Super Famicom",
+      "Game Boy Advance"
+    ],
+    "description": "Publisher chronology for the Japanese original and listed ports.",
+    "documentation": "https://www.famitsu.com/news/201508/13085819.html",
+    "limitations": [
+      "Dates describe Japanese commercial editions, not executable fingerprints or patch compatibility.",
+      "Famitsu publishes Capcom-supplied history; no individual writer is identified on the inspected page."
+    ],
+    "evidence": [
+      "https://www.famitsu.com/news/201508/13085819.html"
+    ]
+  },
+  {
+    "category": "Official release history",
+    "verification": "verified",
+    "status": "Documentary reference",
+    "lastUpdate": null,
+    "license": "Copyright retained by the credited publisher and author; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof1-capcom-regional-history",
+    "name": "Breath of Fire: Capcom 25-year retrospective",
+    "author": "Patrick Kulikowski (writer); Capcom (publication)",
+    "originalUrl": "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "canonicalUrl": "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "versions": [
+      "North American 1994 release"
+    ],
+    "platforms": [
+      "Super NES"
+    ],
+    "description": "Publisher retrospective supplying an attributed North American release date.",
+    "documentation": "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "limitations": [
+      "Historical publisher date is not a serial, executable revision or hash.",
+      "The displayed article date and URL date differ; neither is used as a game release date."
+    ],
+    "evidence": [
+      "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years"
+    ]
+  },
+  {
+    "category": "Official release history",
+    "verification": "verified",
+    "status": "Documentary reference",
+    "lastUpdate": null,
+    "license": "Copyright retained by the credited publisher and author; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof1-nintendo-editions",
+    "name": "Breath of Fire: Nintendo GBA and Classics catalogues",
+    "author": "Nintendo",
+    "originalUrl": "https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/",
+    "canonicalUrl": "https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/",
+    "versions": [
+      "Japanese GBA 2001 catalogue",
+      "Australian Nintendo Classics catalogue"
+    ],
+    "platforms": [
+      "Game Boy Advance",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "description": "Official GBA date and current Australian Super NES service listing.",
+    "documentation": "https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/",
+    "limitations": [
+      "The GBA date is from Nintendo Japan; current Nintendo Classics inclusion is from Nintendo Australia.",
+      "Switch 2 compatibility describes the collection, not an independently identified game build.",
+      "No original service-launch date, other-region availability or ROM revision is established."
+    ],
+    "evidence": [
+      "https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/",
+      "https://www.nintendo.co.jp/n08/before/01_0709.html"
+    ]
+  }
+]

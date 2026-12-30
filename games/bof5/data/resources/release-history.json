@@ -1,0 +1,97 @@
+[
+  {
+    "category": "Official release history",
+    "verification": "verified",
+    "status": "Documentary reference",
+    "lastUpdate": null,
+    "license": "Copyright retained by the credited publisher and author; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof5-capcom-japanese-history",
+    "name": "Breath of Fire: Dragon Quarter: Capcom Japanese series chronology",
+    "author": "Capcom (supplied series history); Famitsu.com (publication)",
+    "originalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "versions": [
+      "Japanese PS2 2002 release"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Publisher chronology for the Japanese original and listed ports.",
+    "documentation": "https://www.famitsu.com/news/201508/13085819.html",
+    "limitations": [
+      "Dates describe Japanese commercial editions, not executable fingerprints or patch compatibility.",
+      "Famitsu publishes Capcom-supplied history; no individual writer is identified on the inspected page."
+    ],
+    "evidence": [
+      "https://www.famitsu.com/news/201508/13085819.html"
+    ]
+  },
+  {
+    "category": "Official release history",
+    "verification": "verified",
+    "status": "Documentary reference",
+    "lastUpdate": null,
+    "license": "Copyright retained by the credited publisher and author; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof5-capcom-regional-history",
+    "name": "Breath of Fire: Dragon Quarter: Capcom 25-year retrospective",
+    "author": "Patrick Kulikowski (writer); Capcom (publication)",
+    "originalUrl": "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "canonicalUrl": "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "versions": [
+      "North American 2003 release"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Publisher retrospective supplying an attributed North American release date.",
+    "documentation": "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "limitations": [
+      "Historical publisher date is not a serial, executable revision or hash.",
+      "Other catalogues disagree on the North American date; the release-history page retains the attribution rather than resolving every package.",
+      "The displayed article date and URL date differ; neither is used as a game release date."
+    ],
+    "evidence": [
+      "https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years"
+    ]
+  },
+  {
+    "category": "Official release history",
+    "verification": "verified",
+    "status": "Documentary reference",
+    "lastUpdate": null,
+    "license": "Copyright retained by the credited publisher and author; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof5-playstation-archives",
+    "name": "Dragon Quarter: Japanese PS3 Game Archives announcement",
+    "author": "PS Blog staff (writer); PlayStation.Blog Japan (publication); Capcom (game publisher)",
+    "originalUrl": "https://blog.ja.playstation.com/2016/02/17/20160217-bof/",
+    "canonicalUrl": "https://blog.ja.playstation.com/2016/02/17/20160217-bof/",
+    "versions": [
+      "Japanese PS3 Game Archives 2016 release"
+    ],
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "description": "Official launch announcement for the February 17, 2016 Japanese digital package.",
+    "documentation": "https://blog.ja.playstation.com/2016/02/17/20160217-bof/",
+    "limitations": [
+      "The announcement identifies PS3; it does not establish current purchase availability or other PlayStation generations.",
+      "A later page timestamp is not a second game release date.",
+      "Package identity, internal PS2 revision and retail patch/save compatibility are not established."
+    ],
+    "evidence": [
+      "https://blog.ja.playstation.com/2016/02/17/20160217-bof/"
+    ]
+  }
+]

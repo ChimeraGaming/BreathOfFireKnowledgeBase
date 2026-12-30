@@ -1,0 +1,35 @@
+[
+  {
+    "category": "Official release history",
+    "verification": "verified",
+    "status": "Documentary reference",
+    "lastUpdate": null,
+    "license": "Copyright retained by the credited publisher and author; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof4-capcom-japanese-history",
+    "name": "Breath of Fire IV: Capcom Japanese series chronology",
+    "author": "Capcom (supplied series history); Famitsu.com (publication)",
+    "originalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "versions": [
+      "Japanese PlayStation 2000 release",
+      "Japanese Windows 2003 release"
+    ],
+    "platforms": [
+      "PlayStation",
+      "Windows"
+    ],
+    "description": "Publisher chronology for the Japanese original and listed ports.",
+    "documentation": "https://www.famitsu.com/news/201508/13085819.html",
+    "limitations": [
+      "Dates describe Japanese commercial editions, not executable fingerprints or patch compatibility.",
+      "Famitsu publishes Capcom-supplied history; no individual writer is identified on the inspected page."
+    ],
+    "evidence": [
+      "https://www.famitsu.com/news/201508/13085819.html"
+    ]
+  }
+]
