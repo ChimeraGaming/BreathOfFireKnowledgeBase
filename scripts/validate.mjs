@@ -6,7 +6,7 @@ import MarkdownIt from 'markdown-it';
 import {root, gameDirectory, readJSON, readGameJSON, walk, resources as loadResources, findings as loadFindings, basePath} from './lib.mjs';
 import {syncReadmeCredits} from './credits.mjs';
 import {syncMapEditors} from './maps.mjs';
-import {syncOtherGames} from './other-games.mjs';
+import {syncOtherGames,otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
 
 export function isCalendarDate(value) {
@@ -203,31 +203,50 @@ export function validateReferences({htmlPages, files, entries = [], base, origin
   return {errors, checked};
 }
 
-export function validateAggregateSearch({entries,games,base,origin,gameIndexes=new Map(),manifest}) {
+export function validateAggregateSearch({entries,games,base,origin,gameIndexes=new Map(),officialGames=[],officialEntries=[],manifest}) {
   if(!Array.isArray(entries))return ['site search-index: must be an array'];
   const errors=[],published=games.filter(game=>game.guide),byId=new Map(published.map(game=>[game.id,game]));
+  const officialById=new Map(officialGames.map(game=>[game.id,game]));
   const localOrigin=new URL(origin).origin;
+  const targetOf=entry=>{
+    const target=new URL(decodeAttribute(entry.url),`${localOrigin}${base}search.html`);
+    const pathname=path.posix.normalize(decodeURIComponent(target.pathname));
+    return {target,pathname,key:pathname+decodeURIComponent(target.hash)};
+  };
+  const officialOwners=new Map();
+  for(const entry of officialEntries){
+    try{if(entry.gameId)officialOwners.set(targetOf(entry).key,entry.gameId);}
+    catch{errors.push('site search-index: malformed expected official-game target');}
+  }
+  for(const game of officialGames)if(games.some(main=>main.id===game.id))errors.push(`site search-index/${game.id}: official game ID collides with main game registry`);
   for(const [index,entry] of entries.entries()){
     const label=`site search-index/${index}`;
     if(!entry||['title','context','url','text'].some(key=>typeof entry[key]!=='string'||!entry[key].trim())){
       errors.push(`${label}: missing text fields`);continue;
     }
-    let target,pathname;
+    let target,pathname,key;
     try{
-      target=new URL(decodeAttribute(entry.url),`${localOrigin}${base}search.html`);
-      pathname=path.posix.normalize(decodeURIComponent(target.pathname));
+      ({target,pathname,key}=targetOf(entry));
     }catch{errors.push(`${label}: malformed target`);continue;}
     if(target.origin!==localOrigin||!pathname.startsWith(base))errors.push(`${label}: target must stay within the website`);
     if(Object.hasOwn(entry,'gameId')){
-      const game=byId.get(entry.gameId);
+      const game=byId.get(entry.gameId)??officialById.get(entry.gameId);
       if(!game){errors.push(`${label}: unknown or unpublished gameId`);continue;}
       if(entry.gameName!==game.name)errors.push(`${label}: gameName differs from the game registry`);
       if(!entry.context.startsWith(game.name+' / '))errors.push(`${label}: context must identify its game`);
       if(typeof entry.keywords!=='string'||!entry.keywords.trim())errors.push(`${label}: missing game search keywords`);
-      if(!pathname.startsWith(`${base}${game.id}/`))errors.push(`${label}: target escapes its game namespace`);
+      if(byId.has(game.id)){
+        if(Object.hasOwn(entry,'gameType'))errors.push(`${label}: main guide entry must not use gameType`);
+        if(!pathname.startsWith(`${base}${game.id}/`))errors.push(`${label}: target escapes its game namespace`);
+      }else{
+        if(entry.gameType!=='official-spinoff')errors.push(`${label}: official game requires official-spinoff gameType`);
+        const owner=officialOwners.get(key);
+        if(owner!==game.id)errors.push(`${label}: target is outside this official game's source entries`);
+      }
     }else{
       if(Object.hasOwn(entry,'gameName'))errors.push(`${label}: gameName requires gameId`);
-      if(games.some(game=>pathname.startsWith(`${base}${game.id}/`)))errors.push(`${label}: game target is missing gameId`);
+      if(Object.hasOwn(entry,'gameType'))errors.push(`${label}: gameType requires gameId`);
+      if(officialOwners.has(key)||games.some(game=>pathname.startsWith(`${base}${game.id}/`)))errors.push(`${label}: game target is missing gameId`);
     }
   }
   const signature=entry=>JSON.stringify([entry.title,entry.context,entry.url,entry.text,entry.summary??null]);
@@ -241,6 +260,21 @@ export function validateAggregateSearch({entries,games,base,origin,gameIndexes=n
     if(JSON.stringify(expected)!==JSON.stringify(actual))errors.push(`site search-index/${game.id}: content differs from game search index`);
     if(manifest&&manifest.games?.find(row=>row.id===game.id)?.searchEntries!==local.length)errors.push(`${game.id}: stale manifest searchEntries count`);
   }
+  const officialSignature=entry=>JSON.stringify([entry.gameId??null,entry.gameName??null,entry.gameType??null,entry.keywords??null,signature(entry)]);
+  for(const game of officialGames){
+    const expected=officialEntries.filter(entry=>entry.gameId===game.id),actual=entries.filter(entry=>entry?.gameId===game.id);
+    if(!expected.length)errors.push(`site search-index/${game.id}: official source has no expected entries`);
+    if(actual.length!==expected.length)errors.push(`site search-index/${game.id}: entry count differs from official game source`);
+    if(JSON.stringify(expected.map(officialSignature).sort())!==JSON.stringify(actual.map(officialSignature).sort()))errors.push(`site search-index/${game.id}: content differs from official game source`);
+  }
+  if(officialEntries.length){
+    const expected=officialEntries.filter(entry=>!Object.hasOwn(entry,'gameId'));
+    const actual=entries.filter(entry=>{
+      if(!entry||Object.hasOwn(entry,'gameId'))return false;
+      try{return targetOf(entry).pathname===`${base}other-games.html`;}catch{return false;}
+    });
+    if(JSON.stringify(expected.map(officialSignature).sort())!==JSON.stringify(actual.map(officialSignature).sort()))errors.push('site search-index: unscoped official-game content differs from source');
+  }
   if(manifest&&manifest.searchEntries!==entries.length)errors.push('build-manifest: stale aggregate searchEntries count');
   return errors;
 }
@@ -249,6 +283,8 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   const site=await readJSON('data/site.json'),games=await readJSON('data/games.json');
   const errors=validateData({site,games,chapters:[],resources:[],releases:[],findings:[],candidates:[]});
   const datasets=[],sources=[];
+  let officialGames=[];
+  try{officialGames=await otherGames();}catch(error){errors.push(`Other official game records: ${error.message}`);}
   try{await artwork(games);}catch(error){errors.push(`Artwork: ${error.message}`);}
   try{if(!await syncMapEditors({check:true}))errors.push('README map editors are out of date. Run npm run maps.');}
   catch(error){errors.push(`Map editor index: ${error.message}`);}
@@ -283,6 +319,9 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   const sourceLinks=await validateSourceLinks(sources);
   errors.push(...sourceLinks.errors);
   const base=basePath(expectedBase??process.env.BASE_PATH??site.basePath);
+  let officialEntries=[];
+  try{officialEntries=otherGameSearch(sources.find(source=>source.file==='docs/other-games.md')?.source??'',officialGames,base);}
+  catch(error){errors.push(`Other official game search: ${error.message}`);}
   let manifest,allOutput;
   try{
     manifest=JSON.parse(await fs.readFile(path.join(outputDirectory,'build-manifest.json'),'utf8'));
@@ -324,7 +363,7 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   }
   try{
     const entries=JSON.parse(await fs.readFile(path.join(outputDirectory,'search-index.json'),'utf8'));
-    errors.push(...validateAggregateSearch({entries,games,base,origin:site.origin,gameIndexes,manifest}));
+    errors.push(...validateAggregateSearch({entries,games,base,origin:site.origin,gameIndexes,officialGames,officialEntries,manifest}));
     if(Array.isArray(entries)){
       const aggregate=validateReferences({htmlPages,files,entries,base,origin:site.origin,searchPage:'search.html',checkPageLinks:false});
       errors.push(...aggregate.errors.map(error=>`site: ${error}`));checked+=aggregate.checked;

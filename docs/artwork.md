@@ -1,6 +1,6 @@
 # Artwork references
 
-[Artwork records](../data/artwork.json) identify 15 regional box fronts for I-V and one official Japanese promotional visual for VI. Checked December 30, 2026. The site displays small reference images from their original hosts, with source links and credits. No artwork files are included in the repository.
+[Artwork records](../data/artwork.json) identify 21 images: 15 regional box fronts for I-V, one official Japanese promotional visual for VI and five Japanese mobile title screens or screenshots. Checked December 30, 2026. The site displays small reference images from their original hosts, with source links and credits. No artwork files are included in the repository.
 
 ## Editions
 
@@ -34,9 +34,25 @@ VI uses the image visual credited to illustrator **Mel Kishida (岸田メル)** 
 
 The record's `year: 2015` is the artwork publication year. The announcement concerns the Japanese Windows, Android and iOS versions of the game, with service planned for 2016. It does not establish a North American or European edition, so neither is supplied. [December 2015 announcement](https://www.4gamer.net/games/227/G022777/20151225080/).
 
+## Official mobile games
+
+These five references show the named Japanese mobile games, not physical packaging. Image years identify the pictured carrier edition or announcement; they do not establish every game's first release. The [release notes](other-games.md) keep carrier dates and announced launches separate.
+
+| Game | Image | Pictured platform / year | Original dimensions | Image, reporting and host credits |
+| --- | --- | --- | --- | --- |
+| Breath of Daifugō | Title screen | DoCoMo i-mode / 2003 | 120 x 120 | Capcom image; 北村孝和's August 4, 2003 report; [GAME Watch / Impress](https://game.watch.impress.co.jp/docs/20030804/cap.htm) |
+| Breath of Fire: Ryū no Tsurishi | Three-screenshot strip: fishing, catch result and Manillo's shop | au EZweb (BREW) / 2005 | 600 x 196 | Capcom images; October 14, 2005 report credited to ITmedia; [ITmedia Mobile](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html) |
+| Breath of Fire IV: Honō no Ken to Kaze no Mahō | Title screen | DoCoMo i-mode / 2007 | 240 x 240 | Capcom image; 階堂 綾野's November 1, 2007 coverage; [Inside / IID gallery](https://www.inside-games.jp/article/img/2007/11/01/24711/18671.html) |
+| Breath of Fire IV: Yōsei-tachi to Hikari no Kagi | Title screen | DoCoMo i-mode (FOMA) / 2008 | 240 x 240 | Capcom image; 滝沢修's November 4, 2008 launch report; [GAME Watch / Impress gallery](https://game.watch.impress.co.jp/docs/20081104/bof01.htm) |
+| Breath of Fire IV: Kioku no Daiju | Title screen, gallery image 17 | DoCoMo i-mode / 2011 announcement | 240 x 320 | Capcom image; 石田賀津男's April 28, 2011 report; [GAME Watch / Impress](https://game.watch.impress.co.jp/docs/news/443123.html) |
+
+Ryū no Tsurishi's 2005 BREW screenshots accompany an October 13 carrier launch, while the release notes document a Vodafone appearance in December 2004. Its card's `2004` and image's `2005` therefore have different scopes. Kioku no Daiju's report announces May 2, 2011 distribution; the April 28 title-screen publication does not verify that scheduled launch. Individual image artists or screenshot capturers are not identified in these records.
+
+The four title screens visibly identify their respective games. Kioku no Daiju comes from its explicitly titled gallery, separate from the neighboring Edotan games. The fishing strip is retained whole, with its native proportions. Daifugō and the fishing strip use the same source URL for their original and preview; the other records retain the host's separate preview.
+
 ## Credits and use
 
-Every current record is `remote-reference`, with `localPath: null`. Japanese artwork is the default. If an English regional image is missing or fails to load, the site falls back to the Japanese reference. The images remain on their original hosts.
+Every current record is `remote-reference`, with `localPath: null`. Main-series artwork defaults to Japanese, with Japanese fallback when a requested regional image is absent or fails to load. The five official mobile cards use their Japanese references. The images remain on their original hosts.
 
 Copyright remains with the respective owners. No publisher license or ownership is claimed. Public access and attribution are not a reuse grant; the records do not assert that the publishers have approved this display.
 
@@ -48,7 +64,7 @@ The [Capcom fan-content guidelines](https://www.capcom-games.com/ja-jp/fan-conte
 
 ## Record details
 
-The JSON keeps the game, region, platform, year, image kind, source page, original image URL, preview URL, pixel dimensions, credits, rights note, use state, local path and verification date. Japanese artwork is listed first for each game. The permitted region values are `japanese`, `north-american` and `european`. The `width` and `height` fields describe the original `imageUrl`; `previewUrl` is the smaller image exposed by the source page.
+The JSON keeps the game, region, platform, year, image kind, source page, original image URL, preview URL, pixel dimensions, credits, rights note, use state, local path and verification date. Japanese artwork is listed first for each game. The permitted region values are `japanese`, `north-american` and `european`; kinds are `box-front`, `promotional`, `title-screen` and `screenshot`. The `width` and `height` fields describe the original `imageUrl`; `previewUrl` is the source's preview, or the same image when no separate preview is supplied.
 
-LaunchBox serves small previews with filenames different from the original images. The full-size URLs use its original-image metadata; the preview URLs are taken from the page's image elements. VI's preview is the thumbnail supplied alongside gallery image 003. All 15 original packaging URLs and the VI original returned HTTP 200 at their stated dimensions. All 16 previews also returned HTTP 200, with dimensions matching the source metadata. Image dimensions and visible packaging do not authenticate an individual scan's complete editing history.
+LaunchBox serves small previews with filenames different from the original images. The full-size URLs use its original-image metadata; the preview URLs are taken from the page's image elements. VI's preview is the thumbnail supplied alongside gallery image 003. All 15 original packaging URLs and the VI original returned HTTP 200 at their stated dimensions. Their 16 previews also returned HTTP 200, with dimensions matching the source metadata. The five mobile references use inspected source-hosted images with the dimensions listed above. Kioku no Daiju's separate preview is 120 x 160. Image dimensions and visible packaging do not authenticate an individual scan's complete editing history.
 

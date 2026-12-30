@@ -9,9 +9,11 @@ window.addEventListener('hashchange',revealAnchorDetails);
 revealAnchorDetails();
 const themeButton = document.querySelector('#theme-toggle');
 function themeLabel() {
-  const label = document.documentElement.dataset.theme === 'dark' ? 'Light theme' : 'Dark theme';
-  themeButton.textContent = label;
-  themeButton.setAttribute('aria-label',`Switch to ${label.toLowerCase()}`);
+  const dark = document.documentElement.dataset.theme === 'dark';
+  const label = `Switch to ${dark ? 'light' : 'dark'} theme`;
+  themeButton.setAttribute('aria-label',label);
+  themeButton.setAttribute('title',label);
+  themeButton.setAttribute('aria-pressed',String(dark));
 }
 themeLabel();
 themeButton.addEventListener('click',()=>{
@@ -26,10 +28,11 @@ if(artworkRegion){
   const records=JSON.parse(document.querySelector('#artwork-data').textContent);
   artworkRegion.disabled=false;
   const names={japanese:'Japanese','north-american':'North American',european:'European'};
+  const kinds={'box-front':'cover',promotional:'promotional artwork','title-screen':'title screen',screenshot:'screenshot'};
   const sourceFor=record=>record?.usage==='remote-reference'?(record.previewUrl??record.imageUrl):record?.usage==='source-permitted'?(record.localPath?base+record.localPath:record.imageUrl):null;
   function showArtwork(card,record,fallback=false){
     const frame=card.querySelector('[data-art-frame]');
-    const caption=`${names[record.region]} ${record.kind==='promotional'?'promotional artwork':'cover'} / ${record.platform} / ${record.year}`;
+    const caption=`${names[record.region]} ${kinds[record.kind]} / ${record.platform} / ${record.year}`;
     const src=sourceFor(record);
     frame.replaceChildren();
     if(src){
@@ -48,7 +51,7 @@ if(artworkRegion){
       const record=available?selected:records.find(record=>record.gameId===card.dataset.gameCard&&record.region==='japanese');
       showArtwork(card,record,!available);
     }
-    document.querySelector('[data-art-status]').textContent=names[region]+' artwork. Missing covers use Japanese artwork.';
+    document.querySelector('[data-art-status]').textContent=names[region]+' artwork. Missing images use Japanese artwork.';
   }
   artworkRegion.addEventListener('change',updateArtwork);
   function artworkFailed(img){
@@ -58,8 +61,8 @@ if(artworkRegion){
     if(img.dataset.artworkRegion!=='japanese'&&sourceFor(japanese)){showArtwork(card,japanese,true);return;}
     const note=document.createElement('span');note.className='art-placeholder';note.textContent='Image unavailable. Artwork source below.';img.closest('[data-art-frame]').replaceChildren(note);
   }
-  document.querySelector('#game-index').addEventListener('error',event=>{if(event.target.tagName==='IMG')artworkFailed(event.target);},true);
-  for(const img of document.querySelectorAll('#game-index img'))if(img.complete&&!img.naturalWidth)artworkFailed(img);
+  document.addEventListener('error',event=>{if(event.target.tagName==='IMG'&&event.target.closest('[data-game-card]'))artworkFailed(event.target);},true);
+  for(const img of document.querySelectorAll('[data-game-card] img'))if(img.complete&&!img.naturalWidth)artworkFailed(img);
 }
 if (navigation && matchMedia('(max-width: 760px)').matches) navigation.open = false;
 let printDetails=[];

@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 import Ajv from 'ajv';
-import {root,readJSON} from './lib.mjs';
+import {root,readJSON,searchIndex} from './lib.mjs';
 
 const validate=new Ajv({allErrors:true,strict:true}).compile(await readJSON('data/schemas/other-games.schema.json'));
 export function validateOtherGames(records){
@@ -26,6 +26,18 @@ export async function otherGames(){
   const records=await readJSON('data/other-games.json'),errors=validateOtherGames(records);
   if(errors.length)throw Error(errors.join('\n'));
   return records;
+}
+export function otherGameSearch(source,records,base){
+  const entries=searchIndex([{file:'other-games.md',source,title:'Other official Breath of Fire games'}],[],[],base);
+  const headings=[...source.matchAll(/^(#{1,3}) (.+)$/gm)].map(match=>({level:match[1].length,title:match[2]}));
+  if(headings.length!==entries.length)throw Error('Other-game search headings differ from the source index.');
+  let current=null;
+  const identify=(entry,game)=>({...entry,gameId:game.id,gameName:game.name,gameType:'official-spinoff',context:`${game.name} / ${entry.context}`,keywords:`${game.id} ${game.name}`});
+  const sections=entries.map((entry,index)=>{
+    if(headings[index].level<=2)current=records.find(game=>game.name===headings[index].title)??null;
+    return current?identify(entry,current):{...entry,context:'Other official games / '+entry.context};
+  });
+  return [...sections,...records.map(game=>identify({title:game.name,context:'Sources and overview',url:`${base}index.html#official-${game.id}`,text:[game.name,game.description,...game.platforms,...game.sources.map(source=>`${source.title} ${source.credit} ${source.url}`)].join('\n')},game))];
 }
 export async function syncOtherGames({check=false}={}){
   const file=path.join(root,'README.md'),source=await fs.readFile(file,'utf8');

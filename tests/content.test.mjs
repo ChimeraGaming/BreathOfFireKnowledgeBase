@@ -5,7 +5,7 @@ import path from 'node:path';
 import MarkdownIt from 'markdown-it';
 import {root, gameRoot, readJSON, readGameJSON, walk, resources, findings, markdown,allResources} from '../scripts/lib.mjs';
 import {isCalendarDate, isHTTPURL, validateData, validateDocumentation, validateReferences, validateSourceLinks, validateAggregateSearch, hasHTMLTags, validateRepository} from '../scripts/validate.mjs';
-import {otherGames,validateOtherGames,syncOtherGames} from '../scripts/other-games.mjs';
+import {otherGames,validateOtherGames,syncOtherGames,otherGameSearch} from '../scripts/other-games.mjs';
 import {artwork,validateArtwork,imageSource} from '../scripts/artwork.mjs';
 
 const candidateFiles = (await walk(path.join(gameRoot, 'data/research'), '.json')).filter(file => path.basename(file).startsWith('candidates-'));
@@ -20,11 +20,11 @@ const baseline = {
 };
 const clone = () => structuredClone(baseline);
 
-test('artwork validation keeps release identity, usage states and VI promotional scope',async()=>{
-  const records=await artwork(baseline.games);
-  assert.deepEqual(validateArtwork(records,baseline.games),[]);
-  for(const mutate of [rows=>rows.push(structuredClone(rows[0])),rows=>{rows[0].sourcePage='https://user:secret@example.test/';},rows=>{rows[0].localPath='assets/images/boxart/bof1/japanese.webp';rows[0].usage='link-only';},rows=>{rows.find(row=>row.gameId==='bof6').kind='box-front';}]){
-    const rows=structuredClone(records);mutate(rows);assert.ok(validateArtwork(rows,baseline.games).length>0);
+test('artwork validation keeps release identity, usage states and mobile image scope',async()=>{
+  const records=await artwork(baseline.games),other=await otherGames();
+  assert.deepEqual(validateArtwork(records,baseline.games,other),[]);
+  for(const mutate of [rows=>rows.push(structuredClone(rows[0])),rows=>{rows[0].sourcePage='https://user:secret@example.test/';},rows=>{rows[0].localPath='assets/images/boxart/bof1/japanese.webp';rows[0].usage='link-only';},rows=>{rows.find(row=>row.gameId==='bof6').kind='box-front';},rows=>{rows.find(row=>row.gameId===other[0].id).kind='box-front';},rows=>{rows.find(row=>row.gameId===other[0].id).region='north-american';},rows=>rows.splice(rows.findIndex(row=>row.gameId===other[0].id),1)]){
+    const rows=structuredClone(records);mutate(rows);assert.ok(validateArtwork(rows,baseline.games,other).length>0);
   }
   const reference={usage:'link-only',imageUrl:'https://example.test/cover.jpg',localPath:null};
   assert.equal(imageSource(reference,'/guide/'),null);
@@ -297,7 +297,9 @@ test('site search preserves all game indexes, repeated chapter numbers and game 
   const manifest=JSON.parse(await fs.readFile(path.join(root,'dist/build-manifest.json'),'utf8'));
   const games=baseline.games.filter(game=>game.guide);
   const gameIndexes=new Map(await Promise.all(games.map(async game=>[game.id,JSON.parse(await fs.readFile(path.join(root,'dist',game.id,'search-index.json'),'utf8'))])));
-  assert.deepEqual(validateAggregateSearch({entries:index,games,base:baseline.site.basePath,origin:baseline.site.origin,gameIndexes,manifest}),[]);
+  const officialGames=await otherGames(),officialSource=await fs.readFile(path.join(root,'docs/other-games.md'),'utf8');
+  const officialEntries=otherGameSearch(officialSource,officialGames,baseline.site.basePath);
+  assert.deepEqual(validateAggregateSearch({entries:index,games,base:baseline.site.basePath,origin:baseline.site.origin,gameIndexes,officialGames,officialEntries,manifest}),[]);
   assert.ok(manifest.pages.includes('search.html'));
   const chapters=index.filter(entry=>entry.title.startsWith('[0600]'));
   assert.equal(chapters.length,games.length);

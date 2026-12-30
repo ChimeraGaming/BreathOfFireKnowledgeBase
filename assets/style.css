@@ -87,7 +87,7 @@ details summary:hover{text-decoration:underline;text-underline-offset:3px}
 footer{padding:1rem 1.5rem;font-size:13px}
 
 /* Search remains in normal page flow, including long result lists. */
-#series-search,.home-search{margin:1.4rem 0 1.8rem;padding:1.1rem 1.25rem;border:1px solid var(--line);background:var(--nav)}
+#series-search,.home-search{margin:1.4rem 0 1.8rem;padding:0;border:0;background:transparent}
 #series-search>h2,.home-search>h2{margin-top:0;font-size:1.25rem}
 #series-search>p,.home-search>p{max-width:78ch}
 #search-form{gap:.65rem;align-items:end;margin:1rem 0 .75rem}
@@ -119,7 +119,7 @@ footer{padding:1rem 1.5rem;font-size:13px}
 /* Main-series selection and shared resource links. */
 .homepage>main{max-width:1520px;padding-top:1.2rem}
 .homepage h1{font-size:1.55rem}
-.homepage .home-search{padding:.8rem 1rem;margin:1rem 0 1.4rem}
+.homepage .home-search{padding:0;margin:1rem 0 1.4rem}
 .game-selection-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
 .game-selection-heading h2{margin:0;border:0;padding:0}
 .game-selection-heading label{display:flex;gap:.5rem;align-items:center;font-size:13px;color:var(--muted)}
@@ -131,7 +131,7 @@ footer{padding:1rem 1.5rem;font-size:13px}
 .game-card{display:flex;flex:1;flex-direction:column;gap:.4rem;padding:.65rem;text-decoration:none;color:var(--text);min-width:0}
 .game-card:hover{background:var(--accent-bg);text-decoration:none}
 .game-card:focus-visible{outline-offset:-3px}
-.art-frame{display:flex;justify-content:center;align-items:center;height:190px;background:var(--nav);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.art-frame{display:flex;justify-content:center;align-items:center;height:190px;background:transparent;border:0;overflow:hidden}
 .art-frame img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .art-placeholder{display:block;text-align:center;padding:.8rem;color:var(--muted);font-size:14px;line-height:1.5}
 .art-placeholder>span{font-size:11px}
@@ -178,7 +178,7 @@ footer{padding:1rem 1.5rem;font-size:13px}
   .chapter-contents{padding:.8rem}
   .record-fields dt,.record-fields dd{padding:.5rem .55rem}
   .resource-filters{padding:.8rem}
-  #series-search,.home-search{padding:1rem;margin-block:1.2rem 1.5rem}
+  #series-search,.home-search{padding:0;margin-block:1.2rem 1.5rem}
   #search-query{font-size:16px}
   .game-list{grid-template-columns:1fr}
   footer{padding:.9rem 1rem}
@@ -205,4 +205,148 @@ footer{padding:1rem 1.5rem;font-size:13px}
   #series-search,.home-search{padding:0;border:0}
   .game-list{display:block}
   footer{padding:.5rem 0}
+}
+
+/* The button is the 44px target; the illustrated pill stays compact. */
+#theme-toggle.theme-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-grid;
+  place-items: center;
+  position: relative;
+  flex: 0 0 76px;
+  inline-size: 76px;
+  min-inline-size: 76px;
+  block-size: 44px;
+  min-block-size: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  line-height: 1;
+  vertical-align: middle;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#theme-toggle.theme-toggle:focus-visible {
+  outline: 3px solid var(--focus, #b9d4ff);
+  outline-offset: 2px;
+}
+
+.theme-toggle__track {
+  display: block;
+  position: relative;
+  inline-size: 68px;
+  block-size: 32px;
+  overflow: hidden;
+  border: 1px solid #647a9d;
+  border-radius: 999px;
+  background-color: #17243f;
+  box-shadow: inset 0 1px 4px #080f244d;
+  pointer-events: none;
+  transition: background-color 240ms ease, border-color 240ms ease;
+}
+
+#theme-toggle.theme-toggle:hover .theme-toggle__track {
+  border-color: #b9cff0;
+}
+
+.theme-toggle__track svg {
+  display: block;
+  position: absolute;
+  max-inline-size: none;
+}
+
+.theme-toggle__stars {
+  inset: 1px auto auto 3px;
+  fill: #e1ecff;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 220ms ease, transform 260ms ease;
+}
+
+.theme-toggle__cloud {
+  inset: 8px 3px auto auto;
+  fill: #f5fcff;
+  opacity: 0;
+  transform: translate(8px, 6px);
+  transition: opacity 220ms ease, transform 260ms ease;
+}
+
+.theme-toggle__thumb {
+  display: block;
+  position: absolute;
+  z-index: 1;
+  inset: 3px auto auto 3px;
+  inline-size: 24px;
+  block-size: 24px;
+  transform: translateX(36px);
+  transition: transform 260ms cubic-bezier(.2, .7, .2, 1);
+}
+
+.theme-toggle__thumb svg {
+  inset: 0;
+  transition: opacity 220ms ease, transform 260ms ease;
+}
+
+.theme-toggle__moon {
+  opacity: 1;
+  transform: rotate(0);
+}
+
+.theme-toggle__moon-disc { fill: #e0eaff; }
+
+.theme-toggle__sun {
+  fill: #ffda63;
+  stroke: #674313;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0;
+  transform: rotate(-70deg) scale(.7);
+}
+
+:root[data-theme="light"] .theme-toggle__track {
+  border-color: #537e9e;
+  background-color: #8bd0f2;
+}
+
+:root[data-theme="light"] #theme-toggle.theme-toggle:hover .theme-toggle__track {
+  border-color: #254f70;
+}
+
+:root[data-theme="light"] .theme-toggle__thumb { transform: translateX(0); }
+:root[data-theme="light"] .theme-toggle__stars { opacity: 0; transform: translateY(-7px); }
+:root[data-theme="light"] .theme-toggle__cloud { opacity: 1; transform: translate(0, 0); }
+:root[data-theme="light"] .theme-toggle__moon { opacity: 0; transform: rotate(35deg) scale(.7); }
+:root[data-theme="light"] .theme-toggle__sun { opacity: 1; transform: rotate(0) scale(1); }
+
+@media (prefers-reduced-motion: reduce) {
+  #theme-toggle.theme-toggle,
+  #theme-toggle.theme-toggle * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  #theme-toggle.theme-toggle:focus-visible { outline-color: Highlight; }
+  .theme-toggle__track,
+  :root[data-theme="light"] .theme-toggle__track {
+    border-color: ButtonText;
+    background-color: Canvas;
+    box-shadow: none;
+  }
+  .theme-toggle__stars,
+  .theme-toggle__cloud,
+  .theme-toggle__sun,
+  .theme-toggle__moon-disc { fill: ButtonText; }
+  .theme-toggle__sun { stroke: ButtonText; }
+}
+
+@media print {
+  #theme-toggle.theme-toggle { display: none; }
 }

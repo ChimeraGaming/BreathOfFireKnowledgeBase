@@ -9,14 +9,34 @@ const games=JSON.parse(await fs.readFile(new URL('../data/games.json',import.met
 const otherGames=JSON.parse(await fs.readFile(new URL('../data/other-games.json',import.meta.url),'utf8'));
 const artwork=JSON.parse(await fs.readFile(new URL('../data/artwork.json',import.meta.url),'utf8'));
 const pageErrors = new WeakMap();
+const imageFailures = new WeakMap();
+const imageFixture='<svg xmlns="http://www.w3.org/2000/svg" width="12" height="18"><path fill="#788692" d="M0 0h12v18H0z"/></svg>';
+const imageURL=record=>record.previewUrl??record.imageUrl;
+async function failReferenceImage(page,image,reason){
+  const url=new URL(await image.getAttribute('src'),page.url());
+  url.searchParams.set('artwork-test-failure',reason);
+  imageFailures.get(page).add(url.href);
+  await image.evaluate((element,src)=>{element.src=src;},url.href);
+}
 test('other official games follow the main series and are available in site search',async({page,baseURL})=>{
   const seriesURL=new URL('../',baseURL);
   await page.goto(new URL('index.html',seriesURL).href);
   await expect(page.locator('#game-index > li').last()).toContainText('Breath of Fire VI');
   await expect(page.locator('#other-game-index > li')).toHaveCount(otherGames.length);
   expect(await page.locator('#other-games').evaluate(heading=>heading.parentElement.previousElementSibling.tagName)).toBe('HR');
-  await page.locator('#other-game-index a').first().click();
-  await expect(page).toHaveURL(new URL('other-games.html',seriesURL).href);
+  for(const game of otherGames){
+    const card=page.locator(`#other-game-index [data-game-card="${game.id}"]`);
+    const record=artwork.find(record=>record.gameId===game.id&&record.region==='japanese');
+    expect(record,game.id+' has a Japanese image reference').toBeTruthy();
+    await expect(card.locator('.game-card-title')).toHaveText(game.name);
+    await expect(card.locator('[data-art-frame] img')).toHaveAttribute('data-artwork-region','japanese');
+    await expect(card.locator('[data-art-frame] img')).toHaveAttribute('alt',new RegExp(game.name));
+    await expect(card.locator('[data-art-caption]')).toContainText(record.platform+' / '+record.year);
+    await expect(card.locator('[data-art-source]')).toHaveAttribute('href',record.sourcePage);
+    await expect(card.getByRole('link',{name:game.name,exact:true})).toHaveCount(1);
+  }
+  await page.locator('#other-game-index .game-card').first().click();
+  expect(new URL(page.url()).pathname).toBe(new URL('other-games.html',seriesURL).pathname);
   await expect(page.locator('main h1')).toHaveText('Other official Breath of Fire games');
   for(const game of otherGames){
     const url=new URL('search.html',seriesURL);url.searchParams.set('q',game.name);
@@ -27,10 +47,21 @@ test('other official games follow the main series and are available in site sear
     await expect(page.locator(`#official-${game.id}`)).toBeInViewport();
   }
 });
-test.beforeEach(async({page})=>{
+test.beforeEach(async({page,baseURL})=>{
   const errors=[];
+  const failures=new Set();
   pageErrors.set(page,errors);
+  imageFailures.set(page,failures);
   page.on('pageerror',error=>errors.push(error.message));
+  const localOrigin=new URL(baseURL).origin;
+  // Image loading and error paths stay deterministic without contacting artwork hosts.
+  await page.route('**/*',async route=>{
+    const request=route.request();
+    if(request.resourceType()==='image'&&new URL(request.url()).origin!==localOrigin){
+      if(failures.has(request.url()))await route.abort();
+      else await route.fulfill({status:200,contentType:'image/svg+xml',body:imageFixture});
+    }else await route.continue();
+  });
 });
 test.afterEach(async({page})=>expect(pageErrors.get(page)).toEqual([]));
 
@@ -40,32 +71,56 @@ test('artwork selector preserves real regional references and falls back to Japa
   await expect(selector).toHaveValue('japanese');
   for(const region of ['north-american','european','japanese']){
     await selector.selectOption(region);
-    for(const game of games){
+    for(const game of [...games,...otherGames]){
       const record=artwork.find(record=>record.gameId===game.id&&record.region===region)??artwork.find(record=>record.gameId===game.id&&record.region==='japanese');
       const card=page.locator(`[data-game-card="${game.id}"]`);
       await expect(card.locator('[data-art-source]')).toHaveAttribute('href',record.sourcePage);
       await expect(card.locator('[data-art-caption]')).toContainText(record.platform+' / '+record.year);
       if(record.usage==='link-only')await expect(card.locator('[data-art-frame] img')).toHaveCount(0);
-      else {const img=card.locator('[data-art-frame] img');await expect(img).toHaveAttribute('alt',new RegExp(game.name));}
+      else {const img=card.locator('[data-art-frame] img');await expect(img).toHaveAttribute('alt',new RegExp(game.name));await expect(img).toHaveAttribute('data-artwork-region',record.region);if(record.usage==='remote-reference')await expect(img).toHaveAttribute('src',imageURL(record));}
+      if(region!=='japanese'&&record.region==='japanese')await expect(card.locator('[data-art-caption]')).toContainText('Showing Japanese');
     }
   }
+  const first=games[0];
+  const japanese=artwork.find(record=>record.gameId===first.id&&record.region==='japanese');
   await selector.selectOption('north-american');
-  const frame=page.locator('[data-art-frame]').first();
-  await frame.locator('img').evaluate(img=>img.dispatchEvent(new Event('error')));
+  const card=page.locator(`[data-game-card="${first.id}"]`);
+  const frame=card.locator('[data-art-frame]');
+  await frame.scrollIntoViewIfNeeded();
+  await failReferenceImage(page,frame.locator('img'),'main-regional');
   await expect(frame.locator('img')).toHaveAttribute('data-artwork-region','japanese');
-  await expect(page.locator('[data-art-caption]').first()).toContainText('Showing Japanese');
-  await frame.evaluate(element=>{const img=document.createElement('img');img.dataset.artworkRegion='japanese';element.replaceChildren(img);img.dispatchEvent(new Event('error'));});
+  await expect(card.locator('[data-art-caption]')).toContainText('Showing Japanese');
+  await expect(card.locator('[data-art-source]')).toHaveAttribute('href',japanese.sourcePage);
+  await expect.poll(()=>frame.locator('img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
+  await failReferenceImage(page,frame.locator('img'),'main-japanese');
   await expect(frame).toContainText('Image unavailable');
+  const spinoff=otherGames[0];
+  const spinoffArt=artwork.find(record=>record.gameId===spinoff.id&&record.region==='japanese');
+  await selector.selectOption('european');
+  const spinoffCard=page.locator(`[data-game-card="${spinoff.id}"]`);
+  await spinoffCard.scrollIntoViewIfNeeded();
+  await failReferenceImage(page,spinoffCard.locator('[data-art-frame] img'),'spinoff-japanese');
+  await expect(spinoffCard.locator('[data-art-frame]')).toContainText('Image unavailable');
+  await expect(spinoffCard.locator('[data-art-source]')).toHaveAttribute('href',spinoffArt.sourcePage);
+  await expect(spinoffCard.locator('[data-art-caption]')).toContainText(spinoffArt.platform+' / '+spinoffArt.year);
   for(const link of await page.getByRole('navigation',{name:'Research and resources'}).getByRole('link').all()){
     const href=await link.getAttribute('href');
     const response=await page.request.get(new URL(href,page.url()).href);expect(response.ok()).toBe(true);
   }
 });
 
-test('game grid adapts from six to three, two and one column without page overflow',async({page,baseURL})=>{
+test('main and spinoff card grids adapt without page overflow',async({page,baseURL})=>{
   for(const [width,columns] of [[1560,6],[1024,3],[768,3],[390,2],[320,1]]){
     await page.setViewportSize({width,height:900});await page.goto(new URL('../index.html',baseURL).href);
     const actual=await page.locator('#game-index').evaluate(grid=>getComputedStyle(grid).gridTemplateColumns.split(' ').length);expect(actual).toBe(columns);
+    await expect(page.locator('#other-game-index')).toHaveClass(/\bgame-grid\b/);
+    const otherColumns=await page.locator('#other-game-index').evaluate(grid=>getComputedStyle(grid).gridTemplateColumns.split(' ').length);
+    expect([...new Set([columns,Math.min(columns,otherGames.length)])]).toContain(otherColumns);
+    for(const selector of ['#game-index','#other-game-index']){
+      const sizes=await page.locator(selector+' > li').evaluateAll(cards=>cards.map(card=>({left:card.getBoundingClientRect().left,right:card.getBoundingClientRect().right,width:card.getBoundingClientRect().width})));
+      expect(sizes.length).toBe(selector==='#game-index'?games.length:otherGames.length);
+      for(const size of sizes){expect(size.width).toBeGreaterThan(0);expect(size.left).toBeGreaterThanOrEqual(0);expect(size.right).toBeLessThanOrEqual(width+1);}
+    }
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   }
 });
@@ -79,8 +134,8 @@ test('series index links each researched game to its own guide',async({page,base
   await expect(entries).toHaveCount(games.length);
   const covers=entries.locator('.art-frame img');
   await expect(covers).toHaveCount(games.length);
-  // Live image checks run locally; CI avoids depending on external image hosts.
-  for(const cover of process.env.CI?[]:await covers.all()){
+  // External images use local fixtures; this checks the site's loading path, not host availability.
+  for(const cover of await covers.all()){
     await cover.scrollIntoViewIfNeeded();
     await expect.poll(()=>cover.evaluate(img=>img.complete&&img.naturalWidth>0),{timeout:20000}).toBe(true);
   }
@@ -185,11 +240,31 @@ test('resource filters, reset and direct details keep directory scope consistent
 test('theme choice persists and keyboard search reaches results',async({page})=>{
   await page.goto('index.html');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
-  await page.getByRole('button',{name:'Switch to light theme'}).click();
+  const toggle=page.locator('#theme-toggle');
+  await expect(toggle).toHaveAccessibleName('Switch to light theme');
+  await expect(toggle).toHaveAttribute('aria-pressed','true');
+  await expect(toggle).toHaveAttribute('type','button');
+  await toggle.focus();
+  await expect(toggle).toBeFocused();
+  await page.keyboard.press('Space');
   await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+  await expect(toggle).toHaveAccessibleName('Switch to dark theme');
+  await expect(toggle).toHaveAttribute('aria-pressed','false');
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-theme','light');
-  await page.getByRole('button',{name:'Switch to dark theme'}).click();
+  await expect(toggle).toHaveAttribute('aria-pressed','false');
+  await expect(toggle).toHaveAccessibleName('Switch to dark theme');
+  await toggle.focus();
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Shift+Tab');
+  await expect(toggle).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
+  await expect(toggle).toHaveAttribute('aria-pressed','true');
+  await expect(toggle).toHaveAccessibleName('Switch to light theme');
+  const focus=await toggle.evaluate(element=>{const style=getComputedStyle(element);return{style:style.outlineStyle,width:parseFloat(style.outlineWidth)};});
+  expect(focus.style).not.toBe('none');
+  expect(focus.width).toBeGreaterThan(0);
   await page.keyboard.press('/');
   await expect(page.locator('#nav-search')).toBeFocused();
   await page.locator('#nav-search').fill('1800');
@@ -413,4 +488,101 @@ test('series search shows the next result batch without losing earlier results',
   const narrowedTotal=Number(narrowedStatus.match(/(\d+)\s+results?/)[1]);
   expect(narrowedTotal).toBeLessThan(50);
   await expect(results).toHaveCount(narrowedTotal);
+});
+
+test('artwork frames and search panels remain unboxed in both themes and narrow layouts',async({page,baseURL})=>{
+  for(const width of [1280,320]){
+    await page.setViewportSize({width,height:900});
+    for(const file of ['../index.html','../search.html']){
+      await page.goto(new URL(file,baseURL).href);
+      for(const theme of ['dark','light']){
+        if(await page.locator('html').getAttribute('data-theme')!==theme)await page.locator('#theme-toggle').click();
+        await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
+        const panels=page.locator('.home-search');
+        await expect(panels).toHaveCount(1);
+        const targets=page.locator('[data-art-frame],.home-search');
+        const expected=file.includes('index.html')?games.length+otherGames.length+1:1;
+        await expect(targets).toHaveCount(expected);
+        const styles=await targets.evaluateAll(elements=>elements.map(element=>{const style=getComputedStyle(element);return{background:style.backgroundColor,image:style.backgroundImage,borders:['Top','Right','Bottom','Left'].map(side=>parseFloat(style['border'+side+'Width']))};}));
+        for(const style of styles){expect(style.background).toMatch(/^rgba\(0,\s*0,\s*0,\s*0\)$/);expect(style.image).toBe('none');expect(style.borders).toEqual([0,0,0,0]);}
+        expect(await panels.evaluate(element=>['Top','Right','Bottom','Left'].map(side=>parseFloat(getComputedStyle(element)['padding'+side])))).toEqual([0,0,0,0]);
+        await expect(page.locator('#search-query')).toHaveAccessibleName(/.+/);
+        expect(await page.locator('#search-query').evaluate(element=>parseFloat(getComputedStyle(element).borderTopWidth))).toBeGreaterThan(0);
+        expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+      }
+    }
+  }
+});
+
+test('theme animation respects reduced motion while keyboard state remains accessible',async({page})=>{
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.goto('index.html');
+  const toggle=page.locator('#theme-toggle');
+  await expect(toggle).toHaveClass(/\btheme-toggle\b/);
+  await expect(toggle.locator('.theme-toggle__track')).toHaveCount(1);
+  await expect(toggle.locator('.theme-toggle__moon')).toHaveCount(1);
+  await expect(toggle.locator('.theme-toggle__sun')).toHaveCount(1);
+  const animated=await toggle.evaluate(element=>[element,...element.querySelectorAll('*')].some(node=>{const style=getComputedStyle(node);return style.transitionDuration.split(',').some(duration=>parseFloat(duration)>0)||style.animationDuration.split(',').some(duration=>parseFloat(duration)>0);}));
+  expect(animated).toBe(true);
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.reload();
+  expect(await page.evaluate(()=>matchMedia('(prefers-reduced-motion: reduce)').matches)).toBe(true);
+  for(const theme of ['light','dark']){
+    await toggle.focus();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
+    await expect(toggle).toHaveAttribute('aria-pressed',String(theme==='dark'));
+    await expect(toggle).toHaveAccessibleName('Switch to '+(theme==='dark'?'light':'dark')+' theme');
+    const moving=await toggle.evaluate(element=>[element,...element.querySelectorAll('*')].filter(node=>{const style=getComputedStyle(node);return style.animationName.split(',').some(name=>name.trim()!=='none')||style.transitionDuration.split(',').some(duration=>parseFloat(duration)>0);}).length);
+    expect(moving).toBe(0);
+  }
+});
+
+test('series filter groups main games and individual spinoffs and restores their URLs',async({page,baseURL})=>{
+  const seriesURL=new URL('../',baseURL);
+  const filter=page.locator('#search-game');
+  for(const file of ['index.html','search.html']){
+    await page.goto(new URL(file,seriesURL).href);
+    await expect(filter.locator('optgroup')).toHaveCount(2);
+    await expect(filter.locator('optgroup[label="Main series"] option')).toHaveCount(games.filter(game=>game.guide).length);
+    await expect(filter.locator('optgroup[label="Official Spinoffs"] option')).toHaveCount(otherGames.length);
+    expect(await filter.locator('optgroup[label="Main series"] option').evaluateAll(options=>options.map(option=>option.value))).toEqual(games.filter(game=>game.guide).map(game=>game.id));
+    expect(await filter.locator('optgroup[label="Official Spinoffs"] option').evaluateAll(options=>options.map(option=>option.value))).toEqual(otherGames.map(game=>game.id));
+    const separator=filter.locator(':scope > hr');
+    await expect(separator).toHaveCount(1);
+    expect(await separator.evaluate(element=>[element.previousElementSibling.label,element.nextElementSibling.label])).toEqual(['Main series','Official Spinoffs']);
+  }
+  await page.locator('#search-query').fill('Breath');
+  await page.locator('#search-query').press('Enter');
+  for(const game of otherGames){
+    await filter.selectOption(game.id);
+    const canonical=page.locator(`#search-results a[href$="#official-${game.id}"]`);
+    await expect(canonical).toHaveText(game.name);
+    await expect.poll(()=>new URL(page.url()).searchParams.get('game')).toBe(game.id);
+    expect(new URL(page.url()).searchParams.get('q')).toBe('Breath');
+    for(const other of otherGames.filter(other=>other.id!==game.id))await expect(page.locator(`#search-results a[href$="#official-${other.id}"]`)).toHaveCount(0);
+    const contexts=page.locator('#search-results .search-context');
+    expect(await contexts.count()).toBeGreaterThan(0);
+    for(const context of await contexts.all())await expect(context).toContainText(game.name);
+    const targets=await page.locator('#search-results a').evaluateAll(links=>links.map(link=>link.href));
+    for(const href of targets){
+      const target=new URL(href);
+      expect(target.origin).toBe(seriesURL.origin);
+      expect([new URL('index.html',seriesURL).pathname,new URL('other-games.html',seriesURL).pathname]).toContain(target.pathname);
+    }
+    await page.reload();
+    await expect(filter).toHaveValue(game.id);
+    await expect(page.locator('#search-query')).toHaveValue('Breath');
+    await expect(canonical).toHaveText(game.name);
+  }
+  await filter.selectOption('');
+  await page.locator('#search-query').fill('0600');
+  await expect(page.locator('#search-results a').filter({hasText:/^\[0600\]/})).toHaveCount(games.filter(game=>game.guide).length);
+  await expect.poll(()=>new URL(page.url()).searchParams.has('game')).toBe(false);
+  const invalid=new URL(page.url());invalid.searchParams.set('game','not-a-published-game');
+  await page.goto(invalid.href);
+  await expect(filter).toHaveValue('');
+  await expect(page.locator('#search-query')).toHaveValue('0600');
+  await expect(page.locator('#search-results a').filter({hasText:/^\[0600\]/})).toHaveCount(games.filter(game=>game.guide).length);
+  await expect.poll(()=>new URL(page.url()).searchParams.has('game')).toBe(false);
 });

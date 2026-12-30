@@ -2,6 +2,13 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.1 - 2026-12-30
+
+- Added image cards for the five official mobile games, with source links and credits.
+- Split the search filter into Main series and Official Spinoffs, with a separate filter for each title.
+- Removed the inner artwork frames and outer search-panel boxes.
+- Replaced the theme button with an animated day/night switch, with keyboard controls and reduced-motion support.
+
 ## 0.3.0 - 2026-12-30
 
 ### Added
