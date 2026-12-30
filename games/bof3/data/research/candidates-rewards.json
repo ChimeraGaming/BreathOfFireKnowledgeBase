@@ -1,0 +1,39 @@
+[
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/49203327",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/49203327",
+    "result": "Partial access, later attempts failed",
+    "statusCode": null,
+    "reason": "Initial access exposed the title, PlayStation scope and opening question, but a later attempt to read the replies returned an accessibility error. Search excerpts about a 65,535 battle maximum and Ivory Dice uses were not adopted as verified forum conclusions.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page access and follow-up reply access"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/28172-powerup.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/28172-powerup.html",
+    "result": "Access failed",
+    "statusCode": null,
+    "reason": "Direct guide access and text searches within the page returned accessibility errors. Search excerpts mentioning three Ivory Dice and a 65,535 battle cap remain unverified leads; the new chapter uses the pinned reward producers and consumers instead.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct guide access and phrase search"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Items/Battle%20Items.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Items/Battle%20Items.md",
+    "result": "Pinned note inspected; no Ivory Dice entry",
+    "statusCode": null,
+    "reason": "glitch-in-the-herring's battle-item table explains several spell-item relationships but contains no Ivory Dice row at this snapshot. It was not treated as a competing reward formula or a complete item list.",
+    "checkedOn": "2026-12-30",
+    "method": "Read pinned original note through GitHub contents API",
+    "resourceId": "glitch-bof3-notes"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/basic.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/basic.html",
+    "result": "Guide inspected; limited rule detail",
+    "statusCode": null,
+    "reason": "RRPG says battle participants divide EXP and reserves receive none. This useful player description does not state integer rounding, Monopolize flags, per-enemy reward field widths or the persistent cap. Those details are sourced separately to the US reconstruction.",
+    "checkedOn": "2026-12-30",
+    "method": "Read original Japanese basic-mechanics page"
+  }
+]

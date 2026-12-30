@@ -20,6 +20,8 @@ Every public [resource record](../resources/index.md) retains its author, versio
 
 Further source consolidation covers [D-Ratio and SOL](../combat/ranking-and-sol.md), [colony entrance evidence](../fairy-colony/index.md), [story words and conditional warps](../scripting/index.md), and [model drawing](../graphics/index.md). These add source relationships without claiming complete scoring, colony or model-file specifications.
 
+Additional references cover [message operands and compressed-entry staging](../file-formats/text.md), [enemy record identity](../scripting/actors.md) and [memory-card containers/ECC](../save-data/containers.md). Exact compression tokens and game-specific save integrity remain unresolved.
+
 <!-- findings -->
 
 ## [2503] Research gaps

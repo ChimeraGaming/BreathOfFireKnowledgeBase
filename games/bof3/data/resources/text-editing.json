@@ -1,0 +1,44 @@
+[
+  {
+    "id": "red-herring-text-editor",
+    "name": "Breath of Fire Text Editor",
+    "author": "Red Herring (glitch-in-the-herring)",
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor",
+    "category": "Text extraction and editing",
+    "versions": [
+      "Breath of Fire III and IV; region/revision matrix unspecified"
+    ],
+    "platforms": [
+      "Python"
+    ],
+    "description": "Existing Python EMI text extractor and markup editor with separate III and IV processing paths.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": "2025-09-05",
+    "license": "MIT, copyright 2025 Red Herring",
+    "downloads": null,
+    "sourceCode": "https://github.com/glitch-in-the-herring/bof-text-editor",
+    "documentation": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/README.md",
+    "limitations": [
+      "lastUpdate is the inspected commit date; no extraction or edited game tested.",
+      "The default edit command patches the target; upstream offers copy and separate-binary options.",
+      "The author warns about the Earley grammar's worst-case cubic parsing cost.",
+      "This reader reads only two bytes for EMI entry count; that implementation choice does not establish the native field width.",
+      "The earlier III punctuation map differs from the later Tools/decompilation consumer interpretations; no region difference is established."
+    ],
+    "related": [
+      "bof3-tools",
+      "brisma-bof3-translation-tool",
+      "glitch-bof3-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/README.md",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/LICENSE.md",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/emi_tools.py",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/extractor.py",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser3.py"
+    ]
+  }
+]

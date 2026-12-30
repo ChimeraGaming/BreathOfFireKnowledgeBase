@@ -45,6 +45,8 @@ The runtime counter address `0x007657AC` is not raw save offset `0x04BC`. Whole-
 
 ## [1905] Remaining checks
 
+The [memory-card reference](containers.md) separates physical pages/ECC, directory allocation and extracted payloads. Page-level ECC is not evidence that any game-specific payload check is absent or understood.
+
 Needed evidence includes recognized regional payloads, exact container boundaries, any original integrity fields, save/load round trips, inventory and story flags, SOL transfer fields and malformed-input behavior. The [research register](../research/index.md) preserves the distinction between inspected reader code and tested game behavior.
 
 [table]: https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt

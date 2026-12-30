@@ -29,7 +29,7 @@ The shift occurs before multiplication; replacing it with an algebraically simpl
 
 Rewards use a five-byte row at CPU $8B:9C00 + reward_class*5. The source multiplies the row's u16 EXP and gold values by the record's high-nibble multiplier. The row's final byte selects a common/rare item pair at $8B:BEA0. [Existing calculations](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c).
 
-The reader's drop threshold is the selected byte at $81:F38F plus one. This review did not trace its original RNG comparison or rare/common choice. A threshold field is not by itself a measured drop probability.
+The reader's drop threshold is the selected byte at $81:F38F plus one. The [drop-path notes](growth-and-drops.md#1224) now identify the inclusive comparison, last-enemy condition and separate common/rare choice. A field alone is still not a measured RNG distribution.
 
 ## [1203] Formation membership
 
@@ -49,4 +49,4 @@ ChimeraGaming's [GBA extractor](https://github.com/ChimeraGaming/PixelNavigator/
 
 The [live GBA reader](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffiregba/Bof1GbaState.java) instead reads current/max HP and AP from active battle records after checking display state. Static rows, a calculated bestiary value and current battle work are three different quantities. No cross-platform equality or complete damage formula is established here.
 
-[Map and encounter relationships](../maps/index.md) | [Engine dispatch](../engine/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)
+[Experience, damage width and drops](growth-and-drops.md) | [Map and encounter relationships](../maps/index.md) | [Engine dispatch](../engine/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

@@ -1,0 +1,129 @@
+[
+  {
+    "id": "DQ-022",
+    "subject": "USA message IDs select different bank-table origins",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "observation": "Mess_adrs_get at EE 0x00147D20 uses the upper four ID bits for the bank and lower twelve for the table entry. Scene bank 0 is at 0x01EAD000; common banks 1-A use u32 table offsets from 0x01150000; extra B/C use u16 offsets +4/+8 at 0x01160000 and D starts there.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "RAM origins do not establish file offsets or other regions.",
+      "Text-table documentation is not a full event format."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Mess_adrs_get commentary; keyOf; dumpBlocks"
+  },
+  {
+    "id": "DQ-023",
+    "subject": "Message operands must be consumed before testing another terminator",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "observation": "The parameters helper assigns one byte to controls 03/05/06/0A/0F/16, two to 0D/10/11/14/15/17 and three to 07. Operand zeroes are valid; the message loop must not treat them as end markers.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "This is the inspected reader's recognized set, not proof that all other bytes are valid controls.",
+      "No original text was extracted or republished."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "parameters; message"
+  },
+  {
+    "id": "DQ-024",
+    "subject": "Translation notation and extra terminator are host conventions",
+    "version": "Dragon Quarter USA native-port translation path; The Bozos d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/TRANSLATIONS.md"
+    ],
+    "observation": "fromText reads UTF-8 translation strings, newline and grouped hexadecimal bytes, then emits font bytes and two terminal zeroes. The second zero is a host guard. Added translation RAM and the reader length limit are host constants, not original allocator or message-size limits.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "Font substitution is not a general lossless Unicode codec.",
+      "European text donors and the USA executable remain distinct scopes."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "fromText"
+  },
+  {
+    "id": "DQ-025",
+    "subject": "Original loader has a documented compressed-entry staging path",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp"
+    ],
+    "observation": "The runtime notes describe cd_move_emi staging compressed entries at EE 0x01DAD000 before expansion, call the family lz77 and identify a player-model load through Pl_file_load_req at 0x00163280. A raw EMI slice reader therefore does not prove all entries uncompressed.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "No token, offset, length or expanded-size bitstream specification was established.",
+      "No standalone decoder was independently inspected or game archive processed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "cd_move_emi; Pl_file_load_req"
+  },
+  {
+    "id": "DQ-026",
+    "subject": "Card physical pages and extracted payloads have different origins",
+    "version": "Dragon Quarter repository PS2 card helper d96abd4; generic formatted 8 MB card scope",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py",
+    "observation": "The helper uses 512 data bytes plus 16 spare bytes per physical page, reads little-endian superblock fields and follows FAT allocation. It truncates extracted file data to each recorded length. Those container coordinates are distinct from Lucasifium's raw save-payload offsets.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "The helper is not a full malformed-card validator or a regional Dragon Quarter payload specification.",
+      "Its original notice credits TLOTR_TTA_Recomp build/scratch; The Bozos adapt directory timestamps."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "tools/pcsx2/ps2mc.py",
+    "function": "Card; page; chain; extract"
+  },
+  {
+    "id": "DQ-027",
+    "subject": "Page ECC is separate from a game-specific save check",
+    "version": "Dragon Quarter repository PS2 card helper d96abd4; generic PS2 card layer",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py",
+    "observation": "page_ecc emits three parity bytes per 128-byte data quarter, twelve ECC bytes per page, then four zero spare bytes. check skips all-FF and all-zero stored ECC areas and compares the others without repairing them.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "These page checks do not settle any Dragon Quarter payload checksum or save/load validation.",
+      "No card image or private save was checked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "ecc128; page_ecc; write_page; check"
+  },
+  {
+    "id": "DQ-028",
+    "subject": "Enemy definitions, live statuses and battle units use three strides",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "observation": "The source uses 0xF8-byte definitions with 24 name bytes, a 0x118-byte status pool at 0x007CF9C0 and 0x220-byte battle units at 0x0054F3A0. Units have a status pointer +0x16C and u8 definition number +0x176. Normal and boss definition tables contain 97 and 40 entries in this reader.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "Pool sizes do not prove the maximum active enemy count or party size.",
+      "This selected identity reader does not define complete actor records or raw-save equivalence."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "enemyName; kEnemyTables; kStatus; kUnits"
+  },
+  {
+    "id": "DQ-029",
+    "subject": "Copied enemy names are associated with definitions only after identity checks",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "observation": "enemyName normalizes EE aliases, searches matching unit/status pointers, selects common or boss records through 0x00550EE8, and requires an in-range definition number plus a matching 24-byte name. It otherwise retains the original name rather than trusting a stale unit.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "The matching safeguards are part of the translation implementation, not a full original battle-lifetime specification.",
+      "No live battle or name substitution was independently tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "enemyName"
+  }
+]

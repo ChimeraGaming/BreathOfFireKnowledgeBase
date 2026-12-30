@@ -1,0 +1,119 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/text/offsets.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/text/offsets.rs",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/message/table.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/message/table.rs",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/text/codec.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/text/codec.rs",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lz77.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lz77.rs",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lzss.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lzss.rs",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/sprite/image.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/sprite/image.rs",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/ui/message/ui_message.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/ui/message/ui_message.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/gfx/prim/gfx_transfer_decode.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/gfx/prim/gfx_transfer_decode.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeStep.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeStep.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeBegin.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeBegin.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/extractor.py",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/extractor.py",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser3.py",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser3.py",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  },
+  {
+    "originalUrl": "https://github.com/brisma/bof3-translation-tool/blob/52aaa92255d4e25f61e8bcff5bdf83ff444305c5/bof3tool.py",
+    "canonicalUrl": "https://github.com/brisma/bof3-translation-tool/blob/52aaa92255d4e25f61e8bcff5bdf83ff444305c5/bof3tool.py",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read selected message-bank, codec or decompression source and its implementation boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search, pinned repository tree and source-file review."
+  }
+]

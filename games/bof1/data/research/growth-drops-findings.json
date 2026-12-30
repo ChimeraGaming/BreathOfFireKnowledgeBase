@@ -1,0 +1,142 @@
+[
+  {
+    "id": "BOFI-022",
+    "subject": "Experience threshold rows and original load sites",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gamedata.c",
+    "observation": "exp_entry reads u24le thresholds from file 0x5C000+character*0x126+entry*3. A row has 98 entries; entry i reaches level i+2. Seven original LDA sites are identified, including separate third-byte reads. BofGameDataExpForNext accepts character 0..7 and level 1..98.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Accessor rejection values are not table entries or proof of a ninth playable curve.",
+      "No GBA mapping or independent threshold dump."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_gamedata.c",
+    "function": "exp_entry; BofNinaExp; BofGameDataExpForNext",
+    "offset": "0x5C000 (headerless file)",
+    "addresses": [
+      "CPU 0x8BC000",
+      "CPU 0x83998C",
+      "CPU 0x83D1E1",
+      "CPU 0x83D1EE",
+      "CPU 0x83D1FC",
+      "CPU 0x83D20A",
+      "CPU 0x84DEFA",
+      "CPU 0x84DF02"
+    ]
+  },
+  {
+    "id": "BOFI-023",
+    "subject": "Nina curve replacement is an authored port option",
+    "version": "Breath of Fire I, SNES USA native port at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gamedata.c",
+    "observation": "The author reports a 513,000 EXP jump from level 46 to 47. build_row replaces intermediate level-22..46 thresholds using six other curve shapes while retaining levels through 21 and from 47. BofNinaExp intercepts loads and declines the change when Definitive level changes are on.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "The interpolation is explicitly a design choice, not an original-game algorithm.",
+      "No saved EXP rewrite or runtime progression test."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_gamedata.c",
+    "function": "build_row; BofNinaExp"
+  },
+  {
+    "id": "BOFI-024",
+    "subject": "Physical damage loses the multiplication high word",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gamedata.c",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg"
+    ],
+    "observation": "The source traces ATK*100 at CPU 84:DCA2 to a 32-bit product, a high-word overwrite at 84:DCBA, and low-word division at 84:DE78. Consequently 656*100 modulo 65536 is 64. Zombie doubling can reach that boundary. Optional BofDamageDivide saturates the dividend at 65535.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "The integer example is arithmetic, not a reproduced battle.",
+      "Optional saturation and Definitive multipliers are not unmodified damage behavior.",
+      "The full modifier order remains untraced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_gamedata.c; recomp/bank04.cfg",
+    "function": "BofDamageDivide",
+    "addresses": [
+      "CPU 0x84DCA2",
+      "CPU 0x84DCBA",
+      "CPU 0x84DCC0",
+      "CPU 0x84DE78",
+      "CPU 0x84D4D5"
+    ]
+  },
+  {
+    "id": "BOFI-025",
+    "subject": "Drop source, inclusive comparison and pair selection",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_assist.c",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg"
+    ],
+    "observation": "The original-code comments identify only the last defeated enemy's drop roll at 84:C1BC. A random byte, halved first when 0FBC bit 7 is set, is accepted when at most the selected threshold. The second item-pair roll is reported as 14/16 versus 2/16 and is not modified by the port's chance hook.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Probability (threshold+1)/256 assumes the stated uniform-byte model without the accessory.",
+      "Underlying RNG distribution and correlations not independently checked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_assist.c; recomp/bank04.cfg",
+    "function": "BofAssistDropChance; BofDropRoll",
+    "addresses": [
+      "CPU 0x84C1BC",
+      "CPU 0x84C1E1",
+      "CPU 0x81F38F",
+      "WRAM 0x0FBC bit 7"
+    ]
+  },
+  {
+    "id": "BOFI-026",
+    "subject": "Random-encounter check and scripted battle entry differ",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_assist.c",
+    "observation": "Source comments identify the per-step check at 8A:DE1C, a rate/64 roll after nine steps and rate growth every eight steps through 81:FE7D. Scripted battles call 94:EC40 directly and bypass this check.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Comments and hook coordinates were inspected, not the complete original rate routine.",
+      "No expected-distance model or constant per-walk probability established.",
+      "Host subsampling counters are additions, not original state."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_assist.c",
+    "addresses": [
+      "CPU 0x8ADE1C",
+      "CPU 0x878437",
+      "CPU 0x8ADE99",
+      "CPU 0x8ADEF8",
+      "CPU 0x80CA13",
+      "CPU 0x81FE7D",
+      "CPU 0x94EC40"
+    ]
+  },
+  {
+    "id": "BOFI-027",
+    "subject": "Event flag hook records an original store boundary",
+    "version": "Breath of Fire I, SNES USA optional Definitive field integration at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank00.cfg"
+    ],
+    "observation": "The hook at CPU 80:CE25 is documented immediately after the original event-flag store. With the field option enabled, BofDeFlagSet adds separate writes after exact event-bank conditions; its flag relationships are optional shortcuts rather than automatic base-game rules.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "No complete setter operand layout or event opcode was recovered.",
+      "Exact byte equality tests must not be weakened to subset checks."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_definitive.c; recomp/bank00.cfg",
+    "function": "BofDeFlagSet",
+    "address": "CPU 0x80CE25"
+  }
+]

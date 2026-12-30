@@ -86,9 +86,11 @@ Some requirements need preparation before returning to a master. The following a
 
 Sources: [RRPG's master guide](https://rrpg.jp/breath_of_fire_3/master.html) and [RPG Soluce's PAL master guide](https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/). Deis also has a dialogue-related recruitment condition, and Hachio asks for ingredients. Consult the original guides for their localized wording before choosing a response or discarding quest items.
 
-Accounts disagree on whether Mygas accepts zero Zenny. RRPG says yes; the inspected technical notes say no. That edge case remains unresolved here until its scenario check is traced or reproduced. [RRPG](https://rrpg.jp/breath_of_fire_3/master.html), [technical notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md).
+Mygas's zero-Zenny requirement has conflicting guide accounts. The checked US acceptance callback has no nonzero-balance test; [the payment path below](#1606) narrows that disagreement.
 
 ## [1605] Technical reference
+
+Several levels can arrive in one payout. The [EXP and level-up reference](../combat/rewards.md#1246) traces the thresholds and explains why the result panel's aggregate stat preview can differ from applying each level with a master modifier.
 
 | Subject | Source locator |
 | --- | --- |
@@ -99,6 +101,14 @@ Accounts disagree on whether Mygas accepts zero Zenny. RRPG says yes; the inspec
 | Shared learned-skill checks | `Master_LessonGrant` in the master menu source |
 | Active-apprenticeship effects | `Char_ApplyMaster` in `src/engine/party/character/char_apply_master.c` |
 
-The [character header](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h) orders the final two growth bytes as Agility then Intelligence. The inspected [older notes snapshot](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md) lists them in the opposite order. Preserve that disagreement when using its raw offsets; this page follows the checked typed header and enrollment assignments. No original save, executable or runtime was tested for this chapter.
+The last two growth bytes can be traced through their consumers. `MasterStats +0x04` is copied to modifier `[4]`, which `Char_ApplyLevelUps` adds to permanent Agility; `+0x05` goes to modifier `[5]` and permanent Intelligence. Sources: [layout assertions](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L325-L340), [enrollment copies](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L226-L237), [level-up consumers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c#L60-L75).
+
+The [symbol map](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi%2Betc%2Bsisyou%2B00.toml#L64) places this table at `0x801D4154`, the same RAM address given by [glitch-in-the-herring's earlier notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md). Those notes reverse the final two labels. The checked caller/consumer chain supports Agility then Intelligence for this US source; it does not establish an alternate regional layout. No original save, executable or runtime was tested for this chapter.
+
+## [1606] Mygas's payment callback
+
+Area 61 is named `AREA_ID_MYGAS` in the US source. Its `Area_StartMasterEvent` selects master ID 1. In `Area_AnswerMasterApprenticeOffer`, answer value 0 sets the wallet directly to zero and requests the apprenticeship offer message. The other branch requests the quit message and closes the master flow. There is no wallet comparison, fixed fee or nonzero test in this handler. Sources: [area ID](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h), [acceptance and event setup](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area061/13/area061_13.c#L13-L55).
+
+The shared `Master_Start`, `Master_GreetingEnd` and `Master_Enroll` routines also have no Zenny requirement: they select the greeting/lesson path, mark apprenticeship after the greeting and assign the chosen character's master. Thus the inspected US payment/enrollment path accepts a zero balance once this offer is reached. This supports [RRPG's zero-Zenny account](https://rrpg.jp/breath_of_fire_3/master.html) against the nonzero condition stated in [glitch-in-the-herring's notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md). Sources: [shared start and greeting](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L45-L90), [enrollment](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L203-L241). Earlier story/unlock conditions and a retail zero-balance interaction were not reproduced; this is not a PSP or PAL compatibility claim.
 
 Related: [fishing and Giotto](../fishing/index.md), [dragon genes and Ladon](../dragons/index.md), [versions](../releases/index.md), [development tools](../tools/index.md).

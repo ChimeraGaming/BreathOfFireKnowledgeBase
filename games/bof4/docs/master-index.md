@@ -4,6 +4,8 @@ Section numbers belong to the IV guide. A number such as 1900 does not point to 
 
 <!-- chapters -->
 
+Further references: [0740 Text banks](file-formats/text.md), [1240 Poison and regeneration](combat/status.md), [1920 Save origins](save-data/origins.md), [1940 Active/inactive inventory](save-data/inventory.md).
+
 ## Not yet covered
 
 A full walkthrough, equipment/enemy catalogs, masters, fishing, dragon forms, the fairy settlement and complete event/AI documentation are not yet consolidated here. Existing technical foundations and their gaps are listed in [research](research/index.md).

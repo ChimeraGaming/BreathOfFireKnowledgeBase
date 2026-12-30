@@ -10,6 +10,8 @@ The game and its original code, art, text and other assets belong to Capcom and 
 | plaught-armor | Odin recompilation, disc-file and overlay research, graphics and architecture documentation |
 | rages4calm | C++ recompilation, release/support documentation and later technical consolidation |
 | Lucasifium | Universal Save Editor and its IV parser; upstream explicitly credits Red Herring's layout and names |
+| Brandon Casey and rom-weaver contributors | IV card profiles; source credits Red Herring's layout/checksum research |
+| Navarchos, Lazarus_DS and FlamePurge | Uncensored patcher's embedded readme; Retro Replay is the inspected host |
 | watto studios | Game Extractor and the IV PC DAT reader |
 | Tony Hedstrom | Code Hut PS1, Windows game-data and Windows save editors |
 | CRHack team | French PS1 translation; contributor roles and input support recorded by TRAF |
@@ -29,6 +31,7 @@ Addresses and formulas attributed to these sources remain their research. Readin
 | Red Herring's text editor | MIT, 2025 Red Herring |
 | Red Herring's save editor | MIT notice on gh-pages; applicability to all current main source unresolved |
 | Universal Save Editor | GPL-3.0-or-later; third-party notice credits Red Herring's MIT source |
+| Rom-weaver | AGPL-3.0-or-later public distribution; commercial first-party licensing offered separately; third-party terms retained |
 | Game Extractor IV plugin | GPL-2.0-or-later in inspected source; commercial Full product separate |
 | Code Hut, TRAF patches and community site content | No general reuse permission established; linked rather than mirrored |
 | Original game and official Windows distributions | Proprietary; ownership or purchase does not license public redistribution |

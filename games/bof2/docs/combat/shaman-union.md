@@ -1,0 +1,68 @@
+# [1240] Shaman Union Calculations
+
+Selected USA SNES instructions from rages4calm's disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe, compared with Omquark's earlier Lua helper. The table names and recovered assembly belong to those researchers. This is a source trace, not a recreated subsystem or a runtime test.
+
+Contents: [selection](#1241), [coefficient addresses](#1242), [bonus arithmetic](#1243), [application](#1244), [Lua differences](#1245), [limits](#1246).
+
+## [1241] Combination lookup
+
+ShamanUnite starts at file 0x3E2C8, CPU $C3:E2C8. It obtains one or two values from data_shaman_menu_list using menu selections $27 and $28; a negative second selection skips the second value. It ORs the values, reads the index table at file 0x58A30, then subtracts one.
+
+For character index c and the resulting pair index p, it reads the combination byte at:
+
+    0x58A61 + 21*c + p
+
+A zero combination result aborts union. Character index 8 also takes that failure path before the combination lookup. The routine stores a successful form result f at character-record byte +0x10, then uses 8*f for bonus data. Do not subtract one from f merely because another table is shown with zero-based row numbers. [ShamanUnite, combination and form stores](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13786).
+
+This describes the successful input path. It does not make every possible menu byte a valid pair index or assign undocumented names to all menu values.
+
+## [1242] Coefficient base versus record start
+
+The catalogue places the first complete eight-byte fusion record at file 0x58B10. Omquark's base 0xC58B09 is not a replacement table boundary: the original coefficient helper itself reads bank05H.binary_058B09 indexed by 8*f plus the coefficient number.
+
+    coefficient k = ROM[0x58B09 + 8*f + k]   for k = 0 through 5
+    row start     = 0x58B10 + 8*(f-1)
+    coefficient k = ROM[row start + 1 + k]
+
+Thus form 1 begins its coefficients at 0x58B11, one byte after the first complete row's start. The metadata byte read through binary_058B09+6 is at row start +7.
+
+The routine separately loads a sign-control byte through data_shaman_fusion_table indexed by 8*f, which resolves to 0x58B10+8*f. That is a separate address expression. Its relationship to the next catalogue row's first byte must remain explicit; do not silently relabel every leading byte as padding or move this load to the coefficient base. [Coefficient and control-byte loads](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13906), [catalogue boundary](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
+
+## [1243] Multiplication, rounding and input widths
+
+code_03E46A calls the unsigned multiply helper code_005D0D with a base value and an unsigned coefficient byte. The multiply writes a 32-bit product at direct-page $0004-$0007. Reading the word at $0005 selects product bits 8 through 23.
+
+For these inputs, the bonus magnitude is floor(base*coefficient/256). The helper shifts the control byte left before each store; a set outgoing bit causes a two's-complement negation of the magnitude. Six calls consume the control bits from bit 7 down to bit 2. The resulting 16-bit words are stored in WRAM $7E:5540 plus 16 times the character index. [Bonus helper](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13979), [32-bit multiplication](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10606).
+
+| Coefficient k | Character-record source | Input width | Destination within the bonus block |
+| --- | --- | --- | --- |
+| 0 | +0x11, strength | Unsigned byte | +0x00 |
+| 1 | +0x12, stamina | Unsigned byte | +0x02 |
+| 2 | +0x13, agility | Unsigned 16-bit | +0x04 |
+| 3 | +0x2C, wisdom | Unsigned byte | +0x06 |
+| 4 | +0x2D, luck | Unsigned byte | +0x08 |
+| 5 | +0x0E, maximum AP | Unsigned 16-bit | +0x0A |
+
+These widths follow the instruction modes and explicit byte masks, not the display labels in a menu. In particular, agility and maximum AP retain their high byte before multiplication. This is the bonus-generation stage, not the final equipment/status calculation. [Six callers](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13920).
+
+## [1244] Generated bonuses and applied statistics differ
+
+After calculating maximum-AP bonus, ShamanUnite adds it to the old maximum AP. Its 16-bit result is compared with 512; values at least that large are clamped to 511, with the stored bonus reduced by the excess. The routine then calls code_03B3BA to recalculate derived statistics.
+
+That recalculation adds strength and stamina bonuses to derived offense and defense using a 511 cap. It adds the agility bonus before equipment-weight subtraction, clamps at 511, and floors a subtraction underflow to zero. Wisdom addition caps at 255. These are particular consumer paths, not a general declaration that every statistic always has that cap.
+
+Luck is the important exception: code_03B3BA calls code_03B4D1, but that routine is only RTS. A luck bonus can be computed and stored without being added to derived luck in the unmodified path. The separately documented port option supplies an additional hook. [Recalculation and consumers](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7111), [maximum-AP adjustment](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13947), [optional fix](index.md#1202).
+
+## [1245] Why the Lua display is not an exact formula specification
+
+Omquark's [shaman helper](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/BoF2%20Shamans.lua) is useful evidence for index origins and memory fields. Its maximum-AP estimate multiplies the low byte by the coefficient and adds the high byte times 256 afterward. The original helper instead multiplies the entire 16-bit base before shifting. Those expressions differ when the high byte is nonzero.
+
+The Lua also reads derived offense and defense with byte reads where the original recalculation uses words. Its displayed estimates must therefore retain their exploratory status. Agreement on a coefficient address does not prove agreement on rounding, signs, equipment, caps or the unused luck-addition path.
+
+## [1246] Remaining questions and version limits
+
+The sign-control address is established by the pinned instructions, but a full row-by-row interpretation of those bytes and all negative-bonus cases remains open. This chapter does not publish a complete compatibility matrix, verify every form's data or infer GBA values. Omquark's script has no independently identified input revision in these notes.
+
+Save representation and active union work should be checked separately before describing persistent effects. The underlying source is GPL-3.0 with separate game-data rights; these original summaries do not redistribute its assembly or commercial data.
+
+[Combat index](index.md) | [Table boundaries](../file-formats/index.md#0703) | [Save data](../save-data/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

@@ -17,6 +17,7 @@ Checked December 30, 2026, against public documents, project metadata and pinned
 | Red Herring's text editor | 7b8147b274a79e2f1038731c3cadc53d56337a2e |
 | Lucasifium's Universal Save Editor | adba73b20203911d325c744ca78f91a74d6ffca8; IV module, game definitions, manifest and credits |
 | watto studios' Game Extractor | 1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a; IV DAT plugin |
+| Rom-weaver | 6d28a03a4bb363bedcb85508cc782268f4c14aaf; IV card catalog, shared card reader, source credits and license |
 | Official and community pages | Only the exact pages cited by each finding/resource |
 
 Source review records a documented structure, a parser's behavior or a project's declared platform support. Independent reproduction would require a specified input, controlled test and observed result. No source-review entry here is labeled a retail runtime test.
@@ -26,6 +27,8 @@ When original research and later tools agree, both are credited. When they diffe
 ## [2502] Findings
 
 Additional references now cover [save-builder origins](../save-data/origins.md), [map blocks and editing scope](../maps/index.md), [field events](../scripting/index.md) and [enemy decisions](../combat/decisions.md). The older save-note discrepancy remains visible; identifying the game builder does not prove an arbitrary export's origin.
+
+The [text-bank reference](../file-formats/text.md) adds message lookup, pointer origins, control bytes and tool fidelity limits. [Inventory tables](../save-data/inventory.md) explain the inactive halves omitted by selected readers. [Status research](../combat/status.md) preserves exact poison rounding and comparison boundaries alongside regeneration and native-port limits.
 
 <!-- findings -->
 

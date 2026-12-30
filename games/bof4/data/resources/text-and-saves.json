@@ -1,0 +1,77 @@
+[
+  {
+    "id": "bof4-rom-weaver",
+    "name": "Rom-weaver IV save-card profiles",
+    "author": "Brandon Casey and rom-weaver contributors; IV layout/checksum provenance credited to Red Herring",
+    "originalUrl": "https://rom-weaver.com/docs/game-save-support",
+    "canonicalUrl": "https://github.com/rom-weaver/rom-weaver",
+    "category": "Save editors",
+    "versions": [
+      "PS1 Europe SLES-03552, USA SLUS-01324 and Japan SLPS-02728 declared in the catalog"
+    ],
+    "platforms": [
+      "Web browser",
+      "CLI"
+    ],
+    "description": "Open-source toolkit with 45 IV card profiles: three declared releases across fifteen block positions. Inspected fields cover Zenny, game points and selected character values.",
+    "verification": "partial",
+    "status": "Source available; IV runtime compatibility not tested",
+    "lastUpdate": null,
+    "license": "AGPL-3.0-or-later public distribution; commercial terms available for first-party code; bundled third-party terms remain separate.",
+    "downloads": null,
+    "sourceCode": "https://github.com/rom-weaver/rom-weaver",
+    "documentation": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/data/save-schemas/README.md",
+    "limitations": [
+      "Pinned source inspected at 6d28a03a4bb363bedcb85508cc782268f4c14aaf; last meaningful IV release/update date not established.",
+      "No browser save session, binary, original card or in-game edit was tested.",
+      "Names, skills, inventory and masters are not exposed by this IV catalog.",
+      "The header credits Red Herring but links a gh-pages pin rather than the separate application-source branch; do not infer all main-branch licensing from that link.",
+      "Profile count measures block/release combinations, not independently validated versions."
+    ],
+    "related": [
+      "bof4-herring-save",
+      "bof4-universal-save"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/README.md",
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/LICENSE",
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/data/save-schemas/README.md",
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/ps1_breath_of_fire.rs",
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/playstation_card.rs",
+      "https://rom-weaver.com/docs/game-save-support"
+    ]
+  },
+  {
+    "id": "bof4-uncensored",
+    "name": "Breath of Fire IV Uncensored",
+    "author": "Navarchos; Lazarus_DS and FlamePurge in the readme; mirror translation metadata separately names DarknessSavior",
+    "originalUrl": "https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/",
+    "canonicalUrl": "https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/",
+    "category": "Translations and patches",
+    "versions": [
+      "PS1 USA SLUS-01324; optional Japanese SLPS-02728 donor"
+    ],
+    "platforms": [
+      "Windows patcher; PlayStation output"
+    ],
+    "description": "Existing scene-restoration patcher with an optional Identify restoration. Retro Replay hosts the inspected readme, rather than authoring the patch.",
+    "verification": "partial",
+    "status": "Historical package listed; not executed",
+    "lastUpdate": null,
+    "license": "No general reuse license verified; the readme refers to packaged LICENSES.txt for component notices.",
+    "downloads": null,
+    "sourceCode": "Readme reports resources/src.zip inside the package; archive not downloaded or inspected.",
+    "documentation": "https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/",
+    "limitations": [
+      "Listing says 1.12a; embedded readme says 1.12 and has differing December 2023 dates, so no single update date is assigned.",
+      "Original/unpatched saves have progression-dependent warnings; read the original compatibility section.",
+      "No patch binary, bundled source or license inventory was inspected."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/"
+    ]
+  }
+]

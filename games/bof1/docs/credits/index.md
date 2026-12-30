@@ -10,6 +10,8 @@ The knowledge base summarizes existing work in original prose. Discoveries remai
 
 Additional translation credits in the inspected SNES port documentation: Vegetal Translations, Terminus Traduction, Clomax and Bad Company. Their individual original packages have not all been reviewed. Retrohackers, Retro Replay, BR Games and João13 are credited as hosts or mirrors, separately from patch authors.
 
+The historical combat references credit Meeplelard's compilation, Elfboy's tests, Twil's RAM/code research and linked enemy-stat notes, and Novalia Spirit's original Magic Guide. Those authors' terminology and qualifications remain distinct from later port-source interpretations. [Combat references](../combat/growth-and-drops.md#1226).
+
 ## [2902] Rights and evidence
 
 The knowledge base's original prose and structured descriptions are CC BY 4.0. That license does not cover linked code, game data, patch text or guides.

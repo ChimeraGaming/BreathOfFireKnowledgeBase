@@ -25,7 +25,7 @@ No original image, executable, proprietary asset, save, patch package or protect
 
 Data Crystal's game/ROM/RAM pages and the SNESdev LoROM page could not be read through the research tool. Those attempts are retained in the candidate ledger, with unknown HTTP status where none was returned. They are not treated as confirmed public resources.
 
-A dedicated SNES disassembly, complete ROM/RAM maps, release catalogues, full collision/animation semantics, event operands and quest flags still need direct source evidence. Selected map, task and combat readers are now documented in the [additional source notes](pass-2026-12-30.md). Several translations are known only through another project's integration notes. Definitive Edition's original instructions were not inspected. These are open questions, not claims that the work does not exist.
+A dedicated SNES disassembly, complete ROM/RAM maps, release catalogues, full collision/animation semantics, event operands and quest flags still need direct source evidence. Selected map, task and combat readers are documented in the [map and engine notes](pass-2026-12-30.md). The [growth and drop reference](../combat/growth-and-drops.md) adds experience-load sites, integer overflow, drop comparisons and existing spell research. Several translations are known only through another project's integration notes. Definitive Edition's original instructions were not inspected. These are open questions, not claims that the work does not exist.
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 

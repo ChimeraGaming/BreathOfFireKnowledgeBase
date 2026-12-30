@@ -84,6 +84,8 @@ The wiki reports `0x2E` fill between the directory and first payload, `0x5F` bet
 
 ## [0709] Finding a map payload
 
+The [compression reference](compression.md) follows the type-1 stream separately from packed-image LZSS. The same type number can belong to a different enclosing record.
+
 For the documented USA area archives, locate the type-0 payload whose load argument is `0x80104000`. The role follows the destination and archive context, not one universal row number. AREA archives have several directory shapes, so hardcoding a map to a particular row can select another resource. [Area representation](../maps/representation.md) describes the separate map, grid, actor, animation and encounter blocks.
 
 The runtime address is not the file offset. First derive the payload's archive-relative range from the directory; then interpret the bytes inside that range. An area archive may also contain executable code, graphics and sound data. An inspector must enumerate them without loading them into the host process or executing any entry.

@@ -1,0 +1,29 @@
+[
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire_II/ROM_map",
+    "canonicalUrl": null,
+    "result": "Slash-form page retrieval failed on repeated attempts",
+    "statusCode": null,
+    "reason": "No usable HTTP status. Other source families were followed; no inference that the underlying research does not exist.",
+    "method": "Direct source-page retrieval",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/us/names/bank05H.json",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/us/names/bank05.json",
+    "result": "Pinned path returned 404; corrected path succeeded",
+    "statusCode": 404,
+    "reason": "The names file is bank05.json, not bank05H.json. Reading the corrected file and actual bank00H/bank03H assembly supplied the relevant labels.",
+    "method": "Direct source-page retrieval",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly",
+    "result": "Targeted repository search missed existing assembly symbols",
+    "statusCode": null,
+    "reason": "Queries 55660, 58B09, 5660 and ShamanUnite returned no usable hits. Direct pinned-file inspection then found ShamanUnite and the indexed formation read; search silence was not treated as absence.",
+    "method": "Repository search followed by pinned instruction-file reads",
+    "checkedOn": "2026-12-30"
+  }
+]

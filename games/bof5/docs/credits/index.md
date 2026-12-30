@@ -8,6 +8,8 @@ Capcom created Breath of Fire: Dragon Quarter. Makoto Ikehara and Tatsuya Yoshik
 
 The Bozos' [module-wrapper source](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py) also credits its Onimusha_Recomp and VP2S_Recomp origins. Their technical work, Lucasifium's table readers and the other linked projects retain their own terms. Reading them does not make their discoveries original work by this knowledge base.
 
+The [PS2 memory-card helper](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py) credits `TLOTR_TTA_Recomp`'s `build/scratch` as its origin and describes The Bozos' timestamp adaptation. It is a generic container helper, separate from Dragon Quarter payload-layout research.
+
 ## [2902] Licensing
 
 Original documentation here is CC BY 4.0 and original site code is MIT. Read the [licensing scope and complete terms](../licensing.md). Those licenses do not cover Capcom's game, linked tools, guides, translations, illustrations or other external material. No commercial game data or copied guide text is bundled.

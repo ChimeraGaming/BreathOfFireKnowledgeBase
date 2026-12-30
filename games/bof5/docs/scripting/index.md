@@ -35,7 +35,7 @@ The bot deliberately enumerates candidate areas rather than reproducing that fir
 
 ## [2004] Keep saved and live coordinates separate
 
-The story bank, area state, player positions and `Save_work` base are independently named runtime locations. The [raw save table](../save-data/index.md) uses a file buffer with its own origin. Similar spacing or matching field names are useful comparison leads, not proof of a whole serialization mapping.
+The story bank, area state, player positions and `Save_work` base are independently named runtime locations. The [enemy-identity reference](actors.md) distinguishes loaded definitions, status copies and battle units. The [raw save table](../save-data/index.md) uses a file buffer with its own origin. Similar spacing or matching field names are useful comparison leads, not proof of a whole serialization mapping.
 
 Needed next: original flag-check/set callers, conditional arrival-field types, invalid-index behavior, area-header revision differences and the copy/merge paths used by SOL. No game file, original collision mesh or runtime trace was processed here.
 

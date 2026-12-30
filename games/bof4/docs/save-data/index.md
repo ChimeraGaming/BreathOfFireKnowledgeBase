@@ -49,7 +49,7 @@ A u16 or u32 storage width does not determine the engine's valid stat cap. Unive
 
 The [Rust module](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/bof4.rs) reads Zenny as a little-endian u32 at complete-save +0x5B4. Four categories start at +0x5CC and use a 0x200-byte stride: items, weapons, armor and accessories. It exposes 128 pairs of one-byte item ID and one-byte quantity in each category.
 
-The exposed pair data covers 0x100 bytes of each stride; this guide does not assign meanings to all intervening bytes. The catalog arrays in a tool describe its supported names and choices, not proof that every numerical ID is valid in every game release.
+The exposed pair data covers 0x100 bytes of each stride. Red Herring's [active/inactive inventory note](inventory.md) assigns the second half to the inactive inventory and agrees with the documented save-builder correspondence. The catalog arrays in a tool describe its supported names and choices, not proof that every numerical ID is valid in every game release.
 
 No complete item table was copied. Original name/layout research is credited to Red Herring in the [upstream third-party notices](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md).
 

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "bof1-rpgdl-mechanics",
+    "name": "Breath of Fire (Full): historical mechanics discussion",
+    "author": "Meeplelard (compilation); Elfboy and Twil (credited research); other thread contributors",
+    "originalUrl": "https://www.rpgdl.com/forums/index.php?topic=1759.0",
+    "canonicalUrl": "https://www.rpgdl.com/forums/index.php?topic=1759.0",
+    "category": "Mechanics research",
+    "versions": [
+      "SNES; exact image/revision unspecified"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Historical tests, revisions and RAM/code reports. The compilation separates Elfboy's experiments from Twil's later observations.",
+    "verification": "partial",
+    "status": "Accessible historical discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established; original authors retain their text.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgdl.com/forums/index.php?topic=1759.0",
+    "limitations": [
+      "SNES scope stated; input revision and test environment unspecified.",
+      "Earlier guesses are corrected later in the thread.",
+      "No claim that all reports agree or were independently reproduced."
+    ],
+    "related": [
+      "bof1-twil-enemy-notes",
+      "bof1-novalia-magic"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.rpgdl.com/forums/index.php?topic=1759.0"
+    ]
+  },
+  {
+    "id": "bof1-twil-enemy-notes",
+    "name": "Breath of Fire enemy-stat notes",
+    "author": "Twil (credited by the RPGDL compilation); twilkitri.fewiki.net host",
+    "originalUrl": "http://twilkitri.fewiki.net/stuff/bof1enemystats.txt",
+    "canonicalUrl": "https://twilkitri.fewiki.net/stuff/bof1enemystats.txt",
+    "category": "Mechanics research",
+    "versions": [
+      "SNES research context; exact image/revision unspecified"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Original linked stat notes retain interpreted fields and unknown byte labels. Useful historical comparison with later record readers.",
+    "verification": "partial",
+    "status": "Accessible historical text",
+    "lastUpdate": null,
+    "license": "No reuse license established; linked research text not reproduced.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://twilkitri.fewiki.net/stuff/bof1enemystats.txt",
+    "limitations": [
+      "No image identity, method log or update date appears in the inspected text.",
+      "Partial interpretation; labels are not proof of every field's meaning."
+    ],
+    "related": [
+      "bof1-rpgdl-mechanics",
+      "bof1-snes-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://twilkitri.fewiki.net/stuff/bof1enemystats.txt",
+      "https://www.rpgdl.com/forums/index.php?topic=1759.0"
+    ]
+  },
+  {
+    "id": "bof1-novalia-magic",
+    "name": "Breath of Fire Magic Guide",
+    "author": "Novalia Spirit / Novalia_Spirit",
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630",
+    "category": "Mechanics research",
+    "versions": [
+      "SNES; guide version 1.0"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Spell and status research, including dummy spells and targeting exceptions. The author distinguishes descriptive names from established terminology.",
+    "verification": "partial",
+    "status": "Accessible guide; later retrieval intermittent",
+    "lastUpdate": "2008-01-31",
+    "license": "Copyrighted guide; no redistribution permission established.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630",
+    "limitations": [
+      "Header and selected mechanics read; complete spell catalogue not independently tested.",
+      "Date is the guide's stated version-1.0 release/update date.",
+      "Later requests failed without HTTP status; not evidence of permanent removal."
+    ],
+    "related": [
+      "bof1-rpgdl-mechanics"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630"
+    ]
+  }
+]

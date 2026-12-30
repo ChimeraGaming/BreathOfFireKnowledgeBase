@@ -43,6 +43,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Adeelshah001 and contributors | [Breath of Fire GBA Recompilation](https://github.com/Adeelshah001/bof1-Recomp), [Breath of Fire USA GBA Decompilation](https://github.com/Adeelshah001/bof1-Decomp) |
 | Almagest | [Spell Name Update v1.1 release notes](https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html) |
 | Almar's Guides | [Breath of Fire Guides and Walkthroughs](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/) |
+| Brandon Casey and rom-weaver contributors; IV layout/checksum provenance credited to Red Herring | [Rom-weaver IV save-card profiles](https://github.com/rom-weaver/rom-weaver) |
 | Breath of Fire World contributors | [Breath of Fire World release reference](https://www.bofworld.com/sorties-breath-of-fire-iii) |
 | Brian Watters; SuperCheats hosts this copy | [D-Ratio Guide v2.0 (inspected mirror)](https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt) |
 | Brisma (Manuel Valentino) | [Brisma's Breath of Fire III translation tool](https://github.com/brisma/bof3-translation-tool) |
@@ -72,9 +73,12 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Makoto Ikehara and Tatsuya Yoshikawa; original Sony PS Style interview, translation hosted by shmuplations | [2002 Dragon Quarter developer interview](https://shmuplations.com/dragonquarter/) |
 | Martin "nocash" Korth; psx-spx contributors | [psx-spx PlayStation specifications](https://psx-spx.consoledev.net/) |
 | Martin Korth / no$gba | [GBATEK: GBA technical data and memory map](https://problemkaputt.de/gbatek.htm) |
+| Meeplelard (compilation); Elfboy and Twil (credited research); other thread contributors | [Breath of Fire (Full): historical mechanics discussion](https://www.rpgdl.com/forums/index.php?topic=1759.0) |
 | Mr.Mouse; script reproduced by squall789 on The VG Resource | [Breath of Fire IV EMI MexScript](https://archive.vg-resource.com/thread-32750.html) |
+| Navarchos; Lazarus_DS and FlamePurge in the readme; mirror translation metadata separately names DarknessSavior | [Breath of Fire IV Uncensored](https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/) |
 | Nintendo | [Nintendo Japan GBA release catalogue, October-December 2001](https://www.nintendo.co.jp/n08/before/01_1012.html) |
 | Normmatt and contributors | [Breath of Fire GBA Disassembly](https://github.com/Normmatt/bof) |
+| Novalia Spirit / Novalia_Spirit | [Breath of Fire Magic Guide](https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630) |
 | Odjn Ryu and credited contributors | [Dragnier: Breath of Fire IV references](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-release-info/) |
 | Omquark | [Breath of Fire 2 Useful Stuff](https://github.com/Omquark/RandomStuff) |
 | Original Capcom developers; translation hosted by shmuplations | [1997 Breath of Fire III developer interviews](https://shmuplations.com/breathoffireiii/) |
@@ -100,6 +104,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ThegreatBen; Bregalad and Asaki credited for earlier work | [Breath of Fire Improved](https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/) |
 | Tony Hedstrom | [Breath of Fire ROM Editor](https://codehut.gshi.org/NES-SNESdownload.html), [Breath of Fire IV PC data editors](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire 4 PS1 ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Breath of Fire IV PC Save File Editor](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire III ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Dragon Quarter ISO Editor](https://codehut.gshi.org/PS2download.html), [Dragon Quarter Randomizer](https://codehut.gshi.org/PS2download.html) |
 | Tony Hedstrom (The Code Hut) | [Breath of Fire II Editor v1.7](https://codehut.gshi.org/NES-SNESdownload.html) |
+| Twil (credited by the RPGDL compilation); twilkitri.fewiki.net host | [Breath of Fire enemy-stat notes](https://twilkitri.fewiki.net/stuff/bof1enemystats.txt) |
 | VGMaps; maps credited to GoldFly Pudding | [VGMaps PlayStation atlas: Breath of Fire III](https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII) |
 | abyssonym | [Painsong Randomizer](https://github.com/abyssonym/painsong) |
 | abyssonym; README credits early research by secondadvent | [The Vast and the Violent randomizer](https://github.com/abyssonym/vast_violence) |

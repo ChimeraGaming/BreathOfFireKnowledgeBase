@@ -1,0 +1,130 @@
+[
+  {
+    "id": "BOFII-025",
+    "subject": "Overworld formation bases use a one-based zone index",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8037",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3792",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md",
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua"
+    ],
+    "observation": "code_00DF20 loads the map-zone byte, multiplies it by eight and adds the selected slot before reading file 0x55660+index. For nonzero z, 0x55660+8*z+s equals the catalogue convention 0x55668+8*(z-1)+s. code_032849 rejects a zero zone. Omquark's base therefore agrees with the original coefficient origin.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Source-level reconciliation, not an emulator overlay test.",
+      "No universal bound or safety claim for every caller and hacked zone value.",
+      "Slot helper uses cumulative values; eight cells do not establish equal probabilities."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm; bank03L.asm",
+    "function": "code_00DF20; loc_00DF46; code_00E279; code_032849",
+    "offsets": [
+      "0x55460 (map-zone bytes)",
+      "0x55660 (indexed base)",
+      "0x55668 (first complete zone row)"
+    ],
+    "addresses": [
+      "CPU 0xC0DF20",
+      "CPU 0xC32849",
+      "CPU 0xC55660"
+    ]
+  },
+  {
+    "id": "BOFII-026",
+    "subject": "Shaman selection uses two index stages",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13786",
+    "observation": "ShamanUnite ORs selected menu-list values, reads the shaman index table and subtracts one. It reads a form byte at 0x58A61+21*character+pair_index; zero fails. Character index 8 fails separately. A successful form is stored at character-record +0x10 and multiplied by eight for bonus lookup.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Only the successful bounded menu path is described.",
+      "No complete named compatibility matrix or GBA mapping."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm",
+    "function": "ShamanUnite",
+    "offsets": [
+      "0x3E2C8 (entry)",
+      "0x58A30 (index table)",
+      "0x58A61 (combination table)"
+    ],
+    "address": "CPU 0xC3E2C8"
+  },
+  {
+    "id": "BOFII-027",
+    "subject": "Shaman coefficient origin explains the seven-byte difference",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13908",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md",
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/BoF2%20Shamans.lua"
+    ],
+    "observation": "For form f, code_03E46A reads coefficient k at file 0x58B09+8*f+k. The first complete catalogue row is 0x58B10, so form 1 coefficients begin at row offset +1. The separate control-byte load remains 0x58B10+8*f, not the coefficient origin.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "The control-byte expression reaches the following catalogue row start; row semantics need further interpretation.",
+      "No full row dump or runtime bonus check."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm",
+    "function": "ShamanUnite; code_03E46A",
+    "offsets": [
+      "0x58B09 (coefficient origin)",
+      "0x58B10 (catalogue first complete row)"
+    ]
+  },
+  {
+    "id": "BOFII-028",
+    "subject": "Union bonus helper multiplies the full base before shifting",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13927",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13979",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10606"
+    ],
+    "observation": "code_005D0D supplies a 32-bit unsigned product. code_03E46A reads its middle word, giving floor(base*coefficient/256), optionally negates it using successive control bits, and stores six u16 bonus words. Strength, stamina, wisdom and luck are byte inputs; agility and maximum AP are full u16 inputs. Omquark's high-byte AP estimate is therefore not the same multiplication.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Bonus generation is separate from equipment/status recalculation.",
+      "Negative-bonus cases and every data row not tested.",
+      "No runtime or GBA equivalence."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm; bank00L.asm",
+    "function": "ShamanUnite; code_03E46A; code_005D0D",
+    "addresses": [
+      "CPU 0xC3E46A",
+      "CPU 0xC05D0D",
+      "WRAM 0x7E5540 (16-byte per-character bonus blocks)"
+    ]
+  },
+  {
+    "id": "BOFII-029",
+    "subject": "Bonus consumers establish caps and the unused luck path",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L13949",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7111"
+    ],
+    "observation": "ShamanUnite clamps its 16-bit maximum-AP result at 511 and adjusts the stored bonus. code_03B3BA applies offense/defense bonuses with a 511 cap, agility before weight subtraction with a zero floor, and wisdom with a 255 cap. The luck consumer code_03B4D1 is RTS even though the luck bonus was generated.",
+    "method": "Pinned source and instruction widths inspected; address expressions and integer arithmetic compared without a game run.",
+    "confidence": "High for the cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "These particular consumers do not establish a universal valid-input range or complete stat formula.",
+      "The unused luck step was already described by the port's fix research; this record adds the original consumer locations.",
+      "Optional fixes are separate from retail behavior."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm",
+    "function": "ShamanUnite; code_03B3BA; code_03B44B; code_03B496; code_03B4EE; code_03B4B5; code_03B4D1",
+    "addresses": [
+      "CPU 0xC3B3BA",
+      "CPU 0xC3B4D1"
+    ]
+  }
+]

@@ -46,10 +46,10 @@ Source: [structure field order](https://github.com/rages4calm/BreathOfFire2-Disa
 | --- | --- | --- |
 | Character agility | Painsong divides the two bytes into `agility` and `zero3`; the later structure legend uses `u16le` | Preserve the two-byte layout and identify the differing labels |
 | Enemy byte `0x13` | Earlier source interpretation guessed a drop rate; Painsong calls it `ms` | Keep `ms`/unknown separate from `0x1A` |
-| Fusion bonuses | Omquark's script uses `0xC58B09 + index*8`; the catalogue gives the table's first complete record at file `0x58B10` | Preserve index-base conventions; do not substitute a table start into a formula |
+| Fusion bonuses | Omquark's script uses `0xC58B09 + index*8`; the catalogue gives the table's first complete record at file `0x58B10` | The [original coefficient reader](../combat/shaman-union.md#1242) confirms the former origin; form 1 coefficients begin at first-row offset +1 |
 | Growth table count | Painsong lists nine `LevelUpObject` objects; the later map distinguishes eight regular tables and an overlapping Bleu interpretation | Retain the catalogue's confidence boundary |
 
-Sources: [Painsong character schema](https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/character_table.txt), [table list](https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/tables_list.txt), [ROM map conflict notes](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md), [Omquark shaman script](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/BoF2%20Shamans.lua). These observations do not independently adjudicate every runtime effect.
+Sources: [Painsong character schema](https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/character_table.txt), [table list](https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/tables_list.txt), [ROM map conflict notes](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md), [Omquark shaman script](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/BoF2%20Shamans.lua). The original union routine also uses a 16-bit agility input, while several other base stats are bytes. These observations do not independently adjudicate every runtime effect.
 
 ## [0704] Text and dictionary references
 

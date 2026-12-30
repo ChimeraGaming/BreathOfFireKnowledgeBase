@@ -1,0 +1,55 @@
+[
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned area acceptance callback, event selection, shared master start/greeting/enrollment path, symbol map, structure assertions and level-up consumers; compared the original earlier notes and RRPG guide.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "MASTER-001",
+    "subject": "Mygas's acceptance and shared enrollment path do not require nonzero Zenny",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area061/13/area061_13.c#L13-L55",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L45-L90",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L203-L241",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md",
+      "https://rrpg.jp/breath_of_fire_3/master.html"
+    ],
+    "file": "src/overlays/area/area061/13/area061_13.c; src/overlays/menu/sisyou/00/master.c",
+    "function": "Area_AnswerMasterApprenticeOffer; Area_StartMasterEvent; Master_Start; Master_GreetingEnd; Master_Enroll",
+    "observation": "Area 61 identifies Mygas and starts master selection 1. Its acceptance callback checks only g_UIMessageChoice==0, directly clears g_SaveData.zenny and requests the apprenticeship-offer message. Other answers request quitting and set the master step to apply/close. The inspected shared start/greeting/enrollment path adds no currency predicate. Once the offer is reached, the US source path therefore accepts a zero wallet, supporting RRPG against the nonzero condition in the earlier notes.",
+    "address": "Area acceptance callback 0x801F2C04; master event setup 0x801F2D38",
+    "limitations": [
+      "Earlier story/unlock conditions and the message asset's complete control stream were not reconstructed.",
+      "No retail zero-balance or interrupted/cancelled enrollment scenario was run.",
+      "PAL, Japanese and PSP equivalence was not established."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned area acceptance callback, event selection, shared master start/greeting/enrollment path, symbol map, structure assertions and level-up consumers; compared the original earlier notes and RRPG guide.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "MASTER-002",
+    "subject": "Growth byte ordering is supported by the enrollment-to-level-up consumer chain",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L325-L340",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L226-L237",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c#L60-L75",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi%2Betc%2Bsisyou%2B00.toml#L64",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md"
+    ],
+    "file": "include/game/character.h; src/overlays/menu/sisyou/00/master.c; src/engine/party/character/char_apply_level_ups.c; config/symbols/emi+etc+sisyou+00.toml",
+    "function": "MasterStats; Master_Enroll; Char_ApplyLevelUps; s_MenuMasterStats",
+    "observation": "The symbol map places the US s_MenuMasterStats table at 0x801D4154, the same RAM address named in glitch-in-the-herring's earlier note. MasterStats row byte +4 is copied into level_up_modifiers[4] and consumed by permanent Agility growth; row byte +5 is copied into modifier[5] and consumed by permanent Intelligence growth. This caller/consumer chain supports Agility then Intelligence, whereas the older note reverses the two labels. The disagreement is not evidence of a regional layout difference.",
+    "offsets": [
+      "MasterStats +0x04: Agility modifier",
+      "MasterStats +0x05: Intelligence modifier"
+    ],
+    "address": "Master growth table 0x801D4154 in the SISYOU overlay's RAM mapping",
+    "limitations": [
+      "This strengthens the inspected US source interpretation; no original binary bytes were independently compared.",
+      "The earlier note's raw file offset was not applied to another release.",
+      "No PAL, Japanese or PSP growth table was checked."
+    ]
+  }
+]

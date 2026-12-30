@@ -16,6 +16,8 @@ An accessible resource can be useful even when its runtime behavior has not been
 
 Recent notes cover [event flags](../scripting/flags.md), [enemy AI](../combat/enemy-ai.md), [fishing mechanics](../fishing/mechanics.md) and [PlayStation/PSP differences](../technical/psp.md).
 
+Further references follow [message banks](../file-formats/text.md), [compression](../file-formats/compression.md), [EXP and rewards](../combat/rewards.md) and [master payment/growth callers](../masters/index.md#1605).
+
 <!-- findings -->
 
 ## [2503] Next research tasks

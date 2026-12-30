@@ -66,6 +66,6 @@ The exact PC release targeted is unspecified. No archive from original Windows, 
 
 [Red Herring's text editor](https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/README.md) provides an existing EMI extractor and markup editor for both III and IV, with separate processing paths. Its [syntax reference](https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/SYNTAX.md) belongs to that tool; it is not a verified global script-opcode specification.
 
-The default edit mode patches the target file. Upstream documents copy and separate-binary modes, so preserve originals and follow the author's exact version instructions. No text round-trip, relocation or translated build was tested here. The [CRHack translation record](../tools/index.md#2205) separately names its supported PS1 versions.
+The [text-bank reference](text.md) covers pointer origins, selected control lengths, sector padding and two source-visible round-trip gaps. The default edit mode patches the target file. Upstream documents copy and separate-binary modes, so preserve originals and follow the author's exact version instructions. No text round-trip, relocation or translated build was tested here. The [CRHack translation record](../tools/index.md#2205) separately names its supported PS1 versions.
 
 [Return to the master index](../master-index.md)

@@ -22,6 +22,8 @@ The SNES [Field Guide](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob
 
 Its town lookup follows a count and map-word list at CPU $81:90B7. The comments relate original map-entry routine $80:D450 to flags $F0+i, while the port's optional extra destination is an added change. This guide does not transfer that extra entry into the base-game table.
 
+The original event-flag store has a documented hook boundary at CPU $80:CE25. The optional BofDeFlagSet field changes act after that store: exact byte $5484=$92 sets object-bank $54EB bit 1; $5483 bit 5 together with exact byte $549B=$80 replaces $549B with $C1. Those extra relationships belong to the port option. They do not describe automatic retail flag propagation, and equality tests must not be changed into weaker subset tests. [Source and conditions](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c), [original-store boundary guard](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank00.cfg).
+
 ## [0804] GBA USA dispatch candidates
 
 Adeelshah001's [function-level decompilation](https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080319D0.c) represents sub_080319D0 as a dispatch through D_080FA530 indexed by object byte +0x50 shifted right once. Its [0x080483xx group](https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0804833C.c) represents another selector at object +0x3C and an update callback at +0x64.

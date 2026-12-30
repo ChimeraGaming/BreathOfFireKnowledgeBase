@@ -51,4 +51,6 @@ No patch or modded image was retrieved. Patch compatibility, exact altered instr
 
 Complete damage and resistance formulas, action ordering, all enemy behavior conditions, reward/drop comparisons and SNES/GBA differences remain unverified here. Current readers, optional fixes and a rebalance mod each need their own version scope.
 
+[Shaman selection and bonus arithmetic](shaman-union.md) now trace the original combination lookup, coefficient origin, full-width multiplication, sign controls and selected application caps. The unused luck step remains separate from calculated bonus data.
+
 [Enemy ROM fields](../file-formats/index.md) | [Graphics and GBA resources](../assets/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

@@ -1,0 +1,39 @@
+[
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire/ROM_map",
+    "canonicalUrl": null,
+    "result": "Page retrieval failed again through the slash-form route",
+    "statusCode": null,
+    "reason": "No usable HTTP status. This is an access barrier, not evidence of absence.",
+    "method": "Direct source-page retrieval",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/62514",
+    "canonicalUrl": null,
+    "result": "Original guide linked by Reiska could not be retrieved",
+    "statusCode": null,
+    "reason": "The source discussion credits Novalia Spirit; the guide itself remains unverified. No contents inferred from the link.",
+    "method": "Direct source-page retrieval",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/answers/652714-how-does-damage-formula-and-mag-def-work",
+    "canonicalUrl": null,
+    "result": "Initial content read; later SNES and GBA route retries failed",
+    "statusCode": null,
+    "reason": "Landmine36 answer was accessible initially, but the heading and URL disagree on platform. Relative timestamps do not establish publication dates. Not used as a revision-specific formula authority.",
+    "method": "Direct source-page retrieval",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630",
+    "result": "Guide read, then later section requests failed",
+    "statusCode": null,
+    "reason": "Header, introduction and selected spell entries were accessible. Later retrieval failure has unknown status.",
+    "method": "Direct source-page retrieval",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-novalia-magic"
+  }
+]

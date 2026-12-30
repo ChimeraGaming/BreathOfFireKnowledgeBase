@@ -1,0 +1,174 @@
+[
+  {
+    "id": "BOFIV-025",
+    "subject": "US message lookup and drawing paths have distinct banks and dispatch tables",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor notes",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/text-and-ui.md"
+    ],
+    "observation": "MESSAGE_TEXT at RAM 0x8014C0DC uses bank id >> 13 and entry id & 0xFFF. The note gives separate table origins for banks 0, 1/3, 2 and 4, and different control dispatch tables for TEXT_DRAW and DIALOGUE_DRAW.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "Bit 12 is not explained by the documented split.",
+      "This does not establish every regional text layout or every control meaning."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/text-and-ui.md",
+    "function": "MESSAGE_TEXT; TEXT_DRAW; DIALOGUE_DRAW"
+  },
+  {
+    "id": "BOFIV-026",
+    "subject": "IV text writers use local u16 pointers and sector padding",
+    "version": "IV; Red Herring text editor 7b8147b; release coverage not established",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4.py",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4_double_pointer.py",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/extractor.py"
+    ],
+    "observation": "The ordinary Processor defaults to a 512-byte pointer-table area, emits little-endian u16 local offsets and pads output with 0x5F to 2048 bytes while returning its unrounded length. The double-pointer Processor builds outer and inner tables with different local origins.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "Editor defaults are not a universal original-bank size or relocation guarantee.",
+      "No dialogue bank was rebuilt, loaded or redistributed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Processor; extractor"
+  },
+  {
+    "id": "BOFIV-027",
+    "subject": "Two source-visible IV text round-trip gaps",
+    "version": "IV; Red Herring text editor 7b8147b",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/extractor.py",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4.py",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4_double_pointer.py"
+    ],
+    "observation": "The IV typing extractor tests the 0x10 control byte modulo two instead of its operand, so both operand parities emit the same mode. Both IV parsers apply modulo 255 in unknown_macro, mapping 0xFF to 0x00.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "Static inspection of these paths does not enumerate every text-tool defect.",
+      "Tool behavior is not an original-game encoding limitation."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "loop_4 typing branch; Processor.unknown_macro"
+  },
+  {
+    "id": "BOFIV-028",
+    "subject": "Inactive inventory tables occupy the second half of each category region",
+    "version": "IV; Red Herring inventory note, regional revision not stated",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Inventory.md",
+    "observation": "The note labels active item/weapon/armor/accessory tables at save +0x5CC/+0x7CC/+0x9CC/+0xBCC and inactive tables at +0x6CC/+0x8CC/+0xACC/+0xCCC. Each is 256 bytes containing 128 u8 ID/quantity pairs.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "The original switch/copy consumers are not identified by this note.",
+      "Its warning about quantities above 99 is not a demonstrated exact engine cap."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Mechanics/Inventory.md"
+  },
+  {
+    "id": "BOFIV-029",
+    "subject": "All eight inventory origins agree with the copied save interval",
+    "version": "IV PS1; comparison of Red Herring notes with plaught-armor US save-builder research",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Inventory.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin"
+    ],
+    "observation": "For each listed inventory RAM address, complete-save offset 0x180 + (RAM - 0x8011A94C) reproduces the note offset. Zenny RAM 0x8011AD80 derives +0x5B4; the inventory note itself leaves its Zenny save-offset line unfinished.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "An arithmetic consistency check is not an original-file or runtime comparison.",
+      "The correspondence is bounded by the save-builder copied region; it is not universal for RAM."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-030",
+    "subject": "Battle poison includes a rounding term",
+    "version": "IV PS1; Red Herring annotated poison instructions, revision not stated",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Status%20Effects/Poison.md",
+    "observation": "The battle fragment at RAM 0x801DA7F8 / BTLMOVE +0x127F8 computes (currentHP + 8) >> 4. It differs from unrounded floor(currentHP / 16), for example at HP 8.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "The cited instructions were reviewed, not independently executed.",
+      "The overlay file/RAM correspondence is not transferable to every container."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x801DA7F8",
+    "offset": "BTLMOVE +0x127F8"
+  },
+  {
+    "id": "BOFIV-031",
+    "subject": "Field poison quarter-HP comparison includes equality",
+    "version": "IV PS1; Red Herring annotated poison instructions, revision not stated",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Status%20Effects/Poison.md",
+    "observation": "The shown field path sets status bit 0x4000 at character +0x12 when newHP <= (maxHP >> 2). For ordinary living HP, the HP-one case computes zero damage. The note reports the field effect every five steps.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "The fragment does not expose all caller guards, including zero-HP handling.",
+      "Every later consumer of bit 0x4000 remains untraced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x801D74E4",
+    "function": "Field poison path; caller at 0x801DA2A4"
+  },
+  {
+    "id": "BOFIV-032",
+    "subject": "Equipment regeneration values have specific instruction locators",
+    "version": "IV PS1; Red Herring regeneration note, revision not stated",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md",
+    "observation": "The note identifies Life Armor +100, Cupid's Lyre +50 and Ivory Bangle +150 per battle turn, using negative pending HP changes. It gives their RAM checks and amount sites in the routine beginning at 0x801DA8B8.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "The note does not prove every stacking or clamping rule.",
+      "Its enemy 50-percent description does not resolve current versus maximum HP.",
+      "An inconsistent opening file-offset spelling is not promoted as an exact locator."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x801DA8B8"
+  },
+  {
+    "id": "BOFIV-033",
+    "subject": "Optional host status-rate formula is bypassed at the default multiplier",
+    "version": "IV PS1 US SLUS_013.24; Odin port 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/status.odin",
+    "observation": "The source identifies original RESIST_CHECK at 0x801D378C and STATUS_SET at 0x801DA4F4. At multiplier one the status hook calls the original routine; its readable replacement formula and status-proof cheat run as optional host behavior.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "A host replacement is not a demonstrated instruction-equivalent retail formula.",
+      "No probability experiment or regional comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "port/src/qol/status.odin"
+  },
+  {
+    "id": "BOFIV-034",
+    "subject": "Rom-weaver declares block-specific IV card profiles with upstream provenance",
+    "version": "IV PS1; rom-weaver 6d28a03; Europe/USA/Japan declarations",
+    "source": [
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/ps1_breath_of_fire.rs",
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/data/save-schemas/README.md",
+      "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/README.md"
+    ],
+    "observation": "The catalog declares European SLES-03552, USA SLUS-01324 and Japanese SLPS-02728 IV profiles for each of fifteen card blocks, totaling 45 profiles. Its header credits Red Herring for IV layout/checksum facts. Fields cover currency and selected character values, not names, skills, inventory or masters.",
+    "method": "Read the cited pinned research and source; compare the named expressions or fields. No independent game experiment.",
+    "confidence": "Source observation with stated version and implementation boundaries",
+    "limitations": [
+      "Forty-five profiles are not forty-five independently tested game versions.",
+      "The upstream Red Herring link points at the short gh-pages pin; current application source is on a separate branch.",
+      "No browser session, card edit or game round-trip was tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "crates/rom-weaver-core/src/save/schema/catalog/ps1_breath_of_fire.rs"
+  }
+]

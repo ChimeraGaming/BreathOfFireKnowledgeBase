@@ -1,0 +1,180 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Inventory.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Inventory.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Active/inactive tables, byte-pair layout and unfinished currency offset.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Status%20Effects/Poison.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Status%20Effects/Poison.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Annotated field/battle arithmetic, comparison equality and overlay-specific locators.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Equipment recovery locators; uncertain enemy percentage basis and inconsistent opening file-offset text.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/status.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/status.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Optional host formula bypassed at default multiplier; original function locators.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/text-and-ui.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/text-and-ui.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Message lookup split, bank origins and separate UI consumers.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/extractor.py",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/extractor.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "IV text path, macro representation, pointers, padding and source-visible fidelity limits.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-herring-text"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4.py",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "IV text path, macro representation, pointers, padding and source-visible fidelity limits.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-herring-text"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4_double_pointer.py",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/parser4_double_pointer.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "IV text path, macro representation, pointers, padding and source-visible fidelity limits.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-herring-text"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/SYNTAX.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/SYNTAX.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "IV text path, macro representation, pointers, padding and source-visible fidelity limits.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-herring-text"
+  },
+  {
+    "originalUrl": "https://rom-weaver.com/docs/game-save-support",
+    "canonicalUrl": "https://rom-weaver.com/docs/game-save-support",
+    "result": "Page inspected",
+    "statusCode": null,
+    "reason": "IV catalog lead followed to actual source and license; no save session executed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-rom-weaver"
+  },
+  {
+    "originalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/README.md",
+    "canonicalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/README.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Catalog declarations, underlying card profile construction, source provenance or license scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-rom-weaver"
+  },
+  {
+    "originalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/LICENSE",
+    "canonicalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/LICENSE",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Catalog declarations, underlying card profile construction, source provenance or license scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-rom-weaver"
+  },
+  {
+    "originalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/data/save-schemas/README.md",
+    "canonicalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/data/save-schemas/README.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Catalog declarations, underlying card profile construction, source provenance or license scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-rom-weaver"
+  },
+  {
+    "originalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/ps1_breath_of_fire.rs",
+    "canonicalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/ps1_breath_of_fire.rs",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Catalog declarations, underlying card profile construction, source provenance or license scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-rom-weaver"
+  },
+  {
+    "originalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/playstation_card.rs",
+    "canonicalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/playstation_card.rs",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Catalog declarations, underlying card profile construction, source provenance or license scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-rom-weaver"
+  },
+  {
+    "originalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/breath_of_fire_iv.rs",
+    "canonicalUrl": "https://github.com/rom-weaver/rom-weaver/blob/6d28a03a4bb363bedcb85508cc782268f4c14aaf/crates/rom-weaver-core/src/save/schema/catalog/breath_of_fire_iv.rs",
+    "result": "Path not found",
+    "statusCode": null,
+    "reason": "Initial filename guess failed. The actual inspected module is ps1_breath_of_fire.rs; this is not evidence the project is unavailable.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection"
+  },
+  {
+    "originalUrl": "https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/",
+    "canonicalUrl": "https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/",
+    "result": "Page inspected after retry",
+    "statusCode": null,
+    "reason": "First retrieval failed; later retrieval exposed credits, embedded original readme, requirements and compatibility warnings. No package fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bof4-uncensored"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1wyobrx/back_on_bof3_decompile_after_i_found_how_bof4_hid/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1wyobrx/back_on_bof3_decompile_after_i_found_how_bof4_hid/",
+    "result": "Original post and relevant comments inspected",
+    "statusCode": null,
+    "reason": "Accessible discussion describes claimed map/height extraction but does not provide reproducible format offsets. No technical layout is published from these claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection"
+  }
+]

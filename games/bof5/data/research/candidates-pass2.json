@@ -1,0 +1,61 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA text/control/identity path, compression staging or generic card-container layer; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/TRANSLATIONS.md",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/TRANSLATIONS.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA text/control/identity path, compression staging or generic card-container layer; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA text/control/identity path, compression staging or generic card-container layer; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA text/control/identity path, compression staging or generic card-container layer; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA text/control/identity path, compression staging or generic card-container layer; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://wiki.xentax.spektr.name/index.php/List_of_games_supported_by_Noesis",
+    "canonicalUrl": "https://wiki.xentax.spektr.name/index.php/List_of_games_supported_by_Noesis",
+    "result": "Support-list lead inspected",
+    "statusCode": null,
+    "reason": "The general Noesis list did not establish a specific Dragon Quarter model decoder, supported revision or source plugin. No verified game-specific resource added.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source or page inspection"
+  }
+]

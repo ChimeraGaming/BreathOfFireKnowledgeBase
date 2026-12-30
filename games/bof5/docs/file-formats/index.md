@@ -36,7 +36,7 @@ Some captions and ending subtitles are stored as pictures. A message-table expor
 
 ## [0705] Unresolved layouts
 
-Complete entry-flag meanings, compression boundaries, model and animation records, collision, navigation, effects and audio-bank layouts remain incomplete. The inspected code readers are evidence for their own paths, not proof that every malformed or unfamiliar archive is safely accepted.
+The [message/control reference](text.md) adds exact recognized operand lengths and a documented compressed-entry staging path. The LZ77 bitstream variant, complete entry-flag meanings, model and animation records, collision, navigation, effects and audio-bank layouts remain incomplete. The inspected code readers are evidence for their own paths, not proof that every malformed or unfamiliar archive is safely accepted.
 
 [prepare]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py
 [wrap]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py

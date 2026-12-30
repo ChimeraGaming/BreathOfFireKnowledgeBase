@@ -11,11 +11,13 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Further I/II map, engine, portrait, combat and message research, plus IV map/script/save notes and Dragon Quarter progression, colony and graphics references.
 - Contemporary evidence for the mainland Chinese PC release of III, with Taiwan questions kept separate.
 - A series research log recording checked sources, additions and remaining questions.
+- Further references for I's growth/drops, II's encounter and shaman indexing, III's text/compression and reward callers, IV's text/inventory/status, and Dragon Quarter's message/card/actor structures.
 
 ### Changed
 
 - Kept game pages focused on technical information and source references; removed development-history pages.
 - Updated author credits and distinguished native-port safeguards from original-game behavior.
+- Explained II's differing encounter bases and III's master-byte ordering and zero-Zenny Mygas path through their original consumers.
 
 ## 0.2.0 - 2026-12-30
 

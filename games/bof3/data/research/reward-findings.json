@@ -1,0 +1,185 @@
+[
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-001",
+    "subject": "Enemy reward halfwords feed wider outcome pools, with scripted ending exceptions",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h#L374-L392",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h#L737-L754",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_flow.c#L90-L104",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_events.c#L51-L69",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss013/16/boss013_16.c#L317-L322",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss033/16/boss033_16.c#L88-L111"
+    ],
+    "file": "include/battle/records.h; src/overlays/battle/battle/03/battle_enemy_events.c; src/overlays/boss/boss013/16/boss013_16.c; src/overlays/boss/boss033/16/boss033_16.c",
+    "function": "Battle_DefeatEnemy; Boss_ChooseRescueEnding; Boss ending branch in overlay 033",
+    "observation": "Enemy Zenny and EXP are u16 fields at +0x84/+0x86. Initialization clears outcome reward_exp u32 at +0x08 and reward_zenny s32 at +0x0C. Ordinary enemy defeat adds both current values and rolls drops. Boss overlay 013 replaces outcome EXP with the sum of enemy slots 3 and 4 before ending in victory; overlay 033 has a direct current-enemy EXP addition. Neither the initial enemy table nor ordinary defeat alone describes every scripted payout.",
+    "offsets": [
+      "EnemyBattler +0x84 Zenny, +0x86 EXP",
+      "BattleOutcome +0x08 EXP, +0x0C Zenny"
+    ],
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "No maximum obtainable battle reward or complete scripted-ending catalogue was established."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-002",
+    "subject": "EXP eligibility, upward division, payment steps and persistent cap",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L18-L94",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1488-L1511",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2277-L2332"
+    ],
+    "file": "src/overlays/battle/batl_end/00/battle_victory.c; src/overlays/battle/battle/03/battle_result.c",
+    "function": "Battle_VictoryExpSplit; Battle_CountExpShareMembers; Battle_GivePartyExp; Battle_IsExpRecipient; Battle_GetCharacterSlot",
+    "observation": "Both the divisor and payment recipient check reject blocked slots and action flag 0x400. Player blocking means unoccupied or KO. A positive pool and count produce (pool+count-1)/count, so all eligible recipients get the upward-rounded share. Zero count or pool produces zero. Level 99 is not excluded. The UI pays share in steps or a held-input remainder through the same helper, which caps normal nonnegative character EXP at 9,999,999. Character ID resolution maps record slot 7 to Ryu slot 0 for this payment.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "Arithmetic is described for valid battle state and nonnegative rewards, not corrupted or overflowed records.",
+      "Rounding examples are calculated from source, not measured rewards."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-003",
+    "subject": "Monopolize supplies the exclusion flag consumed by EXP division",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2123-L2145",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L18-L47",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2305-L2314"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c",
+    "function": "Battle_CastMonopolize; Battle_CountExpShareMembers; Battle_IsExpRecipient",
+    "observation": "For a selected player target, Monopolize sets BATTLER_ACTION_SELECT_EXCLUDED (0x400) on all active party slots and clears it on the target. This changes eligibility before the reward division instead of multiplying a previous share. Repeated calls replace the same selection. The target remains subject to KO eligibility. Matching uses the BattleSelectionState address view, whereas native source uses direct g_Battle target/count fields.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "No retail timing, interrupted action, target-KO recovery or save-state scenario was reproduced."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-004",
+    "subject": "Ivory Dice doubles selected enemy reward fields with individual 16-bit ceilings",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h#L337-L348",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L8-L47",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L561-L719",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1641-L1669",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_events.c#L51-L59"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; include/game/item.h",
+    "function": "g_BattleItemEffectIds; g_BattleItemEffects; Battle_ApplyQueuedHit; Battle_DoubleRewards",
+    "observation": "Ivory Dice item 33/0x21 maps to effect 0x5F/95, Battle_DoubleRewards. Each call doubles the selected enemy's current EXP and Zenny separately and clamps each at 65,535. The function has no three-use counter. It changes the live enemy fields, which the defeat path later adds to the wider outcome pools. Its per-enemy ceiling does not establish a 65,535 cap on the entire battle pool.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "Item targeting and action availability were not exhaustively traced.",
+      "Repeated calls and the per-battle cap distinction are source consequences, not measured farming results."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-005",
+    "subject": "Cumulative thresholds and deferred application permit multiple levels per payout",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L191-L211",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L2185-L2191"
+    ],
+    "file": "src/engine/party/character/char_apply_level_ups.c; src/overlays/battle/batl_end/00/battle_victory.c; src/engine/game/00/data.c",
+    "function": "Char_ApplyLevelUps; Battle_EndVictoryScreen; g_LevelGrowth",
+    "observation": "Level determination sums per-level EXP increments from row 1 through row 98 and advances when total EXP equals or exceeds each sum, up to level 99. Ryu's first increments 10,20,30 give thresholds 10,30,60 for levels 2,3,4. The victory flow previews pending levels before Battle_EndVictoryScreen calls Char_ApplyLevelUps, which applies every crossed row with stored master modifiers and attempts both abilities per row.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "Only the cited early Ryu threshold example was transcribed; this is not a complete EXP table.",
+      "The same-growth assumptions were not extended to other games or platforms."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-006",
+    "subject": "Aggregate level-up preview can differ from per-level floored and capped writes",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_levelup.c#L22-L114",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_levelup.c#L145-L236",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L2185-L2191",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L764-L781",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L146-L183"
+    ],
+    "file": "src/overlays/battle/batl_end/00/battle_levelup.c; src/engine/party/character/char_apply_level_ups.c",
+    "function": "Battle_GetLevelUpGain; Battle_DrawLevelUpRows; Battle_OpenLevelUpPanel; Char_ApplyLevelUps",
+    "observation": "The preview sums adjusted gains across pending levels and floors only the final negative sum. Permanent application floors each adjusted level at zero and caps the resulting stat at 999. Source arithmetic for Ryu levels 2-4 with Bunyan AP -2 gives adjusted AP -2,-1,1: preview 0, permanent addition 1. Preview ignores existing-stat headroom. The panel selects ability labels from the old-level row, while application attempts both ability bytes for every crossed row.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "The Ryu/Bunyan example is arithmetic over inspected source rows; reachability and visible retail presentation were not reproduced.",
+      "A complete list of affected growth/master combinations was not calculated."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-007",
+    "subject": "Midas Stone applies one rounded-down half bonus from an unblocked carrier",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L191-L267",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1488-L1511"
+    ],
+    "file": "src/overlays/battle/batl_end/00/battle_victory.c",
+    "function": "Battle_EndVictoryScreen; Battle_HasMidasStone",
+    "observation": "The accessory scan tests both accessory slots of unblocked battle-party members and returns a Boolean on the first Midas Stone. The finishing step adds reward_zenny>>1 once, yielding Z+floor(Z/2) for normal nonnegative rewards. Multiple stones do not stack. KO carriers are blocked; the Monopolize exclusion flag is not part of this accessory scan.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "No comparison of a KO carrier, multiple stones or odd payout was run in the retail game."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source declarations, reward producers, victory-state callers, level preview and persistent update functions. Compared matching and native branches where present; no retail files or runtime used.",
+    "confidence": "High for inspected source; arithmetic consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "REWARD-008",
+    "subject": "Victory currency records requested earnings separately from wallet headroom",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L280-L293",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_zenny.c#L22-L40"
+    ],
+    "file": "src/overlays/battle/batl_end/00/battle_victory.c; src/engine/party/party/party_zenny.c",
+    "function": "Battle_PayRewardZenny; Party_AddZenny",
+    "observation": "Victory pays through Party_AddZenny(amount,0) in steps or a remainder. The helper adds the requested amount to g_TotalZennyEarned before capping held currency at 0x98967F/9,999,999. Thus the requested reward is counted even when only part fits in the wallet; this helper does not apply the wallet cap to the total-earned counter.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game files, save or runtime were used.",
+      "Total-earned counter overflow and every other currency caller were not characterized.",
+      "Normal nonnegative reward amounts are assumed."
+    ]
+  }
+]

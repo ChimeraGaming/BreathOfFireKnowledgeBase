@@ -3,3 +3,5 @@
 Choose a chapter below. Numbers stay stable as the documentation grows. Coverage gaps are listed in [research](research/index.md#2503).
 
 <!-- chapters -->
+
+Further references: [0740 Message controls](file-formats/text.md), [1940 Memory cards and ECC](save-data/containers.md), [2040 Enemy records and units](scripting/actors.md).

@@ -163,7 +163,7 @@
     "limitations": [
       "Repository scope page and selected Masters/Fishing notes were read; the entire notebook was not independently reproduced.",
       "Some pages contain unknowns or incomplete sections.",
-      "The Masters bonus-byte ordering conflicts with the inspected decompilation header; Mygas's zero-Zenny prerequisite also needs reconciliation.",
+      "The Masters note reverses the last two growth labels and describes a nonzero Mygas condition. The USA source's enrollment, level-up and payment consumers are compared in the Masters reference; no regional difference or retail test is established.",
       "The latest inspected commit date describes repository activity, not a software release."
     ],
     "related": [

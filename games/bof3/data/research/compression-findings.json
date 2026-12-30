@@ -1,0 +1,88 @@
+[
+  {
+    "id": "COMP-001",
+    "subject": "Type-1 payload framing is separate from image LZSS",
+    "version": "Breath of Fire III USA PlayStation source and named tool snapshots; regional/PSP equivalence not established",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lz77.rs",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeBegin.c"
+    ],
+    "observation": "The tools type-1 reader uses a little-endian decoded-size word, marker 0xFFFF and control bytes at +6. The C initialization model also starts six bytes into the scratchpad. Image-record type 2 belongs to a different selector.",
+    "method": "Read pinned source by the credited researchers, following the format reader and relevant consumer; no game files or codecs executed.",
+    "confidence": "Source-defined layout or implementation observation; not independently reproduced retail behavior",
+    "limitations": [
+      "Native-tool validation is separate from console behavior.",
+      "No dialogue, font, compressed payload or original game was processed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMP-002",
+    "subject": "The LZ77 reader distinguishes literal and overlapping copy frames",
+    "version": "Breath of Fire III USA PlayStation source and named tool snapshots; regional/PSP equivalence not established",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lz77.rs",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeStep.c"
+    ],
+    "observation": "Control 0xFF ends; bit 0x10 selects literal counts 0x20 minus the low five bits with the 16-byte extension case. Otherwise distance is 0x800 minus the encoded 11-bit value; the low nibble plus 3 is extended when that nibble is 15.",
+    "method": "Read pinned source by the credited researchers, following the format reader and relevant consumer; no game files or codecs executed.",
+    "confidence": "Source-defined layout or implementation observation; not independently reproduced retail behavior",
+    "limitations": [
+      "Native-tool validation is separate from console behavior.",
+      "No dialogue, font, compressed payload or original game was processed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMP-003",
+    "subject": "The inspected LZ77 C model has resumable input states",
+    "version": "Breath of Fire III USA PlayStation source and named tool snapshots; regional/PSP equivalence not established",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeStep.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/cd/lz77/LZ77_DecodeBegin.c"
+    ],
+    "observation": "The source retains assembly under USE_ASM and a separate C model with states 0, 4, 8, 12, 16 for normal control, pending distance, remaining literals and extended lengths. The model returns 0 on input-window exhaustion and 15 at its end control.",
+    "method": "Read pinned source by the credited researchers, following the format reader and relevant consumer; no game files or codecs executed.",
+    "confidence": "Source-defined layout or implementation observation; not independently reproduced retail behavior",
+    "limitations": [
+      "Native-tool validation is separate from console behavior.",
+      "No dialogue, font, compressed payload or original game was processed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMP-004",
+    "subject": "Image LZSS derives size from the rectangle and uses a scratchpad ring",
+    "version": "Breath of Fire III USA PlayStation source and named tool snapshots; regional/PSP equivalence not established",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/gfx/prim/gfx_transfer_decode.c",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lzss.rs"
+    ],
+    "observation": "Image type 2 skips a further word and derives expected bytes from width times height times 2. Its 0x200-byte ring begins at 0x1EE; flags run low bit first and copy lengths are 3 through 18 bytes, with overlapping ring writes.",
+    "method": "Read pinned source by the credited researchers, following the format reader and relevant consumer; no game files or codecs executed.",
+    "confidence": "Source-defined layout or implementation observation; not independently reproduced retail behavior",
+    "limitations": [
+      "Native-tool validation is separate from console behavior.",
+      "No dialogue, font, compressed payload or original game was processed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMP-005",
+    "subject": "Image readers and encoders have preservation and boundary differences",
+    "version": "Breath of Fire III USA PlayStation source and named tool snapshots; regional/PSP equivalence not established",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/gfx/prim/gfx_transfer_decode.c",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-emi/src/lzss.rs",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/sprite/image.rs"
+    ],
+    "observation": "The console-source loop completes a copy token before rechecking output length. The tools reader returns only the requested bytes and refuses undefined ring reads. Unchanged images retain stored bytes; edited images choose a new representation, not necessarily the original compressed bytes.",
+    "method": "Read pinned source by the credited researchers, following the format reader and relevant consumer; no game files or codecs executed.",
+    "confidence": "Source-defined layout or implementation observation; not independently reproduced retail behavior",
+    "limitations": [
+      "Native-tool validation is separate from console behavior.",
+      "No dialogue, font, compressed payload or original game was processed."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

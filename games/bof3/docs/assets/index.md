@@ -92,6 +92,8 @@ The USA message encoding retains ASCII values for letters and digits, uses `0xFF
 
 Area messages use indexed offset tables; fixed-width names have their own record limits and need not end with a zero when completely filled. [Text containers and control scope](../scripting/index.md#2008).
 
+The [message-bank reference](../file-formats/text.md) compares nested banks, shared offsets, destination limits and differing codec labels. [Packed-image compression](../file-formats/compression.md#0764) belongs to the graphics queue rather than the raw EMI texture-upload path.
+
 ## [1009] Existing tools and evidence limits
 
 [GlitchedDragon-dev's earlier graphics notes](https://github.com/GlitchedDragon-dev/BoF3-Data-Doc/blob/c700f9b55000ed681917941f008745abd61d0124/src/DataStructures/3_TextureAndPalette.md) are another original research source. They explicitly mark incomplete texture, palette and portrait work. Their strip/width interpretations need comparison with the load-descriptor paths above; they are not universal dimensions for every texture.

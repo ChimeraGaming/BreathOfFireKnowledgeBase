@@ -28,8 +28,8 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 | Full GBA structure coverage | Extend the [identified European field and USA portrait readers](../assets/index.md) to other systems and revisions |
 | Save correctness | Authorized, version-identified fixtures and existing researcher tests for slots, sums, quick save and flags |
 | Scene semantics | Loader/caller evidence for uncertain fields, collision, events and shared layout relationships |
-| Encounter-base discrepancy | Compare Omquark's `0xC55660` with the later catalogue's `0xC55668` against the relevant routine |
-| Shaman index conventions | Trace index bases and every bonus calculation before treating a Lua estimate as the game formula |
+| Encounter probabilities | [Original lookup indexing](../maps/encounters.md) explains `0xC55660` versus `0xC55668`; exact slot weights, rate progression and RNG behavior remain open |
+| Shaman row semantics | [Original union consumers](../combat/shaman-union.md) establish index origins and selected arithmetic; all control-byte rows, negative cases and version comparisons remain open |
 | Full native-port fidelity | Broader upstream playthrough and interpreter/native comparisons with exclusions stated |
 | Patch combinations | Authors' compatibility documentation and versioned evidence for the exact order and input |
 | Commercial release coverage | More primary regional dates, serials and revision histories |
