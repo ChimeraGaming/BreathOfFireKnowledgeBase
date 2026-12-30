@@ -84,9 +84,11 @@ The routine then applies an elemental table factor when appropriate, selects one
 
 In this stage, target Intelligence reduces the multiplier to a floor of 50. Defense formation then subtracts a quarter of positive damage to a party target. The damage-halving flag and immunity are handled afterward. Healing has its own `Battle_CalcHeal` routine, and many special abilities use different handlers. A calculator must identify its ability path before applying this equation.
 
-The source distinguishes elemental damage rates from ailment/death hit rates. A resistance byte is a table index, not a percentage printed directly in the record. Mixed-element routines can sum multiple rates. See [character records](../characters/index.md#1106), [dragon genes](../dragons/index.md) and the [ability implementation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c).
+The source distinguishes elemental damage rates from ailment/death hit rates. A resistance byte is a table index, not a percentage printed directly in the record. Some mixed-element damage routines sum rates; the [ailment selector](status-application.md#1212) instead chooses one of Psionic, Status and Death. See [character records](../characters/index.md#1106), [dragon genes](../dragons/index.md) and the [ability implementation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c).
 
 ## [1205] Status and recovery
+
+Read [status application and hit checks](status-application.md) for Intelligence-based success, resistance tables, equipment blockers, interrupted actions, Paralyzer and physical accuracy.
 
 | Condition | Source behavior useful to check |
 | --- | --- |

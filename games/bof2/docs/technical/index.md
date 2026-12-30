@@ -36,7 +36,7 @@ These are existing community findings consolidated from the [ROM map](https://gi
 
 GBATEK describes a 32-bit ARM7TDMI CPU with ARM and THUMB instruction modes. Its general map places on-board WRAM at `0x02000000-0x0203FFFF`, on-chip WRAM at `0x03000000-0x03007FFF`, and Game Pak ROM starting at `0x08000000`. These are hardware ranges, not identified Breath of Fire II variables. [GBATEK, Technical Data and Memory Map](https://problemkaputt.de/gbatek.htm).
 
-The GBA-specific source inspected here chiefly concerns [save recognition and fields](../save-data/index.md#1903). This review has not established a GBA ROM table map, disassembly, matching build or address correspondence with SNES.
+GBA-specific references cover [save recognition and fields](../save-data/index.md#1903), a [USA portrait reader](../assets/index.md#1003) and [European field-resource tables](../assets/index.md#1004). These selected readers do not establish a full GBA disassembly, matching build or general address correspondence with SNES.
 
 ## [0604] Where to look next
 

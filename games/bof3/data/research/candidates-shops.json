@@ -1,0 +1,146 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop_panels.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop_panels.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop_00.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop_00.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shared/Menu_DrawCommandWindows.inc.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shared/Menu_DrawCommandWindows.inc.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_passes_test.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_passes_test.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search and targeted pinned-file retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned stock, price, discount, count, payment or equipment consumer and its original/native boundary.",
+    "checkedOn": "2026-12-30",
+    "method": "Read previously retrieved pinned source again for specific stock and item rows."
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/accessory.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/accessory.html",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read Japanese accessory/shop reference for discount corroboration and localized scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval following discount searches."
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/shop.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/shop.html",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read Japanese accessory/shop reference for discount corroboration and localized scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval following discount searches."
+  },
+  {
+    "originalUrl": "https://www.cheatcc.com/articles/breath-of-fire-3-cheats-and-secrets-for-playstation/",
+    "canonicalUrl": "https://www.cheatcc.com/articles/breath-of-fire-3-cheats-and-secrets-for-playstation/",
+    "result": "Inspected; numerical tip not adopted",
+    "statusCode": 200,
+    "reason": "Jazz Stewart's page, dated 2025-02-24, says Coupons give 10 percent off. The inspected US source sets price percentage 80 and RRPG independently says 20 percent off. The tip does not establish a regional difference.",
+    "checkedOn": "2026-12-30",
+    "method": "Read complete original article and compared the exact source consumer."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_get_price.c",
+    "canonicalUrl": null,
+    "result": "Guessed path returned404; actual shared definition found",
+    "statusCode": 404,
+    "reason": "The price helper is in src/overlays/menu/shared/Menu_DrawCommandWindows.inc.c, which was retrieved and read. A wrong filename was not treated as project absence.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct pinned request followed by connected repository search."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/47624259",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Original Coupons-stacking discussion was found but direct retrieval failed. Its excerpt was not used as evidence; readable source and RRPG supplied alternatives.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted search followed by direct original discussion request."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "BOFI-035",
+    "subject": "Sprite ownership is tied to object emission rather than tile identity",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_motion.c#L14",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_motion.c#L103"
+    ],
+    "observation": "The port identifies CPU 84:F23E as a per-object emitter with X=object and Y=0180+4*slot. Anchors subtract camera words 0CC6/0CC9 from object words +6/+9. MatchOam checks staged piece bytes before assigning owner intervals.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Original entry contracts are documented by the existing researcher and were not executed here.",
+      "Recorded-build history and interpolation are host features, not an original animation format.",
+      "An object can own multiple display pieces; this is not a global NPC count."
+    ],
+    "file": "src/bof_motion.c",
+    "function": "BofMotionEmit; MatchOam; BofMotionSlotAnchors",
+    "addresses": [
+      "CPU 0x84EFBA; 0x84F05A; 0x84F23E",
+      "WRAM 0x0180 (low OAM staging)",
+      "WRAM 0x0CC6; 0x0CC9 (camera)"
+    ]
+  },
+  {
+    "id": "BOFI-036",
+    "subject": "Selected native visibility paths use a 13-bit wrapped window",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c#L902",
+    "observation": "Source describes ordinary CPU 80:C6DA/C6EE acceptance as ((coord-camera+40)&1FFF)<180 on both axes. The C71E twin omits the Y mask. A separate 82:A2E8 right-edge path rejects nonnegative relative X>=140.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "These are particular visibility consumers, not collision rules or a universal world boundary.",
+      "The optional port feature widens X and must not be confused with the native constants.",
+      "Source commentary supplies the original-path interpretation; no independent game run."
+    ],
+    "file": "src/bof_widescreen.c",
+    "function": "Cull; BofWsCull; BofWsCull2; BofWsCullRight",
+    "addresses": [
+      "CPU 0x80C6DA; 0x80C6EE; 0x80C71E",
+      "CPU 0x82A2E8"
+    ]
+  },
+  {
+    "id": "BOFI-037",
+    "subject": "Dynamic map overlays have four work slots and separate drawing destinations",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c#L633",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c#L659"
+    ],
+    "observation": "Four 20-hex-byte slots at WRAM1500..1560 have live byte0, handler+1, frame-list offset byte3, clipping X/Y words+5/+8, frame-list word+10 and tilemap destination word+12. The grow/retract handlers alter destination+12 and byte width+14 while clipping X can stay fixed. Column-major periodic data uses +0D low7 and restarts repeated columns from the frame list's first frame.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "This is the existing reader's runtime work layout, not a ROM descriptor format.",
+      "Not every field, handler or regional relocation is established.",
+      "Period-zero and malformed-state behavior are not a general validated-file contract."
+    ],
+    "file": "src/bof_widescreen.c",
+    "function": "Patch; PatchShown",
+    "addresses": [
+      "WRAM 0x1500; 0x1520; 0x1540; 0x1560",
+      "CPU 0x8BF357; 0x8BF438; 0x8BF5BF; 0x8BF6B2"
+    ],
+    "expectedBehavior": "A bridge's live destination cannot always be reconstructed from its clipping X word alone."
+  },
+  {
+    "id": "BOFI-038",
+    "subject": "Waiting tile overlays use handler-specific trigger groups",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c#L641",
+    "observation": "PatchShown treats handlers F56C and F5A7 as waiting for masks read at CPU81:9ACE plus slot word+0E. Those masks test WRAM0CB0 or0DE6 respectively. A live slot alone is insufficient for the existing reader to show that patch.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No complete story meaning for trigger bits established.",
+      "Other handlers are shown unconditionally by this helper, which does not prove they have no other conditions.",
+      "Source-defined display reconstruction, not an independently reproduced event test."
+    ],
+    "file": "src/bof_widescreen.c",
+    "function": "PatchShown",
+    "addresses": [
+      "CPU 0x819ACE",
+      "CPU 0x8BF56C; 0x8BF5A7",
+      "WRAM 0x0CB0; 0x0DE6"
+    ]
+  },
+  {
+    "id": "BOFI-039",
+    "subject": "USA GBA portraits use interleaved tile rows and a separate large-face sheet",
+    "version": "Breath of Fire I, GBA USA ABFE, 4 MiB input accepted by SNES port at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gbaui.c#L13",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gbaui.c#L172"
+    ],
+    "observation": "load_rom reads 12 small portraits as four tile rows at 240268+r*400+id*64+c*32+floor(pixel/2), with low nibble first. Large portraits at241268 use a sheet eight faces wide. Palettes at1505A8+32*id contain16 little-endian words masked7FFF. Input is checked by size, ABFE, declared digest and literal-pool constants.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "The author credits Normmatt's GBA disassembly; these USA offsets must not be applied to Normmatt's European target.",
+      "No graphics were decoded, and the 12 reader IDs are not a universal party-size statement.",
+      "Optional import and color correction belong to the host feature, not the original SNES game."
+    ],
+    "file": "src/bof_gbaui.c",
+    "function": "load_rom; tile4",
+    "offsets": [
+      "0x240268 (small portraits)",
+      "0x241268 (large portraits)",
+      "0x1505A8 (portrait palettes)",
+      "0x2D4CE4 (panel tiles)",
+      "0x2D4CC4 (panel palette)"
+    ]
+  }
+]

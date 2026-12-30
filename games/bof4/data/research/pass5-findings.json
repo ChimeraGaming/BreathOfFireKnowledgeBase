@@ -1,0 +1,123 @@
+[
+  {
+    "id": "BOFIV-049",
+    "subject": "Party, NPC and model-object records have different strides",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/movement.odin"
+    ],
+    "observation": "The source identifies party field objects of 0xFC bytes, 32 NPC slots of 0xC8 bytes and 32 model-object slots of 0x9C bytes. leader_obj uses u8[0x801172AF] to select the party leader rather than assuming object zero. Position and sprite records have their own offsets.",
+    "method": "Read pinned original research and host code; compare field origins, consumers and explicit option branches. No game file or runtime test.",
+    "confidence": "Attributed source observation; unverified native details retained",
+    "limitations": [
+      "Pool counts and update paths must not be transferred between record families.",
+      "Position uses field fixed-point units, distinct from map geometry units."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "leader_obj; NPC_UPDATE"
+  },
+  {
+    "id": "BOFIV-050",
+    "subject": "Sprite ID, animation index and palette slot are separate selectors",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/teacher.odin"
+    ],
+    "observation": "The eight-byte sprite-table entry has an ID lookup key, a slot field and packed texture placement. Entry index selects the animation offset; palette storage uses 0x80038200+slot*32. The helper reads the low slot byte and writes the following byte as zero.",
+    "method": "Read pinned original research and host code; compare field origins, consumers and explicit option branches. No game file or runtime test.",
+    "confidence": "Attributed source observation; unverified native details retained",
+    "limitations": [
+      "The paired u16 and byte views do not establish every native field meaning.",
+      "Sprite IDs are not automatically table or palette indices."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "dog_read_disc; sprite_add",
+    "address": "0x8004E000"
+  },
+  {
+    "id": "BOFIV-051",
+    "subject": "Animation-bank copy boundaries are helper-specific",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/teacher.odin"
+    ],
+    "observation": "The source names an animation-table pointer at 0x8011A84C and u32 bank offsets indexed by sprite-entry number. The donor helper chooses the smallest greater offset as an end and separately reads sheet, CLUT and bank data.",
+    "method": "Read pinned original research and host code; compare field origins, consumers and explicit option branches. No game file or runtime test.",
+    "confidence": "Attributed source observation; unverified native details retained",
+    "limitations": [
+      "The 64-entry and 0x800 bank bounds are host buffers, not original format maxima.",
+      "The helper requires a following bank offset and does not establish a general last-bank length or frame-command decoder."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "dog_read_disc",
+    "address": "0x8011A84C"
+  },
+  {
+    "id": "BOFIV-052",
+    "subject": "Spawn initialization resolves live script and message fields",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "observation": "The documented NPC initializer copies the thirteen-byte spawn record without retaining its pointer. It resolves the script index into a pointer at live slot +176 and copies a u16 message ID to +192; the shared byte +186 later has type-dependent uses.",
+    "method": "Read pinned original research and host code; compare field origins, consumers and explicit option branches. No game file or runtime test.",
+    "confidence": "Attributed source observation; unverified native details retained",
+    "limitations": [
+      "This is original-path documentation, not an independently observed allocation trace.",
+      "The complete script language and every slot field remain unknown."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "NPC_INIT; script interpreter",
+    "address": "0x801E0598"
+  },
+  {
+    "id": "BOFIV-053",
+    "subject": "Talk dispatch distinguishes plain text from event IDs",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "observation": "The documented faced-NPC path requires message ID not 0xFFFF and slot +194 bit 3 clear. Message bit 15 selects event handling at 0x801DAAC0; ordinary SHOW_MESSAGE reaches MESSAGE_TEXT and field state 2.",
+    "method": "Read pinned original research and host code; compare field origins, consumers and explicit option branches. No game file or runtime test.",
+    "confidence": "Attributed source observation; unverified native details retained",
+    "limitations": [
+      "Event interpreter details and all eligibility checks are not complete.",
+      "Message IDs must not be treated as ordinary text IDs in every context."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Talk handler; SHOW_MESSAGE",
+    "address": "0x801DAC08"
+  },
+  {
+    "id": "BOFIV-054",
+    "subject": "Merchant type changes reinterpret the shared NPC byte",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "observation": "Types 5, 21 and 6 use slot +186 as shop, Manillo or inn index, with distinct field/game modes. The four-byte A0 TT SS II script operation writes type +1, state +4 and shared byte +186, allowing a scripted type change.",
+    "method": "Read pinned original research and host code; compare field origins, consumers and explicit option branches. No game file or runtime test.",
+    "confidence": "Attributed source observation; unverified native details retained",
+    "limitations": [
+      "The same byte also serves script-index or step-counter roles.",
+      "No complete stock catalog, price formula or persistence map is inferred."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Opcode 0xA0; merchant talk dispatch",
+    "address": "0x801DF77C"
+  },
+  {
+    "id": "BOFIV-055",
+    "subject": "NPC replacement and travelling lessons are port additions",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/npc_swap.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/teacher.odin"
+    ],
+    "observation": "npc_swap modifies a spawn input before the original initializer; the teacher option appends donor sprite metadata and its own spawn/lesson behavior. These readers expose useful original table relationships while adding host behavior.",
+    "method": "Read pinned original research and host code; compare field origins, consumers and explicit option branches. No game file or runtime test.",
+    "confidence": "Attributed source observation; unverified native details retained",
+    "limitations": [
+      "No original runtime sprite-selection or travelling-teacher feature is inferred.",
+      "No donor sheet, palette, bank or original dialogue was downloaded or reproduced."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

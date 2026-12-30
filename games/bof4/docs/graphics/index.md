@@ -4,6 +4,8 @@ plaught-armor's US `SLUS_013.24` map reader at `8906ac0` documents loaded tile l
 
 Contents: [layer header](#1001), [rows and tiles](#1002), [polygon references](#1003), [polygons and models](#1004), [drawing](#1005), [remaining work](#1006).
 
+Related reference: [1020 Field actors and sprite banks](sprites.md) connects live record families, sprite IDs, animation indices and palette slots.
+
 ## [1001] Tile-layer header and offset origins
 
 The [map-block header](../maps/index.md#0902) contains offsets relative to the whole block. An individual tile layer instead begins with this `0x14`-byte little-endian header:

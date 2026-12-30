@@ -1,0 +1,110 @@
+[
+  {
+    "id": "BOFII-040",
+    "subject": "Actor descriptor selects piece count, pointer and data bank",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10027",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11506",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/SCENE_TABLES.md"
+    ],
+    "observation": "loc_006282 copies descriptor byte0 to actor+17 and following u16 to+15. Emitter005954 uses +17&3F as four-byte piece count and +15 as offset. High-bit selection chooses CPU data bank E6 when bit7 clear, E7 for80 and E5 forC0. Piece bytes provide signed Y/X, tile low byte and control/attribute byte.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "The table survey observes00,80,C0; the code's handling of40 does not prove such data occurs.",
+      "Every attribute, alternate emitter and palette relationship is not established.",
+      "Byte-level observations do not grant rights to redistribute original art."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "loc_005954; loc_0059AF; loc_006282",
+    "offsets": [
+      "0x5954 (emitter)",
+      "0x6282 (descriptor selection)"
+    ],
+    "addresses": [
+      "CPU data banks 0xE6; 0xE7; 0xE5"
+    ]
+  },
+  {
+    "id": "BOFII-041",
+    "subject": "Actor visibility uses a 12-bit wrapped coordinate test",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11423",
+    "observation": "code_0061F2 clears actor+00 bit7, tests both axes with ((coord-camera+40)&0FFF)<180, then sets bit7 on success. Coordinates are actor+6/+9 and camera WRAM0E53/0E55. Actor+19 bit6 selects raw16-bit coord+40 comparisons without camera or12-bit mask.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Visibility is not collision or a complete object-lifetime specification.",
+      "The initial zero actor byte returns without running the later clear/test path.",
+      "No cross-version address transfer established."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_0061F2",
+    "offset": "0x61F2",
+    "addresses": [
+      "CPU 0xC061F2",
+      "WRAM 0x0E53; 0x0E55"
+    ]
+  },
+  {
+    "id": "BOFII-042",
+    "subject": "Three visible-object queues have separate capacities",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11342",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L9830"
+    ],
+    "observation": "Entry616C stops at count10hex and stores actor addresses at0320. Entry618B stops at16hex and stores addresses at036C with keys at0340. Entry61B3 stops at8 and uses03A8/0398. The latter keys come from actor+0B. Sprite builder separately initializes budgetA9 to80hex and low OAM staging to0100.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Bounds are16,22,8 queue entries, not46 as a global actor limit.",
+      "One object may emit several OAM pieces.",
+      "Exact piece exhaustion depends on the emitter's decrement, reject and early-return paths."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_00616C; code_00618B; code_0061B3; code_00580A",
+    "offsets": [
+      "0x616C",
+      "0x618B",
+      "0x61B3",
+      "0x580A"
+    ],
+    "addresses": [
+      "WRAM 0x0320; 0x036C; 0x03A8 (actor queues)",
+      "WRAM 0x0100 (low OAM staging)"
+    ]
+  },
+  {
+    "id": "BOFII-043",
+    "subject": "Animation timer entries differ in zero guards and signed control handling",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11491",
+    "observation": "Actor+12 is cursor,+14 timer,+18 selector. Entry62C0 decrements without initial zero guard. On expiration it reads control at oldcursor+2; negative control is sign-extended and added to oldcursor, then the target timer and following selector are loaded. Entry62EA initially guards zero and returnsA=0 on negative control instead of following it. Shared62DE stores cursor/timer/selector and refreshes the descriptor.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, graphics extraction or runtime test.",
+    "confidence": "High for cited source behavior; original game behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No universal animation opcode table, complete call chain or frame-rate meaning established.",
+      "The branch target is read once, not recursively interpreted by this path.",
+      "Negative control is relative to the old cursor, not to its own position at oldcursor+2.",
+      "No runtime animation was executed."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_006266; loc_006282; code_0062C0; loc_0062DE; code_0062EA",
+    "offsets": [
+      "0x6266",
+      "0x6282",
+      "0x62C0",
+      "0x62EA",
+      "0x10B000 (control-stream base)"
+    ],
+    "addresses": [
+      "CPU 0xD0B000 (control-stream base)"
+    ]
+  }
+]

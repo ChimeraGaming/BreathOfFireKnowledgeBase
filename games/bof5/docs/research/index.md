@@ -26,6 +26,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [GS transfers and texture state](../file-formats/gs-textures.md) add register units, rectangular transfers, conditional palette loads and alpha handling. PS2Tek and PS2SDK remain general hardware/interface references, with game-specific observations attributed to The Bozos' USA reader.
 
+[Inventory records and names](../save-data/inventory.md) separate bag slots, key IDs, kind/state bits and host insertion policy. The selected raw/runtime correspondence is an arithmetic lead; original serialization, drops and colony job formulas remain unverified.
+
 <!-- findings -->
 
 ## [2503] Research gaps

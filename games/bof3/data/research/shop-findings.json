@@ -1,0 +1,155 @@
+[
+  {
+    "id": "SHOP-001",
+    "subject": "Shop stock and prices use separate records",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h#L208-L263",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1409-L1730",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shared/Menu_DrawCommandWindows.inc.c#L155-L169"
+    ],
+    "observation": "The normal stock table has 40 declared 23-byte rows at RAM 0x801CA28C: one count and eleven category/index pairs. Stock references carry no per-shop price. Item_GetPrice reads a u16 from one of four category tables. These source dimensions are not independently proven expansion limits.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SHOP-002",
+    "subject": "Coupons and Flier replace rather than compound the purchase percentage",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L1000-L1025",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h#L208-L263"
+    ],
+    "observation": "The opening selector starts at 100, scans field-party members' saved accessory slots and stops at the first Coupons with percentage 80. It does not count carried copies or test HP/KO. A following Flier check replaces the value with 70 at Genmel stock IDs 6/7. Multiple Coupons do not stack in this path.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SHOP-003",
+    "subject": "Buying rounds each unit before multiplying quantity",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L1028-L1036",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L395-L440",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop_panels.c#L193-L326",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L898-L900"
+    ],
+    "observation": "Shop_ApplyPercent floors base*percent/100 and replaces zero with 1. Total payment multiplies the already rounded unit value by quantity. Antidote base price 12 gives Coupons unit price 9, three cost 27; scaling the whole 36 first would give 28. These are source arithmetic examples, not purchases.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SHOP-004",
+    "subject": "Antique mode multiplies the stored base by fifty",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L1039-L1051",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop_00.h#L10-L13",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L963-L974"
+    ],
+    "observation": "Ordinary resale halves the base. Antique mode instead returns base * 50 for category 0 IDs 43-54, Clay Vase through Dragon Tear. Example source bases 2/600 give ordinary sale 1/300 versus antique 100/30,000. The predicate uses IDs/category, not item-description text. Purchase discounts are not inputs.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SHOP-005",
+    "subject": "Buy quantity includes inventory, joined equipment and fishing gear",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L285-L318",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h#L17-L46",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h#L252-L254"
+    ],
+    "observation": "The normal maximum starts with wallet/unit price and is reduced against 99 minus inventory plus equipped counts, using byte-sized comparisons. Equipped counting visits joined character records; accessory counting adds the equipped rod and lure count. Native nonpositive-price fallback is separate from matching direct division and the earlier purchase minimum 1.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SHOP-006",
+    "subject": "Purchase confirmation pays before an unchecked insertion",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L395-L440",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c"
+    ],
+    "observation": "The confirmation handler subtracts rounded unit price times quantity, then calls Item_Add without checking its result. Earlier menu guards and the helper's partial clamp behavior are distinct. This does not establish a reachable retail item-loss scenario.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SHOP-007",
+    "subject": "Sale payment and inventory clearing have explicit consumers",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L754-L779",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L845-L890",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_passes_test.c#L38-L42"
+    ],
+    "observation": "Selection checks the sellable predicate. Confirmation adds quantity times unit resale and caps wallet at 9,999,999, then subtracts from the selected inventory count. Zero count clears both ID and count; this is not an equipped-item removal path.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SHOP-008",
+    "subject": "Buying and equipping does not automatically sell old gear",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L395-L440",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L548-L588",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L1096-L1131"
+    ],
+    "observation": "The equip helper removes one new inventory copy, attempts to add the old equipped copy back, assigns the equipment byte and rebuilds stats through its caller. No money credit occurs in the helper, and item-operation return values are unchecked. Rod/lure icons bypass the ordinary equipment prompt.",
+    "method": "Read original credited source, price/table definitions, menu consumers and matching/native macros; compared readable localized player references without loading game data.",
+    "confidence": "Source-defined layout and consumer observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, inventory save or purchase was run.",
+      "Regional and PSP equivalence remains unverified.",
+      "Arbitrary edited inventory or price values are outside the normal-path calculations."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

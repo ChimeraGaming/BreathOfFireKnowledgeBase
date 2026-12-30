@@ -15,6 +15,7 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 | Native project | Pinned host/build source, license, declared input, coverage report and release metadata |
 | Inventory and commerce | Original bag, equipment filter, weight, price and money routines; distinct packed fields, unit-price rounding and an addition cap |
 | Event and spell consumers | Native scene matcher, flag helper families, packed spell descriptions, target setup and use gates |
+| Sprite and animation consumers | Descriptor bank selection, four-byte pieces, 12-bit visibility, bounded object queues and two distinct timer entries |
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
@@ -41,5 +42,7 @@ The original Data Crystal game page, GameFAQs thread/handbook, ROMhacking.net ed
 The [item and commerce reference](../items/index.md) adds original instruction consumers and an accessible community credit trail. Exact patched-game comparisons remain open.
 
 [Native event selection](../scripting/native-events.md) and [spell metadata](../combat/spell-records.md) add original consumer traces. KWhazit's source coordinates retain an unresolved English-image convention; KingMike's preserved notes retain their original credit and stated version limits.
+
+The [sprite and animation reference](../assets/sprites.md) adds original descriptor, emitter, visibility and timer consumers. The signed animation branch uses the old cursor as its base, while a second entry handles negative controls differently. All callers, alternate emitters, tile-bank loading and regional relocation remain open. A separate archived VG Resource discussion supplies credited viewer reports. TCRF's direct and query routes and two Ben Siron guide-mirror routes remained inaccessible; no claims were taken from their search snippets.
 
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

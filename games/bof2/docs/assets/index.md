@@ -2,7 +2,7 @@
 
 Existing SNES and GBA readers expose different resource layers. The source below was inspected without fetching original pictures, map packs, cartridge data or music.
 
-Contents: [SNES portraits](#1001), [packed blocks](#1002), [GBA regions](#1003), [European resources](#1004), [sparse area data](#1005).
+Contents: [SNES portraits](#1001), [packed blocks](#1002), [GBA regions](#1003), [European resources](#1004), [sparse area data](#1005), [sprite pieces and animation](sprites.md).
 
 ## [1001] SNES portrait research
 
@@ -56,4 +56,4 @@ The source's 8192-entry and 16-row/group checks are implementation bounds. They 
 
 The accompanying [Bof2GbaLiveAtlas](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiigba/Bof2GbaLiveAtlas.java) captures live background pages and recalibrates camera origins. That observed-page atlas is different from complete offline reconstruction of every cartridge map. The exported catalog's pending-renderer wording and the live reader's functionality have separate scopes.
 
-[Map research](../maps/index.md) | [Text format](../scripting/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)
+[Sprite pieces and animation](sprites.md) | [Map research](../maps/index.md) | [Text format](../scripting/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

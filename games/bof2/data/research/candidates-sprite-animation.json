@@ -1,0 +1,65 @@
+[
+  {
+    "originalUrl": "https://tcrf.net/Breath_of_Fire_II",
+    "canonicalUrl": null,
+    "result": "Direct page could not be retrieved; query-route retry also failed",
+    "statusCode": null,
+    "reason": "Original debug-page details remain unreviewed. A separate creator's archived discussion was read and credited.",
+    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://tcrf.net/index.php?title=Breath_of_Fire_II",
+    "canonicalUrl": null,
+    "result": "Alternative query route also inaccessible",
+    "statusCode": null,
+    "reason": "Failure does not prove the debug resource is permanently unavailable.",
+    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://snes.nesdev.org/wiki/Uncommon_graphics_mode_games",
+    "canonicalUrl": null,
+    "result": "Page could not be retrieved",
+    "statusCode": null,
+    "reason": "Search snippets about game-specific graphics modes were not adopted as verified findings.",
+    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.videogamesprites.net/BreathofFire2/",
+    "canonicalUrl": "https://www.videogamesprites.net/BreathofFire2/",
+    "result": "Index reviewed; individual creator and sheet checks pending",
+    "statusCode": null,
+    "reason": "Index access does not establish every sheet's provenance, accurate palette or decoded format.",
+    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.andaplus.com/game/index.php/en/game-directory?catid=585&id=3078&view=article",
+    "canonicalUrl": null,
+    "result": "Guide mirror could not be retrieved",
+    "statusCode": null,
+    "reason": "Search lead names Ben Siron's guide, but completeness, text, date and version could not be reviewed.",
+    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://andaplus.com/games/index.php?catid=429&id=4876%3Abreath-of-fire-2-by-ben-siron&view=article",
+    "canonicalUrl": null,
+    "result": "Alternative guide mirror also inaccessible",
+    "statusCode": null,
+    "reason": "Ben Siron remains distinct from the host. No facts attributed to this unread mirror.",
+    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.vg-resource.com/thread-41182-post-675404.html#pid675404",
+    "canonicalUrl": null,
+    "result": "Viewer implementation linked by inspected creator; not yet inspected",
+    "statusCode": null,
+    "reason": "Archived sprite discussion credits Random Talking Bush. Source, license and build behavior of that viewer remain unchecked.",
+    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "checkedOn": "2026-12-30"
+  }
+]

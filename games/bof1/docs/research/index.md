@@ -16,6 +16,7 @@ Initial Breath of Fire I technical survey, checked 30 December 2026. Findings cr
 | Player/platform references | RRPG, Almar's Guides and gbadoc | External walkthrough and memory references; no copied guides |
 | Inventory and acquisition consumers | Pinned menu comparison, bag handling and location readers | Separate item categories, equipment masks, shop bytes, chest and hidden-item flags |
 | Event-facing consumers | Flag-operand guard, flag observation groups and native entry contracts | One established operand location; no global bytecode table inferred |
+| Sprite and graphics readers | Object emission, visibility windows, dynamic tile-patch slots and USA GBA portraits | Live work fields and selected byte layouts; original and optional port behavior kept separate |
 
 No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
 
@@ -32,6 +33,8 @@ A dedicated SNES disassembly, complete ROM/RAM maps, release catalogues, full co
 The [item reference](../items/index.md) distinguishes live bag words, ROM records, shop stock and acquisition records. It also records a missing upstream report and a version-scope problem in a repository table list. These do not establish a complete save inventory or item-effect map.
 
 The [event reference](../scripting/index.md) adds a bank-$90 flag operand, separate flag families and party/message entry contracts. Complete command dispatch and cursor rules remain open. A second report cited by built-in flag labels is also absent at its pinned path.
+
+The [graphics reference](../assets/index.md) adds sprite ownership contracts, an ordinary 13-bit visibility window, four dynamic tile-patch slots, bridge destinations and interleaved USA GBA portrait rows. Complete animation timing and graphics-bank loading remain open. The original Terminus translation page was read, but its package label differs from the dated TRAF catalogue; no compression codec was inferred from that credit.
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 

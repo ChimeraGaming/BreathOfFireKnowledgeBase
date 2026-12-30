@@ -22,6 +22,8 @@ Record length depends on flags. The source describes optional bytes, a palette/l
 
 The source reports 132 nonzero layout pointers with 131 unique targets. Its actor-tile windows are not a ready-made list of map objects, collision cells or named NPCs. [Scene and actor table research](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/SCENE_TABLES.md).
 
+The [sprite consumer reference](../assets/sprites.md) traces descriptor bank selection, four-byte piece fields, visible-object queues and two animation-timer entries. Those consumers distinguish an actor from the several OAM pieces it can emit.
+
 No map rendering or proprietary asset extraction was performed here. This chapter records an existing researcher's structures and the boundaries of their interpretation.
 
 ## [0903] Encounter links

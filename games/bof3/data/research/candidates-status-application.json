@@ -1,0 +1,38 @@
+[
+  {
+    "statusCode": null,
+    "checkedOn": "2026-12-30",
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/57525",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/57525",
+    "result": "Direct guide access failed",
+    "reason": "Fresh status/Intelligence/Kyrie queries returned second_advent's Enemy Database excerpts, but direct original-guide access failed. Excerpts were treated as leads; the readable original post23 and pinned source support the published formula.",
+    "method": "Targeted status/rate query and direct original-guide request"
+  },
+  {
+    "statusCode": null,
+    "checkedOn": "2026-12-30",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=1",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=1",
+    "result": "Direct discussion access failed",
+    "reason": "Random stuff appeared in targeted status-blocker and resistance searches. Page2 and the first-page alternative both failed direct access. Search excerpts were not adopted as reviewed discussion evidence.",
+    "method": "Targeted blocker/handler queries and direct requests for original discussion and next page"
+  },
+  {
+    "statusCode": null,
+    "checkedOn": "2026-12-30",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+    "result": "Relevant original posts reviewed",
+    "reason": "Read original final-page posts21..28, especially second_advent22/23 describing pSX tracing and Intelligence success caps/strict comparison. Other preliminary formula guesses remain attributed and are not used beyond pinned-source confirmation. Exact executable revision is unstated.",
+    "method": "Direct original discussion request after formula search"
+  },
+  {
+    "statusCode": null,
+    "checkedOn": "2026-12-30",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915",
+    "result": "Original discussion reviewed",
+    "reason": "Read all eight posts. ChrisTurk5 reports Paralyzer ignoring Status resistance; Lordkill6 reports a form being affected. The tentative surrounding numbering is not used as a verified table. Pinned ability row139 and handler explain the no-mask sentinel path; no runtime test reproduced the reports.",
+    "method": "Specific Paralyzer resistance search and direct original-thread request"
+  }
+]

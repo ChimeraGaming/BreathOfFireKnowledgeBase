@@ -34,6 +34,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Field geometry and drawing](../graphics/index.md) adds packed tile layers, row runs, polygon-reference forms, model strides and the original ordering-table path. A preserved 2015 investigation is credited separately from its later archive host.
 
+[Field actors and sprite banks](../graphics/sprites.md) connect different live pools to sprite IDs, animation indices and CLUT slots. [NPC talk](../scripting/talk.md) adds event-message selection, contextual merchant indices and scripted type changes. Complete animation commands and the original full-slot learning caller remain open.
+
 <!-- findings -->
 
 ## [2503] Access results and candidates

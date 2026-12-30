@@ -4,4 +4,4 @@ Choose a chapter below. Numbers stay stable as the documentation grows. Coverage
 
 <!-- chapters -->
 
-Further references: [0740 Message controls](file-formats/text.md), [0780 GS transfers](file-formats/gs-textures.md), [1240 AP and turn state](combat/ap-and-turns.md), [1940 Memory cards and ECC](save-data/containers.md), [2040 Enemy records and units](scripting/actors.md).
+Further references: [0740 Message controls](file-formats/text.md), [0780 GS transfers](file-formats/gs-textures.md), [1240 AP and turn state](combat/ap-and-turns.md), [1940 Memory cards and ECC](save-data/containers.md), [1960 Inventory records and names](save-data/inventory.md), [2040 Enemy records and units](scripting/actors.md).

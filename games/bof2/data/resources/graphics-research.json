@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bof2-vgr-sprite-research",
+    "name": "Breath of Fire 2 sprite research discussion",
+    "author": "Barack Obama (VG Resource account); Random Talking Bush credited for bsnes-rawpalettes",
+    "originalUrl": "https://archive.vg-resource.com/thread-43428.html",
+    "canonicalUrl": "https://archive.vg-resource.com/printthread.php?tid=43428",
+    "category": "Graphics research",
+    "versions": [
+      "SNES USA vanilla, as identified by the contributor"
+    ],
+    "platforms": [
+      "SNES",
+      "bsnes-rawpalettes"
+    ],
+    "description": "First-page posts document sprite-viewer practice and reported OBJ Test controls. This is viewing research, not a map editor.",
+    "verification": "partial",
+    "status": "Archived forum discussion; selected first-page posts inspected",
+    "lastUpdate": "2025-04-01",
+    "license": "Forum and contributors' rights; linked game art is not licensed by this knowledge base.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://archive.vg-resource.com/printthread.php?tid=43428",
+    "limitations": [
+      "Date is the latest selected first-page post, not a tool release or full-thread update.",
+      "Remaining thread pages and linked viewer implementation were not inspected.",
+      "No linked images, save states, game payloads or binaries were retrieved; runtime observations remain the contributor's reports."
+    ],
+    "related": [
+      "bof2-disassembly",
+      "bof2-native-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://archive.vg-resource.com/printthread.php?tid=43428"
+    ]
+  }
+]

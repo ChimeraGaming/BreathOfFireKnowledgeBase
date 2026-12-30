@@ -31,8 +31,10 @@ Normmatt's European [`charmap.txt`](https://github.com/Normmatt/bof/blob/6e322d6
 
 The same project's [graphics rules](https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/graphics_file_rules.mk) convert the intro-credit logo PNG to a `.4bpp` file and its palette to `.gbapal`. This establishes one build path for indexed graphics and a separate palette. It does not show that every graphic uses that representation or that SNES graphics share its byte layout.
 
+A separate [USA GBA reader](../assets/index.md#1005) supplies interleaved portrait tile addresses and palette layout. The [SNES graphics reference](../assets/index.md#1003) documents live tile-patch work records, which are different from ROM descriptors.
+
 ## [0704] Formats still needing research
 
-Map layers, tileset references, compression variants, sprite animation, encounters, script opcodes and event persistence need source-to-consumer tracing. [Category-specific item records](../items/index.md#1302) and [save layouts](../save-data/index.md) are documented separately. No proprietary assets are bundled.
+Complete map layers, tileset references, compression variants, animation timing, encounters, script opcodes and event persistence need further source-to-consumer tracing. Selected [sprite ownership and overlay consumers](../assets/index.md) are now documented. [Category-specific item records](../items/index.md#1302) and [save layouts](../save-data/index.md) are separate. No proprietary assets are bundled.
 
 [Technical specifications](../technical/index.md) | [Development tools](../tools/index.md) | [Master index](../master-index.md)

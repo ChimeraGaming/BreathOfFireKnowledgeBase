@@ -1,0 +1,70 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Live inventory, key insertion, kind-state masking, name-label shortcuts and host giving policy.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Common-bank roles and u32 offsets compared with the narrower inventory-name reader.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt",
+    "canonicalUrl": "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Region-unspecified raw HP and D-Counter offsets compared arithmetically with USA runtime coordinates.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "universal-save-editor-bof5"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Direct FAQ retrieval failed; indexed job text was not adopted as reviewed evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bierbrauer-colony"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Original guide retry failed. Previously reviewed sections remain separately scoped; no new job table or timing formula claimed.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bierbrauer-colony"
+  },
+  {
+    "originalUrl": "https://neozoidgameworld.wordpress.com/category/breath-of-fire-5-dragon-quarter-ps2/",
+    "canonicalUrl": "https://neozoidgameworld.wordpress.com/category/breath-of-fire-5-dragon-quarter-ps2/",
+    "result": "Original play-log page inspected",
+    "statusCode": null,
+    "reason": "Dated play-log observations do not establish a colony job or drop formula. No new public resource or engine claim adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection"
+  },
+  {
+    "originalUrl": "https://www.resetera.com/threads/rpgfan-feature-how-breath-of-fire-dragon-quarter-dared-to-be-different.319423/page-3",
+    "canonicalUrl": "https://www.resetera.com/threads/rpgfan-feature-how-breath-of-fire-dragon-quarter-dared-to-be-different.319423/page-3",
+    "result": "Relevant original discussion inspected",
+    "statusCode": null,
+    "reason": "Colony questions and replies link back to the Arc_Baltic FAQ. Anecdotal advice did not resolve original job counters, stats or drop routines.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection"
+  }
+]

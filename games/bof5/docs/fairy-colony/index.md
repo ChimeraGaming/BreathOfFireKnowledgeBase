@@ -6,7 +6,7 @@ Dragon Quarter's colony uses its own systems. III's Fairy Village formulas, save
 
 Jim Bierbrauer's Ant Colony FAQ, version 2 dated 2003-03-23, is listed under Arc_Baltic on GameFAQs. Its body identifies the author and earlier screen names. The inspected introduction and FAQ describe opening the laboratory's fairy door and reaching the colony. Its index covers excavation, shops, research, banking, training and other jobs. [Original FAQ](https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003).
 
-Its answer about a twenty-ant limit is explicitly tentative. This guide does not turn that estimate into a verified population cap. The page was readable once in this pass; follow-up requests failed, so unreviewed later job tables remain outside the inspected scope.
+Its answer about a twenty-ant limit is explicitly tentative. This guide does not turn that estimate into a verified population cap. Selected introduction/FAQ sections were inspected on 2026-12-30. Later original-page and Neoseeker retrieval failed, so unreviewed job tables remain outside the inspected scope.
 
 ## [1802] A source-linked entrance sequence
 

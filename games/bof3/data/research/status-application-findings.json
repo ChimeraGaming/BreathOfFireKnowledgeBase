@@ -1,0 +1,221 @@
+[
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-001",
+    "subject": "Intelligence hit formula uses prepared attacker and target work stats",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2807-L2869",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L434-L457",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L471-L505",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c#L709-L732",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L8-L45",
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Spells/General%20Success%20Rate%20Formula.md"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_15.h; src/overlays/battle/battle/15/battle_item_effects.c",
+    "function": "Battle_RollHitForSelection; Battle_PickAbility; Battle_ApplyQueuedHit",
+    "observation": "For ordinary nonnegative work Intelligence A and D: attacker factor min(100,A/5+50), target factor max(50,125-D/5), integer threshold factorA*factorD*rate/10000. Return zero when random modulo 100 is below threshold. Rate -1 skips randomness and succeeds. Commands seed CalcStats[1] from the attacker, party/enemy hit paths seed [0] from target. Queued-hit Meditation can multiply prepared attacker Intelligence first. The formula is existing research credited to second_advent and Red Herring, not a new formula attributed to this guide.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "Integer divisions describe the ordinary nonnegative input domain; no random distribution or overflow corner case was measured."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-002",
+    "subject": "Status hit rates are distinct tables with ordered element selection",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2468-L2551",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L3066-L3080",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/ability.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1940-L1947",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Resistance.md"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; include/game/ability.h",
+    "function": "Battle_GetElementResistance; Battle_GetRuleResistance; Battle_RollHitForSelection",
+    "observation": "Resistance indices 0..7 select signed rates [-1,150,100,75,50,25,0,0] for Psionic/Status/Death and [-1,200,100,50,25,0,0,0] for Kyrie Holy. The first selector overwrites in Psionic then Status then Death order, and returns -1 if none is present. The helper loads a halfword from ability offset 0x10, combining the element byte with the next byte's Death bit; Death's zero element byte alone does not imply no resistance.",
+    "addresses": [
+      "g_BattleElementHitRates 0x800B494C",
+      "g_BattleHolyHitRates 0x800B496C"
+    ],
+    "offsets": [
+      "Ability +0x10 element byte; +0x11 ability flags; joined Death mask 0x100"
+    ],
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "Addresses are overlay runtime addresses, not independently mapped retail file offsets.",
+      "Other damage/healing tables must not be substituted for these hit-rate consumers."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-003",
+    "subject": "Passed resistance checks and actually added status are separate results",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2590-L2669",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2938-L2956",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c",
+    "function": "Battle_AddStatus; Battle_InflictStatus; Battle_TryAddStatus",
+    "observation": "Sleep is blocked by Egg/Sleep or Dream Ring6; Confusion by Egg/Sleep/Confusion/Paralysis or Balance Ring8; Blind by Egg/Blind/Paralysis, Bat Amulet9 or helmet2B; Silence by Egg/Silence/Paralysis; Paralysis by Egg/Paralysis; Egg by Egg. Sleep and Paralysis cure mask38; Egg cures7E. Poison only checks duplicate Poison in this branch. Wrapper success reports the resistance result and does not inspect whether AddStatus introduced a new bit.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "This is the inspected direct application path, not every status/event writer.",
+      "Combined masks use the routine's initial status snapshot and were not exercised."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-004",
+    "subject": "Status interruption and pending-bit lifecycle differ by condition",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2611-L2669",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L471-L542",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c#L709-L763"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; src/overlays/battle/battle/03/battle_party.c; src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_AddStatus; Battle_RestoreQueuedItem; Battle_CancelTurn",
+    "observation": "Sleep/Paralysis/Egg restore a queued item and call CancelTurn. Confusion restores an item, resets sway, selects Examine and clears specific command flags without directly calling CancelTurn. AddStatus accumulates pending_status and merges it into live status; the party and enemy hit handlers clear this word before the effect and after the final merge.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "The exact player-visible timing and concurrent multi-effect interactions were not reproduced."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-005",
+    "subject": "Strike and compound ailments have handler-specific gates",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L195-L218",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1230-L1255",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2231-L2238",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2249-L2266",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h#L1075-L1086",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1770-L1784"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; src/overlays/battle/battle/15/battle_15.h; src/overlays/battle/battle/03/battle_result.c",
+    "function": "Battle_CastThunderStrike; Battle_CastFrostStrike; Battle_ApplyHalfDamageAnim; Battle_CastVenom; Battle_InflictInkBlindness; Battle_ApplyDamage",
+    "observation": "ThundrStrike and Frost Strike attempt their ailment only with a nonzero signed damage result less than pre-hit HP; Frost Strike also checks pre-hit Sleep. Blind/Bone Dart require nonzero halved physical result. Venom calls TryAddStatus separately for Confusion, Poison, Blind. Ink explicitly selects Status mask80. Ordinary status-shell attacks use character index5, matching weapon and damage!=0 before RollStatusHit; these are not one universal fixed ailment chance.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "Signed damage comparisons were retained as written; absorbed-damage and unusual HP cases were not tested.",
+      "No full ability/item dispatch matrix was established."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-006",
+    "subject": "Paralyzer's zero resistance mask explains its status-resistance bypass",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2296-L2315",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2468-L2502",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2807-L2810",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2948-L2956",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L2008-L2009",
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; src/engine/game/00/data.c",
+    "function": "Battle_CastParalyzer; Battle_PickAbility; Battle_TryAddStatus; Battle_GetElementResistance",
+    "observation": "Ability row139 Paralyzer has element0 and only the Physical flag, so no Psionic/Status/Death mask is selected. Its nonzero half-damage branch calls PickAbility then TryAddStatus; both take -1 sentinel success instead of rolling against Status resistance. AddStatus still applies existing-condition blockers. ChrisTurk already reported the resistance bypass in Elemental shots post5; the pinned caller/table trace supplies its precise source explanation.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "No claim that Paralyzer bypasses physical hit checks, immunity or existing Egg/Paralysis.",
+      "The discussion's tentative surrounding resistance-number description is not used as authoritative data."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-007",
+    "subject": "Death and Kyrie queue current HP damage rather than ordinary status bits",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1550-L1568",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2105-L2117",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L46-L118"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c",
+    "function": "Battle_InflictInstantDeath; Battle_CastKyrie; Battle_ApplyQueuedHit",
+    "observation": "On their successful selected resistance checks, instant death and Kyrie write current target HP to hp_change. They do not pass a conventional ailment bit to AddStatus. The queued-hit path subsequently applies damage immunity, signed bounds and its HP handling.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "Unusual HP values and special invulnerable targets were not reproduced.",
+      "This is the queued-hit source path, not a claim that every death-related attack shares one handler."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-008",
+    "subject": "Physical accuracy depends on target side and bypass ordering",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1844-L1984",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Status.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Accuracy.md"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c",
+    "function": "Battle_RollHitOnParty; Battle_RollHitOnEnemy; Battle_CalcDamage",
+    "observation": "Normal party-target hits test Blind with rand&2, then pass only when target evasion<rand%100, so equality fails. Enemy-target hits test Blind before party AlwaysHits, then enemy evade-event rand&2, then player attacker accuracy>rand%100; enemy attackers skip that final accuracy check. Both helpers bypass these checks for the battle critical flag. CalcDamage separately avoids the normal hit helpers for target Paralysis/Confusion/Sleep and applies cure/minimum-damage branches.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "This ordering is not a universal formula for special fixed-damage, ability or event handlers.",
+      "No random stream or measured hit frequency was reproduced."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned resistance, effect, status, command and target consumers, matching/native expressions and original research. No original game files or game runtime used.",
+    "confidence": "High for inspected source; retail probabilities and corner cases are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "STATUS-009",
+    "subject": "Typed native equipment access and Ovum enemy guard are separate from matching behavior",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2671-L2701",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h#L1125-L1137",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h#L311-L313",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1529-L1547"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; src/overlays/battle/battle/15/battle_15.h; include/platform/port.h",
+    "function": "Battle_LacksAccessory; Battle_LacksHelmet; Battle_CompareStatusByte; Port_CompareEquipByteValue; Battle_CastOvum",
+    "observation": "Matching accessory comparisons use current-work raw bytes86/87 and helmet84; native expressions select typed equipment members. Ovum's native branch short-circuits party-member action-flag access for enemy indices, whereas its matching condition retains the direct indexed party expression.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original executable, save, battle or game runtime was loaded.",
+      "Raw versus typed access alone is not proof of a retail equipment bug.",
+      "No out-of-range Ovum retail execution or crash was reproduced."
+    ]
+  }
+]

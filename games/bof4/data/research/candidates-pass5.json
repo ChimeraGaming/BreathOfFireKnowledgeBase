@@ -1,0 +1,42 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US live field records, sprite/bank selectors, message dispatch or explicit host option boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/movement.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/movement.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US live field records, sprite/bank selectors, message dispatch or explicit host option boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/npc_swap.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/npc_swap.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US live field records, sprite/bank selectors, message dispatch or explicit host option boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/teacher.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/teacher.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US live field records, sprite/bank selectors, message dispatch or explicit host option boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or direct original/mirror page inspection",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

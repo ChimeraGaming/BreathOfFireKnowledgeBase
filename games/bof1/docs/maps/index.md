@@ -21,6 +21,8 @@ The world map uses the first 32 rows and wraps at 8192 pixels in each direction.
 
 The hierarchy is sheet chunk > block > metatile > background entry. A metatile is a larger graphical cell built from smaller tiles. The source separately obtains metatile high bits from WRAM $7E:C000. See EntryAs and ChunkAt in the [reader](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c). A port's display mask is not a native collision record.
 
+The base sheet is not the whole live picture. [Dynamic tile-patch slots](../assets/index.md#1003) can overlay it, using handler-specific triggers and a destination address that can move independently of clipping coordinates.
+
 ## [0902] SNES walk attributes
 
 The [Field Guide's attr_at](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) follows the BG1 pointers at $0D00/$0D03, combines three block flag planes and selects a metatile. It then takes the low nibble of WRAM $7E:5500 plus that metatile index. The source relates this path to original checks at $8F:EA67, $8F:F67A and $8F:F964.

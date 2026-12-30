@@ -123,9 +123,11 @@ Reference byte order depends on the structure. Shop slots store category then in
 
 ## [1311] References and remaining work
 
+The [shop reference](shops.md) follows discount priority, unit-price rounding, antiques, quantity checks, payment and equipment swaps.
+
 RRPG has Japanese lists of [weapons](https://rrpg.jp/breath_of_fire_3/weapon.html), [armor](https://rrpg.jp/breath_of_fire_3/equip.html), [accessories](https://rrpg.jp/breath_of_fire_3/accessory.html), [usable items](https://rrpg.jp/breath_of_fire_3/item.html) and [enemy equipment rewards](https://rrpg.jp/breath_of_fire_3/drop.html). Localized names and guide claims need checks before becoming US tables here.
 
-Acquisition routes, shop modifiers, equipment-as-item effects, special attacks, text decoding and release comparisons remain incomplete. This chapter consolidates existing work credited in the [credits](../credits/index.md).
+Acquisition routes, full shop stock generation, equipment-as-item effects, special attacks, text decoding and release comparisons remain incomplete. This chapter consolidates existing work credited in the [credits](../credits/index.md).
 
 Related: [enemies](../enemies/index.md), [masters](../masters/index.md), [fishing/Manillo trades](../fishing/index.md), [village rewards](../fairy-village/mechanics.md), [maps](../maps/index.md), [findings](../research/index.md#2502). [Return to the master index](../master-index.md).
 

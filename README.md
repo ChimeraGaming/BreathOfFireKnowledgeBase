@@ -43,6 +43,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Adeelshah001 and contributors | [Breath of Fire GBA Recompilation](https://github.com/Adeelshah001/bof1-Recomp), [Breath of Fire USA GBA Decompilation](https://github.com/Adeelshah001/bof1-Decomp) |
 | Almagest | [Spell Name Update v1.1 release notes](https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html) |
 | Almar's Guides | [Breath of Fire Guides and Walkthroughs](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/) |
+| Barack Obama (VG Resource account); Random Talking Bush credited for bsnes-rawpalettes | [Breath of Fire 2 sprite research discussion](https://archive.vg-resource.com/printthread.php?tid=43428) |
 | Brandon Casey and rom-weaver contributors; IV layout/checksum provenance credited to Red Herring | [Rom-weaver IV save-card profiles](https://github.com/rom-weaver/rom-weaver) |
 | Breath of Fire World contributors | [Breath of Fire World release reference](https://www.bofworld.com/sorties-breath-of-fire-iii) |
 | Brian Watters; SuperCheats hosts this copy | [D-Ratio Guide v2.0 (inspected mirror)](https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt) |
@@ -55,12 +56,14 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Capcom; Capkel | [North American PSP digital-release announcement](https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn) |
 | ChimeraGaming | [Pixel Navigator: Breath of Fire GBA research](https://github.com/ChimeraGaming/PixelNavigator), [Pixel Navigator: Breath of Fire II GBA research](https://github.com/ChimeraGaming/PixelNavigator) |
 | ChimeraGaming and contributors | [PixelNavigator: existing BoF III map research](https://github.com/ChimeraGaming/PixelNavigator) |
+| ChrisTurk | [Elemental shots: Paralyzer bypasses Status resistance](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915) |
 | Creator not confirmed; shared by u/DeathVoid | [BoF3Toolkit stat and leveling planner](https://boemworscht.de/bof3toolkit/) |
 | DHverso | [Dragon Quarter Brazilian Portuguese translation](https://github.com/dhverso/breath-of-fire-5-ps2-ptbr) |
 | Delldongo, Malikuss and Tennee / RPG Soluce | [RPG Soluce Breath of Fire III guide](https://www.rpgsoluce.com/soluces/ps1/bof3/) |
 | Fionordequester (forum); Arceor_Koga (Reddit); Nitrodon and Ben Siron (credited research) | [Walkthrough the Fire & Flames: text mechanics notes](https://archive.vg-resource.com/thread-38347.html) |
 | FlamePurge; Justin3009 and Landmine36 credited for technical contributions | [Breath of Fire: War of the Goddess](https://retrohackers.net/hack-details.php?id=6611) |
 | FlamePurge; mziab credited for terminology work | [Breath of Fire Text Cleanup](https://retrohackers.net/hack-details.php?id=1710/) |
+| FlashPV, Readiosys, Copernic, ManZ, Bahamut and Ryusui; TRAF additionally credits Ryusan | [Terminus Traduction French translation](https://terminus.romhack.net/projects/bof/) |
 | GlitchedDragon-dev | [BoF3 Data Documentation](https://glitcheddragon-dev.github.io/BoF3-Data-Doc/) |
 | Impress GAME Watch; Osamu Takizawa | [PSP release and bonus announcement reporting](https://game.watch.impress.co.jp/docs/20050629/capcom.htm) |
 | Jeff 'Cosmos' Vughs; comments thank Gorash, Enhasa and the SDA community | [Dragon Quarter segmented-route technical comments](https://speeddemosarchive.com/BreathOfFire5.html) |
@@ -128,6 +131,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | rages4calm and contributors; framework and fan-work credits in upstream README | [Breath of Fire II SNES Recomp](https://github.com/rages4calm/BreathOfFire2SNESRecomp) |
 | rages4calm; GaiaLabs core by Azarem; cited community researchers | [Breath of Fire II Disassembly](https://github.com/rages4calm/BreathOfFire2-Disassembly) |
 | rages4calm; RetroPortingToolKit/snesrecomp contributors | [Breath of Fire SNES Recompilation](https://github.com/rages4calm/BreathOfFireSNESRecomp) |
+| second_advent | [I'm coming back!: Intelligence and status success formula](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2) |
 | u/Creepy_Daikon_3344 (original creator post) | [Breath of Fire III min-max stat spreadsheet](https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing) |
 | u/Ok_Potential359 and discussion participants | [Custom dungeon preview discussion](https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/) |
 | u/Scroutines and discussion participants | [Decompilation and port discussion](https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/) |

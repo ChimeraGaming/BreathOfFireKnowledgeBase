@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bof1-terminus-french",
+    "name": "Terminus Traduction French translation",
+    "author": "FlashPV, Readiosys, Copernic, ManZ, Bahamut and Ryusui; TRAF additionally credits Ryusan",
+    "originalUrl": "https://terminus.romhack.net/projects/bof/",
+    "canonicalUrl": "https://terminus.romhack.net/projects/bof/",
+    "category": "Translation",
+    "versions": [
+      "SNES USA; French patch listing"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Original team page credits translation, programming and compression-tool contributors. Its pre-final label differs from TRAF's dated final listing.",
+    "verification": "partial",
+    "status": "Completed project listed by original team",
+    "lastUpdate": null,
+    "license": "No general source or redistribution license established from the inspected pages.",
+    "downloads": "https://terminus.romhack.net/projects/bof/",
+    "sourceCode": null,
+    "documentation": "https://terminus.romhack.net/projects/bof/",
+    "limitations": [
+      "Original page says pre-final; TRAF labels its 2013-08-19 catalogue entry final. Package equivalence was not established.",
+      "No patch or compression-tool package inspected; formats, license and behavior remain unverified.",
+      "TRAF is the catalogue host, not the translation author."
+    ],
+    "related": [
+      "bof1-snes-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://terminus.romhack.net/projects/bof/",
+      "https://traf.romhack.org/?p=patchs&pid=642"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "category": "Community discussions",
+    "versions": [
+      "Breath of Fire III PlayStation discussion; region and executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "verification": "partial",
+    "status": "archived discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original author. GameFAQs is the host.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this discussion reference.",
+    "verifiedOn": "2026-12-30",
+    "id": "second-advent-status-formula",
+    "name": "I'm coming back!: Intelligence and status success formula",
+    "author": "second_advent",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+    "description": "Original GameFAQs research by second_advent. Post 23 gives attacker and defender Intelligence caps and a strict random-below-threshold success check; adjacent post 22 identifies pSX debugging as the research method. The published status reference connects these credited observations to pinned source consumers.",
+    "documentation": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+    "limitations": [
+      "Relevant final-page posts 21 through 28 were inspected; earlier thread pages were not reviewed in this check.",
+      "The exact game region, executable revision and post dates were not established from the inspected relative date display; lastUpdate remains unknown.",
+      "The formula is an attributed original research account, corroborated within the US source scope; retail frequencies and regional or PSP equivalence were not tested.",
+      "No source-code download or redistribution license was established."
+    ],
+    "related": [
+      "bof3-decomp",
+      "glitch-bof3-notes",
+      "christurk-paralyzer-report"
+    ],
+    "evidence": [
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2807-L2869",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Spells/General%20Success%20Rate%20Formula.md"
+    ]
+  },
+  {
+    "category": "Community discussions",
+    "versions": [
+      "Breath of Fire III PlayStation discussion; region and executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "verification": "partial",
+    "status": "archived discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original author. GameFAQs is the host.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this discussion reference.",
+    "verifiedOn": "2026-12-30",
+    "id": "christurk-paralyzer-report",
+    "name": "Elemental shots: Paralyzer bypasses Status resistance",
+    "author": "ChrisTurk",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915",
+    "description": "Original GameFAQs player report by ChrisTurk in post 5 that Paralyzer bypasses Status resistance. The pinned US ability row and handler explain the absent resistance mask and distinguish the later existing-status blockers. GameFAQs hosts the discussion; it is not credited as the author of this observation.",
+    "documentation": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915",
+    "limitations": [
+      "Post 5 and its visible discussion context were inspected for the Paralyzer claim; this record does not verify every claim in the thread.",
+      "The surrounding tentative resistance-number explanation is not used as an authoritative resistance table.",
+      "The exact game region, executable revision and post dates were not established from the inspected relative date display; lastUpdate remains unknown.",
+      "The reported gameplay result was not independently reproduced, and regional or PSP equivalence remains unverified.",
+      "No reuse license or downloadable source was established."
+    ],
+    "related": [
+      "bof3-decomp",
+      "second-advent-status-formula"
+    ],
+    "evidence": [
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2296-L2315",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2468-L2502",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L2008-L2009"
+    ]
+  }
+]

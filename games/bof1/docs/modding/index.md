@@ -20,7 +20,9 @@ Definitive Edition is a separate package. The SNES recompilation documents optio
 
 The SNES recompilation's [language guide](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/LANGUAGES.md) distinguishes several repacks of Hexagon 1.1: the original package expects a copier header, while later repacks target a bare image. Its loader recognizes the patched result rather than trusting the filename.
 
-That guide also credits Vegetal Translations (Spanish), Terminus Traduction (French) and Clomax (Italian). These are documented loader targets, not separately tested or individually verified patch downloads here. The port keeps translated saves in separate folders because character codes differ. Its German support was removed for specific loader/code and licensing reasons; this is a port limitation, not evidence that German SNES translations cannot work in emulators.
+The [original Terminus page](https://terminus.romhack.net/projects/bof/) credits FlashPV, Readiosys, Copernic, ManZ, Bahamut and Ryusui, including programming and compression-tool work. Its pre-final label differs from [TRAF's final catalogue entry](https://traf.romhack.org/?p=patchs&pid=642), dated 19 August 2013. The package relationship and compression format remain unchecked; a shared project name does not resolve that version difference.
+
+The port guide also credits Vegetal Translations (Spanish) and Clomax (Italian). Their individual original packages were not reviewed. The port keeps translated saves in separate folders because character codes differ. Its German support was removed for specific loader/code and licensing reasons; this is a port limitation, not evidence that German SNES translations cannot work in emulators.
 
 ## [2103] Combining modifications
 

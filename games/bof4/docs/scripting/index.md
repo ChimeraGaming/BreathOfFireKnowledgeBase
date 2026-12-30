@@ -1,6 +1,6 @@
 # [2000] Events and Scripting
 
-Field story state, NPC spawn streams, object scripts and native map functions use distinct structures. This chapter follows plaught-armor's USA PlayStation research at `8906ac0`; it does not transfer III script opcodes to IV.
+Field story state, NPC spawn streams, object scripts and native map functions use distinct structures. This chapter follows plaught-armor's USA PlayStation research at `8906ac0`; it does not transfer III script opcodes to IV. The [talk and merchant reference](talk.md) follows live slot fields through message/event and shop dispatch.
 
 ## [2001] Saved story state
 

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "DQ-041",
+    "subject": "Bag slots and key IDs use separate live representations",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless specified",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+    "observation": "The reader locates u16 bag-slot count at 0x007657B8, four-byte slots at 0x0076582A and 48 key-ID bytes at 0x007657FA. Bag bytes 0/1/2 are kind-state/ID/quantity; allocation uses ID zero as empty and writes byte 3 zero.",
+    "method": "Read pinned source and tables; compare record accesses and host behavior. No original save or game experiment.",
+    "confidence": "Source reader observation with native behavior limits",
+    "limitations": [
+      "Host scan bounds are not established original capacities.",
+      "Byte 3 meaning in original records and raw serialization remain unresolved."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "applyItems; inventory constants"
+  },
+  {
+    "id": "DQ-042",
+    "subject": "Name class is masked while stack comparison uses stored kind",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless specified",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp"
+    ],
+    "observation": "itemName masks kind with 0x0F to select five name lists corresponding to items, weapons, armor, shields and keys. Source commentary associates high bits with item state and Mikantei_check. The host stack search compares the full stored kind byte and ID.",
+    "method": "Read pinned source and tables; compare record accesses and host behavior. No original save or game experiment.",
+    "confidence": "Source reader observation with native behavior limits",
+    "limitations": [
+      "No exact identification-flag values or complete native stacking rules are established.",
+      "Normalized name class is not the complete original slot state."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "itemName; applyItems"
+  },
+  {
+    "id": "DQ-043",
+    "subject": "The host giver has its own stack and validity policy",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless specified",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+    "observation": "giveItem rejects ID zero and nonpositive counts. applyItems fills exact matching stacks to ten, then free-ID slots, and zeroes the fourth byte of new slots. It reports leftovers rather than implementing the original acquisition path.",
+    "method": "Read pinned source and tables; compare record accesses and host behavior. No original save or game experiment.",
+    "confidence": "Source reader observation with native behavior limits",
+    "limitations": [
+      "Ten is this writer policy, not independently proven retail stack capacity.",
+      "ID presence in a name list does not establish all original validity or event conditions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "giveItem; applyItems"
+  },
+  {
+    "id": "DQ-044",
+    "subject": "Key insertion does not store ordinary stack quantities",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless specified",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+    "observation": "Kind 4 searches the key-ID array, inserts an absent ID once and treats an already-held ID as handled. It does not write the requested count into an ordinary quantity field.",
+    "method": "Read pinned source and tables; compare record accesses and host behavior. No original save or game experiment.",
+    "confidence": "Source reader observation with native behavior limits",
+    "limitations": [
+      "Multiple requested copies do not prove key quantity storage.",
+      "Treasure/drop side effects and persistence are not reconstructed by direct insertion."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "applyItems key branch"
+  },
+  {
+    "id": "DQ-045",
+    "subject": "Host item labels use a narrower bank and character reader",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless specified",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp"
+    ],
+    "observation": "readNames checks three header halfwords, uses low-16-bit bank entries with bit zero cleared, bounds first-offset/2 counts to 256, and caches at most 32 printable ASCII characters per name. The general common-text reader describes u32 bank offsets.",
+    "method": "Read pinned source and tables; compare record accesses and host behavior. No original save or game experiment.",
+    "confidence": "Source reader observation with native behavior limits",
+    "limitations": [
+      "These are selected host lookup shortcuts, not universal bank-width or game-text encoding rules.",
+      "No translated or non-USA inventory view was tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "readNames"
+  },
+  {
+    "id": "DQ-046",
+    "subject": "Selected raw and runtime fields share an arithmetic difference",
+    "version": "Dragon Quarter USA runtime compared with Lucasifium region-unspecified raw table",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt"
+    ],
+    "observation": "USA Ryu HP 0x00765358 minus raw-table offset 0x68 equals 0x007652F0. USA D-Counter 0x007657AC minus offset 0x4BC yields the same difference. This is a comparison lead rather than a demonstrated copy origin.",
+    "method": "Read pinned source and tables; compare record accesses and host behavior. No original save or game experiment.",
+    "confidence": "Arithmetic source comparison; serialization inference unverified",
+    "limitations": [
+      "The raw table does not identify a regional executable.",
+      "Header origin, serialization interval and derived raw bag offsets remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]
