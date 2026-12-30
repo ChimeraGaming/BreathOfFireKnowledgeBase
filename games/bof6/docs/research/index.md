@@ -2,6 +2,8 @@
 
 This initial reference covers the Japanese service through surviving documents. It does not claim complete VI coverage.
 
+[Client delivery and compatibility](../technical/client-and-requirements.md) adds a developer's EXE explanation, an image-selection report, conflicting dated Android requirements and the boundary between test feedback and a patch manifest.
+
 ## [2501] Evidence collected
 
 | Source family | Useful scope |

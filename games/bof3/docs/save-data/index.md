@@ -27,6 +27,8 @@ The shared battle counter is at payload `0x754`. Village timers begin at `0xCD0`
 
 The 60 possible job/name rows differ from normal active population. Food stock must not be read as population simply because a header field is named `fairy_count`.
 
+The [gift-worker reference](../fairy-village/gifts.md#1804) traces the shared counter's battle-entry increment and distinguishes it from victory rewards and per-worker anchors.
+
 The separate twelve-byte `ReturnPoint` begins at payload `0x768`. Its [layout, writers and return consumers](../maps/transitions.md#0946) distinguish the pending/facing bytes from village-specific return state.
 
 ## [1904] Existing tools and research

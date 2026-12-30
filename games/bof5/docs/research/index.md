@@ -42,6 +42,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Map and warp consumers](../maps/index.md) add direct-table fields, symbol-relative origins, destination filtering and the attributed native warp contract. [Pixel Navigator's Android snapshot reader](../maps/tracking.md) supplies separate field/battle records and scene-selection guards. Neither host routing nor companion display establishes native collision behavior or editing.
 
+[Enemy route-search timing](../maps/route-timing.md) adds named original search/timer consumers, thirteen read sites and the port's checkpoint-based count. PSI-Rockin's timer reference supports the hardware register interpretation; selected PCSX2 calibration remains distinct from real-PS2 timing and a complete route algorithm.
+
 ## [2503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.

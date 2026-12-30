@@ -96,6 +96,8 @@ Success uses `threshold >= (rand() & 63)`, so equality succeeds. Under a uniform
 
 ## [1271] Escape endings and earlier research
 
+The saved battle counter advances [on entry](../fairy-village/gifts.md#1804), before the outcome; it is not the victory-reward total.
+
 On failure, the routine cancels party turns and enters the action phase. Its bypass of the normal state-event setup is already documented under [enemy battle AI](enemy-ai.md#1233). On success, the source clears enemy battlers, shows the escape message and enters result step 3, the reload/write-back route, rather than the victory payout step. [Success ending][success], [result handlers][ending], [victory rewards](rewards.md).
 
 glitch-in-the-herring's [earlier escape research][notes] documents the shifted enemy read and threshold table. Its per-critical-member bonus formula and strict random comparison differ from this pinned source: the inspected loop breaks after one bonus and accepts equality. Preserve the source/version distinction rather than combining those formulas.

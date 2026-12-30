@@ -1,0 +1,126 @@
+[
+  {
+    "id": "BOFI-068",
+    "subject": "Original sleep and silence stores differ from zombie and optional Kaiser state",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L946",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L526",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L47"
+    ],
+    "observation": "The original eight-bit guard at CPU $84:D040 writes (incoming A & $3F) | $40 to Y+$74; $84:D06E writes incoming A | $80 to the same field. rages4calm identifies these as sleep and silence stores. Member +$49 bit 6 is separately identified as original zombie state. External-hack flag reuse and native Kaiser bypasses are changes, not original immunity.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "The input A producer, complete status layout, cures and all landing conditions remain untraced.",
+      "The bytes were read from source guards, not compared with a supplied image.",
+      "No regional/GBA mapping or runtime immunity claim."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank04.cfg; src/bof_definitive.c",
+    "function": "BofDeKaiserSleep; BofDeKaiserSilence entry contracts",
+    "address": "CPU 0x84D040; 0x84D06E"
+  },
+  {
+    "id": "BOFI-069",
+    "subject": "Original instant-death shield gate compares one byte",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L937",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L581"
+    ],
+    "observation": "The $84:D574 guard loads target Y+$6A as a byte, compares $84 and branches to $84:D5A9 on equality. rages4calm identifies this as original Star shield protection. BofDeDeath adds accessory tests for Diamond bracelet and Ivory charm; those are replacement rules.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "One byte gate is not full equipment-word validation or a complete instant-death algorithm.",
+      "Later random branches and other death paths remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank04.cfg; src/bof_debalance.c",
+    "function": "BofDeDeath original entry contract",
+    "address": "CPU 0x84D574; target-relative +0x6A"
+  },
+  {
+    "id": "BOFI-070",
+    "subject": "Original casting boundary subtracts a word and stores AP without an in-guard clamp",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L941",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L761"
+    ],
+    "observation": "At $84:D79B the guarded sixteen-bit sequence sets carry, subtracts the cost word at absolute $0000 from A and stores to direct-page +$52. The source identifies A as caster AP and D as caster work base. At this boundary the stored word is (AP - cost) modulo 65536. Preceding affordability paths are not established; native zeroing and reversion belong to BofDeApSpend.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "This does not prove underfunded retail casts wrap, because prior branches remain untraced.",
+      "No complete dragon reversion or AP-refill model is established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank04.cfg; src/bof_debalance.c",
+    "function": "BofDeApSpend original entry contract",
+    "address": "CPU 0x84D79B; direct-page +0x52"
+  },
+  {
+    "id": "BOFI-071",
+    "subject": "Field magic menu routes by list index before the effect dispatcher",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L594",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank07.cfg#L558",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L624"
+    ],
+    "observation": "The source identifies ordinary field-menu indices $08 and $14 with Warp and Nina's whole-party CuraX path, with other ordinary entries choosing a member. Deis has a separate index $08 Warp / index $00 Exit route. Guards at $87:CB31 and $87:C9C8 corroborate these comparisons. This menu route is separate from the position-indexed field effect dispatcher at $94:F614 and from the port's changed-list remapping.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for guarded comparisons and attributed route descriptions; gameplay not independently reproduced",
+    "limitations": [
+      "Full original dispatcher bodies and all caller indices were not inspected.",
+      "Numeric list indices are not spell IDs or transferable GBA coordinates."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance.c; recomp/bank07.cfg",
+    "function": "BofDeFieldMagic; BofDeFieldMagicDeis original entry annotations",
+    "address": "CPU 0x87CB2B; 0x87CB31; 0x87C9C2; 0x87C9C8"
+  },
+  {
+    "id": "BOFI-072",
+    "subject": "Ryu field display and Gobi underwater battle gate have distinct consumers",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L659",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank07.cfg#L565",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L674",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank03.cfg#L864"
+    ],
+    "observation": "The source describes Ryu's original field Magic list as read-only dragons and identifies separate opening, redraw, cost-display and casting sites altered by BofDeRyuMagic. Gobi's original $83:CBD1 guard loads $0DE1, tests bit $04 and branches when clear; rages4calm identifies it as the underwater battle gate. The native Gobi option bypasses this test and continues at the level check $83:CBD8.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "No unrestricted original Ryu field casting or Gobi fish use is established.",
+      "All form, level, party and environment conditions remain outside these selected entries."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance.c; recomp/bank07.cfg; recomp/bank03.cfg",
+    "function": "BofDeRyuMagic; BofDeGobiFish original entry contracts",
+    "address": "CPU 0x87C890; 0x87C987; 0x87CC0D; 0x87CD36; 0x83CBD1"
+  },
+  {
+    "id": "BOFI-073",
+    "subject": "Original item handlers are cited separately from added Ryu spells",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L635"
+    ],
+    "observation": "rages4calm's original-handler annotation identifies $94:F86F as poison cure, $94:FACE as Smoke lasting $7F steps and $94:F90D as 150-HP whole-party recovery, and says these item handlers end by taking an item from the bag. Adjacent ryu_cast implements optional spells based on these descriptions; its RAM writes and AP return contract are replacement behavior.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for attribution to the inspected annotation; original handler behavior not independently reproduced",
+    "limitations": [
+      "Full original handler bodies and decrement paths were not inspected.",
+      "The report is not proof that retail Ryu learns these spells or that every item/spell shares targeting and consumption."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance.c",
+    "function": "ryu_cast original-handler annotation",
+    "address": "CPU 0x94F86F; 0x94FACE; 0x94F90D"
+  }
+]

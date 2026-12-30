@@ -1,0 +1,201 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the named source for battle-entry counting, gift rows, selected-job anchors, message continuations or matching/native boundaries. Documentary review only.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific public source text; default-branch search used only to locate files"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "result": "Readable scoped player reference",
+    "statusCode": null,
+    "reason": "Read Japanese gift windows and per-worker/reset description; executable revision unspecified.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-fairy"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "result": "Readable scoped player reference",
+    "statusCode": null,
+    "reason": "Read village terminology and context; did not infer original code from colored-bar descriptions.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-fairy"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/",
+    "result": "Readable scoped player reference",
+    "statusCode": null,
+    "reason": "Read u/guiguipvn original count report and relevant visible replies. Ring counts disagree with pinned minima; platform/revision and matching initial anchors not established.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "gift-count-original-report"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/",
+    "result": "Readable scoped player reference",
+    "statusCode": null,
+    "reason": "Read Vg65 comment and surrounding visible discussion, separating comment author from Grey_Lady333 thread and Reddit hosting. Broader staffing advice not adopted.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "gift-count-starts-comment"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "result": "Access barrier",
+    "statusCode": 403,
+    "reason": "VegasDave guide lead surfaced in search. Direct web access failed and HTTP request returned 403; no public resource or unseen-guide comparison added.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Gift table indexed, but direct original page retrieval failed; not used as a newly inspected source.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://blog.livedoor.jp/azunanhahaha/archives/3029094.html",
+    "canonicalUrl": "https://blog.livedoor.jp/azunanhahaha/archives/3029094.html",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Japanese stat-item and gift-count lead; original page retrieval failed, so indexed mechanics not adopted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/README.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/README.md",
+    "result": "Existing map editor reidentified",
+    "statusCode": null,
+    "reason": "Read the current workspace/editor documentation. Already registered BOF3 Tools; no new editor, retail test or rebuilt game claimed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "English/Japanese map/editor searches plus GitHub repository search and actual documentation"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "result": "Existing map editor reidentified",
+    "statusCode": null,
+    "reason": "Read the current workspace/editor documentation. Already registered BOF3 Tools; no new editor, retail test or rebuilt game claimed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "English/Japanese map/editor searches plus GitHub repository search and actual documentation"
+  },
+  {
+    "originalUrl": "https://github.com/Fuindin/BreathOfFire3SaveEditor",
+    "canonicalUrl": "https://github.com/Fuindin/BreathOfFire3SaveEditor",
+    "result": "Save-state editor lead; not a verified map editor",
+    "statusCode": null,
+    "reason": "Read develop README and resolve head 92361908b242dbe58664a1d23e614a807f65bbb9. Describes USA DuckStation party/inventory edits; license, parser and runtime not checked in this pass. No package retrieved.",
+    "checkedOn": "2026-12-30",
+    "method": "Repository search and README inspection",
+    "repositoryId": 1464554984
+  },
+  {
+    "originalUrl": "https://github.com/DavidCouture/BOF3randomtools",
+    "canonicalUrl": "https://github.com/DavidCouture/BOF3randomtools",
+    "result": "Related source utility lead; map editing unverified",
+    "statusCode": null,
+    "reason": "Read root listing, interface.py and GPLv3 license text. Generic table/patch/extraction imports do not establish a BoF III map-editing interface. No code imported or run.",
+    "checkedOn": "2026-12-30",
+    "method": "Repository search, directory and selected source inspection",
+    "repositoryId": 686768734
+  }
+]

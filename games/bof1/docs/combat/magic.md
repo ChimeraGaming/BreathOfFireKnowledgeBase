@@ -64,6 +64,6 @@ The Japanese-language SFC guide [攻略大作戦: status and combat](https://way
 
 ## [1237] Remaining magic questions
 
-Complete spell-effect dispatch, casting order, AP deductions, all status selectors, element interactions and version comparisons remain open. The 80-entry bound above belongs to a host reader; it does not prove that every original effect or enemy action is represented by those rows. No battle, rebalance patch or original input was executed.
+The [status and casting consumers](status-and-casting.md) add selected original status stores, the guarded word AP subtraction and field-menu position tests. Complete spell-effect dispatch, casting order, AP affordability callers, all status selectors, element interactions and version comparisons remain open. The 80-entry bound above belongs to a host reader; it does not prove that every original effect or enemy action is represented by those rows. No battle, rebalance patch or original input was executed.
 
 [Combat index](index.md) | [Growth and drops](growth-and-drops.md) | [Item records](../items/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

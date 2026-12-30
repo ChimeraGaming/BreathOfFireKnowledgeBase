@@ -1,0 +1,39 @@
+[
+  {
+    "lastUpdate": null,
+    "downloads": null,
+    "sourceCode": null,
+    "verification": "partial",
+    "verifiedOn": "2026-12-30",
+    "id": "bof4-alltra-crops",
+    "name": "Growing Crops: original archived tests",
+    "author": "Alltra (reported experiments); second_advent (discussion); GameFAQs (host)",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618",
+    "category": "Player research",
+    "versions": [
+      "PlayStation-board reports; region and executable revision unstated"
+    ],
+    "platforms": [
+      "PlayStation, as listed by the board"
+    ],
+    "description": "Original reported crop outcomes and revised hypotheses, including a high-score drink result that the later USA spoil summary does not explain.",
+    "status": "Archived discussion; partial page access",
+    "license": "Discussion reuse permission not established; authors retain their text.",
+    "documentation": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618",
+    "limitations": [
+      "The first page was read. Initial content on the second page was served, but later retrieval failed, with HTTP 403 observed by a direct text request.",
+      "No reported test was reproduced; the posts distinguish actual outcomes from tentative point-value theories.",
+      "Alltra credits DXie’s earlier FAQ, whose body was unavailable for this comparison.",
+      "The displayed relative post ages do not establish exact publication dates."
+    ],
+    "related": [
+      "bof4-odin-recomp",
+      "bof4-herring-notes"
+    ],
+    "evidence": [
+      "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618",
+      "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618?page=1"
+    ]
+  }
+]

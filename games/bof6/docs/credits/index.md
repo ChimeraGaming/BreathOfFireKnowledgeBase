@@ -12,6 +12,8 @@ Capcom supplies the game announcements and developer testimony. DMM supplies its
 
 Sal Romano supplies the early Gematsu announcement. The Internet Archive supplies capture-index metadata, separately from Capcom's original website content. The December 2015 announcement credits 岸田メル, Mel Kishida, for its promotional visual; no republication license for that artwork is established here. [Credit beside the visual](https://www.4gamer.net/games/227/G022777/20151225080/).
 
+原孝則 conducted and structured the Social Game Info interview; 御簾納直彦 wrote it. 杉浦一徳 and 清川一郎 are its interviewees. 坂本ビス太 supplied the Famitsu event report. Capcom's reproduced feedback statement and the 4Gamer product catalogue retain their separate source roles. [Client and requirement references](../technical/client-and-requirements.md).
+
 ## [2902] Rights and scope
 
 Linked articles, game images, dialogue and software retain their owners' rights. No reuse license was established for these articles. Source links do not license copying their full text or game content. The resource records state each inspected scope and access limitation.

@@ -1,0 +1,124 @@
+[
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "No article reuse license established. Original text and game media retain their owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-client-interview",
+    "name": "EXE client and Android image-selection interview",
+    "author": "原孝則 (interview/structure); 御簾納直彦 (writer); 杉浦一徳 and 清川一郎 (interviewees); Social Game Info/gamebiz (publisher)",
+    "category": "Developer interview",
+    "lastUpdate": "2016-02-19",
+    "versions": [
+      "February 2016 developer testimony"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Developer account of the EXE choice and an earlier Android image-selection problem.",
+    "limitations": [
+      "Developer statements, not binary inspection or independent performance measurements."
+    ],
+    "originalUrl": "https://gamebiz.jp/news/157095",
+    "canonicalUrl": "https://gamebiz.jp/news/157095",
+    "documentation": "https://gamebiz.jp/news/157095",
+    "evidence": [
+      "https://gamebiz.jp/news/157095"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "No article reuse license established. Original text and game media retain their owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-event-requirements",
+    "name": "February event report and prerelease mobile requirements",
+    "author": "坂本ビス太 (report); Famitsu.com (publication); Capcom (event)",
+    "category": "Contemporary coverage",
+    "lastUpdate": "2016-02-04",
+    "versions": [
+      "4 February 2016 prerelease presentation"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "description": "Dated Android 4.2 and iOS 8.0/iPhone 5 requirements, before the platforms opened.",
+    "limitations": [
+      "Prerelease claims differ from the later Android catalogue; no client IDs or compatibility tests."
+    ],
+    "originalUrl": "https://www.famitsu.com/news/201602/04098795.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201602/04098795.html",
+    "documentation": "https://www.famitsu.com/news/201602/04098795.html",
+    "evidence": [
+      "https://www.famitsu.com/news/201602/04098795.html"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "No article reuse license established. Original text and game media retain their owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-android-catalogue",
+    "name": "Android product description dated 24 February 2016",
+    "author": "Capcom product description; 4Gamer (catalogue host)",
+    "category": "Technical documentation",
+    "lastUpdate": null,
+    "versions": [
+      "Description labeled 24 February 2016"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "description": "Advertised Android 4.1, 2 GB memory and device exclusions, retained beside the earlier threshold.",
+    "limitations": [
+      "The descriptive date is not a known page-update or binary timestamp."
+    ],
+    "originalUrl": "https://www.4gamer.net/games/256/G025658/",
+    "canonicalUrl": "https://www.4gamer.net/games/256/G025658/",
+    "documentation": "https://www.4gamer.net/games/256/G025658/",
+    "evidence": [
+      "https://www.4gamer.net/games/256/G025658/"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "No article reuse license established. Original text and game media retain their owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-test-feedback",
+    "name": "September 2015 Android test feedback",
+    "author": "Capcom (statement); 4Gamer (preservation host)",
+    "category": "Official announcement",
+    "lastUpdate": "2015-09-29",
+    "versions": [
+      "8-15 September 2015 Android test and later response"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "description": "Planned rendering, early progression and multiplayer changes, separately from later implementation claims.",
+    "limitations": [
+      "A feedback response is not a complete patch manifest or proof every planned change shipped."
+    ],
+    "originalUrl": "https://www.4gamer.net/games/256/G025658/20150929031/",
+    "canonicalUrl": "https://www.4gamer.net/games/256/G025658/20150929031/",
+    "documentation": "https://www.4gamer.net/games/256/G025658/20150929031/",
+    "evidence": [
+      "https://www.4gamer.net/games/256/G025658/20150929031/"
+    ]
+  }
+]

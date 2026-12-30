@@ -42,6 +42,8 @@ The notes describe a branch that would increase a drink ID at score 96 or more f
 
 This is an attributed control-flow conclusion, not proof that those items are unobtainable through every game system. The incomplete group quirk also prevents treating this chapter as a fully specified recipe calculator. [Branch-order discussion][crop].
 
+[Alltra's archived crop tests](profiles-and-reports.md#1823) report drink outcomes with high-value fish that the stated spoil cutoff does not explain. That source disagreement remains open; the summary above is not a reconciled native specification.
+
 ## [1805] The inn exposes player statistics
 
 Mario Petillo's 2008 guide says additional inn workers expose statistics. In a separate 2024 report, えくるあ describes two-/three-worker counters and reports that entering a fishing location increases its counter even without catching a fish, while empty or already-looted cabinet checks do not add to the cabinet-acquisition count. The report distinguishes resting from merely saving and from entering camp. [Original guide, Inn][guide], [original counter experiments][report].
@@ -50,7 +52,7 @@ These are player reports. えくるあ identifies play on PS Vita but not the un
 
 ## [1806] Other village systems remain open
 
-The [Master tracker](../masters/index.md#1603) scans twenty `0x28`-byte faerie records for present workers; that scan bound alone does not prove a population cap. The crop worker records above share its documented base, but full record meanings still need their consumers.
+The [Master tracker](../masters/index.md#1603) scans twenty `0x28`-byte faerie records for present workers; that scan bound alone does not prove a population cap. The crop worker records above share its documented base, but full record meanings still need their consumers. [New faerie profiles](profiles-and-reports.md#1821) add a separate base-stat table with an unfinished birth-delay description.
 
 Needed next: exact ripening arithmetic, worker attributes, complete group-selection branches, collection/reset order, job progression and native inn-counter callers. The two player guides provide context while retaining their own version and verification limits.
 

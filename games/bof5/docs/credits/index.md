@@ -18,6 +18,8 @@ The checkpoint reference separately credits The Bozos, boubou666 and Arzaroth, f
 
 The [navigation reference](../maps/index.md) credits The Bozos' warp and runtime research. Its bot source names `Onimusha_Recomp`'s `oni_bot.cpp` as its starting point. [Pixel Navigator's separate Android readers](../maps/tracking.md) are by ChimeraGaming, with GPL-3.0-only original project material and separate game-data/dependency rights.
 
+[Enemy route-search timing](../maps/route-timing.md) credits The Bozos' USA search observations and calibrated host replacement separately from PSI-Rockin's original PS2Tek hardware reference.
+
 The [save-picture reference](../save-data/pictures.md) also credits The Bozos' named original producers, save/checksum consumer observations and host rendering bridge. It does not claim those observations as new discoveries by this knowledge base.
 
 The [motion reference](../graphics/motion.md) credits The Bozos' source and separates spekkio-kun's original issue/confirmation from boubou666's technical explanation. No linked recording was reproduced or redistributed.

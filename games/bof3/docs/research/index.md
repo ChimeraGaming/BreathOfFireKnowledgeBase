@@ -2,7 +2,7 @@
 
 [Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
 
-This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. This guide covers III; the other four games have separate guides. Research is still in progress.
+This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. This guide covers III; the other five main games have separate guides. Research is still in progress.
 
 ## [2501] Sources and open questions
 
@@ -35,6 +35,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 [Casino rules and prize selection](../fairy-village/casino.md) cover the shared saved selector, both payout rows, early reveals, guess scoring and inventory-full behavior.
 
 [Fortune and record messages](../fairy-village/fortune-and-records.md) explain worker battle anchors, shared message choices, refresh callers and saved record counters.
+
+[Gift workers and battle counts](../fairy-village/gifts.md) add all reward windows, counted-entry timing, inventory continuation steps and an unresolved original player-report discrepancy.
 
 <!-- findings -->
 

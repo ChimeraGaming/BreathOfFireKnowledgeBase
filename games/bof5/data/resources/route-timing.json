@@ -1,0 +1,38 @@
+[
+  {
+    "lastUpdate": null,
+    "downloads": null,
+    "sourceCode": "https://github.com/PSI-Rockin/ps2tek",
+    "verification": "partial",
+    "verifiedOn": "2026-12-30",
+    "id": "ps2tek-ee-timers",
+    "name": "PS2Tek original EE timer reference",
+    "author": "PSI-Rockin and PS2Tek contributors",
+    "originalUrl": "https://psi-rockin.github.io/ps2tek/#eetimers",
+    "canonicalUrl": "https://psi-rockin.github.io/ps2tek/#eetimers",
+    "category": "Platform references",
+    "versions": [
+      "General PS2 hardware; USA Dragon Quarter use attributed separately"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Original counter/mode register reference used to decode the USA route-search timer setting, with the source pinned separately from the live site.",
+    "status": "Published reference",
+    "license": "No reuse license verified for the inspected upstream reference.",
+    "documentation": "https://psi-rockin.github.io/ps2tek/#eetimers",
+    "limitations": [
+      "Pinned source 1c9166066c3ab9ad089a4d12088acaa9476df4b6; last meaningful timer-section update date not established.",
+      "This is general hardware documentation, not original Dragon Quarter consumer research or proof of its regional behavior."
+    ],
+    "related": [
+      "bofdq-recomp",
+      "ps2tek-gs-ref"
+    ],
+    "evidence": [
+      "https://psi-rockin.github.io/ps2tek/#eetimers",
+      "https://github.com/PSI-Rockin/ps2tek/blob/1c9166066c3ab9ad089a4d12088acaa9476df4b6/index.html",
+      "https://github.com/PSI-Rockin/ps2tek"
+    ]
+  }
+]

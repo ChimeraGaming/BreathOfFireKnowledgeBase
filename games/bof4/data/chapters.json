@@ -54,6 +54,12 @@
     "status": "published"
   },
   {
+    "id": "1400",
+    "title": "Items and Crafting",
+    "path": "items/index.md",
+    "status": "published"
+  },
+  {
     "id": "1600",
     "title": "Master State and Counters",
     "path": "masters/index.md",

@@ -23,6 +23,7 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 | Physical consumers and additional community work | Live power/tier calculations, modifier widths, a preserved formula disagreement, zanto1's editor source, text-comparison/VWF projects and historical background-viewer guidance |
 | Recovery consumers | Negative HP results, guarded subtraction sites, party/enemy healing branches, group loops, revival resets, integer absorption and AP-restoration result differences |
 | Encounter-step consumers | Eligibility, incremented-count rate profiles, bit-row probability helper, first-member accessory priority, conditional state, level comparison and staged battle request |
+| Battle action-use consumers | Execution-time spell replacements, word AP costs, item reservation/decrement, probability-controlled retention and cleanup | Menu decisions, effect selectors and final application remain separate stages |
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
@@ -42,7 +43,7 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 | Shaman row semantics | [Original union consumers](../combat/shaman-union.md) establish index origins and selected arithmetic; all control-byte rows, negative cases and version comparisons remain open |
 | Full native-port fidelity | Broader upstream playthrough and interpreter/native comparisons with exclusions stated |
 | Patch combinations | Authors' compatibility documentation and versioned evidence for the exact order and input |
-| Complete battle effects | [Selected magic consumers](../combat/magic-damage.md) establish intermediates; remaining action dispatch, state-bit producers, ordinary AP deductions and final HP application need their own traces |
+| Complete battle effects | [Selected magic consumers](../combat/magic-damage.md) establish intermediates and [action use](../combat/action-use.md) adds ordinary AP deductions; complete dispatch, state-bit producers and final HP application still need their own traces |
 | Commercial release coverage | More primary regional dates, serials and revision histories |
 
 The original Data Crystal game page, some GameFAQs routes, ROMhacking.net editor page, Neoseeker guide and SNESdev pages were not readable through the available retrieval route. Their URLs and access observations remain in the internal candidate ledger. A retrieval failure does not establish that a resource is permanently dead. Useful leads named by inspected upstream provenance are credited as indirect sources, not published as independently verified guides.
@@ -66,5 +67,7 @@ The [recovery reference](../combat/recovery.md) narrows selected HP-application 
 The [encounter-step reference](../maps/encounter-steps.md) adds original rate progression and keeps native encounter/Smoke replacements separate. First-member accessory slot priority differs from the native all-party cancellation option. Fresh Run/Vigor searches supplied readable original Reddit and preserved forum reports, but the updated original GameFAQs discussion and Japanese monster-note routes remained inaccessible. Escape instructions, complete probability distributions and regional/GBA equivalents remain open.
 
 Fresh map/tilemap/editor searches also reached [Taihen's dated release announcement](../modding/index.md#2105) and TileBravo's actual README/package/license. A generic tile/hex editor does not establish II map-format support. The newly linked VWF topic's title was readable before body retries failed. No additional editing-capable II map tool was confirmed among the checked results.
+
+The [action-use reference](../combat/action-use.md) adds the $FFFF maximum-AP store, sign-bit affordability test, replacement metadata and item reservation/refund/cleanup paths. The item row's power and weight labels therefore need consumer-specific interpretation. All reservation callers, complete selector meanings and field/GBA equivalents remain open. The original Handbook, both known preservation routes and the updated Run discussion remained inaccessible; KWhazit's original page and the credited VG Resource walkthrough supplied narrower alternatives. Fresh SCR TEST/event-editor and Japanese map-tool searches reached a readable uncredited debug-viewer mirror, while original TCRF and printable routes failed. Neither that mirror nor memory/debug viewing establishes a game-map editor.
 
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

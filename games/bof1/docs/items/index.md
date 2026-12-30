@@ -75,6 +75,8 @@ The port's optional sorting, full-bag, comparison and take-off-gear features are
 
 The shared give hooks identify $94:EAAB as the stack-or-new-slot path and $94:EA6C as the count-in-place path, with the item word at direct-page $00/$01. Progress records can observe those entries, while other extensions can alter the give. A hook observation and the complete original routine have different evidential scope. [Give source](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_give.c), [original entry descriptions](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L14).
 
+The [status and casting reference](../combat/status-and-casting.md) adds the original shield-byte gate and attributed field-item entry contracts, separately from optional accessory protection and added Ryu spells.
+
 ## [1308] Version and catalogue limits
 
 RAM bag addresses, live member offsets, ROM record addresses and [save-file offsets](../save-data/index.md) are different locations. No direct save-file inventory mapping or GBA equivalent is established here.

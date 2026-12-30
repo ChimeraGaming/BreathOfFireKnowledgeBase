@@ -24,6 +24,7 @@ Initial Breath of Fire I technical survey, checked 30 December 2026. Findings cr
 | Physical inputs and weapon effects | Guarded hit/result entries and upstream original-code notes | Live ATK/DEF/target fields, boomerang iteration, AP-recovery paths, type bonuses and position-based field healing |
 | USA GBA state consumers | Named decompilation targets, their direct helpers and repository file placement | Gated IWRAM state, adjusted position query, callback initialization/countdown, live RAM setter and an unresolved duplicate-helper discrepancy |
 | USA SNES movement | Original step/follower commentary, guarded call/debug instructions and optional host predicates | Tile targets, distinct instruction widths, previous-step follower destinations and separate hold-B/follower redirections |
+| Status and action-use contracts | Original status, shield and AP instruction guards, plus field-menu/item annotations | Distinct fields and widths, list-position routes, special-command gates and separate native replacements |
 
 No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
 
@@ -52,6 +53,8 @@ The [attack-effect reference](../combat/attack-effects.md) distinguishes guarded
 The [GBA state reference](../engine/gba-state.md) adds named consumers beyond the dispatch candidates. A helper bundled beside a src target has its own named file under best, and two copies of another helper use different indices. Those differences prevent treating every bundled definition as a matching program. The query reader, coordinate units, scheduler timing and persistent serializer remain open. Fresh ABFE/map-editing and Japanese map/tool searches reidentified Go-Iowa's requested editor and a general reversing catalogue; no additional I map editor was confirmed among those results.
 
 The [SNES movement reference](../maps/movement.md) distinguishes original step/follower contracts from the native hold-B option. Full collision responses, special forms, event operands and escape consumers remain open. Fresh collision/tilemap/map-editor and Japanese editor searches reached the reversing catalogue's actual Breath of Fire section; its save editor and GBA disassembly entries did not establish an additional map editor. An original Act/escape guide retry remained inaccessible.
+
+The [status and casting reference](../combat/status-and-casting.md) adds sleep/silence stores, the Star shield byte gate and original word AP subtraction. Field menu indices, Ryu's display-only original list and Gobi's underwater gate remain distinct from optional changes. Full original item-handler bodies and AP affordability/reversion callers are still open. Novalia Spirit's original item guide, an alternative guide route and the escape-guide retry remained inaccessible. A newly read beta state-editor page explicitly lacks real-state verification and remains a candidate rather than a confirmed resource. ABFX/collision/event-editor searches reidentified Go-Iowa's requested tools, not an implemented map editor.
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 

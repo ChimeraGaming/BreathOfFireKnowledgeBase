@@ -100,5 +100,25 @@
         "credit": "GAME Watch / Impress editorial staff; contemporary daily digest."
       }
     ]
+  },
+  {
+    "id": "kioku-no-daiju",
+    "name": "Breath of Fire IV: Kioku no Daiju",
+    "platforms": [
+      "NTT DoCoMo i-mode"
+    ],
+    "description": "The third IV mobile action RPG, announced by Capcom for i-mode in 2011.",
+    "sources": [
+      {
+        "title": "Capcom mobile lineup and third IV action RPG announcement, April 28, 2011",
+        "url": "https://game.watch.impress.co.jp/docs/news/443123.html",
+        "credit": "石田賀津男 (report); GAME Watch / Impress (publication); Capcom (announced lineup)."
+      },
+      {
+        "title": "Contemporary announcement of Kioku no Daiju, April 29, 2011",
+        "url": "https://www.inside-games.jp/article/2011/04/29/48837.html",
+        "credit": "D (byline); Inside (publication); Capcom release coverage."
+      }
+    ]
   }
 ]

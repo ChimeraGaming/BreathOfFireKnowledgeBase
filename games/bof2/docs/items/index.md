@@ -20,8 +20,8 @@ The catalogue identifies 256 sixteen-byte item rows at 0x70000. code_03B606 mask
 | +$0A | 2 | Description pointer |
 | +$0C | 1 | Target/use/restriction switches |
 | +$0D | 1 | Equip mask |
-| +$0E | 1 | Power |
-| +$0F | 1 | Weight and equipment type bits |
+| +$0E | 1 | Catalogue power field; [battle retention input](../combat/action-use.md#1255) for the selected item-use path |
+| +$0F | 1 | Weight/type bits; a separate [battle effect selector](../combat/action-use.md#1257) masks its low five bits |
 
 Sources: [structure legend](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/STRUCTS.md), [index helper](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7435), [name reader](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16981).
 
@@ -64,7 +64,7 @@ Fionordequester's [forum notes](https://archive.vg-resource.com/thread-38347.htm
 
 ## [1308] Remaining item questions
 
-Normal stack limits, every item-effect dispatch, all temporary battle reservations, bank/storage behavior, invalid equipment paths and regional differences remain open. No complete catalogue or runtime test is implied by a sixteen-byte record definition.
+The [battle item-use reference](../combat/action-use.md#1254) traces selected reservation, retention and cleanup paths. Row +$0E controls the retention decision at that entry, so the catalogue's power label is not a universal meaning for every item consumer. Normal stack limits, all reservation callers, complete item-effect dispatch, bank/storage behavior, invalid equipment paths and regional differences remain open. No complete catalogue or runtime test is implied by a sixteen-byte record definition.
 
 The disassembly is GPL-3.0 and Painsong has no established top-level license in the inspected scope. These original summaries do not redistribute their code or game data.
 

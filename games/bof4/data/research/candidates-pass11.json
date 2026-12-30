@@ -1,0 +1,119 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Pinned native-path notes inspected",
+    "statusCode": null,
+    "reason": "Followed the junk-smith state, recipe priorities and armor summary. The crop section still omits the full timer and group-quirk branches.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Faerie%20Village/Initialization.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Faerie%20Village/Initialization.md",
+    "result": "Pinned original note inspected",
+    "statusCode": null,
+    "reason": "Read base-profile structure, stated weights, overlay-specific file locations and unfinished birth-delay description.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Ershin%27s%20Special%20Armor.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Ershin%27s%20Special%20Armor.md",
+    "result": "Pinned original note inspected",
+    "statusCode": null,
+    "reason": "Read Defender/Quicksilver BTLMOVE locators and preserve the turn-start versus later battle-start wording disagreement.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Breath%20of%20Fire%20IV.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Breath%20of%20Fire%20IV.md",
+    "result": "Pinned scope/conventions inspected",
+    "statusCode": null,
+    "reason": "The collection states USA scope unless otherwise noted; its hexadecimal display convention is not a blanket endianness declaration.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/plaught-armor/bof4-recomp/commits/main",
+    "canonicalUrl": "https://api.github.com/repos/plaught-armor/bof4-recomp/commits/main",
+    "result": "Source pin rechecked",
+    "statusCode": null,
+    "reason": "The branch still resolves to 8906ac0181269f2f9845b8f4d2cd9e44de643fc4; no newer crop-consumer document was supplied by this check.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/village.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/village.odin",
+    "result": "Alternative source inspected",
+    "statusCode": null,
+    "reason": "Despite its filename, this file concerns the restored test town and translated text, not the missing crop timer implementation. No game-derived text is copied here.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618",
+    "result": "Original first-page reports inspected",
+    "statusCode": null,
+    "reason": "Read Alltra’s test outcomes/settings and second_advent’s evolving hypotheses. Preserve the DXie starting-source credit without certifying the unavailable FAQ.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-alltra-crops"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618?page=1",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618?page=1",
+    "result": "Partial access; later retry blocked",
+    "statusCode": 403,
+    "reason": "Initial replies were served, but a later attempt to inspect the ratio/timing posts failed. A direct text-only request returned HTTP 403; those later claims are not adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-alltra-crops"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/80010235",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/80010235",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "The later crop-theory thread body could not be retrieved. Search excerpts are leads only; no recipe or author claim was promoted.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196818-breath-of-fire-iv/faqs/10199",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196818-breath-of-fire-iv/faqs/10199",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Followed the earlier FAQ credited by Alltra, but the body remained unavailable; this did not establish its detailed formulas.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire4/faqs/23672-breath-of-fire-iv-e.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire4/faqs/23672-breath-of-fire-iv-e.html",
+    "result": "Alternative guide access barrier",
+    "statusCode": null,
+    "reason": "The alternative indexed guide could not be retrieved; no unseen smith recipe or author-alias equivalence was adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Existing map editor source rechecked",
+    "statusCode": null,
+    "reason": "Fresh queries included BOF4 map editor GitHub and Breath of Fire IV map editor modding tool. The actual field editor still paints RAM and persists .edit records; no additional editing-capable project was confirmed among checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

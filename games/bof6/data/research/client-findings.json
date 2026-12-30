@@ -1,0 +1,67 @@
+[
+  {
+    "id": "BOFVI-015",
+    "subject": "Producer explains the Windows EXE choice",
+    "version": "February 2016 developer testimony",
+    "source": [
+      "https://gamebiz.jp/news/157095"
+    ],
+    "observation": "杉浦一徳 contrasts VI with experience on another browser game when explaining the EXE client. This does not establish a playable browser edition of VI.",
+    "method": "Read attributed document bodies, publication/description dates and source roles; compare dated claims without processing game files.",
+    "confidence": "Documentary evidence; no client or runtime verification",
+    "limitations": [
+      "No binary revision, engine implementation or asset layout inferred.",
+      "Historical requirements do not establish present-day playability of the closed service."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-016",
+    "subject": "High-resolution Android test devices reportedly selected PC images",
+    "version": "February 2016 account of the earlier Android test",
+    "source": [
+      "https://gamebiz.jp/news/157095"
+    ],
+    "observation": "The producer reports that some Android devices selected PC image data and slowed processing; he says the issue was corrected. Asset headers, dimensions, selection rules and measurements remain unknown.",
+    "method": "Read attributed document bodies, publication/description dates and source roles; compare dated claims without processing game files.",
+    "confidence": "Documentary evidence; no client or runtime verification",
+    "limitations": [
+      "No binary revision, engine implementation or asset layout inferred.",
+      "Historical requirements do not establish present-day playability of the closed service."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-017",
+    "subject": "Advertised Android thresholds differ between dated sources",
+    "version": "February 2016 prerelease event and launch-dated catalogue",
+    "source": [
+      "https://www.famitsu.com/news/201602/04098795.html",
+      "https://www.4gamer.net/games/256/G025658/"
+    ],
+    "observation": "The event report lists Android 4.2 or later. The product description labeled 24 February lists 4.1 or later, at least 2 GB memory and device exclusions. No client identifiers resolve the difference.",
+    "method": "Read attributed document bodies, publication/description dates and source roles; compare dated claims without processing game files.",
+    "confidence": "Documentary evidence; no client or runtime verification",
+    "limitations": [
+      "No binary revision, engine implementation or asset layout inferred.",
+      "Historical requirements do not establish present-day playability of the closed service."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-018",
+    "subject": "Test feedback records intended changes rather than client revisions",
+    "version": "September 2015 Android test response",
+    "source": [
+      "https://www.4gamer.net/games/256/G025658/20150929031/"
+    ],
+    "observation": "Capcom promised rendering, early progression and multiplayer changes after the test. The statement does not supply patch IDs or prove that every plan shipped.",
+    "method": "Read attributed document bodies, publication/description dates and source roles; compare dated claims without processing game files.",
+    "confidence": "Documentary evidence; no client or runtime verification",
+    "limitations": [
+      "No binary revision, engine implementation or asset layout inferred.",
+      "Historical requirements do not establish present-day playability of the closed service."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

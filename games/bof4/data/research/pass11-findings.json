@@ -1,0 +1,103 @@
+[
+  {
+    "id": "BOFIV-099",
+    "subject": "Junk smith separates selected ingredients, result and delivery",
+    "version": "IV USA PlayStation; plaught-armor 8906ac0 and Red Herring f668731 as cited",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-junk-smith",
+    "observation": "The AREAS013 overlay stores three selected IDs at state 0x801F4388 +8/+10/+12. The notes identify input removal at 0x801F1D80, recipe 0x801F16F4 and delivery 0x801F1F28; result +2 equal to 0xFF gives armor 48 instead.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "Native routine bodies and invalid-input cases were not independently reproduced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "AREAS013 ov_801f0800_444; live state 0x801F4388"
+  },
+  {
+    "id": "BOFIV-100",
+    "subject": "Junk recipe checks failure before useful pairs",
+    "version": "IV USA PlayStation; plaught-armor 8906ac0 and Red Herring f668731 as cited",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-junk-smith",
+    "observation": "The four-byte ingredient table describes three plain and four elemental junk IDs. Ordered recipe rules reject three different plains, three elements or an opposing pair before testing compatible elements, mixed plains and duplicate ingredients. The note reports ingredient-order independence and an 84-multiset check.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "The multiset check is the original researcher’s report; no recipe enumerator or game runtime was executed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Recipe table 0x801F421C"
+  },
+  {
+    "id": "BOFIV-101",
+    "subject": "Duplicate ingredients can reach different armor tiers",
+    "version": "IV USA PlayStation; plaught-armor 8906ac0 and Red Herring f668731 as cited",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-junk-smith",
+    "observation": "The documented rule order implies three Iron Scraps give armor 56, two Iron Scraps plus Glass Shard give 63, and two Burnt Plugs plus Glass Shard give 66. A wind/fire/plain combination gives 49, but adding a third element instead triggers failure.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "These are deductions from the cited ordered table, not independent gameplay observations."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-102",
+    "subject": "Original armor-trigger summaries disagree on timing",
+    "version": "IV USA PlayStation; plaught-armor 8906ac0 and Red Herring f668731 as cited",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-junk-smith",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Ershin%27s%20Special%20Armor.md"
+    ],
+    "observation": "Red Herring identifies Defender Barrier and Quicksilver Speed sites in BTLMOVE at file offsets 0x5B5C/0x5B6C and RAM 0x801CDB5C/0x801CDB6C, describing the player-turn start. The later smith summary calls them battle-start effects. The exact trigger sequence is unresolved.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "The two wording scopes are retained; these locators do not settle whether or how often the automatic effects recur."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-103",
+    "subject": "Faerie base profiles have distinct RAM and file origins",
+    "version": "IV USA PlayStation unless stated otherwise; Red Herring f668731",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Faerie%20Village/Initialization.md",
+    "observation": "The note locates a four-byte probability/Endurance/Knowledge/Style table at RAM 0x800FF024 and seven AREAE/AREAS whole-file offsets. Identical RAM addresses do not imply equal EMI file offsets.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "The profile-selection caller, archive revisions and other regions are not supplied by this short note."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x800FF024"
+  },
+  {
+    "id": "BOFIV-104",
+    "subject": "Stated birth-profile weights do not define birth timing",
+    "version": "IV USA PlayStation unless stated otherwise; Red Herring f668731",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Faerie%20Village/Initialization.md",
+    "observation": "The table lists six base profiles at 15% each and two at 5%, including all-150 and low-stat profiles. It labels base values, while its opening battle-delay description is unfinished. Encoded probability thresholds and later stat progression are not specified.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "No birth-delay equation, temperament mapping or final-stat distribution is inferred."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-105",
+    "subject": "Reported high-value crop drinks conflict with the stated spoil cutoff",
+    "version": "Alltra’s PlayStation-board report has unstated region/revision; compare USA notes at 8906ac0",
+    "source": [
+      "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-faerie-village-crop"
+    ],
+    "observation": "Alltra posts 2/8 report Acheron plus Bird Drop and an empty slot yielding eight Target Seeds or one Dark Draught. The USA note assigns Acheron value 64 but says score 16 clears spoil. Those statements do not explain the drink result together; source and version disagreement remains open.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "Alltra describes two 255-stat workers on Hard with different temperaments/hearts; this was not reproduced.",
+      "second_advent’s evolving hypotheses and the thread’s credited DXie FAQ are not treated as verified formulas."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

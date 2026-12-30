@@ -1,0 +1,68 @@
+[
+  {
+    "id": "gift-count-original-report",
+    "name": "Original Gift Shop battle-count report",
+    "author": "u/guiguipvn",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/mky18p/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/",
+    "category": "Community discussion",
+    "versions": [
+      "Breath of Fire III; platform, region and revision not stated"
+    ],
+    "platforms": [
+      "Unspecified"
+    ],
+    "description": "Original player count report and relevant visible replies; its ring counts differ from the checked US source table.",
+    "verification": "partial",
+    "status": "Historical discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established. Reddit hosting does not transfer authorship.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/",
+    "limitations": [
+      "Exact posting/update date not established from relative display.",
+      "Report conditions and discrepancy not independently reproduced; hidden replies not reviewed."
+    ],
+    "related": [
+      "gift-count-starts-comment"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/"
+    ]
+  },
+  {
+    "id": "gift-count-starts-comment",
+    "name": "Gift battle-start and escape explanation",
+    "author": "Vg65",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/",
+    "category": "Community discussion",
+    "versions": [
+      "Breath of Fire III; platform, region and revision not stated"
+    ],
+    "platforms": [
+      "Unspecified"
+    ],
+    "description": "Vg65 comment explains the 77 Coupons exception and counting starts including escapes. The surrounding thread was posted by Grey_Lady333.",
+    "verification": "partial",
+    "status": "Community reference",
+    "lastUpdate": null,
+    "license": "No reuse license established. Comment author is separate from thread author and Reddit host.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/",
+    "limitations": [
+      "Selected comment and surrounding visible discussion inspected, not the entire thread.",
+      "Staffing/food advice and regional scope not independently verified; exact update date unknown."
+    ],
+    "related": [
+      "gift-count-original-report"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/"
+    ]
+  }
+]

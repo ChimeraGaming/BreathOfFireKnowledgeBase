@@ -1,0 +1,78 @@
+[
+  {
+    "originalUrl": "https://gamebiz.jp/news/157095",
+    "canonicalUrl": "https://gamebiz.jp/news/157095",
+    "result": "Readable document body",
+    "statusCode": null,
+    "reason": "Developer statements, not binary inspection or independent performance measurements.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-client-interview",
+    "method": "Web retrieval; inspected selected body, date and attribution. HTTP status not exposed by this retrieval."
+  },
+  {
+    "originalUrl": "https://www.famitsu.com/news/201602/04098795.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201602/04098795.html",
+    "result": "Readable document body",
+    "statusCode": null,
+    "reason": "Prerelease claims differ from the later Android catalogue; no client IDs or compatibility tests.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-event-requirements",
+    "method": "Web retrieval; inspected selected body, date and attribution. HTTP status not exposed by this retrieval."
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/256/G025658/",
+    "canonicalUrl": "https://www.4gamer.net/games/256/G025658/",
+    "result": "Readable document body",
+    "statusCode": null,
+    "reason": "The descriptive date is not a known page-update or binary timestamp.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-android-catalogue",
+    "method": "Web retrieval; inspected selected body, date and attribution. HTTP status not exposed by this retrieval."
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/256/G025658/20150929031/",
+    "canonicalUrl": "https://www.4gamer.net/games/256/G025658/20150929031/",
+    "result": "Readable document body",
+    "statusCode": null,
+    "reason": "A feedback response is not a complete patch manifest or proof every planned change shipped.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-test-feedback",
+    "method": "Web retrieval; inspected selected body, date and attribution. HTTP status not exposed by this retrieval."
+  },
+  {
+    "originalUrl": "https://onlinegame-pla.net/breath-of-fire/",
+    "canonicalUrl": "https://onlinegame-pla.net/breath-of-fire/",
+    "result": "Readable secondary alternative",
+    "statusCode": null,
+    "reason": "Its browser-game wording conflicts with developer testimony. Windows hardware figures lack a verified original requirement notice; not adopted as a primary specification.",
+    "checkedOn": "2026-12-30",
+    "method": "Source and alternative-lead review; no client packages or media fetched."
+  },
+  {
+    "originalUrl": "https://www.gamer.ne.jp/news/201602040072/",
+    "canonicalUrl": "https://www.gamer.ne.jp/news/201602040072/",
+    "result": "Readable event alternative",
+    "statusCode": null,
+    "reason": "Contemporary overview read; no engine, packet or binary layout established.",
+    "checkedOn": "2026-12-30",
+    "method": "Source and alternative-lead review; no client packages or media fetched."
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/",
+    "result": "Readable PC catalogue",
+    "statusCode": null,
+    "reason": "No original Windows requirement notice or client fingerprint established from the inspected description.",
+    "checkedOn": "2026-12-30",
+    "method": "Source and alternative-lead review; no client packages or media fetched."
+  },
+  {
+    "originalUrl": "https://www.bof6.jp/feedback/",
+    "canonicalUrl": "https://www.bof6.jp/feedback/",
+    "result": "Historical source link",
+    "statusCode": null,
+    "reason": "Original address identified in Capcom reproduced statement; not promoted to a readable original or fetched as game content.",
+    "checkedOn": "2026-12-30",
+    "method": "Source and alternative-lead review; no client packages or media fetched."
+  }
+]

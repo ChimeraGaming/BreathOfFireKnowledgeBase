@@ -1,0 +1,140 @@
+[
+  {
+    "id": "BOFII-079",
+    "subject": "Spell execution can substitute an action before AP deduction",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1519",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1558"
+    ],
+    "observation": "code_020A45 copies actor +$6F to work $43 and actor +$6E to $42 before indexed dispatch. code_020A7F indexes the selected spell. When row +$0E & $7F is zero and actor +$6C & $20 is nonzero, it replaces work $43 with spell $3B, reindexes and jumps directly to effect setup, skipping the AP-subtraction block.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Complete status-bit names/producers and all action callers remain open.",
+      "This is execution behavior, separate from prior menu eligibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020A45; code_020A7F",
+    "address": "CPU 0xC20A45; 0xC20A7F"
+  },
+  {
+    "id": "BOFII-080",
+    "subject": "Ordinary cost deduction has an FFFF sentinel and a sign-bit failure test",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1573",
+      "https://kwhazit.ucoz.net/trans/BoF2/magic.html"
+    ],
+    "observation": "loc_020A9E loads maximum AP at actor +$4E in sixteen-bit mode. $FFFF branches directly to storing $FFFF at current AP +$4C. Otherwise it subtracts the row +8 cost word from current AP; a sign-bit-set result selects spell $09 and current AP 0, while other results are stored as computed. The test is BPL rather than unsigned carry. KWhazit separately identifies ordered spell $09 as the internal insufficient-AP effect.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "The sign branch cannot be generalized as unsigned saturation over every abnormal u16 input.",
+      "Special-effect drains, field casting and GBA/regional equivalents need separate consumers.",
+      "KWhazit's English-image offset convention remains separately documented."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_020A9E; loc_020AC0",
+    "address": "CPU 0xC20A9E; actor-relative +0x4C/+0x4E"
+  },
+  {
+    "id": "BOFII-081",
+    "subject": "Effect setup follows the substituted spell row",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1593"
+    ],
+    "observation": "loc_020AC5 copies resulting spell row +$0C to work $4A. Row +$0D bit 0 plus global $0098 bit $20 can set $0E65 = 1. Row +$0B bit 7 later sets work $2D bit $10. The same path calls code_02C36D with A = $0E and sets returned work +$2B to 6, while item setup uses 10. Failure replacement can therefore change onward metadata.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "No complete visual-flag meaning, effect map or battle-state enum is established.",
+      "Final HP/status application is a later stage."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_020AC5; loc_020ADF; code_020AFD",
+    "address": "CPU 0xC20AC5; 0xC20ADF"
+  },
+  {
+    "id": "BOFII-082",
+    "subject": "Battle item selection writes a reservation and decrements the packed count byte",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L9560"
+    ],
+    "observation": "code_0241A1 copies work $0E/$0F as a bag-byte offset to actor +$89/+$8A and decrements the whole high byte at $7E:5061 + offset before later effect execution. The offset is not an item ID. Existing packed-word consumers identify its low nibble as quantity.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Preceding normal-count validity checks and every reservation caller remain open.",
+      "Whole-byte decrement must not be treated as a safe parser rule for arbitrary malformed counts."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_0241A1",
+    "address": "CPU 0xC241A1; WRAM 0x7E5061 + reserved offset"
+  },
+  {
+    "id": "BOFII-083",
+    "subject": "Item execution can refund the reservation using a probability byte",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1623"
+    ],
+    "observation": "code_020AFD skips bag access for sign-bit-set reserved offsets. Otherwise category mask $30 in the entry high byte causes an increment refund. With those bits clear, item-row +$0E is passed to code_0064A6: zero refunds by increment; nonzero keeps the previous decrement. It then writes $FFFF to reservation +$89/+$8A. This gives row +$0E a probability-control role in this consumer.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "All item-specific values and the random generator's distribution remain unmeasured.",
+      "The existing chance helper's N/64 interpretation requires a uniform six-bit draw.",
+      "The sign skip is not arbitrary-offset validation."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020AFD; loc_020B20; loc_020B2C",
+    "address": "CPU 0xC20AFD; 0xC20B20; 0xC20B2C"
+  },
+  {
+    "id": "BOFII-084",
+    "subject": "Selected-actor and four-block cleanup restore outstanding item counts",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L615",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1865"
+    ],
+    "observation": "loc_020400 clears action +$6E when it equals $06, restores one high-byte count for a nonnegative reserved offset and clears that reservation to $FFFF. loc_020C97 visits $1000, $10A0, $1140 and $11E0; for a nonzero work-block first byte and reservation not $FFFF, it increments the bag high byte and clears the reservation. It then calls code_03B613 for zero-count cleanup. The predicates differ: sign test versus equality with $FFFF.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Every caller's visible cancellation/outcome condition remains unassigned.",
+      "These restoration branches do not prove safe behavior for malformed reservation words."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_020400; loc_020C97; loc_020CC3",
+    "address": "CPU 0xC20400; 0xC20C97; 0xC20CC3"
+  },
+  {
+    "id": "BOFII-085",
+    "subject": "Item use has a separate effect-selector branch and two raw-ID exceptions",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1643"
+    ],
+    "observation": "After clearing the reservation, code_020AFD uses work $43 as item ID. IDs $5C-$B2 select item-row +$0F & $1F; IDs at least $B3 retain initially zero $4A on this branch. Lower IDs ordinarily use the same masked lookup, except $35 selects table [1,4,8,2] using Random() & 3 and $3C selects $40. These raw selectors are not item names or a full effect map.",
+    "method": "Pinned source and selected original instruction contracts inspected; no game input or upstream execution.",
+    "confidence": "High for cited source behavior; gameplay not independently reproduced",
+    "limitations": [
+      "Uniformity of the two-bit draw and all selector consumers remain unmeasured.",
+      "Malformed IDs and every later metadata read remain outside the established normal-use scope."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_020B2C; loc_020B47; loc_020B5E; binary_020B8C",
+    "address": "CPU 0xC20B2C; 0xC20B47; table 0xC20B8C"
+  }
+]

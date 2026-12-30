@@ -47,7 +47,7 @@ The inn's first worker gets the service label; later workers get `0xC000 | ordin
 
 `g_PlayClock` aliases the saved clock. The five listed counters are `u32` fields. These offsets belong to `SaveData`, rather than an exported memory-card wrapper or an actor record. [Save declarations][save], [aliases][aliases].
 
-These readers do not increment the counters or reset a job anchor. Their labels do not establish that every fight, item addition or interaction counts. [Chest/search writers](../scripting/flags.md#2028) and [casino gross-payment accounting](casino.md#1898) show why each producer needs its own interpretation. The complete dialogue dispatch and fishing-session writers remain open.
+These readers do not increment the counters or reset a job anchor. Their labels do not establish that every fight, item addition or interaction counts. [Battle-entry counting](gifts.md#1804), [chest/search writers](../scripting/flags.md#2028), [casino gross-payment accounting](casino.md#1898) and [fishing-session entry](../fishing/mechanics.md#1731) show why each producer needs its own interpretation. Complete dialogue dispatch and all counter producers remain open.
 
 ## [1876] Sources and remaining questions
 

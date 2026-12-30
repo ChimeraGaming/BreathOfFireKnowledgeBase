@@ -1,0 +1,42 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c",
+    "result": "Selected original contracts and separate optional replacements inspected",
+    "statusCode": null,
+    "reason": "Cross-read src/bof_definitive.c and recomp/bank03.cfg, bank04.cfg and bank07.cfg. Original status, shield, AP and field-menu guards are documented separately from replacement source. The guessed src/bof_balance.c route returned 404 at this pin; the actual source tree supplied bof_debalance.c.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/62514",
+    "canonicalUrl": null,
+    "result": "Original item-guide request failed",
+    "statusCode": null,
+    "reason": "Novalia Spirit's original item guide was reidentified while checking item/status consumers. Its body could not be read; the attempted https://www.neoseeker.com/breath-of-fire/faqs/62514-item.html route also failed, with no canonical mirror established. No item effects or formulas were adopted from excerpts.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/79710",
+    "canonicalUrl": null,
+    "result": "Original escape-guide retry failed",
+    "statusCode": null,
+    "reason": "The original 3vrB257A5gq3fg guide remained inaccessible. Escape/Act searches and primary-source alternatives did not establish a complete original escape consumer; that gap remains open.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "canonicalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "result": "Original map/event-editor proposal rechecked",
+    "statusCode": null,
+    "reason": "ABFX, collision-editor, SFC map-editor and Japanese map/tool searches reidentified Go-Iowa's September 30, 2012 proposal. The original post requests map and adventure/event editors. It does not provide an implemented editor. The reversing catalogue and Tony Hedstrom listings still have different save/disassembly/general-editor scopes.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://johnssaveeditors.com/games/breath-of-fire/",
+    "canonicalUrl": "https://johnssaveeditors.com/games/breath-of-fire/",
+    "result": "Additional beta state-editor lead, not a map editor",
+    "statusCode": null,
+    "reason": "The actual page describes Snes9x .000-.009 states rather than battery saves and says no real state has yet been tried. It lists party fields and quantities capped at 9. Creator identity, source, license, format implementation and fixture behavior were not checked, so it is not added as a confirmed public resource.",
+    "checkedOn": "2026-12-30"
+  }
+]

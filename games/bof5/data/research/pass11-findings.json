@@ -1,0 +1,86 @@
+[
+  {
+    "id": "DQ-081",
+    "subject": "Native enemy route search is reported to share work across frames",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md#frame-timing-2026-12-05",
+    "observation": "The notes identify Route_check at 0x1DCF80 and thirteen Timer 0 reads in route_ck000..route_ck040. Ten budget checks suspend work at count 193 or above; three store a starting count. Search progress survives in live EE work words.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "This is attributed native-path research; the full node/search algorithm and real-PS2 traces were not independently checked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "addresses": [
+      "Route_Vcnt 0x2BB128",
+      "Route_data_max 0x2BB12C",
+      "0x51E598",
+      "0x51E59C",
+      "0x51E5A0"
+    ]
+  },
+  {
+    "id": "DQ-082",
+    "subject": "Reported Timer 0 mode can be decoded independently of the host model",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md#frame-timing-2026-12-05",
+      "https://github.com/PSI-Rockin/ps2tek/blob/1c9166066c3ab9ad089a4d12088acaa9476df4b6/index.html"
+    ],
+    "observation": "The notes report main resetting T0_COUNT each frame and setting mode 0x8B. PS2Tek’s clock bits, enable bit and gate-enable bit decode that mode as enabled HBLANK counting with gating disabled. This interpretation concerns hardware registers, not route-node fields.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "General PS2 register documentation does not prove the game’s original search algorithm or PAL/Japanese settings."
+    ],
+    "verifiedOn": "2026-12-30",
+    "addresses": [
+      "T0_COUNT 0x10000000",
+      "T0_MODE 0x10000010"
+    ]
+  },
+  {
+    "id": "DQ-083",
+    "subject": "Thirteen native instruction sites feed one host route counter",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md#frame-timing-2026-12-05"
+    ],
+    "observation": "nativeInstruction sends thirteen original read sites from 0x1DD764 through 0x1DF19C to routeTimer and stores its answer in register 3. The frame-reset hook at 0x124854 is separate from the Route_check entry hook at 0x1DCF80.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "The native budget/store roles are attributed to the notes; host registration alone does not reproduce the original instructions."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-084",
+    "subject": "Checkpoint calibration is not a hardware scanline equation",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+    "observation": "For ordinary finite settings, routeTimer clamps B+K*checkpoints/1000 to 0..65535 and converts it to an integer; defaults are K 2.5 and B 0. Exact mode engine instead reads the engine Timer 0 value masked to sixteen bits. The default model deliberately prevents wraparound.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "Checkpoints are host progress units. This is a port replacement, not a native route or clock formula.",
+      "Malformed or non-finite environment settings were not evaluated."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "routeTimer; probeFrame"
+  },
+  {
+    "id": "DQ-085",
+    "subject": "Reported turn-start calibration has bounded comparison coverage",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md#frame-timing-2026-12-05",
+    "observation": "The authors attribute differing enemy search progress per frame to the engine’s cycle estimates and polling treatment, then calibrate a replacement against selected PCSX2 battles. They retain real-PS2 timing uncertainty and later movement-related action differences.",
+    "method": "Read the cited original notes, discussion or pinned consumer; distinguish reported native behavior, source interpretation and host policy.",
+    "confidence": "Source observation or attributed report within the stated scope",
+    "limitations": [
+      "The guide did not run those comparisons; selected emulator agreement does not certify all navigation, timing or regions."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

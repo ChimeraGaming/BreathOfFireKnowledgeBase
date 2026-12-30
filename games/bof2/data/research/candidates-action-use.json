@@ -1,0 +1,50 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "result": "Original casting and item-reservation consumers inspected",
+    "statusCode": null,
+    "reason": "Traced code_020A45, code_020A7F, code_020AFD, code_0241A1 and selected cleanup paths. Word AP costs, sign tests, sentinel handling, bag reservation, refund decisions and raw effect selectors retain their exact USA source scope.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+    "result": "Original complementary spell research read",
+    "statusCode": null,
+    "reason": "The ordered spell list identifies the internal insufficient-AP entry. Its byte-14 discussion distinguishes displayed all-AP costs from actual drains and preserves unknown flags. Ben Siron's background credit and the unresolved English-image offset convention remain explicit.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
+    "canonicalUrl": null,
+    "result": "Original Handbook retry failed",
+    "statusCode": null,
+    "reason": "Ben Siron's original guide could not be read. Direct alternatives https://andaplus.com/games/index.php?catid=429&id=4876%3Abreath-of-fire-2-by-ben-siron&view=article and https://andaplus.com/game/index.php/en/?catid=585&id=3078&view=article also failed. KWhazit's accessible original research and pinned disassembly supplied bounded alternatives; no unseen Handbook text was imported.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/78812056?page=1",
+    "canonicalUrl": null,
+    "result": "Original Run-formula discussion retry failed",
+    "statusCode": null,
+    "reason": "The original discussion remained inaccessible. The preserved VG Resource walkthrough was readable and explicitly credits Nitrodon and Ben Siron, but its retranslation reports were not substituted for an untraced original escape routine.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://tcrf.net/Breath_of_Fire_II",
+    "canonicalUrl": null,
+    "result": "Original debug-page requests failed",
+    "statusCode": null,
+    "reason": "Fresh SCR TEST, event-editor, map-editor and Japanese tool searches found an unattributed mirror describing debug map/collision viewing. The TCRF game-page route and https://tcrf.net/index.php?title=Breath_of_Fire_II&printable=yes both failed. The mirror's original provenance remains unchecked; it does not establish a map editor, and no mirror claim was promoted to verified original research.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://basefasr153.weebly.com/breath-of-fire-ii.html",
+    "canonicalUrl": "https://basefasr153.weebly.com/breath-of-fire-ii.html",
+    "result": "Readable debug-viewer lead with unresolved provenance",
+    "statusCode": null,
+    "reason": "The actual page reproduces material about debug map tests, sprite viewing and memory editing, but original contributor credit and revision were not established. Its broad online-game introduction and mixed content do not authenticate the technical material. The original TCRF route remained inaccessible; this source is not added to the public resource directory.",
+    "checkedOn": "2026-12-30"
+  }
+]

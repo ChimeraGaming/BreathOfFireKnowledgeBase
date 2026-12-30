@@ -13,6 +13,8 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Shared research/resource navigation, a source directory by subject and a sitemap.
 - I movement/follower notes, II counted encounters, III rest/willpower and Fairy fortune/record messages, IV recovery and village crops, and Dragon Quarter motion transitions.
 - Release-history pages for I-V, with official port and digital-release references kept separate from technical input records.
+- I status/casting consumers, II action-use accounting, III gift workers, IV smith/birth-profile notes and Dragon Quarter route-search timing.
+- VI developer testimony and dated compatibility reports, plus the official Kioku no Daiju mobile announcement and selected i-mode system references.
 
 ### Changed
 

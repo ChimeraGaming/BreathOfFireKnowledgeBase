@@ -80,6 +80,8 @@ The result table grants two items for nibble 2 and one for nibbles 3 and 4. The 
 
 ## [1829] Gift collection
 
+The [gift-worker reference](gifts.md) adds the full item windows, counted-battle writer and scene/inventory continuations.
+
 The gift handler scans the 20 threshold rows against battles since the selected worker's anchor, then chooses the last unlocked row. No elapsed battle means no unlocked row. Only successful item insertion resets that worker's anchor. Inventory failure follows the full-inventory message path instead. This differs from independently adding a reward on every elapsed threshold. [Source: gift handler](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L357-L389), [threshold records](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L284-L305).
 
 ## [1830] Assignment, room changes, and construction

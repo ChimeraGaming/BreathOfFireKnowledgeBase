@@ -1,0 +1,102 @@
+[
+  {
+    "id": "GIFT-001",
+    "subject": "Shared battle count advances at entry rather than victory",
+    "version": "USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L157-L186",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c"
+    ],
+    "observation": "Game_UpdateField increments saved u32 battle_count in the GAME_REQUEST_BATTLE branch before any result. The inspected result module does not decrement it; this supports escaped-battle counting without claiming every script path or save reload.",
+    "method": "Read pinned Raúl Correia and contributors source, caller, declarations and continuation tables; no game runtime.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime used.",
+      "Full interaction dispatch, saved/loaded counter history and regional/PSP equivalence remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/engine/state/mode/game_update.c",
+    "function": "Game_UpdateField"
+  },
+  {
+    "id": "GIFT-002",
+    "subject": "Gift row layout and narrow reward windows",
+    "version": "USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L284-L305",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L37-L44",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h"
+    ],
+    "observation": "Twenty four-byte rows contain a u16 threshold, u8 item ID and u8 category. Coupons is category 3 / item 27 at exactly 77; Shaman's Ring is category 3 / item 25 at 201-499; Spirit Ring is category 3 / item 26 from 500. Ordinary category 0 / item 27 is Power Food. Ranges are derived from adjacent source thresholds.",
+    "method": "Read pinned Raúl Correia and contributors source, caller, declarations and continuation tables; no game runtime.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime used.",
+      "Full interaction dispatch, saved/loaded counter history and regional/PSP equivalence remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/overlays/commu/commu00/00/fairy_jobs.c",
+    "function": "g_FairyGifts"
+  },
+  {
+    "id": "GIFT-003",
+    "subject": "Gift inventory failure advances through a separate continuation",
+    "version": "USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L357-L411",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L704-L706",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c#L6-L57"
+    ],
+    "observation": "Grant starts its received-message path before Item_Add. False insertion advances to Items Full without stamping the worker anchor; after the message request is idle the warning backs to End, which clears the scene after idle. A later interaction may select another row if more battles passed.",
+    "method": "Read pinned Raúl Correia and contributors source, caller, declarations and continuation tables; no game runtime.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime used.",
+      "Full interaction dispatch, saved/loaded counter history and regional/PSP equivalence remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_GrantGift; Fairy_WarnGiftItemsFull; Fairy_EndGiftScene"
+  },
+  {
+    "id": "GIFT-004",
+    "subject": "Selected gift calculation has no direct roster-stat or random draw",
+    "version": "USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L357-L411",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L284-L305",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c#L6-L57",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h"
+    ],
+    "observation": "The selected grant function uses unsigned battle subtraction and deterministic threshold selection, with no direct roster-stat or RNG call. Original rows use only categories 0 and 3; Item_Add native vital-item handling concerns category 4. These facts do not certify edited indices, categories or anchors.",
+    "method": "Read pinned Raúl Correia and contributors source, caller, declarations and continuation tables; no game runtime.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime used.",
+      "Full interaction dispatch, saved/loaded counter history and regional/PSP equivalence remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_GrantGift"
+  },
+  {
+    "id": "GIFT-005",
+    "subject": "Original gift-count report differs from the pinned ring thresholds",
+    "version": "USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b; community report version unspecified",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L284-L305",
+      "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/"
+    ],
+    "observation": "u/guiguipvn reports Shaman's Ring at 144 counted battles and Spirit Ring at 396, while the pinned table starts them at 201 and 500. Platform, revision and identical anchor conditions are not established; no cause for the discrepancy is inferred.",
+    "method": "Compare original report and visible relevant comments with the credited pinned source table.",
+    "confidence": "Documented disagreement; cause unresolved",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime used.",
+      "Full interaction dispatch, saved/loaded counter history and regional/PSP equivalence remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": null,
+    "function": null
+  }
+]

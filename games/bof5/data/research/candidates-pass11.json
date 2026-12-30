@@ -1,0 +1,62 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md#frame-timing-2026-12-05",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md#frame-timing-2026-12-05",
+    "result": "Pinned native route/timing research inspected",
+    "statusCode": null,
+    "reason": "Read Route_check, route_ck steps, original Timer 0 budget/store roles and selected PCSX2 calibration, keeping real-PS2 timing unresolved.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+    "result": "Pinned timer replacement inspected",
+    "statusCode": null,
+    "reason": "Read routeTimer, probeFrame reset, thirteen native instruction cases and the separate Route_check entry hook.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/PSI-Rockin/ps2tek/blob/1c9166066c3ab9ad089a4d12088acaa9476df4b6/index.html",
+    "canonicalUrl": "https://github.com/PSI-Rockin/ps2tek/blob/1c9166066c3ab9ad089a4d12088acaa9476df4b6/index.html",
+    "result": "Pinned original hardware reference inspected",
+    "statusCode": null,
+    "reason": "Read the EE timer counter/mode definitions and HBLANK clock selector. General hardware documentation remains separate from game consumers.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "ps2tek-ee-timers"
+  },
+  {
+    "originalUrl": "https://psi-rockin.github.io/ps2tek/#eetimers",
+    "canonicalUrl": "https://psi-rockin.github.io/ps2tek/#eetimers",
+    "result": "Original hardware reference inspected",
+    "statusCode": null,
+    "reason": "The live original reference was readable, including its sixteen-bit counter and timer mode bit definitions.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "ps2tek-ee-timers"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/git/trees/d96abd4ff8143547cbe506618095974a11a27bb6?recursive=1",
+    "canonicalUrl": "https://api.github.com/repos/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/git/trees/d96abd4ff8143547cbe506618095974a11a27bb6?recursive=1",
+    "result": "Pinned source tree inspected",
+    "statusCode": null,
+    "reason": "Followed source alternatives for native consumers. The tree exposes runtime wrappers and notes, not a complete publicly supplied original route-node implementation.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original tool listing rechecked",
+    "statusCode": null,
+    "reason": "Fresh searches covered Dragon Quarter map editor, level editor, BOF5 editor map and Japanese title/editor terms, with generic catalogue results excluded. The listing has ISO editor 1.8 and randomizer 0.8a but no map-editing claim; no additional editing-capable project was confirmed among checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Original source, pinned consumer and targeted alternative-source checks",
+    "resourceId": "tony-bofdq-editor"
+  }
+]

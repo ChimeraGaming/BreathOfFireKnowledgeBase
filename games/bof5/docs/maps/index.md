@@ -47,6 +47,8 @@ The [live collision reader](../scripting/index.md#2002) supplies vertex/segment 
 
 Still needed: complete original collision responses, native warp bounds and conditional arrival types, event-trigger dispatch, height/floor geometry relationships, and regional comparisons. The [event-state reference](../scripting/index.md) and [source directory](../resources/index.md) retain the current evidence.
 
+[Enemy route-search timing](route-timing.md) identifies an original Timer 0 work budget and the port's separate calibrated replacement. It does not define the route-node or collision-file formats.
+
 [Technical specifications](../technical/index.md) | [Master index](../master-index.md)
 
 [generator]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_warps_gen.py

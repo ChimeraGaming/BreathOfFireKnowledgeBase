@@ -1,6 +1,6 @@
 # Other official Breath of Fire games
 
-Four standalone Japanese mobile games are confirmed below. These are historical releases; current download availability is not established. Japanese titles are retained, while romanized names and English glosses are reference forms rather than official localized titles. The list covers the inspected releases and services, not a complete inventory of every edition.
+The sources below cover five official Japanese mobile titles. Current download availability is not established. Japanese titles are retained, while romanized names and English glosses are reference forms rather than official localized titles. Announced dates are labeled separately from confirmed launches. The list covers the inspected releases and services, not every edition.
 
 ## Breath of Daifugō
 
@@ -39,6 +39,32 @@ Capcom's March 25, 2010 archived catalogue separately lists DoCoMo, au and SoftB
 A sequel to the mobile action RPG, adding fairy-town development alongside dungeon exploration. Capcom released it for i-mode on November 4, 2008, with FOMA 703i/903i-series and later compatibility subject to exclusions. GAME Watch's review identifies Capcom as developer and distributor. [Launch report by 滝沢修](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review by 日高文典](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
 
 The May 21, 2009 GAME Watch digest separately records its EZweb release. This later carrier edition is kept under the same title. [2009 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digests/169814.html).
+
+### Controls and village systems
+
+日高文典's December 2008 i-mode review reports these systems:
+
+| System | Reported behavior |
+| --- | --- |
+| Controls | Direction keys move; confirm attacks; `#` switches Ryu/Nina. Holding confirm gives up to three sword swings. |
+| AP | Transformation drains AP until zero; the inactive character recovers AP over time. |
+| Colony | A 7 x 7 grid, buildings from 1 x 1 to 3 x 3, and up to 49 fairies. |
+| Fairy party | Up to three companions; combined values for 体力, 知力 and 技術 meet obstacle thresholds. Each attribute has five steps. |
+| Growth | Fairies placed in buildings gain attributes according to adventures taken. |
+
+These are the reviewer's observations, without recovered save fields or formulas. [Original review, controls and colony sections](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
+
+The launch story summary refers to eight Fairy Stones; the review describes ten. Their relationship to particular builds remains unresolved. [Launch description](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
+
+## Breath of Fire IV: Kioku no Daiju
+
+**Japanese title:** ブレスオブファイアIV 記憶の大樹
+
+**English gloss:** The Great Tree of Memory
+
+Capcom's third IV mobile action RPG was announced for i-mode, with May 2, 2011 as its scheduled distribution date. The story concerns restoring a withered world tree by recovering its gems. [April 28 report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/news/443123.html), [April 29 report by D, Inside](https://www.inside-games.jp/article/2011/04/29/48837.html).
+
+The contemporary articles also cover other Capcom releases. Their Flash and three-carrier descriptions concern those neighboring games; the GAME Watch report specifically identifies this title as an i-mode action RPG. A post-launch catalogue, exact handset list, client revision, controls and data formats remain to be checked. The scheduled day is retained as an announcement, rather than a verified client-release timestamp.
 
 ## Coverage and credits
 

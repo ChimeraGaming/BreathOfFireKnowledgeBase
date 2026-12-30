@@ -48,6 +48,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Guard and KO recovery](../combat/recovery.md) distinguish mark/rebuild consumers from optional camp and Guard AP behavior. [Fairy Village](../fairy-village/index.md) adds a limited crop-state/recipe reference and separately attributed inn-counter observations; complete timers, group branches and village jobs remain open.
 
+[Items and crafting](../items/index.md) add the original junk-smith state, ordered recipe rules and a separate armor-trigger timing disagreement. [New faerie profiles and crop reports](../fairy-village/profiles-and-reports.md) add Red Herring's birth-stat table and Alltra's contradictory high-score drink observations. The crop timer and complete group branch remain unresolved.
+
 [Field steps and collision](../maps/movement.md) add paired-edge, height and diagonal-layer checks. [Encounters](../maps/encounters.md) identify leader-step budget consumers and separate port rate controls. [Pixel Navigator's Android readers](../maps/tracking.md) supply a separate USA map/actor consumer, with prepared packs kept distinct from retail formats.
 
 ## [2503] Access results and candidates

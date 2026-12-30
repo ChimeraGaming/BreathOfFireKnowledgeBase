@@ -61,4 +61,4 @@ Likewise, a patch description calling a changed flag a fix does not establish an
 
 Complete hit/evasion tests, modifier order, all type-table entries, critical/counter scheduling, AP-recovery edge cases, field-handler contents and final HP application remain open. Some original behavior above is documented through upstream annotations rather than a complete instruction listing. No retail input, port, patch or game tool was run.
 
-[Combat index](index.md) | [Magic](magic.md) | [Item records](../items/index.md) | [Growth and drops](growth-and-drops.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)
+[Status, AP and field-menu consumers](status-and-casting.md) | [Combat index](index.md) | [Magic](magic.md) | [Item records](../items/index.md) | [Growth and drops](growth-and-drops.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)
