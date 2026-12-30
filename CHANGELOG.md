@@ -2,6 +2,14 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.6 - 2026-12-30
+
+- Expanded III's construction reports, saved area marker and notice-board behavior.
+- Added I's equipment/stat consumers and II's battle-stat modifiers and reset paths.
+- Added IV's Cheering and Wild notes, preserving the withdrawn Haste explanation as unresolved.
+- Compared Dragon Quarter counter events with separately credited action and walking reports.
+- Expanded VI's growth, repairs and Fellow-point exchanges, plus the earlier DoCoMo mobile promotion.
+
 ## 0.3.5 - 2026-12-30
 
 - Expanded III's Fairy Village room limits, clearing stages and worker labels.

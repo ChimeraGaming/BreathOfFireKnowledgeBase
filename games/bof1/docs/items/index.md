@@ -41,6 +41,8 @@ For category-1 weapons, flag $20 at record +8 selects the two-handed class. For 
 
 In a live member block, the modeled equipment words are weapon +$68, shield +$6A, body +$6C, helmet +$6E and accessories +$44/+$46. The comparison's wear helper clears the shield when selecting a two-handed weapon, citing original path $87:E567. Its recalc accumulates weight from weapon and the three armor slots with a 255 cap, then subtracts it from base ACT with a zero floor. Accessory-specific adjustments are separate. This is a selected source model; its optional balance branches are not an unmodified-game formula for every status. [wear and recalc](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L120).
 
+The [derived-stat reference](derived-stats.md) adds full-word accessory comparisons, operation order, status overrides and the separately truncated +$5B calculation. It distinguishes the credited C copies from guarded original instructions and host refresh events.
+
 ## [11304] Shop bytes are not inventory words
 
 shop_word reads a 16-bit stock pointer at $A7:F900 plus twice the shop number, then the highlighted stock byte. For shops below 18 it constructs category-0 quantity-one words. In equipment shops, stock IDs below $60 become weapon words; larger IDs become armor words with $60 subtracted.

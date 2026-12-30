@@ -26,6 +26,8 @@ The [casino reference](casino.md) follows the saved payout selector, both multip
 
 [Room availability](mechanics.md#31836) connects all eleven village areas to the eight usable rooms and separates clearing from room construction. [Worker message selectors](mechanics.md#31837) use area state separately from the construction counter.
 
+[Construction reports](mechanics.md#31838) use a saved latest-area marker and combine repeated stage notices. [Board lifetime](mechanics.md#31839) separates reading the report from rebuilding its transient queues.
+
 ## [31802] Mechanics research queue
 
 | Research group | Questions to trace |

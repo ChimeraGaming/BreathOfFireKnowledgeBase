@@ -8,4 +8,6 @@ Breath of Fire VI uses section numbers 60000-69999. Choose a chapter below or re
 
 [61220 Equipment and mission rewards](combat/equipment-and-rewards.md) keeps February test observations separate from July costume changes.
 
+[61820 Fellow growth and exchange](village/growth-and-exchange.md) distinguishes growth operations, durability and the June release/exchange system.
+
 Unresolved client, archive, map, save and server details are listed under [technical gaps](technical/index.md#60604) and [research](research/index.md#62503).

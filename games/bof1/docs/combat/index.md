@@ -43,6 +43,8 @@ The [battle observer](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/
 
 The observer reads bit 7 of $0088 as a battle boundary, and distinguishes outcomes using remaining enemies and party KO flags. These are that observer's documented tests, not a complete battle-state enum. Its counters and sidecar save files are host additions.
 
+The [equipment-derived stat models](../items/derived-stats.md) separately trace base bytes, stored combat statistics, weight order and selected status overrides. Their field calculations do not establish every later damage consumer.
+
 ## [11205] GBA USA comparison
 
 The separate [Warp reference](warp.md) follows original field-use, visit-flag and destination consumers, with optional Prima changes kept distinct.

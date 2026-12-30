@@ -14,6 +14,8 @@ The original subtracts in sixteen bits and substitutes 1 for a negative or zero 
 
 This calculation does not decide whether an attack hits. Later callers and action flags can still change or discard its result.
 
+The [battle-stat reload and modifier reference](stat-modifiers.md) follows selected producers of those live offense/defense inputs, separately from this damage calculation.
+
 ## [21272] Enemy attackers add a byte-derived term before the tier lookup
 
 For attacker pointers at or above $1400, the routine reads byte +$5C, calls Random, masks the result with $0006 and uses that even byte offset in data_018FD5. The pinned table stores these little-endian words:

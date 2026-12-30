@@ -64,4 +64,6 @@ The [Warp reference](../combat/warp.md) adds the original map-zero cast gate, vi
 
 The [Karn fusion reference](../combat/fusions.md) adds separate form/name, battle/field and script-mask consumers, the guarded Shin woods comparison and field member dispatcher. AP affordability, complete stat assembly and restoration remain open. tankMage's selected original walkthrough passages provide separate player context; two GameFAQs guide routes were inaccessible. Fresh English/Japanese editor checks reidentified stat editors and mapping requests, without confirming another I map editor.
 
+The [equipment-derived stat reference](../items/derived-stats.md) adds credited original-routine models, accessory bonus checks, weight order and status overrides, while retaining a Japanese guide's different zombie description. Its +$5B calculation truncates terms separately. Complete original instruction/caller coverage and AP affordability remain open. Fresh map-editor alternatives reached a player map directory with GBA naming and value editors; no additional I map editor was confirmed.
+
 [Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

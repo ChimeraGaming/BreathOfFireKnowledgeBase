@@ -1,0 +1,40 @@
+[
+  {
+    "id": "BOFIV-121",
+    "subject": "Wild adds a shifted quarter to pending damage",
+    "version": "USA-oriented PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964; retail revision unidentified",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Wills.md",
+    "observation": "Red Herring's Una/Wild fragment loads pending +0x0C, applies sra by two, adds and stores back. For representable nonnegative damage this is d+floor(d/4), so 7 becomes 8. The separate ten-point accuracy penalty is prose without its reader in this listing.",
+    "method": "Read the pinned annotated load, arithmetic shift, addition and store; no game runtime.",
+    "confidence": "High for the visible increment; other effects remain attributed descriptions",
+    "limitations": ["Activation guards and final HP application are absent.", "No general negative-damage, overflow, regional or PC rule inferred."],
+    "address": "RAM 0x801D91D4-0x801D91E4",
+    "file": "BIN/BATTLE/BTLMOVE.EMI",
+    "offset": "0x111D4",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-122",
+    "subject": "Cheering separates general spell power from healing profiles",
+    "version": "USA-oriented PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964; retail revision unidentified",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Cheering.md",
+    "observation": "Red Herring identifies skill 225, front-party targeting and AP zero. General power zero is marked unused; the four MAGIC047 profiles at 0x17834/38/3C/40 instead list power 10 and multipliers 100/110/130/25. This is a source profile description, not a recovered automatic-trigger probability.",
+    "method": "Read the original pinned spell table, behavior description and file/RAM locators; no original data loaded.",
+    "confidence": "Attributed original research; no independent runtime reproduction",
+    "limitations": ["Complete back-row activation, sequela eligibility and AP callers are not shown.", "No exact retail revision or regional/PC equivalence established."],
+    "file": "BIN/BMAGIC/MAGIC047.EMI",
+    "addresses": ["RAM 0x801EA034", "RAM 0x801EA038", "RAM 0x801EA03C", "RAM 0x801EA040"],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-123",
+    "subject": "The original author withdrew the average-agility explanation for Haste",
+    "version": "Red Herring's Wills note at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Wills.md",
+    "observation": "The Rwolf section explicitly retracts its earlier front-row-average-agility explanation and says Haste's actual behavior remains unknown. That earlier explanation is not adopted as an established formula.",
+    "method": "Read the author's current correction at the pinned revision.",
+    "confidence": "High for the documented retraction, not a replacement mechanic",
+    "limitations": ["No Haste implementation or replacement formula supplied."],
+    "verifiedOn": "2026-12-30"
+  }
+]

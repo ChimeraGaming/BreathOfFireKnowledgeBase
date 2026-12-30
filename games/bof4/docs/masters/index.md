@@ -4,6 +4,8 @@ Red Herring's master notes and plaught-armor's US `SLUS_013.24` tracker source a
 
 The master note does not separately identify a revision; that scope remains distinct from the named US tracker.
 
+[Will actions](wills.md) add Cheering's separate profiles, Wild's pending-damage increment and Red Herring's withdrawn Haste explanation.
+
 ## [41601] Apprenticeship and master IDs
 
 Character records begin at `0x8011A94C`, stride `0x98`; current master is u8 record `+0x84`, with zero meaning none. The source's master IDs run from 1 through 12. The tracker finds current pupils through six record indices at `0x8011AD88`, keeping the first pupil it finds for each master. That list is separate from the [battle-order list](../combat/combos.md#41285).

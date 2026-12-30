@@ -28,8 +28,11 @@ The port's source describes these original mistakes and adds separately switchab
 | Kuwadora | Low-HP phase selection tests X instead of the phase byte | Select action row $1C when phase bit 7 is set |
 | Babaruku | An HP choice reads the first party member instead of the enemy | Read enemy HP |
 | Guardian | Healing check compares an HP address constant rather than HP | Read the enemy's HP value |
+| Enemy magic-class increase | The class-7 branch reads actor byte +$07 instead of constant 7 | Supply literal 7 in the selected optional fix |
 
 These are the original researcher's source explanations. The replacements are host hooks, not descriptions of unmodified gameplay. No bug case or fixed fight was run for this guide. [Functions and hook table](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c).
+
+The [original stat-modifier trace](stat-modifiers.md) follows reloaded inputs, ordered modifier bits, selected producers and the class-7 field read. The two defense-increase bits use separate integer stages; native Agility/class corrections remain optional.
 
 The source's low-AP helper compares current AP with maximum AP shifted right three, using u16 values. Its discussion distinguishes wrong-byte/width behavior in particular enemy consumers. The helper itself does not prove that every enemy uses the same decision rule.
 

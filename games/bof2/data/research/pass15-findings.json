@@ -1,0 +1,127 @@
+[
+  {
+    "id": "BOFII-102",
+    "subject": "Battle-stat rebuilding reloads party source fields or enemy rows before modifiers",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10638",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10707"
+    ],
+    "observation": "Under actor direct page, code_02488B tests byte +$74 against $0A. Lower tokens subtract two in sixteen bits, swap bytes and shift right three times to index party source words $7E5202/$7E5204/$7E5206 and byte $7E5208. Tokens 2,4,6,8 give offsets $00,$40,$80,$C0. Maximum AP comes from $7E51EE+X and current AP is lowered only when greater. The other branch indexes 32-byte enemy rows by +$0E and reloads row +$0D/+$0F/+$11/+$13 into the corresponding battle fields.",
+    "method": "Read pinned original loads, widths, index arithmetic and AP comparison; no original image, native port or battle was executed.",
+    "confidence": "High for the inspected original instruction boundaries",
+    "limitations": [
+      "The lower-token branch contains no minimum-token validation; arbitrary edited values are not certified.",
+      "All source-field producers, actor-token assignments and regional/GBA equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_02488B; loc_024900",
+    "address": "CPU 0xC2488B; WRAM source 0x7E5202; 0x7E5204; 0x7E5206; 0x7E5208; 0x7E51EE"
+  },
+  {
+    "id": "BOFII-103",
+    "subject": "Two party status bits change offense inputs before ordinary modifier flags",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10664",
+    "observation": "In the party branch, byte +$45 bit $40 clears bits $02/$04 in that byte and replaces offense with defense plus its right-shifted half, capped at 511. It then falls through to another offense-plus-half step with the same cap. With bit $40 clear and bit $20 set, only the latter step runs. Starting values are reloaded on each entry, so the routine does not repeatedly multiply its prior output.",
+    "method": "Follow the original byte predicate and word arithmetic through the common labels; keep derived offense separate from final physical damage.",
+    "confidence": "High for the cited original control flow and ordinary stat arithmetic",
+    "limitations": [
+      "These are offense inputs, not universal 1.5-times or 2.25-times final damage multipliers.",
+      "Complete state-bit producers, effect timing and regional/GBA behavior remain untraced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_02488B; loc_0248E2; loc_0248EA",
+    "address": "CPU 0xC248BC; actor byte +0x45; offense word +0x62"
+  },
+  {
+    "id": "BOFII-104",
+    "subject": "Modifier-byte order uses two separately truncated defense multipliers and a 230 coefficient",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe; separately scoped original community references",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10726",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10606",
+      "https://gesato.com/sfc/bof2/koneta.html",
+      "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron"
+    ],
+    "observation": "After +$77 bit $01, the consumer applies offense doubling for $02, coefficient 230/256 for $04, the ineffective original Agility-doubling computation for $08, Agility halving for $10, separate coefficient 307/256 defense stages for $20 and $40, then defense halving for $80. Each defense multiplication truncates before its 511 cap, giving 100->119->142 with both bits. 拓's Japanese notes independently report distinct defense flags and that example. Ben Siron's Handbook gives 307/256 defense but reports 7/8 offense reduction, which differs from this coefficient.",
+    "method": "Follow original bit consumption and full-width multiplication, derive bounded integer examples, and inspect selected actual original reference passages with authors credited.",
+    "confidence": "High for ordinary source-defined arithmetic and the observed documentary differences",
+    "limitations": [
+      "Formulas are stated for ordinary nonnegative statistics through 511; arbitrary edited overflowing words require exact word/shift semantics.",
+      "The Japanese page's percentage-minus-constant summaries are approximations, not universal integer formulas.",
+      "No regional explanation or retail reproduction is established by agreement or disagreement between sources."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank00L.asm",
+    "function": "code_02488B; code_005D0D",
+    "address": "CPU 0xC24926; 0xC24960; 0xC24995; 0xC249B6; actor byte +0x77"
+  },
+  {
+    "id": "BOFII-105",
+    "subject": "Selected modifier producers retain other bits and recalculate from base",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13160",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13192",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13313"
+    ],
+    "observation": "code_0259E9 supplies mask $40 to a single-target producer that records an already-present bit through work $2F, ORs the mask into target +$77 and recalculates. code_025A45 sets $20 across selected occupied party/enemy positions and does not clear $40. Selected decrease entries set $10/$04/$80 through loc_025B29, which likewise preserves other bits and recalculates. Repeating one flag differs from enabling another modifier stage.",
+    "method": "Trace original mask producers, repeated-bit checks, selected group predicates and their calls into code_02488B.",
+    "confidence": "High for the inspected producer entries and preserved-bit behavior",
+    "limitations": [
+      "Complete spell/item-to-entry assignments, failure presentation and all reachable combinations remain open.",
+      "The source paths do not establish a universal rule for every status producer or edited data."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_0259E9; loc_0259ED; code_025A45; loc_025B29",
+    "address": "CPU 0xC259E9; 0xC25A45; 0xC25B29; actor byte +0x77"
+  },
+  {
+    "id": "BOFII-106",
+    "subject": "Enemy magic-class overflow reads actor field +$07 rather than literal seven",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe; optional native correction at f4035f30dba55866272335673f8f31c3c562329c",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10726",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c#L75",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c#L109"
+    ],
+    "observation": "With +$77 bit $01 and the enemy token branch, incoming class +$68 is incremented. For incoming 7, the resulting 8 fails CMP #$08/BCC and the original LDA $07 reads actor-relative byte +$07 before storing the class. It is not immediate LDA #$07. Bof2FixMagicLevel supplies literal 7 at CPU $C2:493F under the native port's optional Babaruku fix group. The author reports zero in +$07 for the checked enemy case.",
+    "method": "Compare original addressing mode/control flow with the separately pinned native replacement and option hook table.",
+    "confidence": "High for the original field-read boundary and optional-hook distinction",
+    "limitations": [
+      "A zero +$07 in the author's checked case is not proof that every record or edited value has zero there.",
+      "All class-modifier callers and GBA/regional equivalents remain unverified.",
+      "Neither the original enemy case nor the optional fix was executed here."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; src/bof2_fixes.c",
+    "function": "code_02488B; Bof2FixMagicLevel",
+    "address": "CPU 0xC2493F; actor bytes +0x68; +0x07"
+  },
+  {
+    "id": "BOFII-107",
+    "subject": "Later actor flags and selected countdown callers have separate arithmetic and timing",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10833",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L9806",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12073"
+    ],
+    "observation": "After modifier byte +$77, enemy word +$55 bit $0010 halves offense/defense/Agility and $0020 forces offense 1. Party word +$86 mask $000A halves defense and returns before the $0010 branch; the latter halves defense and doubles offense/Agility with carry-based 511 fallback, not a compare against 512. code_02434E sets +$86 bit $02 and recalculates; code_0243CD clears it and +$76. In code_02531A, the per-actor continuation clears bits $03, decrements +$76 only while bit $10 remains, clears that bit on reaching zero and recalculates.",
+    "method": "Trace original word predicates, operation priority and selected set/clear/countdown callers without assigning untraced condition names.",
+    "confidence": "High for the inspected local control flow; complete scheduling remains open",
+    "limitations": [
+      "The final carry tests are not universal saturating-511 caps for arbitrary inputs.",
+      "A per-actor countdown consumer does not establish a real-time or per-frame timer.",
+      "All state producers, complete action scheduling and regional/GBA equivalents remain untraced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_02488B; code_02434E; code_0243CD; code_02531A",
+    "address": "CPU 0xC249E1; 0xC24A02; 0xC2434E; 0xC243CD; 0xC25362"
+  }
+]

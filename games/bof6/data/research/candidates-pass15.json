@@ -1,0 +1,47 @@
+[
+  {
+    "originalUrl": "https://www.gamer.ne.jp/news/201603130005/",
+    "canonicalUrl": "https://www.gamer.ne.jp/news/201603130005/",
+    "result": "Original March play report readable on follow-up retrieval",
+    "statusCode": null,
+    "reason": "The first web opening failed, but subsequent body retrieval exposed the byline, date, facilities and three growth operations. Current catalogue platform tags were not used to turn this PC/Android report into an iOS runtime observation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-march-growth-report"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160614108/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160614108/",
+    "result": "June implementation report and reproduced publisher statement read",
+    "statusCode": null,
+    "reason": "Chapter 7/Fellow release, selected point exchanges and the later Legend schedule remain dated documentary evidence, without binary revision or complete yield tables.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-update-ver12"
+  },
+  {
+    "originalUrl": "http://dmm-members.bof6.jp/sp/manual/page25.html",
+    "canonicalUrl": "https://dmm-members.bof6.jp/sp/manual/page25.html",
+    "result": "Original Fellow-release manual body unavailable",
+    "statusCode": null,
+    "reason": "Both protocol attempts failed to recover a readable body. The contemporary reproduced statement supports the bounded description; omitted original-manual details remain unknown.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "http://dmm-members.bof6.jp/sp/news/a_227.html",
+    "canonicalUrl": "https://dmm-members.bof6.jp/sp/news/a_227.html",
+    "result": "Linked original refinement notice body unavailable",
+    "statusCode": null,
+    "reason": "HTTP and HTTPS attempts did not recover a readable notice. No additional changes were inferred from its link or the article's broad refinement wording.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://github.com/search?type=repositories&q=bof6%20map",
+    "canonicalUrl": "https://github.com/search?type=repositories&q=bof6%20map",
+    "result": "Initial repository-query error; retry returned no candidate",
+    "statusCode": null,
+    "reason": "The bof6 map query first returned a tool error, then an empty list on retry. A separate Breath of Fire VI editor query was empty. Fresh English/Japanese web queries did not confirm an editing-capable VI map project among the checked results; this is not exhaustive absence evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository searches and web title/map/editor searches."
+  }
+]

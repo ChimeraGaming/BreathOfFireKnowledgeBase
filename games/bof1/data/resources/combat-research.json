@@ -23,7 +23,8 @@
     "limitations": [
       "Battle page has no established update date or test-image identification.",
       "Reported rules were not independently reproduced or proved equivalent to USA SNES source.",
-      "The about page returned garbled character decoding; no license terms were inferred from that response."
+      "The about page returned garbled character decoding; no license terms were inferred from that response.",
+      "Zombie descriptions differ from the separately inspected USA stat-copy model; no regional cause was established."
     ],
     "related": [
       "bof1-novalia-magic",

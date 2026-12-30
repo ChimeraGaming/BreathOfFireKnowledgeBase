@@ -8,6 +8,8 @@ Lucasifium's raw save table labels the stored counter in hundredths of one perce
 
 Director Makoto Ikehara describes ordinary walking as a small contribution and says the counter keeps rising during normal play. A native port's freeze/reset cheat is an added feature, not an original resource-recovery mechanic. [Developer interview][interview]; [port options][port].
 
+[Counter events and dragon actions](d-counter-events.md) compare selected turn/frame observations, action reports and differing walking estimates, with their source and version limits.
+
 ## [51202] AP and initiative
 
 Patrick Kulikowski's guide distinguishes ordinary turns from the opening EX Turn: unused EX-turn AP does not carry into the following turn, while waiting in ordinary combat can build AP. His guide also describes field bait/traps and initiating combat before enemy contact. These are player-reference rules, not a complete damage or AI model. [Kulikowski's guide][tips].

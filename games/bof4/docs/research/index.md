@@ -56,6 +56,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Field steps and collision](../maps/movement.md) add paired-edge, height and diagonal-layer checks. [Encounters](../maps/encounters.md) identify leader-step budget consumers and separate port rate controls. [Pixel Navigator's Android readers](../maps/tracking.md) supply a separate USA map/actor consumer, with prepared packs kept distinct from retail formats.
 
+[Will actions](../masters/wills.md) add distinct Cheering profile fields and Wild's integer increment. Haste's earlier average-agility explanation was explicitly withdrawn by the original author; its replacement and full trigger callers remain open.
+
 ## [42503] Access results and candidates
 
 The [candidate ledger](../../data/research/candidates-survey.json) preserves attempted URLs and the reason a source could not be used. Dragnier's release/About pages were readable, while its version-differences page returned a verification challenge. The RRPG and Capcom product attempts returned access errors without a reliable HTTP status.

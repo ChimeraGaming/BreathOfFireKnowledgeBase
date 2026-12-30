@@ -1,0 +1,51 @@
+[
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source reconstructed by Raúl Correia and contributors; follow the report producer, saved marker, queue consumers, wrappers and scene-step macro. Static source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-036",
+    "subject": "Construction reports merge repeated stage types and advance a saved area marker",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L92",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L664",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L179-L189",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c#L175-L205",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c#L264-L273"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_InitVillage; Fairy_AddRooms; Fairy_DrawUpdatePage",
+    "offset": "SaveData payload +0xCE8: u16 fairy_visited_area_id",
+    "observation": "Fairy_AddRooms writes report entries and the latest processed village area, rather than creating saved room records. When current area exceeds the marker it scans marker+1 through current area. The ten stage types are 4,5,5,4,5,5,4,5,5,5; a local two-bit mask allows at most one type 4 and one type 5 notice per call. Types 4/5 map to message IDs 0xDD/0xDE without name substitution. A source-derived area 175 to area 178 example queues two notices for three crossed stages. The marker is updated before the board is read; zero-population initialization instead stamps the current area directly, and the ordinary producer does not lower it for equal or lower areas.",
+    "limitations": [
+      "No original game, save or message bank was loaded.",
+      "Report-type numbers are distinct from room job types, despite overlapping numeric values.",
+      "The derived example is not a captured retail result; arbitrary edited marker/area values were not validated.",
+      "Other regional PlayStation and PSP releases remain unverified."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source reconstructed by Raúl Correia and contributors; follow the report producer, saved marker, queue consumers, wrappers and scene-step macro. Static source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-037",
+    "subject": "Board browsing retains notice queues while area entry rebuilds them",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L598-L618",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L313-L335",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c#L12-L89",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/etc.h#L237-L243",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/Scene_ClearEventState.inc.c#L3-L8",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L61"
+    ],
+    "file": "src/overlays/commu/commu05/07/fairy_scene.c",
+    "function": "Fairy_LoadCommu05; Fairy_CountReportPages; Fairy_BrowseReport; Fairy_EndVillageReport; Fairy_EndCommu05Load; Scene_ClearEventState",
+    "observation": "The report loader uses the overlay only when at least one death, join or update count is nonzero; otherwise it selects the ordinary message event. Page setup computes counts and resets the displayed-page index. Browsing changes that index; dismissal advances the scene step. The checked reader, reload and exit wrappers retain the notice counts and construction marker. Separately, Fairy_InitVillage zeroes all three counts in its area-change branch before collecting the new entry updates. Reading the board is not the operation that marks construction stages as processed or clears the report queues.",
+    "limitations": [
+      "The conclusion follows these local source paths, not an original-game or save/reload experiment.",
+      "The report queues are transient state; full behavior under arbitrary overlay interruption or edited state remains outside this trace.",
+      "Localized message text and regional/PSP behavior remain unverified."
+    ]
+  }
+]

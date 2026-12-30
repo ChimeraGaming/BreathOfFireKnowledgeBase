@@ -1,0 +1,47 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Wills.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Wills.md",
+    "result": "Original Will arithmetic and correction inspected",
+    "statusCode": null,
+    "reason": "Wild's pending-damage load/shift/add/store is visible. Its accuracy claim has no instructions here; the author explicitly withdraws the earlier Haste explanation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Cheering.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Cheering.md",
+    "result": "Separate spell metadata and healing profiles read",
+    "statusCode": null,
+    "reason": "Unused general power zero differs from profile power 10. The profile locators and sequela descriptions do not establish every automatic-trigger or AP caller.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Formulae/Magic%20Formula.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Formulae/Magic%20Formula.md",
+    "result": "Formula lead lacks its announced instruction listing",
+    "statusCode": null,
+    "reason": "The note supplies equations and a BTLMOVE locator but no instructions after its Code heading. It was not promoted as a verified complete original-game consumer.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Escape.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Escape.md",
+    "result": "Incomplete escape equation retained as a lead",
+    "statusCode": null,
+    "reason": "Success/failure comparisons omit their right-hand operands and a boundary is unassigned in the written piecewise index. No complete escape probability was adopted from this fragment.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Actual editing/save code rechecked after fresh searches",
+    "statusCode": null,
+    "reason": "The existing editor calls map_mods_save. Fresh English/Japanese map, level and editor searches reidentified Yorae and save/text projects; no additional editing-capable map project was confirmed among checked results.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

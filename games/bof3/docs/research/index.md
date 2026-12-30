@@ -42,6 +42,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Room capacity and construction labels](../fairy-village/mechanics.md#31836) connect area selection to management-menu limits, the two/two/three groups of new rooms and separate clear/build worker message choices.
 
+[Construction notices and board lifetime](../fairy-village/mechanics.md#31838) follow the saved latest-area marker, per-category notice merging and the entry-time reset of transient report queues.
+
 <!-- findings -->
 
 ## [32503] Next research tasks

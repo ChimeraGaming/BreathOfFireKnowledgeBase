@@ -2,6 +2,8 @@
 
 VI calls the player's home village the **共同体**, or community. Its documented facilities should be kept separate from III's Fairy Village systems.
 
+[Fellow growth and exchange](growth-and-exchange.md) distinguish rank, level, limit break, equipment repair and the June Fellow-point route.
+
 ## [61801] Facilities and decoration
 
 泊 裕一郎's September 2015 test report describes buying/crafting equipment and items, Fellow limit breaking, and facilities expanding with story progress. Players could place decorations such as fences, plants and benches. These are test observations, not a complete launch or final-service catalogue. [GAME Watch report](https://game.watch.impress.co.jp/docs/news/721319.html).

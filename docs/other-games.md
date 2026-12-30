@@ -44,6 +44,10 @@ A new action RPG episode in which Ryu and Nina explore five dungeons. The Novemb
 
 Capcom's March 25, 2010 archived catalogue separately lists DoCoMo, au and SoftBank versions. It distinguishes monthly DoCoMo access from per-download au/SoftBank pricing. Exact initial au and SoftBank release days remain unchecked; their copyright years are not used as release dates. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325165049id_/http://www.capcom.co.jp/keitai/action/action37.html).
 
+### Earlier carrier promotion
+
+NTT DoCoMo's September 18, 2007 announcement lists this title as a **メガゲーム** supplied by Capcom for Tokyo Game Show. Its separate free-game campaign, which included trial editions, lists the title in the September 18-30 group but gives Capcom's entry a specific **September 20** start footnote. That is a promotional schedule, not evidence that the full November release was already available or that every campaign game had the same start day. The table does not identify this title's offered build as complete or a trial. [DoCoMo's original announcement and footnote 3](https://www.docomo.ne.jp/info/news_release/page/070918_01.html).
+
 ### Controls and companion shortcuts
 
 階堂 綾野's November 2007 Inside coverage describes the DoCoMo edition's controls:

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "bof2-gesato-mechanics",
+    "name": "ゲームの里: Breath of Fire II research notes",
+    "author": "拓 (たく, Taku); ゲームの里 (author's site)",
+    "originalUrl": "https://gesato.com/sfc/bof2/koneta.html",
+    "canonicalUrl": "https://gesato.com/sfc/bof2/koneta.html",
+    "category": "Mechanics research",
+    "versions": ["Japanese SFC guide context; exact image/revision unstated"],
+    "platforms": ["Super Famicom"],
+    "description": "Selected original modifier notes report separate defense-increase flags and the defense-100 result of 142. The site's introduction identifies its author.",
+    "verification": "partial",
+    "status": "Accessible research page",
+    "lastUpdate": null,
+    "license": "About page permits using information with site credit but prohibits unauthorized text, image and data reproduction. No open license inferred.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gesato.com/sfc/bof2/koneta.html",
+    "limitations": [
+      "Only selected modifier notes and attribution inspected; other claims remain unchecked.",
+      "Exact test input and page update date unknown; percentage summaries retain their limits."
+    ],
+    "related": ["bof2-disassembly", "bof2-siron-handbook", "bof2-kwhazit-spells"],
+    "verifiedOn": "2026-12-30",
+    "evidence": ["https://gesato.com/sfc/bof2/koneta.html", "https://gesato.com/first.html"]
+  }
+]

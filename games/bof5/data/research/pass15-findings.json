@@ -1,0 +1,101 @@
+[
+  {
+    "id": "DQ-104",
+    "subject": "D-Counter activation and turn changes are attributed caller notes",
+    "version": "USA SLUS-20499 v1.00 commentary at d8a149b",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L603-L607",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L586-L591"
+    ],
+    "observation": "The Bozos name story flag 0x3A or the deep dungeon as activation context, and report btl_loop070_80 adding 2.00 percentage points with battle flag 0x4000 set or 0.01 with it clear. Converting these to 200 or 1 stored units uses the separately documented hundredths scale; the exact actor schedule and flag storage were not recovered.",
+    "method": "Read the cited pinned commentary/branch or original player text, retaining source and version limits. No original data, game runtime or media.",
+    "confidence": "Attributed source observations and reports, not independent retail measurements",
+    "limitations": [
+      "No original movement, action or timing experiment was performed.",
+      "Percentage points, stored units, frame counts, seconds and footsteps are separate quantities.",
+      "Named story flags and EE addresses do not establish raw-save offsets or regional equivalence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-105",
+    "subject": "D-Breath replay separates held input, frames and scripted delays",
+    "version": "USA SLUS-20499 v1.00 upstream replay report",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L848-L854",
+    "observation": "The selected Chetyre replay holds R2 for the special page, selects D-Breath, accepts a target and holds Circle. Its report gives 0.05 percentage points per frame. Scripted waits and a 3000-frame hold describe the test policy, not original command limits or a general elapsed-time clock.",
+    "method": "Read the cited pinned commentary/branch or original player text, retaining source and version limits. No original data, game runtime or media.",
+    "confidence": "Attributed source observations and reports, not independent retail measurements",
+    "limitations": [
+      "No original movement, action or timing experiment was performed.",
+      "Percentage points, stored units, frame counts, seconds and footsteps are separate quantities.",
+      "Named story flags and EE addresses do not establish raw-save offsets or regional equivalence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-106",
+    "subject": "Player references report entry and charge costs with a separate stack limit",
+    "version": "Player descriptions; exact disc revisions unstated",
+    "source": [
+      "https://ilapaj.com/posts/2022-10-01-dragon-quarter/",
+      "https://w.atwiki.jp/dragonquarter-triage/pages/16.html"
+    ],
+    "observation": "ilapaj reports one percentage point on D-Dive entry and two per D-Charge. The dragonquarter-triage page separately describes AP-free charging, a ten-application limit and loss on cooldown. Neither source supplies an inspected action record or exact input revision.",
+    "method": "Read the cited pinned commentary/branch or original player text, retaining source and version limits. No original data, game runtime or media.",
+    "confidence": "Attributed source observations and reports, not independent retail measurements",
+    "limitations": [
+      "No original movement, action or timing experiment was performed.",
+      "Percentage points, stored units, frame counts, seconds and footsteps are separate quantities.",
+      "Named story flags and EE addresses do not establish raw-save offsets or regional equivalence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-107",
+    "subject": "Walking estimates disagree without defining the step accumulator",
+    "version": "ilapaj report and Jeff Cosmos Vughs PAL run comments",
+    "source": [
+      "https://ilapaj.com/posts/2022-10-01-dragon-quarter/",
+      "https://speeddemosarchive.com/BreathOfFire5.html"
+    ],
+    "observation": "ilapaj gives twenty field steps per 0.01 percentage points; Vughs estimates roughly eight to twenty footsteps in his PAL endgame segment. The reports do not define accumulator carryover, an animation step or native rounding, so they do not establish a regional change.",
+    "method": "Read the cited pinned commentary/branch or original player text, retaining source and version limits. No original data, game runtime or media.",
+    "confidence": "Attributed source observations and reports, not independent retail measurements",
+    "limitations": [
+      "No original movement, action or timing experiment was performed.",
+      "Percentage points, stored units, frame counts, seconds and footsteps are separate quantities.",
+      "Named story flags and EE addresses do not establish raw-save offsets or regional equivalence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-108",
+    "subject": "Repeated dragon actions are not automatically combo links",
+    "version": "Japanese-language guide; executable revision unstated",
+    "source": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
+    "observation": "The dragonquarter-triage guide distinguishes repeating dragon attacks while AP remains from the game's combo and consecutive-attack systems. This is a player-rule description, not proof of internal action flags or a full AP scheduling path.",
+    "method": "Read the cited pinned commentary/branch or original player text, retaining source and version limits. No original data, game runtime or media.",
+    "confidence": "Attributed source observations and reports, not independent retail measurements",
+    "limitations": [
+      "No original movement, action or timing experiment was performed.",
+      "Percentage points, stored units, frame counts, seconds and footsteps are separate quantities.",
+      "Named story flags and EE addresses do not establish raw-save offsets or regional equivalence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-109",
+    "subject": "The D-Counter display locator is separate from addition",
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp#L238-L241",
+    "observation": "The native site 0x00172ECC is labeled Dcounter_disp+0x1C, preserves a register move and assigns Place::DCounter for drawing placement. It is distinct from the counter-addition site 0x0015E88C. This identifies a host rendering boundary rather than another native arithmetic update.",
+    "method": "Read the cited pinned commentary/branch or original player text, retaining source and version limits. No original data, game runtime or media.",
+    "confidence": "High for the inspected host hook; native completeness unverified",
+    "limitations": [
+      "No original movement, action or timing experiment was performed.",
+      "Percentage points, stored units, frame counts, seconds and footsteps are separate quantities.",
+      "Named story flags and EE addresses do not establish raw-save offsets or regional equivalence."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

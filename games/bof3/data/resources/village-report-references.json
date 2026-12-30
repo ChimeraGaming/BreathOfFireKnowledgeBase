@@ -1,0 +1,39 @@
+[
+  {
+    "id": "pelton-fairy-guide-v12",
+    "name": "Faerie Village Mini-Guide v1.2 (Alex Pelton preservation)",
+    "author": "Alex Pelton; Jim Irwin credited for additional input and corrections",
+    "originalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5125",
+    "canonicalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5125",
+    "category": "Player guides",
+    "description": "Readable Mogelpower preservation of a guide bylined Alex Pelton, with village-job advice and board/report descriptions. The author and preservation host are separate.",
+    "versions": [
+      "Breath of Fire III PlayStation guide; exact region/revision unspecified"
+    ],
+    "platforms": [
+      "Web preservation of a PlayStation player guide"
+    ],
+    "verification": "partial",
+    "status": "Readable preservation; original publication history unresolved",
+    "lastUpdate": null,
+    "license": "Author copyright notice; prior written approval required for reposting. No general reuse permission established. Link and credit without reproducing the guide.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.mogelpower.de/cheats/loesung.php?id=5125",
+    "limitations": [
+      "Selected header, mechanics/board, Inn, Antiques and attribution sections inspected, not every guide claim.",
+      "Header shows version 1.2 and copyright 1998; neither supplies an exact revision/publication date.",
+      "No identity relationship with the later Thundercleese/Incossee listing is established.",
+      "Historical gift/casino/fortune statements are not substituted for the separately pinned USA source observations.",
+      "No original game, save, protected audio or linked artwork was loaded."
+    ],
+    "related": [
+      "bof3-decomp",
+      "thundercleese-fairy-guide"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.mogelpower.de/cheats/loesung.php?id=5125"
+    ]
+  }
+]

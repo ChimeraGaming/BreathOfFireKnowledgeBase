@@ -76,4 +76,6 @@ The [escape reference](../combat/escape.md) adds roll bypasses, distinct Agility
 
 The [formation-selection reference](../maps/formation-selection.md) adds inclusive slot weights, the scene-row branch, six candidate cells and packed accepted-enemy records. It corrects the catalogue's five-ID/terminator shorthand without claiming measured Random probabilities. An original Arceor_Koga post supplies separate party-formation context. Fresh English/Japanese map-editor checks reidentified Omquark's scripts and Tony Hedstrom's value editors, without establishing another editing-capable II map tool.
 
+The [battle-stat reference](../combat/stat-modifiers.md) adds reloaded field origins, ordered modifier bits, selected producers and countdown callers. Distinct defense-increase flags give two separately truncated stages; the selected offense-reduction coefficient differs from the Handbook's 7/8 report. 拓's original Japanese notes supply another credited comparison, without proving regional equality. Complete spell/item assignments and scheduling remain open. Fresh map/room/tile-editor searches and original listing checks confirmed no additional II map editor.
+
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

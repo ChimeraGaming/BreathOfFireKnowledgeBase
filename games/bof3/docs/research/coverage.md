@@ -2,7 +2,7 @@
 
 Reviewed on 2026-12-30 UTC. This project documents and consolidates existing knowledge. The III survey contains inspected resources and scoped source findings; it is not an exhaustive catalog of every project, release, guide, forum or mechanic.
 
-This page covers Breath of Fire III. The other four games have separate guides and research registers. Offsets and mechanics remain specific to their documented game and release.
+This page covers Breath of Fire III. The other games have separate guides and research registers. Offsets and mechanics remain specific to their documented game and release.
 
 ## [32541] Source references
 

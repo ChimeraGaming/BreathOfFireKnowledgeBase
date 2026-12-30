@@ -1,0 +1,111 @@
+[
+  {
+    "id": "BOFI-086",
+    "subject": "The attributed original stat model separates base bytes and derived work fields",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L24",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L189",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L226"
+    ],
+    "observation": "rages4calm labels recalc and recalc_block as C copies of original $80:DDB8. Base member bytes +$57/+58/+59/+5A/+5C feed derived ATK/DEF words +$5D/+5F and INT/ACT/FATE bytes +$61/+62/+63; weight is stored at +$64. The annotation identifies equipment changes, battle end, inns and status cures as original recalculation occasions. The host copy's option/load refresh is a separate event mechanism.",
+    "method": "Read the pinned author's original-routine annotations and both C models; distinguish their reported original relationships from host refresh events.",
+    "confidence": "Moderate for the attributed original model; no independent comparison with original instructions or gameplay",
+    "limitations": [
+      "The complete original $80:DDB8 body and every caller were not inspected.",
+      "Offsets use the member base, not the member+$40 convention of a separate state editor.",
+      "No Japanese/GBA equivalence or native runtime was tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c; src/bof_debalance.c",
+    "function": "recalc; recalc_block; recalc_all",
+    "address": "Attributed original CPU 0x80DDB8; 0x90F967"
+  },
+  {
+    "id": "BOFI-087",
+    "subject": "The stat copies apply item-specific bonuses through full equipment-word comparisons",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L120",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L210",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank00.cfg#L668"
+    ],
+    "observation": "Beyond equipment-row power, the original-rule C copies add ATK 10 for each $0127/$013C accessory and worn body $2114; DEF 10 for each $2186; ACT 10 for each $0131 or 20 for each $2142/$2145; FATE 20 for body $210F and each $2145; INT 8 for each $214C/$218C. Both accessory words are checked in full. The configuration identifies original ATK/DEF cap comparisons 512 and replacement values 511; byte-stat additions saturate at 255 in these models.",
+    "method": "Compare the two credited original-rule models and named cap operands, keeping optional balance/uncapping branches excluded.",
+    "confidence": "Moderate for original behavior represented by the C copies; exact source comparisons inspected",
+    "limitations": [
+      "This is not a complete independently disassembled item-effect table.",
+      "Aries-shield, Wisdom-ring and uncapping changes belong to separate port options.",
+      "Edited inventory words with different category/quantity bits need separate validation."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c; src/bof_debalance.c; recomp/bank00.cfg",
+    "function": "atk_gear; recalc; atk_part; recalc_block",
+    "address": "Attributed original CPU 0x80DE34; 0x80DE74; 0x80DE98; 0x80DF19"
+  },
+  {
+    "id": "BOFI-088",
+    "subject": "Modeled ACT accessory bonuses follow weight subtraction and its zero floor",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L134",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L226"
+    ],
+    "observation": "The copies of $80:DDB8 sum record +$0E weight from weapon/shield/body/helmet, saturate at 255, subtract it from base ACT with a zero floor, then add accessory ACT bonuses. Accessories are excluded from that four-slot weight loop. Base ACT 5, weight 12 and one modeled Clog produce ACT 10, whereas moving the bonus before subtraction would produce 3.",
+    "method": "Read source operation order and derive a small integer example; no game or upstream model was executed.",
+    "confidence": "High for the inspected model order; original runtime correspondence remains attributed",
+    "limitations": [
+      "The example is arithmetic, not a retail measurement.",
+      "All original weight/stat callers and regional/GBA implementations remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c; src/bof_debalance.c",
+    "function": "recalc; recalc_block",
+    "address": "Attributed original CPU 0x80DEAF; 0x80DDDD"
+  },
+  {
+    "id": "BOFI-089",
+    "subject": "Modeled status overrides retain a difference from Japanese zombie guidance",
+    "version": "Breath of Fire I, USA SNES source model at 492eeecab2f93acaf41d04cde1f533c31d5c522a; separate Japanese SFC guide of unspecified revision",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L134",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L248",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank00.cfg#L699",
+      "https://way78.com/sfc/1993/bof1/battle.html"
+    ],
+    "observation": "Both C copies force FATE 1 for member +$49 bit $10, whose full producer remains untraced here. With zombie bit $40, phase $7E:5023 in 2..4 yields ATK 5/DEF 1; other byte values yield doubled equipment-adjusted ATK with the selected cap and DEF 10. The original $80:DFEF guard corroborates the byte-$49 bit-$40 test, not the whole phase calculation. 攻略大作戦 separately describes zombie ATK/DEF 1 in morning or 10 at night.",
+    "method": "Compare credited source models, the original byte-test guard and selected actual Japanese player-guide passages; preserve their differing scope.",
+    "confidence": "High for the observed source disagreement; retail cause unresolved",
+    "limitations": [
+      "No regional explanation is established by disagreement between a source translation and an unspecified guide input.",
+      "Clock-phase timing and the complete original zombie instruction body remain untraced.",
+      "The optional Kaiser override was not assigned to original gameplay."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c; src/bof_debalance.c; recomp/bank00.cfg",
+    "function": "recalc; recalc_block",
+    "address": "CPU 0x80DFEF; WRAM 0x7E5023; member byte +0x49"
+  },
+  {
+    "id": "BOFI-090",
+    "subject": "The live-copy derived byte truncates INT and ACT terms separately",
+    "version": "Breath of Fire I, USA SNES source model at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L266",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofCharacter.cs#L51",
+      "https://way78.com/sfc/1993/bof1/battle.html"
+    ],
+    "observation": "After derived stores, recalc_block writes member byte +$5B as floor(INT/2)+floor(INT/4)+floor(ACT/4), using derived byte values. INT 3 and ACT 0 give 1, differing from flooring 0.75*INT+0.25*ACT once. Fuindin labels record+$1B MAG under its member+$40 convention. 攻略大作戦 describes a special-defense rating through an approximate three-quarter/one-quarter expression; those reader labels do not establish original integer rounding or every consumer.",
+    "method": "Read the pinned C-copy store and selected original player explanation, derive the rounding example without running either game or port.",
+    "confidence": "High for the inspected copy's calculation; original field consumers not independently traced",
+    "limitations": [
+      "No complete original reader chain establishes the field's UI label or all gameplay consumers here.",
+      "The source annotation's original-routine correspondence was not independently reproduced.",
+      "Japanese and GBA equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance.c",
+    "function": "recalc_block",
+    "address": "Member-relative byte +0x5B; attributed original CPU 0x80DE02"
+  }
+]

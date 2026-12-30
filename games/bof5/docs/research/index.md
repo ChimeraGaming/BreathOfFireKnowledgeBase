@@ -50,6 +50,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Drawing targets and shadows](../graphics/drawing-targets.md) add pointer-unit comparisons, changing storage roles, parity and depth guards, and selected battle-entry copies. Complete native drawing packets and original-frame comparisons remain open.
 
+[D-Counter events](../combat/d-counter-events.md) add selected activation/turn comments, a D-Breath replay, separately credited action reports and a walking-count disagreement. Complete native callers and timing remain open.
+
 ## [52503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.

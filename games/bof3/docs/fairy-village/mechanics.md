@@ -171,6 +171,35 @@ RRPG's Japanese [community guide][rrpg-community] also describes eight rooms and
 
 This is a dialogue selector, not a work-counter update or an assignment ban. The separate [post-battle routine](#31832) decides whether clear or build workers advance the current unfinished stage. The original message text was not inspected, so the IDs above are not presented as translated promises about completed work. These source observations remain scoped to the pinned USA PlayStation reconstruction; regional and PSP behavior is unresolved.
 
+## [31838] Construction notices use a saved area marker
+
+Despite its name, `Fairy_AddRooms` does not create or initialize saved room records. It compares the current village area with `g_FairyVisitedAreaId`, the `u16` field at save-payload offset `0xCE8`. When the current area is higher, it scans each intervening stage and queues construction-report types from `g_FairyVillage.room_types`. It then stores the current area as the latest processed area. [Report producer][report-producer], [saved field][report-marker], [stage-type table][report-types].
+
+The ten construction stages use report codes `4,5,5,4,5,5,4,5,5,5`. A local two-bit mask permits at most one type-4 notice and one type-5 notice during that call. These are report codes, separate from the Scholar/Merchant room-type values that happen to use the same numbers. The [stage and capacity tables](#31836) associate type 4 with clearing and type 5 with building. [Stage-type data][report-types], [notice merging][report-producer].
+
+For example, moving from recorded area 175 to current area 178 crosses three stages but queues only two construction notices: types 4 and 5. This is a source-derived example, not a game capture. The report is a summary of changed categories, not one line for every room or completed stage. The message table maps those two types to IDs `0xDD` and `0xDE`, both without fairy-name substitution. No original message-bank text was read. [Producer][report-producer], [message table][report-message-table], [reader][report-messages].
+
+The marker advances during village initialization, before the board is opened. The zero-population initialization branch instead stamps the current area directly. Visiting an equal or lower area does not lower the marker in `Fairy_AddRooms`; arbitrary edited area/marker combinations remain outside the checked ordinary sequence. [Initialization][report-init], [comparison and marker write][report-producer].
+
+## [31839] Reading the board does not clear its queues
+
+`Fairy_LoadCommu05` opens the report overlay when any death, join or update count is nonzero; otherwise it selects the ordinary message event. `Fairy_CountReportPages` computes page counts and resets only the displayed-page index. Browsing changes that index, and dismissing the report advances the scene step. The checked report reader, reload and exit wrappers do not clear the three notice counts or change the construction marker. [Opening and exit][report-flow], [page reader and dismissal][report-reader], [scene-step macro][report-step], [scene-state clear][report-clear].
+
+The queue reset belongs to the area-change branch of `Fairy_InitVillage`: death, join and update counts are set to zero before that entry's new changes are collected. Reading a board is therefore not the condition that marks construction stages as processed, and unread reports are not a persistent per-stage history. [Queue reset and update order][report-init].
+
+Alex Pelton's v1.2 guide, preserved by Mogelpower, recommends checking the board for progress; RRPG also describes the entrance sign as the development report. Those player references do not specify queue lifetime or guarantee one line per completed stage. Raúl Correia and contributors provide the pinned USA source traced above. Retail behavior, other localizations and PSP still need separate comparison. [Pelton preservation][pelton-report], [RRPG community guide][rrpg-community].
+
+[report-producer]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L65-L92
+[report-marker]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L179-L189
+[report-types]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L664
+[report-messages]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c#L175-L205
+[report-message-table]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c#L264-L273
+[report-init]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L61
+[report-flow]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L598-L618
+[report-reader]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c#L12-L89
+[report-step]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/etc.h#L237-L243
+[report-clear]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/Scene_ClearEventState.inc.c#L3-L8
+[pelton-report]: https://www.mogelpower.de/cheats/loesung.php?id=5125
 [room-limits]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L863-L864
 [village-areas]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h#L190-L201
 [village-entry]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c#L32-L50

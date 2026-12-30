@@ -53,6 +53,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Author or credited group | Work referenced |
 | --- | --- |
 | Adeelshah001 and contributors | [Breath of Fire GBA Recompilation](https://github.com/Adeelshah001/bof1-Recomp), [Breath of Fire USA GBA Decompilation](https://github.com/Adeelshah001/bof1-Decomp) |
+| Alex Pelton; Jim Irwin credited for additional input and corrections | [Faerie Village Mini-Guide v1.2 (Alex Pelton preservation)](https://www.mogelpower.de/cheats/loesung.php?id=5125) |
 | Alltra (reported experiments); second_advent (discussion); GameFAQs (host) | [Growing Crops: original archived tests](https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618) |
 | Alltra; quoted mechanics credited to ForteGSOmega; question by bookwormbabe29 | [Historical steal/drop formula discussion](https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/56040099) |
 | Almagest | [Spell Name Update v1.1 release notes](https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html) |
@@ -85,6 +86,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ChimeraGaming | [Pixel Navigator Android maps and live tracking](https://github.com/ChimeraGaming/PixelNavigator), [Pixel Navigator: Breath of Fire GBA research](https://github.com/ChimeraGaming/PixelNavigator), [Pixel Navigator: Breath of Fire II GBA research](https://github.com/ChimeraGaming/PixelNavigator) |
 | ChimeraGaming and contributors | [PixelNavigator: existing BoF III map research](https://github.com/ChimeraGaming/PixelNavigator) |
 | ChrisTurk | [Elemental shots: Paralyzer bypasses Status resistance](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915) |
+| Chun (report); Capcom (reproduced publisher statement); 4Gamer (publication) | [Ver.1.2 chapter 7 and Fellow-release implementation notice](https://www.4gamer.net/games/227/G022777/20160614108/) |
 | Clyde Mandelin (Mato / Tomato) | [Wanderbar: Breath of Fire II text comparison](https://legendsoflocalization.com/research/wanderbar/) |
 | Creator not confirmed; shared by u/DeathVoid | [BoF3Toolkit stat and leveling planner](https://boemworscht.de/bof3toolkit/) |
 | D (byline); Inside (publication); Capcom release coverage. | [Contemporary announcement of Kioku no Daiju, April 29, 2011](https://www.inside-games.jp/article/2011/04/29/48837.html) |
@@ -142,6 +144,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Meeplelard (compiler); Elfboy (damage revisions); OK (estimates); Monkey (AP notes); RPGDL (host) | [RPGDL Dragon Quarter damage research compilation](https://www.rpgdl.com/forums/index.php?topic=228.0) |
 | Mr.Mouse; script reproduced by squall789 on The VG Resource | [Breath of Fire IV EMI MexScript](https://archive.vg-resource.com/thread-32750.html) |
 | Mystica and creaothceann; ximwix preserves the RHDN forum | [Historical Breath of Fire II background-inspection discussion](https://ximwix.net/mirrors/rhdn/index.php@topic=5248.0.html) |
+| NTT DoCoMo (original carrier announcement and campaign); Capcom (listed content provider). The title's September 20 promotional start footnote is separate from its November full-release reporting. | [DoCoMo autumn/winter announcement and promotional schedule, September 18, 2007](https://www.docomo.ne.jp/info/news_release/page/070918_01.html) |
 | Navarchos; Lazarus_DS and FlamePurge in the readme; mirror translation metadata separately names DarknessSavior | [Breath of Fire IV Uncensored](https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/) |
 | Nintendo | [Breath of Fire: Nintendo GBA and Classics catalogues](https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/), [Breath of Fire II: Nintendo Classics catalogue](https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/), [Nintendo Japan GBA release catalogue, October-December 2001](https://www.nintendo.co.jp/n08/before/01_1012.html) |
 | Normmatt and contributors | [Breath of Fire GBA Disassembly](https://github.com/Normmatt/bof) |
@@ -199,8 +202,10 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | abyssonym; README credits early research by secondadvent | [The Vast and the Violent randomizer](https://github.com/abyssonym/vast_violence) |
 | asilverthorn; based on the FF6 Worlds Collide framework; patch authors retain their work | [BoF2 Patcher](https://github.com/asilverthorn/BoF2_Patcher) |
 | crono_b and Blackest_Knight | [Peco reprisal counter rate Artemis cap](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883) |
+| dragonquarter-triage (page account); atwiki (host); individual identity not established | [Dragon Quarter Triage system guide](https://w.atwiki.jp/dragonquarter-triage/pages/16.html) |
 | gbadev.net documentation contributors | [gbadoc: Memory Layout](https://gbadev.net/gbadoc/memory.html) |
 | glitch-in-the-herring | [Breath of Fire III Save Editor](https://github.com/glitch-in-the-herring/bof3-save-editor) |
+| ilapaj (writer); じゃぱり書庫 (personal site) | [ilapaj's Dragon Quarter system commentary](https://ilapaj.com/posts/2022-10-01-dragon-quarter/) |
 | kuma (writer); Inside / IID (publication); Capcom and DMM (game service) | [Launch summary of skill chains and Buddy Change](https://www.inside-games.jp/article/2016/02/29/96393.html) |
 | lionheartuk and puggsoy; ZenHAX posts preserved by ResHax | [Preserved IV model/texture investigation](https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/) |
 | loopyd and repository contributors | [Breath of Fire III Reconstruction Project (loopyd)](https://github.com/loopyd/bof3-decompilation) |
@@ -228,6 +233,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | zanto / zanto1 | [Breath of Fire 2 Monster Editor](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor) |
 | えくるあ (note account eklua); note (host) | [Original IV challenge-play counter observations](https://note.com/eklua/n/necc323bc235d) |
 | ちゅーやん (writer); ASCII.jp (publication); Capcom official account (reproduced notice) | [DMM test-account notice preserved by ASCII](https://ascii.jp/elem/000/001/098/1098096/) |
+| ねこリセット (writer); Gamer (publication); Capcom (game publisher) | [March facility and Fellow-growth play report](https://www.gamer.ne.jp/news/201603130005/) |
 | ねんね太郎 (report); Capcom (notice and Q&A) | [Preserved closure notice and save-data Q&A](https://www.inside-games.jp/article/2017/07/27/108809.html) |
 | みるきぃ | [Breath of Fire 3 PlayStation any% route](https://gmokiba.amebaownd.com/pages/1974236/page_201806022106) |
 | や | [Preserved Breath of Fire 3 route and battle notes](https://note.com/yakkyun893/n/ncb28701f5928) |
@@ -235,6 +241,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 原孝則 (interview/structure); 御簾納直彦 (writer); 杉浦一徳 and 清川一郎 (interviewees); Social Game Info/gamebiz (publisher) | [EXE client and Android image-selection interview](https://gamebiz.jp/news/157095) |
 | 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html) |
 | 坂本ビス太 (report); Famitsu.com (publication); Capcom (event) | [February event report and prerelease mobile requirements](https://www.famitsu.com/news/201602/04098795.html) |
+| 拓 (たく, Taku); ゲームの里 (author's site) | [ゲームの里: Breath of Fire II research notes](https://gesato.com/sfc/bof2/koneta.html) |
 | 早苗月 ハンバーグ食べ男 (report); 4Gamer (publication); Capcom (reproduced announcement) | [May 2016 base-level and dragon-growth report](https://www.4gamer.net/games/227/G022777/20160517030/) |
 | 泊 裕一郎 | [September 2015 test report](https://game.watch.impress.co.jp/docs/news/721319.html) |
 | 游民部落 (credited byline); Sina Games (host) | [Chinese PC launch reports](https://games.sina.com.cn/newgames/0105/05295149.shtml) |

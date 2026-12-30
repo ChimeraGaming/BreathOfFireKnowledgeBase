@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dq-ilapaj-counter",
+    "name": "ilapaj's Dragon Quarter system commentary",
+    "author": "ilapaj (writer); じゃぱり書庫 (personal site)",
+    "originalUrl": "https://ilapaj.com/posts/2022-10-01-dragon-quarter/",
+    "canonicalUrl": "https://ilapaj.com/posts/2022-10-01-dragon-quarter/",
+    "category": "Game-system and player research",
+    "versions": [
+      "PS2 account; exact regional disc/revision unstated",
+      "Visible article date 2022-10-31 differs from the 2022-10-01 URL segment"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Selected original Japanese D-Counter rates and walking claims, kept separate from source annotations and the PAL route report.",
+    "verification": "partial",
+    "status": "Historical player reference",
+    "lastUpdate": null,
+    "license": "All rights reserved on the site; no reuse license established for article or images.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ilapaj.com/posts/2022-10-01-dragon-quarter/",
+    "limitations": [
+      "Selected D-Counter passages only; no original gameplay, linked media or full route verification.",
+      "URL and site-wide update dates do not establish an article revision or game version."
+    ],
+    "related": [
+      "bofdq-recomp",
+      "cosmos-bof5"
+    ],
+    "evidence": [
+      "https://ilapaj.com/posts/2022-10-01-dragon-quarter/"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "dq-triage-systems",
+    "name": "Dragon Quarter Triage system guide",
+    "author": "dragonquarter-triage (page account); atwiki (host); individual identity not established",
+    "originalUrl": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
+    "canonicalUrl": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
+    "category": "Game-system and player research",
+    "versions": [
+      "Japanese-language system page; exact executable revision unstated",
+      "Page displays update 2026-01-04"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Selected D-Charge limits and the distinction between repeat dragon attacks and combos. Other tables remain outside these checked claims.",
+    "verification": "partial",
+    "status": "Community guide",
+    "lastUpdate": "2026-01-04",
+    "license": "No reuse license established for the guide or site assets.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
+    "limitations": [
+      "Source claims were read, without game-side action records or independent tests.",
+      "A Japanese-language guide does not identify a Japanese executable revision."
+    ],
+    "related": [
+      "bofdq-recomp",
+      "dq-ilapaj-counter"
+    ],
+    "evidence": [
+      "https://w.atwiki.jp/dragonquarter-triage/pages/16.html"
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

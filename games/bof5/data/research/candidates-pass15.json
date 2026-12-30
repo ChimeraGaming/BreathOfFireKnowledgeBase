@@ -1,0 +1,66 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md",
+    "result": "Selected counter callers and replay descriptions inspected",
+    "statusCode": null,
+    "reason": "Activation, turn and frame wording were retained as attributed source observations, not complete native code.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp",
+    "result": "Display/addition locator distinction inspected",
+    "statusCode": null,
+    "reason": "The display marker hook does not add to the counter.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://ilapaj.com/posts/2022-10-01-dragon-quarter/",
+    "canonicalUrl": "https://ilapaj.com/posts/2022-10-01-dragon-quarter/",
+    "result": "Original Japanese text and visible date inspected",
+    "statusCode": null,
+    "reason": "Kept displayed October31 date separate from URL date, player units and unstated disc revision.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
+    "canonicalUrl": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
+    "result": "Selected system-guide claims inspected",
+    "statusCode": null,
+    "reason": "Limited documentation to D-Charge and repeated-action claims; no full SOL transfer table adopted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://speeddemosarchive.com/BreathOfFire5.html",
+    "canonicalUrl": "https://speeddemosarchive.com/BreathOfFire5.html",
+    "result": "Original PAL runner comments revisited",
+    "statusCode": null,
+    "reason": "Text-only segment12 walking estimates retain runner and region credit; no run media retrieved.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original editor catalogue rechecked",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map, room, terrain and editor searches returned the existing ISO editor 1.8 and randomizer 0.8a listing, without actual map-editing support. No package was retrieved.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/forum/index.php?topic=38442.0",
+    "canonicalUrl": null,
+    "result": "Linked ISO-editor discussion unavailable",
+    "statusCode": null,
+    "reason": "Followed the original catalogue's actual read-more link; no forum-body claim or editing capability was inferred from the failed retrieval.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/forum/index.php?topic=41948.0",
+    "canonicalUrl": null,
+    "result": "Linked randomizer discussion unavailable",
+    "statusCode": null,
+    "reason": "Followed the original catalogue's actual read-more link; no package, original data or forum body was retrieved.",
+    "checkedOn": "2026-12-30"
+  }
+]

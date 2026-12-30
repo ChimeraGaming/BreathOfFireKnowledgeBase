@@ -9,9 +9,10 @@ These dated reports document selected changes during the Japanese service. They 
 | 2016-03-24 | Story chapter 6, シュタール城 | [maru, 4Gamer, March 24][march] |
 | 2016-04-27 | Ver.1.1: 白竜団 community groups, up to 30 members, with dedicated chat | [Junpoco and Capcom's statement, 4Gamer, April 28][april] |
 | 2016-05-17 | Muraosa base-level cap raised from 50 to 60, with new growth-item orders | [早苗月 ハンバーグ食べ男 and Capcom's statement, 4Gamer][may] |
+| 2016-06-14 | Ver.1.2: story chapter 7 and Fellow release/exchange | [Chun and Capcom's statement, 4Gamer][june] |
 | 2016-10-18 | Story chapter 8, リーゼン山脈, and new weapon-material paths | [S.K.Y and Capcom's statement, 4Gamer][october] |
 
-March, April and May reports concern PC/Android. The October report names PC/iOS/Android. The April article was published a day after its stated implementation date; those dates are not interchangeable.
+March through June reports concern PC/Android. The October report names PC/iOS/Android. The April article was published a day after its stated implementation date; those dates are not interchangeable.
 
 ## [60322] Base level and dragon growth are different systems
 
@@ -23,7 +24,7 @@ The October statement says completing chapter 8 adds a weapon family at the smit
 
 ## [60324] Update names do not identify client builds
 
-`Ver.1.1` is the update label used in the April announcement. No inspected source connects it to an Android version code, iOS bundle version or Windows executable revision. Later content notices need not imply a new installer for every platform. The [distribution reference](../technical/distribution-and-accounts.md) records listing IDs separately.
+`Ver.1.1` and `Ver.1.2` are update labels used in the April and June announcements. No inspected source connects them to Android version codes, iOS bundle versions or Windows executable revisions. Later content notices need not imply a new installer for every platform. The [distribution reference](../technical/distribution-and-accounts.md) records listing IDs separately.
 
 The original publisher supplied the reproduced release statements. The named 4Gamer writers supplied their reporting and publication context. Plans in the [2015 test feedback](../technical/client-and-requirements.md#60614) remain distinct from the changes reported as implemented here.
 
@@ -33,3 +34,4 @@ The original publisher supplied the reproduced release statements. The named 4Ga
 [april]: https://www.4gamer.net/games/227/G022777/20160428021/
 [may]: https://www.4gamer.net/games/227/G022777/20160517030/
 [october]: https://www.4gamer.net/games/227/G022777/20161018071/
+[june]: https://www.4gamer.net/games/227/G022777/20160614108/

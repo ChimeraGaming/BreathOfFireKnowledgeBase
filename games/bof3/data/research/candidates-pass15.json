@@ -1,0 +1,129 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read saved latest-area marker writes, two-bit construction-notice merging, initialization ordering and transient-count reset.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read stage-type data, report load gate, reload/exit wrappers and handler chain; unrelated roster data was not reproduced.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read page counts, navigation/dismissal, report drawing and message-ID/name-substitution pairs; no message bank or graphics payload fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the u16 marker declaration at payload 0xCE8 and distinct timer/room fields.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/etc.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/etc.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the scene-step macro used by report dismissal; it increments the event step without clearing report counts.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/Scene_ClearEventState.inc.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/Scene_ClearEventState.inc.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the exit callee: it clears script-active/scene-event state, not the report counts or village-area marker.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5125",
+    "canonicalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5125",
+    "result": "Readable guide preservation inspected",
+    "statusCode": null,
+    "reason": "Header identifies Alex Pelton, Faerie Village Mini-Guide v1.2, and footer credits Jim Irwin. Read selected mechanics/board, Inn and Antiques sections and the author notice. Mogelpower is the host. Its copyright 1998 is not treated as a publication or revision date; later guide aliases and version identity were not inferred.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "pelton-fairy-guide-v12",
+    "method": "Read displayed header, selected body sections and final attribution/reposting notice"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "result": "Original player reference rechecked",
+    "statusCode": null,
+    "reason": "RRPG describes the entrance sign as development information. It does not document queue lifetime or prove Japanese binary equivalence to the pinned US source.",
+    "checkedOn": "2026-12-30",
+    "method": "Read original overview and sign description"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "result": "Direct guide access unavailable",
+    "statusCode": null,
+    "reason": "Fresh board/report searches reidentified VegasDave's guide, but direct open failed. Indexed excerpts were not treated as a complete review; Mogelpower's Pelton preservation, RRPG and pinned source were readable alternatives.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retry after fresh searches"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73895724",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73895724",
+    "result": "Original modding-tool discussion inaccessible",
+    "statusCode": null,
+    "reason": "Fresh editor searches reidentified GoSu1's known discussion. Direct open failed; indexed enemy/item/fairy/master/vendor/formation claims did not establish map editing or a new editor.",
+    "checkedOn": "2026-12-30",
+    "method": "Search discovery and direct web open; no downloads"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/80562735",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/80562735",
+    "result": "Original general-editor discussion inaccessible",
+    "statusCode": null,
+    "reason": "Tony Hedstrom's known editor discussion reappeared in searches, but its original body could not be opened. This attempt adds no map-editing claim or independently verified release capability.",
+    "checkedOn": "2026-12-30",
+    "method": "Fresh map/editor query and direct web open; no downloads"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1ywvihb/removed/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1ywvihb/anyone_interested_in_a_massive_opensource_breath/",
+    "result": "Canonical discussion and selected comments inspected",
+    "statusCode": null,
+    "reason": "The original post body is deleted in the opened page. Readable comments by Professional-Exam156 link existing decomp/wiki work and make broader studio claims. These are attributed comments, not complete-format proof or a newly demonstrated editing implementation; no linked preview media was fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Followed search route to canonical Reddit page; read relevant text comments only"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "result": "Original preview report and author reply inspected",
+    "statusCode": null,
+    "reason": "Ok_Potential359 reports a custom dungeon experiment with instability and describes an editor as future work in a reply. This supports an attributed experiment, not a released map editor. No embedded video, music or original assets were fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Read original post text and author's editor-related reply"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/gui/bof3-studio/src/view/area/edit.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/gui/bof3-studio/src/view/area/edit.rs",
+    "result": "Existing editing implementation rechecked",
+    "statusCode": null,
+    "reason": "Current Tools head remains d088c8dddd80a59de06f6740ad85c26e0d7dbadb. Read actual area-edit code, including actor position/facing/scene commit paths. This is the existing Raúl Correia and contributors Studio implementation, not another editor. No application or game files were run.",
+    "checkedOn": "2026-12-30",
+    "method": "Repository-head metadata and commit-specific source reading"
+  }
+]

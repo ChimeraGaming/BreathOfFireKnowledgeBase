@@ -57,6 +57,8 @@ After storing the restoration result, the common revival path separates party an
 
 Both then set target +$78 bit $80, retain only mask $4A in byte +$6C, clear bytes +$76 and +$77, and call `code_02488B` under the target's direct page. A revival is therefore more than an HP result. This branch's existence does not establish which ordinary player commands can select enemy records. [Reset branches](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13077).
 
+The [stat-modifier reference](stat-modifiers.md#21233) explains what the cleared +$77 bits would otherwise do after the routine reloads its base fields.
+
 `code_0259BC` visits four occupied party blocks, chooses a reset path based on byte +$45 mask $C0, and then schedules full healing. Its exact action/item identity remains unassigned here. [Combined reset and healing](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13129).
 
 ## [21296] Absorption uses 76/256 before the cap

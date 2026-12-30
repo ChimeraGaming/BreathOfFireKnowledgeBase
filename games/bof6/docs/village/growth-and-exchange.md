@@ -1,0 +1,32 @@
+# [61820] Fellow Growth and Exchange
+
+These dated Japanese reports describe service systems, without recovered save fields or growth formulas.
+
+## [61821] Rank, level and limit break differ
+
+ねこリセット's March 13, 2016 PC/Android play report distinguishes:
+
+| Operation | Reported requirement or result |
+| --- | --- |
+| 昇級, rank up | Consume items such as training stones, Zenny and Fellows |
+| 育成, training | Fuse Fellows for levels; matching Fellows give bonus EXP |
+| リミット突破, limit break | Maximum rank and level precede a class change |
+
+The academy and Fellow menu expose these operations. Exact costs and EXP are not supplied. [Original Gamer report][march].
+
+## [61822] Repair is separate from evolution
+
+The same report describes weapon/accessory durability. The smith crafts with materials/Zenny and repairs for Zenny; equipment evolution uses materials/Zenny at a separate facility. No loss-per-battle or repair-price formula is established. [Facility descriptions][march].
+
+## [61823] June introduced a separate Fellow-point route
+
+Chun's June 14 report and Capcom's reproduced Ver.1.2 statement describe releasing Fellows for **フェローポイント**, spent on exchanges or summons. The selected exchange list prices one five-star ジュウベエ at 5,000 points. These Fellow points must not be substituted for friend points used by [costume summons](../combat/equipment-and-rewards.md#61221). [Implementation report and exchange list][june].
+
+## [61824] Dates and later revisions
+
+The June notice reports chapter 7 and Fellow release as implemented, while its June 21 Legend opening was still scheduled. `Ver.1.2` is a service-update label, not a recovered installer revision. Later exchange prices, release yields and complete eligibility remain unknown. [Dated notice][june].
+
+[Village](index.md) | [Selected updates](../versions/updates.md) | [Equipment and rewards](../combat/equipment-and-rewards.md) | [Research](../research/index.md) | [Master index](../master-index.md)
+
+[march]: https://www.gamer.ne.jp/news/201603130005/
+[june]: https://www.4gamer.net/games/227/G022777/20160614108/

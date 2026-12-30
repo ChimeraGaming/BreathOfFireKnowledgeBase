@@ -28,6 +28,8 @@ These records credit original authors separately from hosts. Documentary verific
 
 <!-- findings -->
 
+[Fellow growth and exchange](../village/growth-and-exchange.md) adds a March play report and June implementation notice, with Fellow points kept separate from friend points and update names separate from client builds.
+
 ## [62503] Research gaps
 
 - Preserve readable official notices with clear provenance; several original member-site pages are inaccessible.

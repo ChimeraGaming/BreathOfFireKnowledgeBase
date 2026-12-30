@@ -1,0 +1,44 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c",
+    "result": "accessible-source-model",
+    "statusCode": 200,
+    "reason": "Read original-routine contract, recalc, accessory comparisons and stored_stats; compare bof_debalance.c's live copy and bank00.cfg's cap/zombie annotations. Complete original stat instructions and AP affordability remain open. Native refresh/options are kept separate.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://way78.com/sfc/1993/bof1/battle.html",
+    "canonicalUrl": "https://way78.com/sfc/1993/bof1/battle.html",
+    "result": "selected-reference-read",
+    "statusCode": null,
+    "reason": "Rechecked derived-stat and status passages. Zombie descriptions differ from the USA source model; exact revision, phase mapping and cause remain unresolved.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-way78-combat"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/62514",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Novalia Spirit item-guide body retry returned an access error. No FATE/status formula was promoted from indexed snippets.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "result": "map-editor-lead-rechecked",
+    "statusCode": null,
+    "reason": "Tony Hedstrom's actual listing still documents value editing, not map editing. Fresh English/Japanese map/tile/room/editor searches and connected GitHub repository searches confirmed no additional I map editor. No package was retrieved or run.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://omoteura.com/breath-of-fire/map-list.html",
+    "canonicalUrl": "https://omoteura.com/breath-of-fire/map-list.html",
+    "result": "map-reference-not-editor",
+    "statusCode": null,
+    "reason": "Read the actual map directory: names use GBA menu terminology, some names are author-assigned and entries follow walkthrough order. This is a player map reference, not evidence of an editor or canonical numeric map IDs. Individual map pages/images were not inspected.",
+    "checkedOn": "2026-12-30"
+  }
+]

@@ -44,6 +44,8 @@ All offsets below are relative to the start of `SaveData`. The source's fixed-wi
 
 The construction counter is reached through the source's pointer from job progress minus `0x1B`, giving payload `0xCD0`. The same [post-battle routine](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c) advances empty-room research/room anchors. Timer values are not all timestamps with identical behavior.
 
+The [construction-report producer](mechanics.md#31838) uses the separate `0xCE8` area marker to collect notices once per newly processed stage range. It does not use the construction timer as a report cursor or create room records despite its `Fairy_AddRooms` name.
+
 ## [31843] Job records
 
 The record for index `i` begins at payload `0xCF0 + 8*i`, with `0 <= i < 60`.

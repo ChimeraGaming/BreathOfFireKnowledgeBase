@@ -35,6 +35,8 @@ code_005D0D multiplies two unsigned words into four bytes; loading the word at $
 
 The native port's optional Bof2DeWisdom deliberately sends enemies through the party branch. Its source explains the resulting lowest-Wisdom behavior. That replacement must remain separate from the original class table above. [Original/replacement distinction](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_definitive.c#L4).
 
+The [stat rebuild](stat-modifiers.md#21231) identifies source fields for +$68. Its [enemy class-increase branch](stat-modifiers.md#21235) reads actor+$07 when an incoming class 7 increments to eight; the optional literal-seven correction is separate.
+
 ## [21283] A capped intermediate is not the final HP change
 
 After the first cap, the ordinary path calls these consumers in order:

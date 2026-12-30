@@ -1,0 +1,46 @@
+[
+  {
+    "id": "BOFVI-034",
+    "subject": "The March report distinguishes rank, level and limit-break growth",
+    "version": "March 13, 2016 PC/Android play report",
+    "source": "https://www.gamer.ne.jp/news/201603130005/",
+    "observation": "ねこリセット distinguishes rank-up consumption, Fellow-fusion level gains with matching-Fellow bonus EXP, and maximum-rank/level limit breaks into another class.",
+    "method": "Read the original Gamer play report and its academy/Fellow-menu descriptions.",
+    "confidence": "Attributed play-report evidence; no client runtime",
+    "limitations": ["No costs, exact EXP formula, client revision or final-service equivalence established."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-035",
+    "subject": "Reported durability and repair differ from equipment evolution",
+    "version": "March 13, 2016 PC/Android play report",
+    "source": "https://www.gamer.ne.jp/news/201603130005/",
+    "observation": "The report describes weapon/accessory durability, smith repairs for Zenny and a separate evolution facility using materials/Zenny.",
+    "method": "Read ねこリセット's original facility descriptions, published by Gamer.",
+    "confidence": "Attributed play-report evidence; no client runtime",
+    "limitations": ["No durability decrement, repair-price formula or original item layout established."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-036",
+    "subject": "Ver.1.2 introduced a Fellow-point release and exchange route",
+    "version": "June 14, 2016 PC/Android implementation notice",
+    "source": "https://www.4gamer.net/games/227/G022777/20160614108/",
+    "observation": "The notice exchanges released Fellows for フェローポイント, used by exchanges or summons; its selected list prices one five-star ジュウベエ at 5,000 points.",
+    "method": "Read Chun's implementation report and Capcom's separately reproduced statement, hosted by 4Gamer.",
+    "confidence": "Dated publisher/report evidence; no client runtime",
+    "limitations": ["No complete release-yield table, later prices or client structures established.", "Fellow points are not substituted for the separately described friend-point currency."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-037",
+    "subject": "The June notice separates implemented chapter 7 from a later Legend opening",
+    "version": "June 14, 2016 PC/Android Ver.1.2 report",
+    "source": "https://www.4gamer.net/games/227/G022777/20160614108/",
+    "observation": "Chapter 7 and Fellow release are reported implemented on June 14; the Legend opening is scheduled for June 21.",
+    "method": "Read Chun's dated report and the reproduced Capcom schedule.",
+    "confidence": "Dated documentary evidence; no client runtime",
+    "limitations": ["Ver.1.2 is not linked to an installer version/hash; this notice alone does not confirm the later scheduled opening occurred."],
+    "verifiedOn": "2026-12-30"
+  }
+]
