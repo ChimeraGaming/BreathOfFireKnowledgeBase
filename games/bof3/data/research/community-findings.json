@@ -1,0 +1,103 @@
+[
+  {
+    "id": "COM-001",
+    "subject": "Supplied decompilation discussion canonical URL",
+    "version": "Community discussion; multiple project input versions",
+    "source": "https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/",
+    "observation": "QH9aBJZiTA redirects to this u/Scroutines discussion. Post links raulcorreia7, kerokline and loopyd resources; visible replies distinguish limited playthroughs and ongoing bug fixes.",
+    "method": "Resolved short link; read original post and relevant visible comments.",
+    "confidence": "High for URL resolution and visible text; technical claims unverified",
+    "limitations": [
+      "Some reply branches remain collapsed.",
+      "A community report is not an independently reproduced byte match or full playthrough."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COM-002",
+    "subject": "Custom dungeon experiment does not establish an unrestricted editor",
+    "version": "Author-reported BoF III modification; exact executable not established",
+    "source": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "observation": "3AP4p4C7ti resolves to an experiment with existing area assets. The author reports unexpected freezes and uncertainty about custom scene scripting; no general editor or source release is linked in the inspected text.",
+    "method": "Resolved short link; read post and relevant visible comments.",
+    "confidence": "High for text observation; implementation not reproduced",
+    "limitations": [
+      "Exact input version, binary output and source were not validated.",
+      "No original game or modified map was run."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COM-003",
+    "subject": "Existing Faerie Village save parser",
+    "version": "Save editor checks US and English PAL serial identifiers; exact revision coverage untested",
+    "source": "https://github.com/glitch-in-the-herring/bof3-save-editor/blob/7c93fd3ef7328eae119594aaf1ed20e81a177e85/src/utils/loaders/loadFaerieVillage.ts",
+    "observation": "The parser reads 60 fairy job/name entries, eight rooms, food/culture, battle counters and construction fields. Caller passes a sliced buffer; nested offsets are not runtime addresses.",
+    "method": "Read parser, parent load.ts and memcard.ts at the inspected revision.",
+    "confidence": "High for code structure; semantic and version mapping incomplete",
+    "limitations": [
+      "No user save loaded or written.",
+      "Japanese identifier handling is commented out.",
+      "No reuse license found in inspected repository root."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COM-004",
+    "subject": "Existing randomizer Fairy Village archive/table leads",
+    "version": "The Vast and the Violent BOF3_1.1 input label",
+    "source": "https://github.com/abyssonym/vast_violence/blob/f3f56e9775dff3110e74189f4f341cb69b1d27be/tables/tables_list_1.1.txt",
+    "observation": "Version-specific table list names FairyGiftObject and FairyExploreObject in BIN/ETC/COMMU00.EMI and FairyPrizeObject in BIN/ETC/COMMU02.EMI.",
+    "method": "Read pinned table declarations and related structure declaration.",
+    "confidence": "High for declared tool inputs; original bytes unverified",
+    "limitations": [
+      "No matching image was loaded.",
+      "Table declarations do not describe the entire runtime village state.",
+      "Tool missing features are not original engine limits."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COM-005",
+    "subject": "Existing map extraction/rendering in PixelNavigator",
+    "version": "PlayStation USA v1.1 as scoped by the inspected guide and extractor",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md",
+    "observation": "Existing pipeline connects BoF III area data to Python extraction/export and camera-dependent Java geometry rendering, with collision viewing as a separate representation.",
+    "method": "Read development guide, README/NOTICE and Extract-Bof3-Maps.py.",
+    "confidence": "High for available source/documentation; runtime not verified",
+    "limitations": [
+      "App and extractors were not run.",
+      "Some historical comparison inputs are absent from the source checkout.",
+      "GPL-3.0-only original code does not relicense game assets."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COM-006",
+    "subject": "North American PSP digital release confirmed by publisher",
+    "version": "North American PSP digital edition",
+    "source": "https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn",
+    "observation": "Capcom announces availability on the North American PlayStation Store on 2016-02-09 and identifies the game as the PSP version.",
+    "method": "Read publisher announcement.",
+    "confidence": "High for historical release announcement",
+    "limitations": [
+      "No current storefront availability checked.",
+      "Does not establish product identifier, executable equivalence or a PSOne Classics release."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COM-007",
+    "subject": "Historical exact release dates conflict across catalogs",
+    "version": "Original North American and PAL PlayStation; European PSP",
+    "source": "https://www.psxdatacenter.com/games/U/B/SLUS-00422.html",
+    "observation": "US PSX Data Center date 1998-04-30 conflicts with BOFWorld 1998-05-18; PAL and European PSP exact dates also differ among indexed/readable sources. Conflicting exact dates remain null in the register.",
+    "method": "Compared readable PSX Data Center and BOFWorld records; treated indexed blocked catalogs as leads only.",
+    "confidence": "High that a conflict exists; exact disputed dates unresolved",
+    "limitations": [
+      "Original publisher or market-specific primary release evidence remains incomplete.",
+      "A release date says nothing about executable revision compatibility."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

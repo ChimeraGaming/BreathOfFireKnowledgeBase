@@ -1,0 +1,628 @@
+[
+  {
+    "id": "bof3-decomp",
+    "name": "Breath of Fire III matching decompilation",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "category": "Decompilation",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "PlayStation (matching target)",
+      "Linux x86-64 / WSL2 (build host)"
+    ],
+    "description": "C89 reconstruction of the US game's executable and overlay code images. The project reports byte-identical output for 428 code images and provides a portable native-build baseline.",
+    "verification": "verified",
+    "status": "matching milestone reported; active",
+    "lastUpdate": null,
+    "license": "CC0-1.0 for contributor-written code; Capcom and Sony material excluded by NOTICE",
+    "downloads": "Source and progress data; no game download",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-decomp",
+    "documentation": "https://github.com/raulcorreia7/bof3-decomp#readme",
+    "limitations": [
+      "428 counts executable/overlay code images, not all assets, all functions by itself, every release, or every platform.",
+      "No local retail comparison was run; a user-supplied USA CUE/BIN set is required.",
+      "SDK and handwritten-assembly exclusions apply to the separate progress site's game-code totals."
+    ],
+    "related": [
+      "bof3-status",
+      "bof3-wiki",
+      "bof3-classic",
+      "bof3-enhanced"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/README.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/docs/build.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/LICENSE",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/NOTICE"
+    ]
+  },
+  {
+    "id": "bof3-status",
+    "name": "BoF3 decompilation progress",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://raulcorreia7.github.io/bof3-status/",
+    "canonicalUrl": "https://raulcorreia7.github.io/bof3-status/",
+    "category": "Technical documentation",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "description": "Searchable progress report and executable/overlay treemap for bof3-decomp. The checked committed report lists 428 images and identifies its own December 12, 2026 provenance.",
+    "verification": "verified",
+    "status": "active",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Report JSON and progress graphics; no game files",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-status",
+    "documentation": "https://github.com/raulcorreia7/bof3-status/blob/d4cac18baa81a57eac9bf91a43b537dc6e0f3b27/docs/site.md",
+    "limitations": [
+      "Committed report provenance is 2026-12-12 at abbreviated commit 793ed8fbd0; site repository update time is a different measure.",
+      "A matched function requires a 100 percent objdiff match. SDK units and handwritten assembly are excluded from game-code totals.",
+      "Reported results were inspected, not independently reproduced."
+    ],
+    "related": [
+      "bof3-decomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-status/blob/d4cac18baa81a57eac9bf91a43b537dc6e0f3b27/README.md",
+      "https://github.com/raulcorreia7/bof3-status/blob/d4cac18baa81a57eac9bf91a43b537dc6e0f3b27/docs/site.md",
+      "https://github.com/raulcorreia7/bof3-status/blob/d4cac18baa81a57eac9bf91a43b537dc6e0f3b27/data/report.json",
+      "https://github.com/raulcorreia7/bof3-status/blob/d4cac18baa81a57eac9bf91a43b537dc6e0f3b27/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-wiki",
+    "name": "BoF3 technical wiki and specifications",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://raulcorreia7.github.io/bof3-wiki/",
+    "canonicalUrl": "https://raulcorreia7.github.io/bof3-wiki/",
+    "category": "Technical documentation",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "description": "Version-scoped community guides to US PlayStation formats, memory layouts, runtime behavior, data tables and modding, with links back to the matching reconstruction.",
+    "verification": "verified",
+    "status": "active",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Documentation source; static website",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-wiki",
+    "documentation": "https://github.com/raulcorreia7/bof3-wiki#readme",
+    "limitations": [
+      "US PlayStation specifications must not be applied to PSP or other regional builds without evidence.",
+      "Map guides and newer editor documentation describe different capability snapshots; check the current editor before treating an old limitation as permanent."
+    ],
+    "related": [
+      "bof3-decomp",
+      "bof3-tools"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/README.md",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/guides/maps.md",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/area.md",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-tools",
+    "name": "BOF3 Tools and integrated Studio",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools",
+    "category": "Modding tools",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Windows x86-64",
+      "Linux x86-64",
+      "macOS arm64"
+    ],
+    "description": "Rust CLI, asset formats and integrated bof3-edit Studio for disc/archive inspection, extraction, map viewing, data editing and validated project exports. Its area editor includes terrain, cell-code, tile and actor operations.",
+    "verification": "verified",
+    "status": "active",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Release archives and checksums: https://github.com/raulcorreia7/bof3-tools/releases",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-tools",
+    "documentation": "https://github.com/raulcorreia7/bof3-tools#readme",
+    "limitations": [
+      "README labels the project CC0-1.0 while the checked root LICENSE is LicenseRef-MITNC-1.0; this conflict needs upstream clarification before code reuse.",
+      "Some viewport layers are partial: actor markers, read-only encounter zones and unresolved exit targets are documented.",
+      "Retail round-trip results are upstream reports; no disc extraction, asset playback or game-file editing was executed here."
+    ],
+    "related": [
+      "bof3-studio",
+      "bof3-player",
+      "bof3-wiki"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/README.md",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/gui/bof3-studio/src/view/area/edit.rs",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-classic",
+    "name": "BoF3 Classic",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-classic",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-classic",
+    "category": "Native ports",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Windows x64",
+      "Linux x64",
+      "macOS arm64",
+      "Android arm64-v8a"
+    ],
+    "description": "C++23 host port built from the matching C baseline, aiming to retain the original US game's presentation and rules. Its documented scope excludes the Enhanced mod loader and scripting.",
+    "verification": "verified",
+    "status": "active; releases available",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Platform binaries and checksums: https://github.com/raulcorreia7/bof3-classic/releases",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-classic",
+    "documentation": "https://github.com/raulcorreia7/bof3-classic#readme",
+    "limitations": [
+      "Requires the user's own US SLUS-00422 disc files.",
+      "The checked README does not publish Linux arm64 or macOS x64 binaries.",
+      "Native portability and gameplay fidelity were not independently tested."
+    ],
+    "related": [
+      "bof3-decomp",
+      "bof3-enhanced",
+      "bof3-downloads"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-classic/blob/330a9b4ae3637578f4ee8b27993a0796e2ef7bab/README.md",
+      "https://github.com/raulcorreia7/bof3-classic/blob/330a9b4ae3637578f4ee8b27993a0796e2ef7bab/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-enhanced",
+    "name": "BoF3 Enhanced",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-enhanced",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-enhanced",
+    "category": "Native ports",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Windows x64",
+      "Linux x64",
+      "macOS arm64",
+      "Android arm64-v8a",
+      "Web (documented target)"
+    ],
+    "description": "C++23 port using the matching decompilation with widescreen presentation, motion smoothing, optional quality-of-life settings and mod packs. It is a separate host project from Classic.",
+    "verification": "verified",
+    "status": "active; releases available",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Platform archives/APKs and checksums: https://github.com/raulcorreia7/bof3-enhanced/releases",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-enhanced",
+    "documentation": "https://github.com/raulcorreia7/bof3-enhanced#readme",
+    "limitations": [
+      "Requires the user's own US SLUS-00422 disc files.",
+      "Optional enhancements change presentation or rules; the decompilation's matching result does not prove enhanced behavior matches the console.",
+      "Platform and feature availability were checked in documentation, not run locally."
+    ],
+    "related": [
+      "bof3-decomp",
+      "bof3-classic",
+      "bof3-modpacks"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-enhanced/blob/70639409766d2db9ed80b712303a352bc7beb67d/README.md",
+      "https://github.com/raulcorreia7/bof3-enhanced/blob/70639409766d2db9ed80b712303a352bc7beb67d/LICENSE"
+    ]
+  },
+  {
+    "id": "openbof3",
+    "name": "OpenBOF",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/openbof3",
+    "canonicalUrl": "https://github.com/raulcorreia7/openbof3",
+    "category": "Native ports",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Linux (documented playable client)",
+      "Portable C/C++ SDK"
+    ],
+    "description": "C++23 engine, SDK and native game refactor with separate gameplay rules, Luau scripting and loadable modules. It deliberately supports uncapped native structures and an optional vanilla_caps pack.",
+    "verification": "verified",
+    "status": "active; engine refactor",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Release packages: https://github.com/raulcorreia7/openbof3/releases",
+    "sourceCode": "https://github.com/raulcorreia7/openbof3",
+    "documentation": "https://github.com/raulcorreia7/openbof3#readme",
+    "limitations": [
+      "An engine refactor with altered native capacities is not interchangeable with the original executable.",
+      "Supported campaign input is the US PlayStation disc; original hardware limits and native capacities require separate documentation.",
+      "A standalone gameplay library exists upstream; its Fairy Village behavior has not been compared against a retail trace here."
+    ],
+    "related": [
+      "bof3-decomp",
+      "bof3-tools"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/openbof3/blob/15664afc7cc37a51c0f7fbcb7074cb3864d28de4/README.md",
+      "https://github.com/raulcorreia7/openbof3/blob/15664afc7cc37a51c0f7fbcb7074cb3864d28de4/games/bof3/systems/field/fairy_village_sim.cpp",
+      "https://github.com/raulcorreia7/openbof3/blob/15664afc7cc37a51c0f7fbcb7074cb3864d28de4/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-studio",
+    "name": "BOF3 Studio (standalone repository)",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-studio",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-studio",
+    "category": "Modding tools",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Desktop Rust/GPUI",
+      "Local preview server"
+    ],
+    "description": "Standalone editor repository which pins BOF3 Tools and builds bof3-edit. Reads an extracted disc and stores edits and rebuilt archives in a separate project directory.",
+    "verification": "verified",
+    "status": "active",
+    "lastUpdate": null,
+    "license": "CC0-1.0 for this repository; pinned dependencies retain their own terms",
+    "downloads": "Source build; Tools release archives also include an integrated editor",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-studio",
+    "documentation": "https://github.com/raulcorreia7/bof3-studio#readme",
+    "limitations": [
+      "The Tools workspace also contains a Studio copy; verify pinned revisions before treating builds as interchangeable.",
+      "Server examples are local preview infrastructure, not a hosted service for redistribution of disc data.",
+      "Editor behavior and game-file round trips were not executed here."
+    ],
+    "related": [
+      "bof3-tools"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-studio/blob/515f5bff4f31bcda04938ce767831df8ede1a0fe/README.md",
+      "https://github.com/raulcorreia7/bof3-studio/blob/515f5bff4f31bcda04938ce767831df8ede1a0fe/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-player",
+    "name": "BOF3 Player",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-player",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-player",
+    "category": "Audio tools",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Windows x86-64",
+      "Linux x86-64",
+      "macOS arm64"
+    ],
+    "description": "Rust CLI, terminal and desktop player with reusable PlayStation-format libraries. Reads a user's own US disc or extracted files; the format and SPU documentation are useful technical references.",
+    "verification": "verified",
+    "status": "active",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Application archives and checksums: https://github.com/raulcorreia7/bof3-player/releases",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-player",
+    "documentation": "https://github.com/raulcorreia7/bof3-player#readme",
+    "limitations": [
+      "No copyrighted music or audio assets were fetched or played during this audit.",
+      "The Tools workspace also integrates player components; compare pinned versions.",
+      "Playback fidelity and exports were not independently tested."
+    ],
+    "related": [
+      "bof3-tools"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-player/blob/5fdccef880eb56584147a5f4874b996a7b32ce3b/README.md",
+      "https://github.com/raulcorreia7/bof3-player/blob/5fdccef880eb56584147a5f4874b996a7b32ce3b/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-downloads",
+    "name": "BoF3 downloads and project hub",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-downloads",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-downloads",
+    "category": "Native ports",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "description": "Comparison and release-navigation hub for the related Classic, Enhanced and tool repositories. Current project repositories own releases; older hub assets are retained as historical downloads.",
+    "verification": "verified",
+    "status": "active",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Current releases linked from project READMEs; historical hub release assets",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-downloads",
+    "documentation": "https://github.com/raulcorreia7/bof3-downloads#readme",
+    "limitations": [
+      "README says CC0-1.0 while the checked root LICENSE is LicenseRef-MITNC-1.0; code/documentation reuse requires clarification.",
+      "A download hub is not a separate game implementation.",
+      "No binaries were downloaded or executed."
+    ],
+    "related": [
+      "bof3-classic",
+      "bof3-enhanced",
+      "bof3-tools",
+      "openbof3"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-downloads/blob/c8c258157c8e32c932d8dbe615b1515249a8b10d/README.md",
+      "https://github.com/raulcorreia7/bof3-downloads/blob/c8c258157c8e32c932d8dbe615b1515249a8b10d/LICENSE"
+    ]
+  },
+  {
+    "id": "bof3-modpacks",
+    "name": "BoF3 Enhanced mod pack sources",
+    "author": "Raúl Correia (raulcorreia7) and contributors",
+    "originalUrl": "https://github.com/raulcorreia7/bof3-modpacks",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-modpacks",
+    "category": "Modding tools",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "BoF3 Enhanced targets"
+    ],
+    "description": "Sources, templates and packaging tools for Enhanced .pk4 packs, including menu language catalogs, lighting data and widescreen interface layouts.",
+    "verification": "verified",
+    "status": "active",
+    "lastUpdate": null,
+    "license": "LicenseRef-MITNC-1.0 (custom license; see pinned LICENSE)",
+    "downloads": "Source builders; pack distribution is managed separately upstream",
+    "sourceCode": "https://github.com/raulcorreia7/bof3-modpacks",
+    "documentation": "https://github.com/raulcorreia7/bof3-modpacks#readme",
+    "limitations": [
+      "Classic does not load these packs.",
+      "Menu language catalogs do not by themselves establish a complete story translation.",
+      "Original-game-derived images, movies and other media are outside this knowledge base's license; no packs or media were fetched."
+    ],
+    "related": [
+      "bof3-enhanced"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/raulcorreia7/bof3-modpacks/blob/071efd89e4bf99e5cd518ea30f9567dd1f6bfffa/README.md",
+      "https://github.com/raulcorreia7/bof3-modpacks/blob/071efd89e4bf99e5cd518ea30f9567dd1f6bfffa/LICENSE"
+    ]
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/BreathOfFire3PCPort",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3PCPort",
+    "sourceCode": "https://github.com/kerokline/BreathOfFire3PCPort",
+    "documentation": "https://github.com/kerokline/BreathOfFire3PCPort#readme",
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/README.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/CMakeLists.txt",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/install_process.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/state3-build.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/LICENSE"
+    ],
+    "id": "bof3-pc-port",
+    "name": "Breath of Fire III PC Port (bof3x)",
+    "author": "Kevin Kline (kerokline) and contributors",
+    "category": "Native ports",
+    "versions": [
+      "Chinese PC BOF3.exe (2001-04-18)",
+      "PlayStation discs (documented importer)",
+      "PSP discs (documented importer)"
+    ],
+    "platforms": [
+      "Windows x86 / x64",
+      "Linux x86-64 / aarch64",
+      "macOS arm64",
+      "Android"
+    ],
+    "description": "Renovation of the 2001 Chinese x86 PC conversion into a replacement C++ game executable. The current importer documents complete installations from user-supplied PC, PlayStation or PSP media.",
+    "verification": "verified",
+    "status": "active; beta releases",
+    "lastUpdate": "2026-12-29",
+    "license": "PolyForm Noncommercial 1.0.0; third-party components have separate terms",
+    "downloads": "Beta binaries: https://github.com/kerokline/BreathOfFire3PCPort/releases",
+    "limitations": [
+      "The README is newer than the detailed STATUS document; macOS and other platform limitations must be checked against current release notes.",
+      "The installation guide retains i686-only wording while the checked CMake build contains both 32-bit and 64-bit modes; recheck platform-specific build instructions.",
+      "The PC executable lineage differs from the PS1 matching-C lineage.",
+      "Support is documented for English, French, German and Japanese content; exact revision acceptance is controlled by importer checks.",
+      "No installation or independent full-game playthrough was executed."
+    ],
+    "related": [
+      "bof3-decomp",
+      "kerokline-recomp"
+    ]
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/breathoffire3recomp",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3Recomp",
+    "sourceCode": "https://github.com/kerokline/BreathOfFire3Recomp",
+    "documentation": "https://github.com/kerokline/BreathOfFire3Recomp#readme",
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/kerokline/BreathOfFire3Recomp/blob/9cce20e0244e879300b1dc1837c0ab1b0772a91b/README.md",
+      "https://github.com/kerokline/BreathOfFire3Recomp/blob/9cce20e0244e879300b1dc1837c0ab1b0772a91b/LICENSE"
+    ],
+    "id": "kerokline-recomp",
+    "name": "Breath of Fire III Recompiled (kerokline)",
+    "author": "Kevin Kline (kerokline) and contributors",
+    "category": "Recompilation",
+    "versions": [
+      "PlayStation Japan SLPS-00990",
+      "USA disc additionally used for optional script localization"
+    ],
+    "platforms": [
+      "Windows (documented)",
+      "Linux/macOS build guidance via toolkit"
+    ],
+    "description": "Static MIPS-to-C recompilation targeting the Japanese disc. Documented as pre-alpha and playable past the opening, with remaining interior overlay dispatch coverage.",
+    "verification": "verified",
+    "status": "experimental; pre-alpha",
+    "lastUpdate": "2026-09-19",
+    "license": "PolyForm Noncommercial 1.0.0",
+    "downloads": "No releases on this repository at verification; source build",
+    "limitations": [
+      "No end-to-end playthrough is reported in the checked README.",
+      "The README's introductory no-interpreter wording is narrower than its later coverage notes, which document interpreter fallback at undiscovered interior entries.",
+      "Localization development moved to bof3x; menus/items remain outside this repository's localization scope.",
+      "Default-branch commit date is 2026-09-19 although repository push activity is later."
+    ],
+    "related": [
+      "bof3-pc-port"
+    ]
+  },
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
+    "sourceCode": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
+    "documentation": "https://github.com/rages4calm/BreathOfFire3PSXRecomp#readme",
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/rages4calm/BreathOfFire3PSXRecomp/blob/9d28c73cd2fb220e11078a1e4022d49dee2599db/README.md",
+      "https://github.com/rages4calm/BreathOfFire3PSXRecomp/blob/9d28c73cd2fb220e11078a1e4022d49dee2599db/tools/build.py",
+      "https://github.com/rages4calm/BreathOfFire3PSXRecomp/blob/9d28c73cd2fb220e11078a1e4022d49dee2599db/.gitmodules",
+      "https://github.com/rages4calm/BreathOfFire3PSXRecomp/blob/9d28c73cd2fb220e11078a1e4022d49dee2599db/LICENSE"
+    ],
+    "id": "rages-bof3-recomp",
+    "name": "Breath of Fire III PSX Recomp",
+    "author": "rages4calm (chrono.trigger) and contributors",
+    "category": "Recompilation",
+    "versions": [
+      "PlayStation USA SLUS-00422",
+      "PlayStation Japan SLPS-00990",
+      "PlayStation France SLES-01319",
+      "PlayStation Germany SLES-01320"
+    ],
+    "platforms": [
+      "Windows x64",
+      "Linux x64",
+      "Android arm64",
+      "macOS arm64 (source build guidance)"
+    ],
+    "description": "psxrecomp-based native runtime with version-specific build configurations, optional enhancements, a field guide, randomizer and mod integrations. Current releases support four disc regions.",
+    "verification": "verified",
+    "status": "active; releases available",
+    "lastUpdate": "2026-12-29",
+    "license": "PolyForm Noncommercial 1.0.0; toolkit/dependencies separately licensed",
+    "downloads": "Release v1.2.2 and platform packages: https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases",
+    "limitations": [
+      "British/English PAL and PSP inputs are not supported by the checked disc list.",
+      "No human full-game completion is reported; automated USA ending coverage uses weakened enemies and shortcuts.",
+      "Randomizer, hacks and Archipelago are documented for the USA disc.",
+      "Source build exposes separate japan/france/germany manifests; no independent build or gameplay test was performed."
+    ],
+    "related": [
+      "bof3-decomp"
+    ]
+  },
+  {
+    "originalUrl": "https://github.com/masentow/bof3-decomp-port",
+    "canonicalUrl": "https://github.com/masentow/bof3-decomp-port",
+    "sourceCode": "https://github.com/masentow/bof3-decomp-port",
+    "documentation": "https://github.com/masentow/bof3-decomp-port#readme",
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/masentow/bof3-decomp-port/blob/64b1ef0da01ad3a2fdcf5f60a1ee9db5d7e66406/README.md",
+      "https://github.com/masentow/bof3-decomp-port/blob/64b1ef0da01ad3a2fdcf5f60a1ee9db5d7e66406/docs/status.md",
+      "https://github.com/masentow/bof3-decomp-port/blob/64b1ef0da01ad3a2fdcf5f60a1ee9db5d7e66406/docs/architecture.md",
+      "https://github.com/masentow/bof3-decomp-port/blob/64b1ef0da01ad3a2fdcf5f60a1ee9db5d7e66406/docs/building.md"
+    ],
+    "id": "masentow-port",
+    "name": "bof3-decomp-port",
+    "author": "masentow",
+    "category": "Native ports",
+    "versions": [
+      "PlayStation USA SLUS-00422"
+    ],
+    "platforms": [
+      "Linux i686",
+      "Windows x86 (cross-built, not run according to README)"
+    ],
+    "description": "Experimental Meson/PsyZ/SDL3 source port compiling the matching C into a 32-bit x86 process with fixed-address console data mappings.",
+    "verification": "verified",
+    "status": "experimental; early boot/first-field coverage",
+    "lastUpdate": "2026-12-07",
+    "license": "Own license not chosen in checked README; PsyZ and other dependencies have separate terms",
+    "downloads": "No binary download documented; source build",
+    "limitations": [
+      "README explicitly says it is not playable end to end.",
+      "Memory-card saving and an overlay are not implemented.",
+      "Current 32-bit x86 mapping design excludes macOS; audio and wider scene fidelity remain under investigation.",
+      "The checked building guide still links the unavailable raulcorreia7/bof3 workspace and its old sibling layout; current split-repository compatibility is untested.",
+      "Source existence and status were checked; the port was not built here."
+    ],
+    "related": [
+      "bof3-decomp"
+    ]
+  },
+  {
+    "originalUrl": "https://github.com/loopyd/bof3-decompilation",
+    "canonicalUrl": "https://github.com/loopyd/bof3-decompilation",
+    "sourceCode": "https://github.com/loopyd/bof3-decompilation",
+    "documentation": "https://github.com/loopyd/bof3-decompilation#readme",
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/loopyd/bof3-decompilation/blob/cbb5611f2f95a3c7535cbe24763b7530f89e2704/README.md",
+      "https://github.com/loopyd/bof3-decompilation/blob/cbb5611f2f95a3c7535cbe24763b7530f89e2704/justfile"
+    ],
+    "id": "loopyd-decomp",
+    "name": "Breath of Fire III Reconstruction Project (loopyd)",
+    "author": "loopyd and repository contributors",
+    "category": "Decompilation",
+    "versions": [
+      "PlayStation USA v1.1 (README claim)"
+    ],
+    "platforms": [
+      "PlayStation target",
+      "Linux x86-64 build host"
+    ],
+    "description": "Separate ongoing reconstruction with C89 source, image layouts, format notes and analysis tools. Its progress and licensing are not interchangeable with bof3-decomp.",
+    "verification": "partial",
+    "status": "ongoing reconstruction",
+    "lastUpdate": "2026-12-26",
+    "license": "No root license confirmed; do not assume permission to reuse",
+    "downloads": "Source repository; no binary release found",
+    "limitations": [
+      "Matching coverage was not independently measured.",
+      "No root license was present at the checked revision.",
+      "Upstream projects dispute provenance; this audit does not adjudicate that dispute. Review rights before any code reuse.",
+      "No retail build or tooling was executed."
+    ],
+    "related": [
+      "bof3-decomp"
+    ]
+  }
+]

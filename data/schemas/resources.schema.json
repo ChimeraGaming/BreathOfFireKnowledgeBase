@@ -1,0 +1,172 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:bof3-kb:resources",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "author": {
+        "type": "string",
+        "minLength": 1
+      },
+      "originalUrl": {
+        "type": "string",
+        "format": "http-url",
+        "pattern": "^https?://"
+      },
+      "canonicalUrl": {
+        "type": "string",
+        "format": "http-url",
+        "pattern": "^https?://"
+      },
+      "category": {
+        "type": "string",
+        "minLength": 1
+      },
+      "versions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "minItems": 1
+      },
+      "platforms": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "minItems": 1
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "verification": {
+        "enum": [
+          "verified",
+          "partial"
+        ]
+      },
+      "status": {
+        "type": "string",
+        "minLength": 1
+      },
+      "lastUpdate": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "calendar-date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "license": {
+        "type": "string",
+        "minLength": 1
+      },
+      "downloads": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "sourceCode": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "documentation": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "limitations": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "related": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "verifiedOn": {
+        "type": "string",
+        "format": "calendar-date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "format": "http-url",
+          "pattern": "^https?://"
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "author",
+      "originalUrl",
+      "canonicalUrl",
+      "category",
+      "versions",
+      "platforms",
+      "description",
+      "verification",
+      "status",
+      "lastUpdate",
+      "license",
+      "downloads",
+      "sourceCode",
+      "documentation",
+      "limitations",
+      "related",
+      "verifiedOn",
+      "evidence"
+    ],
+    "additionalProperties": false
+  }
+}

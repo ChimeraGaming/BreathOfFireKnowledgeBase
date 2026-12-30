@@ -1,0 +1,306 @@
+[
+  {
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": null,
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgsoluce.com/soluces/ps1/bof3/",
+    "limitations": [
+      "Guide pages were inspected, not reproduced against a PAL executable.",
+      "Fishing rank thresholds and two formation-teacher assignments disagree with the inspected US reconstruction and Japanese guide.",
+      "Last meaningful update is unknown; the site's general copyright footer is not a guide revision date."
+    ],
+    "related": [
+      "rrpg-bof3",
+      "bof3-decomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.rpgsoluce.com/soluces/ps1/bof3/",
+      "https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/",
+      "https://www.rpgsoluce.com/soluces/ps1/bof3/formations/",
+      "https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/",
+      "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/"
+    ],
+    "id": "rpgsoluce-bof3",
+    "name": "RPG Soluce Breath of Fire III guide",
+    "author": "Delldongo, Malikuss and Tennee / RPG Soluce",
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/",
+    "category": "Game guides",
+    "versions": [
+      "PlayStation PAL; exact localization and executable revision unspecified"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "description": "French walkthrough and player-reference pages covering masters, formations, genes, fishing and shops. The guide explicitly identifies its played version as PAL.",
+    "license": "No reuse license established; the site prohibits reproduction without permission."
+  },
+  {
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": "2022-07-26",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.capcom-games.com/product/ja-jp/breathoffire3/",
+    "limitations": [
+      "The displayed date concerns the Japanese PSP digital listing, not the original PlayStation day/month.",
+      "Current purchase availability, executable identity, serial and PSP/Vita compatibility were not tested.",
+      "The last-update date is JSON-LD dateModified metadata for the page, not a game release or evidence of changed content."
+    ],
+    "related": [
+      "capcom-na-psp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.capcom-games.com/product/ja-jp/breathoffire3/"
+    ],
+    "id": "capcom-jp-bof3-product",
+    "name": "Capcom Japanese Breath of Fire III product page",
+    "author": "Capcom",
+    "originalUrl": "https://www.capcom-games.com/product/ja-jp/breathoffire3/",
+    "canonicalUrl": "https://www.capcom-games.com/product/ja-jp/breathoffire3/",
+    "category": "Official information",
+    "versions": [
+      "Japan PSP digital edition",
+      "Japan PlayStation original release year"
+    ],
+    "platforms": [
+      "Web",
+      "PSP",
+      "PS Vita (listed compatible platform)"
+    ],
+    "description": "Official Japanese product listing with a January 27, 2010 distribution date and 1997 PlayStation original-release year.",
+    "license": "Capcom copyright; no permission to redistribute game material established."
+  },
+  {
+    "verification": "partial",
+    "status": "source available; maintenance status unknown",
+    "lastUpdate": "2021-01-03",
+    "downloads": "Source checkout; GitHub Releases collection was empty on the verification date.",
+    "sourceCode": "https://github.com/wgolling/BreathOfFire3Notes",
+    "documentation": "https://github.com/wgolling/BreathOfFire3Notes/blob/566494519c0351f349aecaf0bbfc3c0c65d89861/manual.txt",
+    "limitations": [
+      "README, manual and DataTracker source were inspected; the generator was not run.",
+      "The last-update date is the latest inspected commit, not a release date or a statement of abandonment.",
+      "Route notes and helper tables were not independently checked against every game edition.",
+      "This is a note/run tracker, not an original-game save editor."
+    ],
+    "related": [
+      "rrpg-bof3",
+      "bof3-minmax-sheet"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/wgolling/BreathOfFire3Notes/blob/566494519c0351f349aecaf0bbfc3c0c65d89861/README.md",
+      "https://github.com/wgolling/BreathOfFire3Notes/blob/566494519c0351f349aecaf0bbfc3c0c65d89861/manual.txt",
+      "https://github.com/wgolling/BreathOfFire3Notes/blob/566494519c0351f349aecaf0bbfc3c0c65d89861/scripts/objects/datatracker.py"
+    ],
+    "id": "wgolling-bof3-notes",
+    "name": "BreathOfFire3Notes route and run tracker",
+    "author": "wgolling",
+    "originalUrl": "https://github.com/wgolling/BreathOfFire3Notes",
+    "canonicalUrl": "https://github.com/wgolling/BreathOfFire3Notes",
+    "category": "Planning tools",
+    "versions": [
+      "Breath of Fire III; platform, region and executable revision unspecified"
+    ],
+    "platforms": [
+      "Python 3.4 or later (upstream requirement)"
+    ],
+    "description": "Python-assisted note generation and route tracking for party levels, Skill Ink, Zenny, splits and a pre-D'Lonzo weapon checklist.",
+    "license": "No root license found in the inspected repository; source visibility does not grant reuse permission."
+  },
+  {
+    "verification": "partial",
+    "status": "source available",
+    "lastUpdate": "2026-09-19",
+    "downloads": "Source checkout; GitHub Releases collection was empty on the verification date.",
+    "sourceCode": "https://github.com/brisma/bof3-translation-tool",
+    "documentation": "https://github.com/brisma/bof3-translation-tool/blob/52aaa92255d4e25f61e8bcff5bdf83ff444305c5/README.md",
+    "limitations": [
+      "README, license, dependencies and command implementations were inspected; no original game files or edit round-trip were tested.",
+      "The last-update date identifies the latest inspected source commit, not a packaged release.",
+      "Optional automatic translation uses an external service and is not required for basic file operations.",
+      "Supported disc versions, invalid-input behavior and export preservation need independent tests before integration."
+    ],
+    "related": [
+      "sadnes-bof3-italian",
+      "bof3-tools"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/brisma/bof3-translation-tool/blob/52aaa92255d4e25f61e8bcff5bdf83ff444305c5/README.md",
+      "https://github.com/brisma/bof3-translation-tool/blob/52aaa92255d4e25f61e8bcff5bdf83ff444305c5/bof3tool.py",
+      "https://github.com/brisma/bof3-translation-tool/blob/52aaa92255d4e25f61e8bcff5bdf83ff444305c5/requirements.txt",
+      "https://github.com/brisma/bof3-translation-tool/blob/52aaa92255d4e25f61e8bcff5bdf83ff444305c5/LICENSE"
+    ],
+    "id": "brisma-bof3-translation-tool",
+    "name": "Brisma's Breath of Fire III translation tool",
+    "author": "Brisma (Manuel Valentino)",
+    "originalUrl": "https://github.com/brisma/bof3-translation-tool",
+    "canonicalUrl": "https://github.com/brisma/bof3-translation-tool",
+    "category": "Extraction and modding tools",
+    "versions": [
+      "PlayStation and PSP (upstream stated support); exact regional/revision matrix unspecified"
+    ],
+    "platforms": [
+      "Python; NumPy and Pillow",
+      "Optional Amazon Translate integration uses boto3"
+    ],
+    "description": "Command-line EMI unpack/repack, text dump/reinsertion, duplicate-text indexing, raw graphics conversion and PlayStation filesystem LBA utilities. The inspected script identifies itself as version 1.7.0.",
+    "license": "MIT; Copyright 2022 Manuel Valentino. Game files and extracted material retain their own rights."
+  },
+  {
+    "verification": "verified",
+    "status": "research in progress",
+    "lastUpdate": "2026-12-17",
+    "downloads": "Markdown source checkout; GitHub Releases collection was empty on the verification date.",
+    "sourceCode": "https://github.com/glitch-in-the-herring/bof3-notes",
+    "documentation": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Breath%20of%20Fire%20III.md",
+    "limitations": [
+      "Repository scope page and selected Masters/Fishing notes were read; the entire notebook was not independently reproduced.",
+      "Some pages contain unknowns or incomplete sections.",
+      "The Masters bonus-byte ordering conflicts with the inspected decompilation header; Mygas's zero-Zenny prerequisite also needs reconciliation.",
+      "The latest inspected commit date describes repository activity, not a software release."
+    ],
+    "related": [
+      "bof3-save-editor",
+      "bof3-wiki",
+      "bof3-decomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/README.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Breath%20of%20Fire%20III.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/LICENSE.txt"
+    ],
+    "id": "glitch-bof3-notes",
+    "name": "Breath of Fire III reverse-engineering notes",
+    "author": "glitch-in-the-herring",
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes",
+    "category": "Technical documentation",
+    "versions": [
+      "PlayStation USA unless an individual note states otherwise"
+    ],
+    "platforms": [
+      "Markdown / Obsidian"
+    ],
+    "description": "Independent research notes on mechanics, items, saves, events, Fairy Village, fishing and character systems, including disassembly locators and unresolved questions.",
+    "license": "CC BY-SA 4.0 at the inspected snapshot; linked or quoted third-party material retains its own rights."
+  },
+  {
+    "verification": "verified",
+    "status": "related source snapshot; current maintenance relationship unknown",
+    "lastUpdate": "2026-11-05",
+    "downloads": "Source checkout; GitHub Releases collection was empty on the verification date.",
+    "sourceCode": "https://github.com/kerokline/bof3-wiki",
+    "documentation": "https://github.com/kerokline/bof3-wiki/blob/cd01b4fb202e7bca847620bd554e89541fc57e5d/README.md",
+    "limitations": [
+      "README, license, navigation and a character-bank format chapter were inspected; findings were not independently reproduced.",
+      "GitHub does not mark this repository as a fork. Its README link and copyright credit establish a relationship, not its full development history.",
+      "The latest inspected commit date is not a release date; use the current wiki separately for current findings."
+    ],
+    "related": [
+      "bof3-wiki"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/kerokline/bof3-wiki/blob/cd01b4fb202e7bca847620bd554e89541fc57e5d/README.md",
+      "https://github.com/kerokline/bof3-wiki/blob/cd01b4fb202e7bca847620bd554e89541fc57e5d/LICENSE",
+      "https://github.com/kerokline/bof3-wiki/blob/cd01b4fb202e7bca847620bd554e89541fc57e5d/src/content/docs/formats/character.md"
+    ],
+    "id": "kerokline-bof3-wiki-snapshot",
+    "name": "BoF3 wiki source snapshot hosted by kerokline",
+    "author": "Raúl Correia and BoF3 contributors (LICENSE credit); repository hosted by kerokline",
+    "originalUrl": "https://github.com/kerokline/bof3-wiki",
+    "canonicalUrl": "https://github.com/kerokline/bof3-wiki",
+    "category": "Technical documentation",
+    "versions": [
+      "PlayStation USA"
+    ],
+    "platforms": [
+      "Astro Starlight; upstream requires Node.js 22.23.4 or later"
+    ],
+    "description": "Related source snapshot of the BoF3 specifications wiki, with format, field-data and technical pages. Its README points readers to the raulcorreia7 live wiki.",
+    "license": "MIT in this inspected snapshot; do not transfer this license statement to the current separate upstream repository."
+  },
+  {
+    "verification": "partial",
+    "status": "live application; maintenance status unknown",
+    "lastUpdate": null,
+    "downloads": "Browser application; no standalone release or source download verified.",
+    "sourceCode": null,
+    "documentation": "https://www.reddit.com/r/breathoffire/comments/1vjp3bz/bof3_toolkit_for_stats_for_optimising_leveling_up/",
+    "limitations": [
+      "Only the application shell, public JavaScript payload and original Reddit discussion were inspected; the UI was not operated.",
+      "Numerical accuracy, formulas, game-version support, keyboard access and offline behavior were not tested.",
+      "A public compiled script is not proof of source-code licensing or authorship.",
+      "Last meaningful update is unknown."
+    ],
+    "related": [
+      "bof3-minmax-sheet",
+      "wgolling-bof3-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://boemworscht.de/bof3toolkit/",
+      "https://www.reddit.com/r/breathoffire/comments/1vjp3bz/bof3_toolkit_for_stats_for_optimising_leveling_up/"
+    ],
+    "id": "bof3-stat-toolkit",
+    "name": "BoF3Toolkit stat and leveling planner",
+    "author": "Not identified in the inspected application shell; shared by u/DeathVoid",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1vjp3bz/bof3_toolkit_for_stats_for_optimising_leveling_up/",
+    "canonicalUrl": "https://boemworscht.de/bof3toolkit/",
+    "category": "Planning tools",
+    "versions": [
+      "Breath of Fire III; platform, region and executable revision unspecified"
+    ],
+    "platforms": [
+      "JavaScript browser application"
+    ],
+    "description": "Community-linked browser planner for leveling statistics, master choices and equipment. The live HTML shell and JavaScript payload were accessible.",
+    "license": "No application reuse license or source repository identified."
+  },
+  {
+    "verification": "partial",
+    "status": "public view-only spreadsheet; maintenance status unknown",
+    "lastUpdate": null,
+    "downloads": "Public view-only spreadsheet; no copy or export was made during verification.",
+    "sourceCode": "Spreadsheet formulas were not inspected as a source implementation.",
+    "documentation": "https://www.reddit.com/r/breathoffire/comments/1mq4h6h/i_created_a_breath_of_fire_3_minmax_stats/",
+    "limitations": [
+      "Original Reddit post, relevant comments and the visible sheet were inspected; formula correctness was not tested.",
+      "Exact release coverage and assumptions about growth caps, equipment and transformation stats remain unchecked.",
+      "Last meaningful update is unknown; discussion date does not establish the sheet's current revision."
+    ],
+    "related": [
+      "bof3-stat-toolkit",
+      "wgolling-bof3-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.reddit.com/r/breathoffire/comments/1mq4h6h/i_created_a_breath_of_fire_3_minmax_stats/",
+      "https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing"
+    ],
+    "id": "bof3-minmax-sheet",
+    "name": "Breath of Fire III min-max stat spreadsheet",
+    "author": "u/Creepy_Daikon_3344 (original creator post)",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1mq4h6h/i_created_a_breath_of_fire_3_minmax_stats/",
+    "canonicalUrl": "https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing",
+    "category": "Planning tools",
+    "versions": [
+      "Breath of Fire III; platform, region and executable revision unspecified"
+    ],
+    "platforms": [
+      "Google Sheets"
+    ],
+    "description": "Community spreadsheet for comparing character stat growth and master modifiers. The public view exposes per-level natural gains, growth results and master selections.",
+    "license": "No reuse license declared in the inspected sheet or original post."
+  }
+]

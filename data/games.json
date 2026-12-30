@@ -1,0 +1,7 @@
+[
+  {"id":"bof1","name":"Breath of Fire I","directory":"games/bof1","status":"not-started","guide":null},
+  {"id":"bof2","name":"Breath of Fire II","directory":"games/bof2","status":"not-started","guide":null},
+  {"id":"bof3","name":"Breath of Fire III","directory":"games/bof3","status":"active-research","guide":"bof3/index.html"},
+  {"id":"bof4","name":"Breath of Fire IV","directory":"games/bof4","status":"not-started","guide":null},
+  {"id":"bof5","name":"Breath of Fire V: Dragon Quarter","directory":"games/bof5","status":"not-started","guide":null}
+]

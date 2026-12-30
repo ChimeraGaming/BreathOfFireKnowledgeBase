@@ -1,0 +1,77 @@
+[
+  {
+    "originalUrl": "https://chimeragaming.github.io/",
+    "canonicalUrl": "https://chimeragaming.github.io/",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Live portfolio content and prior pinned configuration/style evidence reviewed; 200 confirmed with fresh HTTP HEAD. Layout/style findings remain in site-audit.md.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP HEAD; response body not read"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/EZ-Flash_Guide",
+    "canonicalUrl": "https://github.com/ChimeraGaming/EZ-Flash_Guide",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository page is readable and prior README/tree/history audit is recorded in site-audit.md. Fresh HTTP HEAD returned 200; no private chat content is stored.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP HEAD; response body not read"
+  },
+  {
+    "originalUrl": "https://github.com/huderlem/porymap",
+    "canonicalUrl": "https://github.com/huderlem/porymap",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata and public page identify a map editor for pokeemerald, pokefirered and pokeruby. Workflow reference only; not a BoF III-compatible implementation. Fresh HTTP HEAD returned 200.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP HEAD; response body not read"
+  },
+  {
+    "originalUrl": "https://i.redd.it/ft55zfzw5x341.jpg",
+    "canonicalUrl": "https://i.redd.it/ft55zfzw5x341.jpg",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Primary agent previously retrieved and inspected this layout reference as recorded in site-audit.md. This final review requested HTTP HEAD only, returned 200, and read no image body. The reference is not embedded or copied into the website.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP HEAD; response body not read"
+  },
+  {
+    "originalUrl": "https://chimeragaming.github.io/BoF3-KnowledgeBase/",
+    "canonicalUrl": "https://chimeragaming.github.io/BoF3-KnowledgeBase/",
+    "result": "inaccessible",
+    "statusCode": 404,
+    "reason": "The originally supplied intended website path returns 404. At the initial audit, the configured repository used the separate BoF3-Knowledge-Base spelling. Do not claim a redirect or public deployment.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP HEAD; response body not read"
+  },
+  {
+    "originalUrl": "https://chimeragaming.github.io/BoF3-Knowledge-Base/",
+    "canonicalUrl": "https://chimeragaming.github.io/BoF3-Knowledge-Base/",
+    "result": "inaccessible",
+    "statusCode": 404,
+    "reason": "The initial configured repository Pages target returned 404 at this check. Local site generation is separate from remote deployment; no successful public deployment observed.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP HEAD; response body not read"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/BreathOfFireKnowledgeBase",
+    "canonicalUrl": "https://github.com/ChimeraGaming/BreathOfFireKnowledgeBase",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Renamed public repository page returned 200 directly. GitHub repository metadata confirms full_name ChimeraGaming/BreathOfFireKnowledgeBase and unchanged repository ID 1517554332. This verifies repository identity, not Pages deployment.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP GET; body not read; GitHub repository metadata inspected",
+    "repositoryId": 1517554332
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/BoF3-Knowledge-Base",
+    "canonicalUrl": "https://github.com/ChimeraGaming/BreathOfFireKnowledgeBase",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Former repository URL returned 301 with Location pointing to BreathOfFireKnowledgeBase; following the redirect returned 200. Historical pre-rename Pages-path checks remain separate records.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP GET with and without following redirects; body not read",
+    "redirectStatusCode": 301,
+    "repositoryId": 1517554332
+  }
+]

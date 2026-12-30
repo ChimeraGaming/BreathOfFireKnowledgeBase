@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TECH-001",
+    "subject": "Meaning of the 428/428 matching milestone",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/docs/build.md"
+    ],
+    "file": "docs/build.md",
+    "function": null,
+    "observation": "Upstream defines the milestone as 428 matching code images and provides separate PS1-matching and native-portable build modes.",
+    "method": "Inspected pinned README and build guide; parsed the status snapshot image array.",
+    "confidence": "high for documented scope; not independently reproduced",
+    "limitations": [
+      "No retail rebuild performed.",
+      "Does not establish all asset/platform coverage."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TECH-002",
+    "subject": "Published status snapshot has its own provenance and categories",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-status/blob/d4cac18baa81a57eac9bf91a43b537dc6e0f3b27/data/report.json"
+    ],
+    "file": "data/report.json",
+    "function": null,
+    "observation": "The checked JSON has 428 image records, 1913 all-category units and 12998 all-category functions. Filtering units to progress category game yields 1174 units and 12256 functions. Snapshot provenance is 2026-12-12, abbreviated commit 793ed8fbd0.",
+    "method": "Parsed published JSON with PowerShell ConvertFrom-Json and summed game-category unit measures; compared docs/site.md rules.",
+    "confidence": "high for this published snapshot",
+    "limitations": [
+      "Committed snapshot is not necessarily the live site's newest runtime data.",
+      "No objdiff or retail comparison executed locally."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TECH-003",
+    "subject": "Existing BoF3 area editing capability",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md"
+    ],
+    "file": "gui/bof3-studio/src/view/area/edit.rs",
+    "function": null,
+    "observation": "The editor documentation and source expose area terrain/cell/descriptor/actor edits and glTF workflows; edits are stored separately from original disc data.",
+    "method": "Read pinned editor documentation and area edit source.",
+    "confidence": "high for source/documentation availability; execution unverified",
+    "limitations": [
+      "Actor rendering and some exit/zone data remain partial.",
+      "No editor runtime or export round-trip executed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TECH-004",
+    "subject": "Fairy Village implementation is exposed upstream",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_UpdateFoodStock; Fairy_RunVillageUpkeep",
+    "observation": "Recovered source reads saved battle_count and fairy_group_timers for food/upkeep progression; companion header and job source expose village records and job routines.",
+    "method": "Inspected pinned C source and include/game/fairy.h.",
+    "confidence": "high for source reads; semantic mapping incomplete",
+    "limitations": [
+      "Some stat roles and names are unresolved in upstream comments.",
+      "No RNG trace, numerical fixture, save comparison or standalone fidelity test performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TECH-005",
+    "subject": "Tools license declaration conflict",
+    "version": "Not applicable (project licensing metadata)",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/LICENSE"
+    ],
+    "file": "README.md; LICENSE",
+    "function": null,
+    "observation": "README labels the project CC0-1.0; the same checked revision's root LICENSE says LicenseRef-MITNC-1.0. Downloads hub has a similar mismatch.",
+    "method": "Compared raw README and root LICENSE at pinned revisions.",
+    "confidence": "high for textual discrepancy",
+    "limitations": [
+      "No legal conclusion or permission to reuse is inferred.",
+      "No upstream clarification requested."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

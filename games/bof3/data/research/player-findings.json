@@ -1,0 +1,169 @@
+[
+  {
+    "id": "PLAYER-001",
+    "subject": "Master growth has a per-level floor and a base-stat cap",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h"
+    ],
+    "file": "src/engine/party/character/char_apply_level_ups.c",
+    "function": "Char_ApplyLevelUps; Master_Enroll; Master_Quit",
+    "observation": "For each of six stats, the level-up routine adds the master's signed modifier to the natural gain, clamps that gain to at least zero, then caps the resulting base stat at 999. The typed table order and enrollment assignments are HP, AP, Power, Defense, Agility, Intelligence. Quitting clears active modifiers, not the accumulated base growth.",
+    "method": "Read the pinned typed structures, all 17 growth rows, enrollment/quit assignments and level-up routine. Worked through hypothetical natural gains 1 and 4 with modifier -2.",
+    "confidence": "high for inspected US source behavior; not a retail runtime result",
+    "limitations": [
+      "No original executable, save or level-up sequence was tested.",
+      "Final displayed statistics involve additional recalculation, equipment and other modifiers.",
+      "Regional and PSP equivalence remains unchecked."
+    ],
+    "expectedBehavior": "Natural gain 1 plus modifier -2 yields zero new points; natural gain 4 with the same modifier yields two.",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PLAYER-002",
+    "subject": "Master lessons use shared flags and special formation/reward branches",
+    "version": "PlayStation USA SLUS-00422; comparative Japanese and PAL guide descriptions",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_party.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h",
+      "https://rrpg.jp/breath_of_fire_3/master.html",
+      "https://www.rpgsoluce.com/soluces/ps1/bof3/formations/"
+    ],
+    "file": "src/overlays/menu/sisyou/00/master.c",
+    "function": "Master_LessonGrant; Menu_OpenFormation",
+    "observation": "Normal lesson eligibility is current level minus enrollment level and is guarded by shared learned-ability flags. Bais, Lang, Lee and Wynn bypass the ordinary skill-table path and reward at three levels. Bais, Lee and Wynn set menu bits 3, 4 and 5 respectively; the formation menu and PartyFormation enum map these to Chain, Magic and Refuge. Lang checks scene flag 0x6C and awards Cupid's Lyre. The PAL guide reverses the Lee/Wynn teacher labels relative to this source and the Japanese guide.",
+    "method": "Traced the special cases through numeric character indices, sequential menu bit tests, formation selection and formation enum. Compared both accessible player guides.",
+    "confidence": "high for source branch and identifier mapping; guide disagreement remains unresolved for PAL",
+    "limitations": [
+      "No PAL executable or original game recruitment test was performed.",
+      "Unused ordinary skill rows for these four masters must not be published as demonstrated lessons.",
+      "Guide disagreement does not establish a real regional behavior difference."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PLAYER-003",
+    "subject": "Fishing rank thresholds and conflicting guide values",
+    "version": "PlayStation USA SLUS-00422; PAL player-guide comparison",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_anchors.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c",
+      "https://rrpg.jp/breath_of_fire_3/fishing.html",
+      "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/"
+    ],
+    "file": "src/overlays/area/area030/04/fishing_anchors.c",
+    "function": "Fishing_DrawRank",
+    "observation": "US rank thresholds are 100, 300, 500, 1000, 1500, 2000, 3000, 4000, 5000, 7000, 9000 and 9500, followed by sentinel 0xFFFF. The comparison advances rank at equality. RRPG agrees; RPG Soluce's PAL guide prints 200 and 600 for the two early thresholds instead of 300 and 500.",
+    "method": "Read g_FishingRankThresholds and the rank-selection loop; compared the complete rank tables on both guide pages.",
+    "confidence": "high for inspected US source; uncertain cause of published guide disagreement",
+    "limitations": [
+      "Neither a PAL binary nor an actual rank transition was tested.",
+      "Rank labels are attributed player-reference labels; source table entries are numeric."
+    ],
+    "expectedBehavior": "The inspected US path reaches the last displayed rank at 9500 points.",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PLAYER-004",
+    "subject": "Fishing uses stepped best-catch scoring, not cumulative catches",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/fishing.h"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c",
+    "function": "Fishing_CatchScore; Fishing_TotalScore",
+    "observation": "A catch size at or above the species catch_limit receives catch_score. A smaller size receives floor(catch_score * floor(size * 10 / catch_limit) / 10). The total sums nonzero best-catch entries across 32 saved slots and returns its low 16 bits. The species data separately has 22 ordinary entries plus one special Manillo record; save capacity does not imply 32 available species.",
+    "method": "Read score arithmetic, saved-record loop and species/record declarations. Checked a hypothetical size 24, limit 50, maximum score 200, which produces 80.",
+    "confidence": "high for source arithmetic and array dimensions; original-game data not sampled",
+    "limitations": [
+      "The arithmetic example is synthetic and does not assign invented parameters to a fish.",
+      "No user save, original executable or input sequence was tested.",
+      "No complete species parameter table or regional equality is claimed."
+    ],
+    "expectedBehavior": "With synthetic limit 50 and maximum score 200, size 24 contributes 80; repeated smaller catches do not add independent score entries.",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PLAYER-005",
+    "subject": "Fishing gear and trading table dimensions are separate structures",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/fishing.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c"
+    ],
+    "file": "src/overlays/area/area030/04/data.c",
+    "function": null,
+    "observation": "The inspected source declares six 10-byte rod records and eighteen 20-byte lure records. Its Manillo data has 55 exchange rows and a 17-by-10 shop-stock index, with 0xFF empty stock slots.",
+    "method": "Read typed gear layouts and concrete table declarations/initializers.",
+    "confidence": "high for inspected declarations and counts",
+    "limitations": [
+      "These shipped table sizes do not prove universal file-format or original-hardware expansion limits.",
+      "The disputed internal field widths of lure float groups were not newly established.",
+      "No fishing equipment or trade was tested at runtime."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PLAYER-006",
+    "subject": "Gene identifiers, selection slots and special-recipe boundaries",
+    "version": "PlayStation USA SLUS-00422; Japanese guide AP values kept separate",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/gene.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c",
+      "https://rrpg.jp/breath_of_fire_3/dragon.html"
+    ],
+    "file": "include/game/gene.h",
+    "function": "Battle_PickGeneFormRow",
+    "observation": "The header enumerates 18 valid gene IDs 0x00 through 0x11, with 0xFF as the empty slot. The menu has three selected slots. The source describes 11 predetermined recipe rows, four ordinary base forms, and 14 affinity columns split into five elemental, five stat and four ordinary-form affinities. Recipe processing precedes ordinary affinity selection and treats Fusion specially.",
+    "method": "Read GeneId, DragonForm, dimensions and menu selection functions. Read the separate Japanese player-guide cost table without treating it as extracted US data.",
+    "confidence": "high for source identifiers and processing shape; regional AP equivalence not established",
+    "limitations": [
+      "The g_GeneAPCosts and recipe initializer bytes were not independently extracted from original US files.",
+      "Named recipe definitions do not enumerate every stat variant or every legal extra-gene combination.",
+      "Maintenance-cost rounding, original-game behavior and PSP correspondence were not tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PLAYER-007",
+    "subject": "Two conflicts in existing master notes require preservation",
+    "version": "PlayStation USA source reconstruction; US-scoped notes and Japanese player guide",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md",
+      "https://rrpg.jp/breath_of_fire_3/master.html"
+    ],
+    "file": "Mechanics/Masters.md; include/game/character.h",
+    "function": "Master_Enroll",
+    "observation": "The notes snapshot lists the final growth fields as Intelligence then Agility; the typed US header and enrollment assignments use Agility then Intelligence. The same notes state Mygas requires nonzero Zenny, whereas RRPG says zero is accepted.",
+    "method": "Compared the actual original note, typed header and enrollment code; read the guide's Mygas subsection.",
+    "confidence": "high that the written accounts conflict; recruitment edge case unresolved",
+    "limitations": [
+      "No master table bytes were compared against an original retail executable.",
+      "Mygas's scenario prerequisite was not traced or reproduced.",
+      "Source review is not a new discovery of either underlying game mechanism."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PLAYER-008",
+    "subject": "Capcom corroborates the Japanese PSP digital release date",
+    "version": "Breath of Fire III Japan PSP digital edition",
+    "source": "https://www.capcom-games.com/product/ja-jp/breathoffire3/",
+    "observation": "Capcom's Japanese product page explicitly displays 2010年1月27日配信, lists PSP and PS Vita, and separately labels the original PlayStation release year as 1997. Its JSON-LD dateModified is 2022-07-26, which is page metadata rather than a new game release.",
+    "method": "Retrieved the official page over ordinary HTTP GET (200) and inspected the product release and platform fields plus JSON-LD; the research web reader could not open this endpoint.",
+    "confidence": "high for official product-page statements",
+    "limitations": [
+      "Current storefront purchase availability and Vita/PSP runtime compatibility were not tested.",
+      "This does not resolve the original PlayStation day/month disagreement.",
+      "No serial, binary revision or executable information was inferred from the product page."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

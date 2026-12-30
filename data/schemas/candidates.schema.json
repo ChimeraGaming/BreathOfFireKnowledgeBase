@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:bof3-kb:candidates",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "originalUrl": {
+        "type": "string",
+        "format": "http-url",
+        "pattern": "^https?://"
+      },
+      "canonicalUrl": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "http-url",
+            "pattern": "^https?://"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "result": {
+        "type": "string",
+        "minLength": 1
+      },
+      "statusCode": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 100,
+            "maximum": 599
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "reason": {
+        "type": "string",
+        "minLength": 1
+      },
+      "checkedOn": {
+        "type": "string",
+        "format": "calendar-date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "resourceId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "method": {
+        "type": "string",
+        "minLength": 1
+      },
+      "repositoryId": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "redirectStatusCode": {
+        "type": "integer",
+        "enum": [301, 302, 303, 307, 308]
+      }
+    },
+    "required": [
+      "originalUrl",
+      "canonicalUrl",
+      "result",
+      "statusCode",
+      "reason",
+      "checkedOn"
+    ],
+    "additionalProperties": false
+  }
+}

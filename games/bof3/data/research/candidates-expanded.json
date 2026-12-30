@@ -1,0 +1,246 @@
+[
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/",
+    "result": "verified for described scope",
+    "statusCode": null,
+    "reason": "Guide pages were inspected, not reproduced against a PAL executable. Fishing rank thresholds and two formation-teacher assignments disagree with the inspected US reconstruction and Japanese guide. Last meaningful update is unknown; the site's general copyright footer is not a guide revision date.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rpgsoluce-bof3",
+    "method": "Original web content and source links read; no UI automation"
+  },
+  {
+    "originalUrl": "https://www.capcom-games.com/product/ja-jp/breathoffire3/",
+    "canonicalUrl": "https://www.capcom-games.com/product/ja-jp/breathoffire3/",
+    "result": "verified for described scope",
+    "statusCode": 200,
+    "reason": "Official product release/platform fields and page metadata read through ordinary HTTP GET after web-reader access failed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "capcom-jp-bof3-product",
+    "method": "Original web content and source links read; no UI automation"
+  },
+  {
+    "originalUrl": "https://github.com/wgolling/BreathOfFire3Notes",
+    "canonicalUrl": "https://github.com/wgolling/BreathOfFire3Notes",
+    "result": "partial; described surface inspected",
+    "statusCode": null,
+    "reason": "README, manual and DataTracker source were inspected; the generator was not run. The last-update date is the latest inspected commit, not a release date or a statement of abandonment. Route notes and helper tables were not independently checked against every game edition. This is a note/run tracker, not an original-game save editor.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "wgolling-bof3-notes",
+    "method": "GitHub metadata, tree, latest commit, empty releases collection, and selected original files"
+  },
+  {
+    "originalUrl": "https://github.com/brisma/bof3-translation-tool",
+    "canonicalUrl": "https://github.com/brisma/bof3-translation-tool",
+    "result": "partial; described surface inspected",
+    "statusCode": null,
+    "reason": "README, license, dependencies and command implementations were inspected; no original game files or edit round-trip were tested. The last-update date identifies the latest inspected source commit, not a packaged release. Optional automatic translation uses an external service and is not required for basic file operations. Supported disc versions, invalid-input behavior and export preservation need independent tests before integration.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "brisma-bof3-translation-tool",
+    "method": "GitHub metadata, tree, latest commit, empty releases collection, and selected original files"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes",
+    "result": "verified for described scope",
+    "statusCode": null,
+    "reason": "Repository scope page and selected Masters/Fishing notes were read; the entire notebook was not independently reproduced. Some pages contain unknowns or incomplete sections. The Masters bonus-byte ordering conflicts with the inspected decompilation header; Mygas's zero-Zenny prerequisite also needs reconciliation. The latest inspected commit date describes repository activity, not a software release.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes",
+    "method": "GitHub metadata, tree, latest commit, empty releases collection, and selected original files"
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/bof3-wiki",
+    "canonicalUrl": "https://github.com/kerokline/bof3-wiki",
+    "result": "verified for described scope",
+    "statusCode": null,
+    "reason": "README, license, navigation and a character-bank format chapter were inspected; findings were not independently reproduced. GitHub does not mark this repository as a fork. Its README link and copyright credit establish a relationship, not its full development history. The latest inspected commit date is not a release date; use the current wiki separately for current findings.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "kerokline-bof3-wiki-snapshot",
+    "method": "GitHub metadata, tree, latest commit, empty releases collection, and selected original files"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1vjp3bz/bof3_toolkit_for_stats_for_optimising_leveling_up/",
+    "canonicalUrl": "https://boemworscht.de/bof3toolkit/",
+    "result": "partial; described surface inspected",
+    "statusCode": null,
+    "reason": "Only the application shell, public JavaScript payload and original Reddit discussion were inspected; the UI was not operated. Numerical accuracy, formulas, game-version support, keyboard access and offline behavior were not tested. A public compiled script is not proof of source-code licensing or authorship. Last meaningful update is unknown.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-stat-toolkit",
+    "method": "Original web content and source links read; no UI automation"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1mq4h6h/i_created_a_breath_of_fire_3_minmax_stats/",
+    "canonicalUrl": "https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing",
+    "result": "partial; described surface inspected",
+    "statusCode": null,
+    "reason": "Original Reddit post, relevant comments and the visible sheet were inspected; formula correctness was not tested. Exact release coverage and assumptions about growth caps, equipment and transformation stats remain unchecked. Last meaningful update is unknown; discussion date does not establish the sheet's current revision.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-minmax-sheet",
+    "method": "Original web content and source links read; no UI automation"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/master.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/master.html",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read the full master guide. Used for attributed recruitment checkpoints and compared the two disputed formation teacher assignments.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/dragon.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/dragon.html",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read the gene table and transformation discussion. Japanese guide AP values are explicitly separate from US source identifiers.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/fishing.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/fishing.html",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read fishing introduction, rank, species and location tables. Preserved the author's caveat that lengths are observed and lure tests used maximum tiers.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read the PAL guide's master page and compared recruitment/lesson descriptions.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rpgsoluce-bof3",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/formations/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/formations/",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read the full formation page. Its Lee/Wynn assignment reverses US source/Japanese guide; no PAL binary difference inferred.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rpgsoluce-bof3",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read gene/dragon discussion; localized names and version scope retained.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rpgsoluce-bof3",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read fishing guide. Its 200/600 early rank thresholds conflict with US source/Japanese guide.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rpgsoluce-bof3",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://boemworscht.de/bof3toolkit/",
+    "canonicalUrl": "https://boemworscht.de/bof3toolkit/",
+    "result": "readable; described scope inspected",
+    "statusCode": 200,
+    "reason": "Ordinary HTTP GET returned 200 for the HTML shell and compiled JavaScript bootstrap/payload. No application UI was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-stat-toolkit",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1vjp3bz/bof3_toolkit_for_stats_for_optimising_leveling_up/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1vjp3bz/bof3_toolkit_for_stats_for_optimising_leveling_up/",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read original post and visible relevant comments, resolving its planner link to the live canonical application. Poster is not asserted to be original tool author.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-stat-toolkit",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1mq4h6h/i_created_a_breath_of_fire_3_minmax_stats/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1mq4h6h/i_created_a_breath_of_fire_3_minmax_stats/",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read original creator post and relevant visible comments; followed original sheet link.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-minmax-sheet",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing",
+    "canonicalUrl": "https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing",
+    "result": "readable; described scope inspected",
+    "statusCode": null,
+    "reason": "Read the visible view-only sheet and level/stat/master columns. Formulas and numerical accuracy remain unchecked.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-minmax-sheet",
+    "method": "Original web content read; ordinary HTTP GET used where noted"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Masters",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Masters",
+    "result": "inaccessible through research reader",
+    "statusCode": null,
+    "reason": "The research web tool reported this URL inaccessible. This does not establish a dead resource or authorize claims from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Web reader open"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Fishing",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Fishing",
+    "result": "inaccessible through research reader",
+    "statusCode": null,
+    "reason": "The research web tool reported this URL inaccessible. This does not establish a dead resource or authorize claims from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Web reader open"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Dragon_Genes",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Dragon_Genes",
+    "result": "inaccessible through research reader",
+    "statusCode": null,
+    "reason": "The research web tool reported this URL inaccessible. This does not establish a dead resource or authorize claims from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Web reader open"
+  },
+  {
+    "originalUrl": "https://shrines.rpgclassics.com/psx/bof3/",
+    "canonicalUrl": "https://shrines.rpgclassics.com/psx/bof3/",
+    "result": "inaccessible through research reader",
+    "statusCode": null,
+    "reason": "The research web tool reported this URL inaccessible. This does not establish a dead resource or authorize claims from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Web reader open"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/yraal/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/yraal/",
+    "result": "inaccessible through research reader",
+    "statusCode": null,
+    "reason": "Attempted regional subpage route could not be read. No HTTP status established and no mechanics sourced from it; follow the verified fishing index's actual links.",
+    "checkedOn": "2026-12-30",
+    "method": "Web reader open"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/rhapale/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof3/peche/rhapale/",
+    "result": "inaccessible through research reader",
+    "statusCode": null,
+    "reason": "Attempted regional subpage route could not be read. No HTTP status established and no mechanics sourced from it; follow the verified fishing index's actual links.",
+    "checkedOn": "2026-12-30",
+    "method": "Web reader open"
+  }
+]

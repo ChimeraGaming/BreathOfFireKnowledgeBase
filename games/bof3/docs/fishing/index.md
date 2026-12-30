@@ -1,0 +1,75 @@
+# [1700] Fishing
+
+Fishing provides usable fish, barter goods and a score used by the master Giotto. This guide gives practical entry points and explains the score recorded by the inspected US PlayStation source. Localized guide descriptions remain attributed where they have not been reproduced.
+
+## [1701] Getting started
+
+Enter a world-map fishing spot with a rod and lure. Use the fishing screen's built-in GUIDE for casting and reeling controls. Rods differ in casting behavior and the reeling cursor; lures differ in movement and which fish they attract. A compatible lure matters as much as casting distance.
+
+When a fish is hooked, keep the reeling cursor touching the fish's cursor while reeling. Failure can cost the lure. Different species respond to different lure families. Coins attract Manillo, whose catches open trade shops. Sources: [RRPG's fishing guide](https://rrpg.jp/breath_of_fire_3/fishing.html), [technical catching notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md).
+
+## [1702] Ranks
+
+The thresholds below are read from the US source's `g_FishingRankThresholds`. Rank labels follow the English labels recorded by the player guide. A threshold belongs to the new rank: 100 points reaches Novice +, and 9,500 reaches THE FISH.
+
+| Minimum score | Rank |
+| ---: | --- |
+| 0 | Novice |
+| 100 | Novice + |
+| 300 | Novice ++ |
+| 500 | Rodman |
+| 1,000 | Rodman + |
+| 1,500 | Rodman ++ |
+| 2,000 | Rodmaster |
+| 3,000 | Rodmaster + |
+| 4,000 | Rodmaster ++ |
+| 5,000 | Master of Angling |
+| 7,000 | Master of Angling + |
+| 9,000 | Master of Angling ++ |
+| 9,500 | THE FISH |
+
+Sources: [US threshold table](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_anchors.c), [`Fishing_DrawRank`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c), [RRPG labels](https://rrpg.jp/breath_of_fire_3/fishing.html).
+
+RPG Soluce's PAL guide prints 200 for the third rank and 600 for the fourth, rather than the US table's 300 and 500. This is a source disagreement. It is not enough evidence to claim a demonstrated PAL executable difference. [PAL guide](https://www.rpgsoluce.com/soluces/ps1/bof3/peche/).
+
+## [1703] How the score is calculated
+
+The recorded best catch for a species determines its contribution. Repeating a smaller catch does not add another complete catch score. In the inspected source, each species has a size limit `L` and a maximum score `M`. For a positive saved catch size `s`:
+
+```text
+if s >= L:
+    species_score = M
+else:
+    q = floor(10 * s / L)
+    species_score = floor(M * q / 10)
+
+total_score = sum of the nonzero best-catch entries' species scores
+```
+
+This is stepped scoring. As a hypothetical arithmetic example, `L = 50`, `M = 200`, and `s = 24` produce `q = 4` and 80 points. The example is not a claim that a particular fish has those parameters. A size of 49 in that example would still be below the maximum-score step.
+
+`Fishing_TotalScore` scans the 32 saved record slots and returns the low 16 bits of their sum. The species data structure separately describes 22 ordinary species rows and a special Manillo record. A 32-slot save array therefore does not prove that the original game offers 32 fish species. Source: [`Fishing_CatchScore` and `Fishing_TotalScore`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c), [species structure](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h).
+
+## [1704] Gear and lure records
+
+The US source declares six rod records and 18 lure records. A rod record is 10 bytes, with casting speed/direction, distance, cursor size/movement and left/right snapping tension. Lure records are 20 bytes. These counts describe inspected tables, not proven universal expansion limits. [Fishing header](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/fishing.h), [gear data](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c).
+
+For practical species/lure and location tables, use the [Japanese guide](https://rrpg.jp/breath_of_fire_3/fishing.html) and [PAL regional fishing pages](https://www.rpgsoluce.com/soluces/ps1/bof3/peche/). RRPG explicitly says its listed maximum lengths are observed values and that its lure tests used the highest lure tiers. Do not convert that account into untested exact minimum-lure requirements or theoretical maximum lengths.
+
+## [1705] Manillo and progression
+
+Manillo accepts fish in exchange for items. The inspected US data contains 55 trade rows and a 17-row shop-stock index; empty entries use `FF`. Those are different tables: the first describes exchanges, while the second selects exchanges for a shop. Source: [`g_FishingTrades` and `g_FishingShopStock`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c).
+
+At 2,000 points, check [Giotto's recruitment](../masters/index.md#1604). Player references also associate high ranks with postgame fishing rewards. Exact reward-state conditions and regional equivalence need separate source/runtime checks before a complete local reward table is published.
+
+## [1706] Technical scope
+
+| Subject | Entry point |
+| --- | --- |
+| Gear record layout | `include/area/fishing.h` |
+| Species, gear, trade and stock tables | `src/overlays/area/area030/04/data.c` |
+| Rank thresholds and icon rows | `src/overlays/area/area030/04/fishing_anchors.c` |
+| Catch scoring and total score | `src/overlays/area/area030/04/area030_04.c` |
+| Catching and cursor research | [Original technical notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md) |
+
+Source inspection was performed for the US reconstruction. No game, save, fishing input sequence or physical controller was tested. See [versions](../releases/index.md), [development tools](../tools/index.md), [research findings](../research/index.md#2502) and [limitations](../limitations/index.md).

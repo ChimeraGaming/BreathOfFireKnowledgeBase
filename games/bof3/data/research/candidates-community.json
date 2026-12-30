@@ -1,0 +1,393 @@
+[
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "reddit-community"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/s/QH9aBJZiTA",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "reddit-decomp-discussion"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/s/3AP4p4C7ti",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "reddit-custom-dungeon"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-fairy"
+  },
+  {
+    "originalUrl": "https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII",
+    "canonicalUrl": "https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "vgmaps-bof3"
+  },
+  {
+    "originalUrl": "https://www.spriters-resource.com/playstation/breathoffire3/",
+    "canonicalUrl": "https://www.spriters-resource.com/playstation/breathoffire3/",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "spriters-bof3"
+  },
+  {
+    "originalUrl": "https://textures.spriters-resource.com/playstation/breathoffire3/",
+    "canonicalUrl": "https://textures.spriters-resource.com/playstation/breathoffire3/",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "textures-bof3"
+  },
+  {
+    "originalUrl": "https://www.sadnescity.it/traduzioni/bof3/bof3.php",
+    "canonicalUrl": "https://www.sadnescity.it/traduzioni/bof3/bof3.php",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "sadnes-bof3-italian"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-save-editor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-save-editor",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-save-editor"
+  },
+  {
+    "originalUrl": "https://github.com/abyssonym/vast_violence",
+    "canonicalUrl": "https://github.com/abyssonym/vast_violence",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "vast-violence"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "pixelnavigator"
+  },
+  {
+    "originalUrl": "https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn",
+    "canonicalUrl": "https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "capcom-na-psp"
+  },
+  {
+    "originalUrl": "https://www.psxdatacenter.com/games/U/B/SLUS-00422.html",
+    "canonicalUrl": "https://www.psxdatacenter.com/games/U/B/SLUS-00422.html",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "psxdatacenter-bof3"
+  },
+  {
+    "originalUrl": "https://www.bofworld.com/sorties-breath-of-fire-iii",
+    "canonicalUrl": "https://www.bofworld.com/sorties-breath-of-fire-iii",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofworld"
+  },
+  {
+    "originalUrl": "https://collection.rcgs.jp/page/PACKAGE0004231",
+    "canonicalUrl": "https://collection.rcgs.jp/page/PACKAGE0004231",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rcgs-bof3-best"
+  },
+  {
+    "originalUrl": "https://psx-spx.consoledev.net/",
+    "canonicalUrl": "https://psx-spx.consoledev.net/",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "psx-spx"
+  },
+  {
+    "originalUrl": "https://www.ppsspp.org/docs/",
+    "canonicalUrl": "https://www.ppsspp.org/docs/",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "ppsspp-docs"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1xrzhok/breath_of_fire_3_definitive_edition_is_live/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1xrzhok/breath_of_fire_3_definitive_edition_is_live/",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "definitive-discussion"
+  },
+  {
+    "originalUrl": "https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html",
+    "canonicalUrl": "https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "almagest-spellnames"
+  },
+  {
+    "originalUrl": "https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html",
+    "canonicalUrl": "https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html",
+    "result": "partial",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "pspatchator-bof3"
+  },
+  {
+    "originalUrl": "https://shmuplations.com/breathoffireiii/",
+    "canonicalUrl": "https://shmuplations.com/breathoffireiii/",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "shmuplations-bof3"
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/20050629/capcom.htm",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/20050629/capcom.htm",
+    "result": "verified",
+    "statusCode": null,
+    "reason": "Content inspected through web retrieval or repository connector. Verification scope and limitations are in the public resource record.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "gamewatch-psp-2005"
+  },
+  {
+    "originalUrl": "https://tcrf.net/Breath_of_Fire_III",
+    "canonicalUrl": "https://tcrf.net/Breath_of_Fire_III",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Original site access blocked. A category mirror was readable but its game article was not; no game findings adopted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire_III",
+    "canonicalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire_III",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Access blocked. The guessed title was not confirmed by readable page content; do not treat this as proof that a page exists.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3739",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3739",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Search index identifies Thundercleese / Incossee Faerie Village Guide v1.35, updated 2004-09-02. Direct content access blocked; no full-guide review claimed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3740",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3740",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Search index identifies Solar_God Fairy Village Guide. Direct content access blocked; no full-guide review claimed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/75414/the-basics",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/75414/the-basics",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Search-indexed VegasDave Fairy Village guide chapter; direct guide review not completed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/data",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/data",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Release table visible in search results but direct fetch blocked; used only to detect conflicting dates, not as sole release proof.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Search-indexed game guide; direct access blocked.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Search-indexed VegasDave Fairy Village guide mirror; direct access blocked.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://bof.fandom.com/wiki/Breath_of_Fire_III",
+    "canonicalUrl": "https://bof.fandom.com/wiki/Breath_of_Fire_III",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Web retrieval failed. No content or current page status confirmed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/games/2052/",
+    "canonicalUrl": "https://www.romhacking.net/games/2052/",
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Web retrieval blocked; game entry contents and current patch inventory not inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/hacks/10312/",
+    "canonicalUrl": "https://www.romhacking.net/hacks/10312/",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Definitive Edition author links this patch entry. Direct access blocked; patch not retrieved.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/hacks/10039/",
+    "canonicalUrl": "https://www.romhacking.net/hacks/10039/",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Linked in a visible community comment as a damage-limit patch. Destination and functionality remain unverified.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://models.spriters-resource.com/playstation/breathoffire3/",
+    "canonicalUrl": "https://models.spriters-resource.com/playstation/breathoffire3/",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Game-specific Models Resource candidate not readable. No model catalog claimed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://serialstation.com/games/b81f64ca-b6b9-463a-88c5-ab9240f28aca",
+    "canonicalUrl": "https://serialstation.com/games/b81f64ca-b6b9-463a-88c5-ab9240f28aca",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Search-indexed physical serial catalog; direct access blocked. Budget/digital identifiers retained as leads only.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://serialstation.com/discs/19981540-0a94-4162-9fb4-5b12870db69f",
+    "canonicalUrl": "https://serialstation.com/discs/19981540-0a94-4162-9fb4-5b12870db69f",
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Search-indexed CapKore UMD data-version record; direct access blocked. Data-version 1.02 not adopted as verified.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.mobygames.com/game/3987/breath-of-fire-iii/releases/",
+    "canonicalUrl": "https://www.mobygames.com/game/3987/breath-of-fire-iii/releases/",
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Search results identify Chinese Windows editions. Exact release dates and original-publisher sources remain unconfirmed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.mobygames.com/forum/game/3987/thread/268838/breath-of-fire-iii-pal-chinese-release-date-source/",
+    "canonicalUrl": "https://www.mobygames.com/forum/game/3987/thread/268838/breath-of-fire-iii-pal-chinese-release-date-source/",
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Indexed discussion identifies disagreements and archived-publisher leads. Direct retrieval blocked; no original archive contents reviewed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://archive.org/advancedsearch.php?q=title%3A%22Breath+of+Fire+III%22&output=json",
+    "canonicalUrl": "https://archive.org/advancedsearch.php?q=title%3A%22Breath+of+Fire+III%22&output=json",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Metadata-only query failed; no archive files or protected game downloads retrieved.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.capcom-s.jp/bof/history/bof3/",
+    "canonicalUrl": "https://www.capcom-s.jp/bof/history/bof3/",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Original official history target linked by RRPG was not readable.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://git.libretro.com/libretro-assets/libretro-database/-/blob/7d2ff6c20f83d972775d96f66d3dc98b774b8bfb/metadat/franchise/Sony%20-%20PlayStation%20Portable.dat",
+    "canonicalUrl": "https://git.libretro.com/libretro-assets/libretro-database/-/blob/7d2ff6c20f83d972775d96f66d3dc98b774b8bfb/metadat/franchise/Sony%20-%20PlayStation%20Portable.dat",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Indexed GitLab dataset mentions ULES-00193 and ULJM-05029 but direct access failed. PPSSPP source supplies separately inspected game identifiers.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.gamefaqs.com/boards/196817-breath-of-fire-iii/73895724",
+    "canonicalUrl": "https://www.gamefaqs.com/boards/196817-breath-of-fire-iii/73895724",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Historical NGPlus index links this GoSu1 modding-tool discussion. Search-indexed later pages mention enemy/character/AI work; full original thread and downloads not reviewed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://tcrf.tiago.zip/wiki/Breath_of_Fire_III",
+    "canonicalUrl": "https://tcrf.tiago.zip/wiki/Breath_of_Fire_III",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Mirror category exists, but this game article retrieval failed. No TCRF technical facts adopted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://almagest712.blogspot.com/2016/10/psx-breath-of-fire-iii-desert.html",
+    "canonicalUrl": "https://almagest712.blogspot.com/2016/10/psx-breath-of-fire-iii-desert.html",
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Exact post fetch failed, while the readable 2016 archive contains the author release note. Patch binary not checked.",
+    "checkedOn": "2026-12-30"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:bof3-kb:site",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shortName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+    },
+    "maintainer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updated": {
+      "type": "string",
+      "format": "calendar-date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "dateConvention": {
+      "const": "UTC"
+    },
+    "basePath": {
+      "type": "string",
+      "pattern": "^(?:/|/[a-zA-Z0-9_/-]+/)$"
+    },
+    "origin": {
+      "type": "string",
+      "format": "http-url",
+      "pattern": "^https?://"
+    },
+    "repository": {
+      "type": "string",
+      "format": "http-url",
+      "pattern": "^https?://"
+    }
+  },
+  "required": [
+    "name",
+    "shortName",
+    "version",
+    "maintainer",
+    "updated",
+    "dateConvention",
+    "basePath",
+    "origin",
+    "repository"
+  ],
+  "additionalProperties": false
+}

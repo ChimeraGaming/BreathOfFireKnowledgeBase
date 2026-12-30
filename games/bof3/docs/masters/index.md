@@ -1,0 +1,104 @@
+# [1600] Masters
+
+Masters change a character's growth when gaining levels and teach skills after an apprenticeship. Each character can follow one master at a time. Return to the master after gaining the required levels to collect a lesson. The level requirements below count levels gained while enrolled, not the character's total level.
+
+The numerical growth and lesson tables on this page follow the inspected US PlayStation source reconstruction. Recruitment notes also identify player-guide evidence. Exact PSP and other regional binary equivalence has not been established. [Source: master menu and tables](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c).
+
+## [1601] Choosing a master
+
+Look at the character's natural gain for the next level as well as the master's modifier. A negative modifier reduces that level's gain to a minimum of zero; it does not subtract points already earned. Growth bonuses already added to the base stats remain after leaving a master. Current-apprenticeship resistance and percentage effects are a separate system.
+
+For example, a natural AP gain of 1 with an AP modifier of -2 produces no AP gain for that level. A natural gain of 4 with the same modifier produces 2. The checked level-up routine caps each resulting base stat at 999. [Source: `Char_ApplyLevelUps`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c).
+
+Keep a note of the enrollment level. Leaving clears the active master and growth modifiers; enrolling records a new starting level. The shared learned-skill flags prevent a master lesson from being awarded again to a second character. Skill transfer is handled separately through Skill Ink. [Enrollment, quitting and lessons](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c), [PAL player guide](https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/).
+
+## [1602] Growth modifiers
+
+These are additions to each level's natural gain. `0` means no modifier. They are not the character's final statistics. The source table order is HP, AP, Power, Defense, Agility, Intelligence.
+
+| Master | HP | AP | Pwr | Def | Agl | Int |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Bunyan | +2 | -2 | +2 | +1 | 0 | -3 |
+| Mygas | 0 | +1 | -1 | -1 | 0 | +2 |
+| Yggdrasil | -1 | +1 | -2 | +1 | 0 | +2 |
+| D'Lonzo | -1 | -2 | +1 | 0 | +1 | 0 |
+| Fahl | +4 | 0 | +1 | +3 | -3 | -3 |
+| Durandal | 0 | 0 | 0 | 0 | 0 | 0 |
+| Giotto | +4 | +3 | -1 | -1 | -1 | -1 |
+| Hondara | 0 | +1 | -2 | 0 | 0 | +1 |
+| Emitai | 0 | +4 | -2 | -2 | 0 | +4 |
+| Deis | -3 | +3 | +1 | -3 | +1 | +3 |
+| Hachio | +2 | -2 | +2 | +1 | -1 | -1 |
+| Bais | 0 | 0 | +1 | 0 | 0 | 0 |
+| Lang | 0 | 0 | 0 | +1 | 0 | 0 |
+| Lee | 0 | 0 | 0 | 0 | 0 | +1 |
+| Wynn | +1 | 0 | 0 | 0 | 0 | 0 |
+| Ladon | -6 | -6 | +2 | +2 | +1 | +2 |
+| Meryleep | -1 | 0 | -1 | -1 | +2 | 0 |
+
+Source: `s_MenuMasterStats` and `Master_Enroll` in the [pinned master source](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c). Current-apprenticeship effects on resistances, accuracy, evasion, critical/reprisal chance and surprise chance are applied by [`Char_ApplyMaster`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c); this growth table does not attempt to combine those different quantities.
+
+## [1603] Lessons and rewards
+
+Numbers in parentheses are cumulative levels gained under that master. Normal lessons use the shared learned-ability flags. Bais, Lang, Lee and Wynn have dedicated reward branches, so their unused ordinary skill-table rows must not be interpreted as actual lessons.
+
+| Master | Lessons |
+| --- | --- |
+| Bunyan | Risky Blow (2), Focus (5), Super Combo (8), Disembowel (10) |
+| Mygas | Frost (1), Meditation (4), Magic Ball (6), Typhoon (8) |
+| Yggdrasil | Sanctuary (2), Recall (5), Shield (8) |
+| D'Lonzo | Monopolize (2), Intimidate (3), Steal (4) |
+| Fahl | Charge (2), Counter (4), Resist (6) |
+| Durandal | Unmotivate (1), Feign Swing (2), Backhand (3) |
+| Giotto | Trump (2), Berserk (5), Sudden Death (8) |
+| Hondara | Purify (2), Kyrie (5), Benediction (8) |
+| Emitai | Barrier (2), Mind Sword (4), Enlighten (6) |
+| Deis | Inferno (2), Blizzard (5), Myollnir (8), Sirocco (11), Celerity (15) |
+| Hachio | Mighty Chop (2), Demonbane (4) |
+| Ladon | Mind's Eye (3), Holy Strike (5), Ward of Light (7), Aura (9) |
+| Meryleep | Charm (2), Shadowwalk (5), War Shout (8) |
+
+| Master | Special reward after 3 levels |
+| --- | --- |
+| Bais | Chain formation |
+| Lang | Cupid's Lyre accessory |
+| Lee | Magic formation |
+| Wynn | Refuge formation |
+
+The normal lessons and special-case conditions are source observations from [`Master_LessonGrant` and `s_MenuMasterSkills`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c). [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/master.html) also assigns the intelligence-boosting formation to Lee and the recovery formation to Wynn. The [PAL guide's formations page](https://www.rpgsoluce.com/soluces/ps1/bof3/formations/) reverses those two teacher assignments. This disagreement needs a PAL game check; it does not establish a localization change.
+
+The US menu path tests successive formation-unlock bits and stores the corresponding formation number. Comparing [`Menu_OpenFormation`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_party.c) with [`PartyFormation`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h) establishes the names used above; the character names embedded in the bit constants are not the formation names.
+
+## [1604] Recruitment checkpoints
+
+Some requirements need preparation before returning to a master. The following are attributed player-guide conditions, not newly reproduced game tests.
+
+| Master | Requirement to prepare |
+| --- | --- |
+| D'Lonzo | Carry 15 different unequipped weapon types |
+| Yggdrasil | Bring Peco and a Wisdom Fruit |
+| Fahl | Complete 30 battles without resting after the contest |
+| Giotto | Reach 2,000 fishing points |
+| Hondara | Learn Backhand from Durandal |
+| Emitai | Bring 10,000 Zenny |
+| Meryleep | Use Peco at the pond; bring the Faerie Tiara and Flower Jewel |
+| Ladon | Collect all 18 genes after the Elder encounter |
+
+Sources: [RRPG's master guide](https://rrpg.jp/breath_of_fire_3/master.html) and [RPG Soluce's PAL master guide](https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/). Deis also has a dialogue-related recruitment condition, and Hachio asks for ingredients. Consult the original guides for their localized wording before choosing a response or discarding quest items.
+
+Accounts disagree on whether Mygas accepts zero Zenny. RRPG says yes; the inspected technical notes say no. That edge case remains unresolved here until its scenario check is traced or reproduced. [RRPG](https://rrpg.jp/breath_of_fire_3/master.html), [technical notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md).
+
+## [1605] Technical reference
+
+| Subject | Source locator |
+| --- | --- |
+| Master identifiers | `MasterId` in `include/game/character.h` |
+| Six signed growth fields | `MasterStats` in the same header |
+| Enrollment level and modifiers | `Master_Enroll` in `src/overlays/menu/sisyou/00/master.c` |
+| Growth floor and cap | `Char_ApplyLevelUps` in `src/engine/party/character/char_apply_level_ups.c` |
+| Shared learned-skill checks | `Master_LessonGrant` in the master menu source |
+| Active-apprenticeship effects | `Char_ApplyMaster` in `src/engine/party/character/char_apply_master.c` |
+
+The [character header](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h) orders the final two growth bytes as Agility then Intelligence. The inspected [older notes snapshot](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md) lists them in the opposite order. Preserve that disagreement when using its raw offsets; this page follows the checked typed header and enrollment assignments. No original save, executable or runtime was tested for this chapter.
+
+Related: [fishing and Giotto](../fishing/index.md), [dragon genes and Ladon](../dragons/index.md), [versions](../releases/index.md), [development tools](../tools/index.md).

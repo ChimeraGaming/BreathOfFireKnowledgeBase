@@ -1,0 +1,72 @@
+# Contributing
+
+Contributions should make the guide more accurate, useful, and reproducible. Start with the [III research status](games/bof3/docs/research/index.md), existing chapters, and [AGENTS.md](AGENTS.md) before opening overlapping work.
+
+## Choose the game scope
+
+The series index covers Breath of Fire I, II, III, IV, and V: Dragon Quarter. III has the current researched documentation. The other games have coordination READMEs only; they are not audited guides. Identify the game before proposing a correction or resource. Never transfer III offsets, mechanics, matching counters, or tool compatibility to another game.
+
+Per-game prose, data and chapter numbering belong under `games/<game-id>/`. Shared site configuration and the game registry belong under root `data/`. Establish sources and a scoped research audit before adding a published guide for an unaudited game.
+
+## Submit evidence with a correction
+
+Include the affected page or record, exact game platform/region/revision, observed behavior, expected behavior where relevant, and a direct source. For experiments, include steps, tool versions, input identification, output, controls, and limitations. Do not upload the game files themselves.
+
+Prefer original developer documentation, original research, and inspected source to unattributed summaries. Link specific commits, files, functions, issues, or guide sections. A single community report should remain an attributed report until corroborated. Distinguish a source claim, a source-code observation, an independently reproduced result, inference, and a proposed implementation.
+
+Use explicit `unknown`, `unverified`, or null values when evidence is unavailable, according to the schema. Do not infer dates from filenames or assume that a US PlayStation finding applies to another localization or the PSP release.
+
+## Add a resource
+
+Inspect the actual project or document before adding it to `games/<game-id>/data/resources/`. Record its stable ID, author, original/canonical URLs, category, description, supported game versions/platforms, verification state, development status, meaningful update date, license, downloads, source/documentation availability, known limitations, related resources, evidence, and verification date.
+
+Use a date for the actual check, not a promised future review. Explain what was inspected. Repository access alone does not establish build success; a download listing alone does not establish payload correctness. Keep inaccessible and rejected candidates in `games/<game-id>/data/research/` with the access result and reason. Do not promote them to the public directory to increase its apparent size.
+
+Respect the data schemas and vocabulary already in use. Extend a schema deliberately when a new fact cannot be represented, then update validation and all affected consumers.
+
+## Edit canonical content
+
+- `games/<game-id>/docs/` holds original game prose and technical explanations; III is the current published scope.
+- `games/<game-id>/data/resources/` holds resource facts used by the directory.
+- `games/<game-id>/data/releases/` holds consistently structured release records.
+- `games/<game-id>/data/research/` holds evidence records and candidate checks.
+- `games/<game-id>/data/chapters.json` holds stable chapter registration.
+- `data/site.json` holds the shared public version and site configuration.
+- `data/games.json` holds the series index and game publication states.
+- `data/schemas/` holds shared schemas.
+- Each game's `README.md` records its current scope and entry points.
+
+Generate tables and indexes from their authoritative records instead of maintaining copied versions manually. Do not edit `dist/`. Avoid creating empty chapter files or presenting research plans as implemented tools.
+
+Retain published four-digit section IDs and anchors within each game namespace. Identify a section by both game and number when discussing cross-game changes; repeated numeric IDs in different games must not produce ambiguous links or search results. Add subsections inside the appropriate chapter block. Reserve an unused ID before creating a new section and check for duplicate IDs. Maintain chapter contents, related links, and a path back to the master index.
+
+Use concise headings, compact tables, plain English, checked commands, and precise technical terms. Use normal hyphens. Avoid decorative arrows, em dashes, promotional filler, oversized layouts, and repetitive introductions. Sources should support adjacent claims, with attribution to the original researcher.
+
+## Validate changes
+
+Use Node.js 24 and the locked dependencies:
+
+```text
+npm ci
+npm run build
+npm test
+npx playwright install chromium firefox webkit
+npm run test:browser
+npm run check-links
+```
+
+Build before checking generated links. Review the browser results at desktop and narrow widths, with keyboard navigation and visible focus. Confirm table overflow, section links, search terms and section numbers, resource filtering, themes, the series root index, the `bof3/` game namespace, and the Pages project base path. Read the plain-text guide when changing headings or generation.
+
+Network checks need interpretation. Report missing pages separately from access blocks, timeouts, or rate limits; keep dated results and do not remove a resource just because one request failed. Source verification remains a human research task in addition to automated checks.
+
+Tool changes require malformed/truncated/unsupported input and boundary checks, deterministic behavior, and preservation of original files. Interactive game-system changes need numerical comparisons against verified behavior before fidelity claims. The current documentation checks do not substitute for those future tests.
+
+Describe commands actually executed, passed/failed/skipped checks, reasons for skips, and remaining coverage. Do not claim a build, deployment, source verification, or gameplay test passed without observing it.
+
+## Propose a focused change
+
+Keep changes related to one correction or feature. Describe the concrete problem and resulting behavior, cite evidence, identify affected versions, and report validation. Update significant changes in [CHANGELOG.md](CHANGELOG.md); routine corrections do not need a public version bump.
+
+Use specific imperative commit messages. Preserve unrelated work, history, paths, credits, and license notices. Do not force-push or introduce unrelated dependencies. Never commit credentials, private conversations, commercial game files, or proprietary extracted assets.
+
+Original contributed code follows the MIT scope and original contributed prose/descriptions follow CC BY 4.0 as defined in [LICENSE](LICENSE). Identify third-party material and permission explicitly before including it. A publicly visible repository does not by itself authorize copying its code or assets.

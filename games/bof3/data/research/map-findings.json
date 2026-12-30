@@ -1,0 +1,151 @@
+[
+  {
+    "id": "MAP-001",
+    "subject": "EMI directory fields and aligned payload ranges",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/emi.h",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/src/emi.rs"
+    ],
+    "file": "include/sys/emi.h; crates/emi/src/emi.rs",
+    "function": "Archive::read_table",
+    "offsets": ["header +0x00 count", "header +0x04 version", "header +0x08 MATH_TBL", "TOC +0x10, 0x10-byte rows", "first payload at file +0x800"],
+    "observation": "The fixed header and each directory row are 16 bytes. Rows store size, type-dependent load argument, cached first word, type and padding. Payload positions are derived by rounding the preceding payload end to a 0x800 boundary. The table must end no later than the first payload boundary.",
+    "method": "Compared recovered declarations and size assertions with the pinned generic parser; read little-endian field helpers and checked its range-validation branches.",
+    "confidence": "High for source-defined structure; retail compatibility not independently reproduced",
+    "limitations": ["No original archive was supplied or parsed for this source audit.", "The signature is not a game-revision identifier.", "The generic parser's acceptance policy is broader than the reported USA retail profile."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-002",
+    "subject": "USA EMI profile observations differ from minimum structural validation",
+    "version": "PlayStation USA corpus as reported by upstream",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/emi.md",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/src/emi.rs"
+    ],
+    "file": "formats/emi.md; crates/emi/src/emi.rs",
+    "function": "Archive::read_table",
+    "observation": "Upstream reports version 1, row pad 0x2E2E, 0x2E directory fill, 0x5F inter-payload fill and exact end-of-file after the last payload across its USA corpus. The inspected parse function checks header, signature, table and payload bounds but does not enforce those version/fill/trailing-byte observations.",
+    "method": "Compared the pinned format page with the complete parse function; kept observed corpus properties separate from parser rejection conditions.",
+    "confidence": "High for the documented policy difference; upstream corpus measurements not rerun",
+    "limitations": ["Unexpected profile bytes are not automatically proof of corruption.", "A version policy for a new local inspector must be stated explicitly.", "No other localization or PSP container profile is established."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-003",
+    "subject": "Map bundle header and section identities",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/map/mod.rs"
+    ],
+    "file": "include/area/area.h; crates/bof3-formats/src/map/mod.rs",
+    "function": "MapBundle::decode; Layout::read",
+    "address": "0x80104000 original runtime destination",
+    "offsets": ["+0x00 width u8", "+0x01 height u8", "+0x02 grid offset in 4-byte units", "+0x14 byte-code offset in 4-byte units", "+0x30 first corner-height record"],
+    "observation": "The map header is 0x30 bytes. Four signed corner bytes are stored per cell. The byte-code section starts at 0x30 + 4*width*height; the tile-index grid follows aligned byte codes and uses one little-endian u16 per cell. Color and scroll words are values rather than offsets.",
+    "method": "Read recovered field assertions and independently compared the pinned codec's section relationships and bounds checks.",
+    "confidence": "High for the inspected source layout; original bytes unverified locally",
+    "limitations": ["A load address is not a file offset or a safe host pointer.", "Header structure does not decode every record operand, palette choice or event behavior.", "No original map was rendered in this audit."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-004",
+    "subject": "Map record regions have a physical order distinct from header-field order",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/map/mod.rs",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h"
+    ],
+    "file": "crates/bof3-formats/src/map/mod.rs",
+    "function": "Layout::read; read_list; read_cells",
+    "observation": "Physical order after UV tables is list A, list B, objects, record cells and optional height bytes. Objects are named by header +0x28 while record cells are named by +0x24. Record lists use a byte-sized word count including their header, and each region ends in a zero word.",
+    "method": "Read codec ordering, record header definitions and region-walk validation; did not infer order by sorting header field positions.",
+    "confidence": "High for source-defined boundaries",
+    "limitations": ["Operand meaning and opcode semantics remain separate research.", "Valid boundaries do not establish meaningful gameplay behavior.", "No retail round-trip was run locally."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-005",
+    "subject": "Tile, byte-code and packed nibble grids are separate structures",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/area.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h"
+    ],
+    "file": "formats/area.md; include/area/area.h",
+    "function": "Packed-grid reader at emi/etc/game/00@0x801C6FD4",
+    "address": "0x80032000 packed-grid runtime destination",
+    "observation": "The bundle has a u16 tile-index grid and a separate per-cell byte-code section. A further 5000-byte archive block holds two nibble values per byte. Packed-grid selection uses linear index x + width*y: even selects high nibble and odd selects low nibble, so x parity alone is insufficient for odd widths.",
+    "method": "Compared the pinned wiki's named reader and layout with the recovered map fields.",
+    "confidence": "High for documented structure and indexing; value semantics incomplete",
+    "limitations": ["The packed grid's capacity is not every area's dimensions.", "Calling all three layers collision data would overstate their decoded semantics.", "Runtime effects were not tested."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-006",
+    "subject": "Actor animation tables are not a complete event-script representation",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/area.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h"
+    ],
+    "file": "formats/area.md; include/area/area.h",
+    "function": "Script_Begin; Script_Seek; AreaActorDef",
+    "addresses": ["0x800D3800 animation table", "0x800E3800 actor definitions"],
+    "observation": "The actor table has a u32 count and eight-byte setup records; the final byte selects an animation section. The animation table's first u32 is a directory byte length, not a count. Sections contain offset tables and timed animation records; repeated offsets may share a record. Placements and conditional behavior also involve area-program code.",
+    "method": "Read recovered actor fields and the pinned two-level animation index description, including shared-offset cases.",
+    "confidence": "High for documented source relationship",
+    "limitations": ["Not every field/event condition is decoded.", "A marker or animation-record preview is not a fully rendered actor.", "No animation or event sequence was run locally."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-007",
+    "subject": "PixelNavigator geometry exports and live rendering use distinct representations",
+    "version": "PixelNavigator's documented BoF III USA v1.1 pipeline",
+    "source": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof3-Maps.py",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Export-Bof3-Geometry.py",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md"
+    ],
+    "file": "Scripts/Extract-Bof3-Maps.py; Scripts/Export-Bof3-Geometry.py",
+    "function": "polygons; project; export",
+    "observation": "The direct extractor makes a fixed projected image and placement metadata. The later exporter writes a B3G1 application package containing quads, indexed textures, palettes and cycle records; the guide follows that data through live sampled-camera conversion. Collision views have a separate coordinate path.",
+    "method": "Read extraction, export and pipeline source; distinguished original archive data from application output and live field state.",
+    "confidence": "High for available source paths; rendering fidelity not independently tested",
+    "limitations": ["B3G1 is not an original EMI payload format.", "Selected exports require donor archives and executable data.", "The app, extractor and original game were not run for this finding."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-008",
+    "subject": "Studio already provides project-based map editing and conditional retail tests",
+    "version": "BOF3 Tools snapshot 70d10097540ef9e2f5a0c73d39c157a740abf496, USA format profile",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/gui/bof3-studio/src/view/area/tests.rs"
+    ],
+    "file": "docs/editor.md; gui/bof3-studio/src/view/area/tests.rs",
+    "function": "every_retail_area_reads_renders_and_round_trips",
+    "observation": "Studio documents terrain/code/descriptor/actor edits, 2D and 3D inspection and glTF workflows. Its project workflow reads the original disc, stores edits separately and rebuilds output archives. Source tests exercise synthetic edit bounds and retail round trips, but retail coverage returns early when the disc path is absent.",
+    "method": "Read editor workflow and complete area tests; distinguished asserted upstream coverage from tests executed in this knowledge base.",
+    "confidence": "High for implementation/documentation availability; runtime unverified here",
+    "limitations": ["Actor markers, executable encounter zones and exit destinations have separate documented limitations.", "No Studio build, retail test or editor export was executed locally.", "Feature differences between web/native/standalone builds require individual comparison."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAP-009",
+    "subject": "EMI crate source marker conflicts with its license file",
+    "version": "Licensing metadata, not a game release",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/src/emi.rs",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/LICENSE"
+    ],
+    "file": "crates/emi/src/emi.rs; crates/emi/LICENSE",
+    "observation": "The EMI source file carries an MIT SPDX marker, while the crate's license file at the same revision contains custom LicenseRef-MITNC-1.0 terms. Ordinary MIT reuse cannot be inferred from the source marker alone.",
+    "method": "Compared the complete pinned crate license with the source-file marker.",
+    "confidence": "High for textual conflict; no legal conclusion inferred",
+    "limitations": ["No upstream clarification requested.", "No parser implementation code was imported into the map research documentation.", "Project-root and crate-specific license scope needs separate review before reuse."],
+    "verifiedOn": "2026-12-30"
+  }
+]

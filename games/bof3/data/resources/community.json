@@ -1,0 +1,762 @@
+[
+  {
+    "id": "reddit-community",
+    "name": "Breath of Fire community",
+    "author": "r/breathoffire moderators and contributors",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/",
+    "category": "Community discussions",
+    "versions": [
+      "Not version-specific; check individual claims."
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP",
+      "Windows"
+    ],
+    "description": "Series community for project announcements, player questions and research leads. Treat individual posts as attributed reports that require separate technical verification.",
+    "verification": "verified",
+    "status": "community",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://www.reddit.com/r/breathoffire/",
+    "limitations": [
+      "No gameplay or original-hardware test performed in this audit."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.reddit.com/r/breathoffire/"
+    ]
+  },
+  {
+    "id": "reddit-decomp-discussion",
+    "name": "Decompilation and port discussion",
+    "author": "u/Scroutines and discussion participants",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/s/QH9aBJZiTA",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/",
+    "category": "Community discussions",
+    "versions": [
+      "Not version-specific; check individual claims."
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "The supplied short link resolves to a discussion linking raulcorreia7, kerokline and loopyd projects. Relevant replies discuss limited playthroughs and ongoing port fixes.",
+    "verification": "partial",
+    "status": "discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/",
+    "limitations": [
+      "The original post and relevant visible comments were read. Some reply branches are collapsed.",
+      "Reported byte matching and playability are community reports, not independent validation."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/"
+    ]
+  },
+  {
+    "id": "reddit-custom-dungeon",
+    "name": "Custom dungeon preview discussion",
+    "author": "u/Ok_Potential359 and discussion participants",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/s/3AP4p4C7ti",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "category": "Community discussions",
+    "versions": [
+      "Not version-specific; check individual claims."
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "The supplied short link resolves to a custom-area experiment using existing game assets. The author reports unexpected freezes and uncertainty about custom scene scripting.",
+    "verification": "partial",
+    "status": "experimental",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "limitations": [
+      "Post and relevant visible comments reviewed; no downloadable editor or source linked in the inspected text.",
+      "The preview does not establish unlimited map expansion or a reproducible general editor."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/"
+    ]
+  },
+  {
+    "id": "rrpg-bof3",
+    "name": "RRPG Breath of Fire III guide",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/",
+    "category": "Game guides",
+    "versions": [
+      "Japanese terminology; executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese player reference with linked walkthrough chapters, character and master information, equipment, skills, dragon transformations, fishing and Fairy Village pages.",
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://rrpg.jp/breath_of_fire_3/",
+    "limitations": [
+        "Player guide, not executable-level verification.",
+        "Regional equivalence and exact revision are not established.",
+        "Fishing maximum lengths are observed values; lure compatibility was tested by the author with the highest lure tiers, so minimum tiers are not established."
+    ],
+    "related": [
+      "https://rrpg.jp/breath_of_fire_3/community.html",
+      "https://rrpg.jp/breath_of_fire_3/work.html"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+        "https://rrpg.jp/breath_of_fire_3/",
+        "https://rrpg.jp/breath_of_fire_3/master.html",
+        "https://rrpg.jp/breath_of_fire_3/dragon.html",
+        "https://rrpg.jp/breath_of_fire_3/fishing.html"
+    ]
+  },
+  {
+    "id": "rrpg-fairy",
+    "name": "RRPG Fairy Village mechanics and jobs",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "category": "Game guides",
+    "versions": [
+      "Japanese terminology; executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Explains village development, colored fairy attributes, population and room allocation. Its linked jobs page separates scholars, merchants, gifts, exploration and copying.",
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "limitations": [
+      "Treat rules as an attributed player-guide account until tested against a named release.",
+      "No underlying source functions or RNG implementation are provided."
+    ],
+    "related": [
+      "https://rrpg.jp/breath_of_fire_3/work.html"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/community.html",
+      "https://rrpg.jp/breath_of_fire_3/work.html"
+    ]
+  },
+  {
+    "id": "vgmaps-bof3",
+    "name": "VGMaps PlayStation atlas: Breath of Fire III",
+    "author": "VGMaps; maps credited to GoldFly Pudding",
+    "originalUrl": "https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII",
+    "canonicalUrl": "https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII",
+    "category": "Maps",
+    "versions": [
+      "PlayStation; exact region and revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Rendered maps include the world and locations such as Wyndia, Rhapala, Lost Shore and the desert. Useful for player navigation and visual cross-checks before creating new maps.",
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "PNG map links are listed upstream; no map files copied.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII",
+    "limitations": [
+      "Rendered images do not expose original geometry, collision or event formats.",
+      "Game-derived maps retain third-party rights."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII"
+    ]
+  },
+  {
+    "id": "spriters-bof3",
+    "name": "The Spriters Resource: Breath of Fire 3",
+    "author": "The VG Resource and individually credited submitters",
+    "originalUrl": "https://www.spriters-resource.com/playstation/breathoffire3/",
+    "canonicalUrl": "https://www.spriters-resource.com/playstation/breathoffire3/",
+    "category": "Graphics",
+    "versions": [
+      "PlayStation; per-sheet region and revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Catalog of PlayStation character, NPC, enemy and boss sprite sheets. Use per-sheet attribution when investigating an asset.",
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "Asset downloads listed upstream; none copied.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://www.spriters-resource.com/playstation/breathoffire3/",
+    "limitations": [
+      "Catalog availability does not grant permission to redistribute game artwork.",
+      "No claim of complete animation or regional coverage."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.spriters-resource.com/playstation/breathoffire3/"
+    ]
+  },
+  {
+    "id": "textures-bof3",
+    "name": "The Textures Resource: Breath of Fire 3",
+    "author": "The VG Resource and individually credited submitters",
+    "originalUrl": "https://textures.spriters-resource.com/playstation/breathoffire3/",
+    "canonicalUrl": "https://textures.spriters-resource.com/playstation/breathoffire3/",
+    "category": "Graphics",
+    "versions": [
+      "PlayStation; per-asset region and revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A separate PlayStation texture catalog is present. Check it alongside sprite resources when identifying scene texture material.",
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "Asset downloads listed upstream; none copied.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://textures.spriters-resource.com/playstation/breathoffire3/",
+    "limitations": [
+      "The inspected catalog reports three assets; this is not a complete game texture inventory.",
+      "Game artwork remains separately protected."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://textures.spriters-resource.com/playstation/breathoffire3/"
+    ]
+  },
+  {
+    "id": "sadnes-bof3-italian",
+    "name": "Breath of Fire III Italian translation",
+    "author": "SadNES cITy Translations, Brisma and Locke / LockeWorld",
+    "originalUrl": "https://www.sadnescity.it/traduzioni/bof3/bof3.php",
+    "canonicalUrl": "https://www.sadnescity.it/traduzioni/bof3/bof3.php",
+    "category": "Translation projects",
+    "versions": [
+      "PSX SLES-01304",
+      "PSX SLUS-00422",
+      "PSP: exact serial not established by inspected PSX readme"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "Translation project with development notes about EMI text and graphics extraction/reinsertion, and support for PSX PAL, PSX NTSC and PSP workflows.",
+    "verification": "partial",
+    "status": "released",
+    "lastUpdate": "2024-07-21",
+    "license": "Custom patch terms in readme; not an open-source license. Preserve the complete archive and notices.",
+    "downloads": "Patch links are on the project page; no patches downloaded.",
+    "sourceCode": "Automated extraction/reinsertion tools are described; their source distribution was not established.",
+    "documentation": "https://www.sadnescity.it/traduzioni/bof3/doc/Leggimi_BOF3.pdf",
+    "limitations": [
+      "The inspected version 1.0 readme specifically documents the PSX SLES-01304 and SLUS-00422 patches.",
+      "PSP download/input compatibility was not tested.",
+      "Last update is the readme release date, not a verified latest-change date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.sadnescity.it/traduzioni/bof3/bof3.php",
+      "https://www.sadnescity.it/traduzioni/bof3/doc/Leggimi_BOF3.pdf"
+    ]
+  },
+  {
+    "id": "bof3-save-editor",
+    "name": "Breath of Fire III Save Editor",
+    "author": "glitch-in-the-herring",
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-save-editor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-save-editor",
+    "category": "Save editors",
+    "versions": [
+      "SLUS-00422BOF3 identifier recognized",
+      "SLES-01304BOF3 identifier recognized"
+    ],
+    "platforms": [
+      "Web browser",
+      "PlayStation save data"
+    ],
+    "description": "TypeScript browser editor with character, inventory, position, fishing and Fairy Village save parsers. Source recognizes the US and English PAL memory-card identifiers.",
+    "verification": "partial",
+    "status": "development",
+    "lastUpdate": "2026-10-09",
+    "license": "No license file or repository license declaration found in inspected root.",
+    "downloads": "Hosted web application: https://glitch-in-the-herring.github.io/bof3-save-editor/",
+    "sourceCode": "https://github.com/glitch-in-the-herring/bof3-save-editor",
+    "documentation": "https://github.com/glitch-in-the-herring/bof3-save-editor",
+    "limitations": [
+      "README and information page are unfinished.",
+      "Regional support is inferred only from the inspected identifier checks; no save was edited or loaded in this audit.",
+      "Japanese identifier handling is commented out.",
+      "Source availability does not establish reuse permission."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/glitch-in-the-herring/bof3-save-editor/blob/7c93fd3ef7328eae119594aaf1ed20e81a177e85/src/utils/memcard.ts",
+      "https://github.com/glitch-in-the-herring/bof3-save-editor/blob/7c93fd3ef7328eae119594aaf1ed20e81a177e85/src/utils/loaders/loadFaerieVillage.ts"
+    ]
+  },
+  {
+    "id": "vast-violence",
+    "name": "The Vast and the Violent randomizer",
+    "author": "abyssonym; README credits early research by secondadvent",
+    "originalUrl": "https://github.com/abyssonym/vast_violence",
+    "canonicalUrl": "https://github.com/abyssonym/vast_violence",
+    "category": "Randomizers",
+    "versions": [
+      "BOF3_1.0: MD5 226771993e29ca5c8e6e2c094c40e8d2",
+      "BOF3_1.1: MD5 9dd9a7c934b8b59d0ce76b0f25d18176"
+    ],
+    "platforms": [
+      "Python 3.8+",
+      "Windows executable",
+      "PlayStation disc data"
+    ],
+    "description": "Python randomizer with version-specific table descriptions for enemies, abilities, equipment, masters, treasure, shops, dragon genes and Fairy Village rewards.",
+    "verification": "partial",
+    "status": "historical",
+    "lastUpdate": "2021-04-28",
+    "license": "No license file or repository license declaration found in inspected root.",
+    "downloads": "v3.2 source and Windows archives listed at https://github.com/abyssonym/vast_violence/releases",
+    "sourceCode": "https://github.com/abyssonym/vast_violence",
+    "documentation": "https://github.com/abyssonym/vast_violence",
+    "limitations": [
+      "Latest inspected commit and latest release are from 2021; no author discontinuation notice was verified.",
+      "Source says VERSION 3.2 while README heading says version 3.",
+      "Requires matching user-supplied disc data and randomtools submodule; not executed.",
+      "Input labels and MD5s are upstream requirements, not independently reproduced hashes."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/abyssonym/vast_violence/blob/f3f56e9775dff3110e74189f4f341cb69b1d27be/README",
+      "https://github.com/abyssonym/vast_violence/blob/f3f56e9775dff3110e74189f4f341cb69b1d27be/tables/tables_list_1.1.txt",
+      "https://github.com/abyssonym/vast_violence/releases"
+    ]
+  },
+  {
+    "id": "pixelnavigator",
+    "name": "PixelNavigator: existing BoF III map research",
+    "author": "ChimeraGaming and contributors",
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "category": "Maps",
+    "versions": [
+      "PlayStation USA v1.1 for inspected BoF III map pipeline"
+    ],
+    "platforms": [
+      "Android",
+      "Python extraction tools"
+    ],
+    "description": "Android companion with existing BoF III extraction, collision and geometry rendering work. Its developer guide traces original files through Python exporters and Java rendering.",
+    "verification": "partial",
+    "status": "development",
+    "lastUpdate": "2026-12-27",
+    "license": "GPL-3.0-only for original project material; game-derived assets and third-party components retain separate rights.",
+    "downloads": "v6 APK and checksum listed at https://github.com/ChimeraGaming/PixelNavigator/releases",
+    "sourceCode": "https://github.com/ChimeraGaming/PixelNavigator",
+    "documentation": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md",
+    "limitations": [
+      "Source and documentation reviewed; Android app and extraction pipeline not run.",
+      "Some comparisons depend on historical captured RAM and height references absent from the source checkout.",
+      "The companion is not evidence that a general-purpose map editor already exists.",
+      "Do not copy the upstream game asset packs into this repository."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof3-Maps.py",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/NOTICE.md"
+    ]
+  },
+  {
+    "id": "capcom-na-psp",
+    "name": "North American PSP digital-release announcement",
+    "author": "Capcom; Capkel",
+    "originalUrl": "https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn",
+    "canonicalUrl": "https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn",
+    "category": "Official resources",
+    "versions": [
+      "North American PSP digital edition"
+    ],
+    "platforms": [
+      "PSP",
+      "PS Vita"
+    ],
+    "description": "Publisher announcement confirms the PSP edition became available on the North American PlayStation Store on 9 February 2016.",
+    "verification": "verified",
+    "status": "historical announcement",
+    "lastUpdate": "2016-02-09",
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No purchase or current storefront availability checked.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn",
+    "limitations": [
+      "Historical release confirmation only; it does not establish present-day store availability or a distinct executable revision."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn"
+    ]
+  },
+  {
+    "id": "psxdatacenter-bof3",
+    "name": "PSX Data Center release records",
+    "author": "PSX Data Center contributors",
+    "originalUrl": "https://www.psxdatacenter.com/games/U/B/SLUS-00422.html",
+    "canonicalUrl": "https://www.psxdatacenter.com/games/U/B/SLUS-00422.html",
+    "category": "Game versions",
+    "versions": [
+      "SLUS-00422",
+      "SLPS-00990",
+      "SLPM-86720",
+      "SLES-01304",
+      "SLES-01319",
+      "SLES-01320"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Regional records identify serials, language and physical-release details for US, Japanese, Japanese budget and PAL localizations.",
+    "verification": "partial",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://www.psxdatacenter.com/games/U/B/SLUS-00422.html",
+    "limitations": [
+      "Several release dates conflict with other catalogs. Do not copy all dates as settled facts.",
+      "Physical identifiers do not establish binary revision equivalence."
+    ],
+    "related": [
+      "https://psxdatacenter.com/games/J/B/SLPS-00990.html",
+      "https://www.psxdatacenter.com/games/J/B/SLPM-86720.html",
+      "https://psxdatacenter.com/games/P/B/SLES-01304.html",
+      "https://psxdatacenter.com/games/P/B/SLES-01319.html",
+      "https://psxdatacenter.com/games/P/B/SLES-01320.html"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.psxdatacenter.com/games/U/B/SLUS-00422.html"
+    ]
+  },
+  {
+    "id": "bofworld",
+    "name": "Breath of Fire World release reference",
+    "author": "Breath of Fire World contributors",
+    "originalUrl": "https://www.bofworld.com/sorties-breath-of-fire-iii",
+    "canonicalUrl": "https://www.bofworld.com/sorties-breath-of-fire-iii",
+    "category": "Community resources",
+    "versions": [
+      "PlayStation and PSP regional editions"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "French community release chronology separates original PlayStation, PSP, budget and digital editions. The site also links character, gene and transformation material.",
+    "verification": "partial",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://www.bofworld.com/sorties-breath-of-fire-iii",
+    "limitations": [
+      "Community dates are evidence leads; several exact dates disagree with other catalogs.",
+      "No binary revision or complete serial inventory supplied."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.bofworld.com/sorties-breath-of-fire-iii"
+    ]
+  },
+  {
+    "id": "rcgs-bof3-best",
+    "name": "RCGS physical-package catalog: PlayStation the Best",
+    "author": "Ritsumeikan Center for Game Studies",
+    "originalUrl": "https://collection.rcgs.jp/page/PACKAGE0004231",
+    "canonicalUrl": "https://collection.rcgs.jp/page/PACKAGE0004231",
+    "category": "Historical resources",
+    "versions": [
+      "SLPM-86720"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "University catalog records the Japanese PlayStation the Best package, serial SLPM 86720 and release date 21 December 2000, with provenance for its catalog date.",
+    "verification": "verified",
+    "status": "catalog",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No game downloads.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://collection.rcgs.jp/page/PACKAGE0004231",
+    "limitations": [
+      "Package metadata does not establish executable differences from the 1997 release."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://collection.rcgs.jp/page/PACKAGE0004231"
+    ]
+  },
+  {
+    "id": "psx-spx",
+    "name": "psx-spx PlayStation specifications",
+    "author": "Martin \"nocash\" Korth; psx-spx contributors",
+    "originalUrl": "https://psx-spx.consoledev.net/",
+    "canonicalUrl": "https://psx-spx.consoledev.net/",
+    "category": "Technical documentation",
+    "versions": [
+      "PlayStation hardware; not game-specific"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Hardware reference covering the CPU, memory map, GPU, GTE, CD-ROM formats and controllers. Useful for interpreting PlayStation-level behavior separately from BoF III data.",
+    "verification": "partial",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "The site states republication/alteration permission was not acquired from the original author. Do not copy its text or assume an open license.",
+    "downloads": "Single-page PDF listed upstream; not downloaded.",
+    "sourceCode": "https://github.com/psx-spx/psx-spx.github.io",
+    "documentation": "https://psx-spx.consoledev.net/",
+    "limitations": [
+      "The site describes a non-clean-room provenance issue. Treat it as a linked reference, not reusable clean-room source.",
+      "No BoF III-specific structures are established by this reference."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://psx-spx.consoledev.net/"
+    ]
+  },
+  {
+    "id": "ppsspp-docs",
+    "name": "PPSSPP documentation and PSP internals",
+    "author": "PPSSPP developers and contributors",
+    "originalUrl": "https://www.ppsspp.org/docs/",
+    "canonicalUrl": "https://www.ppsspp.org/docs/",
+    "category": "Emulator resources",
+    "versions": [
+      "PSP hardware and emulator; individual game compatibility untested"
+    ],
+    "platforms": [
+      "PSP",
+      "PPSSPP host platforms"
+    ],
+    "description": "Official emulator documentation links settings, troubleshooting, debugger, PSP internals and PSP hardware references.",
+    "verification": "verified",
+    "status": "reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "https://github.com/hrydgard/ppsspp",
+    "documentation": "https://www.ppsspp.org/docs/",
+    "limitations": [
+      "An emulator documentation link does not certify a particular BoF III release or tool as compatible.",
+      "Documentation reuse terms were not separately audited."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.ppsspp.org/docs/"
+    ]
+  },
+  {
+    "id": "definitive-discussion",
+    "name": "Definitive Edition author announcement",
+    "author": "TheGreatBen / u/TheGreatBDoyle",
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1xrzhok/breath_of_fire_3_definitive_edition_is_live/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1xrzhok/breath_of_fire_3_definitive_edition_is_live/",
+    "category": "Patches",
+    "versions": [
+      "Author specifies original version 1.0; exact patch revision not independently tested"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Author announcement describes rebalance and quality-of-life changes, including faster Fairy Village progression. Comments discuss input-version requirements and fixes.",
+    "verification": "partial",
+    "status": "released",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "Original patch destination is recorded in the internal ledger; access was blocked during this audit.",
+    "sourceCode": "No source distribution established from the discussion.",
+    "documentation": "https://www.reddit.com/r/breathoffire/comments/1xrzhok/breath_of_fire_3_definitive_edition_is_live/",
+    "limitations": [
+      "The discussion is accessible but patch destination returned an access block.",
+      "No patch was applied. Claims describe the modified game and must not be substituted for original mechanics.",
+      "Different patch revisions and old reports may not describe current behavior."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.reddit.com/r/breathoffire/comments/1xrzhok/breath_of_fire_3_definitive_edition_is_live/"
+    ]
+  },
+  {
+    "id": "almagest-spellnames",
+    "name": "Spell Name Update v1.1 release notes",
+    "author": "Almagest",
+    "originalUrl": "https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html",
+    "canonicalUrl": "https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html",
+    "category": "Patches",
+    "versions": [
+      "North American PlayStation; exact executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Author notes for a spell-name patch that follows Japanese pronunciations. The page explicitly limits support to the North American PlayStation release.",
+    "verification": "partial",
+    "status": "historical",
+    "lastUpdate": "2016-12-19",
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "Google Drive download is linked by the author; download accessibility not checked.",
+    "sourceCode": "No source distribution established.",
+    "documentation": "https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html",
+    "limitations": [
+      "The author reports ePSXe testing and no original-hardware testing.",
+      "Patch was not downloaded or applied."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html"
+    ]
+  },
+  {
+    "id": "pspatchator-bof3",
+    "name": "P-SPatchator Breath of Fire III save-editor notes",
+    "author": "P-SPatchator authors",
+    "originalUrl": "https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html",
+    "canonicalUrl": "https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html",
+    "category": "Historical resources",
+    "versions": [
+      "ULES-00193 as stated by the author",
+      "Japanese identifier is printed inconsistently; not accepted as verified support"
+    ],
+    "platforms": [
+      "PSP save data"
+    ],
+    "description": "Historical PSP save-editor announcement describes character and money editing using a plain-save workflow.",
+    "verification": "partial",
+    "status": "historical",
+    "lastUpdate": "2011-10-18",
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "Old RapidShare link listed; not validated or downloaded.",
+    "sourceCode": "No source distribution established.",
+    "documentation": "https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html",
+    "limitations": [
+      "Despite its 2009 URL path, the visible publication heading is 18 October 2011.",
+      "Legacy executable, service and dependency availability were not tested.",
+      "Preserve save backups and do not treat it as a presently working tool."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html"
+    ]
+  },
+  {
+    "id": "shmuplations-bof3",
+    "name": "1997 Breath of Fire III developer interviews",
+    "author": "Original Capcom developers; translation hosted by shmuplations",
+    "originalUrl": "https://shmuplations.com/breathoffireiii/",
+    "canonicalUrl": "https://shmuplations.com/breathoffireiii/",
+    "category": "Historical resources",
+    "versions": [
+      "Original 1997 PlayStation development context"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Translation of two pre-release The PlayStation magazine interviews on the transition to PlayStation, game systems, art and development constraints.",
+    "verification": "verified",
+    "status": "historical reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://shmuplations.com/breathoffireiii/",
+    "limitations": [
+      "Historical translated interview, not executable-level validation.",
+      "Pre-release design comments do not establish final limits or present port restrictions."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://shmuplations.com/breathoffireiii/"
+    ]
+  },
+  {
+    "id": "gamewatch-psp-2005",
+    "name": "PSP release and bonus announcement reporting",
+    "author": "Impress GAME Watch; Osamu Takizawa",
+    "originalUrl": "https://game.watch.impress.co.jp/docs/20050629/capcom.htm",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/20050629/capcom.htm",
+    "category": "Historical resources",
+    "versions": [
+      "Japanese PSP release"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "Contemporary 29 June 2005 reporting identifies the planned 25 August 2005 Japanese PSP release and describes the bundled early strategy-guide promotion.",
+    "verification": "verified",
+    "status": "historical report",
+    "lastUpdate": "2005-06-29",
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "No downloads assessed.",
+    "sourceCode": "Not applicable to this reference.",
+    "documentation": "https://game.watch.impress.co.jp/docs/20050629/capcom.htm",
+    "limitations": [
+      "A pre-release announcement is corroborating schedule evidence, not a disc revision or post-release executable audit."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://game.watch.impress.co.jp/docs/20050629/capcom.htm"
+    ]
+  }
+]

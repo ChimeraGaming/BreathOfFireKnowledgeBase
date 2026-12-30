@@ -1,0 +1,17 @@
+# [0300] Game Versions
+
+Release identity is part of every technical claim. A platform name or regional label alone does not establish executable revision, offsets, file structure, or patch compatibility. This initial register preserves missing fields and date conflicts explicitly.
+
+## [0301] Release register
+
+<!-- releases -->
+
+## [0302] Compatibility policy
+
+The matching decompilation documents the US PlayStation `SLUS-00422` release. That does not prove support for every revision bearing that serial. Other resources may target a specific dump, source layout, or PSP executable. Their individual version claims belong in the [resource records](../resources/index.md).
+
+Before a future local tool accepts game files, establish a manifest of required filenames, sizes, and verification hashes with sources and exact release scope. A filename alone is insufficient. No game-image manifest has been independently reproduced in this session; no game files are required to build this documentation.
+
+## [0303] Unresolved coverage
+
+The [community audit](../research/community-audit.md) records source conflicts and inaccessible leads. Regional budget editions, digital packaging, executable revisions, localization-specific data, and cross-version behavior require additional evidence. Keep these questions separate so a confirmed release date does not imply confirmed binary compatibility.

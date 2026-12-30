@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ENGINE-001",
+    "subject": "USA main executable identity and file-to-RAM mapping",
+    "version": "PlayStation USA SLUS-00422 target at b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/disc.toml",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/exe/slus_004_22/splat.yaml"
+    ],
+    "file": "config/disc.toml; config/exe/slus_004_22/splat.yaml",
+    "function": "SYS_Main",
+    "offsets": ["SLUS_004.22 file 0x800 maps to RAM 0x80096800", "SYS_Main file 0xB4AC8 maps to RAM 0x8014AAC8"],
+    "observation": "The manifest declares SLUS_004.22 as 1445888 bytes with SHA-1 0ac477508838b16d07a34610b72e0b6389c722d4. The split configuration records a 0x800-byte header and a mapped body beginning at guest address 0x80096800. Within that body only, file_offset = 0x800 + (RAM_address - 0x80096800).",
+    "method": "Read the pinned target manifest and segment mappings; compared SYS_Main's source address with its configured file start.",
+    "confidence": "High for the inspected target configuration; no local executable hash or header verification",
+    "limitations": ["No executable bytes were fetched or supplied.", "The conversion is bounded to this target's mapped body, not to every guest address.", "Overlays can replace reserved locations in the initially loaded image.", "Other PlayStation regions and PSP are outside this finding."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ENGINE-002",
+    "subject": "Resident executable and base GAME payload ownership",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/link.toml",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/emi/etc/game/00/splat.yaml"
+    ],
+    "file": "config/link.toml; config/emi/etc/game/00/splat.yaml",
+    "addresses": ["main executable base 0x80096800", "GAME.EMI payload 0 base 0x80195800", "shared record tables begin at 0x801C8964", "scene overlay base described as 0x801D0C00"],
+    "observation": "The link configuration declares the main executable and emi/etc/game/00 as resident symbol owners visible to scene overlays. The GAME payload split confirms its 0x80195800 base, distinct from the scene overlay window described by the link configuration.",
+    "method": "Compared resident declarations and comments with the payload's own split configuration.",
+    "confidence": "High for source/configuration ownership; runtime lifetime not independently traced",
+    "limitations": ["Addresses do not imply complete arena sizes.", "Not every ETC payload shares one destination.", "This is not evidence that all 428 code images are resident together.", "No console or emulator trace was run."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ENGINE-003",
+    "subject": "Fixed guest memory arenas and native ABI differences",
+    "version": "PlayStation USA reconstruction and its portable source seams at b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/mem.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/native/mem.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/types.h"
+    ],
+    "file": "include/platform/mem.h; include/platform/native/mem.h; include/platform/types.h",
+    "addresses": ["packed area grid 0x80032000", "area scripts 0x800D3800", "scene/actor records 0x800E3800", "area work 0x800E4800", "area code 0x800F5000", "map bundle 0x80104000"],
+    "observation": "The memory seam names fixed USA guest arenas and permits native address translation. BOF3_PORT keeps PsxAddress as u32, while another native configuration can store host pointers. Primitive packet pages are 0x9000 bytes with PSX_ABI and 0x40000 bytes with a 0x100-byte guard in the non-PSX-ABI implementation.",
+    "method": "Read definitions and conditional branches, including identity-map fallback and explicit integer-width assertions.",
+    "confidence": "High for declared layouts and compile-time choices; no target runtime test",
+    "limitations": ["The arena list supplies bases, not all region lengths or lifetime rules.", "Native compile-only identity mappings do not guarantee safe desktop memory access.", "Packet buffer capacity is an implementation property, not an established map-format or hardware expansion limit.", "No addresses are transferred to PSP or another localization."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ENGINE-004",
+    "subject": "EMI archive selection, sector scheduling and readiness",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/emi/loader/emi.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/emi.h"
+    ],
+    "file": "src/engine/emi/loader/emi.c; include/sys/emi.h",
+    "function": "EMI_ArchiveLoad; EMI_ReadToc; EMI_NextEntry; EMI_Update; EMI_IsReady",
+    "observation": "Archive selection resolves a slot to an LBA and initializes stream callbacks. EMI_ReadToc checks the tag and derives payload sectors cumulatively with (size + 0x7FF) >> 11. EMI_NextEntry treats loader slot zero as the header, then installs payload-row fields into active state. EMI_IsReady tests state 3. Entry types select RAM, queued compressed, graphics or other handlers.",
+    "method": "Read the complete source-level call flow and distinguished LBA scheduling from archive-relative byte offsets and destination arguments.",
+    "confidence": "High for inspected control flow; retail execution not independently reproduced",
+    "limitations": ["The local inspector does not emulate this loader or execute its destinations.", "Portable hooks and added checks cannot be attributed automatically to the original executable.", "No original CD/EMI stream or error recovery trace was tested.", "Sound payloads were not fetched, decoded or reconstructed."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ENGINE-005",
+    "subject": "Area entry ties archive loading to renderer and setup initialization",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_area_change.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_call_area.c"
+    ],
+    "file": "src/engine/state/mode/game_area_change.c; src/engine/state/mode/game_call_area.c",
+    "function": "Game_RequestAreaChange; Game_EnterArea; Game_CallArea",
+    "address": "Game_EnterArea source address 0x8019FAA0",
+    "observation": "A changed area with an area-change request loads area_id + EMI_SLOT_AREA, yields until EMI_IsReady, then uses AreaLoad data, spawns the party, queries the entry cell and initializes rendering. Later calls run setup data and an optional callback. Game_CallArea separately searches an area-hook table before calling a matching handler.",
+    "method": "Read the request, entry and hook dispatch functions in full; recorded only direct calls and conditions.",
+    "confidence": "High for source-defined sequence; map/event semantics only partly identified",
+    "limitations": ["Geometry alone does not specify complete events or collision behavior.", "Every entrance, exit destination and setup operand is not decoded by this finding.", "No user-supplied map or game trace was processed.", "This finding does not establish other-region behavior."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ENGINE-006",
+    "subject": "Boot frame service and separate logo executable load",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/sys/boot/boot.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/sys/boot/sys_load_exe.c"
+    ],
+    "file": "src/engine/sys/boot/boot.c; src/engine/sys/boot/sys_load_exe.c",
+    "function": "SYS_Main; SYS_StartLogo; SYS_LoadExe; SYS_ThreadWait",
+    "addresses": ["SYS_Main 0x8014AAC8", "logo stack 0x801FF000", "scheduler stack base 0x801FF400 with 0x200-byte steps"],
+    "observation": "SYS_Main services graphics, input, sound status, game scheduling and EMI once through each permanent-loop iteration, including VSync(2). SYS_LoadExe stages an 0x800-byte header and loads the body to the declared destination. The logo path calls Exec and restores runtime hardware/display services after return.",
+    "method": "Read boot and executable loading functions, including matching versus PORT-only validation branches.",
+    "confidence": "High for source call order and declared addresses; timing and device behavior untested",
+    "limitations": ["The VSync call alone is not a universal frame-rate or simulation-rate measurement.", "Portable timeout and Fix_ExeFits branches do not demonstrate matching-retail malformed-input checks.", "No logo file, video or audio was fetched or executed.", "The scheduler stack declarations are not proven safe expansion limits."],
+    "verifiedOn": "2026-12-30"
+  }
+]

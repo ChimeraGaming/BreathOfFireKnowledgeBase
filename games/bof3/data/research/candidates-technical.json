@@ -1,0 +1,170 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": 404,
+    "reason": "Public URL and GitHub API both returned 404. This cannot distinguish nonexistent, private or removed. Current project is separately verified as bof3-decomp.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata, selected source/documents and root LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-status",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-status",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata, selected source/documents and root LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-wiki",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-wiki",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata, selected source/documents and root LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata, selected source/documents and root LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/openbof3",
+    "canonicalUrl": "https://github.com/raulcorreia7/openbof3",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata, selected source/documents and root LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-enhanced",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-enhanced",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata, selected source/documents and root LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-classic",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-classic",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Repository metadata, selected source/documents and root LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://raulcorreia7.github.io/bof3-status/",
+    "canonicalUrl": "https://raulcorreia7.github.io/bof3-status/",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Live URL returned 200; source repository separately inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://raulcorreia7.github.io/bof3-wiki/",
+    "canonicalUrl": "https://raulcorreia7.github.io/bof3-wiki/",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Live URL returned 200; source repository separately inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/BreathOfFire3PCPort",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3PCPort",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "GitHub API metadata and pinned README/source inspected; execution not performed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/breathoffire3recomp",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3Recomp",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "GitHub API metadata and pinned README/source inspected; execution not performed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "GitHub API metadata and pinned README/source inspected; execution not performed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/masentow/bof3-decomp-port",
+    "canonicalUrl": "https://github.com/masentow/bof3-decomp-port",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "GitHub API metadata and pinned README/source inspected; execution not performed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/loopyd/bof3-decompilation",
+    "canonicalUrl": "https://github.com/loopyd/bof3-decompilation",
+    "result": "partially verified",
+    "statusCode": 200,
+    "reason": "GitHub API metadata and pinned README/source inspected; execution not performed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-studio",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-studio",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Discovered via upstream README; pinned documentation and LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-downloads",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-downloads",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Discovered via upstream README; pinned documentation and LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-player",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-player",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Discovered via upstream README; pinned documentation and LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-modpacks",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-modpacks",
+    "result": "verified",
+    "statusCode": 200,
+    "reason": "Discovered via upstream README; pinned documentation and LICENSE inspected.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-mods",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-mods",
+    "result": "partially verified",
+    "statusCode": 200,
+    "reason": "Catalog source inspected at 91057be00e2b317c6ef8039c4e7e486d83b80dd1. README lists opening-video pack and raw video; media redistribution rights not established. No assets downloaded; omit from confirmed public resource feed pending rights review.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gitlab.com/explore/projects?name=breath%20of%20fire",
+    "canonicalUrl": null,
+    "result": "unverified",
+    "statusCode": null,
+    "reason": "Search performed; no specific BoF3 technical repository was confirmed. This is a search gap, not proof no GitLab project exists.",
+    "checkedOn": "2026-12-30"
+  }
+]

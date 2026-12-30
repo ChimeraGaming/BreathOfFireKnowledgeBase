@@ -1,0 +1,390 @@
+[
+  {
+    "id": "FAIRY-001",
+    "subject": "The saved fairy_count byte is food, not active population",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L163-L204",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_UpdateFoodStock; Fairy_DrawOverview",
+    "observation": "The update clamps fairy_count to 0..99 using hunting minus consumption; the management UI formats it with g_FairyFoodCountFormat. Active population is separately counted from job flags. The contrary save-header comment is inconsistent with those consumers.",
+    "method": "Read update, UI formatting and population counter; compared field comments.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "No retail save or runtime was loaded.",
+      "The source field name is retained for traceability."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Payload+0xCEA"
+  },
+  {
+    "id": "FAIRY-002",
+    "subject": "Village updates use area entry and a captured population",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L62"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_InitVillage",
+    "observation": "Entry updates are gated by current area differing from the prior area. Population is counted before food, research, upkeep and exploration; actor setup runs afterward.",
+    "method": "Traced the call sequence and arguments.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Exact world-map visit/area-change behavior still needs runtime traces.",
+      "An elapsed-seconds simulation is not supported by this path."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-003",
+    "subject": "Food uses five-battle intervals and low 16 elapsed steps",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L163-L204"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_UpdateFoodStock",
+    "observation": "Food updates use an unsigned battle-counter difference divided by 5; only its low 16 bits gate and multiply the hunting-minus-population term. On update the anchor resets to the current counter, discarding the remainder.",
+    "method": "Inspected variable types, casts, arithmetic and anchor store.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "No retail boundary/counter-wrap experiment was performed.",
+      "Reference arithmetic alone does not establish the original random or battle-count sequence."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Timer payload + 0xCDC"
+  },
+  {
+    "id": "FAIRY-004",
+    "subject": "Population joining and starvation have distinct timers",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L96-L160"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_RunVillageUpkeep",
+    "observation": "Food above four times captured population permits ten-battle joining increments and caps normal population at 20; zero food permits twenty-battle losses and preserves the last fairy. Other branches clamp timer backlogs.",
+    "method": "Traced branch conditions, loop breaks and timer stores.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Invalid/counter-wrapped states require exact C-width handling.",
+      "The earlier captured population is not replaced with a fresh count during the function."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Timers payload + 0xCD4 and+0xCD8"
+  },
+  {
+    "id": "FAIRY-005",
+    "subject": "Joining selects a default roster row and starvation prefers nonhunters",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L632-L712"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_JoinVillage; Fairy_LoseRandomFairy",
+    "observation": "Both helpers fold a six-bit starting index then scan cyclically. Joining activates an inactive row and copies its default name; starvation skips hunters on its first pass.",
+    "method": "Read helper loops and state writes.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "No uniform distribution across available rows is claimed.",
+      "The underlying RNG state and original-game draw sequence were not tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-006",
+    "subject": "Scholar subtype separates culture from job research",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L207-L302",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L676"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_RaiseType4SubtypeLevel; Fairy_RaiseType4BaseLevel",
+    "observation": "Scholar subtype controls which research advances. Both use roster byte 8 contributions, minimum wait 1, at most one increment per entry, and anchors advanced by the wait; job research also checks culture gates.",
+    "method": "Compared the two routines, cap tables and room-type menu.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Colored-stat labels have not been independently mapped.",
+      "No numerical comparison with the original game was performed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Timers payload + 0xCE0 and+0xCE4"
+  },
+  {
+    "id": "FAIRY-007",
+    "subject": "Merchant and music rooms retain different progression formulas",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L305-L385",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L549-L629"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_ProgressType5Rooms; Fairy_ProgressType11Rooms",
+    "observation": "Merchant progression weights roster byte 7 and style; music progression uses worker count. Their initialization, limits, intermediate widths and timer resets differ.",
+    "method": "Read both room loops and their level/timer writes.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Source assumptions about valid room assignments must be retained.",
+      "This finding concerns metadata only; no protected music was retrieved or reproduced."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-008",
+    "subject": "Exploration state 3 means nothing found despite success-threshold naming",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L388-L445",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L421-L487"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_ResolveExploreTrips; Fairy_RollExploreReward",
+    "observation": "Resolution uses 6/12/18-battle deadlines and a biased seven-bit roll fold. Surviving rolls below 65/55/15 choose state 3, which the reward handler displays as nothing found; state 2 attempts an item.",
+    "method": "Followed each assigned state into the later reward handler.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Thresholds are not direct percentages.",
+      "Original RNG distribution, sequence and retail results remain untested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-009",
+    "subject": "Copy-shop states encode category separately from result",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L448-L546",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L537-L586",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L676",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L786-L792"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_village.c",
+    "function": "Fairy_QueueCopyJobs; Fairy_GrantCopyResult",
+    "observation": "The high nibble encodes pending/result state, the low nibble category, and the record-state byte item index. Price selects wait/multiplier; copy rolls use a different seven-bit fold from exploration. Accepted inventory insertion clears the result.",
+    "method": "Traced pending requests through resolution and result grant; inspected class/outcome rows.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "The request UI and item-table flags are required for full behavior.",
+      "No original input item or save was processed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Job+0x02 and+0x03"
+  },
+  {
+    "id": "FAIRY-010",
+    "subject": "Gift collection chooses one last-unlocked threshold",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L357-L389",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L284-L305"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_GrantGift",
+    "observation": "The handler selects the last threshold reached since the selected worker anchor, not every elapsed reward; only successful inventory insertion stamps a new anchor.",
+    "method": "Inspected threshold scan and Item_Add branches.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Inventory and original-game behavior have not been tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-011",
+    "subject": "Room changes and reassignment reset task progress",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L503-L550",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1250-L1285"
+    ],
+    "file": "src/overlays/commu/commu01/07/fairy_scene.c",
+    "function": "Fairy_Commu01ConfirmRoom; Fairy_MoveJob",
+    "observation": "Reassignment resets worker task/copy state and the battle anchor; changing room type/subtype/style resets related workers and room level/timer. Ordinary room assignment refuses a fourth worker.",
+    "method": "Read committed-change conditions and state stores.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "This is a UI-path restriction, not proof of an immutable file-format capacity."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-012",
+    "subject": "Saved village layout uses 60 jobs and eight 8-byte room views",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h"
+    ],
+    "file": "include/menu/save_data.h",
+    "function": "SaveData; FairyJob; FairyBattleSaveWindow",
+    "observation": "Payload layout places six timers, village scalars, 60 eight-byte jobs, 64 raw room bytes and 60 five-byte saved names in distinct ranges. Room consumers view the 64 bytes as eight 8-byte records.",
+    "method": "Compared size/offset assertions and actual consumer strides.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "No game save was parsed.",
+      "Offsets are scoped to the inspected US PlayStation reconstruction."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Payload+0xCD0..0x103B"
+  },
+  {
+    "id": "FAIRY-013",
+    "subject": "A save-file frame differs from the payload and whole memory card",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h"
+    ],
+    "file": "include/menu/save.h",
+    "function": "SAVE_CHECKSUM_FIRST; SAVE_BLOCK_SIZE; SAVE_FILE_SIZE",
+    "observation": "The declared payload is 0x10B0 bytes, starts at frame + 0x200, and ends at 0x12B0; checksum is payload + 0x70/frame + 0x270. An entire memory-card container requires separate block/directory interpretation.",
+    "method": "Read source constants and frame-relative static assertions.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original save or container was supplied.",
+      "Synthetic inspector tests verify the declared checksum arithmetic, not original-save compatibility.",
+      "These fields do not identify PSP or emulator wrapper formats."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Frame+0x200 payload; frame + 0x270 checksum"
+  },
+  {
+    "id": "FAIRY-014",
+    "subject": "Local roster declaration and broader header comment differ",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/shared/etc.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L800-L861",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L21-L28"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "g_Fairies",
+    "observation": "The inspected commu00 table and shared dimensions define 60 nine-byte rows; the general header comment mentions a 720-entry roster. Neither count is the normal 20-fairy active-population cap.",
+    "method": "Compared actual declaration/initializer, header macros and upkeep limit.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "The broader archive/table meaning of the720-entry comment is unresolved.",
+      "Full roster data is not redistributed here."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-015",
+    "subject": "World-map entry selection does not by itself prove story unlock conditions",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/fairy_village_dolphin.c"
+    ],
+    "file": "src/engine/worldmap/world_map_run_fairy_entry.c",
+    "function": "WorldMap_RunFairyEntry; Scene_FairyVillageDolphinRun",
+    "observation": "The world-map path chooses a village area from high event flags and saves a return point; the dolphin scenario has separate scripted state and a scenario flag. Full story unlock conditions need their callers/scripts traced.",
+    "method": "Read entry routine and dolphin event state machine.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Complete story prerequisites and downstream construction presentation remain incomplete.",
+      "No original-game unlock sequence was run."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-016",
+    "subject": "Construction advances through ten post-battle stage flags",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/s_FairyConstructionThresholds.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c#L21-L64"
+    ],
+    "file": "src/engine/state/mode/game_scenario_dispatch.c",
+    "function": "Game_UpdatePostBattleProgress",
+    "observation": "The routine processes the first unset flag in 246..255, uses clear workers at 246/249/252 and builders otherwise, increments timer 0 only with the required workers, and completes at max(5, signed base threshold minus cached work total).",
+    "method": "Traced the job-progress-relative pointer to payload 0xCD0 and compared the ten used threshold bytes with the caller.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Exact qualifying battle outcomes and downstream scene presentation need additional traces.",
+      "No construction sequence was run in the original game."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Payload + 0xCD0; event flags 246..255"
+  },
+  {
+    "id": "FAIRY-017",
+    "subject": "Unstaffed research and initialized merchant/music rooms move their anchors",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c"
+    ],
+    "file": "src/engine/state/mode/game_scenario_dispatch.c",
+    "function": "Game_CountEmptyFairyRooms; Game_TickEmptyFairyRoomTimers; Game_UpdatePostBattleProgress",
+    "observation": "The post-battle path increments the culture or job-research anchor when no relevant scholars exist, and initialized merchant/music room timers when they have no active assigned workers. Entry formulas alone omit these pause semantics.",
+    "method": "Compared helper loops, subtype/room filters and the offsets used by their callers.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "The progression routine must be considered together with the original battle counter and caller sequence."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Payload + 0xCE0/+0xCE4; room timer + 0x04"
+  },
+  {
+    "id": "FAIRY-018",
+    "subject": "The village return flag arms outside a small entry rectangle",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_FairyVillageCells.inc.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_FairyVillageDisarmReturn.inc.c"
+    ],
+    "file": "src/overlays/area/shared/Area_FairyVillageCells.inc.c",
+    "function": "Area_FairyVillageDolphinReturnFromCell; Area_FairyVillageResetReturn",
+    "observation": "The source clears the return flag on initialization, arms it outside integer x = 65..68, y = 20..23, and consumes it on return into that region. The shared initializer gates village initialization to the adult scenario range.",
+    "method": "Read the shared area initializers and cell-handler coordinate comparisons.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "This source path is not a complete account of every story prerequisite."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Payload + 0xCEF"
+  },
+  {
+    "id": "FAIRY-019",
+    "subject": "Report queues distinguish expedition deaths from starvation",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c"
+    ],
+    "file": "src/overlays/commu/commu05/07/fairy_scene.c",
+    "function": "Fairy_CountReportPages; Fairy_DrawDeathPage; Fairy_DrawBirthPage; Fairy_DrawUpdatePage",
+    "observation": "Reports paginate deaths by seven, joins by twenty and updates by eight. A death index high bit selects the expedition-failure explanation; a clear high bit selects food shortage.",
+    "method": "Traced report-page counts and the index mask/cause branch.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "No proprietary graphics, text rendering or original report screen was reproduced."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-020",
+    "subject": "Save checksum zeroing is confirmed by writer and loader",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L52-L113",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_load_game.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/09/save_card.c#L259-L270"
+    ],
+    "file": "src/overlays/menu/shop/00/menu_save_slots.c",
+    "function": "SAVE_BuildSlotImage; SAVE_RunLoadVerify; SAVE_BuildFileHeader",
+    "observation": "The writer zeroes the checksum then sums payload bytes; the loader saves and zeroes its checksum before summing and comparing low 16 bits. The card-header writer stores SC magic.",
+    "method": "Inspected actual checksum construction/comparison loops and header stores, in addition to layout constants.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Synthetic inspector tests pass, but no original file was supplied.",
+      "The checksum is not a game/revision authentication mechanism."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Payload + 0x70; frame + 0x270"
+  }
+]

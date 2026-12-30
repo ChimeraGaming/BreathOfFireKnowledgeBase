@@ -1,0 +1,20 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/world/area.h",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": 404,
+    "reason": "The investigated historical include/world/area.h path returned GitHub NOT_FOUND at the pinned revision. The independently read current declaration is include/area/area.h; the unavailable path is not published as evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "GitHub connector file retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/NOTICE",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": 404,
+    "reason": "The exact NOTICE path returned GitHub NOT_FOUND at this pinned revision. The LICENSE file and existing inspected project documentation remain separate evidence; no missing notice text was reconstructed.",
+    "checkedOn": "2026-12-30",
+    "method": "GitHub connector file retrieval"
+  }
+]
