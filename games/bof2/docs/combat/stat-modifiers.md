@@ -71,6 +71,8 @@ code_02434E sets actor +$86 bit $02 and immediately recalculates. code_0243CD cl
 
 The [revival cleanup](recovery.md#21295) separately clears +$77 before calling the same routine. Full action scheduling, all bit producers and the exact spell/item dispatcher remain open. No game image, battle, native port or correction was run; Japanese/GBA equivalence is unverified.
 
+The [status-pass reference](status-progression.md) adds the selected dispatcher, other party/enemy cleanup and the separate +$8B pending-conversion countdown. It does not replace this +$76 consumer with one universal timer.
+
 [Combat index](index.md) | [Physical consumers](physical-damage.md) | [Magic coefficients](magic-damage.md#21282) | [Recovery](recovery.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)
 
 [reload]: https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10638

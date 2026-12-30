@@ -1,0 +1,36 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_text.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_text.c",
+    "result": "accessible-source",
+    "statusCode": 200,
+    "reason": "Read text-handler annotations and victory-pointer predicate; compare bank80.cfg's original delay/control/glyph guards. Also inspect teleport, language and game-data source for alternatives without finding a complete original AP-affordability predicate. No text banks, patches or runtime retrieved.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://way78.com/gba/2001/bof1/start.html",
+    "canonicalUrl": "https://way78.com/gba/2001/bof1/start.html",
+    "result": "selected-reference-read",
+    "statusCode": null,
+    "reason": "Read message-speed and field-menu descriptions. Retain GBA context; no SNES instruction or timing equivalence inferred.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-way78-gba-controls"
+  },
+  {
+    "originalUrl": "https://neoromhacking.net/gamepage.php?id=1043",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Fresh alternative editor catalogue body returned an access error. Its indexed Editor title was not promoted to map-editing support.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://archive.vg-resource.com/thread-43562.html",
+    "canonicalUrl": "https://archive.vg-resource.com/thread-43562.html",
+    "result": "map-capture-context-read",
+    "statusCode": null,
+    "reason": "Read selected actual opening-page posts by the handle Barack Obama: USA input claim, bsnes-rawpalettes capture workflow and a value-editor link. Capturing maps does not establish map editing. No images, saves, media or linked game material retrieved.",
+    "checkedOn": "2026-12-30"
+  }
+]

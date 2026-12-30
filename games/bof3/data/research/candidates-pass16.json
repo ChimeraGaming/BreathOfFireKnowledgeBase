@@ -1,0 +1,102 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read reward entry, end step, state branches, item selection, failure/success writes and selected table membership; no game message, image or audio bank fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source reading by Raúl Correia and contributors; selected searches used only to locate consumers"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read all three four-byte exploration reward-roll rows and keep first-byte/weight roles separate from trip-resolution thresholds.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source reading by Raúl Correia and contributors; selected searches used only to locate consumers"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read FairyRewardRoll layout, weight offset and four-byte assertion; comments alone were not used as probability rules.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source reading by Raúl Correia and contributors; selected searches used only to locate consumers"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read option rendering and Daytrip/Nearby/Distant text/row order to connect subtype indexes to source menu labels.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source reading by Raúl Correia and contributors; selected searches used only to locate consumers"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read FAIRY_TYPE_LIST_ROWS=10 used by the option renderer to index the menu text.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source reading by Raúl Correia and contributors; selected searches used only to locate consumers"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked the culture>=4 writer for event flag 245. Targeted source searches did not resolve its downstream meaning; literal script arrays and limited search results do not establish that no consumer exists. No new gameplay meaning assigned.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source reading by Raúl Correia and contributors; selected searches used only to locate consumers"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "result": "Original player reference inspected",
+    "statusCode": null,
+    "reason": "Read RRPG's Explorer section: it separates village-entry trip outcomes from item collection and recommends Distant trips for better items. Its ten/twenty/thirty-battle timings remain separately attributed and do not replace the checked US source.",
+    "checkedOn": "2026-12-30",
+    "method": "Read original Japanese section and existing comparison boundary"
+  },
+  {
+    "originalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5125",
+    "canonicalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5125",
+    "result": "Guide preservation Explorer section inspected",
+    "statusCode": null,
+    "reason": "Read Alex Pelton's v1.2 Explorer explanation, which distinguishes the saved return/empty outcome from later item collection. Mogelpower is the host; Jim Irwin is separately credited by the guide. No identity with later guide bylines, exact regional revision or whole-trip probability was inferred.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "pelton-fairy-guide-v12",
+    "method": "Read selected original guide text preserved by Mogelpower; no linked media"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "result": "Direct guide retry unavailable",
+    "statusCode": null,
+    "reason": "Fresh exploration/inventory queries reidentified VegasDave's guide, but direct open failed. Indexed excerpts were not treated as a completed review. Readable RRPG/Pelton alternatives and pinned consumers supplied the bounded comparison.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct original-page retry"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3731",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3731",
+    "result": "Original guide inaccessible",
+    "statusCode": null,
+    "reason": "QuMarsh's guide appeared in fresh exploration searches; direct opening failed. The indexed expedition text was retained only as a lead, without adopting a timing or reset claim.",
+    "checkedOn": "2026-12-30",
+    "method": "Search discovery and direct original-page open"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/docs/editor.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/docs/editor.md",
+    "result": "Existing editor documentation rechecked",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map, terrain, tile and editor searches returned existing tool/reference families. Current Tools head remains d088c8dddd80a59de06f6740ad85c26e0d7dbadb. Its area-map documentation describes corner-height, code, descriptor and actor edits. This is already catalogued Studio work by Raúl Correia and contributors, not a newly confirmed editor; no tool or game files executed.",
+    "checkedOn": "2026-12-30",
+    "method": "Repository-head metadata and pinned original documentation; search snippets not used as editing proof"
+  }
+]

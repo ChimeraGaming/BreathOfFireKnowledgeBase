@@ -53,6 +53,8 @@ These are native CPU entry points, not automatically field-script opcode values.
 
 CallSite distinguishes two-byte JSR and three-byte JSL return frames when attributing a call. That method assumes the hook is reached with the expected return frame still on top of the stack. A coroutine, tail jump or different wrapper requires separate checking. [CallSite](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L347), [cooperative tasks](../engine/index.md#10801).
 
+The [text-handler reference](../engine/text-scheduling.md) separately follows printing delay, selected text-control dispatch and victory-message synchronization. Its control bytes are not field-event opcode numbers.
+
 ## [12005] Remaining script questions
 
 The bank-$90 command dispatch, complete cursor rules, conditions, branches, movement operands, object references and all operation meanings remain open. The port's diagnostic hooks and optional changes are existing implementations; reading them is not a runtime validation or a reconstructed event engine.

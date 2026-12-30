@@ -1,0 +1,62 @@
+[
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160218057/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160218057/",
+    "result": "Manual-publication report and member link read",
+    "statusCode": null,
+    "reason": "The writer dates the opening and manual to February 18. Platform tags and documentation publication do not identify installers or a February iOS test.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-member-manual-publication"
+  },
+  {
+    "originalUrl": "http://dmm-members.bof6.jp/",
+    "canonicalUrl": "https://dmm-members.bof6.jp/",
+    "result": "Linked member root body unavailable",
+    "statusCode": null,
+    "reason": "HTTP and HTTPS attempts did not recover a readable member body; no requirements or manual rules inferred from its link alone.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://web.archive.org/cdx/search/cdx?url=dmm-members.bof6.jp%2F*manual*&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey&limit=30",
+    "canonicalUrl": "https://web.archive.org/cdx/search/cdx?url=dmm-members.bof6.jp%2F*manual*&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey&limit=30",
+    "result": "Manual catalogue query unavailable; direct retry timed out",
+    "statusCode": null,
+    "reason": "Web retrieval failed and a direct metadata request timed out after fifteen seconds. Neither an empty archive nor preserved manual contents was established.",
+    "checkedOn": "2026-12-30",
+    "method": "HTML-only CDX filter; no archived client, asset or executable requested."
+  },
+  {
+    "originalUrl": "https://web.archive.org/cdx/search/cdx?url=www.bof6.jp%2F*spec*&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey&limit=20",
+    "canonicalUrl": "https://web.archive.org/cdx/search/cdx?url=www.bof6.jp%2F*spec*&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey&limit=20",
+    "result": "Specification catalogue query unavailable",
+    "statusCode": null,
+    "reason": "No readable catalogue body was recovered. Matching captures and original hardware requirements remain unverified.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://applion.jp/android/jp.co.capcom.bof6.android/",
+    "canonicalUrl": "https://applion.jp/android/jp.co.capcom.bof6.android/",
+    "result": "Indexed Android metadata lead blocked on direct retrieval",
+    "statusCode": 403,
+    "reason": "Direct access returned Forbidden after web access failed. Indexed version/date claims remain leads; no resource or client finding was promoted from snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Text-page GET only; no application package or linked assets requested."
+  },
+  {
+    "originalUrl": "https://github.com/search?type=repositories&q=Breath%20of%20Fire%20VI%20map%20editor",
+    "canonicalUrl": "https://github.com/search?type=repositories&q=Breath%20of%20Fire%20VI%20map%20editor",
+    "result": "No candidate returned by the checked repository queries",
+    "statusCode": null,
+    "reason": "Breath of Fire VI map editor and bof6 tool queries were empty. Fresh web queries did not confirm a VI map editor among checked results; this is not exhaustive absence evidence.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/20040601/capcom.htm",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/20040601/capcom.htm",
+    "result": "Official-mobile trial report inspected",
+    "statusCode": null,
+    "reason": "石田賀津男 reports Daifugō's June 1-30 trial, one-match limit and an unspecified launch-count limit. The adjacent V-app 256K and handset specifications belong to Dino Crisis, not Daifugō. Other official-title searches covered fishing chronology, Honō promotional builds, Yōsei carrier versions and Kioku follow-up without another confirmed addition.",
+    "checkedOn": "2026-12-30",
+    "method": "Read the original dated article and title-specific paragraphs; no mobile package or linked media requested."
+  }
+]

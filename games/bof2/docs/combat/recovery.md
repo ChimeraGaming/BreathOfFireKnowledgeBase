@@ -89,6 +89,8 @@ At `loc_025BA2`, the ordinary branch clears +$8B and masks the **word** at +$45 
 
 Complete spell/item dispatch, field-mode counterparts, final death transitions, enemy flag producers, every success check, end-round effects and SNES/GBA equivalents remain open. The guarded HP subtractions narrow the application question without proving the whole commit path.
 
+The [status-progression reference](status-progression.md) now traces selected natural-recovery callbacks and a pending conversion. Its flag and outcome writes remain separate from HP stores and the complete death transition.
+
 FionordeQuester's [original discussion](https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/79137882?page=1) separately reports healer target switching and Hoods' AP-free Herb choice in the retranslation context. That is credited community evidence, not a traced universal enemy-AI rule. The existing [bug descriptions](index.md#21202) retain their own original/optional-fix boundary. No game, save, patch or native port was run.
 
 [Combat index](index.md) | [Magic effects](magic-damage.md) | [Physical effects](physical-damage.md) | [Spell metadata](spell-records.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

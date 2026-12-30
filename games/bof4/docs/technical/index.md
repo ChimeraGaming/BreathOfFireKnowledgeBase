@@ -51,6 +51,8 @@ For texture storage, the [disc-file notes](https://github.com/plaught-armor/bof4
 
 ## [40605] Open technical questions
 
+[Camp menu records](camp-menu.md) distinguish window cursors, selected commands, state-byte resets and front/back display changes in the existing hand-ported tick.
+
 Executable hashes and exact revision identity remain unknown. Other gaps include a verified original-PC archive inventory, regional pointer differences, full RAM/save correspondence, remaining collision/object-contact fields, event dispatch and game-side checksum call sites.
 
 The [field-step reference](../maps/movement.md) documents USA passability and layered diagonal checks. [Encounter consumers](../maps/encounters.md) and [Android map readers](../maps/tracking.md) retain their distinct source and platform boundaries.

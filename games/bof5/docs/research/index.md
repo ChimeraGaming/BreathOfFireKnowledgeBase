@@ -52,6 +52,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [D-Counter events](../combat/d-counter-events.md) add selected activation/turn comments, a D-Breath replay, separately credited action reports and a walking-count disagreement. Complete native callers and timing remain open.
 
+[Random state and battle entry](../technical/random-state.md) adds two generator paths, frame-counter reseeding and controlled comparison limits. [Colony progress reports](../fairy-colony/index.md#51805) add separate remodeling, reassignment and reward-collection rules without asserting a recovered timing formula.
+
 ## [52503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.

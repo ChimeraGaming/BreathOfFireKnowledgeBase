@@ -1,0 +1,28 @@
+[
+  {
+    "id": "bof2-dhyerwolf-status-notes",
+    "name": "Dhyerwolf's Breath of Fire 2 stat and status discussion",
+    "author": "Dhyerwolf (writer); RPG Duelling League (forum host)",
+    "originalUrl": "https://www.rpgdl.com/forums/index.php?topic=6466.0",
+    "canonicalUrl": "https://www.rpgdl.com/forums/index.php?topic=6466.0",
+    "category": "Player and mechanics research",
+    "versions": ["SNES discussion context with separate GBA remarks; exact images unstated"],
+    "platforms": ["SNES", "Game Boy Advance comparison context"],
+    "description": "Selected original status remarks distinguish Idle/Paralysis from party Sleep. The opening post states its duelling assumptions rather than presenting a universal game specification.",
+    "verification": "partial",
+    "status": "Historical discussion accessible",
+    "lastUpdate": "2017-06-20",
+    "license": "No general reuse permission established for the forum text or linked game material.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgdl.com/forums/index.php?topic=6466.0",
+    "limitations": [
+      "Last update records the displayed opening-post edit date, not the date of every later reply.",
+      "Only selected introductory/status passages inspected; complete numerical tests and formulas were not verified.",
+      "Terminology and tentative regional/GBA remarks do not identify original status bytes or prove equivalent behavior."
+    ],
+    "related": ["bof2-siron-handbook", "bof2-disassembly"],
+    "verifiedOn": "2026-12-30",
+    "evidence": ["https://www.rpgdl.com/forums/index.php?topic=6466.0"]
+  }
+]

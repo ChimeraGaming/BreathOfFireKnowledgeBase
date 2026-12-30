@@ -1,0 +1,79 @@
+[
+  {
+    "id": "BOFII-108",
+    "subject": "One status dispatcher visits four party positions followed by six enemy positions",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1964",
+    "observation": "code_020D3D dispatches on battle work byte $01. Its first entry increments $19 with $FF saturation and clears battle work $70-$7F. Four entries select $1000,$10A0,$1140,$11E0 for code_02531A, which advances dispatch byte $01 twice even for empty positions. The following entry calls code_0253D2 for $1400 through $1680 at $80 spacing, then checks outcome state.",
+    "method": "Read pinned original dispatcher, callbacks, widths and loop bounds; no game image or runtime was used.",
+    "confidence": "High for the inspected instruction paths",
+    "limitations": [
+      "These are this dispatcher's bounds, not a universal actor-pool definition.",
+      "All outer entry conditions and exact elapsed frame/round scheduling remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020D3D; code_020D50; code_020D82",
+    "address": "CPU 0xC20D3D; 0xC20D50; 0xC20D82"
+  },
+  {
+    "id": "BOFII-109",
+    "subject": "Party and enemy status callbacks make different masked recovery calls",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12050",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12160"
+    ],
+    "observation": "For occupied positions, code_02531A clears actor +$6C bit $20 when Random masked by $0F is below 5. code_0253D2 first makes that test for +$55 bit $80, then a new call for +$6C bit $20. Calls occur even with those bits clear and read no Wisdom locally. Enemy cleanup also clears +$67 bit $80 and +$6C mask $93; party cleanup instead clears +$6C mask $92. Both conditionally clear +$6C bit $40 through +$78 bit $02.",
+    "method": "Trace original occupied-position predicates, Random calls, masks and clear order.",
+    "confidence": "High for these local original consumers",
+    "limitations": [
+      "Five accepted masked inputs do not establish measured 5/16 probabilities or independent draws.",
+      "Complete named-condition and command-to-producer bindings remain open.",
+      "These callbacks do not establish every recovery path or regional/GBA equivalence."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_02531A; code_0253D2",
+    "address": "CPU 0xC2531A; 0xC253D2"
+  },
+  {
+    "id": "BOFII-110",
+    "subject": "A selected pending-status producer initializes a two-visit byte countdown",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13505",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10457"
+    ],
+    "observation": "The unnamed $C2:5C70 fragment rejects empty target work and +$45 bit $80 before the physical calculation. Its loc_025C83 tail continues only with code_025CB7's returned zero flag clear, rejects accessory byte matches $49/$4B/$4E through code_024762 and rejects existing +$45 mask $60. It stores (old_status OR $20) AND $3F at +$45 and byte 2 at +$8B. The accessory helper compares target bytes +$5E/+$60, not full equipment words.",
+    "method": "Follow the original unnamed fragment, common tail and byte-comparison helper without inventing a function/action name.",
+    "confidence": "High for the inspected original instructions",
+    "limitations": [
+      "The fragment is not assigned a complete spell/action identity.",
+      "All caller conditions, failure display and upstream probability details remain untraced.",
+      "The initialization does not establish a universal two-turn duration."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_025C83; code_025CB7; code_024762",
+    "address": "CPU 0xC25C70; 0xC25C83; 0xC24762"
+  },
+  {
+    "id": "BOFII-111",
+    "subject": "Pending-status conversion changes flags and outcome work without writing HP",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12121",
+    "observation": "With actor +$45 bit $20, code_02531A decrements byte +$8B and converts only when the stored result is zero. Initial 2 needs two subsequent visits; an edited zero wraps to $FF first. Conversion calls loc_024A2A, stores (+$45 AND $07) OR $40, clears +$6C bit $08 and decrements battle byte $23 twice. If that reaches zero it sets outcome $F1 bit $40. This fragment does not write HP.",
+    "method": "Read original byte countdown, conversion order and outcome writer; derive small callback-count examples without executing game code.",
+    "confidence": "High for the selected original fragment and arithmetic",
+    "limitations": [
+      "A callback count is not elapsed real time or an unconditional number of combat turns.",
+      "Outcome-bit meaning needs its continuation readers, not an assumed HP/death equivalence.",
+      "Complete action interruption, all producers and regional/GBA counterparts remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_025399; loc_0253C8",
+    "address": "CPU 0xC25399; actor +0x45/+0x8B; battle work +0x23/+0xF1"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source reconstructed by Raúl Correia and contributors; compare row layout, constants, inclusive branches, table membership and state writes. Raw-input ranges are mathematical consequences of those branches, not runtime frequencies.",
+    "confidence": "High for inspected source and bounded input ranges; no independent retail reproduction",
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-038",
+    "subject": "Exploration reward groups use clamping, inclusive boundaries and only two compared weights",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L421-L487",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L307-L312",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h#L122-L130",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1168-L1195",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1439-L1465",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h#L69"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_RollExploreReward; Fairy_DrawOptionMenu",
+    "observation": "In reward state 2, the handler masks a first draw to 0..127 and clamps 101..127 to 100. It collapses values below the row's first byte to zero, otherwise subtracts that byte. Two inclusive weight comparisons choose groups 0/1, with group 2 the fallback; the third stored weight is not compared here. Rows are 65;(30,5,100), 55;(25,20,100), 25;(30,30,15) for Daytrip, Nearby, Distant. Their raw first-draw group ranges are respectively 0..95/96..127/none, 0..80/81..127/none and 0..55/56..85/86..127, containing 96/32/0, 81/47/0 and 56/30/42 inputs. The selector itself reads no fairy-stat byte.",
+    "limitations": [
+      "These sets are not measured RNG frequencies, unconditional trip success rates or independent-draw probabilities.",
+      "The first-byte values are distinct from the earlier trip-resolution thresholds, including Distant 25 versus 15.",
+      "Trip survival/empty outcomes occur before this state-2 selection.",
+      "No original game, save or message bank was loaded; regional PlayStation and PSP equivalence remain unverified."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source reconstructed by Raúl Correia and contributors; compare row layout, constants, inclusive branches, table membership and state writes. Raw-input ranges are mathematical consequences of those branches, not runtime frequencies.",
+    "confidence": "High for inspected source and bounded input ranges; no independent retail reproduction",
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-039",
+    "subject": "Exploration uses three sixteen-slot item groups with repeated and group-specific entries",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L445-L465",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L714-L763"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_RollExploreReward; g_FairyExploreRewards",
+    "observation": "The selected group is multiplied by 16 and a four-bit draw selects one of its sixteen item/category pairs. The forty-eight rows are not forty-eight distinct equally likely items: group 0 repeats Clay Vase and Marbles twice each. Group 2 alone contains ITEM_DRAGON_TEAR, ACCESSORY_IVORY_CHARM, ACCESSORY_SPIRIT_RING and WEAPON_GHOSTBUSTER. Those entries require Distant subtype and reward state 2 under the checked selector; they do not have an established unconditional chance per dispatched trip.",
+    "limitations": [
+      "The named constants identify selected source table entries, not a complete retail item catalogue.",
+      "Relative frequencies require the original RNG output and draw correlations to be established.",
+      "No original-game reward or cross-release comparison was reproduced."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source reconstructed by Raúl Correia and contributors; compare row layout, constants, inclusive branches, table membership and state writes. Raw-input ranges are mathematical consequences of those branches, not runtime frequencies.",
+    "confidence": "High for inspected source and bounded input ranges; no independent retail reproduction",
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-040",
+    "subject": "An inventory-full exploration result retains state but does not store the rolled award",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L203-L208",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L392-L397",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L421-L487",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L708-L711"
+    ],
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_StartExploreRewardScene; Fairy_RollExploreReward; Fairy_EndGiftScene",
+    "observation": "The entry helper selects mode 22 and the job from UI byte 5. State 2 makes both item-selection draws and calls Item_Add for one item. On false return it starts the inventory-full message, retains the worker state/anchor and stores no chosen item/category pair. Another invocation while state 2 remains therefore draws again rather than reading a saved award. Success clears the state, stamps the battle count and sets actor message 0x51. State 3 clears/stamps through the empty-result branch without either item-selection draw; the shared end step clears scene state and resumes the actor.",
+    "limitations": [
+      "This is a repeated-handler source path, not a reproduced inventory exploit or guarantee about every UI interruption.",
+      "Full interaction-message-bank wiring, retail failure cases and RNG sequences remain unverified.",
+      "Other regional PlayStation and PSP releases were not checked."
+    ]
+  }
+]

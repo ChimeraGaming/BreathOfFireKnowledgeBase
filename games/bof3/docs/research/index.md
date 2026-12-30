@@ -44,6 +44,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Construction notices and board lifetime](../fairy-village/mechanics.md#31838) follow the saved latest-area marker, per-category notice merging and the entry-time reset of transient report queues.
 
+[Exploration item groups and retry state](../fairy-village/exploration.md) separate trip results from item selection, enumerate the clamped draw boundaries and distinguish a pending worker from a reserved reward.
+
 <!-- findings -->
 
 ## [32503] Next research tasks

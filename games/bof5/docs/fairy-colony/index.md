@@ -35,6 +35,18 @@ December 14, 2010 posts 35 and 37 describe separate item-research progress for e
 
 The original posts are credited to IDs `IB2bLJ0i` and `ludtU6tS`; 家庭用ゲームNEWS！ preserves them. Its June 2011 publication date is distinct from the posts' dates. This is player evidence, with the original progress counters and reset calls still unidentified.
 
+## [51805] Reported progress and reset rules
+
+The `dragonquarter-triage` account describes colony growth in terms of enemies defeated. It reports that remodeling a room or switching a market's shop type resets its progress, while removing its ants preserves progress. Its example says switching back does not restore the former shop level. [Colony notes, updated 2025-12-06][progress].
+
+## [51806] Laboratory work and collection
+
+The same guide distinguishes job research from item research. It reports fewer required defeats with higher combined assigned-ant INT, and says a completed item must be collected before the next stage starts. [Detailed guide, updated 2026-01-01][research].
+
+These are attributed player rules. Exact counters, thresholds, kill eligibility, reset fields and SOL transfers still need original routines. The account is credited as writer and atwiki as host; no shop or reward table is reproduced.
+
 [Ranking and SOL](../combat/ranking-and-sol.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 
 [labs]: https://famicom.doorblog.jp/archives/50299457.html
+[progress]: https://w.atwiki.jp/dragonquarter-triage/pages/20.html
+[research]: https://w.atwiki.jp/dragonquarter-triage/pages/23.html

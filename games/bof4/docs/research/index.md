@@ -58,6 +58,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Will actions](../masters/wills.md) add distinct Cheering profile fields and Wild's integer increment. Haste's earlier average-agility explanation was explicitly withdrawn by the original author; its replacement and full trigger callers remain open.
 
+[Camp menu records](../technical/camp-menu.md) add command/window field distinctions, selected-byte resets and a view-toggle boundary. The hand-ported tick remains separate from a complete original instruction trace.
+
 ## [42503] Access results and candidates
 
 The [candidate ledger](../../data/research/candidates-survey.json) preserves attempted URLs and the reason a source could not be used. Dragnier's release/About pages were readable, while its version-differences page returned a verification challenge. The RRPG and Capcom product attempts returned access errors without a reliable HTTP status.

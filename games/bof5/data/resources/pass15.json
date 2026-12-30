@@ -36,19 +36,19 @@
   },
   {
     "id": "dq-triage-systems",
-    "name": "Dragon Quarter Triage system guide",
+    "name": "Dragon Quarter Triage system and colony notes",
     "author": "dragonquarter-triage (page account); atwiki (host); individual identity not established",
     "originalUrl": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
     "canonicalUrl": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
     "category": "Game-system and player research",
     "versions": [
       "Japanese-language system page; exact executable revision unstated",
-      "Page displays update 2026-01-04"
+      "System page displays update 2026-01-04; colony notes 2025-12-06; detailed colony guide 2026-01-01"
     ],
     "platforms": [
       "PlayStation 2"
     ],
-    "description": "Selected D-Charge limits and the distinction between repeat dragon attacks and combos. Other tables remain outside these checked claims.",
+    "description": "Selected dragon-action rules and colony progress reports, including reset, assignment and collection distinctions.",
     "verification": "partial",
     "status": "Community guide",
     "lastUpdate": "2026-01-04",
@@ -57,7 +57,7 @@
     "sourceCode": null,
     "documentation": "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
     "limitations": [
-      "Source claims were read, without game-side action records or independent tests.",
+      "Selected source claims were read, without original action/colony routines or independent tests; no full shop or reward table copied.",
       "A Japanese-language guide does not identify a Japanese executable revision."
     ],
     "related": [
@@ -65,7 +65,9 @@
       "dq-ilapaj-counter"
     ],
     "evidence": [
-      "https://w.atwiki.jp/dragonquarter-triage/pages/16.html"
+      "https://w.atwiki.jp/dragonquarter-triage/pages/16.html",
+      "https://w.atwiki.jp/dragonquarter-triage/pages/20.html",
+      "https://w.atwiki.jp/dragonquarter-triage/pages/23.html"
     ],
     "verifiedOn": "2026-12-30"
   }

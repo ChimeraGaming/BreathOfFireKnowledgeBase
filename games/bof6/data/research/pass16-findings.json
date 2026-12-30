@@ -1,0 +1,13 @@
+[
+  {
+    "id": "BOFVI-038",
+    "subject": "A February report dates the DMM member manual's publication",
+    "version": "February 18, 2016 pretest report",
+    "source": "https://www.4gamer.net/games/227/G022777/20160218057/",
+    "observation": "maru reports the official member site opening with an online manual/system explanations and preserves the DMM-member link. This is a documentation publication report, not an installer revision or proof iOS joined the February PC/Android test.",
+    "method": "Read the original dated 4Gamer report and its member-site link; no embedded videos or game files requested.",
+    "confidence": "Dated documentary evidence; original manual body unrecovered",
+    "limitations": ["The report does not establish every earlier VI website or complete manual contents.", "Original requirements, client formats and exact provider rules remain unresolved."],
+    "verifiedOn": "2026-12-30"
+  }
+]

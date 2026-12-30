@@ -1,0 +1,29 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin",
+    "result": "Hand-ported camp tick and state consumers read",
+    "statusCode": null,
+    "reason": "Window/command fields, input gates, stride-five byte resets and view toggling are visible. Replacement behavior remains separate from a complete original retail trace.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/text-and-ui.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/text-and-ui.md",
+    "result": "Window identities compared with replacement commentary",
+    "statusCode": null,
+    "reason": "SGAMEN, window records and original commands agree with the constants. Added panels and Start remapping remain port features.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "result": "Script gaps and existing map editing rechecked",
+    "statusCode": null,
+    "reason": "The summary's below-192 dispatch and 161 entries do not resolve every opcode. Fresh map/editor queries reidentified the existing editor; no additional editing-capable map project was confirmed among checked results.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

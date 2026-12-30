@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BOFI-091",
+    "subject": "The guarded glyph-delay tail writes local wait and state bytes",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank80.cfg#L20",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_text.c#L1"
+    ],
+    "observation": "At $80:BA99, the eight-bit guard loads direct-page +$0C, branches to $BAA3 if zero, otherwise stores the delay to +$01 and state 4 to +$00. rages4calm identifies a once-per-frame original handler at $80:B9FF, tilemap buffers $7E2000/$7E2040 and delay entries 4,3,0,1 read through $81:8E91 plus twice Message Speed. The annotation says original delay zero still prints one character per frame.",
+    "method": "Read pinned original guards and separately identified original-path annotations; no game image or runtime was used.",
+    "confidence": "High for guarded instructions; original timing remains an attributed source account",
+    "limitations": [
+      "The complete delay initializer and exact glyph intervals across every control are untraced.",
+      "Four annotated table values do not prove four visible menu choices.",
+      "Timing was not independently measured; regional/GBA equivalence remains open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank80.cfg; src/bof_text.c",
+    "address": "CPU 0x80BA99; 0x80BAA3; 0x80B9FF; 0x818E91"
+  },
+  {
+    "id": "BOFI-092",
+    "subject": "Text control dispatch and glyph indexing have separate guarded entries",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank80.cfg#L27",
+    "observation": "The original guard at $80:BA48 is JMP ($BA4B,X), annotated with X twice a control code below $0E. The source labels $01 end, $02 newline and $04 page wait. The distinct $80:BA6E glyph guard shifts A left twice, transfers it to X and loads direct-page +$09. Its annotation includes glyphs from ordinary text, dictionary words and names.",
+    "method": "Read pinned instruction guards and source annotations without retrieving text banks or executing a renderer.",
+    "confidence": "High for the guarded entries; full control semantics retain their annotated scope",
+    "limitations": [
+      "Selected text controls are not field-event opcodes or a complete command table.",
+      "The guards do not supply full dictionary, font, encoding or pointer-wrap specifications."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank80.cfg",
+    "address": "CPU 0x80BA48; 0x80BA4B; 0x80BA6E"
+  },
+  {
+    "id": "BOFI-093",
+    "subject": "Victory message progression watches a text-pointer low byte",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_text.c#L64",
+    "observation": "rages4calm identifies original battle path $83:98F1-$83:9954 as waiting for text-pointer low byte $0F42 to equal $0F0D before appending the next victory-text portion. The native acceleration watch additionally tests CPU D=$0F40 and battle bit $0088 bit 7. The author reports a prior accelerated-printing hang after skipping the watched byte. Fast/Instant stop at $80:BAA3 or continue at $80:BA02, with a separate 2048-visit host guard.",
+    "method": "Read the pinned original-path explanation and actual native watch predicate; no timing test was repeated.",
+    "confidence": "High for the native predicate; original handshake remains an attributed source explanation",
+    "limitations": [
+      "The original handshake's full instruction body and battle timing were not independently reproduced.",
+      "The comparison is byte equality, not full pointer equality or every message path.",
+      "The acceleration predicate and 2048 limit are host behavior, not original format limits."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_text.c",
+    "function": "battle_watch_point; BofTextGlyph",
+    "address": "CPU 0x8398F1-0x839954; WRAM 0x7E0F42; 0x7E0F0D"
+  }
+]

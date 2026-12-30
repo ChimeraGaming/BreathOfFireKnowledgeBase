@@ -30,6 +30,8 @@ Descriptions that simply call the game cel-shaded should therefore be read as vi
 
 Rexdawn's route notes describe seed-dependent shop, enemy and item patterns. Jeff 'Cosmos' Vughs separately describes what is established at New Game versus loading a save. These are attributed run observations, not a complete RNG or timing specification. A comparison needs the same release, initial state, inputs and timing. [Rexdawn's run notes][rex]; [Vughs' route comments][sda].
 
+[Random state and battle entry](random-state.md) separates the two generator states, frame-counter reseeding, turn-order annotations and controlled comparison seeds.
+
 The [map reference](../maps/index.md) follows direct warp tables, their native call contract and host routing choices. [Android field readers](../maps/tracking.md) supply a separate consumer with explicit snapshot and scene-selection guards.
 
 Missing work includes a full task/event reference, complete model and collision layouts, original-game traces and independently checked cross-region mappings. [Research register](../research/index.md).

@@ -32,6 +32,8 @@ These records credit original authors separately from hosts. Documentary verific
 
 ## [62503] Research gaps
 
+[DMM manual publication](../technical/distribution-and-accounts.md#60625) now has a February 18 report, while the manual bodies and original requirements remain unrecovered.
+
 - Preserve readable official notices with clear provenance; several original member-site pages are inaccessible.
 - Establish exact client revisions, executable names, platform requirements and account-transfer rules for each provider.
 - Locate verified archive, text, map, collision, graphics, animation and script specifications.

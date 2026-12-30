@@ -27,8 +27,15 @@ The reported procedure belongs to the closed service and its [published refund p
 
 The [dated mobile requirements](client-and-requirements.md#60613) remain source-specific. A later directory's Windows labels, size and version field do not replace an original requirement notice or a verified binary revision. Exact Windows CPU/GPU requirements, client filenames, final iOS exclusions and provider-transfer rules still need stronger evidence.
 
+## [60625] A dated DMM manual publication report survives
+
+maru's February 18, 2016 report says the official member site opened that day with an online manual and system explanations, preserving a link to `dmm-members.bof6.jp`. This dates a reported documentation release, not every earlier VI website or an installer revision. The article's iOS title tag does not establish that iOS participated in the February PC/Android test. [Original report][manual].
+
+The member root remains unreadable, and targeted manual/specification archive queries did not recover page bodies. The report therefore supplies a publication anchor without supplying the manual's complete requirements, client formats or account rules.
+
 [Technical specifications](index.md) | [Update chronology](../versions/updates.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 
 [ios]: https://www.4gamer.net/games/227/G022777/20160712059/
 [ascii]: https://ascii.jp/elem/000/001/098/1098096/
 [gapsis]: https://www.gapsis.jp/2017/07/bof6-end.html
+[manual]: https://www.4gamer.net/games/227/G022777/20160218057/

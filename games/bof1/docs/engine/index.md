@@ -38,4 +38,6 @@ The [GBA state and object consumers](gba-state.md) add a gated IWRAM byte increm
 
 Needed evidence includes original callers for each GBA dispatch, complete task-stack formats, event operands, object lifetimes and version-specific collision handlers. The [event chapter](../scripting/index.md) identifies one bank-$90 flag operand and several native entry contracts, with full-command meanings still open.
 
+The [text-scheduling reference](text-scheduling.md) adds guarded local delay state, selected text controls and the source-described victory-pointer handshake. Accelerated printing and its host guard remain separate from original timing.
+
 [Maps](../maps/index.md) | [Technical addresses](../technical/index.md) | [Master index](../master-index.md)

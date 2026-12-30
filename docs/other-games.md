@@ -10,6 +10,8 @@ A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003
 
 A June 2004 official trial report uses the later Vodafone live! branding alongside i-mode and EZweb. That carrier-name change does not create another game entry. [Trial report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
 
+That June 1-30 trial allowed **one match** and imposed a launch-count restriction whose numeric limit is not specified in the report. These are trial limits, separate from the paid game's endless/elimination modes. The later V-app 256K and handset details in the article concern Dino Crisis, not Daifugō. [Trial-specific paragraph](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
+
 AppGet's i-appli entry `No.029338` gives April 17, 2006 for both its distribution and last-update fields. That later catalogue date is separate from the August 2003 launch reported by GAME Watch. The catalogue number does not identify a client revision. AppGet lists Capcom as the maker. [AppGet catalogue](https://appget.com/garake/apps/29338/), [contemporary launch](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
 
 ### Java edition and rules

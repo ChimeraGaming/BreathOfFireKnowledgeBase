@@ -34,6 +34,8 @@ These are the original researcher's source explanations. The replacements are ho
 
 The [original stat-modifier trace](stat-modifiers.md) follows reloaded inputs, ordered modifier bits, selected producers and the class-7 field read. The two defense-increase bits use separate integer stages; native Agility/class corrections remain optional.
 
+The [status-progression reference](status-progression.md) follows one party/enemy pass, asymmetric recovery calls, a pending-status producer and its byte countdown. Callback counts remain separate from unconditional turn durations or complete named-condition mappings.
+
 The source's low-AP helper compares current AP with maximum AP shifted right three, using u16 values. Its discussion distinguishes wrong-byte/width behavior in particular enemy consumers. The helper itself does not prove that every enemy uses the same decision rule.
 
 ## [21203] Keep hook coordinates explicit

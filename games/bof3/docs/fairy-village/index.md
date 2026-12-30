@@ -28,6 +28,8 @@ The [casino reference](casino.md) follows the saved payout selector, both multip
 
 [Construction reports](mechanics.md#31838) use a saved latest-area marker and combine repeated stage notices. [Board lifetime](mechanics.md#31839) separates reading the report from rebuilding its transient queues.
 
+[Exploration rewards](exploration.md) follow the three item groups, inclusive roll boundaries, repeated table slots and pending state after an inventory-full result.
+
 ## [31802] Mechanics research queue
 
 | Research group | Questions to trace |

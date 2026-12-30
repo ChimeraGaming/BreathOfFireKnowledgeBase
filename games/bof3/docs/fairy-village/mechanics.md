@@ -70,6 +70,8 @@ Both trip rolls take a masked seven-bit value and subtract 100 only when it is a
 
 The item branch uses a different transformation: values above 100 are clamped to 100, then a subtype-specific weighted group is selected and a four-bit draw chooses one of sixteen entries in that group. Inventory failure leaves the pending state and anchor intact; an accepted item clears the state and stamps the anchor. Finding nothing also clears the state and stamps the anchor. A runtime trace is still needed to validate the original RNG sequence and item-add side effects.
 
+The [reward-selection reference](exploration.md) gives the exact group boundaries, distinguishes the unused third weight from compared values and traces why an inventory-full result does not reserve a chosen item.
+
 ## [31828] Copy-shop resolution
 
 Copy rooms are type 13. A high nibble of 1 in `copy_slot_state` identifies a pending request; the low nibble is the item category, `record_state` is its item index, and `progress_anchor` is its start. Price selects the first inclusive maximum-price class. The source's eight classes wait 10, 12, 14, 16, 18, 20, 22, or 24 battles. [Source: copy routine](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L448-L546), [class table](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L676).

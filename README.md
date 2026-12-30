@@ -93,6 +93,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | DHverso | [Dragon Quarter Brazilian Portuguese translation](https://github.com/dhverso/breath-of-fire-5-ps2-ptbr) |
 | DMM.com | [DMM PC partnership announcement](https://prtimes.jp/main/html/rd/p/000000606.000002581.html) |
 | Delldongo, Malikuss and Tennee / RPG Soluce | [RPG Soluce Breath of Fire III guide](https://www.rpgsoluce.com/soluces/ps1/bof3/) |
+| Dhyerwolf (writer); RPG Duelling League (forum host) | [Dhyerwolf's Breath of Fire 2 stat and status discussion](https://www.rpgdl.com/forums/index.php?topic=6466.0) |
 | Dindo; denim; Taihen; SatY; Venom Snake; Ryusui/d4s foundation | [Breath of Fire II VWF Portuguese retranslation project](https://www.romhacking.net.br/index.php?topic=2636.0) |
 | ElectroSpecter; credited contributors include Terence, Youko, Ragnarok500, Gohanfan01, DavidK5 and ZC Liu | [Breath of Fire III Fishing FAQ](https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough03.txt) |
 | Fionordequester (forum); Arceor_Koga (Reddit); Nitrodon and Ben Siron (credited research) | [Walkthrough the Fire & Flames: text mechanics notes](https://archive.vg-resource.com/thread-38347.html) |
@@ -105,7 +106,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | GAME Watch / Impress, 北村孝和; contemporary report of Capcom's release. | [Three-carrier launch report, August 4, 2003](https://game.watch.impress.co.jp/docs/20030804/cap.htm) |
 | GAME Watch / Impress, 日高文典; identifies Capcom as developer/distributor and explains the mobile sequel. | [Contemporary review, December 4, 2008](https://game.watch.impress.co.jp/docs/20081204/bof.htm) |
 | GAME Watch / Impress, 滝沢修; contemporary report of Capcom's release. | [i-mode launch report, November 4, 2008](https://game.watch.impress.co.jp/docs/20081104/bof.htm) |
-| GAME Watch / Impress, 石田賀津男; confirms the Vodafone live! service name and the official trial. | [Official mobile demo distribution, June 1, 2004](https://game.watch.impress.co.jp/docs/20040601/capcom.htm) |
+| GAME Watch / Impress, 石田賀津男; reports the June 1-30 official trial, its one-match and unspecified launch-count restrictions, and the Vodafone live! service name. Neighboring Dino Crisis handset specifications do not describe Daifugō. | [Official mobile demo distribution, June 1, 2004](https://game.watch.impress.co.jp/docs/20040601/capcom.htm) |
 | GAPSIS editorial staff (report and publication); Capcom (announced closure) | [Closure report identifying the displayed character code](https://www.gapsis.jp/2017/07/bof6-end.html) |
 | GlitchedDragon-dev | [BoF3 Data Documentation](https://glitcheddragon-dev.github.io/BoF3-Data-Doc/) |
 | Gueed (report); Capcom (announcement) | [Spring 2015 target and early character descriptions](https://www.4gamer.net/games/227/G022777/20140730005/), [Public-test announcement and system summary](https://www.4gamer.net/games/227/G022777/20160219117/) |
@@ -202,13 +203,14 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | abyssonym; README credits early research by secondadvent | [The Vast and the Violent randomizer](https://github.com/abyssonym/vast_violence) |
 | asilverthorn; based on the FF6 Worlds Collide framework; patch authors retain their work | [BoF2 Patcher](https://github.com/asilverthorn/BoF2_Patcher) |
 | crono_b and Blackest_Knight | [Peco reprisal counter rate Artemis cap](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883) |
-| dragonquarter-triage (page account); atwiki (host); individual identity not established | [Dragon Quarter Triage system guide](https://w.atwiki.jp/dragonquarter-triage/pages/16.html) |
+| dragonquarter-triage (page account); atwiki (host); individual identity not established | [Dragon Quarter Triage system and colony notes](https://w.atwiki.jp/dragonquarter-triage/pages/16.html) |
 | gbadev.net documentation contributors | [gbadoc: Memory Layout](https://gbadev.net/gbadoc/memory.html) |
 | glitch-in-the-herring | [Breath of Fire III Save Editor](https://github.com/glitch-in-the-herring/bof3-save-editor) |
 | ilapaj (writer); じゃぱり書庫 (personal site) | [ilapaj's Dragon Quarter system commentary](https://ilapaj.com/posts/2022-10-01-dragon-quarter/) |
 | kuma (writer); Inside / IID (publication); Capcom and DMM (game service) | [Launch summary of skill chains and Buddy Change](https://www.inside-games.jp/article/2016/02/29/96393.html) |
 | lionheartuk and puggsoy; ZenHAX posts preserved by ResHax | [Preserved IV model/texture investigation](https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/) |
 | loopyd and repository contributors | [Breath of Fire III Reconstruction Project (loopyd)](https://github.com/loopyd/bof3-decompilation) |
+| maru (report); 4Gamer (publication); Capcom (game publisher and reproduced setting descriptions) | [DMM member-site and online-manual opening report](https://www.4gamer.net/games/227/G022777/20160218057/) |
 | maru (report); 4Gamer (publication); Capcom (reproduced announcement) | [March 2016 chapter 6 implementation report](https://www.4gamer.net/games/227/G022777/20160324084/) |
 | masentow | [bof3-decomp-port](https://github.com/masentow/bof3-decomp-port) |
 | plaught-armor | [Breath of Fire IV recomp (Odin)](https://github.com/plaught-armor/bof4-recomp) |
@@ -239,7 +241,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | や | [Preserved Breath of Fire 3 route and battle notes](https://note.com/yakkyun893/n/ncb28701f5928) |
 | スターメイカー / character-making.com (site); individual article byline not established; Capcom (game publisher) | [Character-creation option report](https://www.character-making.com/article/bof6/) |
 | 原孝則 (interview/structure); 御簾納直彦 (writer); 杉浦一徳 and 清川一郎 (interviewees); Social Game Info/gamebiz (publisher) | [EXE client and Android image-selection interview](https://gamebiz.jp/news/157095) |
-| 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html) |
+| 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html), [攻略大作戦: Breath of Fire GBA controls and menus](https://way78.com/gba/2001/bof1/start.html) |
 | 坂本ビス太 (report); Famitsu.com (publication); Capcom (event) | [February event report and prerelease mobile requirements](https://www.famitsu.com/news/201602/04098795.html) |
 | 拓 (たく, Taku); ゲームの里 (author's site) | [ゲームの里: Breath of Fire II research notes](https://gesato.com/sfc/bof2/koneta.html) |
 | 早苗月 ハンバーグ食べ男 (report); 4Gamer (publication); Capcom (reproduced announcement) | [May 2016 base-level and dragon-growth report](https://www.4gamer.net/games/227/G022777/20160517030/) |

@@ -40,6 +40,8 @@ This return loop uses equality with `$FFFF`, unlike the sign tests above. It als
 
 Not every outcome enters through this refund loop: `code_020D82` can jump directly to `loc_020CC3` after its own round cleanup. These callers must remain distinct. [Direct continuation caller][round-end].
 
+The [status-pass trace](status-progression.md) follows that caller's party/enemy visits and one producer of $F1 bit $40, without assigning every outcome branch a player-facing name.
+
 ## [21216] Player terminology and remaining questions
 
 The recovered Handbook distinguishes victory, party defeat, the entire opposition fleeing and successful party Run. Its round/action description is useful context, but does not label `$F1` bits or prove a one-to-one mapping for the branches above. The preserved third-edition header names Ben Siron as writer and James Greene as maintainer; lizardon uploaded the inspected Scribd copy. Its internal date is May 12, 2001, while the preserved GameFAQs wrapper says May 20. [Handbook, header and combat overview][handbook].

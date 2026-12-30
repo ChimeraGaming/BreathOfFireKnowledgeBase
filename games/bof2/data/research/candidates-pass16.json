@@ -1,0 +1,45 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "result": "accessible-source",
+    "statusCode": null,
+    "reason": "Read status-pass dispatch, party/enemy recovery callbacks, selected pending-status producer, byte-comparison helper and countdown/outcome writer. Preserve unknown action assignments, named flags and outer scheduling.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-disassembly"
+  },
+  {
+    "originalUrl": "https://www.rpgdl.com/forums/index.php?topic=6466.0",
+    "canonicalUrl": "https://www.rpgdl.com/forums/index.php?topic=6466.0",
+    "result": "selected-original-discussion-read",
+    "statusCode": null,
+    "reason": "Read Dhyerwolf's introduction, assumptions and selected status terminology. Preserve its distinction from the Handbook without mapping it automatically to raw bytes.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-dhyerwolf-status-notes"
+  },
+  {
+    "originalUrl": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "canonicalUrl": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "result": "selected-preserved-reference-read",
+    "statusCode": null,
+    "reason": "Read selected original Conditions passages about pending transformation and uncertain natural recovery. Writer Ben Siron, maintainer James Greene, uploader lizardon and host remain separate.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-siron-handbook"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/78497349",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/78497349",
+    "result": "partial-read-then-access-error",
+    "statusCode": null,
+    "reason": "Ariax's actual opening Dare/Curse post was readable. Later requested status replies failed to load; their indexed descriptions were not promoted to verified body evidence or byte meanings.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/76353201",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Fresh alternative original editor-discussion retry returned an access error. Indexed monster/stat/level-gain wording does not establish map editing. English/Japanese tile, room and map-editor searches and connected GitHub searches confirmed no additional II map editor in checked results.",
+    "checkedOn": "2026-12-30"
+  }
+]

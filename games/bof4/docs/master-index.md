@@ -14,6 +14,8 @@ Further references: [40740 Text banks](file-formats/text.md), [40940 Steps and c
 
 [41620 Will actions](masters/wills.md) preserves profile fields, a bounded increment and the author's Haste correction without claiming complete automatic-trigger behavior.
 
+[40620 Camp menu records](technical/camp-menu.md) keeps original record identities separate from the port's replacement tick and host panels.
+
 ## Not yet covered
 
 A full walkthrough, equipment/enemy catalogs, complete master rewards/prerequisites, fishing, dragon forms, complete Fairy Village jobs and event/AI documentation are not yet consolidated here. Existing technical foundations and their gaps are listed in [research](research/index.md).

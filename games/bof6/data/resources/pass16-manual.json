@@ -1,0 +1,24 @@
+[
+  {
+    "id": "bof6-member-manual-publication",
+    "name": "DMM member-site and online-manual opening report",
+    "author": "maru (report); 4Gamer (publication); Capcom (game publisher and reproduced setting descriptions)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160218057/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160218057/",
+    "category": "Service history and technical references",
+    "versions": ["February 18, 2016 pretest documentation report"],
+    "platforms": ["Windows", "Android"],
+    "description": "Dates the reported opening of the linked DMM member site with an online manual, without supplying recovered manual bodies or client specifications.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-18",
+    "license": "Article, reproduced publisher descriptions and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160218057/",
+    "limitations": ["Publication date is not an installer or manual revision identifier.", "The member-site body remains inaccessible; no videos, original assets or client were inspected.", "Article iOS metadata is not evidence of iOS participation in the February PC/Android test."],
+    "related": ["bof6-test", "bof6-ascii-account-notice"],
+    "evidence": ["https://www.4gamer.net/games/227/G022777/20160218057/"],
+    "verifiedOn": "2026-12-30"
+  }
+]

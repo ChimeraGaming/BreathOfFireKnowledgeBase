@@ -2,6 +2,14 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.7 - 2026-12-30
+
+- Added III's exploration reward groups, item slots and inventory-full retry path.
+- Documented I's text-printing boundaries and II's status progression and recovery callbacks.
+- Added IV's camp-menu records, input gates and screen transitions.
+- Separated Dragon Quarter's random-state paths and battle-entry timing, with further colony progress reports.
+- Added VI's online-manual publication reference and clarified Daifugō's trial limits.
+
 ## 0.3.6 - 2026-12-30
 
 - Expanded III's construction reports, saved area marker and notice-board behavior.

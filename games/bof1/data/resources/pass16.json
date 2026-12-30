@@ -1,0 +1,28 @@
+[
+  {
+    "id": "bof1-way78-gba-controls",
+    "name": "攻略大作戦: Breath of Fire GBA controls and menus",
+    "author": "和尚油/しゃけ (site maintainer); 攻略大作戦",
+    "originalUrl": "https://way78.com/gba/2001/bof1/start.html",
+    "canonicalUrl": "https://way78.com/gba/2001/bof1/start.html",
+    "category": "Player and controls reference",
+    "versions": ["Japanese GBA guide context; exact input/revision unstated"],
+    "platforms": ["Game Boy Advance"],
+    "description": "Selected controls/menu descriptions cover three message-speed choices and dimmed field abilities when unusable or short of AP. Separate from the site's SFC battle page.",
+    "verification": "partial",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "No general reuse permission established; original prose and linked game material retain separate rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://way78.com/gba/2001/bof1/start.html",
+    "limitations": [
+      "Selected menu/control passages inspected, not the entire guide or every rule.",
+      "Page update date and exact image identification unknown.",
+      "Player descriptions do not establish SNES addresses, original affordability instructions or equal timing."
+    ],
+    "related": ["bof1-way78-combat", "bof1-snes-recomp"],
+    "verifiedOn": "2026-12-30",
+    "evidence": ["https://way78.com/gba/2001/bof1/start.html", "https://way78.com/"]
+  }
+]

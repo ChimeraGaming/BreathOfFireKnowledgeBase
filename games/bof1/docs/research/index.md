@@ -66,4 +66,6 @@ The [Karn fusion reference](../combat/fusions.md) adds separate form/name, battl
 
 The [equipment-derived stat reference](../items/derived-stats.md) adds credited original-routine models, accessory bonus checks, weight order and status overrides, while retaining a Japanese guide's different zombie description. Its +$5B calculation truncates terms separately. Complete original instruction/caller coverage and AP affordability remain open. Fresh map-editor alternatives reached a player map directory with GBA naming and value editors; no additional I map editor was confirmed.
 
+The [text-scheduling reference](../engine/text-scheduling.md) adds guarded wait/state writes, selected controls and the source-described victory-pointer handshake. Complete original handler bodies and AP affordability remain open. A separate Japanese GBA menu page preserves its platform scope. Fresh editor alternatives included an inaccessible catalogue and a readable original USA capture discussion; capturing maps did not establish editing support.
+
 [Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

@@ -78,4 +78,6 @@ The [formation-selection reference](../maps/formation-selection.md) adds inclusi
 
 The [battle-stat reference](../combat/stat-modifiers.md) adds reloaded field origins, ordered modifier bits, selected producers and countdown callers. Distinct defense-increase flags give two separately truncated stages; the selected offense-reduction coefficient differs from the Handbook's 7/8 report. 拓's original Japanese notes supply another credited comparison, without proving regional equality. Complete spell/item assignments and scheduling remain open. Fresh map/room/tile-editor searches and original listing checks confirmed no additional II map editor.
 
+The [status-progression reference](../combat/status-progression.md) adds one dispatcher, asymmetric recovery calls and a pending-state countdown/conversion. Dhyerwolf's original status terminology remains distinct from the Handbook and unassigned raw flags. Complete scheduling and command bindings remain open. Fresh editor searches reached a historical monster/stat-editor discussion whose body retry failed; no new map editor was established from its indexed title.
+
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

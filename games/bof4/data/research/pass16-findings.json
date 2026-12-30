@@ -1,0 +1,52 @@
+[
+  {
+    "id": "BOFIV-124",
+    "subject": "Camp window cursors and selected commands occupy different fields",
+    "version": "plaught-armor USA SLUS_013.24 source at 8906ac0181269f2f9845b8f4d2cd9e44de643fc4",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/text-and-ui.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin"
+    ],
+    "observation": "The source identifies SGAMEN overlay 0x11 at 0x801AA000. Command window 0x8011DCEC uses a signed-byte cursor +0x0C, while the menu record supplied in a0 stores the chosen command as u16 +8. Original commands retain enum numbers 0-6; added Masters/Journal entries open host panels.",
+    "method": "Read original-record commentary and the existing hand-ported tick/constants; no original game instructions or port runtime executed.",
+    "confidence": "High for the source-defined records and replacement; retail equivalence not independently reproduced",
+    "limitations": ["Mapped addresses and replacement code do not establish every original retail caller.", "No regional or original-PC equivalence inferred."],
+    "file": "SYSTEM/SGAMEN.EMI",
+    "address": "Mapped RAM 0x801AA28C; Command window 0x8011DCEC",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-125",
+    "subject": "The hand-ported menu tick gates input and separates pressed from repeated buttons",
+    "version": "plaught-armor USA SLUS_013.24 source at 8906ac0181269f2f9845b8f4d2cd9e44de643fc4",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin",
+    "observation": "camp_tick clears menu +8 and requires lock byte 0x8011DB9C zero before input handling. Select precedes command handling, which otherwise requires width 0x4C. Pressed/repeated pad words are read at 0x80116D3A/0x80116D3E; confirm/cancel masks at 0x80116D84/86.",
+    "method": "Read camp_tick, command_tick and named constants in the existing replacement.",
+    "confidence": "High for the inspected host replacement",
+    "limitations": ["No repeat-delay generator or full original instruction equivalence established.", "Start remapping is a port control change, not a retail rule."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-126",
+    "subject": "Command confirmation clears selected bytes rather than whole screen records",
+    "version": "plaught-armor USA SLUS_013.24 source at 8906ac0181269f2f9845b8f4d2cd9e44de643fc4",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin",
+    "observation": "Accepted original commands clear byte 0x801E8898 and six bytes at 0x801E88A8+5*i. They advance the page and store u16 command +8; non-Save commands set menu +6. Status sets Command-window +0x0E to FF and Change sets Party-window +0x0F to 1. Host-panel entries return before those writes.",
+    "method": "Read command_confirm and screen-state constants in the hand port.",
+    "confidence": "High for the inspected branch and store widths",
+    "limitations": ["Six stride-five byte stores do not establish six fully cleared structures.", "This is not a complete retail screen-transition trace."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-127",
+    "subject": "The party-window flip alone does not rewrite formation records",
+    "version": "plaught-armor USA SLUS_013.24 source at 8906ac0181269f2f9845b8f4d2cd9e44de643fc4",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin",
+    "observation": "party_swap rejects an absent fourth slot (FF), then Left/Right clears Party-window +0x0E/+0x0F and XORs view byte +0x0C with 1. The displayed helper does not itself rewrite the saved party-index list.",
+    "method": "Read the existing party_swap helper and its window/slot definitions.",
+    "confidence": "High for the visible UI-state writes; later formation consumers unresolved",
+    "limitations": ["No permanent formation commit or complete original-party transition traced."],
+    "address": "Mapped Party window 0x8011DCD4",
+    "verifiedOn": "2026-12-30"
+  }
+]

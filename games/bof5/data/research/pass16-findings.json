@@ -1,0 +1,80 @@
+[
+  {
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "method": "Read pinned public source, comments and comparison notes; no original data or runtime was used.",
+    "confidence": "High for inspected host logic; original-game associations remain attributed",
+    "limitations": [
+      "Original instructions, every caller and regional behavior were not independently verified.",
+      "A host control or memory coordinate is not a raw-save field or natural random distribution."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-110",
+    "subject": "Library and game random generators have separate state paths",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp#L1100-L1147",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/pcsx2/pcsx2_seeded.py#L226-L265"
+    ],
+    "observation": "The host trace serves library rand at 0x00201C50 from host state. The PCSX2 reader dereferences the pointer cell 0x002AC220, masks the pointer and adds 0xA8 for its eight-byte library state. Its separate Rnd word is 0x002BB1D4; the inspected step models use 64-bit and 32-bit wrapping respectively."
+  },
+  {
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "method": "Read pinned public source, comments and comparison notes; no original data or runtime was used.",
+    "confidence": "High for inspected host logic; original-game associations remain attributed",
+    "limitations": [
+      "Original instructions, every caller and regional behavior were not independently verified.",
+      "A host control or memory coordinate is not a raw-save field or natural random distribution."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-111",
+    "subject": "Battle-entry counter and speed annotations explain a reseeding difference",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L918-L929",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp#L1634-L1640"
+    ],
+    "observation": "The Bozos associate battle_init with library seeding from the u16 main-frame counter at 0x002BB1DC, bem_set_comn with rand() % 10 + 95 speed percentages, and mv_seq_set with speed sorting and lower-index ties. The contact helper writes counter value 0x1000 as a comparison control. Original scaling/truncation and natural probabilities remain unverified."
+  },
+  {
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "method": "Read pinned public source, comments and comparison notes; no original data or runtime was used.",
+    "confidence": "High for inspected host logic; original-game associations remain attributed",
+    "limitations": [
+      "Original instructions, every caller and regional behavior were not independently verified.",
+      "A host control or memory coordinate is not a raw-save field or natural random distribution."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-112",
+    "subject": "Current comparison code digests HP and AP rather than only counting changes",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp#L1178-L1209",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/pcsx2/pcsx2_seeded.py#L192-L224",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L947-L982"
+    ],
+    "observation": "The inspected digest mixes phase, acting pointer, eligible party HP/AP and eligible enemy HP as whole values with FNV constants, then derives replacement states through SplitMix64 steps. This is broader than the script header's older phase/change-count wording. Controlled replay matches do not establish native seed rules or full equivalence."
+  },
+  {
+    "version": "Player guide; exact disc revision unspecified",
+    "method": "Read pinned public source, comments and comparison notes; no original data or runtime was used.",
+    "confidence": "Attributed player report; original counters and reset code unidentified",
+    "limitations": [
+      "No colony timing formula, kill filter or original save/SOL mapping established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-113",
+    "subject": "Colony guide distinguishes remodeling and reassignment",
+    "source": "https://w.atwiki.jp/dragonquarter-triage/pages/20.html",
+    "observation": "dragonquarter-triage reports kill-driven growth, progress resets on remodeling/shop-type changes, and retained progress when ants are removed. Switching back reportedly does not restore the former shop level."
+  },
+  {
+    "version": "Player guide; exact disc revision unspecified",
+    "method": "Read pinned public source, comments and comparison notes; no original data or runtime was used.",
+    "confidence": "Attributed player report; original counters and reset code unidentified",
+    "limitations": [
+      "No colony timing formula, kill filter or original save/SOL mapping established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-114",
+    "subject": "Laboratory guide separates assigned INT and reward collection",
+    "source": "https://w.atwiki.jp/dragonquarter-triage/pages/23.html",
+    "observation": "The account reports fewer required defeats at higher combined assigned-ant INT, separate job/item research, and collection before the next item stage. No threshold equation was recovered."
+  }
+]

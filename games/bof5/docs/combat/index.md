@@ -16,6 +16,8 @@ Patrick Kulikowski's guide distinguishes ordinary turns from the opening EX Turn
 
 The [AP and turn-state reference](ap-and-turns.md) identifies separate live AP, turn AP and pending movement cost, with selected USA battle-menu checkpoints. Its runtime addresses do not replace raw-save offsets.
 
+[Battle-entry random state](../technical/random-state.md#50622) adds the reported enemy speed adjustment and frame-counter reseed, with original rounding and regional behavior still open.
+
 [HP consumers and damage reports](hp-and-damage.md) distinguish original field annotations from host refill/death safeguards, counter-delta filtering and separately credited historical damage revisions.
 
 ## [51203] SOL and saved progress
