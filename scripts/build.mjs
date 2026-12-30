@@ -2,10 +2,12 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {root, gameDirectory, readJSON, readGameJSON, escapeHTML as e, route, basePath, walk, resources, findings as loadFindings, markdown, searchIndex} from './lib.mjs';
 import {creditsMarkdown} from './credits.mjs';
+import {mapEditors} from './maps.mjs';
 
 const site = await readJSON('data/site.json');
 const seriesBase = basePath(process.env.BASE_PATH ?? site.basePath);
 const games = await readJSON('data/games.json');
+const editors = await mapEditors();
 const siteSearch = [];
 const out = path.join(root,'dist');
 if(path.resolve(out)!==path.resolve(root,'dist')||path.dirname(out)!==root) throw Error('Output must stay within the repository dist directory.');
@@ -105,9 +107,11 @@ function seriesPage(title,content){
 }
 const scopes={bof1:'SNES and GBA formats, saves, tools and source research.',bof2:'SNES and GBA data, maps, saves and translations.',bof3:'Formats, maps, game mechanics, Fairy Village and source research.',bof4:'PlayStation and PC editions, formats, saves and community tools.',bof5:'PS2 archives, code modules, saves and game systems.'};
 const gameList=`<h2 id="games">Browse the games</h2><ul id="game-index" class="game-list">${games.map(game=>`<li>${game.guide?`<a href="${seriesBase}${game.guide}">${e(game.name)}</a>`:`<strong>${e(game.name)}</strong>`}<p>${game.guide?e(scopes[game.id]):'Not yet started.'}</p></li>`).join('')}</ul>`;
-await fs.writeFile(path.join(out,'index.html'),seriesPage(site.name,`<h1>${e(site.name)}</h1><p>Technical notes, community projects and source references for the Breath of Fire series.</p>${searchForm()}${gameList}`));
+const editorIndex=`<h2 id="map-editors">Map editors</h2>${table('Map editors by game',['Game','Map editor','Description'],editors.map(row=>[e(row.gameName),row.name?`<a href="${e(row.url)}">${e(row.name)}</a>`:'Still looking',`${e(row.description)}${row.guide?` <a href="${seriesBase}${e(row.guide)}">Details and sources</a>`:''}`]))}<p>Tool support depends on the game version. Check the linked guide before using an editor.</p>`;
+await fs.writeFile(path.join(out,'index.html'),seriesPage(site.name,`<h1>${e(site.name)}</h1><p>Technical notes, community projects and source references for the Breath of Fire series.</p>${searchForm()}${gameList}${editorIndex}`));
 await fs.writeFile(path.join(out,'search.html'),seriesPage('Search',`<h1>Search the knowledge base</h1><p>Search all published guides, source records and research findings. Choose a game to narrow the results.</p>${searchForm()}<p><a href="${seriesBase}index.html#games">Browse the game guides</a></p>`));
 siteSearch.push({title:site.name,context:'Website',url:`${seriesBase}index.html`,text:'Technical notes, community projects, source references and credits for the five Breath of Fire games.'});
+siteSearch.push({title:'Map editors',context:'Website / Five-game index',url:`${seriesBase}index.html#map-editors`,text:editors.map(row=>`${row.gameName}: ${row.name??'Still looking'}. ${row.description}`).join('\n')});
 for(const [file,title] of [['MIT.txt','MIT license'],['CC-BY-4.0.txt','CC BY 4.0 legal terms']])siteSearch.push({title,context:'Licenses',url:`${seriesBase}licenses/${file}`,text:await fs.readFile(path.join(root,'LICENSES',file),'utf8')});
 await fs.writeFile(path.join(out,'search-index.json'),JSON.stringify(siteSearch));
 const total=field=>summaries.reduce((count,game)=>count+game[field],0);

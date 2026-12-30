@@ -1,0 +1,152 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the original USA port's rendering, navigation, warp or event-state evidence. Host behavior and original-game interpretation are kept distinct.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofdq-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the original USA port's rendering, navigation, warp or event-state evidence. Host behavior and original-game interpretation are kept distinct.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofdq-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bot/fairy_door.bot",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bot/fairy_door.bot",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the original USA port's rendering, navigation, warp or event-state evidence. Host behavior and original-game interpretation are kept distinct.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofdq-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "canonicalUrl": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "result": "Guide mirror inspected",
+    "statusCode": null,
+    "reason": "Read the signed Final FAQ and its scoring bands. Kouli is the author; CheatCodes.com is the host. Ambiguous endpoints retained.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "kouli-dratio",
+    "method": "Direct page retrieval after original endpoint failure."
+  },
+  {
+    "originalUrl": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "canonicalUrl": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "result": "Guide mirror inspected",
+    "statusCode": null,
+    "reason": "Read the signed USA v2.0 guide and SOL sections. Author's request for GameFAQs-only hosting and unconfirmed Restart testimony retained.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "brian-watters-dratio",
+    "method": "Direct page retrieval."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "result": "Partial read followed by access failures",
+    "statusCode": null,
+    "reason": "Introduction, author/version history and initial FAQ were readable. Later direct and section/find requests failed; later job details were not treated as reviewed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bierbrauer-colony",
+    "method": "Initial direct retrieval; subsequent direct and targeted-section retries."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/20342",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/20342",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "Kouli original endpoint failed directly, via index link and print-query retry. Inspected mirror supplies the public record; original-host detailed text was not reviewed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/58804",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/58804",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "Brian Watters original endpoint failed via its actual guide-index link. Signed mirror inspected; no permission to mirror text inferred.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/24570",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/24570",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "DavidK5 original walkthrough failed via index and print-query retry; no new mechanics attributed from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/21839",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/21839",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "Cyril original walkthrough failed direct retrieval; guide-specific colony claims not adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22056",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22056",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "Raiu Dragon/Scenario Overlay FAQ failed via guide index; no detailed SOL rule adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/32435",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/32435",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "DeeBlackthorne Scenario Overlay Guide failed via guide index; no detailed transfer rule adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/64495-breath-of-fire-v-d.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire5/faqs/64495-breath-of-fire-v-d.html",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "DavidK5 walkthrough mirror failed two direct attempts despite indexed excerpts; not added as a confirmed resource.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "Ant Colony mirror failed direct retrieval; no additional job-table content taken from indexed excerpts.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://breathoffire.neoseeker.com/wiki/D-Ratio_%28Dragon_Quarter%29",
+    "canonicalUrl": "https://breathoffire.neoseeker.com/wiki/D-Ratio_%28Dragon_Quarter%29",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "Direct wiki retrieval failed. Its indexed timing table was not used to fill original-guide ambiguities.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/561476-breath-of-fire-dragon-quarter/12040799",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/561476-breath-of-fire-dragon-quarter/12040799",
+    "result": "Inaccessible through the available retrieval route",
+    "statusCode": null,
+    "reason": "Board FAQ direct retrieval failed; indexed claim about conditional Kokon timer exclusion remains a lead, not reviewed discussion evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page or index-link retrieval; no reliable HTTP status exposed."
+  }
+]

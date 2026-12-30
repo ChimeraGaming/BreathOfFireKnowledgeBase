@@ -77,10 +77,11 @@
     "sources": [
       "https://psxdatacenter.com/games/J/B/SLPS-00990.html",
       "https://rrpg.jp/breath_of_fire_3/",
-      "https://www.bofworld.com/sorties-breath-of-fire-iii"
+      "https://www.bofworld.com/sorties-breath-of-fire-iii",
+      "https://www.famitsu.com/news/201508/13085819.html"
     ],
     "verifiedOn": "2026-12-30",
-    "notes": "Date agrees between RRPG and BOFWorld. PSX Data Center displays 9 November 1997, which conflicts; retain the discrepancy for primary catalog follow-up. Executable revision was not independently inspected."
+    "notes": "Capcom history carried by Famitsu supports September 11, 1997. The conflicting PSX Data Center date remains noted; no executable was compared."
   },
   {
     "id": "psx-jp-best",
@@ -106,7 +107,7 @@
       "https://www.psxdatacenter.com/games/J/B/SLPM-86720.html"
     ],
     "verifiedOn": "2026-12-30",
-    "notes": "Physical package and date documented by the university catalog and corroborated by PSX Data Center. Binary equivalence to SLPS-00990 is unknown."
+    "notes": "RCGS confirms SLPM 86720 and December 21, 2000, citing a MediaWorks catalogue for the date. Packaging evidence does not prove binary equivalence."
   },
   {
     "id": "psx-pal-en",
@@ -374,5 +375,32 @@
     ],
     "verifiedOn": "2026-12-30",
     "notes": "Release day is confirmed by the publisher announcement. This is a PSP release, not evidence of a PSOne Classics edition. Current purchase availability and executable relationship to the European PSP edition were not checked."
+  },
+  {
+    "id": "pc-cn",
+    "name": "PC mainland China - simplified Chinese",
+    "platform": "PC",
+    "region": "Mainland China",
+    "releaseDate": "2001-05-24",
+    "publisher": "Ubisoft (named mainland distributor)",
+    "developer": "Capcom (original game); PC conversion author not established by the launch report",
+    "serial": null,
+    "revision": null,
+    "language": "Simplified Chinese",
+    "executable": null,
+    "fileStructure": "The contemporary report lists one CD; filenames and archive structure remain unknown.",
+    "gameplayDifferences": null,
+    "technicalDifferences": null,
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "sources": [
+      "https://games.sina.com.cn/newgames/0105/05235078.shtml",
+      "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+      "https://games.sina.com.cn/zhuanqu/ubisoft/ubinews/index26.shtml"
+    ],
+    "verifiedOn": "2026-12-30",
+    "notes": "A pre-launch notice and later on-sale report support this date. They do not establish the separate Taiwan date or executable."
   }
 ]

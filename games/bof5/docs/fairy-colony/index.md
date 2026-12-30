@@ -1,0 +1,32 @@
+# [1800] Ant Colony
+
+Dragon Quarter's colony uses its own systems. III's Fairy Village formulas, save offsets and job counters do not establish this game's behavior.
+
+## [1801] Original player research
+
+Jim Bierbrauer's Ant Colony FAQ, version 2 dated 2003-03-23, is listed under Arc_Baltic on GameFAQs. Its body identifies the author and earlier screen names. The inspected introduction and FAQ describe opening the laboratory's fairy door and reaching the colony. Its index covers excavation, shops, research, banking, training and other jobs. [Original FAQ](https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003).
+
+Its answer about a twenty-ant limit is explicitly tentative. This guide does not turn that estimate into a verified population cap. The page was readable once in this pass; follow-up requests failed, so unreviewed later job tables remain outside the inspected scope.
+
+## [1802] A source-linked entrance sequence
+
+The Bozos' USA port notes connect an optional fairy-door sequence to area X02F, chapter 17 in their route. Their bot script proceeds through the door dialogue and reaches colony area `0x2000`. The source says the colony's first visit sets story flag `0x40A`, after which the door is no longer handled as that event line. [Route notes, story bot](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md), [`fairy_door.bot`](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bot/fairy_door.bot).
+
+This is an upstream source/report relationship. The route script enables an HP cheat and is not an unmodified retail reproduction. Its chapter labels, coordinates and flag association belong to the cited USA research, not every regional release.
+
+The bot's general flag handler addresses story words from `0x00766AC0`, using word index `n >> 5` and bit `n & 31`. That records the source's coordinate convention; it does not independently establish the flag's save-file position. [`flag` branch](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp), [event-state reference](../scripting/index.md#2001).
+
+## [1803] Separate levels of evidence
+
+| Question | Current evidence |
+| --- | --- |
+| Original creator and guide history | Signed FAQ body and version history |
+| A concrete entrance route | USA port notes and explicit bot sequence |
+| A named event marker | Upstream association with `0x40A` |
+| Population limit | An explicitly tentative FAQ estimate |
+| Job formulas and progression timing | Not established from an original routine in this pass |
+| Exact save/SOL persistence | Requires the colony structures and transfer calls |
+
+A public script can help locate the next source question without proving all the surrounding mechanics. No colony simulator, reconstruction, job formula or copied colony map is supplied.
+
+[Ranking and SOL](../combat/ranking-and-sol.md) | [Research](../research/index.md) | [Master index](../master-index.md)

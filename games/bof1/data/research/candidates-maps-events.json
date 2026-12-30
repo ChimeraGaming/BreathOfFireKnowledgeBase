@@ -1,0 +1,30 @@
+[
+  {
+    "originalUrl": "https://api.github.com/repos/ChimeraGaming/PixelNavigator/git/trees/183ef1b58cb14e33775f539ab59e9f3109f71ae1?recursive=1",
+    "canonicalUrl": null,
+    "result": "Transport closed during recursive tree request",
+    "statusCode": null,
+    "reason": "The bulk request failed without a usable status. Targeted source searches and pinned-file reads subsequently succeeded.",
+    "method": "Repository metadata request, followed by narrower source requests",
+    "checkedOn": "2026-12-30",
+    "resourceId": "pixelnavigator-bof1-gba"
+  },
+  {
+    "originalUrl": "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08038AB4.c",
+    "canonicalUrl": null,
+    "result": "Exact pinned source path not found",
+    "statusCode": 404,
+    "reason": "The caller declares this helper, but this src path is absent at the pin. No conclusion about other fragments or the original routine.",
+    "method": "Pinned source-path request and tree inspection",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "canonicalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "result": "Unreviewed historical map-editor request",
+    "statusCode": null,
+    "reason": "Search excerpt describes requested tools, not a demonstrated editor. Original discussion not inspected and not published as a confirmed resource.",
+    "method": "Search lead only",
+    "checkedOn": "2026-12-30"
+  }
+]

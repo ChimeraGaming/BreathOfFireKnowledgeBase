@@ -36,6 +36,12 @@
     "status": "published"
   },
   {
+    "id": "0900",
+    "title": "Maps and World Data",
+    "path": "maps/index.md",
+    "status": "published"
+  },
+  {
     "id": "1200",
     "title": "Combat",
     "path": "combat/index.md",
@@ -45,6 +51,12 @@
     "id": "1900",
     "title": "Save Data",
     "path": "save-data/index.md",
+    "status": "published"
+  },
+  {
+    "id": "2000",
+    "title": "Events and Scripting",
+    "path": "scripting/index.md",
     "status": "published"
   },
   {

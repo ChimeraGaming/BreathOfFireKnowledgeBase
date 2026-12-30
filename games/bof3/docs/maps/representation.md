@@ -112,4 +112,4 @@ The source snapshots differ in naming and completeness. The recovered area heade
 
 In particular, scroll-related ranges disagree within the upstream documentation; record operands and some draw conditions need further tracing; Studio's documented exit destinations remain unresolved; and actor markers do not establish decoded sprite rendering. See the [tool comparison](../tools/comparison.md) for implementation-specific limits.
 
-No original area was extracted or rendered for this research task. Retail comparison evidence would need to identify its release, AREA archive, required uploads/palettes, and original scene/camera. The existing tools' editing and export claims remain attributed to their own documented scope; this repository provides the reference rather than a new implementation.
+Retail scene comparisons still need the exact release, AREA archive, palette/upload state and camera. The [tool comparison](../tools/comparison.md) records the editing and export support documented by each project's authors.

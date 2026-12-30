@@ -1,0 +1,29 @@
+[
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Controls",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Controls",
+    "result": "Access failed",
+    "statusCode": null,
+    "reason": "Direct page access returned an accessibility error without an HTTP status. Search excerpts were not used to establish controller bindings.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP documentation access"
+  },
+  {
+    "originalUrl": "https://glitch-in-the-herring.github.io/bof3-notes/",
+    "canonicalUrl": "https://glitch-in-the-herring.github.io/bof3-notes/",
+    "result": "Access failed",
+    "statusCode": null,
+    "reason": "Unconfirmed hosted-site URL could not be read. This does not invalidate the separately listed GitHub notes repository.",
+    "checkedOn": "2026-12-30",
+    "method": "HTTP documentation access"
+  },
+  {
+    "originalUrl": "https://github.com/loopyd/bof3-decompilation/blob/cbb5611f2f95a3c7535cbe24763b7530f89e2704/docs/specs/bof3-eu/04-map-geometry.md",
+    "canonicalUrl": "https://github.com/loopyd/bof3-decompilation/blob/cbb5611f2f95a3c7535cbe24763b7530f89e2704/docs/specs/bof3-eu/04-map-geometry.md",
+    "result": "Imported source inspected; original project unresolved",
+    "statusCode": null,
+    "reason": "The document identifies EU SLES_013.04 and bof3js/bof3-3d-maps origins, but supplies no original repository URL in the inspected text. Original-author provenance and runtime claims need separate verification; addresses were not adopted as USA facts.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source documentation review; searches for bof3js and bof3-3d-maps did not establish original repositories"
+  }
+]

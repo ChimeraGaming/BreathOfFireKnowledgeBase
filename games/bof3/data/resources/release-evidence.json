@@ -1,0 +1,66 @@
+[
+  {
+    "id": "famitsu-series-history",
+    "name": "Capcom series history carried by Famitsu",
+    "author": "Capcom (series history); Famitsu.com (publication)",
+    "originalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "category": "Release references",
+    "versions": [
+      "Japanese original PlayStation and PSP editions"
+    ],
+    "platforms": [
+      "Web reference"
+    ],
+    "description": "Publisher history lists the Japanese PlayStation and PSP release dates.",
+    "verification": "verified",
+    "status": "Historical reference",
+    "lastUpdate": "2015-08-13",
+    "license": "No reuse license established; original text remains with its rights holders.",
+    "downloads": "No downloads used.",
+    "sourceCode": null,
+    "documentation": "https://www.famitsu.com/news/201508/13085819.html",
+    "limitations": [
+      "Dates and packaging metadata do not establish executable equivalence.",
+      "No original game files were inspected."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.famitsu.com/news/201508/13085819.html"
+    ]
+  },
+  {
+    "id": "sina-pc-launch",
+    "name": "Chinese PC launch reports",
+    "author": "游民部落 (credited byline); Sina Games (host)",
+    "originalUrl": "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+    "canonicalUrl": "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+    "category": "Release references",
+    "versions": [
+      "Mainland Chinese PC release"
+    ],
+    "platforms": [
+      "Web reference"
+    ],
+    "description": "Contemporary Ubisoft distribution reports identify the simplified-Chinese PC release and a May 24, 2001 launch.",
+    "verification": "verified",
+    "status": "Historical reference",
+    "lastUpdate": "2001-05-29",
+    "license": "No reuse license established; original text remains with its rights holders.",
+    "downloads": "No downloads used.",
+    "sourceCode": null,
+    "documentation": "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+    "limitations": [
+      "Dates and packaging metadata do not establish executable equivalence.",
+      "No original game files were inspected."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://games.sina.com.cn/newgames/0105/05235078.shtml",
+      "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+      "https://games.sina.com.cn/zhuanqu/ubisoft/ubinews/index26.shtml"
+    ]
+  }
+]

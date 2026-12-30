@@ -1,0 +1,140 @@
+[
+  {
+    "id": "OPCODE-001",
+    "subject": "Action interpreter callers select different stream owners",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_wander.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_move.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_script_walk.c"
+    ],
+    "file": "include/area/map.h; src/engine/actor/motion/actor_wander.c; src/engine/actor/motion/actor_move.c; src/engine/party/party/party_script_walk.c",
+    "function": "Actor_RunRoute; Actor_ScrollScriptStep; Party_ScriptWalkRead",
+    "observation": "Actor_RunRoute selects AreaLoad.scripts by actor index. Actor_ScrollScriptStep selects camera_scripts and uses the scroll actor state. Party_ScriptWalkRead receives a packed pointer from field state. Timers/countdowns gate these caller paths before Script_Run.",
+    "method": "Traced source callers, opcode handlers and build-specific helper definitions; no script execution.",
+    "confidence": "High for the inspected source relationships; original runtime not reproduced.",
+    "limitations": [
+      "This is selected caller coverage, not every overlay's call graph.",
+      "The interpreter does not independently identify an area's streams."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offsets": [
+      "AreaLoad +0x10 scripts",
+      "AreaLoad +0x1C camera_scripts"
+    ]
+  },
+  {
+    "id": "OPCODE-002",
+    "subject": "Flow consumption and action waits have different cursor behavior",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/script_run.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_flow.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_wait.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_motion.c"
+    ],
+    "file": "src/engine/actor/script/script_run.c; src/engine/actor/ops/script_ops_flow.c; src/engine/actor/ops/script_ops_wait.c; src/engine/actor/ops/script_ops_motion.c",
+    "function": "Script_Run; Script_OpsUpdateFlow; Script_OpsRunWait; Script_OpsRunMotion",
+    "observation": "Script_Run publishes g_ScriptState, consumes flow/variable/sound-request operations, dispatches an action and increments the cursor. Action handlers can decrement it to hold the current instruction. Flow 0x0B resets to zero within the flow loop; action 0xFF holds position. The flow iteration budget exists only in PORT code.",
+    "method": "Traced source callers, opcode handlers and build-specific helper definitions; no script execution.",
+    "confidence": "High for the inspected source relationships; original runtime not reproduced.",
+    "limitations": [
+      "One call is not necessarily one instruction or one fixed duration.",
+      "Neither 0x0B nor 0xFF is a universal file terminator.",
+      "Portable loop yielding is not original retail protection."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "OPCODE-003",
+    "subject": "Direct consumers refine selected opcode names and lengths",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/ops.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_wait.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_control.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_motion.c"
+    ],
+    "file": "src/engine/actor/ops/ops.h; src/engine/actor/ops/script_ops_wait.c; src/engine/actor/ops/script_ops_control.c; src/engine/actor/ops/script_ops_motion.c",
+    "function": "Script_OpsRunWait; Script_OpsRunControl; Script_OpsRunMotion",
+    "observation": "D4 reads three signed big-endian words into angle/turn-ramp fields and a timer; zero timer assigns immediately. E9 reads through operand 8, despite its seven-byte comment. F4 normalizes zero timer to one, derives z velocity and clears x/y velocities. E2 writes a word to message_id.",
+    "method": "Traced source callers, opcode handlers and build-specific helper definitions; no script execution.",
+    "confidence": "High for the inspected source relationships; original runtime not reproduced.",
+    "limitations": [
+      "Recovered operation names are not independent gameplay tests.",
+      "Nominal lengths include the outer dispatcher increment and can be affected by control behavior.",
+      "No original instruction stream was decoded or run locally."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "OPCODE-004",
+    "subject": "Instruction boundaries can depend on callbacks and handler-specific lengths",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/script_labels.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/ops.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_appearance.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/docs/area-program.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_CellScripts.inc.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_SkipScriptIfAdultRyu.inc.c"
+    ],
+    "file": "src/engine/actor/script/script_labels.c; src/engine/actor/ops/ops.h; src/engine/actor/ops/script_ops_appearance.c; docs/area-program.md; src/overlays/area/shared/Area_CellScripts.inc.c; src/overlays/area/shared/Area_SkipScriptIfAdultRyu.inc.c",
+    "function": "Script_FindLabel; Script_CallArea; Area_TurnAtCell; Area_SkipScriptIfAdultRyu",
+    "observation": "Label search special-cases 0E/0F and F8 lengths. The upstream area-program analysis reports a C1 length-table discrepancy; its handler reads three operands and advances four total bytes. The shared callback state permits cursor changes: Area_TurnAtCell adds two on a fallback path, and Area_SkipScriptIfAdultRyu conditionally adds three.",
+    "method": "Traced source callers, opcode handlers and build-specific helper definitions; no script execution.",
+    "confidence": "High for the inspected source relationships; original runtime not reproduced.",
+    "limitations": [
+      "The upstream parsing percentages were not rerun.",
+      "Shared callback definitions do not establish all area-table slot bindings or actual caller streams.",
+      "A complete self-contained opcode-length table is not supplied."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "AreaLoad +0x3C callback table"
+  },
+  {
+    "id": "OPCODE-005",
+    "subject": "Scenario callback fallbacks use different sign and zero tests",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_update.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_step_blocked.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_call.c"
+    ],
+    "file": "src/engine/state/mode/game_scenario_update.c; src/engine/area/collision/area_step_blocked.c; src/engine/state/mode/game_scenario_call.c",
+    "function": "Game_ScenarioDispatchRecord; Area_IsStepBlocked; Area_TestStepHooks; Game_ScenarioCall",
+    "observation": "Game_ScenarioDispatchRecord selects an object handler on message_id bit 0x4000, otherwise the scenario record handler, then clears callback_index to 0xFF. Step wrappers fall back on zero. Game_ScenarioCall falls back for null/negative optional call results, but maps a nonnegative result to one.",
+    "method": "Traced source callers, opcode handlers and build-specific helper definitions; no script execution.",
+    "confidence": "High for the inspected source relationships; original runtime not reproduced.",
+    "limitations": [
+      "Callback results must be interpreted in their own wrapper.",
+      "No complete scenario/area handler catalogue is asserted.",
+      "These compiled callbacks are not map-bundle opcodes."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "OPCODE-006",
+    "subject": "Portable guards and value readers must not be transferred to retail semantics",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/ops.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/script_labels.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/script_read_value.c"
+    ],
+    "file": "include/platform/bounds.h; include/platform/port.h; src/engine/actor/ops/ops.h; src/engine/actor/script/script_labels.c; src/engine/actor/script/script_read_value.c",
+    "function": "Script_CallArea; Script_FindLabel; Script_ReadValue",
+    "observation": "ReturnIfNull and out-of-bounds early-return helpers become no-ops in matching builds. Callback null tests and zero-length label rejection are portable-only. Script_ReadValue selector 12 reads the first little-endian word of event flags; the vital-item value selector returns constant one, unlike a general inventory test.",
+    "method": "Traced source callers, opcode handlers and build-specific helper definitions; no script execution.",
+    "confidence": "High for the inspected source relationships; original runtime not reproduced.",
+    "limitations": [
+      "Source spelling alone does not establish malformed-stream rejection in the retail build.",
+      "Setup predicates use a separate reader and operands.",
+      "No retail malformed-input experiment or regional comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

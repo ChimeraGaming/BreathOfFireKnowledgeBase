@@ -57,4 +57,10 @@ The listed contributors are Alb_a_tort, aquamario, Exeko, Inexpugnable, Jojo_le_
 
 Further IV-specific translation tools and original PC format research remain open leads. No generic tool is presented as IV-compatible merely because it handles another Breath of Fire game.
 
+## [2206] Existing field map editor
+
+plaught-armor's Odin recompilation has an in-game field editor, distinct from its extraction tools. It edits existing collision cells, vertex/tile heights, texture fields and exit records, and saves `.edit` files for the port to apply on later map loads. The source defines the five editor tools and their controls. [Editor source](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin), [documented scope](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md).
+
+It does not add new tiles or models. Neighboring rooms held in a cached copy can remain unchanged until reloaded. No standalone original-disc export or independently tested retail patch is established. The separate `map-block` utility unpacks and repacks supported map-data parts; those source capabilities were read, not run. [Map-block source](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/map_block.odin), [map reference](../maps/index.md#0905).
+
 [Return to the master index](../master-index.md)

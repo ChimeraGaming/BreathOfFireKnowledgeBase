@@ -6,6 +6,6 @@
     "statusCode": null,
     "reason": "Search identified the historical New BoF3 hacking thread, but direct opening returned a tool access failure. No discussion, bit mapping or author claim was adopted from its search excerpt.",
     "checkedOn": "2026-12-30",
-    "method": "In-chat search followed by direct page open; the failure supplied no HTTP status"
+    "method": "search followed by direct page open; the failure supplied no HTTP status"
   }
 ]

@@ -1,0 +1,72 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read source relationships for worker selection, nickname storage, copy scheduling and matching/native guards.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller/definition review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read source relationships for worker selection, nickname storage, copy scheduling and matching/native guards.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller/definition review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read source relationships for worker selection, nickname storage, copy scheduling and matching/native guards.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller/definition review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read source relationships for worker selection, nickname storage, copy scheduling and matching/native guards.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller/definition review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu04/06/fairy_scene.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu04/06/fairy_scene.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read source relationships for worker selection, nickname storage, copy scheduling and matching/native guards.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller/definition review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read source relationships for worker selection, nickname storage, copy scheduling and matching/native guards.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller/definition review."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_remove.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_remove.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read source relationships for worker selection, nickname storage, copy scheduling and matching/native guards.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller/definition review."
+  }
+]

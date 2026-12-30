@@ -1,0 +1,39 @@
+[
+  {
+    "id": "pixelnavigator-bof1-gba",
+    "name": "Pixel Navigator: Breath of Fire GBA research",
+    "author": "ChimeraGaming",
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "category": "Map viewers and source research",
+    "versions": [
+      "GBA USA ABFE revision 0"
+    ],
+    "platforms": [
+      "Android companion; Python extraction source"
+    ],
+    "description": "Existing native map-table extractor, live scene reader and map catalog for the USA GBA version.",
+    "verification": "partial",
+    "status": "Source available; local runtime not tested",
+    "lastUpdate": "2026-12-27",
+    "license": "GPL-3.0 project source; linked game-derived resources retain their original rights",
+    "downloads": "https://github.com/ChimeraGaming/PixelNavigator/releases",
+    "sourceCode": "https://github.com/ChimeraGaming/PixelNavigator",
+    "documentation": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/ReverseEngineering/BreathOfFire.md",
+    "limitations": [
+      "lastUpdate is the inspected commit date, not a release date.",
+      "Only cited source paths reviewed; no app, extractor, cartridge or asset pack tested.",
+      "Existing extraction, viewing and warp controls do not establish a Porymap-style map editor.",
+      "Game-derived packs and original graphics were not retrieved or mirrored.",
+      "The catalog enumerates 496 IDs; it does not establish every-map physical testing."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffiregba/Bof1GbaState.java",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Romhacking/GBA/BOF1/MAPS.md",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/LICENSE"
+    ]
+  }
+]

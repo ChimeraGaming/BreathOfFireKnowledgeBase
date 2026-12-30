@@ -1,0 +1,50 @@
+[
+  {
+    "id": "HIST-001",
+    "subject": "Publisher history supports the Japanese original release date",
+    "version": "Japanese original PlayStation and PSP releases",
+    "source": [
+      "https://www.famitsu.com/news/201508/13085819.html"
+    ],
+    "observation": "Capcom history carried by Famitsu lists September 11, 1997 for PlayStation and August 25, 2005 for PSP.",
+    "limitations": [
+      "Does not identify executable revisions."
+    ],
+    "method": "Read the original published pages and their stated provenance.",
+    "confidence": "Documented publisher history, catalogue metadata or contemporary release report; not a runtime test",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "HIST-002",
+    "subject": "The budget packaging has catalogue-level identity evidence",
+    "version": "Japanese PlayStation the Best SLPM 86720",
+    "source": [
+      "https://collection.rcgs.jp/page/PACKAGE0004231"
+    ],
+    "observation": "RCGS identifies SLPM 86720 with December 21, 2000. Its date provenance cites a MediaWorks catalogue.",
+    "limitations": [
+      "Not a binary comparison."
+    ],
+    "method": "Read the original published pages and their stated provenance.",
+    "confidence": "Documented publisher history, catalogue metadata or contemporary release report; not a runtime test",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "HIST-003",
+    "subject": "Contemporary reporting identifies the mainland Chinese PC release",
+    "version": "Simplified-Chinese mainland PC edition",
+    "source": [
+      "https://games.sina.com.cn/newgames/0105/05235078.shtml",
+      "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+      "https://games.sina.com.cn/zhuanqu/ubisoft/ubinews/index26.shtml"
+    ],
+    "observation": "A Ubisoft distribution notice announces May 24, 2001; a later on-sale report repeats it and identifies PC and one-CD packaging. The archive dates that report May 29.",
+    "limitations": [
+      "The earlier notice says Taiwan follows; Taiwan dates need separate evidence.",
+      "Executable identity remains unknown."
+    ],
+    "method": "Read the original published pages and their stated provenance.",
+    "confidence": "Documented publisher history, catalogue metadata or contemporary release report; not a runtime test",
+    "verifiedOn": "2026-12-30"
+  }
+]

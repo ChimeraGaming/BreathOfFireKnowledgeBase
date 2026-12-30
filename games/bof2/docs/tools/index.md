@@ -37,4 +37,10 @@ A desktop editor, emulator Lua, ROM patcher, save parser and disassembly build a
 
 No binaries, game assets, patches or ROMs were fetched for this guide. An accessible source file establishes its implementation at that commit, not that the utility works on every named version. A license on one repository does not cover bundled third-party patches or Capcom data.
 
+## [2205] Map viewing and editing scope
+
+The checked sources include Omquark's SNES map-pointer proof of concept, the native port's Field Guide and ChimeraGaming's [European GBA extractor/live atlas](../assets/index.md#1004). These establish particular readers or viewers, not a visual map editor.
+
+Tony Hedstrom's original listings describe supported value editing, without establishing map painting or map export in this review. No Porymap-style II map editor was confirmed among the checked resources. Additional original tools may exist; unsuccessful searches do not establish absence.
+
 [Research gaps](../research/index.md#2503) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

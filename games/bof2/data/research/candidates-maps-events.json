@@ -1,0 +1,30 @@
+[
+  {
+    "originalUrl": "https://www.jeffludwig.com/bof2/download.php",
+    "canonicalUrl": "https://www.jeffludwig.com/bof2/download.php",
+    "result": "Original author page inspected; package unchecked",
+    "statusCode": 200,
+    "reason": "Target and revision are documented; no IPS archive or altered image retrieved.",
+    "method": "Original release page and release-list comparison",
+    "checkedOn": "2026-12-30",
+    "resourceId": "fresh-fire-bof2-gba"
+  },
+  {
+    "originalUrl": "https://www.zeldix.net/t2423-breath-of-fire-ii",
+    "canonicalUrl": "https://www.zeldix.net/t2423-breath-of-fire-ii",
+    "result": "Unreviewed debug-viewer discussion lead",
+    "statusCode": null,
+    "reason": "Search excerpt mentions an original-game debug map viewer. Original post not reviewed; viewing does not establish map editing.",
+    "method": "Search lead only",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/hacks/6517/",
+    "canonicalUrl": null,
+    "result": "Access error on a candidate patch URL",
+    "statusCode": null,
+    "reason": "No substantive page retrieved. Association with a portrait patch remains unconfirmed; this is not a public resource record.",
+    "method": "Direct candidate-page request",
+    "checkedOn": "2026-12-30"
+  }
+]

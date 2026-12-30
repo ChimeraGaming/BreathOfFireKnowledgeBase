@@ -2,7 +2,7 @@
 
 This chapter consolidates existing research on the game's map representation and the tools that inspect it. It credits source authors and distinguishes documented formats from untested rendering claims.
 
-Read the [area representation](representation.md) for exact block and header layouts, the [EMI format](../file-formats/emi.md) for archive boundaries, and the [tool comparison](../tools/comparison.md) for existing editing/viewing workflows.
+Read the [area representation](representation.md) for block/header layouts, [collision, height and camera](runtime.md) for runtime readers and callers, the [EMI format](../file-formats/emi.md) for archive boundaries, and the [tool comparison](../tools/comparison.md) for existing workflows.
 
 ## [0901] Existing implementations
 

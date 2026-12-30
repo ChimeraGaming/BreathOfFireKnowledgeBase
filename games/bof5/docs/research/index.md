@@ -18,6 +18,8 @@ Every public [resource record](../resources/index.md) retains its author, versio
 
 ## [2502] Findings
 
+Further source consolidation covers [D-Ratio and SOL](../combat/ranking-and-sol.md), [colony entrance evidence](../fairy-colony/index.md), [story words and conditional warps](../scripting/index.md), and [model drawing](../graphics/index.md). These add source relationships without claiming complete scoring, colony or model-file specifications.
+
 <!-- findings -->
 
 ## [2503] Research gaps

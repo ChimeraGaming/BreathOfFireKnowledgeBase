@@ -14,6 +14,20 @@ Each guide brings together technical notes, game versions, existing projects and
 
 [Website](https://chimeragaming.github.io/BreathOfFireKnowledgeBase/)
 
+## Map editors
+
+<!-- map-editors:start -->
+| Game | Map editor | Description |
+| --- | --- | --- |
+| Breath of Fire I | Still looking | No map editor documented yet. |
+| Breath of Fire II | Still looking | No map editor documented yet. |
+| Breath of Fire III | [BOF3 Tools / Studio](https://github.com/raulcorreia7/bof3-tools) | By Raúl Correia and contributors. Edits terrain heights, cell codes, tiles and actor placements through project and output files. |
+| Breath of Fire IV | [bof4-recomp field editor](https://github.com/plaught-armor/bof4-recomp) | By plaught-armor. Edits existing cells, heights, tiles, textures and exits inside the native port; saves changes as .edit files. |
+| Breath of Fire V: Dragon Quarter | Still looking | No map editor documented yet. |
+<!-- map-editors:end -->
+
+Tool support depends on the game version. Follow each guide for source details and limitations.
+
 Original code is MIT; documentation is CC BY 4.0. See [LICENSE](LICENSE). This is an unofficial project. Breath of Fire belongs to Capcom. No game files are included.
 
 [Contributing](CONTRIBUTING.md)
@@ -30,11 +44,14 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Almagest | [Spell Name Update v1.1 release notes](https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html) |
 | Almar's Guides | [Breath of Fire Guides and Walkthroughs](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/) |
 | Breath of Fire World contributors | [Breath of Fire World release reference](https://www.bofworld.com/sorties-breath-of-fire-iii) |
+| Brian Watters; SuperCheats hosts this copy | [D-Ratio Guide v2.0 (inspected mirror)](https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt) |
 | Brisma (Manuel Valentino) | [Brisma's Breath of Fire III translation tool](https://github.com/brisma/bof3-translation-tool) |
 | CRHack; hacking/tools by kipy; full team on patch page | [CRHack French translation](https://traf.romhack.org/?aff=coms&p=patchs&pid=602) |
 | Capcom | [Capcom Japanese Breath of Fire III product page](https://www.capcom-games.com/product/ja-jp/breathoffire3/) |
+| Capcom (series history); Famitsu.com (publication) | [Capcom series history carried by Famitsu](https://www.famitsu.com/news/201508/13085819.html) |
 | Capcom and GOG | [Breath of Fire IV on GOG](https://www.gog.com/en/game/breath_of_fire_iv), [Breath of Fire IV on Steam](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/) |
 | Capcom; Capkel | [North American PSP digital-release announcement](https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn) |
+| ChimeraGaming | [Pixel Navigator: Breath of Fire GBA research](https://github.com/ChimeraGaming/PixelNavigator), [Pixel Navigator: Breath of Fire II GBA research](https://github.com/ChimeraGaming/PixelNavigator) |
 | ChimeraGaming and contributors | [PixelNavigator: existing BoF III map research](https://github.com/ChimeraGaming/PixelNavigator) |
 | Creator not confirmed; shared by u/DeathVoid | [BoF3Toolkit stat and leveling planner](https://boemworscht.de/bof3toolkit/) |
 | DHverso | [Dragon Quarter Brazilian Portuguese translation](https://github.com/dhverso/breath-of-fire-5-ps2-ptbr) |
@@ -44,8 +61,11 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | GlitchedDragon-dev | [BoF3 Data Documentation](https://glitcheddragon-dev.github.io/BoF3-Data-Doc/) |
 | Impress GAME Watch; Osamu Takizawa | [PSP release and bonus announcement reporting](https://game.watch.impress.co.jp/docs/20050629/capcom.htm) |
 | Jeff 'Cosmos' Vughs; comments thank Gorash, Enhasa and the SDA community | [Dragon Quarter segmented-route technical comments](https://speeddemosarchive.com/BreathOfFire5.html) |
+| Jeff Ludwig (ludmeister) | [Breath of Fresh Fire](https://www.jeffludwig.com/bof2/download.php) |
+| Jim Bierbrauer; GameFAQs lists the guide under Arc_Baltic | [Ant Colony FAQ v2](https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003) |
 | Jonathan Metts / Nintendo World Report | [Breath of Fire II GBA hands-on preview](https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance) |
 | Kevin Kline (kerokline) and contributors | [Breath of Fire III PC Port (bof3x)](https://github.com/kerokline/BreathOfFire3PCPort), [Breath of Fire III Recompiled (kerokline)](https://github.com/kerokline/BreathOfFire3Recomp) |
+| Kouli (Ken); CheatCodes.com hosts this copy | [Kouli's D-Ratio FAQ (inspected mirror)](https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/) |
 | Lucasifium and contributors | [Universal Save Editor: Breath of Fire Tables](https://github.com/Lucasifium/universal-save-editor), [Universal Save Editor: Dragon Quarter layout](https://github.com/Lucasifium/universal-save-editor) |
 | Lucasifium; Almar's Guides credited for Action Replay address facts | [Universal Save Editor: Breath of Fire II layouts](https://github.com/Lucasifium/universal-save-editor) |
 | Lucasifium; IV layout and names credited to Red Herring | [Universal Save Editor: Breath of Fire IV](https://universalsaveeditor.com/breath-of-fire-iv-save-editor/) |
@@ -101,6 +121,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | vinheim3 repository contributors | [Breath of Fire Browser Randomizer](https://github.com/vinheim3/randomizers) |
 | watto studios | [Game Extractor: Breath of Fire 4 PC DAT plugin](https://www.watto.org/game_extractor.html) |
 | wgolling | [BreathOfFire3Notes route and run tracker](https://github.com/wgolling/BreathOfFire3Notes) |
+| 游民部落 (credited byline); Sina Games (host) | [Chinese PC launch reports](https://games.sina.com.cn/newgames/0105/05295149.shtml) |
 <!-- credits:end -->
 
 A I e x (Alex Eagleson) wrote the printed guide used as a [layout reference](https://i.redd.it/ft55zfzw5x341.jpg). Its image and text are not included in this project.

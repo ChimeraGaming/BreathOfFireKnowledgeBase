@@ -1,0 +1,74 @@
+[
+  {
+    "originalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201508/13085819.html",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read original release evidence and distinguished packaging dates from executable compatibility.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct page review."
+  },
+  {
+    "originalUrl": "https://collection.rcgs.jp/page/PACKAGE0004231",
+    "canonicalUrl": "https://collection.rcgs.jp/page/PACKAGE0004231",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read original release evidence and distinguished packaging dates from executable compatibility.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct page review."
+  },
+  {
+    "originalUrl": "https://games.sina.com.cn/newgames/0105/05235078.shtml",
+    "canonicalUrl": "https://games.sina.com.cn/newgames/0105/05235078.shtml",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read original release evidence and distinguished packaging dates from executable compatibility.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct page review."
+  },
+  {
+    "originalUrl": "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+    "canonicalUrl": "https://games.sina.com.cn/newgames/0105/05295149.shtml",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read original release evidence and distinguished packaging dates from executable compatibility.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct page review."
+  },
+  {
+    "originalUrl": "https://games.sina.com.cn/zhuanqu/ubisoft/ubinews/index26.shtml",
+    "canonicalUrl": "https://games.sina.com.cn/zhuanqu/ubisoft/ubinews/index26.shtml",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read original release evidence and distinguished packaging dates from executable compatibility.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct page review."
+  },
+  {
+    "originalUrl": "https://www.mobygames.com/game/3987/breath-of-fire-iii/releases/",
+    "canonicalUrl": "https://www.mobygames.com/game/3987/breath-of-fire-iii/releases/",
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Search result was available, but the full original page could not be retrieved. Do not adopt detailed claims from the excerpt.",
+    "checkedOn": "2026-12-30",
+    "method": "Search and direct page request."
+  },
+  {
+    "originalUrl": "https://www.mobygames.com/forum/game/3987/thread/268838/breath-of-fire-iii-pal-chinese-release-date-source/",
+    "canonicalUrl": "https://www.mobygames.com/forum/game/3987/thread/268838/breath-of-fire-iii-pal-chinese-release-date-source/",
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Search result was available, but the full original page could not be retrieved. Do not adopt detailed claims from the excerpt.",
+    "checkedOn": "2026-12-30",
+    "method": "Search and direct page request."
+  },
+  {
+    "originalUrl": "https://www.pcgamingwiki.com/wiki/Breath_of_Fire_III",
+    "canonicalUrl": "https://www.pcgamingwiki.com/wiki/Breath_of_Fire_III",
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Search result was available, but the full original page could not be retrieved. Do not adopt detailed claims from the excerpt.",
+    "checkedOn": "2026-12-30",
+    "method": "Search and direct page request."
+  }
+]

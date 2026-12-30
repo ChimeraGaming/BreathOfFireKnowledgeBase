@@ -1,0 +1,102 @@
+[
+  {
+    "id": "FAIRY-021",
+    "subject": "Saved jobs and visible workers use separate indexes",
+    "version": "Breath of Fire III USA PlayStation source reconstruction; matching and native branches distinguished",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c"
+    ],
+    "observation": "Fairy_StartJobs scans 60 saved rows; room assignments use assignment minus one, then a per-room worker count. Hunting has no actor-spawn branch. Actor vars[2] retains the saved row, and resource selection uses that row modulo six.",
+    "method": "Read pinned source by Raúl Correia and contributors, including callers and build-specific helper definitions.",
+    "confidence": "Direct source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save or malformed input was tested.",
+      "Regional and PSP name encodings and layouts remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-022",
+    "subject": "Nickname selection maps an active-list ordinal to a saved row",
+    "version": "Breath of Fire III USA PlayStation source reconstruction; matching and native branches distinguished",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c"
+    ],
+    "observation": "Fairy_FindActiveJob walks active records in ascending row order and returns the requested active-list position, or 0xFF if absent. The displayed selection is not a persistent row identifier.",
+    "method": "Read pinned source by Raúl Correia and contributors, including callers and build-specific helper definitions.",
+    "confidence": "Direct source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save or malformed input was tested.",
+      "Regional and PSP name encodings and layouts remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-023",
+    "subject": "Suggested nicknames combine two text-bank fragments",
+    "version": "Breath of Fire III USA PlayStation source reconstruction; matching and native branches distinguished",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h"
+    ],
+    "observation": "Fairy_GenerateName clears six scratch bytes and appends zero-terminated fragments selected with two six-bit draws from tables starting at message indexes 496 and 560. Fairy and party-member confirmation paths call it; it does not generate statistics.",
+    "method": "Read pinned source by Raúl Correia and contributors, including callers and build-specific helper definitions.",
+    "confidence": "Direct source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save or malformed input was tested.",
+      "Regional and PSP name encodings and layouts remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-024",
+    "subject": "Fairy names and party-member names have different padding",
+    "version": "Breath of Fire III USA PlayStation source reconstruction; matching and native branches distinguished",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c"
+    ],
+    "observation": "Fairy_ApplyFairyName writes five bytes and changes each zero scratch byte to 0xFF. Its old-name display removes trailing 0xFF padding in a temporary buffer. Fairy_ApplyMemberName copies five bytes directly into the joined character name.",
+    "method": "Read pinned source by Raúl Correia and contributors, including callers and build-specific helper definitions.",
+    "confidence": "Direct source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save or malformed input was tested.",
+      "Regional and PSP name encodings and layouts remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-025",
+    "subject": "Copy requests reject unsellable inputs before scheduling",
+    "version": "Breath of Fire III USA PlayStation source reconstruction; matching and native branches distinguished",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu04/06/fairy_scene.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_remove.c"
+    ],
+    "observation": "The selection stores an item index and category; the confirmation refuses ITEM_UNSELLABLE. Starting calls Item_Remove for one unit, sets pending nibble 0x10 and stamps the battle anchor without checking removal success. Item_Remove returns false for an absent item or insufficient quantity.",
+    "method": "Read pinned source by Raúl Correia and contributors, including callers and build-specific helper definitions.",
+    "confidence": "Direct source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save or malformed input was tested.",
+      "Regional and PSP name encodings and layouts remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FAIRY-026",
+    "subject": "Native name bounds checks are absent from the matching build",
+    "version": "Breath of Fire III USA PlayStation source reconstruction; matching and native branches distinguished",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c"
+    ],
+    "observation": "BreakIfOob and ReturnIfOob are no-ops under MATCHING=1. Their non-matching definitions add guards, including the generated-name length check. Those guards cannot establish safe retail handling of malformed names.",
+    "method": "Read pinned source by Raúl Correia and contributors, including callers and build-specific helper definitions.",
+    "confidence": "Direct source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save or malformed input was tested.",
+      "Regional and PSP name encodings and layouts remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

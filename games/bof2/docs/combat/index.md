@@ -1,0 +1,54 @@
+# [1200] Combat
+
+This chapter records selected USA SNES battle-work fields and original-bug research, plus a separately scoped European GBA mod. It is not a complete damage, AI or status reference.
+
+## [1201] Runtime fighter fields
+
+rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c) identifies the first runtime enemy block at WRAM $7E:1400. Its selected record-relative fields are:
+
+| Offset | Source use |
+| --- | --- |
+| +$48 | Current HP, u16 |
+| +$4A | Maximum HP, u16 |
+| +$4C | Current AP, u16 |
+| +$4E | Maximum AP, u16 |
+| +$60 | Kuwadora phase byte in the relevant fight |
+| +$66 | Agility field |
+
+These battle-work offsets differ from the [32-byte ROM enemy records](../file-formats/index.md#0702). A field at an enemy's runtime offset is not necessarily shared by every save or initial-character record.
+
+## [1202] Reported original behavior and optional fixes
+
+The port's source describes these original mistakes and adds separately switchable replacements:
+
+| Subject | Source's original-code finding | Replacement behavior |
+| --- | --- | --- |
+| Agility Up | A computed doubled/capped value is overwritten by the old value | Store the computed value before that load |
+| Shaman luck | The bonus-addition step is an RTS | Add the selected bonus, capped at 255 |
+| Kuwadora | Low-HP phase selection tests X instead of the phase byte | Select action row $1C when phase bit 7 is set |
+| Babaruku | An HP choice reads the first party member instead of the enemy | Read enemy HP |
+| Guardian | Healing check compares an HP address constant rather than HP | Read the enemy's HP value |
+
+These are the original researcher's source explanations. The replacements are host hooks, not descriptions of unmodified gameplay. No bug case or fixed fight was run for this guide. [Functions and hook table](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c).
+
+The source's low-AP helper compares current AP with maximum AP shifted right three, using u16 values. Its discussion distinguishes wrong-byte/width behavior in particular enemy consumers. The helper itself does not prove that every enemy uses the same decision rule.
+
+## [1203] Keep hook coordinates explicit
+
+Selected hook PCs in the same source include CPU $C2:4989 for Agility Up, $C3:B4D1 for shaman luck and $C2:66CF for Kuwadora. These are USA SNES bus addresses. The port's options arm the hooks independently; optional bug fixes must not be silently folded into a base-game combat formula.
+
+The source's enemy-block reader and the [disassembly](../decompilation/index.md) provide different evidence: runtime field commentary and named/structured original code. A source comment about an intended action does not establish every target-selection condition.
+
+## [1204] European GBA Fresh Fire
+
+Jeff Ludwig, also credited as ludmeister, publishes [Fresh Fire](https://www.jeffludwig.com/bof2/download.php) for the European GBA release. His instructions exclude the USA GBA image. Version 1.0 revision 1 is dated December 29, 2011.
+
+His changelog reports changed dragon costs/damage, shaman combinations and character growth. These are mod behavior, not a retail formula reference. His [shaman notes](https://jeffludwig.com/bof2/shaman.php) separately describe bonuses based on natural stats at joining and explicitly retain uncertainty about luck. That GBA report does not independently confirm the SNES hook above.
+
+No patch or modded image was retrieved. Patch compatibility, exact altered instructions and comparison with a clean European game remain open.
+
+## [1205] Remaining combat questions
+
+Complete damage and resistance formulas, action ordering, all enemy behavior conditions, reward/drop comparisons and SNES/GBA differences remain unverified here. Current readers, optional fixes and a rebalance mod each need their own version scope.
+
+[Enemy ROM fields](../file-formats/index.md) | [Graphics and GBA resources](../assets/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

@@ -6,7 +6,7 @@ Contents: [method](#2501), [findings](#2502), [access log](#2503), [open work](#
 
 ## [2501] Scope and method
 
-Checked December 30, 2026, using in-chat web pages, GitHub metadata and pinned source files. No computer use, browser session, game-file processing, port build or gameplay test was performed.
+Checked December 30, 2026, against public documents, project metadata and pinned source files. No original game files, port build or gameplay test was used.
 
 | Source | Inspected pin or scope |
 | --- | --- |
@@ -24,6 +24,8 @@ Source review records a documented structure, a parser's behavior or a project's
 When original research and later tools agree, both are credited. When they differ, the disagreement stays visible: see the [EMI count width](../file-formats/index.md#0702), [party save-base wording](../save-data/index.md#1906) and [regional release dates](../releases/index.md#0302).
 
 ## [2502] Findings
+
+Additional references now cover [save-builder origins](../save-data/origins.md), [map blocks and editing scope](../maps/index.md), [field events](../scripting/index.md) and [enemy decisions](../combat/decisions.md). The older save-note discrepancy remains visible; identifying the game builder does not prove an arbitrary export's origin.
 
 <!-- findings -->
 

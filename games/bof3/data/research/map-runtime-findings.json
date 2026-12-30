@@ -1,0 +1,182 @@
+[
+  {
+    "id": "MAPRT-001",
+    "subject": "Cell behavior and packed clearance have separate readers",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_cell_get_code.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_width.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_cell_blocked.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h"
+    ],
+    "file": "src/engine/area/map/area_cell_get_code.c; src/engine/area/map/area_width.c; src/engine/area/collision/area_cell_blocked.c; include/platform/bounds.h",
+    "function": "Area_GetWidth; Area_CellGetCode; Area_CellIsBlocked",
+    "observation": "Area_GetWidth reads packed nibbles and explicitly returns zero outside dimensions. Area_CellGetCode reads the byte grid through GridReadU8, direct indexing in matching builds. Area_CellIsBlocked masks 0xF0 and blocks classes 0x10, 0x20, 0x30, 0x40, 0x50, 0xA0, 0xB0, 0xF0; it returns zero for the other inspected classes.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "A zero blocked-cell result does not settle height, occupancy, special movement or script hooks.",
+      "Recovered class names are upstream interpretations.",
+      "Portable grid guards are not retail checks."
+    ],
+    "verifiedOn": "2026-12-30",
+    "addresses": [
+      "exe/slus_004_22@0x80166CB0",
+      "emi/etc/game/00@0x801C6FD4",
+      "emi/etc/game/00@0x801A20F8"
+    ]
+  },
+  {
+    "id": "MAPRT-002",
+    "subject": "Ground sampling uses half-cell cases, not bilinear interpolation",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_height_sample.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h"
+    ],
+    "file": "src/engine/area/collision/area_height_sample.c; include/platform/port.h",
+    "function": "Area_HeightSample",
+    "observation": "Area_HeightSample clears the low 15 fractional bits of 16.16 x/y. Integer positions use opposite corner pair 1+2 times 16; one half-axis chooses the larger neighboring pair sum times 16; two half-axes choose the largest meeting corner times 32. Signed offset bytes participate when enabled.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "Initial cell bounds do not cover every neighboring half-cell read.",
+      "Neighbor-edge guards expand to no-ops in MATCHING=1.",
+      "No original corner grid was sampled locally."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "exe/slus_004_22@0x8015477C"
+  },
+  {
+    "id": "MAPRT-003",
+    "subject": "Height queries expose a discontinuity flag and direction-dependent difference",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_height_sample.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_is_step_too_high.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_walk_probe.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_walk_step.c"
+    ],
+    "file": "src/engine/area/collision/area_height_sample.c; src/engine/area/map/area_is_step_too_high.c; src/engine/party/party/party_walk_probe.c; src/engine/actor/motion/actor_walk_step.c",
+    "function": "Area_HeightGet; Area_IsStepTooHigh; Party_CheckWalkStep; Actor_StepWalk",
+    "observation": "Area_HeightGet returns height with scratch byte0 clear or a direction-dependent difference with that byte set. Midpoint and selected walk tests reject differences above 0x40. An exit-related actor case separately branches on absolute actor-z difference>= 0x81 when the sample is not a discontinuity. HeightRead wrappers enable then clear the state-dependent offset latch.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "Thresholds are internal values, not physical units.",
+      "The same function's value must be interpreted with its scratch flag.",
+      "Not every movement mode or area override is covered."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPRT-004",
+    "subject": "Step permission can be overridden by scenario and area code",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_walk_step.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_step_blocked.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_run_cell_hook.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/game_00.h"
+    ],
+    "file": "src/engine/actor/motion/actor_walk_step.c; src/engine/area/collision/area_step_blocked.c; src/engine/area/map/area_run_cell_hook.c; src/engine/game/00/game_00.h",
+    "function": "Actor_StepWalk; Area_IsStepBlocked; Area_TestStepHooks; Area_RunCellHook",
+    "observation": "Actor_StepWalk invokes Area_IsStepBlocked unless the scene-camera request is active. The wrapper calls scenario step_test, falling back to Area_RunCellHook on zero. A separate wrapper uses cell_test and Scene_RunReturnPointHook. Area_RunCellHook has return-point handling and a switch to selected area functions.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "No complete per-area override catalogue is supplied.",
+      "Callbacks can change active work state; wrappers restore the saved actor pointer.",
+      "No original walk or transition was executed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPRT-005",
+    "subject": "Reach and connectivity helpers use different return conventions",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_reach.c"
+    ],
+    "file": "src/engine/area/collision/area_reach.c",
+    "function": "Area_IsWithinReach; Area_CanStepBetween; Area_CanWalkBetween",
+    "observation": "Area_IsWithinReach returns 0 inside a strict axis-aligned box and 1 outside; each absolute delta must be less than (reach+other_reach+2)*0x8000. Area_CanStepBetween instead returns1 for accepted packed-grid connections. Area_CanWalkBetween tries greedy axis walks from both endpoint directions.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "The box is not a Euclidean radius.",
+      "Two greedy walks are not a general shortest-path search.",
+      "All packed class meanings and large-coordinate cases remain incomplete."
+    ],
+    "verifiedOn": "2026-12-30",
+    "addresses": [
+      "emi/etc/game/00@0x801C7498",
+      "emi/etc/game/00@0x801C7608",
+      "emi/etc/game/00@0x801C7824"
+    ]
+  },
+  {
+    "id": "MAPRT-006",
+    "subject": "Camera updates coordinate terrain-cache refill and field scheduling",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_frame.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_update.c"
+    ],
+    "file": "src/engine/area/map/area_frame.c; src/engine/camera/camera_update.c",
+    "function": "Area_RunFrame; Area_RunScenarioFrame; Area_RunLoadingFrame; Camera_Update",
+    "observation": "Field frames update scroll, party/actor interactions, camera and projected actors before drawing. Camera_Update refills edges when signed tile remainders reach 0x200 or fall below -0x1FF, then reindexes. Angle changes set three refreshes; moving state usually sets two. Desert of Death map uses a separate camera function.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "Update counters do not establish display frame rate.",
+      "Desert-specific camera logic was not traced.",
+      "No camera/render capture comparison was run."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPRT-007",
+    "subject": "Point projection and encounter framing need live camera state",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_matrix.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_set_encounter.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h"
+    ],
+    "file": "src/engine/camera/camera_matrix.c; src/engine/camera/camera_set_encounter.c; include/area/area.h",
+    "function": "Camera_SetMatrix; Camera_ProjectPoint; Camera_SetEncounter",
+    "observation": "Camera_SetMatrix rotates halved camera components and adds offsets plus 0x1194 to translated z. Camera_ProjectPoint uses (x/y>>9)-0x4000 and sign-reversed integer z/2 before RotTransPers. Encounter framing averages active enemy and party-placement height samples and quantizes their average to a multiple of 32.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "The translation constant alone is not a field-of-view value.",
+      "Projection-screen initialization and all camera modes remain open.",
+      "Static isometric previews do not establish matching live projection."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPRT-008",
+    "subject": "Manual look and scripted pans have distinct state machines",
+    "version": "PlayStation USA SLUS-00422; source b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_clock.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/scene.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_pan_angle.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_pan_zoom.c"
+    ],
+    "file": "src/engine/state/mode/game_clock.c; src/engine/state/mode/game_camera_look.c; include/sys/scene.h; src/engine/camera/camera_pan_angle.c; src/engine/camera/camera_pan_zoom.c",
+    "function": "Game_CameraOrbitByPad; Game_EaseCameraToRest; Camera_PanAngleStart; Camera_PanAngleEnd; Camera_PanZoomStep",
+    "observation": "Manual look reads FIELD_INPUT_VIEW and changes angles in steps of 22 under pre-step comparisons; release eases toward x=-682 and z=ANGLE_45. Scripted angle pans use an actor target/timer, set scenario flag 0x20, then snap, clear the flag and free the actor. PanZoom also adjusts camera z offset.",
+    "method": "Read the named source functions and their callers; compared matching and portable branches where applicable.",
+    "confidence": "High for the inspected source behavior; retail execution not independently reproduced.",
+    "limitations": [
+      "The configurable logical input mask is not an assertion of one physical controller mapping.",
+      "No wall-clock duration or zero-timer behavior is certified.",
+      "Other regional and PSP camera implementations were not compared."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

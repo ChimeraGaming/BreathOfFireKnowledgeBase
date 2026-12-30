@@ -1,12 +1,12 @@
-# [2530] Community, player and release audit
+# [2530] Community and Release Sources
 
 Verified on 2026-12-30 UTC. This is an initial survey. It establishes useful sources, existing implementations and unresolved questions; it is not a complete player database or a claim that every historical resource has been recovered.
 
-## [2531] Supplied discussions
+## [2531] Original discussions
 
-Both supplied Reddit short links resolved. The original posts and relevant visible comments were read. Collapsed reply branches were not exhaustively expanded.
+The original Reddit posts and relevant visible comments were reviewed. Further replies and linked projects remain useful leads.
 
-| Supplied identifier | Canonical discussion | Author | What it establishes |
+| Short-link identifier | Canonical discussion | Author | What it establishes |
 | --- | --- | --- | --- |
 | `QH9aBJZiTA` | [Decompilation and port discussion](https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/) | u/Scroutines | Links raulcorreia7's decompilation and engines, kerokline's PC port, and loopyd's separate work. Relevant replies describe bounded playthroughs and ongoing fixes. The discussion does not independently prove complete port fidelity. |
 | `3AP4p4C7ti` | [Custom dungeon preview](https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/) | u/Ok_Potential359 | Reports an experiment combining existing area assets, new placements and multiple floors. The author also reports unpredictable freezes and uncertain scene scripting. No general editor or reproducible source release was linked in the inspected text. |

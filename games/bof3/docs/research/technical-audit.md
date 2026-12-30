@@ -1,8 +1,8 @@
-# [2520] Technical resource audit
+# [2520] Technical Projects
 
-Verified: 2026-12-30 UTC. This audit inspects public source, documentation, license files, release listings and the committed progress report. No game disc was available to this research task. No native port, extractor, editor or retail comparison was executed. Feature statements below identify upstream documentation, not independent playtesting.
+Source references checked on 2026-12-30 UTC. These notes compare existing projects, their input requirements, reported matching progress and licenses. Their published capabilities are kept separate from original-game tests.
 
-## [2521] Candidate results
+## [2521] Source records
 
 The supplied `raulcorreia7/bof3` URL returned HTTP 404 from both GitHub and its repository API. That response cannot establish whether the name is removed, private or never existed. The accessible matching project is [bof3-decomp](https://github.com/raulcorreia7/bof3-decomp). The supplied status and wiki sites returned 200; their source repositories were also inspected. The remaining supplied technical repository URLs were accessible. GitHub resolves the lowercase `kerokline/breathoffire3recomp` spelling to [kerokline/BreathOfFire3Recomp](https://github.com/kerokline/BreathOfFire3Recomp).
 

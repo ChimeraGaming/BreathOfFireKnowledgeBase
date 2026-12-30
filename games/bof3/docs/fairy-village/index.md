@@ -12,6 +12,8 @@ The `vast_violence` randomizer's table definitions name Fairy gift/exploration t
 
 The [mechanics notes](mechanics.md) and [village state/save layout](state.md) trace food, population, research, construction, exploration and copy-shop code paths. Source interpretation and original-game tests are recorded separately.
 
+The [job, nickname and copy-request notes](jobs-and-names.md) connect saved jobs to visible workers, distinguish name padding from message termination, and trace the menu checks before a copy job begins.
+
 ## [1802] Mechanics research queue
 
 | Research group | Questions to trace |

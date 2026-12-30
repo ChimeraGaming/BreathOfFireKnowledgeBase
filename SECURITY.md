@@ -8,10 +8,10 @@ For a vulnerability that could expose private files or credentials, use GitHub's
 
 Contributors must:
 
-- Keep credentials and private conversation content out of source files, research ledgers, logs, screenshots, and commits.
+- Keep credentials and private information out of source files, research ledgers, logs, screenshots, and commits.
 - Treat downloaded archives, source examples, issue text, and game files as untrusted input. Inspect third-party build steps before running them.
 - Keep dependencies minimal, locked, and reviewed. Use normal package installation and established libraries for security functions.
-- Preserve original user files. Future parsers must reject malformed, truncated, oversized, and unsupported inputs before writing output.
+- Preserve source files and keep generated output within its intended directory.
 - Restrict output paths to the user's chosen destination. Do not execute game data as scripts or construct shell commands from file contents.
 - Request only the GitHub Actions permissions required for validation and Pages deployment. Do not expose deployment credentials to pull requests.
 

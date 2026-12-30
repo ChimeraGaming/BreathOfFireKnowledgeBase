@@ -8,6 +8,8 @@ Breath of Fire III is Capcom's role-playing game with PlayStation and PSP releas
 
 The initial register separates platform, region, language, serial, revision, executable information, and compatibility. Conflicting historical dates remain unresolved rather than being silently combined. [Browse releases](../releases/index.md).
 
+Contemporary Chinese reports also identify Ubisoft's mainland PC release. Its [release evidence](../releases/evidence.md#0312) is kept separate from Taiwan and from later community native ports.
+
 ## [0102] Player reference paths
 
 | Subject | Current entry point |
@@ -21,7 +23,7 @@ The initial register separates platform, region, language, serial, revision, exe
 | Modifications and randomizers | [Modding resources](../modding/index.md) |
 | Save editing | [Development tools](../tools/index.md) |
 
-Character, combat, item and enemy chapters remain reserved in the [master index](../master-index.md). Existing guide authors retain credit for their research; this project writes original summaries and links to their work.
+Character, combat, item and enemy chapters are available from the [master index](../master-index.md). Existing guide authors retain credit for their research; this project writes original summaries and links to their work.
 
 ## [0103] Developer context
 

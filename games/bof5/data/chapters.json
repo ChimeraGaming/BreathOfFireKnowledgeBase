@@ -36,15 +36,33 @@
     "status": "published"
   },
   {
+    "id": "1000",
+    "title": "Graphics and Model Drawing",
+    "path": "graphics/index.md",
+    "status": "published"
+  },
+  {
     "id": "1200",
     "title": "Combat and Progression",
     "path": "combat/index.md",
     "status": "published"
   },
   {
+    "id": "1800",
+    "title": "Ant Colony",
+    "path": "fairy-colony/index.md",
+    "status": "published"
+  },
+  {
     "id": "1900",
     "title": "Save Data",
     "path": "save-data/index.md",
+    "status": "published"
+  },
+  {
+    "id": "2000",
+    "title": "Events and Runtime State",
+    "path": "scripting/index.md",
     "status": "published"
   },
   {

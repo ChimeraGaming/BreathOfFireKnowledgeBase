@@ -12,7 +12,9 @@ Breath of Fire IV technical references, community projects and player research. 
 | Community native ports | [Recompilation comparison](native-ports/index.md) |
 | RAM, overlays and graphics | [Technical specifications](technical/index.md) |
 | EMI and PC DAT archives | [File formats](file-formats/index.md) |
-| Combo research | [Combat](combat/index.md) |
+| Map blocks, collision and existing editor | [Maps](maps/index.md) |
+| Story flags, spawn streams and native event calls | [Events and scripting](scripting/index.md) |
+| Combos and enemy decisions | [Combat](combat/index.md) |
 | Character records and save containers | [Save data](save-data/index.md) |
 | Existing extraction and editing tools | [Development tools](tools/index.md) |
 | Evidence and open questions | [Research](research/index.md) |

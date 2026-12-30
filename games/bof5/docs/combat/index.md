@@ -20,7 +20,9 @@ Jeff 'Cosmos' Vughs describes a PAL run with nine initial save tokens, while Nor
 
 ## [1204] D-Ratio and open questions
 
-D-Ratio concerns the ranking and access system, rather than the percentage counter. A complete scoring formula, exact boundary comparisons, SOL persistence and Ant Colony progression still need checked source work. Indexed guides by Kouli, DavidK5 and Jim Bierbrauer were found, but direct access was blocked in this pass; their detailed claims remain research leads.
+The [ranking and SOL source comparison](ranking-and-sol.md) now records selected guide benchmarks, ambiguous boundaries and limited Restart testimony. [Ant Colony](../fairy-colony/index.md) separates original guide claims from the USA entrance/flag research.
+
+D-Ratio concerns the ranking and access system, rather than the percentage counter. Exact game-side comparisons, SOL persistence and colony progression still need their original routines. Guide mirrors and a partially readable original colony FAQ now supply bounded references, with uncertain wording and access limits retained beside the claims.
 
 [table]: https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt
 [cheats]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp

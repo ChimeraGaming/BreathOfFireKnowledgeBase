@@ -22,4 +22,10 @@ The first two are separate implementations. No license was found in their inspec
 
 [Lucasifium's Universal Save Editor](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/Cargo.toml) declares GPL-3.0-or-later and contains separate SNES/GBA table definitions and screens. Its inspected package version is 1.1.1. See [save data](../save-data/index.md) for exact field and checksum interpretations; supported regions and retail-save compatibility remain untested.
 
-[Resource directory](../resources/index.md) | [Modding](../modding/index.md) | [Master index](../master-index.md)
+## [2204] Map viewing and editing scope
+
+[Pixel Navigator](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py) by ChimeraGaming has USA ABFE revision 0 map extraction and live scene readers. Its map catalog and DrWarp destination picker document viewing and experimental warp controls. They do not establish terrain painting, collision editing or validated map export.
+
+The inspected SNES port also has a Field Guide/automap. Tony Hedstrom's listed tools edit supported game values, but the checked listings did not establish a visual map editor. No Porymap-style I map editor was confirmed among these sources. That is a review boundary, not a claim that none exists.
+
+[Map formats and readers](../maps/index.md) | [Resource directory](../resources/index.md) | [Modding](../modding/index.md) | [Master index](../master-index.md)

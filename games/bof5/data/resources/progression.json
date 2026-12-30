@@ -1,0 +1,99 @@
+[
+  {
+    "id": "kouli-dratio",
+    "name": "Kouli's D-Ratio FAQ (inspected mirror)",
+    "author": "Kouli (Ken); CheatCodes.com hosts this copy",
+    "originalUrl": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "canonicalUrl": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "category": "Original player research",
+    "versions": [
+      "Dragon Quarter PS2; regional scope stated in each guide"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Final FAQ with seven scoring categories and printed ranking bands.",
+    "verification": "partial",
+    "status": "Published historical guide; inspected scope limited",
+    "lastUpdate": null,
+    "license": "Copyright Kouli 2003; no general reuse license established",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "limitations": [
+      "Original GameFAQs endpoint was blocked; mirror text and author credit were read.",
+      "Some printed endpoints overlap or leave ambiguous bounds.",
+      "No scoring routine or measured score was checked."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/"
+    ]
+  },
+  {
+    "id": "brian-watters-dratio",
+    "name": "D-Ratio Guide v2.0 (inspected mirror)",
+    "author": "Brian Watters; SuperCheats hosts this copy",
+    "originalUrl": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "canonicalUrl": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "category": "Original player research",
+    "versions": [
+      "Dragon Quarter PS2; regional scope stated in each guide"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "USA guide with score planning and distinct Restore/Restart testimony.",
+    "verification": "partial",
+    "status": "Published historical guide; inspected scope limited",
+    "lastUpdate": "2010-01-20",
+    "license": "Author requests GameFAQs-only hosting; no permission to mirror guide text inferred",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "limitations": [
+      "The body dates v2.0 to 2010-01-20.",
+      "Original GameFAQs endpoint was blocked; the mirror was read.",
+      "Restart is explicitly not personally confirmed by the author.",
+      "Only original factual summaries are included here."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt"
+    ]
+  },
+  {
+    "id": "bierbrauer-colony",
+    "name": "Ant Colony FAQ v2",
+    "author": "Jim Bierbrauer; GameFAQs lists the guide under Arc_Baltic",
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "category": "Original player research",
+    "versions": [
+      "Dragon Quarter PS2; regional scope stated in each guide"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Signed colony FAQ, dated 2003-03-23, covering entrance and colony topics.",
+    "verification": "partial",
+    "status": "Published historical guide; inspected scope limited",
+    "lastUpdate": "2003-03-23",
+    "license": "Copyright Jim Bierbrauer 2003; author requests permission for additional hosting",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "limitations": [
+      "Introduction, version history and FAQ were readable once; later requests failed.",
+      "Later detailed job tables were not fully reviewed.",
+      "The population estimate is explicitly tentative; no engine cap established."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003"
+    ]
+  }
+]

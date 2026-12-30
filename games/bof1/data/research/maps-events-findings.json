@@ -1,0 +1,156 @@
+[
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-013",
+    "subject": "SNES layered chunk sheet",
+    "version": "USA SNES at pinned port source",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c",
+    "observation": "The reader models WRAM $7E:8000 as a 32-column grid of 256-pixel chunks. Layer descriptors at $0CC0/$0D20 select separate block, metatile and background-entry data.",
+    "file": "src/bof_widescreen.c",
+    "function": "ChunkAt; EntryAs"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established.",
+      "Lookup relationship and viewer classes do not establish every terrain semantic."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-014",
+    "subject": "Context-dependent walk attributes",
+    "version": "USA SNES at pinned port source",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c",
+    "observation": "attr_at combines three block flag planes, selects a metatile and reads its low-nibble attribute at $7E:5500+index. Source commentary distinguishes world/town/house/dungeon handlers and walker-dependent cases.",
+    "file": "src/bof_fieldguide.c",
+    "function": "attr_at; BofFgClass"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-015",
+    "subject": "SNES transition and flag families",
+    "version": "USA SNES at pinned port source",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c",
+    "observation": "BofFgDoors reads the u16 pointer at $A7:AA00+map*2, skips a byte-counted prefix, then decodes counted 11-byte transitions. Chest flags at $7E:5400 differ from ability-object flags at $7E:54E0.",
+    "file": "src/bof_fieldguide.c",
+    "function": "BofFgDoors; BofFgChests; BofFgNoteSolved"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-016",
+    "subject": "Tasks and per-map dispatch",
+    "version": "USA SNES at pinned port source",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/NATIVE_FINDINGS.md",
+    "observation": "The author identifies four 16-byte task slots with stack-resume/start paths. Map-handler call $8A:C409 uses 496 entries at $8A:C410; an earlier 256-entry analyzer cap was a tool limitation.",
+    "file": "docs/NATIVE_FINDINGS.md",
+    "addresses": [
+      "CPU $80:80AF-$80:80D3",
+      "CPU $8A:C409/$8A:C410"
+    ]
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established.",
+      "Drop thresholds and static rows are not measured drop rates or current battle HP."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-017",
+    "subject": "Effective HP and rewards",
+    "version": "USA SNES at pinned port source",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c",
+    "observation": "build_enemies reads 31-byte rows at $8B:A000. It keeps raw HP for adjustment $FF, otherwise computes raw-(raw>>4)*(adjustment&15). Five-byte reward rows at $8B:9C00 are multiplied by the enemy row's +$1A high nibble.",
+    "file": "src/bof_fieldguide.c",
+    "function": "build_enemies"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-018",
+    "subject": "GBA bank and sector representation",
+    "version": "GBA USA ABFE revision 0",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py",
+    "observation": "The digest-checked extractor reads nine four-pointer bank records at file 0xF9244, 32 sector pointers at 0xF91C4 and 496 descriptor bytes at 0xF92D4. It reverses each 16x16 sector block into a 32-column sheet.",
+    "file": "Scripts/Extract-Bof1-Gba.py",
+    "function": "extract"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-019",
+    "subject": "GBA pickup and transition lists",
+    "version": "GBA USA ABFE revision 0",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py",
+    "observation": "Hidden lists terminate on x bit 0x8000; treasure lists have a flag-byte header and terminate on x bit 0. Transitions use u16 offsets at file 0x1ABB54 relative to 0x1AC308 and counted 11-byte records after a prefix.",
+    "file": "Scripts/Extract-Bof1-Gba.py",
+    "function": "extract"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-020",
+    "subject": "Loaded GBA display state matters",
+    "version": "GBA USA ABFE revision 0",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffiregba/Bof1GbaState.java",
+    "observation": "readScene checks identity, layout counts and display/palette/background state rather than inferring a battle from stale enemy records alone. Type/bank/map are u16 fields at IWRAM 0x03002300+0x180/+0x182/+0x184.",
+    "file": "Bof1GbaState.java",
+    "function": "readScene"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established.",
+      "Fragments contain neighboring/duplicated functions; src placement does not prove a complete matching build or a universal entity stride."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFI-021",
+    "subject": "GBA callback-pool candidates",
+    "version": "GBA USA ABFE decompilation fragments",
+    "source": [
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080319D0.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0804833C.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h"
+    ],
+    "observation": "One fragment dispatches D_080FA530 by byte +0x50 shifted right once. Another represents a 13-record scan with a local 0xE0-byte struct, active byte +0x3A, selector +0x3C and callback +0x64.",
+    "file": "src/sub_080319D0.c; src/sub_0804833C.c",
+    "function": "sub_080319D0; sub_080482EC; sub_0804833C"
+  }
+]

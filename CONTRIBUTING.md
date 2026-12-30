@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions should make the guide more accurate, useful, and reproducible. Start with the [III research status](games/bof3/docs/research/index.md), existing chapters, and [AGENTS.md](AGENTS.md) before opening overlapping work.
+Contributions should make the guide more accurate and useful. Start with the [research log](RESEARCH.md), each game's research page and the existing chapters before opening overlapping work.
 
 ## Choose the game scope
 
@@ -25,6 +25,8 @@ Use a date for the actual check, not a promised future review. Explain what was 
 Respect the data schemas and vocabulary already in use. Extend a schema deliberately when a new fact cannot be represented, then update validation and all affected consumers.
 
 README credits come from the resource records. After adding or correcting an author, run `npm run credits`. Check the author's role in the source project; sharing or hosting a project does not make someone its creator. Keep the collapsible credits section at the bottom of the README.
+
+The five-game map editor table comes from `data/map-editors.json`. Link evidence of actual editing support and describe the supported game or port. After changing it, run `npm run maps` to update the README table. Viewers and extractors need their own descriptions; a preview alone does not establish editing support.
 
 ## Edit canonical content
 
@@ -69,6 +71,6 @@ Describe commands actually executed, passed/failed/skipped checks, reasons for s
 
 Keep changes related to one correction or feature. Describe the concrete problem and resulting behavior, cite evidence, identify affected versions, and report validation. Update significant changes in [CHANGELOG.md](CHANGELOG.md); routine corrections do not need a public version bump.
 
-Use specific imperative commit messages. Preserve unrelated work, history, paths, credits, and license notices. Do not force-push or introduce unrelated dependencies. Never commit credentials, private conversations, commercial game files, or proprietary extracted assets.
+Use specific imperative commit messages. Preserve unrelated work, history, paths, credits, and license notices. Do not force-push or introduce unrelated dependencies. Never commit credentials, private information, commercial game files, or proprietary extracted assets.
 
 Original contributed code follows the MIT scope and original contributed prose/descriptions follow CC BY 4.0 as defined in [LICENSE](LICENSE). Identify third-party material and permission explicitly before including it. A publicly visible repository does not by itself authorize copying its code or assets.

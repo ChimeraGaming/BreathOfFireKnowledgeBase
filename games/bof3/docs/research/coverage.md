@@ -2,26 +2,20 @@
 
 Reviewed on 2026-12-30 UTC. This project documents and consolidates existing knowledge. The III survey contains inspected resources and scoped source findings; it is not an exhaustive catalog of every project, release, guide, forum or mechanic.
 
-This report covers Breath of Fire III. Work on I, II, IV and V: Dragon Quarter is "Not yet started." Their README entries do not establish research or permit III findings to be transferred to them.
+This page covers Breath of Fire III. The other four games have separate guides and research registers. Offsets and mechanics remain specific to their documented game and release.
 
-## [2541] Supplied references
+## [2541] Source references
 
-Every supplied external URL has a dated candidate record or an audit entry. The supplied GitHub project candidates, progress/wiki sites and community discussions are covered by the [technical audit](technical-audit.md) and [community audit](community-audit.md). Redirects and unavailable candidates are retained in internal ledgers rather than silently replaced with plausible project names.
-
-The [site audit](site-audit.md) records the portfolio, EZ-Flash Guide, primary layout image and technology comparison. [Porymap's repository](https://github.com/huderlem/porymap) is a workflow reference for Pokemon decompilation projects, not evidence that those map formats apply to Breath of Fire III.
-
-Before the rename, header checks returned 404 for both the originally supplied Pages path and the initial configured Pages target. These remain historical observations. The repository was subsequently renamed to [BreathOfFireKnowledgeBase](https://github.com/ChimeraGaming/BreathOfFireKnowledgeBase), preserving repository ID `1517554332`; a GET of the former repository URL now redirects to it, and the current repository page returns 200. The intended BoF III guide path is `/BreathOfFireKnowledgeBase/bof3/`. The rename and local browser checks do not establish successful public deployment, and the earlier 404 checks do not establish the status of this new path.
-
-Header checks for the portfolio, EZ-Flash repository, Porymap and design reference returned 200. The final review fetched no image body; the earlier image inspection is recorded in the site audit. Dated foundation URL checks are retained under `games/bof3/data/research/`.
+The [technical projects](technical-audit.md) and [community sources](community-audit.md) record inspected code, progress reports, guides and discussions. Dated candidate records preserve redirects, inaccessible pages and unresolved leads. A failed request does not establish that a project is permanently unavailable.
 
 ## [2542] Source-domain coverage
 
-| Requested source area | What was searched or inspected | Remaining work |
+| Source area | What was searched or inspected | Remaining work |
 | --- | --- | --- |
-| GitHub | Supplied technical candidates, related project links, selected source files, licenses, histories, releases and issues; source for save editing, randomization and existing maps. | Document upstream build/runtime evidence and follow more branches, issues and historical references for specific questions. |
+| GitHub | Technical projects, related links, selected source files, licenses, histories, releases and issues; source for save editing, randomization and existing maps. | Document upstream build/runtime evidence and follow more branches, issues and historical references for specific questions. |
 | GitLab | Targeted searches found libretro PSP metadata and emulator-source mirrors. Direct candidate retrieval failed. | Read the exact dataset before relying on its fields. Separately inspected PPSSPP source provides limited identifier corroboration. |
 | GameFAQs | Targeted guide, village and historical editor searches identified authors and guide/thread records. Direct requests were blocked. | Read original guides and relevant full discussions when accessible; compare numerical rules with named releases. Search excerpts are leads, not a substitute for full review. |
-| Reddit | Both supplied short links resolved; original posts and relevant visible comments reviewed. Additional mod/randomizer discussion leads were followed. | Inspect unresolved source/download links and collapsed reply branches when they become relevant. A community claim is not a reproduced experiment. |
+| Reddit | Original posts and relevant visible comments were reviewed. Additional mod/randomizer discussion leads were followed. | Inspect unresolved source/download links and collapsed reply branches when they become relevant. A community claim is not a reproduced experiment. |
 | ROMhacking communities and game hacking forums | Patch/translation searches, original author announcements and a read-only NGPlus tool index identified historical work. Some patch/thread destinations were blocked. | Verify current patch packages, version requirements, original authors and applicable licenses. Recover old tool distributions without assuming that an old description proves present functionality. |
 | The Cutting Room Floor and Data Crystal | Targeted searches and direct candidate requests were attempted. Original endpoints were blocked; the readable TCRF mirror category did not provide readable game-article content. | Confirm precise article titles, inspect content/history and follow evidence. No TCRF or Data Crystal game finding is adopted from the failed requests. |
 | Internet Archive and archived websites | Metadata searches and archived-publisher leads were identified. Direct metadata retrieval failed. | Recover dated official release histories and old tool pages. No archive game images or commercial guides were downloaded. |

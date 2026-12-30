@@ -21,6 +21,11 @@ test('series index links each researched game to its own guide',async({page,base
   await expect(page.getByRole('heading',{level:2,name:'Browse the games',exact:true})).toBeVisible();
   const entries=page.locator('ul#game-index > li');
   await expect(entries).toHaveCount(5);
+  const mapTable=page.getByRole('table',{name:'Map editors by game'});
+  await expect(mapTable.getByRole('columnheader')).toHaveText(['Game','Map editor','Description']);
+  await expect(mapTable.getByRole('row')).toHaveCount(6);
+  await expect(mapTable.getByRole('link',{name:'BOF3 Tools / Studio',exact:true})).toHaveAttribute('href','https://github.com/raulcorreia7/bof3-tools');
+  await expect(mapTable.getByRole('row').filter({hasText:'bof4-recomp field editor'})).toContainText('inside the native port');
   for(let i=0;i<games.length;i++) {
     const entry=entries.nth(i);
     await expect(entry.locator('a,strong').first()).toHaveText(games[i].name);

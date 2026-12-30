@@ -48,9 +48,27 @@
     "status": "published"
   },
   {
+    "id": "1000",
+    "title": "Graphics and Assets",
+    "path": "assets/index.md",
+    "status": "published"
+  },
+  {
+    "id": "1200",
+    "title": "Combat",
+    "path": "combat/index.md",
+    "status": "published"
+  },
+  {
     "id": "1900",
     "title": "Save Data",
     "path": "save-data/index.md",
+    "status": "published"
+  },
+  {
+    "id": "2000",
+    "title": "Text Commands and Dispatch",
+    "path": "scripting/index.md",
     "status": "published"
   },
   {

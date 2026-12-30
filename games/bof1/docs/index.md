@@ -19,6 +19,9 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Decompilation](decompilation/index.md) | GBA disassembly and matching projects |
 | [Technical specifications](technical/index.md) | Address models and memory |
 | [File formats](file-formats/index.md) | Room records, text and graphics |
+| [Game engine](engine/index.md) | Tasks, event dispatch and GBA callback candidates |
+| [Maps](maps/index.md) | SNES layers/walk attributes and GBA map readers |
+| [Combat](combat/index.md) | Enemy records, HP and reward consumers |
 | [Save data](save-data/index.md) | Separate SNES and GBA layouts |
 | [Modding](modding/index.md) | Patches and translations |
 | [Development tools](tools/index.md) | Editors and randomizers |

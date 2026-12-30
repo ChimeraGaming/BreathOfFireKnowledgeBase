@@ -1,0 +1,122 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/story-and-maps.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/story-and-maps.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/address-map.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/address-map.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/tracker.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/tracker.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/sections.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/sections.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/autoplay.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/autoplay.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/ai.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/ai.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/map_block.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/map_block.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Read the pinned original documentation or source for version-scoped map, event, save or battle relationships; no original-game execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp",
+    "method": "Pinned GitHub text review."
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Field%20Party%20Data.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Field%20Party%20Data.md",
+    "result": "Conflicting origin retained",
+    "statusCode": null,
+    "reason": "Re-read +0x106 wording beside RAM 0x8011A94C. Game-builder source and independent complete-file readers support +0x180 for their format; the note's exact origin remains unexplained.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes",
+    "method": "Pinned original note compared with named game-builder path."
+  }
+]

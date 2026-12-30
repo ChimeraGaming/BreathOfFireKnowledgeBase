@@ -36,4 +36,20 @@ The Lua also includes RNG locking and writes emulator memory. It should not be d
 
 A complete map-ID/name catalogue, collision interpretation, object-event links, every portal group and a GBA map format are not established by this review. The ROM map specifically limits its portal claims to a seven-byte record size and first 64-word pointer table; its larger portal-block span remains probable. [ROM map, Warps / map portals](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
 
+## [0905] Existing SNES map resolver
+
+rages4calm's [widescreen source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_widescreen.c) follows the original column builder at CPU $C1:0B26. It describes a 256 by 256 metatile coordinate space with 16-pixel metatiles, hence a 4096-pixel coordinate period. Each layer has a 16 by 16 grid of block IDs in WRAM $7E:E000 or $7E:E100.
+
+The resolver obtains metatile low bytes through the long pointer at $0080, high bytes from $7E:C000 and background-entry words through $0083. It also reads block/metatile work near $7E:8000. These runtime work areas are distinct from the scene pointer tables described above.
+
+During a transition, logical map $0C99 can still name the previous scene. MapId prefers the loaded value at $0D96 when it passes that reader's test. That condition is not a new limit on the number of scene-table slots.
+
+Its room masking and battle-edge extensions are port display features. They are not native collision records or proof of extra authored terrain beyond a battle picture.
+
+## [0906] GBA field data has a separate reader
+
+ChimeraGaming's Europe AB2P [resource extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof2-Gba.py) identifies area descriptors, sparse block pages and compressed layouts. The [graphics chapter](../assets/index.md#1004) records its actual pointers and decoding boundaries.
+
+The [live atlas](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiigba/Bof2GbaLiveAtlas.java) records captured background pages with camera-origin correction. Captured coverage is not a complete offline map, and neither these readers nor an ID list establish a map editor.
+
 [File formats](../file-formats/index.md) | [Research gaps](../research/index.md#2503) | [Return to master index](../master-index.md)

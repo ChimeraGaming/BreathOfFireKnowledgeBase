@@ -87,7 +87,7 @@ The `commu00` implementation declares 60 local roster rows of nine bytes: five n
 
 These are observed consumers, not a verified mapping to colored bars or every possible job. A header comment mentions a broader 720-entry roster, while this overlay's actual declaration and initialization contain 60 rows. Do not turn that comment into a claim that 720 fairies can live in the village. The broader archive/table interpretation remains a separate research question. [Source: header comment](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L21-L28), [local table](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L800-L861).
 
-Default names in the inspected table use `0xFF` padding for short names. Nickname handling needs its own encoding/termination review before a save editor writes those bytes.
+Default names in the inspected table use `0xFF` padding for short names. The [nickname writers](jobs-and-names.md#1863) also convert zero scratch bytes to `0xFF` in fairy names, while party-member names use a different writer. Localized text encoding and cross-release compatibility still need separate evidence.
 
 ## [1846] Transient reports and actors
 

@@ -1,6 +1,6 @@
 # [1200] Combat
 
-This initial combat reference covers one piece of existing US PlayStation research: combo connection checks. It is not a complete combat formula guide.
+This overview covers existing US PlayStation combo research. The [battle-state and enemy-decision reference](decisions.md) adds live record pools, original decision paths and boundaries around port-side AI changes.
 
 ## [1201] Combo connection thresholds
 

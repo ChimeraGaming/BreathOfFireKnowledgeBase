@@ -25,7 +25,7 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 | Gap | What would resolve it |
 | --- | --- |
 | Regional/revision identity | Original release records and independently checked image manifests; exact serial/revision association |
-| GBA ROM structures | Original research or source with regional input identity and file/bus address distinctions |
+| Full GBA structure coverage | Extend the [identified European field and USA portrait readers](../assets/index.md) to other systems and revisions |
 | Save correctness | Authorized, version-identified fixtures and existing researcher tests for slots, sums, quick save and flags |
 | Scene semantics | Loader/caller evidence for uncertain fields, collision, events and shared layout relationships |
 | Encounter-base discrepancy | Compare Omquark's `0xC55660` with the later catalogue's `0xC55668` against the relevant routine |
@@ -36,4 +36,4 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 
 The original Data Crystal game page, GameFAQs thread/handbook, ROMhacking.net editor page, Neoseeker guide and SNESdev pages were not readable through the available retrieval route. Their URLs and access observations remain in the internal candidate ledger. A retrieval failure does not establish that a resource is permanently dead. Useful leads named by inspected upstream provenance are credited as indirect sources, not published as independently verified guides.
 
-[Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)
+[Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

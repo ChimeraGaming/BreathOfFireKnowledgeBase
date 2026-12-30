@@ -7,7 +7,7 @@
     "reason": "Web response requests verification; comparison contents were not inspected.",
     "checkedOn": "2026-12-30",
     "resourceId": "bof4-dragnier",
-    "method": "Direct in-chat web open"
+    "method": "Direct web open"
   },
   {
     "originalUrl": "https://rrpg.jp/breath_of_fire_4/",
@@ -16,7 +16,7 @@
     "statusCode": null,
     "reason": "Web tool returned not accessible; no conclusion about permanent availability.",
     "checkedOn": "2026-12-30",
-    "method": "Direct in-chat web open"
+    "method": "Direct web open"
   },
   {
     "originalUrl": "https://www.capcom-games.com/product/ja-jp/breathoffire4/",
@@ -25,7 +25,7 @@
     "statusCode": null,
     "reason": "Web tool returned an internal/access error; primary Japanese product details were not inspected.",
     "checkedOn": "2026-12-30",
-    "method": "Direct in-chat web open"
+    "method": "Direct web open"
   },
   {
     "originalUrl": "https://github.com/glitch-in-the-herring/bof4-save-editor",

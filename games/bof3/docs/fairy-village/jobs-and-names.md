@@ -1,0 +1,60 @@
+# [1860] Job Actors, Names and Copy Requests
+
+These notes follow Raul Correia and contributors' US PlayStation source reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. They fill in the connections between saved jobs, visible workers and the menus that change them. No retail game or save was run.
+
+## [1861] A saved job is not an actor slot
+
+`Fairy_StartJobs` scans all 60 saved job rows in order and skips inactive rows. Idle, room, clearing and building assignments consume successive actor slots. Hunting assignments have no spawning branch in this routine. Afterward, it clears unused actor slots up to slot 19. A hunter's absence from this actor list does not make its saved job inactive. [Source: job dispatch][jobs].
+
+Room assignments are values 1 through 8. Their zero-based room index is `assignment - 1`; it is not the Scholar, Merchant or other room-type value. The room's worker counter selects one of three spawn records, then advances for the next worker. These are separate indexes: saved job row, room slot, worker within a room and actor slot.
+
+`Fairy_SetupJobActor` and `Fairy_SpawnWorker` retain the original job row in actor `vars[2]`. They choose one of six village resource IDs using that row modulo 6, set fixed-point X/Y coordinates, and sample the area's height for Z. This connects visible workers to their saved records without treating the actor array as the population list. [Source: actor setup and room spawning][jobs].
+
+## [1862] Selecting a fairy by position
+
+`Fairy_FindActiveJob` counts active rows from index 0 through 59 and returns the underlying row for the requested active-list position. It returns `0xFF` if no row matches. The nickname screen uses this helper to translate its selection into a saved-name row. An on-screen position is therefore not a permanent fairy ID. [Source: active-row lookup][casino].
+
+## [1863] Suggested names and stored names
+
+`Fairy_GenerateName` clears six scratch bytes, then takes a six-bit draw for each of two text-bank tables. Their starting message indexes are 496 and 560. It appends the two zero-terminated fragments. The confirmation paths use this helper for both fairy and party-member nicknames. The generated fragments are text-bank data, not newly generated fairy statistics. [Source: generator and confirmation callers][casino]; [table indexes][header].
+
+The two apply routines store five bytes, but their padding differs:
+
+| Destination | Stored representation |
+| --- | --- |
+| Fairy saved-name row | Each zero scratch byte becomes `0xFF`; other bytes are copied |
+| Joined party member's name | Five scratch bytes are copied directly |
+
+When showing the previous fairy name, `Fairy_ApplyFairyName` converts trailing `0xFF` bytes to zero in a temporary message buffer. It does not apply that conversion to every interior byte. These are game-encoded bytes; five bytes must not be assumed to mean five Unicode characters. [Source: both name writers][names]. See the [saved-name offsets](state.md#1842).
+
+## [1864] Native guards and PlayStation behavior
+
+The generator contains `BreakIfOob(count, FAIRY_NAME_LENGTH)`, and name writers contain `ReturnIfOob` checks. In `platform/bounds.h`, those macros become no-ops under `MATCHING=1`; the checked versions belong to the non-matching build. The five-byte guard in the native source is therefore not evidence that the original PlayStation routine safely truncates arbitrary text-bank fragments. Valid source tables and malformed input are separate questions. [Source: matching and non-matching bounds helpers][bounds].
+
+The same distinction applies to other `PORT_EXPR` and portability helpers. Read the selected branch before treating a native-port safeguard as an original-game rule. No malformed text or save was tested here.
+
+## [1865] Starting a copy request
+
+The request menu and later outcome calculation are separate stages:
+
+1. `Fairy_PickCopyItem` moves among four item categories. A zero item ID is rejected. A selection stores its item index in `record_state` and its category in `copy_slot_state`.
+2. `Fairy_ConfirmCopyItem` reads the appropriate item, weapon, armor or accessory flags. An `ITEM_UNSELLABLE` flag takes the refusal path before the copy job starts.
+3. `Fairy_StartCopyJob` waits until the message request is no longer active. It calls `Item_Remove` for one item, adds high nibble `0x10` to the saved category, and stamps the worker's battle anchor.
+
+[Source: copy selection, refusal and start functions][copy]. The start routine does not check `Item_Remove`'s return value locally. The [inventory routine][remove] returns false if it cannot find the item or its quantity is too small; a successful removal clears the item ID when its quantity reaches zero. The scheduling code shown here does not roll back its pending state on that false return. No failed-removal case was tested in the game.
+
+The [later resolution routine](mechanics.md#1828) also has an unsellable-item branch. That does not override the earlier menu refusal for an ordinary new request. A pre-existing or externally changed pending record reaches a different code path from selecting an item in the UI.
+
+## [1866] Questions still open
+
+Localized text encodings, all name-fragment contents, original random-draw sequences, retail behavior after failed item removal and cross-release nickname layouts remain unverified. Worker rendering also needs its scene/resource definitions to explain every animation and placement. These findings document inspected source relationships, not a complete village reproduction.
+
+[Village overview](index.md) | [Mechanics](mechanics.md) | [Save layout](state.md) | [Finding register](../research/index.md#2502)
+
+[jobs]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c
+[casino]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c
+[header]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h
+[names]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c#L478-L540
+[bounds]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h
+[copy]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu04/06/fairy_scene.c
+[remove]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_remove.c

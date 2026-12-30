@@ -11,6 +11,8 @@ A technical reference for Breath of Fire II, maintained by ChimeraGaming. This g
 | Addresses and data | [Technical specifications](technical/index.md), [file formats](file-formats/index.md) and [maps](maps/index.md) |
 | Existing source projects | [Disassembly](decompilation/index.md) and [native recompilation](native-ports/index.md) |
 | Saves | [SNES and GBA layouts](save-data/index.md) |
+| Graphics and message formats | [Graphics resources](assets/index.md) and [text commands](scripting/index.md) |
+| Battle behavior | [Combat fields and source-reported bugs](combat/index.md) |
 | Changes to the game | [Translations and patches](modding/index.md) and [existing tools](tools/index.md) |
 | Evidence and unfinished questions | [Research register](research/index.md) |
 

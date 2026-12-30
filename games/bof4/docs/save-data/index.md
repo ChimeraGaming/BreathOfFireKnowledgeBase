@@ -73,6 +73,8 @@ Tony Hedstrom's [PC save-editor listing](https://codehut.gshi.org/BoF4PC.html) s
 
 ## [1906] Unresolved offsets and state fields
 
+The [game-builder follow-up](origins.md) now identifies the original save-building entry point and derives several RAM/file correspondences. It supports the complete-file origin while retaining the older note's unexplained offset.
+
 Red Herring's [Field Party Data note](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Field%20Party%20Data.md) gives a RAM base of 0x8011A94C and a save reference of +0x106. The complete-file readers above use +0x180. The reference origin or possible note error is unresolved, so these values are retained separately. File offsets must not be turned into RAM addresses by assuming an unverified constant.
 
 plaught-armor's [disc-file notes](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md) additionally identify resume fields at complete-save +0x180 +0xE75 (section byte), +0xE76 (u16 map ID), and +0xE78 (two u16 tile coordinates). These are documentary source findings, not an independently tested warp format. Story flags, all checks, text encodings and revision differences still need their original call sites or controlled observations.

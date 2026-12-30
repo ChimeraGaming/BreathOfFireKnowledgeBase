@@ -4,6 +4,8 @@ Several different structures are called scripts in Breath of Fire III. A sprite 
 
 The [event flags and persistence reference](flags.md) traces saved flag banks, reset behavior, conditional exits, treasure markers and specific scene consumers.
 
+The [action opcode and caller reference](opcodes.md) follows stream owners, cursor changes, selected instruction lengths and compiled callbacks.
+
 ## [2001] Contents
 
 - [2002 Representation map](#2002)

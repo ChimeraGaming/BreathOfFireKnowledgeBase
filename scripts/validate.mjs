@@ -5,6 +5,7 @@ import Ajv from 'ajv';
 import MarkdownIt from 'markdown-it';
 import {root, gameDirectory, readJSON, readGameJSON, walk, resources as loadResources, findings as loadFindings, basePath} from './lib.mjs';
 import {syncReadmeCredits} from './credits.mjs';
+import {syncMapEditors} from './maps.mjs';
 
 export function isCalendarDate(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
@@ -246,6 +247,8 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   const site=await readJSON('data/site.json'),games=await readJSON('data/games.json');
   const errors=validateData({site,games,chapters:[],resources:[],releases:[],findings:[],candidates:[]});
   const datasets=[],sources=[];
+  try{if(!await syncMapEditors({check:true}))errors.push('README map editors are out of date. Run npm run maps.');}
+  catch(error){errors.push(`Map editor index: ${error.message}`);}
   try{if(!await syncReadmeCredits({check:true}))errors.push('README credits are out of date. Run npm run credits.');}
   catch(error){errors.push(`README credits: ${error.message}`);}
   for(const game of games){
@@ -268,7 +271,7 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
       datasets.push({game,data,pages});
     }catch(error){errors.push(`${game.id}: cannot read published guide data: ${error.message}`);}
   }
-  for(const file of ['README.md','AGENTS.md','CONTRIBUTING.md','SECURITY.md']){
+  for(const file of ['README.md','RESEARCH.md','CONTRIBUTING.md','SECURITY.md']){
     try{sources.push({file,source:await fs.readFile(path.join(root,file),'utf8')});}
     catch{errors.push(`${file}: required repository documentation is missing`);}
   }

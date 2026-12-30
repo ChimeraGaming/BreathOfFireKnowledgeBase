@@ -10,7 +10,7 @@ Capcom created Breath of Fire. The following authors and groups are credited for
 
 Precise authors, project scopes, license observations, and pinned source locations appear in the [technical audit](../research/technical-audit.md) and [community audit](../research/community-audit.md). This knowledge base did not independently discover the implementation paths merely by reading them.
 
-The supplied layout reference shows a printed A I e x guide credited to Alex Eagleson. It informed monospaced rules, compact contents, section keys, and author/version metadata. The image and guide text are not embedded in this site. The [site audit](../research/site-audit.md) records the design comparison with the portfolio and EZ-Flash Guide.
+The compact numbered layout was inspired by Alex Eagleson's GameFAQs guides, published as A I e x. The [layout reference](https://i.redd.it/ft55zfzw5x341.jpg) is linked for credit; no guide text or reference image is included here.
 
 ## [2902] License boundaries
 

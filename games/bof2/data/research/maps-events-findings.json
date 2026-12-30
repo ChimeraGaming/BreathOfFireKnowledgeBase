@@ -1,0 +1,175 @@
+[
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "id": "BOFII-015",
+    "subject": "USA SNES message-bank selection",
+    "version": "SNES USA headerless image",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/reference/formats-report.md",
+    "observation": "The author identifies 4096 IDs split by cumulative thresholds 977/1941/3440. Four u16 pointer runs at file 0x22E000..0x230000 select text banks starting at 0x290000, 0x2A0000, 0x2B0000 and 0x2C0000.",
+    "file": "bof2-baserom/docs/reference/formats-report.md"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "id": "BOFII-016",
+    "subject": "Dictionary lengths and command widths",
+    "version": "SNES USA headerless image",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/CODE_MAP.md",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/us/stringTypes.json"
+    ],
+    "observation": "Command 0x03 takes a one-byte dictionary index; u16 pointers at 0x22DE00 are relative to 0x22D000 and entries begin with glyph count. Definitions distinguish no-operand controls, byte operands and command 0x0B's word operand.",
+    "file": "CODE_MAP.md; us/stringTypes.json",
+    "function": "TextCommandDispatch; DictionaryWordHandler"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "id": "BOFII-017",
+    "subject": "Native dispatch is not a global opcode table",
+    "version": "SNES USA headerless image",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/CODE_MAP.md",
+    "observation": "The author's recovery report identifies dispatch at file 0x40343 using u16 ID/u16 target records across five tables and reports 58 unique targets. It does not establish every handler's story meaning.",
+    "file": "bof2-baserom/docs/CODE_MAP.md",
+    "offset": "Bare file 0x40343"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established.",
+      "Encoder subset only; every escape case remains untraced. Upstream credits GoodLuckTrying, Zarby89 and abyssonym."
+    ],
+    "id": "BOFII-018",
+    "subject": "Specific SNES portrait packing case",
+    "version": "SNES USA at pinned native source",
+    "source": "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_gba.c",
+    "observation": "The source identifies portrait data at file 0x1DAD7E, 9213 packed bytes and 0x2400 decoded bytes. Pack emits literal or common-byte plus big-endian 16-bit mask blocks, corresponding to original unpacker CPU $C0:4E40.",
+    "file": "src/bof2_gba.c",
+    "function": "Pack; FromRom",
+    "offset": "Bare SNES file 0x1DAD7E",
+    "address": "CPU $C0:4E40"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "id": "BOFII-019",
+    "subject": "USA GBA portraits and European field data are separate",
+    "version": "GBA USA AB2E and Europe AB2P, separately scoped",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_gba.c",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof2-Gba.py"
+    ],
+    "observation": "The portrait importer checks a 4 MiB USA AB2E image and reads 24 512-byte faces at 0x384DB0 with palettes at 0x387DB0. The field extractor instead checks Europe AB2P revision 0 with a different digest.",
+    "file": "src/bof2_gba.c; Scripts/Extract-Bof2-Gba.py",
+    "function": "LoadRom; extract"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established.",
+      "Additional accepted enhanced digest provenance is unresolved; no output pack retrieved."
+    ],
+    "id": "BOFII-020",
+    "subject": "European GBA resource directory and assignments",
+    "version": "GBA Europe AB2P revision 0",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof2-Gba.py",
+    "observation": "The extractor reads 256 six-byte resource entries at 0x20D4D8 relative to 0x199318. Each has a three-byte offset, flags and u16 size. Area assignments select 512-byte VRAM slots and terminate through placement bit 7.",
+    "file": "Scripts/Extract-Bof2-Gba.py",
+    "function": "extract"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established.",
+      "Source bounds are not proven native maxima or complete collision semantics."
+    ],
+    "id": "BOFII-021",
+    "subject": "European GBA streams and sparse pages",
+    "version": "GBA Europe AB2P revision 0",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof2-Gba.py",
+    "observation": "decode_layout_stream reads five-byte entries at 0x21ED64, handles literal/common-mask/bank-advance cases and expands three MSB-first high planes. decode_area_overlay handles flag-dependent fills/sparse masks and retains an authored mask.",
+    "file": "Scripts/Extract-Bof2-Gba.py",
+    "function": "decode_layout_stream; decode_area_overlay; decode_group_tile_high",
+    "offset": "Bare file 0x21ED64"
+  },
+  {
+    "method": "Pinned source and researcher-comment review.",
+    "confidence": "High for source behavior; retail behavior not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established.",
+      "Replacement hooks must not be described as unmodified gameplay."
+    ],
+    "id": "BOFII-022",
+    "subject": "Original battle bugs and optional host fixes",
+    "version": "SNES USA at pinned native source",
+    "source": "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c",
+    "observation": "The source distinguishes original mistakes from optional hooks for Agility Up, shaman luck, Kuwadora and enemy HP/AP choices. First enemy work is at $7E:1400, HP +0x48, max HP +0x4A, AP +0x4C and max AP +0x4E.",
+    "file": "src/bof2_fixes.c",
+    "function": "Bof2FixAgilityUp; Bof2FixShamanLuck; Bof2FixKuwadora; low_ap"
+  },
+  {
+    "method": "Original author's release list and target instructions reviewed; no patch downloaded.",
+    "confidence": "High for author-published target and date",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No original game file or runtime test.",
+      "No cross-region or cross-platform offset equivalence established."
+    ],
+    "id": "BOFII-023",
+    "subject": "Fresh Fire target and mod-scope boundary",
+    "version": "GBA Europe Fresh Fire 1.0 revision 1",
+    "source": [
+      "https://www.jeffludwig.com/bof2/download.php",
+      "https://www.jeffludwig.com/downloads/index.php"
+    ],
+    "observation": "Jeff Ludwig/ludmeister lists this revision on 2011-12-29 and excludes USA GBA input. Its altered progression and dragon rules belong to the mod, not an established retail formula."
+  },
+  {
+    "id": "BOFII-024",
+    "subject": "SNES map work and loaded scene identity",
+    "version": "SNES USA at pinned native source",
+    "source": "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_widescreen.c",
+    "observation": "The resolver follows the original column builder, reads per-layer block grids at WRAM E000/E100 and separate low/high metatile and background-entry data. MapId distinguishes loaded 0D96 from logical 0C99 during transitions.",
+    "method": "Pinned source and comments reviewed.",
+    "confidence": "High for the inspected reader; retail behavior not independently reproduced",
+    "limitations": [
+      "No game map rendered here.",
+      "Port room masks and battle extensions are not original collision records."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof2_widescreen.c",
+    "function": "MapId; MapOpen; MetaIn; Block"
+  }
+]

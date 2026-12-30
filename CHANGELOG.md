@@ -2,6 +2,21 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.2.1 - 2026-12-30
+
+### Added
+
+- Map editor descriptions on the five-game index, with links to III's Studio and IV's native-port field editor.
+- III references for movement, collision, camera, script operands, village job actors, nickname storage and copy requests.
+- Further I/II map, engine, portrait, combat and message research, plus IV map/script/save notes and Dragon Quarter progression, colony and graphics references.
+- Contemporary evidence for the mainland Chinese PC release of III, with Taiwan questions kept separate.
+- A series research log recording checked sources, additions and remaining questions.
+
+### Changed
+
+- Kept game pages focused on technical information and source references; removed development-history pages.
+- Updated author credits and distinguished native-port safeguards from original-game behavior.
+
 ## 0.2.0 - 2026-12-30
 
 ### Added
@@ -27,7 +42,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Sourced technical references for file formats, graphics, scripting, executable loading, maps, save state and existing development tools.
 - Game-system references for characters, combat, equipment, enemies, masters, genes, fishing and Fairy Village mechanics.
 - Structured resource, release, finding and candidate records, plus documentation validation and Pages workflows.
-- Contribution, security, agent, credit and license guidance.
+- Contribution, security, credit and license guidance.
 
 ### Changed
 
@@ -36,10 +51,6 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Moved III prose and game records under `games/bof3/`; shared site configuration and schemas remain at the root.
 - Kept the root README as a short game index, with setup and testing instructions in CONTRIBUTING.
 - Put author credits in a collapsible README section, using the same records as the resource directory.
-
-### Removed
-
-- Local EMI and village-state inspectors, their browser/CLI interfaces and dedicated tests. Historical executed results remain clearly marked in validation reports.
 
 ### Research
 

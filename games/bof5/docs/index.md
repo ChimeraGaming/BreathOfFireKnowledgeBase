@@ -12,6 +12,9 @@ Technical documentation and source references for Breath of Fire V: Dragon Quart
 | Existing native port | [Recompilation research](native-ports/index.md) |
 | Code and rendering | [Technical reference](technical/index.md) |
 | Archives and text | [File formats](file-formats/index.md) |
+| Model drawing and texture state | [Graphics](graphics/index.md) |
+| Area transitions and story words | [Events and runtime state](scripting/index.md) |
+| Colony entrance and evidence | [Ant Colony](fairy-colony/index.md) |
 | D-Counter, combat and SOL | [Game systems](combat/index.md) |
 | Raw save offsets | [Save data](save-data/index.md) |
 | Editors and translations | [Tools and modifications](tools/index.md) |

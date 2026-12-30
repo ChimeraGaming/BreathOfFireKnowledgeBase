@@ -2,16 +2,13 @@
 
 This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. This guide covers III; the other four games have separate guides. Research is still in progress.
 
-## [2501] Method and audit reports
+## [2501] Sources and open questions
 
-| Audit | Scope |
+| Reference | Scope |
 | --- | --- |
-| [Site and repository audit](site-audit.md) | Repository history, presentation, source organization and documentation-only scope |
-| [Technical project audit](technical-audit.md) | Existing decompilations, ports, tools, matching units and source relationships |
-| [Community and release audit](community-audit.md) | Original discussions, player references, releases and inaccessible leads |
+| [Technical projects](technical-audit.md) | Existing decompilations, ports, tools, matching units and source relationships |
+| [Community and release sources](community-audit.md) | Original discussions, player references, releases and inaccessible leads |
 | [Research coverage and gaps](coverage.md) | Source domains, version boundaries, access barriers and missing evidence |
-| [Foundation validation](validation.md) | Historical build, Node, browser and link-check snapshot |
-| [Research consolidation and validation](continuation-validation.md) | Expanded documentation, scope correction and later validation history |
 
 An accessible resource can be useful even when its runtime behavior has not been independently tested. Invalid and inaccessible candidates stay in the internal ledgers. They do not become confirmed projects because a search result or plausible name exists.
 

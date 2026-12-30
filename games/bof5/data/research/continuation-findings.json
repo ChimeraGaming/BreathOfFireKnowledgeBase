@@ -1,0 +1,134 @@
+[
+  {
+    "id": "DQ-013",
+    "subject": "Ranking references total 110 possible points",
+    "version": "Dragon Quarter; Kouli Final FAQ, regional revision unspecified",
+    "source": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "observation": "Kouli's Final FAQ describes six ten-point categories plus party-level average capped at fifty. Printed band endpoints remain guide wording, not recovered instruction comparisons.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-014",
+    "subject": "Printed ranking boundaries need original comparisons",
+    "version": "Dragon Quarter guide comparison; Watters explicitly USA",
+    "source": [
+      "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+      "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt"
+    ],
+    "observation": "Kouli's table has overlapping endpoints and ambiguous treasure wording; Watters' US guide names 42 blue chests. Exact comparisons, rounding and counted events are not established.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-015",
+    "subject": "Restore guidance and Restart testimony have different confidence",
+    "version": "Dragon Quarter USA; Brian Watters v2.0, X0009-X0012",
+    "source": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "observation": "Watters distinguishes Restore's retained resources from reverted character/story state and voluntary Give Up from death. His Restart section expressly says it was not personally confirmed.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-016",
+    "subject": "Colony FAQ population estimate is tentative",
+    "version": "Dragon Quarter PS2; FAQ regional revision unspecified",
+    "source": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "observation": "The FAQ body credits Jim Bierbrauer, version 2 dated 2003-03-23, while GameFAQs lists Arc_Baltic. Its twenty-ant answer is tentative, not a demonstrated cap.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-017",
+    "subject": "Fairy-door source links an area and story marker",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; pinned port source d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bot/fairy_door.bot"
+    ],
+    "observation": "The USA source connects the X02F fairy door to colony area 0x2000 and first-visit flag 0x40A. Its scripted route enables an HP cheat and is not an unmodified retail reproduction.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-018",
+    "subject": "Runtime story-word addressing is not a raw-save map",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; pinned port source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp",
+    "observation": "The debugging flag branch uses 0x766AC0+4*(n>>5), bit n&31, attributed to Sce_flag_chk. Mutation skips the original event's other work; it establishes no raw-save offset or total bank capacity.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-019",
+    "subject": "Conditional-warp enumeration is not first-true selection",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; pinned port source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp",
+    "observation": "warpDestinations reads sixteen-byte entries. First-word bits 12-15 equal to 0xF select lists through header+0x44 using the low twelve bits. Comments describe 0x14-byte rows with flag+0, area+4 and arrival data+8. The bot enumerates candidates under a sixteen-row guard.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-020",
+    "subject": "Navigation reader is planar and has host bounds",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; pinned port source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp",
+    "observation": "loadNav reads pointer/count pairs at 0x7FCC10. Vertices are eight-byte x/z float pairs; segments hold two u16 indices and a u32 kind. The 20,000-entry guard is a host rule, not an established original format maximum.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-021",
+    "subject": "VU1 uploads, program count and outline draws use separate units",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; pinned port source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+    "observation": "The port notes report 29 MPG uploads representing 27 programs and describe outline meshes gated by destination alpha. Its GS layout implementation credits Amplitude_Recomp. This is not a recovered model-container specification.",
+    "method": "Read the cited original guide or pinned source; no independent game experiment.",
+    "confidence": "Attributed source observation; original behavior not independently reproduced",
+    "limitations": [
+      "Guide claims are not recovered code or an original-file comparison.",
+      "Other regional releases require separate evidence."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

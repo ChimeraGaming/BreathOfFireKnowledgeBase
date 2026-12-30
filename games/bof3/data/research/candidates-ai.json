@@ -6,7 +6,7 @@
     "statusCode": 403,
     "reason": "Listing identifies second_advent and AI-related headings. Direct reader access failed; ordinary HTTP GET returned a Just a moment access barrier. Full guide body, revision and numerical claims were not reviewed or adopted from snippets.",
     "checkedOn": "2026-12-30",
-    "method": "In-chat search, direct reader attempt and ordinary Node fetch status/title metadata; no computer use"
+    "method": "search, direct reader attempt and ordinary Node fetch status/title metadata"
   },
   {
     "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/50909810",
@@ -15,7 +15,7 @@
     "statusCode": 403,
     "reason": "Listing attributes the escape-glitch topic to second_advent. Direct reader access failed; ordinary HTTP GET returned an access barrier. Original posts/comments were not fully read. The code observation is separately recorded as AI-010.",
     "checkedOn": "2026-12-30",
-    "method": "In-chat search, original-URL reader attempt and ordinary HTTP GET metadata"
+    "method": "search, original-URL reader attempt and ordinary HTTP GET metadata"
   },
   {
     "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/53357-f.html",
@@ -24,6 +24,6 @@
     "statusCode": null,
     "reason": "Search excerpts identify enemy and AI topics but opening the original mirror returned a tool access error. Full-text review, author identity and current guide revision were not established by this attempt.",
     "checkedOn": "2026-12-30",
-    "method": "In-chat search and direct open; no browser automation"
+    "method": "search and direct open"
   }
 ]

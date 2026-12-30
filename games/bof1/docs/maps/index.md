@@ -1,0 +1,79 @@
+# [0900] Maps and World Data
+
+This chapter compares existing source readers for USA SNES and USA GBA ABFE revision 0. Their addresses and layouts remain separate. No original map data was extracted or rendered for this guide.
+
+Contents: [SNES layers](#0901), [walk attributes](#0902), [doors and flags](#0903), [GBA tables](#0904), [GBA pickups](#0905), [live state](#0906).
+
+## [0901] SNES shared sheet and layers
+
+rages4calm's [widescreen research](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c) identifies a shared chunk sheet at WRAM $7E:8000. Each byte selects a 256 by 256 pixel chunk, with 32 chunk columns. Its source reports tracing the original row/column builders at $82:94DD and $82:967B and comparing cells with the game's VRAM. Those are upstream observations, not tests repeated here.
+
+The world map uses the first 32 rows and wraps at 8192 pixels in each direction. Interiors occupy separate nonzero chunk regions. Their adjacency in the sheet does not imply a door or walking connection. The port masks unrelated neighboring regions when widening the picture.
+
+| Layer descriptor | Fields used by the existing reader |
+| --- | --- |
+| BG1 direct-page base $0CC0 | Camera at base+6 and base+9 |
+| BG2 direct-page base $0D20 | Optional second layer |
+| Base+$40 | Long pointer to chunk/block data |
+| Base+$43 | Long pointer to metatile low bytes |
+| Base+$46 | Long pointer to background tilemap words |
+| Base+$4C and +$4E | Offsets used to reach flag planes |
+
+The hierarchy is sheet chunk > block > metatile > background entry. A metatile is a larger graphical cell built from smaller tiles. The source separately obtains metatile high bits from WRAM $7E:C000. See EntryAs and ChunkAt in the [reader](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c). A port's display mask is not a native collision record.
+
+## [0902] SNES walk attributes
+
+The [Field Guide's attr_at](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) follows the BG1 pointers at $0D00/$0D03, combines three block flag planes and selects a metatile. It then takes the low nibble of WRAM $7E:5500 plus that metatile index. The source relates this path to original checks at $8F:EA67, $8F:F67A and $8F:F964.
+
+Do not reduce that nibble to one universal blocked/open bit. The port's classification cites different world, town, house and dungeon handler tables. Travel mode and the walker's previous attribute can affect the result; the notes identify one-way transitions among these cases. The Field Guide's simplified classes belong to that viewer, while the original handlers contain the conditions.
+
+This is a source-defined lookup relationship. A complete collision/height specification, every terrain label and runtime behavior at edges remain unverified here.
+
+## [0903] SNES doors, chests and flags
+
+BofFgDoors reads a u16 pointer from CPU $A7:AA00 + map*2, uses bank $A7, skips an initial byte-counted list, then reads a count followed by 11-byte transition records. It decodes source x/y, destination x/y and a destination map word masked with $7FFF. The source cites the original reader at $87:ABE2. The final byte and all coordinate flags are not explained by this summary. [Existing reader](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c).
+
+The chest reader is separate. CPU $8A:A000 contains map-relative offsets. A list begins with a flag-byte index, followed by six-byte records. The first coordinate word's bit 0 terminates the list; the source checks at most eight records. Opened state comes from $7E:5400 plus the list's byte index and the bit mask table at $81:9AC2. This extends the [earlier item-table notes](../file-formats/index.md), without treating every door as a chest or every map as unique storage.
+
+Object interaction flags also differ from chest flags. The source's return-later notes test $7E:54E0 + flag/8, bit flag mod 8. It explicitly does not establish which character ability each flagged object needs. That unresolved meaning stays unresolved here.
+
+## [0904] GBA USA map tables
+
+ChimeraGaming's [Pixel Navigator extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py) checks USA ABFE revision 0 against SHA-1 b30533f68037b47d5439bab0182169e4a643a38d before interpreting these file offsets:
+
+| Bare GBA file offset | Reader interpretation |
+| --- | --- |
+| 0x0F9244 | Nine 16-byte groups of four GBA ROM pointers |
+| 0x0F91C4 | 32 pointers to 16 by 16 sector blocks |
+| 0x0F92D4 | 496 one-byte map descriptors |
+| 0x1ABB54 | u16 transition offsets |
+| 0x1AC308 | Transition-data base |
+| 0x21E97C | Treasure-list relative pointer base |
+| 0x2210FC | Hidden-pickup relative pointer base |
+
+The bank pointers use the 0x08000000 ROM address base. The extractor reconstructs a 32-column sector grid by reversing each 16 by 16 block and placing two blocks across. Bank layout values gain high bits from MSB-first planes; bank 8 uses two such planes where the other eight use three. These are source observations, not a cartridge dump made here.
+
+The map descriptor uses the upper nibble as bank, low three bits as type and bit 3 as a special flag. The [author's catalog](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Romhacking/GBA/BOF1/MAPS.md) lists all 496 IDs but marks only particular entries visually checked. A complete ID list does not prove every area was visited or every coordinate is safe.
+
+## [0905] GBA pickups and transitions
+
+The same extractor distinguishes two six-byte list types:
+
+| Type | List and termination |
+| --- | --- |
+| Hidden pickup | Three little-endian u16 values; x bit $8000 ends the list; value low byte is item and high byte is flag |
+| Treasure | Flag-byte header, then three u16 values; x bit 0 ends the list; value high byte is kind |
+
+Their coordinate masks differ: hidden x uses $7FF0, treasure x uses $FFF0, and y uses $FFF0. Low coordinate bits carry metadata and must not simply be displayed as pixels.
+
+GBA transitions use the separate base-plus-offset tables above. After a counted prefix, the extractor reads counted 11-byte records containing source x/y, destination x/y, destination map and direction. It associates them with original GBA routine 0x08029A9C. Similar record sizes on SNES do not establish shared pointer bases, map numbering or serialization. [Source: extract](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py).
+
+## [0906] GBA live state and display checks
+
+The existing [Bof1GbaState.readScene](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffiregba/Bof1GbaState.java) reads globals from IWRAM 0x03002300. Within that buffer, type/bank/map are u16 fields at +0x180/+0x182/+0x184. The hero coordinates are at +0x7B2/+0x7B6. The sector grid comes from EWRAM 0x0202B1C0.
+
+It checks cartridge identity, loaded layout counts, display mode, background setup and palette availability before accepting a scene. Enemy records can remain in memory after battle, so record presence alone is not its battle detector. Field actors, scenery and battle enemies use different strides. The original source retains those distinctions.
+
+These reader conditions are not a complete engine-state specification or proof of all revisions. Static map indices, live graphics and collision meanings remain different questions. [Source scope and historical findings](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/ReverseEngineering/BreathOfFire.md).
+
+[Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

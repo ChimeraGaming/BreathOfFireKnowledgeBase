@@ -1,0 +1,181 @@
+[
+  {
+    "id": "BOFIV-015",
+    "subject": "Game-side save builder supports the complete-save origin",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Field%20Party%20Data.md"
+    ],
+    "observation": "The port calls SAVE_BUILD at 0x801ACB44, with output at 0x801AF438 and length 0x1880. Its comments identify a 0x180-byte prefix before game region 0x8011A94C. This supports the complete-save readers but does not explain the earlier +0x106 note.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-016",
+    "subject": "Runtime-to-save correspondence is limited to the copied region",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/address-map.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/tracker.odin"
+    ],
+    "observation": "For established copied fields, complete-save offset is 0x180+(RAM-0x8011A94C). This gives Zenny +0x5B4, resume region +0xFF4 and area-progress words +0x1004. These are source-derived coordinates, not local file measurements.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-017",
+    "subject": "Map header separates layers, groups, attributes and floors",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/map_block.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md"
+    ],
+    "observation": "The decoder's 0x134-byte header has count bytes 0..3 for tables at +0x04/+0x24/+0xA4/+0xC4. Optional extra data and color offsets are +0x124/+0x128. This explicit layout distinguishes tile layers from floor descriptors.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-018",
+    "subject": "Floor attributes and ground height are different data",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/autoplay.odin"
+    ],
+    "observation": "Floor bytes 0..3 identify layer, attribute grid, model count and flags, followed by twelve-byte model records. Attributes govern movement and transitions, while ground geometry supplies height. step_allowed also tests paired attributes and a live flag.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-019",
+    "subject": "Field exits have separate coordinates",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/sections.odin"
+    ],
+    "observation": "Per-section exit lists use twelve-byte records ending at destination 0xFFFF. Signed arrival x/z use 256 units per cell, distinct from live 16.16 object positions. Zero/zero can defer placement to setup.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-020",
+    "subject": "Spawn streams differ from live NPC records",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md"
+    ],
+    "observation": "The map header points to exits at +0, spawn stream +0x10, scripts +0x20 and native functions +0x24. Common thirteen-byte NPC spawn records differ from other spawn types and initialized live records.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-021",
+    "subject": "Field bytecode can call native map functions",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md"
+    ],
+    "observation": "A live object's script pointer is +0xB0. Opcode 0x0F calls an indexed native function. Nine-byte opcode 0x5B holds map +1, section +3, signed x/z +4/+6 and facing +8. Scanned byte matches are not a complete verified script catalogue.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-022",
+    "subject": "Story region includes non-flag resume bytes",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/story-and-maps.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/tracker.odin"
+    ],
+    "observation": "The tracked 0x8011B5C0..0x8011B898 region includes resume bytes 0x8011B7C0..0x8011B7C7 excluded from flag interpretation. Area-progress words are at 0x8011B7D0+area*4. Tracker objectives are added host UI.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-023",
+    "subject": "Original enemy decisions differ from smarter-AI hooks",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/ai.odin"
+    ],
+    "observation": "The source locates original decisions at 0x801D6238 and describes packed choices, permission fallbacks and eight skill slots. The port adds targeting, healing and affordability rules after that path; those additions are not original IV behavior.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-024",
+    "subject": "Existing in-game editor changes a defined subset of fields",
+    "version": "Breath of Fire IV, PlayStation USA SLUS-01324; Odin source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin"
+    ],
+    "observation": "The existing Odin port implements Cell, Vertex, Tile, Texture and Exit tools. Edits change RAM and persist as .edit files. It changes existing field data; it does not add tiles or models, and is not established as a standalone retail-disc editor.",
+    "method": "Read pinned documentation and named source consumers; coordinate arithmetic is derived explicitly.",
+    "confidence": "High for inspected source; original behavior not independently reproduced",
+    "limitations": [
+      "No original game input or runtime test.",
+      "Port guards and new host features are separate from retail behavior.",
+      "Other regional and Windows revisions are outside this address scope."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]
