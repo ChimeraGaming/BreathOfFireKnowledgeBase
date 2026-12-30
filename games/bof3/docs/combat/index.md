@@ -10,6 +10,8 @@ Read [encounters and escape](encounters-and-escape.md) for movement counters, ba
 
 Read [reprisals and Counter](reprisals.md) for reply eligibility, party/enemy chance rules, temporary Counter state and turn-queue scheduling.
 
+Read [action order and EX-turn state](turn-order.md) for command priorities, enemy roll tables, equal-score ordering, queue consumers and the third-position EX flag bug.
+
 ## [1201] Turn order and EX turns
 
 An Agility lead helps, but ordinary action order is not a simple comparison of the status-screen values. `Battle_BuildTurnOrder` adds command-dependent, level-scaled priority to party Agility. Enemy ranking adds a level-indexed random table value. It then sorts the resulting ranks from high to low. [Source: turn-order routines](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
@@ -21,7 +23,7 @@ G >= 2 * A
 G >= M
 ```
 
-Equality qualifies. Opponents excluded by the source's ability-to-act checks do not enter the average. This is not a comparison against twice every individual enemy's Agility. Sources: `Battle_FlagPreemptiveTurns`, `Battle_IsPartyAgilityHigh` and `Battle_IsBattlerAble` in the [same source file](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
+Equality qualifies. The opposing population uses `Battle_IsBattlerAble`, whose occupied/active and status checks differ from the recipient's lock/surprise checks in `Battle_CanBattlerAct`. See [EX population and recipient eligibility](turn-order.md#1277). This is not a comparison against twice every individual enemy's Agility. Sources: `Battle_FlagPreemptiveTurns`, `Battle_IsPartyAgilityHigh` and `Battle_IsBattlerAble` in the [same source file](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
 
 | Hypothetical eligible enemy Agility values | Integer average | Maximum | Required party Agility |
 | --- | ---: | ---: | ---: |

@@ -1,0 +1,198 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA field-step, passability or encounter consumer; source-defined behavior separated from unexecuted original-game claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA field-step, passability or encounter consumer; source-defined behavior separated from unexecuted original-game claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/collision.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/collision.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA field-step, passability or encounter consumer; source-defined behavior separated from unexecuted original-game claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/encounter.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/encounter.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA field-step, passability or encounter consumer; source-defined behavior separated from unexecuted original-game claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA field-step, passability or encounter consumer; source-defined behavior separated from unexecuted original-game claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/mods/encounter_rate/encounter.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/mods/encounter_rate/encounter.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA field-step, passability or encounter consumer; source-defined behavior separated from unexecuted original-game claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Existing editor source rechecked",
+    "statusCode": null,
+    "reason": "Fresh map/level/collision editor queries retained the existing native-port field editor; no additional editing-capable project was confirmed among checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/README.md",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/README.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Pixel Navigator USA IV scope, original project rights and separate asset/dependency boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/LICENSE",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/LICENSE",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Pixel Navigator USA IV scope, original project rights and separate asset/dependency boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/NOTICE.md",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/NOTICE.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Pixel Navigator USA IV scope, original project rights and separate asset/dependency boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/GameSupport/SupportedGames.md",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/GameSupport/SupportedGames.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Pixel Navigator USA IV scope, original project rights and separate asset/dependency boundaries.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldMap.java",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldMap.java",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Map or actor display consumer; no game-data pack or APK fetched. Viewer/tracker scope does not establish editing.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldActors.java",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldActors.java",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Map or actor display consumer; no game-data pack or APK fetched. Viewer/tracker scope does not establish editing.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4WorldMap.java",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4WorldMap.java",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Map or actor display consumer; no game-data pack or APK fetched. Viewer/tracker scope does not establish editing.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "canonicalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "result": "Original listing inspected",
+    "statusCode": null,
+    "reason": "Steam/GOG and save-editor listing read; no map-editing claim established by this page.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS1download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS1download.html",
+    "result": "Original listing inspected",
+    "statusCode": null,
+    "reason": "IV ROM/ISO editor listing read; generic editor label does not establish map editing.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1wyobrx/back_on_bof3_decompile_after_i_found_how_bof4_hid/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1wyobrx/back_on_bof3_decompile_after_i_found_how_bof4_hid/",
+    "result": "Original post and visible relevant comments reread",
+    "statusCode": null,
+    "reason": "Progress claims remain separate from source proof; the primary Pixel Navigator source was followed rather than treating screenshots as an editor demonstration.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1wx8yep/breath_of_fire_iv_map_pixelnavigator_app/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1wx8yep/breath_of_fire_iv_map_pixelnavigator_app/",
+    "result": "Original post and visible relevant comments inspected",
+    "statusCode": null,
+    "reason": "The project link and later open-source comment were followed to actual Java readers. Post claims alone were not used to establish native layouts.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/ChimeraGaming/PixelNavigator/git/trees/183ef1b58cb14e33775f539ab59e9f3109f71ae1?recursive=1",
+    "canonicalUrl": "https://api.github.com/repos/ChimeraGaming/PixelNavigator/git/trees/183ef1b58cb14e33775f539ab59e9f3109f71ae1?recursive=1",
+    "result": "Transport failure on two attempts",
+    "statusCode": null,
+    "reason": "GitHub connector returned Transport closed for the full recursive tree twice. A bounded contents request succeeded, allowing individual Java files to be inspected.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/ChimeraGaming/PixelNavigator/contents/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv?ref=183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "canonicalUrl": "https://api.github.com/repos/ChimeraGaming/PixelNavigator/contents/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv?ref=183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "result": "Bounded directory inspection succeeded",
+    "statusCode": null,
+    "reason": "Used after recursive-tree transport failures; code files only were requested, without maps, images or packs.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source or original page inspection; targeted query follow-up",
+    "resourceId": "bof4-pixel-navigator"
+  }
+]

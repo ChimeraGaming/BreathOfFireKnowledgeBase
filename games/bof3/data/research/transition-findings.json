@@ -1,0 +1,125 @@
+[
+  {
+    "id": "MAPTR-001",
+    "subject": "Exit lookup and request issuance are separate",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_link_request.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_cell_staging.c#L30-L131"
+    ],
+    "observation": "Area_RequestLinkAtCell returns false on a found exit and true on no match. It stages destination state but does not assign g_GameRequest. It copies entry bits 4-6 into scratch byte 1 and keeps mask 0x8F. The field-step A7 caller sets AREA_CHANGE without checking the return; the world-map C0 branch only invokes lookup locally.",
+    "method": "Read pinned source, declarations, tables and callers from Raúl Correia and contributors; compared the original area-system notes. No upstream runtime or original game files used.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "All writers, scratch-bit consumers, scene overrides and malformed or edited states remain incompletely traced.",
+      "No regional PlayStation or PSP equivalence, retail transition, save or map runtime test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPTR-002",
+    "subject": "Area reload is gated separately from entry setup",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_area_change.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L103-L214"
+    ],
+    "observation": "Game_RequestAreaChange has a PORT-only area-ID guard. Game_EnterArea loads the AREA archive only when the area ID differs and the request is AREA_CHANGE. Same-area requests skip that branch but still clear actors, spawn party state, initialize rendering, run setup and the optional callback. Chapter advancement skips scenario ID 16.",
+    "method": "Read pinned source, declarations, tables and callers from Raúl Correia and contributors; compared the original area-system notes. No upstream runtime or original game files used.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "All writers, scratch-bit consumers, scene overrides and malformed or edited states remain incompletely traced.",
+      "No regional PlayStation or PSP equivalence, retail transition, save or map runtime test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPTR-003",
+    "subject": "Entry bit 0x80 bypasses ordinary non-fishing placement",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_area_change.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/battle/game_battle_start.c#L539-L683"
+    ],
+    "observation": "Entry bit 0x80 sets AREA_WALK_MAP_LOADING. Non-fishing Game_SpawnParty performs earlier record preparation, then uses supplied X/Y as scroll target and returns before ordinary party positioning. Later Scene_SetupParty receives the lower seven bits. Fishing and the game-flag-0x800 anchor branch have separate placement paths.",
+    "method": "Read pinned source, declarations, tables and callers from Raúl Correia and contributors; compared the original area-system notes. No upstream runtime or original game files used.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "All writers, scratch-bit consumers, scene overrides and malformed or edited states remain incompletely traced.",
+      "No regional PlayStation or PSP equivalence, retail transition, save or map runtime test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPTR-004",
+    "subject": "World-map points and camp selection use different readers",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c#L304-L338",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c#L166-L228",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L3113-L3133",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c#L233-L298"
+    ],
+    "observation": "Game_SetEntryFromWorldMapPoint accepts only exact cell A0 and searches coordinates without an explicit count limit; it stages point area ID, X 14.5, Y 65 and point type as facing. Game_TryWorldMapExit instead selects camp from ten world-area rows, or desert-specific areas 191/192, with facing 4. Enter and Start dispatch these paths separately.",
+    "method": "Read pinned source, declarations, tables and callers from Raúl Correia and contributors; compared the original area-system notes. No upstream runtime or original game files used.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "All writers, scratch-bit consumers, scene overrides and malformed or edited states remain incompletely traced.",
+      "No regional PlayStation or PSP equivalence, retail transition, save or map runtime test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPTR-005",
+    "subject": "Camp checks combine common gates, cell exclusions and destination rows",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c#L166-L228",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L3113-L3133"
+    ],
+    "observation": "The camp selector rejects game flag 0x4000 and masked loaded-character index 0x0C. Outside the desert it also rejects AREA_WALK_TRANSITION and eleven listed cell codes before requiring a destination-row match. The desert branch bypasses the cell and transition checks after the common gates. The unused argument does not select a camp.",
+    "method": "Read pinned source, declarations, tables and callers from Raúl Correia and contributors; compared the original area-system notes. No upstream runtime or original game files used.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "All writers, scratch-bit consumers, scene overrides and malformed or edited states remain incompletely traced.",
+      "No regional PlayStation or PSP equivalence, retail transition, save or map runtime test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPTR-006",
+    "subject": "ReturnPoint layout and writers do not imply facing restoration",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c#L233-L298",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L284-L345"
+    ],
+    "observation": "The twelve-byte ReturnPoint at SaveData payload 0x768 contains X, Y, area ID, pending and facing at relative 0,4,8,A,B. World-map Start copies current-actor coordinates and increments the pending byte without writing facing. Menu camp entry assigns pending 1 and caches jittered leader facing. Its return clears pending and event flag 119 decimal, then uses FACING_DOWN_RIGHT rather than the cached facing.",
+    "method": "Read pinned source, declarations, tables and callers from Raúl Correia and contributors; compared the original area-system notes. No upstream runtime or original game files used.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "All writers, scratch-bit consumers, scene overrides and malformed or edited states remain incompletely traced.",
+      "No regional PlayStation or PSP equivalence, retail transition, save or map runtime test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "MAPTR-007",
+    "subject": "The scene return hook requires an exact flag-byte value",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_return_point.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_cell_staging.c#L30-L131"
+    ],
+    "observation": "Scene_TestReturnPoint excludes ADULT_CAMP and requires request-flags low byte equal to 0x40, zone type 1, A1 at candidate Y plus half a cell, candidate Y greater than 0x107FFF, and scene event flag 119 decimal. Success clears pending and flag 119 and requests saved coordinates with FACING_DOWN_RIGHT. The separate field-step false-A6 branch clears pending but does not locally clear that event flag.",
+    "method": "Read pinned source, declarations, tables and callers from Raúl Correia and contributors; compared the original area-system notes. No upstream runtime or original game files used.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "All writers, scratch-bit consumers, scene overrides and malformed or edited states remain incompletely traced.",
+      "No regional PlayStation or PSP equivalence, retail transition, save or map runtime test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

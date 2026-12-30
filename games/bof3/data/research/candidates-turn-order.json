@@ -1,0 +1,79 @@
+[
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "result": "Pinned functions, tables and callers inspected",
+    "reason": "Read complete command/action builders, EX qualification and round transition at b88c9bb, plus the consumer, queue mutators, failed-escape caller, ability type and matching/native macros. GitHub code search located references; findings use pinned source, not the moving search revision. No upstream runtime or game data was used.",
+    "method": "GitHub file API and reference searches for Battle_BuildTurnOrder, Battle_FlagPreemptiveTurns and BattleRank",
+    "resourceId": "bof3-decomp"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Turns.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Turns.md",
+    "result": "Original disassembly note inspected",
+    "reason": "Read the action-priority explanation, assembly and short EX summary. Compared the omitted item case, strict/minimum wording and level-99 boundary with the pinned C consumers. Its RAM/overlay locators were not checked against a retail image. Battle Counter and Combatant Counter notes were also read as context without new public claims.",
+    "method": "Pinned notebook file access and source comparison",
+    "resourceId": "glitch-bof3-notes"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Technical/Bugs/Permanent%20Extra%20Turn.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Technical/Bugs/Permanent%20Extra%20Turn.md",
+    "result": "Published cases and credited original report inspected",
+    "reason": "Read the no-gameplay-effect case, two active-extra-turn cases, disassembly and N.o.G credit. The source loop corroborates the third-slot clearing omission; no steps were repeated. Enemy slot 10's analogous source omission was not promoted to a reported exploit.",
+    "method": "Pinned public note and complete clearing/qualification/filter comparison",
+    "resourceId": "glitch-bof3-notes"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gmokiba.amebaownd.com/pages/1974236/page_201806022106",
+    "canonicalUrl": "https://gmokiba.amebaownd.com/pages/1974236/page_201806022106",
+    "result": "Selected original route sections reviewed",
+    "reason": "Read the byline, printed revision date and early-battle advice. The Trust encounter supplies an independent player reference for command-dependent priority, without a US mapping.",
+    "method": "Japanese action-order/healing queries and original-page retrieval",
+    "resourceId": "milky-bof3-rta-route"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "canonicalUrl": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "result": "Selected preserved notes reviewed",
+    "reason": "Read the displayed author/date, preservation warning and EX discussion. Retained its uncertainty about rounding rather than treating that report as an exact formula.",
+    "method": "Japanese EX/order queries and original-page retrieval",
+    "resourceId": "yakkyun-bof3-preserved-route"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://ch.nicovideo.jp/yakkyun893/blomaga/ar795464",
+    "canonicalUrl": "https://ch.nicovideo.jp/yakkyun893/blomaga/ar795464",
+    "result": "Earlier linked article inaccessible in this check",
+    "reason": "The readable PlayStation route links this older article. Direct access failed; the separately readable preservation article was inspected without assuming byte-for-byte identity or a permanent loss.",
+    "method": "Followed an actual source reference and tried direct retrieval"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/78224734?page=2",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/78224734?page=2",
+    "result": "Original EX explanation read; no new formula adopted",
+    "reason": "Read LazyWaysef's explicitly uncertain threshold in post 21 and God_of_Magic's basic extra-action explanation in post 22, with the reply context. These do not resolve priority, opposing-population arithmetic or a regional revision and were not added as a new technical resource.",
+    "method": "English turn-order/EX searches and actual page-body retrieval"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=3",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=3",
+    "result": "Original research discussion retry inaccessible",
+    "reason": "Retried the previously recorded Random stuff lead while searching original turn-order research. Direct access still failed in this check. No proposal or formula from an unseen discussion was adopted.",
+    "method": "Fresh direct retry alongside English/Japanese priority, level-99 and EX-bug queries"
+  }
+]

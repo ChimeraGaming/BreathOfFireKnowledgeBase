@@ -1,6 +1,6 @@
 # [1290] Reprisals, Counter and the turn queue
 
-A reprisal is an immediate reply to an eligible attack. It is handled separately from the Agility-based EX-turn system. These notes follow Raúl Correia and contributors' USA PlayStation `SLUS-00422` source at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`; they do not establish Japanese, PAL or PSP equivalence or measured retail frequencies.
+A reprisal is an immediate reply to an eligible attack. It is handled separately from the Agility-based [EX-turn system](turn-order.md). These notes follow Raúl Correia and contributors' USA PlayStation `SLUS-00422` source at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`; they do not establish Japanese, PAL or PSP equivalence or measured retail frequencies.
 
 [Eligible actions](#1291) | [Party checks](#1292) | [Enemy checks](#1293) | [Execution](#1294) | [Counter skill](#1295) | [Rate bounds](#1296) | [Script and native differences](#1297) | [Sources and gaps](#1298)
 

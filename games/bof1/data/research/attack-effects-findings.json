@@ -1,0 +1,129 @@
+[
+  {
+    "id": "BOFI-051",
+    "subject": "Physical-hit probes identify distinct live input and result boundaries",
+    "version": "Breath of Fire I, USA SNES source target at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_defx.c#L529",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L860"
+    ],
+    "observation": "BofDefxHitProbe at CPU $84:DC32 reads D as attacker base, ID +$0E, weapon +$68/+69, u16 ATK +$5D and u16 target pointer +$3C. BofDefxDamageProbe at $84:DE71 reads target Y, u16 DEF +$5F and damage X. The original guarded result entry stores X to $0F3A and clears byte $0F17.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Probe source was read; no diagnostic output was generated.",
+      "This result boundary is not a traced final HP subtraction.",
+      "Live work fields differ from ROM records and persistent saves."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_defx.c; recomp/bank04.cfg",
+    "function": "BofDefxHitProbe; BofDefxDamageProbe",
+    "addresses": [
+      "CPU 0x84DC32; 0x84DE71",
+      "WRAM result 0x0F3A; flag byte 0x0F17"
+    ]
+  },
+  {
+    "id": "BOFI-052",
+    "subject": "Boomerang target iteration differs from an optional repeated action",
+    "version": "Breath of Fire I, USA SNES source target at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/BUGFIXES.md#looked-into-nothing-to-switch",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L504"
+    ],
+    "observation": "Upstream documents one ordinary party strike at CPU $83:A874 and boomerang weapon-list IDs $5D-$5F iterating targets at $83:A7EE-$83:A836. It reports no retail weapon marked to strike twice in this image. Optional BofDeTwoHit instead queues the same actor again at $83:AA0E for selected changed weapons, using host alternating state and excluding Ryu's dragon state.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for optional source implementation; original loop semantics are attributed upstream findings",
+    "limitations": [
+      "Original loop behavior is the upstream researcher's source finding, not independently executed here.",
+      "Weapon-list IDs are not full item words.",
+      "The optional repeated action must not be substituted for original all-target iteration."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/BUGFIXES.md; src/bof_debalance.c",
+    "function": "BofDeTwoHit",
+    "addresses": [
+      "CPU 0x83A874; 0x83A7EE-0x83A836; 0x83AA0E"
+    ]
+  },
+  {
+    "id": "BOFI-053",
+    "subject": "Original type bonus and optional enemy-element matrix have different inputs",
+    "version": "Breath of Fire I, USA SNES source target at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/BUGFIXES.md#checked-not-changed",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L322",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L896"
+    ],
+    "observation": "Upstream identifies CPU $84:DE9A as a 1.5-times type bonus. Guarded entry instructions read element byte $0000 and target +$54. Its notes describe ten target types, no separate dragon type, and DragonSD matches against spirits/undead and the final two bosses. Optional BofDeElemSlayer replaces the type step with an enemy-ID matrix.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for guarded inputs and replacement boundary; type semantics are attributed upstream findings",
+    "limitations": [
+      "Complete original type-table entries and effect consumers are not reproduced.",
+      "Individual DragonSD matches remain the original researcher's documented interpretation.",
+      "The replacement's absorption/nullification codes are not promoted to a retail resistance matrix."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/BUGFIXES.md; src/bof_debalance.c; recomp/bank04.cfg",
+    "function": "BofDeElemSlayer",
+    "address": "CPU 0x84DE9A"
+  },
+  {
+    "id": "BOFI-054",
+    "subject": "AP-restoring weapons and AP-cost readers are separately documented consumers",
+    "version": "Breath of Fire I, USA SNES source target at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/BUGFIXES.md#looked-into-nothing-to-switch",
+    "observation": "The checked USA findings identify LoyalRP and EvilCN as restoring 3 AP per hit at CPU $84:DE14. The notes identify field cost reads at $87:CBB5 and battle cost reads at $84:D784, and report no original accessory cost-halving effect in the inspected image.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "Moderate: upstream source findings with exact entry references; complete original routines not independently inspected",
+    "limitations": [
+      "Original behavior is an attributed source finding.",
+      "Misses, AP caps, interrupted actions and all accessory consumers not independently traced.",
+      "The optional Spirit Ring discount and similarly named later-release items require separate version matching."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/BUGFIXES.md",
+    "function": "Looked into, nothing to switch",
+    "addresses": [
+      "CPU 0x84DE14; 0x87CBB5; 0x84D784"
+    ]
+  },
+  {
+    "id": "BOFI-055",
+    "subject": "Original field-healing dispatch depends on position within each caster's list",
+    "version": "Breath of Fire I, USA SNES source target at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L682",
+    "observation": "Upstream identifies field entry CPU $94:F5B8 with D=0, direct-page $16 holding list position and $1A target block. Per-caster tables at $81:FF58 select handlers at $94:F614. Original examples are Bo list position 6 for Cura and Nina position 5 for Cura2. BofDeFieldCast adapts changed lists; reordering metadata alone can select an unintended handler or no effect.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for replacement boundary; original dispatch is an attributed upstream finding",
+    "limitations": [
+      "Original dispatcher semantics come from upstream annotations.",
+      "The replacement's Ryu spells and direct HP/AP writes are not retail behavior.",
+      "Complete field-handler contents and actual original AP deductions remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance.c",
+    "function": "BofDeFieldCast",
+    "addresses": [
+      "CPU 0x94F5B8; 0x81FF58; 0x94F614",
+      "Direct-page 0x16; 0x1A"
+    ]
+  },
+  {
+    "id": "BOFI-056",
+    "subject": "A dragon record's element bit is not itself evidence of an effect",
+    "version": "Breath of Fire I, USA SNES source target at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/BUGFIXES.md#checked-not-changed",
+    "observation": "Upstream reports a holy bit in FirDgn's record but no identified consumer for that byte of dragon records, concluding that it appears ineffective in the inspected target. This is a qualified source observation, distinct from changing a stored flag in a patch.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "Moderate: qualified upstream negative finding, without independent full-program verification",
+    "limitations": [
+      "Absence of an identified reader is not proof about every release or execution path.",
+      "No original/modified battle comparison was performed.",
+      "A patch's fix description does not establish the unmodified field's effect."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/BUGFIXES.md",
+    "function": "Checked, not changed"
+  }
+]

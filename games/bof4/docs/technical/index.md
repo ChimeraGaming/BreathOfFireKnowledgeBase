@@ -51,7 +51,9 @@ For texture storage, the [disc-file notes](https://github.com/plaught-armor/bof4
 
 ## [0605] Open technical questions
 
-Executable hashes and exact revision identity remain unknown. Other gaps include a verified original-PC archive inventory, regional pointer differences, full RAM/save correspondence, exact collision structures, event dispatch and game-side checksum call sites.
+Executable hashes and exact revision identity remain unknown. Other gaps include a verified original-PC archive inventory, regional pointer differences, full RAM/save correspondence, remaining collision/object-contact fields, event dispatch and game-side checksum call sites.
+
+The [field-step reference](../maps/movement.md) documents USA passability and layered diagonal checks. [Encounter consumers](../maps/encounters.md) and [Android map readers](../maps/tracking.md) retain their distinct source and platform boundaries.
 
 The [existing tool directory](../tools/index.md) is the next place to look for established implementations. The [research ledger](../research/index.md) distinguishes these documentary checks from tests performed by original researchers.
 

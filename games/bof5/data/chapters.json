@@ -36,6 +36,12 @@
     "status": "published"
   },
   {
+    "id": "0900",
+    "title": "Maps and World Data",
+    "path": "maps/index.md",
+    "status": "published"
+  },
+  {
     "id": "1000",
     "title": "Graphics and Model Drawing",
     "path": "graphics/index.md",

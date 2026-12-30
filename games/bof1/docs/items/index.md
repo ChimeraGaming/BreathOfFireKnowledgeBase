@@ -81,4 +81,4 @@ RAM bag addresses, live member offsets, ROM record addresses and [save-file offs
 
 Pelador's repository contains useful code, but its [table-list coordinates](https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/tables/tables_list.txt) overlap the separate [II/Painsong catalogue](https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/tables_list.txt). An unchecked table-list name must not be promoted to a verified I address. This chapter instead uses the cited USA I readers. Complete item effects, special sell/use restrictions, all acquisition paths and regional changes remain open.
 
-[Combat and rewards](../combat/index.md) | [Maps](../maps/index.md) | [Engine flags](../engine/index.md#0803) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)
+[Weapon effects and attack consumers](../combat/attack-effects.md) | [Combat and rewards](../combat/index.md) | [Maps](../maps/index.md) | [Engine flags](../engine/index.md#0803) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

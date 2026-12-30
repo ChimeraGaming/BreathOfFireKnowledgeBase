@@ -1,0 +1,56 @@
+[
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/79710",
+    "canonicalUrl": null,
+    "result": "Original walkthrough route failed",
+    "statusCode": null,
+    "reason": "Physical-damage searches found 3vrB257A5gq3fg's guide. Its body was not substituted by search excerpts; exact formulas and revision remain unverified.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/answers/652714-how-does-damage-formula-and-mag-def-work",
+    "canonicalUrl": null,
+    "result": "Original Q&A route failed",
+    "statusCode": null,
+    "reason": "The Landmine36 formula discussion remains a lead. No claim was adopted from the unread answer body.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/472722-breath-of-fire/40557304?page=2",
+    "canonicalUrl": null,
+    "result": "Original monster-stat discussion failed across alternate routes",
+    "statusCode": null,
+    "reason": "Page 1 and the SNES-board route were also attempted. Novalia Spirit's helmet/physical-code excerpt remains an unreviewed lead; search excerpts were not promoted to inspected instruction traces.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/hacks/7728/",
+    "canonicalUrl": null,
+    "result": "Original Elemental Resurgence listing inaccessible; mirror retrieval intermittent",
+    "statusCode": null,
+    "reason": "Retro Replay returned project metadata, but repeated direct and readme-route requests failed. FlamePurge/Landmine36 remain credited leads; patch implementation and record-flag effect were not established.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison"
+  },
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire/RAM_map",
+    "canonicalUrl": null,
+    "result": "Alternative Data Crystal host routes failed",
+    "statusCode": null,
+    "reason": "The corresponding ROM_map route was also tried. No new address claim was adopted from inaccessible pages.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison"
+  },
+  {
+    "originalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "result": "Fresh map-editor searches reached an accessible editor directory",
+    "statusCode": null,
+    "reason": "Kyrios's preserved list names a III editor and tools for other games. It did not establish an additional I map editor. English room/map-editor and Japanese map-tool searches also reidentified an old request; search failure is not absence evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison"
+  }
+]

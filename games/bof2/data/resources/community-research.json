@@ -1,0 +1,153 @@
+[
+  {
+    "id": "bof2-zanto-monster-editor",
+    "name": "Breath of Fire 2 Monster Editor",
+    "author": "zanto / zanto1",
+    "originalUrl": "https://www.romhacking.net/utilities/1180/",
+    "canonicalUrl": "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor",
+    "category": "ROM editor",
+    "versions": [
+      "English SNES; fixed bare-file table; exact revision not validated"
+    ],
+    "platforms": [
+      "SNES game data",
+      "Windows, .NET Framework 3.5"
+    ],
+    "description": "C# enemy-stat editor with bulk EXP/zenny doubling. Pinned source exposes fixed offsets, overwrite behavior and differences from the README's name-editing claim.",
+    "verification": "partial",
+    "status": "Source available; distributed package not tested",
+    "lastUpdate": null,
+    "license": "No root reuse license found at the pin; template assembly text is not a project license.",
+    "downloads": null,
+    "sourceCode": "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor",
+    "documentation": "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/README.md",
+    "limitations": [
+      "README asks for an English image but performs no exact input-identity check.",
+      "Header flag is detected but not applied to inspected fixed-offset reads/writes.",
+      "Names are skipped during saving; row +0x13 has an old drop-rate label, not the later confirmed treasure-class meaning.",
+      "Save writes to the selected input path; no active automatic backup in the inspected handler.",
+      "No release date inferred from commits or default assembly metadata; no build or edit executed."
+    ],
+    "related": [
+      "bof2-codehut-editor",
+      "bof2-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/README.md",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Form1.cs",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/BoF2Editor.csproj"
+    ]
+  },
+  {
+    "id": "bof2-wanderbar",
+    "name": "Wanderbar: Breath of Fire II text comparison",
+    "author": "Clyde Mandelin (Mato / Tomato)",
+    "originalUrl": "https://legendsoflocalization.com/research/wanderbar/",
+    "canonicalUrl": "https://legendsoflocalization.com/research/wanderbar/",
+    "category": "Translation analysis",
+    "versions": [
+      "Author labels the SNES North American plugin v1.0; image identity unverified"
+    ],
+    "platforms": [
+      "SNES",
+      "Windows host"
+    ],
+    "description": "Emulator/browser project with a II plugin showing corresponding Japanese text, including selected menu and battle text.",
+    "verification": "partial",
+    "status": "Author overview accessible; download endpoint inaccessible",
+    "lastUpdate": null,
+    "license": "No package license established; linked game text and translations retain separate rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://legendsoflocalization.com/research/wanderbar/",
+    "limitations": [
+      "Overview is dated March 20, 2020; package update date unknown.",
+      "Author's comments explain the version label came from emulator information, not a revision comparison.",
+      "Download/source page failed over HTTP and HTTPS; packages and exact plugin implementation unchecked.",
+      "The generic GBA host does not establish a II GBA plugin."
+    ],
+    "related": [
+      "bof2-kingmike-text-notes",
+      "bof2-ryusui"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://legendsoflocalization.com/research/wanderbar/",
+      "https://legendsoflocalization.com/about/"
+    ]
+  },
+  {
+    "id": "bof2-vsnes-discussion",
+    "name": "Historical Breath of Fire II background-inspection discussion",
+    "author": "Mystica and creaothceann; ximwix preserves the RHDN forum",
+    "originalUrl": "https://ximwix.net/mirrors/rhdn/index.php%40topic%3D5248.0.html",
+    "canonicalUrl": "https://ximwix.net/mirrors/rhdn/index.php@topic=5248.0.html",
+    "category": "Map and graphics research",
+    "versions": [
+      "SNES; exact image and emulator-state version unspecified"
+    ],
+    "platforms": [
+      "SNES",
+      "vSNES viewer context"
+    ],
+    "description": "Preserved December 19, 2007 discussion about map captures, vSNES SceneViewer and selecting the correct background mode.",
+    "verification": "partial",
+    "status": "Historical discussion accessible",
+    "lastUpdate": "2007-12-19",
+    "license": "No general reuse permission established for the preserved discussion or linked tool.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ximwix.net/mirrors/rhdn/index.php@topic=5248.0.html",
+    "limitations": [
+      "Date belongs to the discussion, not a vSNES release.",
+      "Viewer reports are not independent tests or proof of map editing.",
+      "A captured background is not necessarily the complete stored map.",
+      "Official vSNES homepage failed over HTTP and HTTPS; no package or linked image retrieved."
+    ],
+    "related": [
+      "bof2-vgr-sprite-research",
+      "pixelnavigator-bof2-gba"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://ximwix.net/mirrors/rhdn/index.php@topic=5248.0.html"
+    ]
+  },
+  {
+    "id": "bof2-dindo-vwf",
+    "name": "Breath of Fire II VWF Portuguese retranslation project",
+    "author": "Dindo; denim; Taihen; SatY; Venom Snake; Ryusui/d4s foundation",
+    "originalUrl": "https://www.romhacking.net.br/index.php?topic=2636.0",
+    "canonicalUrl": "https://www.romhacking.net.br/index.php?topic=2636.0",
+    "category": "Translation",
+    "versions": [
+      "SNES USA input SHA-1 1f7707e606b7e9fa8fb3908bbddfcb5dea93d776, per original post"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Original project post describes Portuguese text, a variable-width font, revised windows and contributor roles. It credits Ryusui/d4s as its foundation.",
+    "verification": "partial",
+    "status": "Original project thread accessible intermittently; packages unchecked",
+    "lastUpdate": null,
+    "license": "No package license established from the inspected original post.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.romhacking.net.br/index.php?topic=2636.0",
+    "limitations": [
+      "First post started December 30, 2023 and was edited February 12, 2025; those are post dates, not assumed release dates.",
+      "Second page failed on retry; current package version and full instructions remain unchecked.",
+      "Font/tilemap credit does not establish a game-map editor.",
+      "No patch, translated game text or linked media downloaded."
+    ],
+    "related": [
+      "bof2-ryusui"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.romhacking.net.br/index.php?topic=2636.0"
+    ]
+  }
+]

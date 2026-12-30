@@ -87,6 +87,8 @@ Multi-byte record fields use the declared PlayStation little-endian layout. The 
 
 There is a source conflict worth retaining: the pinned wiki's Doors description calls exit `alt` at `0x06` the conditional-list index. The inspected C reader explicitly uses `link->index` at `0x04`. This page follows the actual reader and declaration; it does not silently merge the two descriptions. [Wiki Doors section](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/systems/areas.md#doors).
 
+[Area changes and camp returns](../maps/transitions.md) follow the caller-issued request, entry-byte split, loading gates and saved return consumers after destination lookup.
+
 ## [2027] Worked Cedar Woods exit
 
 The reconstructed `AREA006` payload supplies a concrete example. Its exit beginning at cell `(20, 3)` spans two horizontal cells and selects conditional list zero. That list has two counted rows followed by a default:

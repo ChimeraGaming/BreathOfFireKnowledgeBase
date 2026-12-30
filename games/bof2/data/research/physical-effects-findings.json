@@ -1,0 +1,168 @@
+[
+  {
+    "id": "BOFII-056",
+    "subject": "Physical power starts with derived battle attack minus defense",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11024",
+    "observation": "code_024B0F reads attacker through $26 and target through $28. It subtracts target u16 +$64 from attacker u16 +$62 in 16 bits and substitutes 1 for a negative or zero result, storing power at $80.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "max(1, attack-defense) describes ordinary nonnegative battle statistics, not arbitrary wrapped inputs.",
+      "This entry does not itself establish hit/evasion success.",
+      "Live battle values differ from initial ROM and save fields."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_024B0F",
+    "address": "CPU 0xC24B0F"
+  },
+  {
+    "id": "BOFII-057",
+    "subject": "Pinned enemy additive coefficients and ordering differ from a published formula",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11038",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L146",
+      "https://www.reddit.com/r/breathoffire/comments/lk8gw4/walkthrough_the_fire_flames_with_breath_of_fire/",
+      "https://archive.vg-resource.com/archive/index.php/thread-38347.html"
+    ],
+    "observation": "Enemy attackers read byte +$5C, index data_018FD5 using Random() & 6 and select u16 coefficients 64,96,128,64. They add floor(byte*coefficient/256), plus one when $0091 bit 0 is set, before the power-tier lookup. Arceor_Koga's Part 4 report instead gives eighth-step Luck factors 1/8,2/8,3/8,4/8 after other steps; Fionordequester's preserved walkthrough credits Nitrodon and Ben Siron.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "No cause assigned to the source/community disagreement or retranslation scope.",
+      "Byte +$5C's complete loader/semantic mapping not traced here.",
+      "Random selector distribution and state-bit correlations not measured.",
+      "No coefficient was altered to match the report."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank01H.asm",
+    "function": "code_024B0F; data_018FD5",
+    "addresses": [
+      "CPU 0xC24B23; table 0xC18FD5",
+      "Work word 0x0091 bit 0"
+    ]
+  },
+  {
+    "id": "BOFII-058",
+    "subject": "Physical variation uses four power tiers and byte-valued row outputs",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11062",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L9925",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11857"
+    ],
+    "observation": "Power 1..7 adds a byte from helper row power+5. Power 8..62 uses offset ((power-8)*4)&$FFF8 plus row 13 output at binary_00D157+$21A. Power 63..98 uses row 13 output at +$2FA; power>=99 uses +$342. Coefficient branches multiply by power, take product bits 8..23 and force minimum 1. code_0243F1 returns a table byte using a 16-entry row; Random preserves caller flags.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Full table contents and exact probability weights not copied or independently tested.",
+      "The 63..98 branch stores (power-64)*2 to $82 but does not add it in the shown coefficient read; no bug diagnosis inferred.",
+      "The helper's simple row-index expression is scoped to the observed small row values, whose shifts clear carry."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank00L.asm",
+    "function": "loc_024B58; loc_024B7D; loc_024B90; loc_024BB1; code_0243F1; Random",
+    "addresses": [
+      "CPU 0xC24B58; 0xC243F1"
+    ],
+    "offsets": [
+      "Symbol-relative binary_00D157+0x21A; +0x2FA; +0x342"
+    ]
+  },
+  {
+    "id": "BOFII-059",
+    "subject": "Physical modifier order includes high-byte flags and byte-offset coefficients",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11129",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11276",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11325"
+    ],
+    "observation": "Physical damage calls code_024D17, code_024CEA, loc_024D80, code_024D39, code_024DCB, code_024BFB and code_024EE1 before storing target +$72. Word +$6B bit 15 doubles at D17; enemy-only bit 14 yields 2*d+floor(d/2) at CEA, capped 999. Their 16-bit BIT tests address byte +$6C bits 7/6. Enemy word +$54 bit 14, equivalent to byte +$55 bit 6, can force zero. D39 uses party +$8D directly as a byte offset into separate attacker/target coefficient tables.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Gameplay names and complete producers of the state flags/selectors remain unassigned.",
+      "A zero attacker coefficient result returns1 early, skipping the target stage.",
+      "Selected intermediate caps do not prove a universal final cap.",
+      "No full formation-position mapping or final HP subtraction established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_024D17; code_024CEA; code_024D39; code_024BFB",
+    "addresses": [
+      "CPU 0xC24BDE; 0xC24D17; 0xC24CEA; 0xC24D39"
+    ]
+  },
+  {
+    "id": "BOFII-060",
+    "subject": "Physical output retains scenario-specific nonlethal and scaling branches",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11570",
+    "observation": "code_024EE1 masks work $0CA7 to its low byte. For value 1, damage>=target HP returns HP-1. An enemy branch reached for value $1D with positive nonzero byte $1F returns three times the saved input, capped 999. The result is subsequently stored to +$72.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Scenario names and all other branches remain unassigned.",
+      "The HP-1 branch has no separate zero-HP guard; ordinary eligibility must be traced.",
+      "This result calculation is not itself final HP application."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_024EE1; loc_024F3B",
+    "address": "CPU 0xC24EE1"
+  },
+  {
+    "id": "BOFII-061",
+    "subject": "zanto1 editor uses a fixed enemy table despite detecting a copier prefix",
+    "version": "Breath of Fire II, English SNES editor source at 8b01fe8; exact input revision not validated",
+    "source": [
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs#L56",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs#L368",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Parser.cs#L17",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md"
+    ],
+    "observation": "The C# editor loads 200 records of 32 bytes at bare file 0x59000. It records whether file length modulo 0x8000 equals0x200, but the inspected read/write helpers use fixed offsets without applying that flag. Row +0x13 is labelled drop rate in the editor; the later USA catalogue identifies that byte separately from actual treasure class +0x1A.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "English-input README has no exact digest/region check.",
+      "Header detection does not establish correct headered-image handling.",
+      "The old field label must not be treated as a verified drop-rate effect.",
+      "No input, compiled utility or edit was executed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Rom.cs; Parser.cs",
+    "function": "Rom; loadMonsterData; SubData; readDataInt",
+    "offsets": [
+      "Bare file 0x59000, stride 0x20, count 200",
+      "Enemy row +0x13 versus +0x1A"
+    ]
+  },
+  {
+    "id": "BOFII-062",
+    "subject": "zanto1 source skips names, caps bulk rewards and saves to the selected path",
+    "version": "Breath of Fire II, English SNES editor source at 8b01fe8; exact input revision not validated",
+    "source": [
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/README.md",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs#L438",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs#L530",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Form1.cs#L183",
+      "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/BoF2Editor.csproj"
+    ],
+    "observation": "The README advertises name editing, but saveMonsterData skips the first eight name bytes and Form1's saveMonsterFields only transfers numeric fields. The item-set byte is written despite a stale contrary comment. Bulk EXP/zenny doubling clamps each value to 0..65535. Save passes selectedRom to File.WriteAllBytes; the backup File.Copy is commented out. The project targets .NET Framework 3.5 Windows Forms.",
+    "method": "Pinned source and selected instruction consumers inspected; no original input or game-tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Source behavior is scoped to 8b01fe8; separately distributed binaries may differ.",
+      "No root reuse license found; template assembly metadata is not creator or release evidence.",
+      "Original-file preservation is not provided by the inspected Save command; use a separate working copy.",
+      "No runtime or compatibility test performed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Rom.cs; Form1.cs; BoF2Editor.csproj",
+    "function": "saveMonsterData; doubleExp; doubleZenny; saveToolStripMenuItem_Click; SaveData"
+  }
+]

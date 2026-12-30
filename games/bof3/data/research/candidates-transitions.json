@@ -1,0 +1,121 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_link_request.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_link_request.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_area_change.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_area_change.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_cell_staging.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_cell_staging.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/battle/game_battle_start.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/battle/game_battle_start.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_return_point.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_return_point.c",
+    "result": "Relevant transition source, declarations and callers read",
+    "statusCode": null,
+    "reason": "Inspected the pinned text source and followed area, camp and return-record consumers; Raúl Correia and contributors retain credit. No original game files or upstream application executed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/systems/areas.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/systems/areas.md",
+    "result": "Original area-system reference compared with actual request and lookup functions",
+    "statusCode": null,
+    "reason": "The overview groups request issuance with exit lookup. The inspected exit reader stages fields but its callers determine whether to issue AREA_CHANGE. The previously recorded conditional-index disagreement is not counted again.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-wiki",
+    "method": "Pinned original-reference reading and source comparison"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/53357-f.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/53357-f.html",
+    "result": "Direct retrieval unavailable",
+    "statusCode": null,
+    "reason": "World-map and camp searches identified this FAQ route, but direct retrieval was unavailable. Alternative original source and the area-system reference supplied the published facts; no unseen FAQ contents or author identity adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Fresh web search and direct retrieval attempt; original-source alternative"
+  }
+]

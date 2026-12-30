@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ORDER-001",
+    "subject": "Command-entry order and action-dependent party priority",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1147-L1305",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L303-L344",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_data.c#L297-L316",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/ability.h#L14-L18",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Turns.md"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c; battle_commands.c; battle_data.c; include/game/ability.h",
+    "function": "Battle_BuildCommandOrder; Battle_BuildTurnOrder; Battle_TurnSetupBegin",
+    "observation": "The command list ranks commandable party members by current Agility, while the subsequent action list adds a command bonus. Action weights are 4 for the complete ability type byte 0, 2 for byte 1 or 3, 1 for an Item command and 0 otherwise. The full-byte switch excludes nonzero learning-difficulty nibbles. Levels 0-7, 8-15, 16-31, 32-47 and 48-98 select multipliers 100, 125, 150, 200 and 250; floor(weight*multiplier/100) is added to Agility. Red Herring's earlier formula is credited; the new comparison also follows the item case and command-entry caller.",
+    "method": "Read the pinned complete list builders, setup caller, packed type macro and table initializers; compared Red Herring's disassembly summary.",
+    "confidence": "high for the inspected source relationships",
+    "limitations": [
+      "The existing COMBAT-001 records the broad priority rule; this record expands its command and caller coverage.",
+      "Level 99 is deliberately excluded from the normal multiplier bands and covered by ORDER-007.",
+      "No retail action sequence or cross-region/PSP equivalence was tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ORDER-002",
+    "subject": "Enemy priority uses a weighted signed adjustment row",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1272-L1305",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_data.c#L303-L316",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1447-L1464"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c; battle_data.c",
+    "function": "Battle_BuildTurnOrder; Battle_FindLevelThreshold; g_BattleEnemyAgilityRolls",
+    "observation": "Enemy levels 0-15, 16-35, 36-63 and 64-98 select four 16-entry signed-byte rows. RANDOM_MASK(0xF) chooses an entry added to current Agility. Their extremes are respectively +/-4, +/-6, +/-8 and +/-10, with six zero entries in every row. Each row has six distinct values with multiplicities 1,3,6,3,2,1 in descending order; choosing six distinct adjustments uniformly would model a different table. The party-ranking branch has no corresponding random addition.",
+    "method": "Read the exact threshold rows, all four adjustment initializers and both side-specific scoring branches.",
+    "confidence": "high for table contents and consumer",
+    "limitations": [
+      "Entry multiplicities are not independently measured RNG frequencies or a complete trace of random-state consumption.",
+      "Levels at or above 99 do not select a declared normal enemy row in this snapshot.",
+      "No retail run or other localization was compared."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ORDER-003",
+    "subject": "Equal-priority sorting is deterministic but not stable",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1241-L1305",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_03.h#L216-L222"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c; battle_03.h",
+    "function": "Battle_BuildTurnOrder; BattleRank",
+    "observation": "Eligible party IDs 0-2 are inserted before enemy IDs 3-10. The nested loop swaps when the later signed score is greater, with no random tie-break. Equal scores are not necessarily stable because another swap can reverse tied entries: hypothetical A:10,B:10,C:20 becomes C:20,B:10,A:10. BattleRank is a four-byte row with signed 16-bit value and unsigned 16-bit index; only indices are copied into the eleven-byte turn_order, unused entries become FF, and the cursor resets to zero.",
+    "method": "Read the complete sort and rank declaration; manually followed an arithmetic counterexample to a stable-tie interpretation.",
+    "confidence": "high for the source algorithm and counterexample",
+    "limitations": [
+      "The counterexample illustrates the loop and is not a retail encounter or a claim that those are particular characters' stats.",
+      "Random enemy scores can change the overall input even though this sorting loop has no random tie-break.",
+      "Native and other-release memory addresses are not inferred from the US row label."
+    ],
+    "address": "0x801EB550 (US source label for rank scratch rows)",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ORDER-004",
+    "subject": "Queue order is saved before current action stats are copied",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422 matching and nonmatching source branches at b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L405-L488",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2175-L2200",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L2023-L2049",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_commands.c; battle_result.c; src/overlays/battle/battle/15/battle_attack_command.c; include/platform/bounds.h; port.h",
+    "function": "Battle_TurnNextPick; Battle_CancelTurn; Battle_InsertTurnFirst; Battle_FailEscape",
+    "observation": "TurnNextPick takes a saved battler ID, commits its party command or chooses its enemy action, then copies current attacker stats into g_BattleCalcStats[1] and advances the cursor. It does not rerank on a stat change. Cancellation replaces matching IDs with FF, insertion rewinds the cursor, and failed escape explicitly rebuilds before cancelling party actions. The matching consumer skips FF entries; the nonmatching PORT_EXPR rejects every out-of-range ID and enables a cursor bounds guard through BreakIfOob, which is a no-op with MATCHING=1.",
+    "method": "Read the consumer, queue mutators, failed-escape caller and both conditional macro definitions.",
+    "confidence": "high for inspected callers and branch distinctions",
+    "limitations": [
+      "This is not a proof that no other compiled battle callback ever rewrites the queue.",
+      "The consumer's general queue order is separate from the immediate reprisal path already documented in REPRISAL findings.",
+      "No edited queue or original-game action was executed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ORDER-005",
+    "subject": "EX opposing-population and recipient checks are distinct",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1312-L1445",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1657-L1689",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L148-L163",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Turns.md"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c; include/game/character.h",
+    "function": "Battle_IsBattlerAble; Battle_CanBattlerAct; Battle_FlagPreemptiveTurns",
+    "observation": "The opposing Agility population uses occupied/active records without Paralysis, Sleep, Petrification or KO, additionally excluding Egg on the party side. It does not test action locks or surprise. Recipients use CanBattlerAct, which adds lock/exemption and surprise checks with the same side-specific status masks. Confusion is absent from these masks. The existing COMBAT-001 threshold remains equality-inclusive twice the integer average and at least the maximum; Red Herring's short summary instead says strict comparisons and minimum, a documentary discrepancy rather than an established regional difference.",
+    "method": "Compared both complete eligibility helpers, status constants, both sides of the qualifier and the earlier original note.",
+    "confidence": "high for the exact inspected source masks and comparisons",
+    "limitations": [
+      "This record expands the opposing-population/recipient distinction rather than claiming a new discovery of the EX threshold.",
+      "Enemy eligibility bits do not alone prove an enemy EX phase is reached; ORDER-008 preserves the return-value gap.",
+      "No retail status/EX cases or other releases were tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ORDER-006",
+    "subject": "Third-position EX flag clearing bug and required live qualifier",
+    "version": "Breath of Fire III PlayStation USA source b88c9bb; Red Herring's separately reported public bug cases",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Technical/Bugs/Permanent%20Extra%20Turn.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L288-L335",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1214-L1388"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_round_end.c; battle_result.c; Technical/Bugs/Permanent Extra Turn.md",
+    "function": "Battle_RoundEndStartRound; Battle_FlagPreemptiveTurns; Battle_BuildTurnOrder",
+    "observation": "Red Herring documents the stale third-party-position EX bit and credits N.o.G for the Chain-formation report. The pinned party clearing loop visits only indices 0 and 1. Qualification sets bits without first clearing the third bit; an active EX pass then filters the action list by those bits. A stale bit alone does not start that pass: another party member must legitimately qualify. The source's enemy clearing loop visits IDs 3-9 and similarly omits ID 10, without establishing a gameplay exploit for that enemy slot.",
+    "method": "Read the original bug's reported cases and disassembly, then compared the pinned clearing, qualification and queue-filter consumers.",
+    "confidence": "high for source corroboration of the published cause; report not independently reproduced",
+    "limitations": [
+      "This is credited existing research, not a claim to have discovered or reproduced the bug.",
+      "The original note's RAM locator and overlay list were not checked against a supplied retail image.",
+      "No frequency, enemy-slot exploit, fix status or PSP/regional equivalence is established."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ORDER-007",
+    "subject": "Level 99 falls outside the ordinary priority-table bands",
+    "version": "Breath of Fire III PlayStation USA matching and nonmatching source branches at b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1447-L1464",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_data.c#L297-L316",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/match.h#L60-L87",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Turns.md"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c; battle_data.c; include/match/match.h",
+    "function": "Battle_FindLevelThreshold; g_BattleLevelThresholds; g_BattleTurnPriorityMultipliers; g_BattleEnemyAgilityRolls",
+    "observation": "The first-threshold-strictly-greater lookup scans six bytes per side. Both rows end with repeated 99 values, so level 99 or greater returns 6 with MATCHING=1 and 5 otherwise through PORT(-1u). The party multiplier declaration has six elements ending with zero; matching index 6 is outside it, while native index 5 selects zero. The four-row enemy roll declaration contains neither fallback. The normal 250 multiplier range therefore ends at 98 in the declared source model, rather than extending through 99 as the earlier note's summary states.",
+    "method": "Manually evaluated the threshold comparisons at 98 and 99 against all initialized bytes; read the matching/nonmatching PORT macro and declared array lengths.",
+    "confidence": "high for source indexing; original adjacent-memory outcome unresolved",
+    "limitations": [
+      "An out-of-array C read does not itself establish the exact original adjacent-memory load or resulting action order.",
+      "The native zero is not substituted for original matching behavior.",
+      "This does not claim an attainable level-99 enemy, a retail crash or a tested bug on any release."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ORDER-008",
+    "subject": "EX phase return points and unresolved enemy-state reachability",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L288-L380",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1312-L1388",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1147-L1305",
+      "https://rrpg.jp/breath_of_fire_3/basic.html"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_round_end.c; battle_result.c",
+    "function": "Battle_RoundEndStartRound; Battle_FlagPreemptiveTurns; Battle_BuildCommandOrder; Battle_BuildTurnOrder",
+    "observation": "When the preemptive state and action lock are zero, ordinary party EX qualification sets state 1, advances the substep and returns before the full-round counter/countdown updates. On the later nonzero-state visit, qualification is skipped and the clearing/reset/counter path runs. Both list builders require the 8000 action bit during an active extra pass. The qualifier writes enemy bits too, but its local_hits return accumulator is incremented only for a nonempty party qualifying set, so the pinned C function returns only 0 or 1 despite caller branches for 2 and 3.",
+    "method": "Traced the qualifier's entire return accumulator, all caller switch branches and the ordinary counter/countdown boundary; compared RRPG's separately scoped upkeep description.",
+    "confidence": "high for the pinned control flow; full retail enemy-EX behavior unresolved",
+    "limitations": [
+      "Caller case labels do not establish that cases 2 and 3 are reachable from the inspected qualifier.",
+      "Surprise-specific transitions differ and are not generalized from the ordinary party-EX branch.",
+      "No original battle, poison/upkeep timing or region/PSP comparison was executed."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

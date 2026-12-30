@@ -1,12 +1,14 @@
 # [2200] Development Tools
 
-Contents: [existing tools](#2201), [Code Hut versions](#2202), [research scripts](#2203), [limitations](#2204).
+Contents: [existing tools](#2201), [Code Hut versions](#2202), [research scripts](#2203), [limitations](#2204), [map scope](#2205), [zanto's editor](#2206).
 
 ## [2201] Existing tools by task
 
 | Task | Existing work | Checked scope |
 | --- | --- | --- |
 | Edit supported SNES/GBA values | Tony Hedstrom's Breath of Fire II Editor | Author's v1.7 announcement and download-page notes |
+| Edit selected English SNES enemy statistics | zanto1's Monster Editor | [Fixed-table C# read/save paths](#2206); names are not saved by the inspected source |
+| Compare English/Japanese SNES text | Clyde Mandelin's Wanderbar plugin | [Author-described II scope](../modding/index.md#2106); package endpoint inaccessible |
 | Inspect/edit supported save fields | Lucasifium's Universal Save Editor | Separate source tables and parser; no retail save test |
 | Edit supported emulator-state values | The_Fake_God's historical editor | [Windows 9x listing and v1.0/v1.1 announcements](../save-data/native-saves.md#1927); exact state format and packages unchecked |
 | Randomize a USA SNES image | abyssonym's Painsong | README, Python routine and table definitions |
@@ -43,5 +45,22 @@ No binaries, game assets, patches or ROMs were fetched for this guide. An access
 The checked sources include Omquark's SNES map-pointer proof of concept, the native port's Field Guide and ChimeraGaming's [European GBA extractor/live atlas](../assets/index.md#1004). These establish particular readers or viewers, not a visual map editor.
 
 Tony Hedstrom's original listings describe supported value editing, without establishing map painting or map export in this review. No Porymap-style II map editor was confirmed among the checked resources. Additional original tools may exist; unsuccessful searches do not establish absence.
+
+Mystica's December 19, 2007 [preserved RHDN discussion](https://ximwix.net/mirrors/rhdn/index.php@topic=5248.0.html) asks about making II maps from captures. creaothceann recommends vSNES and explains that its selected background mode must match the scene. The discussion concerns viewing and stitching captured backgrounds, which can omit terrain loaded later. It does not demonstrate map painting or export back to a game. ximwix preserves the discussion; the original participants retain their credits.
+
+## [2206] zanto1's monster editor
+
+The [original repository](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/README.md) explicitly links ROMhacking.net utility 1180, connecting the previously inaccessible listing to its C# source. The project targets Windows Forms and .NET Framework 3.5. Its README asks for an English SNES image but supplies no exact image validation. No root reuse license was found; default assembly metadata is not a reliable creator, release-date or license statement. [Project target](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/BoF2Editor.csproj).
+
+loadMonsterData reads 200 records, stride $20, from bare file 0x59000. The constructor detects a possible 512-byte copier prefix from file length, but the inspected read/write helpers do not apply that flag to their fixed offsets. This source therefore does not establish correct headered-image support. [Constructor and reads](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs#L56).
+
+Two details limit advertised editing:
+
+- The README mentions names, but saveMonsterData skips the first eight name bytes, and the form's saveMonsterFields transfers numeric fields only.
+- The source labels row +$13 as drop rate. The [later USA catalogue](../file-formats/index.md#0703) keeps that byte separate from treasure class +$1A. Do not assume changing the old control changes actual drop probability. The item-set byte at +$18 is written despite a stale comment saying otherwise.
+
+These observations concern the pinned source, not every distributed build. [Record reads/writes](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs#L368), [form fields](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Form1.cs#L158).
+
+Bulk EXP and zenny doubling clamp each value to 0-65,535. Save writes to the selected input path, and the source's backup File.Copy call is commented out. Use a separate working copy when evaluating this existing editor. No editor, game image or output was executed or generated here. [Bulk operations](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Rom.cs#L530), [Save handler](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor/blob/8b01fe88f7a710950ee5b63b0405bdee0af8063e/Form1.cs#L183).
 
 [Research gaps](../research/index.md#2503) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

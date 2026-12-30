@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bofdq-pixel-navigator",
+    "name": "Pixel Navigator Android maps and live tracking",
+    "author": "ChimeraGaming",
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator",
+    "category": "Maps and tracking",
+    "versions": [
+      "USA PS2 Dragon Quarter profile; exact accepted revision requires runtime verification"
+    ],
+    "platforms": [
+      "Android companion; RetroArch memory connection"
+    ],
+    "description": "Existing read-only map and actor companion. Inspected Java readers and supported-game documentation at 183ef1b58cb14e33775f539ab59e9f3109f71ae1; this record covers Dragon Quarter only.",
+    "verification": "partial",
+    "status": "In progress",
+    "lastUpdate": null,
+    "license": "GPL-3.0-only for original project material; game maps/data, artwork and third-party dependencies retain separate rights.",
+    "downloads": null,
+    "sourceCode": "https://github.com/ChimeraGaming/PixelNavigator",
+    "documentation": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/README.md",
+    "limitations": [
+      "No APK, asset pack, original game file or emulator connection tested.",
+      "Map viewing/tracking does not establish editing or complete scene coverage.",
+      "Prepared map and actor bank formats are not automatically retail formats.",
+      "Release update date and package availability not checked."
+    ],
+    "related": [
+      "bofdq-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/README.md",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/LICENSE",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/NOTICE.md",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/GameSupport/SupportedGames.md",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterState.java",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterTrackingView.java"
+    ]
+  }
+]

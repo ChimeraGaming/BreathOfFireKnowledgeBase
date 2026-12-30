@@ -74,6 +74,8 @@ In [game_area_change.c](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bb
 
 This sequence establishes a source relationship between area selection, archive loading, renderer initialization and setup code. It does not decode every entrance, event operand, collision condition or exit destination. The separate [Game_CallArea](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_call_area.c) scans an area-hook table before invoking a matching handler; this path is another reason a geometry bundle alone cannot describe complete map behavior. [Map representation and unresolved relationships](../maps/representation.md).
 
+[Area changes and camp returns](../maps/transitions.md) detail the same-area archive gate, entry bit `0x80`, world-map camp routing and return triggers.
+
 ## [0806] Frame service and scheduling
 
 The recovered [`SYS_Main`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/sys/boot/boot.c) initializes runtime state, runs the separate logo path, registers the frontend, and enters a permanent loop. That loop calls `VSync(2)`, submits graphics and palette work, samples input, updates voice status, switches graphics buffers, runs scheduled game work, calls `EMI_Update`, waits for drawing, links ordering tables, and advances the frame counter.

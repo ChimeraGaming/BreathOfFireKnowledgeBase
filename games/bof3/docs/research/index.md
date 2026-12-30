@@ -20,7 +20,11 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Reprisals and Counter](../combat/reprisals.md) follow party/enemy eligibility, reply scheduling, temporary flags and selected story overrides. [Status and hit checks](../combat/status-application.md) cover the separate resistance and physical-accuracy paths.
 
+[Action order and EX-turn state](../combat/turn-order.md) cover command priorities, enemy roll tables, equal-score sorting, queue consumption and the credited third-position flag bug, with level-99 and enemy-EX source boundaries kept explicit.
+
 [Stealing and battle drops](../items/steal-and-drops.md) separate action-time theft, live item-rate changes, the reward list and later inventory writes. [Fairy merchant stock](../fairy-village/merchants.md) connects room settings and development to six fixed catalogues.
+
+[Area changes and camp returns](../maps/transitions.md) distinguish exit lookup from request issuance, world-map points from camp selection, and return-record writers from their consumers.
 
 <!-- findings -->
 

@@ -54,4 +54,4 @@ ChimeraGaming's Europe AB2P [resource extractor](https://github.com/ChimeraGamin
 
 The [live atlas](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiigba/Bof2GbaLiveAtlas.java) records captured background pages with camera-origin correction. Captured coverage is not a complete offline map, and neither these readers nor an ID list establish a map editor.
 
-[File formats](../file-formats/index.md) | [Research gaps](../research/index.md#2503) | [Return to master index](../master-index.md)
+[Historical viewer reports and editor scope](../tools/index.md#2205) | [File formats](../file-formats/index.md) | [Research gaps](../research/index.md#2503) | [Return to master index](../master-index.md)

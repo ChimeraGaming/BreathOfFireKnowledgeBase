@@ -25,6 +25,8 @@ The shared battle counter is at payload `0x754`. Village timers begin at `0xCD0`
 
 The 60 possible job/name rows differ from normal active population. Food stock must not be read as population simply because a header field is named `fairy_count`.
 
+The separate twelve-byte `ReturnPoint` begins at payload `0x768`. Its [layout, writers and return consumers](../maps/transitions.md#0946) distinguish the pending/facing bytes from village-specific return state.
+
 ## [1904] Existing tools and research
 
 The [bof3-save-editor project](https://github.com/glitch-in-the-herring/bof3-save-editor) documents an existing editor and includes source for save loading, memory-card recognition, characters and Fairy Village. Its inspected memory-card code recognizes US and English PAL identifiers; that source check does not certify every revision or container. The [community audit](../research/community-audit.md) records exact paths, the nested village-loader slice and licensing limits.

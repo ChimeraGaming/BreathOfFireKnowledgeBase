@@ -1,0 +1,167 @@
+[
+  {
+    "id": "BOFIV-070",
+    "subject": "Field steps dispatch movement, exits and encounter consumers",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "observation": "STAND 0x801D10E0 and CHOOSE_STEP 0x801D1298 try held direction, clockwise, then counterclockwise using 0,+1,-1. STEPPER 0x801D1B30 completes movement across frames; event, exit and encounter consumers share the step path.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "Source-described FLD_MAIN path; complete object-contact behavior and other releases remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-071",
+    "subject": "Attribute cells have a separate lookup origin and bounds policy",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/collision.odin",
+    "observation": "attr_lookup_native adds the floor base and layer modulo 256, selects grid/attributes through the descriptor, and uses a 2*width by 2*height byte grid. Low-eight-bit x/z outside it return 0x10; attr_write_native omits matching bounds checks.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "The source is an attributed Odin replacement of named USA routines, not a newly executed retail comparison."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "attr_lookup_native; attr_write_native",
+    "address": "0x801537F0; 0x801538C4"
+  },
+  {
+    "id": "BOFIV-072",
+    "subject": "Passability includes paired attribute rules and live flags",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/collision.odin",
+    "observation": "PASSABLE first honors field flag 0x80, then rejects destination 0x11 and 0xF0..0xF2. edge_open handles other blocked kinds, flag-conditional 0xA4, paired ramp edges and differing low bits between kind-2 cells.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "A single wall mask is insufficient; complete attribute meanings and regional equivalence are not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "passable_native; edge_open",
+    "address": "0x801D60F8; 0x801D5C74; field flags 0x801172AA"
+  },
+  {
+    "id": "BOFIV-073",
+    "subject": "Ground and diagonal checks depend on different coordinate scales and layers",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/collision.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md"
+    ],
+    "observation": "heights_meet compares GROUND returns within 0x10000 in 16.16 unless flag 2 bypasses height tests. Diagonals test both orthogonal side cells. Leaving kind-0xC stairs selects side-cell layers using the stair direction and NEXT_POS. GROUND_CORE separately returns a signed 1/256-unit height.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "The helper exceptions 0xA4/0x11 do not override earlier outer rejection. No independent timing or fidelity comparison ran."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "heights_meet; corner_open; passable_native",
+    "address": "0x801D5FEC; 0x801D5E60; 0x8014A9CC"
+  },
+  {
+    "id": "BOFIV-074",
+    "subject": "Encounter budget, roll request and battle-pending flag are distinct",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/encounter.odin"
+    ],
+    "observation": "The leader-step path uses u8 budget 0x801172A7: walking consumes 1 and running 2 by object +0x4D bit 0. Zero sets u16 0x801172AC bit 0x200; 0xFF calls budget roller 0x801D7024 and does not start a battle in that replacement check.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "The initial budget distribution, RNG mapping and all reset rules remain unknown."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "encounter_step",
+    "address": "0x801D728C; 0x801D7024"
+  },
+  {
+    "id": "BOFIV-075",
+    "subject": "Encounter gates select two kinds of area table",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/encounter.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin"
+    ],
+    "observation": "The replacement checks encounter-disable 0x2000, pending game request and leader identity before area eligibility. AREA_KIND low byte 1 selects 12-byte map rows at 0x800FA8A8 with nonzero u16 +4. Other areas use 0x801D6EF0 and a non-null table whose byte +4 is not 0xFF.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "This locates eligibility, not formation weighting or every encounter-affecting item/skill."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "encounter_step; area_has_encounters",
+    "address": "0x801172AA; 0x80114870; 0x801172AF; 0x801D91F0"
+  },
+  {
+    "id": "BOFIV-076",
+    "subject": "Port and loadable encounter-rate settings are separate controls",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/encounter.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/mods/encounter_rate/encounter.odin"
+    ],
+    "observation": "The port uses a floating carry; the mod uses 1/256 units, baseline 256 and default 128. The mod comment claims multiplicative rates, but the implementation rewrites before-taken using its own per_step*rate after the previous check. With eligible walking, zero initial carries, budget 10, port 2.0 and mod 128, the wrapper restores 10 after the first port subtraction and writes 9 after the second. This source-derived trace contradicts a universal product rule.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "The arithmetic trace assumes eligible walking and zero initial carries; no combined setting was tested. The wrapper also has early-return branches. Neither carry is a demonstrated retail field."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-077",
+    "subject": "Pixel Navigator camera reader uses PS1 offsets and companion normalization",
+    "version": "IV USA PS1 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldActors.java",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldMap.java"
+    ],
+    "observation": "The actor reader requests eighteen camera bytes at PS1 memory offset 0x1381BC. Bof4FieldMap decodes nine signed little-endian halfwords, divides by 4096*sqrt(0.5), and accepts row squared lengths within 0.03 of 2.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "These are companion display transforms and memory offsets, not save offsets or a new native matrix encoding. No connection was tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Bof4FieldActors.update; Bof4FieldMap.update; matrix"
+  },
+  {
+    "id": "BOFIV-078",
+    "subject": "Pixel Navigator prepared banks must not be labeled original EMI formats",
+    "version": "IV USA PS1 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldMap.java",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldActors.java"
+    ],
+    "observation": "The mesh reader accepts prepared geometry magic 0x31564642/0x32564642; the actor source accepts a BOF2-tagged bank. resolve declines RuntimeDependent geometry.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "Only reader code was inspected; prepared geometry, sprites and original assets were not fetched. These wrappers do not establish retail file headers."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "mesh; source; resolve"
+  },
+  {
+    "id": "BOFIV-079",
+    "subject": "Existing Android actor refresh is separate from map editing",
+    "version": "IV USA PS1 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiv/Bof4FieldActors.java",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/GameSupport/SupportedGames.md",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/README.md"
+    ],
+    "observation": "The USA IV profile has source-defined map/actor display. Actor update skips E005 and reloads its party-bank cache when area or directory changes, clearing sprite/atlas caches. Original project material is GPL-3.0-only with separate game-data/dependency rights.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "Viewer/tracker source does not establish editing, complete scene coverage or runtime compatibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Bof4FieldActors.update"
+  }
+]

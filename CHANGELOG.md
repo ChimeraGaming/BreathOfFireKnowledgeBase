@@ -17,6 +17,9 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - I/II sprite and animation notes, III shop pricing and status checks, IV sprite/talk dispatch and Dragon Quarter inventory references.
 - I save-state formats, II original save consumers, III fishing trades and reprisals, IV steal/rewards and Dragon Quarter module-registration references.
 - I spell records and original rules, II magic/dragon arithmetic, III theft/drop and Fairy merchant paths, IV master counters and Dragon Quarter native-port checkpoints.
+- I attack and weapon-effect references, II physical-damage stages, III action order and camp returns, IV field collision/encounters and Dragon Quarter warp records.
+- Scoped Android map and actor reader references for IV and Dragon Quarter.
+- II monster-editor, translation and viewer references, with original credits and checked limitations.
 
 ### Changed
 
@@ -25,6 +28,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Explained II's differing encounter bases and III's master-byte ordering and zero-Zenny Mygas path through their original consumers.
 - Compared item-mask conventions, II's money-addition cap, III's escape-formula differences and IV's unresolved full-slot learning behavior with their sources.
 - Added USA release labels to the map editor index.
+- Corrected II's shared damage flag to the high byte used by the original sixteen-bit test.
 
 ## 0.2.0 - 2026-12-30
 

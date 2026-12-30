@@ -34,6 +34,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 <!-- findings -->
 
+[Map and warp consumers](../maps/index.md) add direct-table fields, symbol-relative origins, destination filtering and the attributed native warp contract. [Pixel Navigator's Android snapshot reader](../maps/tracking.md) supplies separate field/battle records and scene-selection guards. Neither host routing nor companion display establishes native collision behavior or editing.
+
 ## [2503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.

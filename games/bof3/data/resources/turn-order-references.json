@@ -1,0 +1,72 @@
+[
+  {
+    "id": "milky-bof3-rta-route",
+    "name": "Breath of Fire 3 PlayStation any% route",
+    "author": "みるきぃ",
+    "originalUrl": "https://gmokiba.amebaownd.com/pages/1974236/page_201806022106",
+    "canonicalUrl": "https://gmokiba.amebaownd.com/pages/1974236/page_201806022106",
+    "category": "Player guides",
+    "versions": [
+      "Breath of Fire III PlayStation route in Japanese; serial and revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation; route describes PS2 hardware setup"
+    ],
+    "description": "Original any% route credited to みるきぃ, hosted by ゴミ置き場 on Ameba Ownd. Its Trust encounter recommends Heal over an Herb because of action correction values. lastUpdate is the explicitly printed revision date.",
+    "verification": "partial",
+    "status": "dated route; current maintenance unknown",
+    "lastUpdate": "2018-01-31",
+    "license": "No reuse license established; link and credit the author.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this player route.",
+    "documentation": "https://gmokiba.amebaownd.com/pages/1974236/page_201806022106",
+    "limitations": [
+      "Read authorship, dated header, references and selected early-battle priority advice; the complete route was not verified.",
+      "No US binary mapping, timing reproduction or hardware test was performed."
+    ],
+    "related": [
+      "bof3-decomp",
+      "glitch-bof3-notes",
+      "yakkyun-bof3-preserved-route"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://gmokiba.amebaownd.com/pages/1974236/page_201806022106"
+    ]
+  },
+  {
+    "id": "yakkyun-bof3-preserved-route",
+    "name": "Preserved Breath of Fire 3 route and battle notes",
+    "author": "や",
+    "originalUrl": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "canonicalUrl": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "category": "Player guides",
+    "versions": [
+      "Breath of Fire III Japanese route notes; platform revision and serial unspecified"
+    ],
+    "platforms": [
+      "Web article; no executable supplied or tested"
+    ],
+    "description": "Preservation article by the displayed author や, hosted by note. Its EX section distinguishes qualification from ordinary precedence and leaves multiple-enemy rounding unresolved. lastUpdate is the article's displayed publication date, not the earlier route's creation date.",
+    "verification": "partial",
+    "status": "preserved historical route; author warns that parts are outdated",
+    "lastUpdate": "2021-09-08",
+    "license": "No reuse license established; link and credit the author.",
+    "downloads": null,
+    "sourceCode": "Not applicable to these player notes.",
+    "documentation": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "limitations": [
+      "Read authorship, preservation notice and selected formation/EX sections; other numbers and route instructions were not verified.",
+      "The article does not establish US executable equivalence or tested rounding."
+    ],
+    "related": [
+      "milky-bof3-rta-route",
+      "glitch-bof3-notes",
+      "rrpg-bof3"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://note.com/yakkyun893/n/ncb28701f5928"
+    ]
+  }
+]

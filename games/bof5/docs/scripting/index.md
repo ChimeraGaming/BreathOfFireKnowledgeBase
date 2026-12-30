@@ -25,6 +25,8 @@ The navigation reader treats vertices as eight-byte x/z float pairs. A segment i
 
 The reader's 20,000-entry rejection threshold is a host guard. It is not evidence that the original game format has that maximum.
 
+The [map reference](../maps/index.md) follows segment-kind consumers, direct warp fields and the native warp-call boundary. [Pixel Navigator's Android reader](../maps/tracking.md) adds a separate field/battle snapshot consumer.
+
 ## [2003] Direct and conditional warp records
 
 The area header's first pointer leads to sixteen-byte warp entries in this reader. The first word can name a direct area. When bits 12-15 of that word equal `0xF`, its low twelve bits instead index a conditional list through the header's `+0x44` pointer.

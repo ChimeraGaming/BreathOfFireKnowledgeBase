@@ -16,6 +16,8 @@ The [module follow-up](../file-formats/modules.md#0766) pins those upstream wrap
 
 The checkpoint reference separately credits The Bozos, boubou666 and Arzaroth, for [BozoEngine's inspected MIT source](https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/LICENSE). Its archive is a framework format rather than Capcom's retail save format.
 
+The [navigation reference](../maps/index.md) credits The Bozos' warp and runtime research. Its bot source names `Onimusha_Recomp`'s `oni_bot.cpp` as its starting point. [Pixel Navigator's separate Android readers](../maps/tracking.md) are by ChimeraGaming, with GPL-3.0-only original project material and separate game-data/dependency rights.
+
 The [PS2 memory-card helper](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py) credits `TLOTR_TTA_Recomp`'s `build/scratch` as its origin and describes The Bozos' timestamp adaptation. It is a generic container helper, separate from Dragon Quarter payload-layout research.
 
 ## [2902] Licensing

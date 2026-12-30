@@ -19,6 +19,7 @@ Initial Breath of Fire I technical survey, checked 30 December 2026. Findings cr
 | Sprite and graphics readers | Object emission, visibility windows, dynamic tile-patch slots and USA GBA portraits | Live work fields and selected byte layouts; original and optional port behavior kept separate |
 | State and party readers | Fuindin's editor, original Snes9x format source and port save observers | Separate live/persistent copies, reader limits, roster matching and an unresolved HP/AP label conflict |
 | Magic and battle commands | Spell-row/list readers, original operand annotations, command hooks and Japanese player guidance | Metadata and learning exceptions, original status constants, defend gating and explicit optional-balance boundaries |
+| Physical inputs and weapon effects | Guarded hit/result entries and upstream original-code notes | Live ATK/DEF/target fields, boomerang iteration, AP-recovery paths, type bonuses and position-based field healing |
 
 No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
 
@@ -41,6 +42,8 @@ The [graphics reference](../assets/index.md) adds sprite ownership contracts, an
 The [state-reader reference](../save-data/states.md) credits Fuindin's party/mask research and distinguishes Snes9x state blocks from battery slots. Lucasifium and Fuindin reverse the HP/AP pair labels; the live panel reader supports Fuindin's live order, while full persistent/GBA validation remains open. Historical state-editor listings were recovered, but The_Fake_God's original site and the body of Beast1029's guide could not be read. Fresh level/map-editor searches supplied a request lead, not an additional confirmed map editor.
 
 The [magic reference](../combat/magic.md) separates spell rows, counted learning lists, special-command routes and original/rebalance operands. Complete effect dispatch, threshold selectors, AP deductions and regional comparisons remain open. Novalia Spirit's guide retry failed, while a Japanese SFC combat guide and its maintainer identification were readable. Another spell catalogue lacks checked creator/provenance information. Fresh English/Japanese room, tile and map-editor searches reached a historical tool catalogue; its Breath of Fire entries did not establish an additional I map editor.
+
+The [attack-effect reference](../combat/attack-effects.md) distinguishes guarded live fields from upstream annotations about original weapon behavior. Final HP application, complete hit/counter tests and AP-recovery edge cases remain open. Original physical-formula/Q&A routes, Novalia Spirit's monster-stat discussion and alternative Data Crystal host routes were inaccessible. An Elemental Resurgence mirror returned metadata but not a reliable readme retry. Fresh English/Japanese map-editor searches reached Kyrios's preserved directory, whose named Breath of Fire entry concerns III; no additional I map editor was established.
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 

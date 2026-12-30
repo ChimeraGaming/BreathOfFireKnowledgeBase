@@ -1,0 +1,134 @@
+[
+  {
+    "id": "DQ-059",
+    "subject": "Direct warp records use module-relative symbol locations",
+    "version": "V USA PS2 SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_warps_gen.py",
+    "observation": "The generator locates warp_tbl symbols in module ELF sections and reads 16-byte little-endian I3f records: selector word, spawn x, spawn y and facing. Kind shifted left twelve bits and ORed with index encodes X/T/E areas; kind 0xF is conditional.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "No original module was inspected. Separate conditional-list record fields are not overlaid on this direct record."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "main"
+  },
+  {
+    "id": "DQ-060",
+    "subject": "Generated warp destinations are filtered and rounded, not a full exit graph",
+    "version": "V USA PS2 SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_warps_gen.py",
+    "observation": "The generator accepts kinds 0-2 and indices no greater than 0x200, finite float magnitudes below 100000, and fitting entries. It deduplicates by destination, x/y rounded to two decimals and facing to three, retaining the first source area.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "These are tool filters, not native maxima. Conditional destinations and multiple source edges can be absent. No destination list was generated."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-061",
+    "subject": "Host warp requests enter an attributed native Warp_set contract",
+    "version": "V USA PS2 SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+    "observation": "The comments identify Warp_set 0x170270 and request 0x76D360, with area loading or same-area repositioning. plMapCheck places area in register 4 and x/y/facing in float registers 12/13/14, preserves the return address and enters Warp_set when player control reaches that override.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "Native loading behavior is attributed source commentary. The host control gate is not shown to guard all original transitions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "plMapCheck; Warp_set",
+    "address": "0x0015E120; 0x00170270; 0x0076D360"
+  },
+  {
+    "id": "DQ-062",
+    "subject": "Segment classification and reverse-entrance fallback are host routing policy",
+    "version": "V USA PS2 SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp",
+    "observation": "The host masks kind with 0xF000: 0x1000 means walls, 0x4000/0x5000 doors, and 0x26NN is a door if its warp entry leads to the current area. exitSegment uses low-byte indices for 0x2000-masked exits and may use a reverse generated entrance and opposite facing. Its two-unit grid and three-unit clearance are host choices.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "This is not the original collision-response or native pathfinding implementation. The generated warp y is explicitly used as planar z by this consumer."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "isWall; loadNav; exitSegment; Nav"
+  },
+  {
+    "id": "DQ-063",
+    "subject": "Pixel Navigator separates live field and battle snapshots",
+    "version": "V USA PS2 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterState.java",
+    "observation": "The reader requests 48 field records at 0x7F6BA0 stride 0x1D0, ten enemy battle records at 0x54F3A0 stride 0x220, and leader coordinates from 0x7FC2A0+0x10/+0x14/+0x18 as x/elevation/z. Scalars are assembled little-endian.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "This is the companion reader extent, not a universal slot maximum or save serialization mapping."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "readNative; number",
+    "address": "EE 0x007F6BA0; 0x0054F3A0; 0x007FC2A0"
+  },
+  {
+    "id": "DQ-064",
+    "subject": "Two consumers read different mode fields",
+    "version": "V USA PS2 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterState.java",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp"
+    ],
+    "observation": "Pixel Navigator compares byte 0x7FD760 with 2 for battle and rejects values above 5 for transitional snapshots. The port compares its different kGameMode byte at 0x7FD76C with 3 for battle.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "The encodings are not reconciled or interchangeable; no contradiction or revision change is inferred from different addresses."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-065",
+    "subject": "Companion battle binding is checked again after dependent reads",
+    "version": "V USA PS2 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterState.java",
+    "observation": "After following active units through +0x16C status pointers and +0x176 IDs, readNative rereads mode, active flags, pointer and ID before publishing status. It also applies pointer, name, HP and level acceptance rules.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "This is a consistency guard, not atomic sampling or proof of game maxima. Source reading did not exercise a battle transition."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "readNative"
+  },
+  {
+    "id": "DQ-066",
+    "subject": "Companion visible-actor predicates are display filters",
+    "version": "V USA PS2 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterTrackingView.java",
+    "observation": "parseActors requires field byte-zero mask 0x02 set, finite position floats at +0x10/+0x14/+0x18, an accepted +0xB0 pointer and map-bound coordinates with a five-unit margin.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "Excluded records are not thereby proven unused, invisible in-game or non-colliding."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "parseActors"
+  },
+  {
+    "id": "DQ-067",
+    "subject": "Companion map selection uses prepared catalog recognition rather than a proven map-ID field",
+    "version": "V USA PS2 profile; Pixel Navigator 183ef1b58cb14e33775f539ab59e9f3109f71ae1",
+    "source": [
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterTrackingView.java",
+      "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/dragonquarter/DragonQuarterState.java"
+    ],
+    "observation": "The reader samples 1024 bytes at 0x1EC4000 and 0x1ECA000. poll uses catalog probe/full-sample signatures and may retain the prior selected map if no match resolves. Render and actor-image catalogs are prepared companion inputs.",
+    "method": "Read pinned source and attributed function notes; compare consumer fields and branches. No runtime test.",
+    "confidence": "Source observation within the named version",
+    "limitations": [
+      "No catalog, proprietary sample, bitmap or game payload was fetched. This does not identify a native map-ID variable or establish complete scene coverage."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "poll; readNative"
+  }
+]

@@ -47,7 +47,7 @@ The original NPC initializer is documented at field-overlay `0x801E0598`. The po
 
 Complete animation opcodes, frame durations, sprite-record fields, sheet bounds and regional variations remain unresolved. The tables above identify relationships rather than a complete sprite decoder or tested relocation workflow.
 
-[Field geometry](index.md) | [NPC talk dispatch](../scripting/talk.md) | [Events and scripts](../scripting/index.md) | [Master index](../master-index.md)
+[Field geometry](index.md) | [Android map/actor reader](../maps/tracking.md) | [NPC talk dispatch](../scripting/talk.md) | [Events and scripts](../scripting/index.md) | [Master index](../master-index.md)
 
 [field]: https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md
 [movement]: https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/movement.odin

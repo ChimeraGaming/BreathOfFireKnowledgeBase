@@ -47,7 +47,7 @@
     "subject": "Magic postprocessing has ordered stages after its first cap",
     "version": "Breath of Fire II, SNES USA at 4fec3a9",
     "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11264",
-    "observation": "Ordinary magic calls loc_024D21, code_024D7B, code_024DCB and loc_024F74 in that order before writing target +$72. loc_024D21 adds floor(d/2) when caster +$6B bit 7 is set, then caps at 999. Later handlers can change the value again, including zeroing it.",
+    "observation": "Ordinary magic calls loc_024D21, code_024D7B, code_024DCB and loc_024F74 in that order before writing target +$72. loc_024D21 adds floor(d/2) when caster word +$6B bit 15 is set, then caps at 999. The 16-bit BIT load tests byte +$6C bit 7. Later handlers can change the value again, including zeroing it.",
     "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
     "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
     "limitations": [
@@ -60,7 +60,7 @@
     "function": "loc_024CD8; loc_024D21; code_024D7B; code_024DCB; loc_024F74",
     "address": "CPU 0xC24CD8",
     "offsets": [
-      "Caster +0x6B bit 7",
+      "Caster word +0x6B bit 15, equivalent to byte +0x6C bit 7",
       "Target +0x72"
     ]
   },

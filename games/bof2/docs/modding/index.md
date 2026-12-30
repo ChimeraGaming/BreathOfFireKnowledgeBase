@@ -1,6 +1,6 @@
 # [2100] Modding
 
-Contents: [retranslation](#2101), [patch composition](#2102), [randomization](#2103), [compatibility questions](#2104).
+Contents: [retranslation](#2101), [patch composition](#2102), [randomization](#2103), [compatibility questions](#2104), [Portuguese VWF project](#2105), [text comparison](#2106).
 
 ## [2101] Ryusui's English retranslation
 
@@ -29,5 +29,13 @@ The source calls `lower_encounter_rate(outfile)` after flag-dependent randomizat
 Record the base image, copier-header state, patch version, application order, randomizer version, flags and seed. A reported successful patch on one version does not establish another regional ROM or a GBA port.
 
 The Code Hut editor's support note names **Definitive Edition v1.3**; the native recompilation has its own translation/mod workflow. These are different compatibility claims. This review has not independently inspected a current Definitive Edition patch payload or established all pairwise combinations. [Author editor page](https://codehut.gshi.org/NES-SNESdownload.html), [native languages documentation](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/docs/LANGUAGES.md).
+
+## [2105] Dindo's Portuguese VWF project
+
+Dindo's [original project post](https://www.romhacking.net.br/index.php?topic=2636.0) describes Portuguese text, a variable-width font and revised windows, based on Ryusui/d4s. Credits distinguish Dindo's translation/hacking, denim's dump, Taihen's menus/highlight, SatY's tilemap/font work and Venom Snake's revision. The post identifies USA input; its edit date is not a release date. Current package version and later instructions remain unchecked because the next page was inaccessible. Font/tilemap credit alone does not establish map editing.
+
+## [2106] Existing text-comparison support
+
+Clyde Mandelin's [Wanderbar overview](https://legendsoflocalization.com/research/wanderbar/) describes a Windows emulator/browser plugin displaying corresponding Japanese text during English II, including selected battle/menu text. The author labels the SNES input North American v1.0 but explains in comments that this came from emulator information. No exact revision comparison is established. Download/source requests failed; package contents and licensing remain unchecked. The generic GBA host does not establish a II GBA plugin.
 
 [Existing tools](../tools/index.md) | [Game versions](../releases/index.md) | [Return to master index](../master-index.md)

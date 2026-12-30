@@ -41,12 +41,12 @@ After the first cap, the ordinary path calls these consumers in order:
 
 | Consumer | Selected behavior |
 | --- | --- |
-| loc_024D21 | If caster +$6B bit 7 is set, add floor(d/2); cap at 999 |
+| loc_024D21 | If caster word +$6B bit 15 is set, add floor(d/2); cap at 999 |
 | code_024D7B | Target +$6C bits choose further scaling paths |
 | code_024DCB | Element/trait or party-equipment adjustment |
 | loc_024F74 | Further action/gear exceptions before storing target +$72 |
 
-The bit's complete gameplay identity is not assigned here. The later routines can change the intermediate again, including setting it to zero. A 999 cap at one stage therefore does not prove a universal final-damage cap. Work field +$72 is an effect result at this point, not a traced HP subtraction. [Call order and caster-bit step](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11264), [later consumers](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11363).
+The BIT instruction reads sixteen bits here: word +$6B bit 15 is **byte +$6C bit 7**. The bit's complete gameplay identity is not assigned here. The later routines can change the intermediate again, including setting it to zero. A 999 cap at one stage therefore does not prove a universal final-damage cap. Work field +$72 is an effect result at this point, not a traced HP subtraction. [Call order and caster-bit step](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11264), [later consumers](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11363).
 
 ## [1284] Three equipment fields can contribute resistance
 
@@ -108,4 +108,4 @@ KWhazit's [magic page](https://kwhazit.ucoz.net/trans/BoF2/magic.html) separatel
 
 Full action dispatch, per-enemy decisions, state-bit producers, ordinary AP deductions, final HP application, dragon group-element callers, special-case effects and SNES/GBA comparisons remain open. These notes summarize existing source and research. No original battle, ROM, save or modified game was run.
 
-[Combat index](index.md) | [Spell metadata](spell-records.md) | [Items](../items/index.md) | [Shaman arithmetic](shaman-union.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)
+[Physical damage consumers](physical-damage.md) | [Combat index](index.md) | [Spell metadata](spell-records.md) | [Items](../items/index.md) | [Shaman arithmetic](shaman-union.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

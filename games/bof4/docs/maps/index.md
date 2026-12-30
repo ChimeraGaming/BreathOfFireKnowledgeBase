@@ -42,6 +42,8 @@ A floor descriptor has a tile-layer index at byte `0x00`, attribute-grid index a
 
 Attribute cells describe walls, exits and transitions. They do not alone provide surface height. The source reads ground geometry separately; a walkability grid is therefore not a complete three-dimensional map. The source's `step_allowed` port also tests paired cell attributes and a live field flag rather than treating all non-wall cells alike. [Floors and collision](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md), [`step_allowed`](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/autoplay.odin).
 
+The [movement reference](movement.md) follows native passability, paired edges, height checks and diagonal stairs. [Encounter checks](encounters.md) distinguish step budgets from battle-pending flags and port rate settings.
+
 ## [0904] Exit records
 
 The current section selects a list through the map-overlay header. Lists contain twelve-byte entries and end with destination `0xFFFF`.
@@ -65,5 +67,7 @@ Script-requested transitions are another path. See [Events and Scripting](../scr
 plaught-armor's Odin port includes an in-game field editor. Its source defines five tools: Cell, Vertex, Tile, Texture and Exit. They change existing collision attributes, corner heights, texture fields and section exits. Start saves a text `.edit` file for later map loads. [Editor source](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin), [field documentation](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md).
 
 This is editing support, distinct from a viewer or extractor. It belongs to that native port, not a standalone retail ISO editor. The documented tools do not add new tiles or models, and cached neighboring rooms may show an older copy until reloaded. No editor session or output was tested here. See [tool scope](../tools/index.md#2206).
+
+[Pixel Navigator](tracking.md) is a separate existing Android viewer/tracker with inspected USA IV Java readers. Its source does not establish map editing.
 
 [Technical reference](../technical/index.md) | [Master index](../master-index.md)

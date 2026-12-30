@@ -16,6 +16,8 @@ The historical combat references credit Meeplelard's compilation, Elfboy's tests
 
 攻略大作戦 identifies 和尚油/しゃけ as site maintainer. Its [Japanese SFC combat reference](../combat/magic.md#1236) is credited separately from rages4calm's USA source analysis.
 
+The [attack-effect notes](../combat/attack-effects.md) attribute original-loop, weapon AP, type-bonus and field-dispatch observations to rages4calm. Diagnostic hook source and guarded instructions have their own narrower evidential scope.
+
 Fuindin supplies the [state-editor research](../save-data/states.md); its MIT license names Jack Reed. Snes9x's contributors supply the separately licensed snapshot format. The_Fake_God created the older editor, while groat and Zophar's Domain provide its preserved announcement and hosting.
 
 ## [2902] Rights and evidence

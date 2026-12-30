@@ -1,0 +1,51 @@
+[
+  {
+    "originalUrl": "https://www.romhacking.net/utilities/1180/",
+    "canonicalUrl": "https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor",
+    "result": "Original repository recovered through disassembly provenance",
+    "statusCode": null,
+    "reason": "The pinned README explicitly links utility 1180. C# read/save code, project target and missing root license were inspected. This resolves project identity beyond the older catalogue lead, without validating the distributed binary.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison",
+    "resourceId": "bof2-zanto-monster-editor"
+  },
+  {
+    "originalUrl": "http://tomato.fobby.net/wanderbar/",
+    "canonicalUrl": null,
+    "result": "Original download/source endpoint failed over HTTP and HTTPS",
+    "statusCode": null,
+    "reason": "Clyde Mandelin's overview and relevant version-selection comments were readable. Source/license/package contents and exact plugin addresses remain unchecked.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison",
+    "resourceId": "bof2-wanderbar"
+  },
+  {
+    "originalUrl": "http://vsnes.aep-emu.de/",
+    "canonicalUrl": null,
+    "result": "Original vSNES homepage failed over HTTP and HTTPS",
+    "statusCode": null,
+    "reason": "The named forum participants' preserved II scene-viewing discussion was readable. Planet Emulation supplied the homepage route; no package or game image retrieved.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison",
+    "resourceId": "bof2-vsnes-discussion"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net.br/index.php?topic=2636.15",
+    "canonicalUrl": null,
+    "result": "Second page of original VWF project thread failed on repeated requests",
+    "statusCode": null,
+    "reason": "The first post and creator roles were read before later retrieval failures. Current released package/version and later instructions remain unchecked.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison",
+    "resourceId": "bof2-dindo-vwf"
+  },
+  {
+    "originalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "result": "Fresh map/tilemap-editor searches reached a readable directory and viewer discussion",
+    "statusCode": null,
+    "reason": "The directory names III editing, not a demonstrated II map editor. The vSNES discussion concerns captures/background modes; Dindo's tilemap credit concerns font/UI work. These scopes do not establish map painting or export.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-source request, alternative-route follow-up and version-scoped comparison"
+  }
+]
