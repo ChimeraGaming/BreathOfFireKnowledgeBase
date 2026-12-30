@@ -78,7 +78,7 @@ These checks answer different questions:
 | Row padding differs from `0x2E2E` | Deviation from the reported USA profile |
 | Unexpected type, fill or trailing bytes | Needs explanation; not proof of corruption by itself |
 
-The upstream generic parser checks header, signature, table and payload bounds. Its parse function preserves the version word but does not reject a non-1 version, padding differences, cached-word differences or trailing bytes. A stricter local tool should state its own acceptance policy rather than claim every extra rejection reproduces the original loader.
+The upstream generic parser checks header, signature, table and payload bounds. Its parse function preserves the version word but does not reject a non-1 version, padding differences, cached-word differences or trailing bytes. That acceptance policy is distinct from both the reported corpus profile and the original loader's behavior.
 
 The wiki reports `0x2E` fill between the directory and first payload, `0x5F` between payloads, and exact end-of-file after the final payload for the USA corpus. Keep these observations distinct from the minimum structure needed to enumerate entries. [Sources: parser bounds](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/src/emi.rs), [reported fill profile](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/emi.md).
 
@@ -92,4 +92,4 @@ The runtime address is not the file offset. First derive the payload's archive-r
 
 The recovered declaration file belongs to the decompilation's contributor-licensed source. The Tools tree has conflicting license markers: the generic EMI source says `SPDX-License-Identifier: MIT`, while the same revision's crate `LICENSE` contains `LicenseRef-MITNC-1.0`. That source marker is not sufficient evidence for importing the implementation under ordinary MIT terms. This chapter describes factual layout observations and copies no parser code. [Inspected crate license](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/LICENSE).
 
-No retail archive was parsed during the source research behind this chapter. Synthetic tests can establish bounds behavior and deterministic parsing; matching user-supplied archives are still needed to establish retail compatibility. See [known limitations](../limitations/index.md).
+No retail archive was parsed during the source research behind this chapter. Source review establishes the inspected declarations and parser branches; it does not establish an independent retail compatibility result. See [known limitations](../limitations/index.md).

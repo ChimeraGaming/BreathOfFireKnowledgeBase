@@ -12,4 +12,4 @@ This chapter records file layouts with a named game release and precise source l
 
 The [resource directory](../resources/index.md) identifies existing parsers and editors. Their source availability, reuse license, documented coverage and executed tests are separate questions. The [tool comparison](../tools/comparison.md) explains the overlap between Studio, the command-line tools and PixelNavigator.
 
-No game payload is distributed with these descriptions. New inspection tools must read user-supplied files, validate every range and preserve the input. Format observations from one release must not be silently applied to another localization or to PSP.
+No game payload is distributed with these descriptions. Input preservation and range validation are relevant comparison criteria for existing tools. Format observations from one release must not be silently applied to another localization or to PSP.

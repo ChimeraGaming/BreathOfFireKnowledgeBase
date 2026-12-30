@@ -1,6 +1,6 @@
 # Security
 
-This repository builds a static documentation website. It has no account system, database, or game-file upload service. Browser tools added later must process user files locally unless a separately reviewed requirement establishes another workflow.
+This repository builds a static documentation website. It has no account system, database, or game-file upload service.
 
 For a documentation error, broken link, or reproducible non-sensitive bug, open an issue in the repository. Include the affected page, browser or tool version, reproduction steps, and expected result.
 

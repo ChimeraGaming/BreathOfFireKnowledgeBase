@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ENEMY-001",
+    "subject": "Defeat drops roll both rows with an inclusive byte comparison",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/enemy.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_events.c#L16-L49",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_damage_numbers.c#L223-L226"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_events.c",
+    "function": "Battle_RollEnemyDrops",
+    "observation": "Both nonzero item/rate rows roll against chance >= (rand() & 255). Chance bytes are 0,0,1,3,7,31,127,255. Rate 0 is skipped; rate 1 succeeds on masked roll zero. Equal references merge in the outcome list.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "Fractions in the chapter assume uniform masked bytes; no RNG distribution or retail frequencies were measured."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Enemy+0x2C and +0x30 drop rows",
+    "address": "Battle overlay 03 function 0x801E531C; chance table 0x801D0CB8"
+  },
+  {
+    "id": "ENEMY-002",
+    "subject": "Pilfer and Steal share first-row agility-scaled odds",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic216/00/steal.c#L33-L101",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic216/00/overlay_data.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic065/00/pilfer.c"
+    ],
+    "file": "src/overlays/bmagic/magic216/00/steal.c",
+    "function": "BMagic_StealRoll; BMagic_PilferStart",
+    "observation": "Both use first-row scale 0,1,3,6,12,16,32,32 and an agility-difference factor from 4 to 12. Strict masked byte < scale*factor determines the roll. Success requires inventory insertion, then clears the first row item and rate; the second row stays distinct.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "Roll probabilities assume uniform bytes and do not establish every action-eligibility condition."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "BMagic_StealRoll overlay-local 0x801EECDC"
+  },
+  {
+    "id": "ENEMY-003",
+    "subject": "Charm raises each eligible drop rate once with a cap",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1460-L1487"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c",
+    "function": "Battle_CastCharm",
+    "observation": "For a nonzero rate with flags bit 0 clear, Charm adds 2 to row 0 or 1 to row 1 and marks the row. Both are capped at 7. Zero rates remain zero. These are chance-table indices, not percentage increments.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "Target eligibility and original-game effect presentation were not independently tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Battle overlay 15 function 0x800A0000"
+  },
+  {
+    "id": "ENEMY-004",
+    "subject": "Encounter generation masks and caps its random increment and final threshold",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_check.c#L43-L182",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c"
+    ],
+    "file": "src/engine/area/encounter/area_encounter_check.c",
+    "function": "Area_EncounterRollThreshold; Area_EncounterCanStart",
+    "observation": "Fresh thresholds add min(rand()&31,cap) to base pairs 0/0,120/60,96/48,72/36,24/12,16/8,8/4,0/0. Any field-party Holy Mantle doubles the intermediate total once; any Bell Collar then halves its low byte once. The stored value is a byte. Retention and encounter eligibility follow additional branches.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "Counter increments and the raw leader counter below 4 were not mapped to a complete player movement model.",
+      "Final-byte wrap prevents treating the accessories as universally canceling effects."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Threshold routine overlay-local 0x801B3CCC"
+  },
+  {
+    "id": "ENEMY-005",
+    "subject": "Area enemy index and persistent enemy identity are separate",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/enemy.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_setup.c#L222-L285",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_build.c#L318-L459"
+    ],
+    "file": "include/game/enemy.h",
+    "function": "EnemyIdCode; EncounterFormation; Battle_LoadEnemyBattler; Area_EncounterPick",
+    "observation": "Eight nine-byte formations precede 0x88-byte enemy rows at encounter-block+0x48. Enemy IDs combine low-byte number and high-byte family; area-local indices are retained separately in the battler. Nine resistance bytes and initial status are distinct. Selection is weighted, followed by per-slot candidate rolls and placement checks.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "No full set of original area records was extracted or published.",
+      "A starting row does not establish scripted boss behavior."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Encounter block+0x48 + areaIndex*0x88; Enemy+0x08 ID; +0x78 resistance bytes; +0x81 initial status",
+    "address": "Runtime enemy rows 0x800E4048"
+  }
+]

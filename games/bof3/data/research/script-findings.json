@@ -1,0 +1,79 @@
+[
+  {
+    "id": "SCRIPT-001",
+    "subject": "Animation bank offsets and two-byte step semantics",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/actor_script.c",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/script/mod.rs",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/script/program.rs"
+    ],
+    "file": "include/area/area.h; actor_script.c; script/mod.rs; script/program.rs",
+    "function": "Script_Begin; Script_Seek; Script_AnimStageStep; Script_AnimStepLoop; Script_AnimStepReverse",
+    "address": "area animation bank 0x800D3800",
+    "observation": "The bank uses little-endian u32 section offsets and u16 per-section record offsets, each first offset also encoding its directory byte length. Records are animation streams. Loop/once playback treats delay bytes below 0x80 as delay/frame and bytes at least 0x80 as a target-step redirect; a zero delay wraps to 256 stepper calls. Reverse playback traverses steps without that jump test.",
+    "method": "Compared two-level selection, header and countdown code with the codec's program interpretation and shared-offset handling.",
+    "confidence": "High for source-defined selection and stepping; no game playback test",
+    "limitations": ["The tools' show/jump names describe animation steps, not all event instructions.", "A stepper-call count is not an independently measured wall-clock duration.", "Runtime bank selection and actor state still determine the displayed animation.", "No proprietary record was decoded locally."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SCRIPT-002",
+    "subject": "Scene definition records select an animation-bank section",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_scene_record.c",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/scene.rs"
+    ],
+    "file": "include/area/area.h; area_scene_record.c; scene.rs",
+    "function": "Area_SceneSelectRecord; SceneTable::decode",
+    "address": "scene definition table 0x800E3800",
+    "offsets": ["record +0x00 id u16", "record +0x02 palette selector u16", "record +0x04 page u8", "record +0x05 texture V u8", "record +0x06 mode u8", "record +0x07 script section u8"],
+    "observation": "A u32 count precedes eight-byte records. The record reader matches an ID and copies texture/palette fields and the final byte into the active actor. The final byte selects a bank section rather than the record ordinal. The source loop also reads the count byte-wide; the inspected codec limits rows to 255.",
+    "method": "Read field declarations and copy targets, then checked codec shape and count policy.",
+    "confidence": "High for the field-to-reader mapping; no runtime reproduction",
+    "limitations": ["The stored count remains a 32-bit field despite the reader's byte-width constraint.", "A valid selection table is not a complete scene or entity database.", "Texture/palette behavior depends on the corresponding state and reader.", "No other release's table compatibility was established."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SCRIPT-003",
+    "subject": "Actor action operands are distinct from little-endian animation offsets",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/task.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/script.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/ops.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/ops/script_ops_flow.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/script_labels.c"
+    ],
+    "file": "include/sys/task.h; actor/script/script.h; actor/ops/ops.h; script_ops_flow.c; script_labels.c",
+    "function": "Script_OpsUpdateFlow; Script_FindLabel; SCRIPT_ARG16",
+    "offsets": ["ScriptState +0x08 signed message id", "ScriptState +0x0A u16 cursor", "ScriptState size 0x0C"],
+    "observation": "The separate actor action interpreter groups opcodes by high nibble. SCRIPT_ARG16 assembles high byte then low byte, so its two-byte operands are big-endian even though archive/animation directory fields are little-endian. Label flag 0x4000 triggers opcode-length-aware lookup; some instruction lengths depend on operands. Flow 0x01 jumps, 0x02 loops, 0x03 calls an area callback, 0x0A marks a label and 0x0B resets the cursor.",
+    "method": "Read the operand macro, full flow handler, state assertions and label traversal including variable-length cases.",
+    "confidence": "High for directly inspected byte order, selected operations and state layout",
+    "limitations": ["This finding does not provide a complete action interpreter or opcode table.", "Not every byte in a declared group has an established operation.", "A byte scan for a label value is not a valid instruction-boundary decoder.", "Portable-only checks must not be attributed to original retail behavior."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "SCRIPT-004",
+    "subject": "Setup streams, scenario overlays and text use separate semantics",
+    "version": "PlayStation USA SLUS-00422 source reconstruction and pinned text research",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/map.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_run_setup_record.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_setup_script.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_start.c",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/data/text.md"
+    ],
+    "file": "area/map/map.h; area_run_setup_record.c; area_setup_script.c; scene_start.c; data/text.md",
+    "function": "Area_RunSetupRecords; Area_RunSetupRecord; Scene_Start; Scene_LoadOverlay",
+    "observation": "Setup records use high-nibble spawn/configuration dispatch and their own 0xF0+ branch/control values, including 0xFF stream end. Scene_LoadOverlay selects scenario_id + EMI_SLOT_SCENA as compiled code. Text offset tables use u16 little-endian slot offsets, and text control bytes have another interpretation; text 0xFF is a message-font space.",
+    "method": "Read setup definitions and dispatch, scenario load flow, and pinned text container/control documentation without treating shared numeric bytes as shared opcodes.",
+    "confidence": "High for the inspected source boundaries; individual event and message relationships remain incomplete",
+    "limitations": ["No universal event language, complete exit database or scenario editor is established.", "No original text, scripts or compiled overlays were fetched.", "Fixed-width names and indexed messages require different boundary handling.", "PSP and other localization compatibility was not tested."],
+    "verifiedOn": "2026-12-30"
+  }
+]

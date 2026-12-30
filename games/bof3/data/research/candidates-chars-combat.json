@@ -1,0 +1,61 @@
+[
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/character.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/character.html",
+    "result": "readable; reference scope inspected",
+    "statusCode": null,
+    "reason": "Read the original guide page. Chapters keep its player claims separate from pinned US source and do not assume regional executable equivalence.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Research web reader; original content and navigation"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/basic.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/basic.html",
+    "result": "readable; reference scope inspected",
+    "statusCode": null,
+    "reason": "Read the original guide page. Chapters keep its player claims separate from pinned US source and do not assume regional executable equivalence.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Research web reader; original content and navigation"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/magic.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/magic.html",
+    "result": "readable; reference scope inspected",
+    "statusCode": null,
+    "reason": "Read the original guide page. Chapters keep its player claims separate from pinned US source and do not assume regional executable equivalence.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Research web reader; original content and navigation"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/skill.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/skill.html",
+    "result": "readable; reference scope inspected",
+    "statusCode": null,
+    "reason": "Read the original guide page. Chapters keep its player claims separate from pinned US source and do not assume regional executable equivalence.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Research web reader; original content and navigation"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/learn.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/learn.html",
+    "result": "readable; reference scope inspected",
+    "statusCode": null,
+    "reason": "Read the original guide page. Chapters keep its player claims separate from pinned US source and do not assume regional executable equivalence.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Research web reader; original content and navigation"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/learning.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/learning.html",
+    "result": "inaccessible guessed route",
+    "statusCode": null,
+    "reason": "Guessed route could not be read; no HTTP status established. The original navigation led to learn.html, which was inspected. No redirect or permanent absence is inferred.",
+    "checkedOn": "2026-12-30",
+    "method": "Web reader open and original navigation click"
+  }
+]

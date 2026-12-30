@@ -25,7 +25,7 @@ A standard PS-X EXE has an `0x800`-byte header followed by its loadable body. Th
 | `0x30` | Stack base | Declared initial stack base |
 | `0x34` | Stack offset | Added to the stack base when used by the loader |
 
-These are format fields, not observed values from a locally supplied game file. The inspected [Tools executable reader](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/psx-formats/src/exe.rs) supplies a separate source-level cross-check. Executable parsing is not implemented by this knowledge base's EMI inspector.
+These are format fields, not observed values from a locally supplied game file. The inspected [Tools executable reader](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/psx-formats/src/exe.rs) supplies a separate source-level cross-check. This knowledge base documents that reader and does not supply an executable parser.
 
 ## [0607] USA executable identity and mapping
 

@@ -1,6 +1,6 @@
 # [2550] Foundation validation
 
-Initial observation date: 2026-12-30 UTC. This report preserves the first foundation checks under `/BreathOfFireKnowledgeBase/bof3/`. Later source research and read-only inspectors are covered by the [continuation validation](continuation-validation.md). The counts below describe the earlier snapshot rather than the current site.
+Initial observation date: 2026-12-30 UTC. This historical snapshot preserves the first series-index and III foundation checks under `/BreathOfFireKnowledgeBase/bof3/`. Counts and browser results apply to that earlier tree. The [continuation report](continuation-validation.md) records later research, removed inspectors and the documentation-only scope.
 
 ## [2551] Build and structural checks
 
@@ -41,7 +41,7 @@ Local execution used `node node_modules/@playwright/test/cli.js test`, equivalen
 
 ## [2553] External availability
 
-The current report at **2026-12-30 04:25:59 UTC** covers **135 distinct external destinations**:
+The report at **2026-12-30 04:25:59 UTC** covered **135 distinct external destinations**:
 
 | Result | Count |
 | --- | ---: |
@@ -68,15 +68,15 @@ The validation workflow runs build/data/reference/Node checks and the browser su
 
 ## [2555] Untested scope and remaining work
 
-| Scope | Current boundary |
+| Scope | Boundary in this snapshot |
 | --- | --- |
 | Games I, II, IV and V: Dragon Quarter | Root index and coordination records only; no game audits, resource catalogs or guide content claimed |
 | Physical mobile and handheld devices | Not tested; narrow Chromium/WebKit emulation only |
 | Original-game behavior and numerical fidelity | Not tested against supplied game files or game runtime |
 | Upstream decompilation and port builds | Source/document review only; independent builds and runtime reproduction remain future work |
-| Map viewing, map editing and Fairy Village simulation | Not implemented; later read-only metadata/state parsers are covered by the continuation report |
+| Map viewing, map editing and Fairy Village simulation | Not implemented in this snapshot; custom game tools and reconstructions are outside the current scope |
 | Offline installation | No tested PWA/offline cache implementation |
 | Full accessibility | Automated representative-page checks only; manual assistive-technology work remains |
 | Remote Actions and Pages deployment | No push or deployment performed; local success and workflow files do not prove publication |
 
-The current research is a bounded III foundation. The next useful work is to trace Fairy Village state/functions and original map formats into reproducible findings before implementing a viewer or simulation. Further source verification and release reconciliation remain in the [research queue](index.md#2503) and [coverage record](coverage.md).
+The foundation was a bounded III survey. Later work consolidated additional village, map, engine and game-system source findings. Local inspectors briefly added afterward were removed when the scope was clarified as documentation and consolidation only. Source verification and release reconciliation remain in the [research queue](index.md#2503) and [coverage record](coverage.md). A viewer or simulation is not a project deliverable.

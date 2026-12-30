@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ITEM-001",
+    "subject": "Item tables have separate counts, strides, categories and equipment types",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_record.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_can_equip.c"
+    ],
+    "file": "include/game/item.h",
+    "function": "Item_GetRecord; Item_GetIcon; Item_CanEquip",
+    "observation": "The source declares 92 item rows of 0x12 bytes, 16 vital rows of 0x10, 83 weapons of 0x18, 68 armor rows of 0x16 and 52 accessories of 0x14. Each table includes an empty row. Equipability requires a character bit plus the appropriate slot; accessory-table lures and rods do not pass ordinary equipment-slot tests.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "Counts are declared table sizes, not a complete acquisition catalogue."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ITEM-002",
+    "subject": "Item flag symbol names conflict with actual selection consumers",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h#L18-L27",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_passes_test.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L835-L920"
+    ],
+    "file": "src/engine/party/item/item_passes_test.c",
+    "function": "Item_PassesTest; Battle_RouteItemTarget",
+    "observation": "Predicate modes 1/2 test bits 0x01/0x02; mode 3 rejects 0x08. Battle routing uses 0x10 for a side, 0x20 for enemy-first, 0x40 for target selection and 0x80 for both/opposite-side selection. The header name ITEM_USABLE_MENU for 0x80 does not describe that routing use.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "Bit 0x04 and all targeting edge cases are not completely traced here."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Item row+0x0C; equipment row+0x0D flags"
+  },
+  {
+    "id": "ITEM-003",
+    "subject": "Item_Add overflow can change inventory while returning failure",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/inventory.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c"
+    ],
+    "file": "src/engine/party/item/item_add.c",
+    "function": "Item_Add; Item_Count",
+    "observation": "Existing-stack overflow clamps to 99 and returns false; a new slot stores the byte-sized count without the same clamp. Item_Count mode 0 searches inventory while nonzero mode counts equipped copies and fishing equipment. Four ordinary categories have 128 slots each; vital IDs have 32.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "The native-port vital-item guard and retail branch must be distinguished.",
+      "Arbitrary modified counts and caller-specific quantity checks were not runtime-tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ITEM-004",
+    "subject": "Equipment weight and special resistance adjustments are separate",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L212-L346",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_armor.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_accessories.c"
+    ],
+    "file": "src/engine/party/character/char_modifiers.c",
+    "function": "Char_ApplyWeapon; Char_AddResistance; Char_ApplyArmor; Char_ApplyAccessories",
+    "observation": "Weight subtracts from current Agility before item-specific bonuses. Char_AddResistance sets tier 7 for zero delta, caps positive increments at 6, and ignores negative changes when the existing tier is at least 6. Resistance changes are not percentage-point changes.",
+    "method": "Inspected pinned declarations, table values and consuming function bodies; no retail file or runtime used.",
+    "confidence": "High for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "PSP, PAL and Japanese equivalence was not established.",
+      "Damage and status consumers interpret resistance tiers separately.",
+      "This finding does not supply every equipment effect."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

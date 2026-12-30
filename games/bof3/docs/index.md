@@ -1,18 +1,18 @@
 # [0000] Introduction
 
-Guides, tools and technical notes for Breath of Fire III, maintained by ChimeraGaming. Browse player references, compare existing projects, or look up game formats and mechanics. Technical notes name their sources and game versions. Map inspection and a faithful Fairy Village reconstruction are longer-term goals.
+Technical documentation and references for Breath of Fire III, maintained by ChimeraGaming. Browse existing research, compare community tools, or look up game formats and mechanics. Technical notes name their sources and game versions.
 
 ## [0001] Guide index
 
 | Start here | What you will find |
 | --- | --- |
-| [Master index](master-index.md) | All chapter numbers, published chapters, and reserved subjects |
+| [Master index](master-index.md) | All chapters and section numbers |
 | [Resource directory](resources/index.md) | Reviewed projects, guides, tools, authors, licenses, and evidence |
 | [Technical reference](technical/index.md) | Platforms, source research, formats, and version boundaries |
 | [Player guides](walkthroughs/index.md) | Existing walkthroughs and player-facing research |
 | [Development tools](tools/index.md) | Existing inspection and modification tools |
 | [Research status](research/index.md) | Findings, audit reports, open questions, and priorities |
-| [Applications](applications/index.md) | What exists upstream and prerequisites for local applications |
+| [Existing applications](applications/index.md) | Community applications and their documented features |
 | [Recent updates](revisions/index.md) | Changes to this knowledge base |
 
 Use the search field to find a section number such as `1800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
@@ -25,6 +25,6 @@ Research dates use UTC. Development status, verification confidence, and game-ve
 
 ## [0003] Current coverage
 
-This release establishes a working guide, structured resource and release records, research findings, and read-only inspection tools. A complete item/enemy/map database, independently rebuilt game code, and a Fairy Village simulation remain future work. Chapters without substantive material keep reserved IDs in the master index.
+The guide brings together resource records, release information and technical findings. Coverage varies by chapter, and gaps are listed alongside the research.
 
-Source-level Fairy Village research, map-representation comparisons, and read-only [archive](tools/local-inspector.md) and [village state](tools/village-inspector.md) inspection are now available. Original-file comparisons remain the next gate. Follow [Fairy Village](fairy-village/index.md), [maps](maps/index.md), and the [limitations register](limitations/index.md).
+See [Fairy Village](fairy-village/index.md), [maps](maps/index.md), and the [limitations register](limitations/index.md) for the detailed notes collected so far. This repository documents existing knowledge; it does not recreate the game or develop replacement tools.

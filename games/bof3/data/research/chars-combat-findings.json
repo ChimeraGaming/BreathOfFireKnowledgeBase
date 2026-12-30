@@ -1,0 +1,169 @@
+[
+  {
+    "id": "CHAR-001",
+    "subject": "Initial character records and identity namespaces",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h"
+    ],
+    "file": "src/overlays/menu/start/08/new_game_characters.c; include/game/character.h",
+    "function": "g_NewGameCharacters; CharacterIndex; CharacterId",
+    "observation": "Initial templates specify Ryu level 1, Nina 5, Rei 5, Momo 10, Garr 13, Peco 1 and Teepo 1. The chapter transcribes their six base statistics and initial abilities. Eight record slots are distinct from stored IDs for young/adult Ryu and Nina, pajamas Ryu and Whelp. A Character is 0xA4 bytes, with stats at +0x1C and base at +0x3C.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "Templates precede equipment effects and do not establish every join/rejoin status screen.",
+      "Whelp's special record is not another ordinary traveling companion.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CHAR-002",
+    "subject": "Growth layout and learning conditions",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c"
+    ],
+    "file": "include/game/character.h; include/game/records.h; src/engine/party/character/char_apply_level_ups.c; src/overlays/battle/battle/15/battle_hit_results.c",
+    "function": "Char_ApplyLevelUps; Battle_RollLearn; Battle_LearnSkill",
+    "observation": "The source declares seven 99-row growth tables with eight-byte rows. Power/Defense and Agility/Intelligence gains use separate high/low nibbles, and both ability rewards are attempted. Four ability lists each hold ten entries. Enemy learning checks the Examine flag, the active user matching the examined target, an unblocked learner, unlearned party flag, free Skill capacity and ability learnability before the difficulty roll. Peco selects a separate odds table.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "Full growth and learning-odds initializers were not independently extracted.",
+      "Ten Skill slots do not mean ten total abilities across every category.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CHAR-003",
+    "subject": "Battle and desert fatigue have distinct increment limits",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area189/13/area189_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h"
+    ],
+    "file": "src/engine/party/character/char_apply_master.c; src/overlays/battle/battle/03/battle_result.c; src/overlays/area/area189/13/area189_13.c; include/game/character.h",
+    "function": "Char_RebuildStats; Battle_WriteBackParty; Area_DesertMapStepArrive; Char_AddFatigue",
+    "observation": "Rebuilding subtracts floor((base max HP * fatigue + 5)/10) from derived maximum HP. The result knockout path restores one HP and increments fatigue only below 5. The desert helper visits seven character records, increments fatigue below 9 and rebuilds stats when its water/drain caller conditions are reached.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "Do not generalize the battle-path limit to desert fatigue.",
+      "Not every rest or story recovery path was traced.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMBAT-001",
+    "subject": "Turn ranking and player EX eligibility use different checks",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c; src/overlays/battle/battle/03/battle_round_end.c",
+    "function": "Battle_BuildTurnOrder; Battle_FlagPreemptiveTurns; Battle_IsPartyAgilityHigh",
+    "observation": "Ordinary ranks add command/level priority to party Agility and level-indexed random values to enemy Agility. Player EX eligibility instead requires current Agility at least twice eligible opponents' integer average and at least their maximum; equality qualifies. Hypothetical opponents 20/40 require 60, while 0/0/90 require 90.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "Examples are arithmetic, not enemy records.",
+      "Enemy-side activation, surprise/script exceptions and original RNG sequences were not reproduced.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMBAT-002",
+    "subject": "Formation effects span stat preparation and later consumers",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_hit_results.c; src/overlays/battle/battle/03/battle_party.c; src/overlays/battle/battle/03/battle_result.c; src/overlays/battle/battle/15/battle_item_effects.c; src/overlays/battle/battle/03/battle_round_end.c",
+    "function": "Battle_ApplyFormationStats; Battle_RebuildPartyStats; Battle_CalcDamage; Battle_RollActionDamage; Battle_ApplyTurnDamage",
+    "observation": "Attack adds half leader Power, subtracts a quarter Defense and passes existing reprisal chance to Char_AddPercent. Defense subtracts a quarter Agility and separately reduces damage by a quarter in the inspected physical/ordinary ability paths. Chain copies leader Agility and halves Defense. Magic raises rear Intelligence by half and lowers each front member by a quarter. Refuge gives one HP in the recovery pass.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "Stat helper rounding and percentage-helper behavior must be retained.",
+      "Special fixed/percentage-HP actions require their own handler review; formation changes are not permanent level growth.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMBAT-003",
+    "subject": "Physical damage uses party Defense and a separate critical roll",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c",
+    "function": "Battle_RollBaseDamage; Battle_CalcPartyDefense; Battle_ScaleDamage; Battle_CalcDamage",
+    "observation": "Party base damage starts at max(0, Power-target Defense) plus a zero/one random bit, before scaling. Enemy attacks against the party use floor((floor(sum party Defense/party_count)+target Defense)/2), plus a level-related term; this helper does not separately filter consciousness. The critical stage uses 2*d plus a quarter of a new base roll without Defense subtraction. Final Battle_CalcDamage output is bounded to -9999..9999.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "These are stages, not a universal complete damage equation.",
+      "Equipment, elements, hit/guard/status and immunity branches remain significant.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMBAT-004",
+    "subject": "Ordinary ability damage uses Intelligence and separate use flags",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_can_use_ability.c"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; src/engine/party/character/char_can_use_ability.c",
+    "function": "Battle_RollActionDamage; Battle_CalcHeal; Char_CanUseAbility",
+    "observation": "For normal nonnegative inputs, action damage starts at base_value*(caster Int+100), then multiplies by max(50,100-floor(target Int/5))/100. Element rates, one of eight random rate entries and a 10000 divisor follow. Damage-halving/immunity are later stages; healing has its own routine. Battle availability checks AP/use flags and Silence only for silenceable abilities.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "Intermediate units and signed/unsigned behavior matter; the first result is not displayed HP damage.",
+      "Not every special ability handler or table initializer was independently extracted.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "COMBAT-005",
+    "subject": "Round-end recovery, poison and status persistence",
+    "version": "PlayStation USA SLUS-00422",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_round_end.c; src/overlays/battle/battle/03/battle_result.c; include/game/character.h",
+    "function": "Battle_RoundEndStatuses; Battle_SetPoisonDamage; Battle_ApplyTurnDamage; Battle_SaveMemberStats",
+    "observation": "Poison precedes ordinary recovery and uses floor((current HP+5)/10). Peco uses floor((max HP+10)/20). Refuge, Life Armor and each Cupid's Lyre slot supply one HP in the combined recovery pass. Result cure masks exclude KO, Poison and Confusion; write-back separately retains KO, low HP, Poison and Confusion before later outcome handling.",
+    "method": "Read the pinned declarations, complete named routines and relevant callers; compared their field reads and integer operations.",
+    "confidence": "high for inspected source; original-game behavior not reproduced",
+    "limitations": [
+      "Action locks, KO, maximum HP and equipment-specific loss branches still apply.",
+      "A retained bit is not proof of final state after every story/result callback.",
+      "No retail run, supplied game files or PSP comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

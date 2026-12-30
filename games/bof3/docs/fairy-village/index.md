@@ -1,6 +1,6 @@
 # [1800] Fairy Village
 
-Fairy Village is the first planned standalone game-system reconstruction. The current milestone is source and evidence research. Existing code, save parsers, and randomizer tables already expose useful implementation details; no replacement mechanics or simulation are introduced here.
+This chapter brings together existing Fairy Village research, source code, save layouts and player references. It explains how the system works in Breath of Fire III and credits the projects that documented it.
 
 ## [1801] Existing implementation
 
@@ -10,7 +10,7 @@ The `bof3-save-editor` project parses Faerie Village state. Its loader code desc
 
 The `vast_violence` randomizer's table definitions name Fairy gift/exploration tables in `COMMU00.EMI` and a prize table in `COMMU02.EMI`. This is evidence of existing table research, not an independent verification of every field or algorithm. Licenses and exact input-release claims are retained in the [resource directory](../resources/index.md).
 
-The next source review is documented in [mechanics from source](mechanics.md) and [village state/save layout](state.md). It identifies food, population, research, exploration and copy-shop code paths while preserving the distinction between source interpretation and original-game tests.
+The [mechanics notes](mechanics.md) and [village state/save layout](state.md) trace food, population, research, construction, exploration and copy-shop code paths. Source interpretation and original-game tests are recorded separately.
 
 ## [1802] Mechanics research queue
 
@@ -22,13 +22,13 @@ The next source review is documented in [mechanics from source](mechanics.md) an
 | Village construction | Land expansion, building costs, placement, completion, room state |
 | Shops and exploration | Progression tables, rewards, failed outcomes, events, selection rules |
 | Saving | State structures, nested offsets, packing, unknown fields, version differences |
-| Presentation | Map/asset links, camera, actors, animation, UI, dialogue and permitted asset import |
+| Presentation | Relationships among maps, actors, animation, menus and dialogue |
 
 Each conclusion needs a function/table locator, a scoped version, an explanation of observed versus inferred behavior, and a reproducible comparison when practical. See the [finding register](../research/index.md#2502). The linked mechanics notes now describe source-defined calculations; their original-game behavior has not been independently reproduced.
 
 ## [1818] Technical research
 
-Read the [mechanics](mechanics.md), [saved state layout](state.md), and [read-only state inspector](../tools/village-inspector.md) for the details documented so far.
+Read the [mechanics](mechanics.md) and [saved state layout](state.md) for the details documented so far. The [community audit](../research/community-audit.md) identifies existing save-editor and randomizer research.
 
 Source inspection is useful before running experiments, but function names alone do not prove semantics. For each candidate function: identify callers, state fields, constants, random inputs, and save serialization; then compare the predicted result against the same release in a controlled test. Preserve uncertain field names and units as uncertain.
 
@@ -38,8 +38,8 @@ The initial audits did not run the original game, load a user save, or rebuild t
 
 Use the resource directory to compare the decompilation, technical wiki, save editor, randomizer, map tooling, and player guides. Code availability and reuse permission are different questions. Do not copy code from a repository without a verified applicable license.
 
-## [1820] Standalone reconstruction
+## [1820] Coverage and open questions
 
-The ordered gates are research, local asset/map inspection, read-only viewing, validated editing, verified simulation, a browser application, and an accuracy audit. Each gate requires evidence from the earlier stage. The [applications chapter](../applications/index.md) states what is currently implemented locally and what remains dependent on original files and validation.
+Documented source paths cover village entry, food, joining and loss, research, construction, room progression, exploration, copying, gifts and saved state. Complete story prerequisites, localized terminology, nickname encoding, original RNG traces and cross-release behavior still need evidence. The existing projects provide useful starting points for those questions.
 
 Additional subsection IDs in `1803` through `1817` remain available for documented mechanics. The stable IDs above are retained as the chapter expands.

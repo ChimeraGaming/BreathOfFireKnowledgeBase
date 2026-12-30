@@ -1,19 +1,24 @@
-# [2300] Interactive Applications
+# [2300] Existing Applications
 
-The local interactive features include documentation search, resource filtering, themes, navigation, a [read-only EMI archive inspector](../tools/local-inspector.md), and a [village state inspector](../tools/village-inspector.md). Selected files remain in the browser. A game map viewer/editor and Fairy Village simulation are not implemented. Existing upstream tools are documented in [development tools](../tools/index.md).
+This chapter points to existing applications and records what the inspected work actually supports. The knowledge base documents the games, their formats and community projects. It does not create replacement games, editors, viewers or simulators.
 
-## [2301] Map application gate
+## [2301] Inspection and editing applications
 
-Before a new viewer: compare existing tools, establish the actual map representation, document required input versions, and validate read-only parsing and rendering. Reuse appropriate existing work only under verified terms. See [map research](../maps/index.md).
+| Existing application | Documented use | Scope to check |
+| --- | --- | --- |
+| [BOF3 Tools and Studio](../resources/index.md#resource-bof3-tools) | Archive/asset inspection, 2D/3D area views, supported edits and project export | Exact Tools/Studio revision, USA input, format coverage and applicable license |
+| [PixelNavigator](../resources/index.md#resource-pixelnavigator) | Existing USA v1.1 map extraction and camera-aware rendering paths | Required input resources, derived export format and separate collision/rendering views |
+| [Breath of Fire III Save Editor](../resources/index.md#resource-bof3-save-editor) | Browser source covers characters, inventory, position, fishing and village state | Identifiers recognized in source are not a runtime save-compatibility test; reuse license was not established |
+| [The Vast and the Violent](../resources/index.md#resource-vast-violence) | Existing version-specific randomizer and table definitions | Supported input/version, options and patch/output behavior |
 
-Editing needs understood structures, validation, undo/redo, separate export paths, and preserved originals. Demonstrate valid imports, invalid/truncated input handling, rendering, keyboard/touch operation, and output integrity before describing an editor as functional.
+The [tool comparison](../tools/comparison.md), [archive references](../tools/archive-inspector.md), [community audit](../research/community-audit.md) and [Fairy Village source research](../fairy-village/index.md) supply the inspected evidence. No game files were edited with these applications during this audit.
 
-## [2302] Fairy Village application gate
+## [2302] Existing runtimes and related projects
 
-Source-trace and reproduce mechanics before simulation. Establish map/assets/state relationships, then implement read-only inspection, validated editing where justified, and deterministic simulation of verified formulas. Compare numerical results, state transitions, random behavior, progression, and presentation against the same original release.
+Classic, Enhanced, OpenBOF, bof3x and the recompilation projects take different approaches to running or extending the game. Their original-file requirements, architecture, version support, build dependencies and coverage are documented in [native ports and recompilations](../native-ports/index.md), [decompilation](../decompilation/index.md), and the [technical audit](../research/technical-audit.md).
 
-A browser application compatible with GitHub Pages is the first delivery target. Installation and native packaging should follow demonstrated need. [Fairy Village research](../fairy-village/index.md) records the concrete implementation sources and unanswered questions.
+Those are external projects, not components being recreated in this knowledge base. A matching code-image count, successful compilation, smoke test and complete playthrough establish different things. Preserve each project's actual claim and evidence boundary.
 
-## [2303] Local asset handling
+## [2303] Files and attribution
 
-Future workflows must accept user-supplied files locally, document their scope, preserve originals, and avoid network upload by default. Original game files, executables, archives, extracted proprietary assets, and protected music are not bundled with this site. See [credits and legal boundaries](../credits/index.md).
+Follow each upstream application's version and file requirements using the user's own copies. Game images, executables, proprietary archives, extracted assets and protected music are not distributed by this site. The repository's licenses cover its original documentation/code as stated; they do not relicense linked applications or game material. [Credits and references](../credits/index.md).

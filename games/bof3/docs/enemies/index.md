@@ -1,0 +1,127 @@
+# [1400] Enemies and Bosses
+
+An enemy's drop rows, family, resistance tiers and event rules can matter as much as its HP. This chapter documents selected rules from the US PlayStation `SLUS-00422` source reconstruction at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It is not a complete bestiary or a retail playthrough.
+
+## [1401] Finding the right reference
+
+[RRPG's Japanese reward guide](https://rrpg.jp/breath_of_fire_3/drop.html) distinguishes stealable items from other drops and discusses special enemy conditions. Its localized names and tactics are attributed guide claims, not US runtime results established here. The [technical wiki][wiki] documents the area records. [Combat](../combat/index.md), [equipment](../items/index.md) and [masters](../masters/index.md) explain related player systems.
+
+## [1402] Enemy identity and variants
+
+An area-local record index differs from the enemy's stored ID. `EnemyIdCode` is a halfword with the enemy number in its low byte and family in its high byte. `Battle_LoadEnemyBattler(slot, enemy_index)` copies the indexed area row into a battle work row and retains the area index in a separate `type` field. Sources: [declarations][enemy], [loader][setup].
+
+The header gives separate IDs to repeated encounters: Nue `0x0D`/`0x0E`, Beyd `0x58`/`0x59`, Ammonite `0x95`/`0x96`, and Garr `0x0454`/`0x0465`. A displayed name is not enough to identify the record. These enum labels do not establish identical stats. Family `1` is Dragon and `4` is Demon; selected [weapons](../items/index.md#1305) test those bytes. [Source: enemy IDs and families][enemy].
+
+## [1403] Two drop rows
+
+Each enemy has two four-byte drop rows: an item halfword, rate index and flags byte. `Battle_RollEnemyDrops` considers both. Pilfer and Steal consider only the first. Successful stealing clears the first row's item and rate, preventing it from also dropping later. The second row remains separate. Sources: [layout][enemy], [drop routine][drops], [Steal][steal], [Pilfer][pilfer].
+
+For a nonzero item and rate, the drop succeeds when `chance[rate] >= (rand() & 255)`. Assuming a uniform masked byte:
+
+| Rate | Chance byte | Drop probability |
+| ---: | ---: | --- |
+| 0 | 0 | Never; row skipped |
+| 1 | 0 | `1/256` |
+| 2 | 1 | `2/256`, or `1/128` |
+| 3 | 3 | `4/256`, or `1/64` |
+| 4 | 7 | `8/256`, or `1/32` |
+| 5 | 31 | `32/256`, or `1/8` |
+| 6 | 127 | `128/256`, or `1/2` |
+| 7 | 255 | Always |
+
+The inclusive comparison explains why rate `1` can drop despite its zero chance byte. Equal item references merge in the battle outcome list by increasing quantity. Its named cap is 15 distinct entries, separate from inventory limits. Sources: [chance table][drop-table], [collection][drops], [outcome constants][battle-records].
+
+## [1404] Pilfer and Steal
+
+Both effects use the first row and scale values `0, 1, 3, 6, 12, 16, 32, 32` for rate indices `0..7`. Let `D` be the user's current Agility minus the target's current Agility.
+
+| Difference `D` | Factor |
+| --- | ---: |
+| At least 49 | 12 |
+| `29..48` | 11 |
+| `19..28` | 10 |
+| `9..18` | 9 |
+| `-10..8` | 8 |
+| `-20..-11` | 7 |
+| `-30..-21` | 6 |
+| `-50..-31` | 5 |
+| Below -50 | 4 |
+
+The strict check is `(rand() & 255) < scale[rate] * factor`. With a uniform byte, roll probability is `min(256, scale[rate] * factor) / 256`. At equal Agility, rate `1` gives `8/256`, or `1/32`; rate `6` reaches a threshold of `256`. A passed roll still needs a nonzero item and successful inventory insertion. Failed insertion leaves the row intact. Sources: [`BMagic_StealRoll`][steal], [scale table][steal-table], [`BMagic_PilferStart` and its table][pilfer].
+
+[Equipment weight](../items/index.md#1301) affects the current Agility used here. A better chance does not change which row is eligible.
+
+## [1405] Charm
+
+`Battle_CastCharm` adds `2` to a nonzero first-row rate and `1` to a nonzero second-row rate, capping each at `7`. Each row has its own flags bit 0, preventing another increase once marked. Zero rates stay zero. These are table-index changes, not percentage-point additions. [Source: `Battle_CastCharm`][charm].
+
+For example, first-row rate `1` becomes `3`: defeat-drop probability changes from `1/256` to `4/256`, and the equal-Agility steal threshold from `8` to `48` out of `256`. These are source arithmetic examples, not observed frequencies. Charm does not make the second row stealable.
+
+## [1406] Encounter thresholds
+
+Fresh threshold generation uses `base + min(rand() & 31, cap)` for the current zone rate. Rate/base/cap triples are `0/0/0`, `1/120/60`, `2/96/48`, `3/72/36`, `4/24/12`, `5/16/8`, `6/8/4`, `7/0/0`. A zero base disables the threshold. Caps above `31` are unreachable; smaller caps fold excess rolls onto the maximum. The units are encounter-counter increments, not seconds. Sources: [`Area_EncounterRollThreshold`][encounter-check], [threshold bytes][game-data].
+
+The field party is scanned once for any Holy Mantle and once for any Bell Collar. Mantle doubles the intermediate total. Collar then halves its low byte with a right shift. Multiple copies do not repeat the operation. The final threshold is also a byte, so wrap can matter; the accessories do not necessarily cancel. The separate `keep_armed` branch can retain a threshold without rolling afresh. [Source: threshold routine][encounter-check].
+
+`Area_EncounterCanStart` also checks zone/game flags, visibility, map state and placement. Its raw leader counter below `4` scales the step count by integer `7/10`; this review did not establish that counter's player-facing meaning. A nominal threshold does not guarantee an immediate fight. [Source: eligibility routine][encounter-check].
+
+## [1407] Formation selection
+
+A formation contains eight area-local enemy indices and a weight byte. `Area_EncounterPick` draws `1..16`, accumulating weights over up to eight rows and returning the first reaching the roll; failure falls back to formation `0`. Nonempty candidate slots then roll separately against `16, 16, 16, 10, 8, 6, 4, 2` out of `16` for slots `0..7`. Empty indices are `0xFF`. Placement and reachability filtering occur afterward, so the chosen formation need not equal the final group. Sources: [layout][enemy], [selection/placement][encounter-build], [spawn table][game-data].
+
+## [1408] Area enemy record
+
+The source asserts `0x88` bytes per enemy. Eight nine-byte formations precede the enemy rows at encounter-block `+0x48`. The runtime enemy view starts at `0x800E4048`; archive offsets must be resolved separately. Sources: [layout/macros][enemy], [upstream area research][wiki].
+
+| Row offset | Type/size | Meaning |
+| --- | --- | --- |
+| `0x00` | 8 bytes | Encoded name |
+| `0x08` | `u16` | Enemy number/family |
+| `0x0A` | `u8` | Choice AI |
+| `0x0B` | 3 bytes | Padding/undocumented bytes |
+| `0x0E` | `u16` | Event flags; low byte includes target preference |
+| `0x10..0x16` | Four `u16` | Zenny, EXP, level, scene ID |
+| `0x18` | 8 bytes | Initial skills |
+| `0x20..0x2A` | Six `u16` | HP, AP, Power, Defense, Agility, Intelligence |
+| `0x2C` | Two 4-byte rows | Drops |
+| `0x34` | Four 16-byte rows | AI rules |
+| `0x74` | 4 bytes | Panel offsets |
+| `0x78` | 9 bytes | Resistance tiers |
+| `0x81..0x83` | Three `u8` | Initial status, reach, height |
+| `0x84` | 4 bytes | Script arguments |
+
+Halfwords are little-endian. Scene ID, area index, enemy ID and battle slot are distinct namespaces. [Sources: assertions][enemy], [loading][setup].
+
+## [1409] Resistances, status and AI
+
+Resistance slots are Fire, Frost, Electric, Earth, Wind, Holy, Psionic, Status and Death. Initial status is separate. A resistance value is neither a percentage nor a status bitmask. Element damage and status-hit functions use different tables. Sources: [definitions][enemy], [consumers][item-effects].
+
+Initial skills differ from the four AI blocks, each containing one condition byte, seven parameter bytes and eight skill bytes. Event flags permit reprisal, evade, critical, abilities, escape and defend; some bits remain unnamed. Boss handlers and event tables also affect behavior. [Source: rules and flags][enemy].
+
+The loader copies drops, stats and resistances, initializes current stats from base values and clears turn counters. Scripts and effects may change them afterward. A catalogue needs starting records and behavior. [Source: `Battle_LoadEnemyBattler`][setup].
+
+## [1410] Boss-specific state
+
+Ordinary attack application skips direct HP changes when enemy HP equals `65535`. This sentinel alone establishes neither effective boss HP nor whether a scripted fight can be won. The relevant boss handler and ending conditions need separate examination. [Source: `Battle_ApplyDamage`][apply-damage].
+
+## [1411] Remaining checks
+
+No original enemy block, save, battle trace or disc was loaded. Probabilities describe source comparisons under the stated uniform-roll assumption, not an independently tested RNG distribution. Complete enemy/encounter catalogues, boss endings, dynamic rewards, AI conditions and regional/PSP comparisons remain incomplete.
+
+Related: [maps](../maps/index.md), [items](../items/index.md), [combat](../combat/index.md), [fishing](../fishing/index.md), [save data](../save-data/index.md), [findings](../research/index.md#2502), [credits](../credits/index.md). [Return to the master index](../master-index.md).
+
+[wiki]: https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/data/records.md#area-data
+[enemy]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/enemy.h
+[setup]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_setup.c#L222-L285
+[drops]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_events.c#L16-L49
+[drop-table]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_damage_numbers.c#L223-L226
+[steal]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic216/00/steal.c#L33-L101
+[steal-table]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic216/00/overlay_data.c
+[pilfer]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic065/00/pilfer.c
+[battle-records]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h
+[charm]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1460-L1487
+[encounter-check]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_check.c#L43-L182
+[encounter-build]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_build.c#L318-L459
+[game-data]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c
+[item-effects]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2352-L2522
+[apply-damage]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1748-L1767

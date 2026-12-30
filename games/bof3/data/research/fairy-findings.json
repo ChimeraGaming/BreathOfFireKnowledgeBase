@@ -246,7 +246,7 @@
     "confidence": "High for inspected source; original-game behavior not independently reproduced",
     "limitations": [
       "No original save or container was supplied.",
-      "Synthetic inspector tests verify the declared checksum arithmetic, not original-save compatibility.",
+      "The checksum arithmetic was reviewed in source; no original-save comparison was performed.",
       "These fields do not identify PSP or emulator wrapper formats."
     ],
     "verifiedOn": "2026-12-30",
@@ -381,7 +381,7 @@
     "method": "Inspected actual checksum construction/comparison loops and header stores, in addition to layout constants.",
     "confidence": "High for inspected source; original-game behavior not independently reproduced",
     "limitations": [
-      "Synthetic inspector tests pass, but no original file was supplied.",
+      "No original save file was supplied for a frame comparison.",
       "The checksum is not a game/revision authentication mechanism."
     ],
     "verifiedOn": "2026-12-30",

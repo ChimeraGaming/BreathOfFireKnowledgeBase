@@ -23,6 +23,6 @@ Release/revision coverage is incomplete. Some sites block automated access. A su
 
 ## [2603] Expansion questions
 
-Adding table rows, items, enemies, characters, maps, events, animations, and mechanics may involve multiple code/data constraints. Do not infer universal counts or impossibility from a fixed array or an editor UI. Record proposed solutions separately from tested ones, with input version, relevant structures, boundary checks, output validation, and observed runtime behavior.
+Adding table rows, items, enemies, characters, maps, events, animations, and mechanics may involve multiple code/data constraints. A fixed array or an editor UI does not establish a universal limit. Documentation of existing expansion work should name the game version, relevant structures and observed results, and distinguish proposals from tested changes.
 
 The accessible custom-dungeon Reddit discussion is a useful research lead. Its demonstration does not prove unlimited map or event expansion. See the [community audit](../research/community-audit.md) and [maps](../maps/index.md).

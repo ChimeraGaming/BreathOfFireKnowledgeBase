@@ -115,9 +115,9 @@
     "sourceCode": "Not applicable to this reference.",
     "documentation": "https://rrpg.jp/breath_of_fire_3/",
     "limitations": [
-        "Player guide, not executable-level verification.",
-        "Regional equivalence and exact revision are not established.",
-        "Fishing maximum lengths are observed values; lure compatibility was tested by the author with the highest lure tiers, so minimum tiers are not established."
+      "Player guide, not executable-level verification.",
+      "Regional equivalence and exact revision are not established.",
+      "Fishing maximum lengths are observed values; lure compatibility was tested by the author with the highest lure tiers, so minimum tiers are not established."
     ],
     "related": [
       "https://rrpg.jp/breath_of_fire_3/community.html",
@@ -125,10 +125,15 @@
     ],
     "verifiedOn": "2026-12-30",
     "evidence": [
-        "https://rrpg.jp/breath_of_fire_3/",
-        "https://rrpg.jp/breath_of_fire_3/master.html",
-        "https://rrpg.jp/breath_of_fire_3/dragon.html",
-        "https://rrpg.jp/breath_of_fire_3/fishing.html"
+      "https://rrpg.jp/breath_of_fire_3/",
+      "https://rrpg.jp/breath_of_fire_3/master.html",
+      "https://rrpg.jp/breath_of_fire_3/dragon.html",
+      "https://rrpg.jp/breath_of_fire_3/fishing.html",
+      "https://rrpg.jp/breath_of_fire_3/character.html",
+      "https://rrpg.jp/breath_of_fire_3/basic.html",
+      "https://rrpg.jp/breath_of_fire_3/magic.html",
+      "https://rrpg.jp/breath_of_fire_3/skill.html",
+      "https://rrpg.jp/breath_of_fire_3/learn.html"
     ]
   },
   {
@@ -178,7 +183,7 @@
     "platforms": [
       "PlayStation"
     ],
-    "description": "Rendered maps include the world and locations such as Wyndia, Rhapala, Lost Shore and the desert. Useful for player navigation and visual cross-checks before creating new maps.",
+    "description": "Rendered maps include the world and locations such as Wyndia, Rhapala, Lost Shore and the desert. Useful for player navigation and visual cross-checks of documented locations.",
     "verification": "verified",
     "status": "reference",
     "lastUpdate": null,

@@ -62,7 +62,7 @@
     "observation": "Archive selection resolves a slot to an LBA and initializes stream callbacks. EMI_ReadToc checks the tag and derives payload sectors cumulatively with (size + 0x7FF) >> 11. EMI_NextEntry treats loader slot zero as the header, then installs payload-row fields into active state. EMI_IsReady tests state 3. Entry types select RAM, queued compressed, graphics or other handlers.",
     "method": "Read the complete source-level call flow and distinguished LBA scheduling from archive-relative byte offsets and destination arguments.",
     "confidence": "High for inspected control flow; retail execution not independently reproduced",
-    "limitations": ["The local inspector does not emulate this loader or execute its destinations.", "Portable hooks and added checks cannot be attributed automatically to the original executable.", "No original CD/EMI stream or error recovery trace was tested.", "Sound payloads were not fetched, decoded or reconstructed."],
+    "limitations": ["This finding covers loader source, not independent emulation or execution.", "Portable hooks and added checks cannot be attributed automatically to the original executable.", "No original CD/EMI stream or error recovery trace was tested.", "Sound payloads were not fetched, decoded or reconstructed."],
     "verifiedOn": "2026-12-30"
   },
   {

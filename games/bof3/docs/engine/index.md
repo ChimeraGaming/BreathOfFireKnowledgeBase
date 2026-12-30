@@ -62,7 +62,7 @@ The inspected [EMI loader](https://github.com/raulcorreia7/bof3-decomp/blob/b88c
 | `EMI_Update` | Services the active archive stream or the alternate stream mode |
 | `EMI_IsReady` | Tests whether stream state equals `3` |
 
-The cumulative conversion uses `0x800`-byte sectors: each payload contributes `(size + 0x7FF) >> 11` sectors. A slot-table LBA, a container-relative payload byte offset and an eventual RAM destination are three different quantities. The read-only [local inspector](../tools/local-inspector.md) reports container structure; it does not emulate CD callbacks, execute overlays, decompress payloads or upload graphics.
+The cumulative conversion uses `0x800`-byte sectors: each payload contributes `(size + 0x7FF) >> 11` sectors. A slot-table LBA, a container-relative payload byte offset and an eventual RAM destination are three different quantities. The [archive inspection references](../tools/archive-inspector.md) connect this source-defined behavior with existing upstream tools; the knowledge base does not implement a loader.
 
 The source also contains portable hooks and guards. A `PORT(...)` check or host hook must not be reported as a demonstrated original-executable safety check. The [format chapter](../file-formats/emi.md) separates structural checks from the documented USA corpus profile.
 
@@ -78,7 +78,7 @@ This sequence establishes a source relationship between area selection, archive 
 
 The recovered [`SYS_Main`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/sys/boot/boot.c) initializes runtime state, runs the separate logo path, registers the frontend, and enters a permanent loop. That loop calls `VSync(2)`, submits graphics and palette work, samples input, updates voice status, switches graphics buffers, runs scheduled game work, calls `EMI_Update`, waits for drawing, links ordering tables, and advances the frame counter.
 
-The call order is source evidence. It is insufficient by itself to promise a universal frame rate, simulation step rate, or identical PAL/PSP timing. A faithful simulation needs the caller and counter relationships for its specific system; Fairy Village progression cannot be replaced with elapsed wall-clock seconds from this loop alone. [Fairy Village research](../fairy-village/index.md).
+The call order is source evidence. It does not establish a universal frame rate or identical PAL/PSP timing. Fairy Village progression depends on its own callers and counters; this loop alone does not establish a relationship to elapsed wall-clock seconds. [Fairy Village research](../fairy-village/index.md).
 
 The same file implements the game's thread registration, waiting and dispatch with PlayStation kernel thread calls. Its named stack base is `0x801FF400`, with `0x200`-byte per-thread stack steps. These describe the pinned scheduler's guest layout, rather than a host operating system's default thread stack or a demonstrated safe expansion limit.
 

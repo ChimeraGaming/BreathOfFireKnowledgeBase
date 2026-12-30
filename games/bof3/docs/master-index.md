@@ -1,6 +1,6 @@
 # Master Index
 
-Section numbers are permanent navigation keys. Published chapters have their own contents lists. Reserved topics have no empty chapter page; use the [research queue](research/index.md#2503) to contribute evidence for them.
+Browse the chapters below. Section numbers stay the same as the guide grows, and each chapter has its own contents list. The [research queue](research/index.md#2503) lists gaps that still need evidence.
 
 <!-- chapters -->
 

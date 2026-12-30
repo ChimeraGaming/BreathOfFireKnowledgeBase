@@ -1,0 +1,75 @@
+[
+  {
+    "id": "ASSET-001",
+    "subject": "Type-3 uploads use VRAM words and a separate draw interpretation",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/emi/loader/emi.c",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/graphics.md"
+    ],
+    "file": "src/engine/emi/loader/emi.c; formats/graphics.md",
+    "function": "EMI_LoadToVRAM; EMI_SectorUploadImage",
+    "offsets": ["load_arg bits 24-29 column", "load_arg bits 16-20 row", "load_arg bits 8-13 rectangles per row"],
+    "observation": "The loader schedules 0x800-byte rectangles of 32 by 32 VRAM words. It calls LoadImage while aligned destination x is below 1001 and y below 501. The destination descriptor does not specify draw-time color depth or palette; raw words need the primitive's texture-page and CLUT interpretation.",
+    "method": "Compared descriptor masks, upload rectangle and call condition in source with the pinned graphics format research.",
+    "confidence": "High for the source-defined upload; retail rendering not independently reproduced",
+    "limitations": ["No game texture was downloaded, decoded or rendered.", "VRAM words and texture pixels are different units.", "A directory load argument does not establish a complete texture-to-palette pairing.", "Other releases are not covered."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ASSET-002",
+    "subject": "Palette working copy and save-icon path differ from raw texture uploads",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/gfx/palette/gfx_palette_upload.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/gfx/palette/gfx_palette_load.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/09/save_card.c",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/psx-formats/src/gfx/tim.rs"
+    ],
+    "file": "gfx_palette_upload.c; gfx_palette_load.c; save_card.c; gfx/tim.rs",
+    "function": "GFX_PaletteUpload; GFX_PaletteCopy; GFX_PaletteLoad; SAVE_BuildFileHeader",
+    "addresses": ["palette arena 0x80033800", "working palette copy 0x80037800", "VRAM upload rectangle (0,480,256,32)"],
+    "observation": "Palette upload sends the working copy to VRAM only when pending; actor palette loading copies 32 colors into both RAM copies. SAVE_BuildFileHeader copies structured icon CLUT/image members into the card header instead of sending them through the texture loader. TIM headers in this icon path are distinct from headerless type-3 uploads; the inspected TIM codec supports modes 0, 1 and 2.",
+    "method": "Read palette copy/upload and card-header construction functions and inspected the separate TIM codec's header and mode handling.",
+    "confidence": "High for the inspected source paths; GPU/card runtime behavior untested",
+    "limitations": ["No icon or palette assets were fetched.", "Supported codec modes do not establish every PlayStation hardware capability.", "Palette fades, stream order and runtime changes require scene-specific tracing.", "No proprietary TIM was independently parsed."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ASSET-003",
+    "subject": "Character section selection, image packing and sprite-cell layout",
+    "version": "PlayStation USA source at b88c9bb and Tools codec at 70d1009",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/task/actor_select_sprite.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/gfx/prim/gfx_transfer_decode.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_sprite_draw.c",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/sprite/mod.rs",
+      "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/sprite/image.rs"
+    ],
+    "file": "actor_select_sprite.c; gfx_transfer_decode.c; area_sprite_draw.c; sprite/mod.rs; sprite/image.rs",
+    "function": "Actor_SelectSprite; GFX_UpdateTransferQueue; GFX_ExpandRGB555; Area_DrawObjectSprite",
+    "offsets": ["section +0x00 images table", "section +0x04 palettes table", "section +0x08 animation table", "section +0x0C three-byte selection records", "image +0x00 width u16, +0x02 height u16, +0x04 storage type u32"],
+    "observation": "The selector reads four section-relative table offsets and three-byte sheet/animation/mirror records. Image type 1 expands six five-bit values from each packed word, type 2 follows the LZSS path, and other values follow raw LoadImage. Animation frames are composed from five-byte shape/flip, signed X, signed Y, U and V cells. Tools provides an inspected decode/encode and sprite-sheet path beyond the pinned wiki's unresolved node interpretation.",
+    "method": "Compared actual selector, transfer and renderer operations with the complete codec field definitions; did not treat stale descriptive comments as the full capability boundary.",
+    "confidence": "High for directly inspected fields and branches; corpus/round-trip claims not rerun",
+    "limitations": ["No sprite assets were fetched or reproduced.", "Runtime sheet placement, shared VRAM and palettes affect composition.", "GFX_ExpandRGB555's name alone does not establish a desktop RGB image format.", "Existing codec source was not copied or adapted; its license conflict remains documented."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ASSET-004",
+    "subject": "USA message bytes and glyph atlas are reader-specific",
+    "version": "PlayStation USA SLUS-00422 source reconstruction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/text.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/ui/text/ui_text_draw.c",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/data/text.md"
+    ],
+    "file": "include/game/text.h; src/engine/ui/text/ui_text_draw.c; data/text.md",
+    "function": "UI_TextDrawGlyphs",
+    "observation": "Message letters/digits retain ASCII byte values while space is 0xFF and controls/punctuation have separate bytes. The ordinary glyph path uses 31 columns of 8 by 12 cells with character bias 0x30 and V origin 72. Control, variable, number and alternate-interface drawers require their own interpretation.",
+    "method": "Read constants and UI_TextDrawGlyphs branches; compared the formula and byte classes with the pinned text research.",
+    "confidence": "High for the inspected USA drawer; glyph sheet not independently viewed",
+    "limitations": ["No font bitmap or game dialogue is reproduced.", "The glyph formula does not establish semantics for every byte or every UI routine.", "No UTF-8 or other-localization compatibility is implied.", "Text and fixed-width name containers have separate boundaries."],
+    "verifiedOn": "2026-12-30"
+  }
+]

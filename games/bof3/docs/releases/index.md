@@ -10,7 +10,7 @@ Release identity is part of every technical claim. A platform name or regional l
 
 The matching decompilation documents the US PlayStation `SLUS-00422` release. That does not prove support for every revision bearing that serial. Other resources may target a specific dump, source layout, or PSP executable. Their individual version claims belong in the [resource records](../resources/index.md).
 
-Before a future local tool accepts game files, establish a manifest of required filenames, sizes, and verification hashes with sources and exact release scope. A filename alone is insufficient. No game-image manifest has been independently reproduced in this session; no game files are required to build this documentation.
+Compatibility records should identify required filenames, sizes and verification hashes with sources and exact release scope. A filename alone is insufficient. No game-image manifest has been independently reproduced here; no game files are required to build this documentation.
 
 ## [0303] Unresolved coverage
 

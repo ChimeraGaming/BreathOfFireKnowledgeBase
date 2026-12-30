@@ -1,19 +1,19 @@
 # [2500] Research and Discoveries
 
-This is an initial research audit with explicit scope. Verified source observations are useful even before runtime reproduction, but the two evidence classes must remain separate.
+This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. The current survey focuses on III and does not claim complete series coverage.
 
 ## [2501] Method and audit reports
 
 | Audit | Scope |
 | --- | --- |
-| [Site and repository audit](site-audit.md) | Initial repository, portfolio, EZ-Flash conventions, layout reference, technology and licensing |
-| [Technical project audit](technical-audit.md) | Supplied technical URLs, matching scope, ports, tools, village/map source paths |
-| [Community and release audit](community-audit.md) | Reddit resolution, player/release sources, save editor, randomizer, map work, inaccessible leads |
-| [Research coverage and gaps](coverage.md) | Requested source domains and categories, verified scope, access barriers, release boundaries and remaining evidence |
-| [Foundation validation](validation.md) | Executed build, schema/reference, Node, browser, accessibility, external availability and workflow checks, with limits |
-| [Research and inspector validation](continuation-validation.md) | Expanded source research, read-only inspectors, current checks and publication results |
+| [Site and repository audit](site-audit.md) | Repository history, presentation, source organization and documentation-only scope |
+| [Technical project audit](technical-audit.md) | Existing decompilations, ports, tools, matching units and source relationships |
+| [Community and release audit](community-audit.md) | Original discussions, player references, releases and inaccessible leads |
+| [Research coverage and gaps](coverage.md) | Source domains, version boundaries, access barriers and missing evidence |
+| [Foundation validation](validation.md) | Historical build, Node, browser and link-check snapshot |
+| [Research consolidation and validation](continuation-validation.md) | Expanded documentation, scope correction and later validation history |
 
-Original author claims, source inspection, inference, and independently reproduced findings are recorded separately. A resource can be useful while its runtime compatibility is untested. Invalid/inaccessible candidates remain in internal structured ledgers and never become confirmed public entries just because their names sound plausible.
+An accessible resource can be useful even when its runtime behavior has not been independently tested. Invalid and inaccessible candidates stay in the internal ledgers. They do not become confirmed projects because a search result or plausible name exists.
 
 ## [2502] Finding register
 
@@ -21,13 +21,13 @@ Original author claims, source inspection, inference, and independently reproduc
 
 ## [2503] Next research tasks
 
-| Priority | Concrete deliverable | Completion evidence |
+| Priority | Documentation deliverable | Evidence |
 | --- | --- | --- |
-| 1 | Broaden the verified directory | Inspect releases, histories, issues and referenced sources; preserve failed leads |
-| 2 | Trace Fairy Village functions/state | Pinned caller/data-flow findings with exact release scope |
-| 3 | Compare map representations | Source-level comparison of upstream Studio, PixelNavigator and original data |
+| 1 | Broaden the verified directory | Original pages, source, releases, histories, limitations and failed leads |
+| 2 | Consolidate village state and mechanics | Pinned functions, callers, tables, integer behavior and unresolved fields |
+| 3 | Compare map representations | Existing Studio and PixelNavigator formats, coordinate systems and coverage |
 | 4 | Resolve release conflicts | Primary publication records and independently scoped executable manifests |
-| 5 | Reproduce upstream builds | Input/toolchain manifest and observed matching/runtime results |
-| 6 | Establish local inspection fixtures | Permitted user-supplied samples, bounded parsers and read-only tests |
+| 5 | Document upstream build evidence | Inputs, toolchains, measured matching units and reported test boundaries |
+| 6 | Expand game-system references | Versioned character, combat, item and enemy records with precise sources |
 
-Detailed player tables, comprehensive map IDs, unknown engine/file formats, script opcodes, expansion limits, platform differences, and simulator fidelity remain open work. Reserved chapters are visible in the [master index](../master-index.md). The initial audit does not establish exhaustive coverage of archives, GitLab, historical forums, guides, or every platform revision.
+Comprehensive map IDs, undocumented formats, script opcodes, expansion limits and platform differences remain open questions. The [master index](../master-index.md) links the current chapters. Existing applications are documented and compared; this project does not recreate tools, editors, game systems or simulations. Archive, GitLab, forum, guide and release coverage is still incomplete.

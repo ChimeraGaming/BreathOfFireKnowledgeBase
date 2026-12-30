@@ -4,6 +4,7 @@ import {pathToFileURL} from 'node:url';
 import Ajv from 'ajv';
 import MarkdownIt from 'markdown-it';
 import {root, gameRoot, readJSON, readGameJSON, walk, resources as loadResources, findings as loadFindings, basePath} from './lib.mjs';
+import {syncReadmeCredits} from './credits.mjs';
 
 export function isCalendarDate(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
@@ -201,6 +202,8 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   const candidates = (await Promise.all(researchFiles.filter(file => path.basename(file).startsWith('candidates-')).map(async file => JSON.parse((await fs.readFile(file, 'utf8')).replace(/^\uFEFF/, ''))))).flat();
   const data = {site:await readJSON('data/site.json'), games:await readJSON('data/games.json'), chapters:await readGameJSON('data/chapters.json'), resources:await loadResources(), releases:await readGameJSON('data/releases/releases.json'), findings:await loadFindings(), candidates};
   const errors = validateData(data);
+  try{if(!await syncReadmeCredits({check:true}))errors.push('README credits are out of date. Run npm run credits.');}
+  catch(error){errors.push(`README credits: ${error.message}`);}
   for (const game of data.games) {
     try {
       const directory = path.resolve(root, game.directory);

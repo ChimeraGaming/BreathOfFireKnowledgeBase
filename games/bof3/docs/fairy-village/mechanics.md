@@ -1,12 +1,12 @@
 # [1821] Mechanics from Source
 
-These notes describe the US PlayStation implementation reconstructed by Raul Correia and contributors at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. They are source observations, not measurements from an original-game run. The formulas preserve the source's battle counters, comparisons, and integer widths. Read the [state layout](state.md) before translating field names into a parser or simulation.
+These notes describe the US PlayStation implementation reconstructed by Raul Correia and contributors at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. They are source observations, not measurements from an original-game run. The formulas preserve the source's battle counters, comparisons and integer widths. The [state layout](state.md) explains the saved fields used below.
 
 ## [1822] When the village advances
 
 `Fairy_InitVillage` performs its entry update when the current area differs from the previous area. It counts active job records, rolls fortune labels, and clears the transient report counts. If the population is zero, it adds three initial fairies, sets the field used as food to 10, sets job progress to 1 and culture to 0, and stamps timers 1 through 5 with the current battle count. Otherwise it runs food, culture/job research, population upkeep, exploration, copy jobs, merchant/music progression, and clear/build totals. Actor setup runs afterward even when the entry-update condition is false. [Source: initialization and update order](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L62).
 
-The population passed to food and upkeep is captured before those systems run. It is not automatically recounted after a birth or exploration loss. A faithful implementation must retain that order instead of advancing independent systems on a wall-clock timer.
+The population passed to food and upkeep is captured before those systems run. It is not automatically recounted after a birth or exploration loss. This update order affects the calculations on that visit; the inspected code uses battle counters rather than elapsed wall-clock time.
 
 There is also a separate post-battle path. It advances construction and moves selected research/room anchors when no workers are present. The entry formulas below therefore depend on the state produced by those earlier updates; evaluating only the visit routine would miss part of the system. See [construction](#1832) and [paused progress](#1833).
 
@@ -84,13 +84,13 @@ The management screen refuses a room assignment when that room already has three
 
 `Fairy_SumClearBuildPower` sums roster byte 6 for active clear and build assignments into separate byte totals. Leaving the management scene refreshes these totals and merchant progression. [Source: work totals](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L11-L40), [management exit](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L339-L346).
 
-## [1831] Reproduction and test boundaries
+## [1831] Source review and comparison cases
 
-Keep source interpretation separate from retail validation. Controlled tests should cover exact threshold boundaries, repeated visits without battles, intervals with remainders, assignment resets, minimum population, population 19 to 20, no hunters, all hunters, full inventory, and counter wrap. Exploration/copy tests need supplied deterministic roll sequences; substituting a new random generator cannot establish fidelity.
+Keep source interpretation separate from retail validation. Useful comparison cases include exact threshold boundaries, repeated visits without battles, intervals with remainders, assignment resets, minimum population, population 19 to 20, no hunters, all hunters, full inventory and counter wrap. Exploration and copying also depend on the original sequence of random draws.
 
 The `FAIRY_DRAW` macro also adds a native-port fallback for stalled rejection draws. That branch is selected through `PORT_EXPR`; it must not silently become a claim about original PlayStation RNG behavior. [Source: port-aware draw helper](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L8-L10).
 
-See the [state layout and unresolved fields](state.md), [finding register](../research/index.md#2502), and [reconstruction gate](index.md#1820). No original game, save, patched executable, or standalone simulation was run for these notes.
+See the [state layout and unresolved fields](state.md), [finding register](../research/index.md#2502) and [coverage notes](index.md#1820). No original-game runtime or save was used to verify these source observations.
 
 ## [1832] Clearing land and construction
 
@@ -119,7 +119,7 @@ The inspected caller is `Game_ReturnFromBattle`, which invokes the routine when 
 
 The same post-battle routine checks active assignments, not merely whether a building exists. With no workers in culture-research scholar rooms, it increments the culture anchor while culture is below 7. With no job-research scholars, it increments the job-research anchor while job progress is below 10. Initialized merchant and music rooms without assigned workers have their room timers incremented as well. This moves their anchors with the battle sequence instead of accumulating the same backlog as a staffed room. [Source: empty-room helpers and callers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c).
 
-The code also sets event bit 245 when culture reaches at least 4. Its downstream gameplay meaning is not assigned here without tracing the consumers. A source-scoped reference model should test these anchor adjustments separately from the later village-visit formulas.
+The code also sets event bit 245 when culture reaches at least 4. Its downstream gameplay meaning is not assigned here without tracing the consumers. These anchor adjustments happen separately from the later village-visit formulas.
 
 ## [1834] Return-region arming
 
@@ -131,4 +131,4 @@ The same cell handler opens the management-event mode at integer cell `(63, 14)`
 
 The report groups deaths in pages of seven, joins in pages of twenty, and other updates in pages of eight. A high bit on a death-list index selects the expedition-failure explanation; an unmarked index selects food shortage. These flags explain the source's `index | 0x80` write on exploration loss. [Source: report handlers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c).
 
-Report rendering, input handling and proprietary graphics remain separate from the documented state calculations. No screen or asset reconstruction is claimed by these notes.
+Report rendering, input handling and graphics are separate source relationships from the state calculations documented here.

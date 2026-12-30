@@ -4,7 +4,7 @@ The initial resource survey prioritizes existing implementations. Tool capabilit
 
 The [map and asset tool comparison](comparison.md) examines Studio, the command-line formats and PixelNavigator in more detail, including their preservation workflows and different rendering paths.
 
-Use the local [read-only EMI inspector](archive-inspector.md) to examine directory metadata and payload boundaries in a user-supplied archive. It performs no payload decoding or file modification.
+The [archive inspection references](archive-inspector.md) connect the EMI specification with existing Tools/Studio and translation research.
 
 ## [2201] Tool selection
 
@@ -18,25 +18,12 @@ Use the local [read-only EMI inspector](archive-inspector.md) to examine directo
 
 See [technical audit](../research/technical-audit.md) and [community audit](../research/community-audit.md) for the reviewed evidence. No original game files were imported into these tools during this documentation session.
 
-## [2202] Local knowledge-base tools
+## [2202] Source and build documentation
 
-The [local archive inspector](local-inspector.md) reads EMI directory metadata in your browser without uploading the selected file. The [command-line inspector](archive-inspector.md) uses the same parser. Both preserve original inputs.
+Tool setup belongs to the particular upstream revision. The [technical audit](../research/technical-audit.md#2526) records languages, build systems, dependencies and original-file requirements for the inspected projects. The [platform reference](../technical/platforms.md#0609) explains the matching decompilation's historical toolchain and separate native mode. These are inspected requirements, not successful local builds of those applications.
 
-The [village state inspector](village-inspector.md) reads a declared US PlayStation payload or single save-file frame and separates food stock from active population. It reports raw records and checksum agreement without editing the input.
+This repository publishes documentation and resource records. Its website build/check commands are in the repository contribution instructions; they do not process game archives or establish upstream compatibility.
 
-Install Node.js 24 with npm. From the repository root:
+## [2203] Verification scope
 
-```text
-npm ci
-npm run build
-npm test
-npm run serve
-```
-
-`build` creates static pages, local search data, and the complete plain-text guide. `test` rebuilds, validates structured records, verifies internal links/anchors, and runs structural tests. `serve` previews `dist/` at the configured repository base path. These commands operate on documentation sources and generated output.
-
-Browser tests need installed Playwright engines. The README documents setup and the validation report records the browsers actually exercised. Run `npm run check-links` separately for a dated HTTP availability report. Network results do not validate the technical claims made by an external page.
-
-## [2203] Parser requirements
-
-Future extraction/inspection code must reject malformed, unsupported, truncated, and out-of-bounds inputs. Test deterministic results, pointer/reference validity, boundary lengths, and original-file preservation. Introduce fixtures only when redistribution is permitted or synthesize format-specific test fixtures without proprietary content. See [applications](../applications/index.md) for the current gates.
+Compare input versions, supported formats, original-file preservation, export validation and license terms separately. Source inspection can establish implemented branches and declared constraints. It cannot establish a successful retail round trip, full playthrough or faithful rendering without the corresponding runtime evidence. The [existing applications chapter](../applications/index.md) keeps these boundaries visible.

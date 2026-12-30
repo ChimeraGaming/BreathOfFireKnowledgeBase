@@ -1,6 +1,6 @@
 # [0900] Maps and World Data
 
-The first map task is to compare existing representations and tools. The audit found substantial map inspection and editing work; building another editor before understanding it would duplicate research.
+This chapter consolidates existing research on the game's map representation and the tools that inspect it. It credits source authors and distinguishes documented formats from untested rendering claims.
 
 Read the [area representation](representation.md) for exact block and header layouts, the [EMI format](../file-formats/emi.md) for archive boundaries, and the [tool comparison](../tools/comparison.md) for existing editing/viewing workflows.
 
@@ -20,10 +20,10 @@ ChimeraGaming's PixelNavigator has Breath of Fire III extraction/rendering work 
 | What changes state? | Events, NPCs, entrances/exits, transitions, and game flags |
 | What can be exported? | Documented representation, version constraints, validation, and output destination |
 
-No universal map architecture or comprehensive map-ID database is asserted here. Source review must establish the actual representation before any browser viewer is described as faithful.
+No universal map architecture or comprehensive map-ID database is asserted here. Geometry, collision, actor placement and event logic need their own evidence.
 
-## [0903] Read-only viewer gate
+## [0903] Comparison boundaries
 
-The first local application milestone requires a documented input manifest, bounded parsers, a reproducible small map fixture supplied by the user, and rendering comparisons against the original game. Then add zoom, pan, layer toggles, coordinate/object inspection, and keyboard/touch controls.
+Studio and PixelNavigator expose different paths through original data. A meaningful comparison identifies the same release, archive, texture/palette state, camera and rendering layer. A successful source build or a fixed preview does not establish a matching original scene. No original map was rendered during this audit.
 
-Editing follows validated read-only inspection. Preserve originals and export to a deliberate separate location. [Porymap](https://github.com/huderlem/porymap) is a workflow reference for an unrelated game's architecture. It is not a compatible Breath of Fire III file-format implementation. [Applications](../applications/index.md) tracks the development gate.
+Existing applications and their inspection/editing boundaries are documented in [tool comparisons](../tools/comparison.md) and [existing applications](../applications/index.md). [Porymap](https://github.com/huderlem/porymap) is an editor for an unrelated game's architecture, not a compatible Breath of Fire III format implementation. This knowledge base documents existing work; it does not develop a replacement viewer or editor.

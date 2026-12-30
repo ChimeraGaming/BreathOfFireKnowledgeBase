@@ -2,20 +2,20 @@
 
 ## [2801] Is this a port or decompilation project?
 
-The knowledge base documents those projects and connects them to player guides, formats, tools, and research. It credits upstream authors and supports future local applications when the evidence is sufficient. See [decompilation](../decompilation/index.md) and [ports](../native-ports/index.md).
+This repository documents those projects and connects their work to game formats, mechanics and other references. It credits the original authors. It is not a port, decompilation, game remake or tool-development project. See [decompilation](../decompilation/index.md) and [ports](../native-ports/index.md).
 
 ## [2802] Does 428/428 mean the whole game is rebuilt for every platform?
 
 The upstream figure counts code images within a defined US PlayStation matching scope. It does not establish coverage of all assets, revisions, localizations, or PSP releases. See [matching scope](../decompilation/index.md#0501).
 
-## [2803] Where is the Fairy Village simulator?
+## [2803] What does the Fairy Village section cover?
 
-It is a long-term target. Existing implementation sources are identified, and research must establish formulas, state, timing, assets, and behavior before a faithful application is published. See [Fairy Village](../fairy-village/index.md).
+It collects known mechanics, data structures, saved fields and source references. Existing community implementations are linked and credited. See [Fairy Village](../fairy-village/index.md).
 
 ## [2804] Can I download original game files here?
 
-Original game images, executables, proprietary archives, and BIOS files are not distributed here. Future tools must operate on user-supplied files and preserve originals. Linked projects retain their own terms. See [license boundaries](../credits/index.md#2902).
+Original game images, executables, proprietary archives, and BIOS files are not distributed here. This repository provides documentation and links to existing projects, which retain their own terms. See [license boundaries](../credits/index.md#2902).
 
-## [2805] Why are some chapter numbers reserved?
+## [2805] How do section numbers work?
 
-Stable IDs let the guide expand without renumbering published sections. A reserved subject is not a completed database or an empty chapter page. The [master index](../master-index.md) shows availability, and the [research queue](../research/index.md#2503) shows how to advance it.
+Each game has its own chapter numbers. Published numbers stay the same as information is added, so links keep working. A chapter can still have gaps; the [research queue](../research/index.md#2503) lists work that needs more evidence. Browse the [master index](../master-index.md) for the current chapters.

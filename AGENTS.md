@@ -2,122 +2,130 @@
 
 ## Purpose and scope
 
-Maintain a reliable, comprehensive, accessible reference for the Breath of Fire series: I, II, III, IV, and V: Dragon Quarter. Breath of Fire III documentation is in progress. Work on the other four games has not yet started. Serve players, developers, modders, reverse engineers, researchers, and preservationists through organized documentation, a verified resource directory, reproducible research, and appropriate local tools.
+Document and consolidate existing knowledge about Breath of Fire I, II, III, IV and V: Dragon Quarter. Bring together technical research, game systems, file formats, existing tools, decompilations, ports, modifications, player references and preservation resources. Credit the people who produced the original work.
 
-The knowledge base brings together player guides, technical documentation, decompilation, ports, modding, preservation, and applications. Identify and credit existing work before creating overlapping tools. Do not claim another researcher's discoveries as this project's findings.
+This is a documentation project. Do not create a remake, port, game engine, map viewer/editor, save editor, asset extractor, Fairy Village reconstruction, simulator or other custom game tool. Existing applications and their source may be researched and compared. Their inclusion in the directory is not a plan to recreate or integrate them. Search, navigation, filtering and themes belong to the documentation website and remain in scope.
 
-Project name: `Breath of Fire Knowledge Base`. The repository is `ChimeraGaming/BreathOfFireKnowledgeBase`, renamed from `BoF3-Knowledge-Base` with its repository identity preserved. The GitHub Pages base is `/BreathOfFireKnowledgeBase/`. Read the current Git origin before repository operations; a local build does not establish that Pages deployed. Preserve historical audit evidence about the original repository identity. Do not rename the repository again without authorization.
+Current research focuses on Breath of Fire III. Work on I, II, IV and V: Dragon Quarter is "Not yet started." Do not invent content or create empty chapter pages for those games.
+
+Project name: `Breath of Fire Knowledge Base`. Repository: `ChimeraGaming/BreathOfFireKnowledgeBase`, renamed from `BoF3-Knowledge-Base` with its repository identity preserved. GitHub Pages base: `/BreathOfFireKnowledgeBase/`. Read the current Git origin before repository operations. Do not rename the repository again without authorization. Preserve dated evidence about its original identity and previous publication state.
 
 ## Priorities
 
-1. Research and verification.
-2. A comprehensive, useful resource directory.
-3. Compact GameFAQs-style documentation.
-4. Stable chapter indexes, navigation, and search.
-5. Technical reference and existing-project documentation.
-6. Fairy Village technical research.
-7. Original map and asset inspection.
-8. Read-only map viewing.
-9. Validated map editing.
-10. A faithful Fairy Village reconstruction.
+1. Research and source verification.
+2. A useful, comprehensive directory of existing resources.
+3. Compact, sourced technical and game-system documentation.
+4. Stable chapter indexes, navigation, search and a plain-text edition.
+5. Clear version differences, unresolved questions and attribution.
+6. Documentation of existing map, asset, save and Fairy Village research.
 
-Documentation is the foundation. Do not bypass research to deliver an attractive simulation or invent mechanics to fill gaps.
+Documentation is the deliverable. Missing evidence is a research question, not permission to invent a mechanic, build a substitute application or present an approximation as original-game behavior.
 
 ## Current state
 
-The initial repository audit found only `.gitattributes` and Git history at baseline `cc9d9e3`. Version `0.1.0` establishes a researched documentation foundation and a static website. The current research audit is an initial, bounded Breath of Fire III survey, not a claim of complete game or series coverage. The root website indexes five games. Only III currently has published guide chapters. The README status for I, II, IV and V: Dragon Quarter is "Not yet started."
+The initial repository audit found only `.gitattributes` and Git history at baseline `cc9d9e3`. Version `0.1.0` establishes the documentation foundation and static website. The III audit is bounded; it does not establish complete game or series coverage.
 
-Canonical game prose lives under `games/<game-id>/docs/`; game-specific resource, release, chapter, and research records live under `games/<game-id>/data/`. Current implemented content is under `games/bof3/`. Shared site configuration, the five-game registry and schemas remain under root `data/`. The build generates the series index, namespaced game pages, search data, and plain-text guides under ignored `dist/`. Read-only EMI and village-state inspectors are available under `games/bof3/tools/` and `games/bof3/apps/`, with CLI entry points in `scripts/`. Original game data is not bundled. Map viewing/editing and a Fairy Village simulation remain future work; metadata inspection is not proof of rendering or simulation fidelity.
+Canonical game prose lives under `games/<game-id>/docs/`. Game-specific resource, release, chapter and research records live under `games/<game-id>/data/`. Implemented research content is currently under `games/bof3/`. Shared site configuration, the five-game registry and schemas remain under root `data/`. Generated output belongs under ignored `dist/`.
 
-Read the current [README](README.md), [changelog](CHANGELOG.md), [III research index](games/bof3/docs/research/index.md), and audit reports before extending work. Treat dates, network results, project status, and upstream capabilities as observations that need rechecking. Update this state description when a meaningful milestone changes it.
+Earlier work briefly included local EMI and village-state inspectors. Those implementations were removed from scope. Historical validation may describe their executed tests, but must identify them as removed work rather than current features. Source findings about EMI and saves remain useful documentation. No original game data is bundled.
+
+Read the current [README](README.md), [changelog](CHANGELOG.md), [III research index](games/bof3/docs/research/index.md) and audit reports before extending work. Recheck dated project, network, license and upstream capability observations when relevant. Update the current-state description after meaningful changes.
 
 ## Repository organization
 
-- `games/bof1/README.md`, `games/bof2/README.md`, `games/bof4/README.md`, `games/bof5/README.md`: simple game entries marked "Not yet started." These do not create published guide chapters.
-- `games/bof3/README.md`: entry point to the currently researched game.
-- `games/<game-id>/docs/`: numbered game-specific chapters and evidence-based explanations; currently only III has this tree.
-- `games/<game-id>/data/resources/`: authoritative public resource records; generated directory views must use these records.
-- `games/<game-id>/data/releases/`: version-specific release records with consistent fields and explicit unknowns.
-- `games/<game-id>/data/research/`: evidence records, candidate checks, access failures, and unresolved leads. Internal candidate records are not confirmed public-directory entries.
-- `games/<game-id>/data/chapters.json`: stable chapter registration and navigation metadata.
-- `data/site.json`: shared website version, base URL, and site configuration.
-- `data/games.json`: authoritative five-game root index and publication state.
-- `data/schemas/`: shared structured-data schemas.
-- `scripts/`: build, validation, local serving, and link checks.
-- `assets/`: original website styles and browser scripts.
-- `tests/`: meaningful structural, behavior, and browser tests.
-- `.github/workflows/`: concise validation and GitHub Pages workflows.
-- `LICENSES/`: complete license texts. The root `LICENSE` defines scope.
+- `games/bof1/README.md`, `games/bof2/README.md`, `games/bof4/README.md` and `games/bof5/README.md`: brief entries marked "Not yet started."
+- `games/bof3/README.md`: brief entry point to the currently researched game.
+- `games/<game-id>/docs/`: game-specific chapters and evidence-based explanations.
+- `games/<game-id>/data/resources/`: authoritative public resource records.
+- `games/<game-id>/data/releases/`: consistently structured version records with explicit unknowns.
+- `games/<game-id>/data/research/`: findings, candidate checks, access failures and unresolved leads.
+- `games/<game-id>/data/chapters.json`: stable chapter and navigation metadata.
+- `data/site.json`: shared site version, URLs and configuration.
+- `data/games.json`: authoritative five-game index and publication state.
+- `data/schemas/`: structured-data schemas.
+- `scripts/`, `assets/`, `tests/` and `.github/workflows/`: documentation build, interface, validation and publication.
+- `LICENSES/`: complete license texts; root [LICENSE](LICENSE) defines their scope.
 
-Do not apply III findings, release records, matching coverage, tools, or systems to the other games. New game research needs its own sources and version scope. Use the data status `not-started` and the visible phrase "Not yet started" for the four games without work. The series index must not advertise nonexistent guides.
+Use data status `not-started` and visible wording "Not yet started" for the four games without work. The series index links only to published guides. Keep each game's sources, findings and identifiers separate. A III offset, matching counter, mechanic or compatibility claim must never silently become a series-wide fact.
 
-Create directories only when there is meaningful content. Do not create dozens of empty folders or generate empty chapter pages to make the project appear complete. Avoid unnecessary fragmentation and dependencies. Keep user changes and unrelated files intact.
+Create directories only for meaningful content. Preserve unrelated files and user changes. Avoid unnecessary fragmentation, placeholder databases and dependencies.
 
-## Research before implementation
+## Research and verification
 
-Before a feature or technical claim:
+Before documenting a technical claim:
 
-1. Inspect current code, data, documentation, relevant history, and existing implementations.
-2. Identify the precise question and affected game version.
-3. Consult original developer material and original research first. Follow references in source documentation.
-4. Check actual code, releases, branches, issues, discussions, and limitations when relevant. A name, README badge, search snippet, or repository existence alone does not establish functionality.
-5. Separate source observations, inference, and original experiments.
-6. Record evidence and unknowns, implement the smallest complete solution, then validate it.
-7. Update the relevant documentation and report results.
+1. Inspect current documentation, data, relevant source, history and existing implementations.
+2. Identify the precise question, game, platform, region and revision.
+3. Consult original developer material and original community research first. Follow their references.
+4. Inspect actual code, release files, branches, issues and documented limitations where relevant.
+5. Separate an author's statement, inspected source behavior, inference and independently reproduced observation.
+6. Record evidence and unknowns, write an original summary, then validate its references and structure.
 
-Search beyond the supplied candidates and beyond the first page of results. Relevant sources include GitHub, GitLab, GameFAQs, Reddit, ROMhacking communities, game hacking forums, The Cutting Room Floor, Data Crystal, Internet Archive, Spriters Resource, Models Resource, Textures Resource, VGMaps, StrategyWiki, fan-maintained wikis, PlayStation and PSP developer references, archived sites, save editors, extraction tools, translations, randomizers, patches, and ports.
+A repository name, badge, search snippet, screenshot or successful site build is not proof of software capability or game fidelity. Reading code is not a runtime test.
 
-Record useful abandoned or archived work. Lack of recent commits does not prove irrelevance or abandonment. Distinguish an archive flag, an author's discontinuation notice, a dated release, and an inference about maintenance. Do not invent release dates from commit timestamps, filenames, guide titles, or copyright years.
+Search beyond supplied candidates and the first result page. Relevant sources include GitHub, GitLab, GameFAQs, Reddit, ROMhacking communities, game-hacking forums, The Cutting Room Floor, Data Crystal, Internet Archive, archived websites, Spriters/Models/Textures Resource, VGMaps, StrategyWiki, fan wikis, platform documentation, translations, patches, randomizers, existing editors, decompilations and ports.
 
-Review the current portfolio and EZ-Flash Guide when design conventions matter. Prefer the established dense tables, numbered indexes, task-oriented navigation, version awareness, plain-text edition, source attribution, and explicit research gaps. Do not assume access to another development conversation. Never put private conversation contents in repository files.
+Record useful old work. Distinguish an archive flag, an author's discontinuation notice, a dated release and an inference about maintenance. Do not invent release dates from commit timestamps, filenames or copyright years.
 
-## Resource verification
+Use connected sources, web retrieval and CLI research. Respect the active restriction against computer use and browser automation. Do not use a personal browser profile or silently change research methods when access fails.
 
-Individually verify every external resource before publishing it as confirmed. Resolve redirects and short links to canonical destinations. For Reddit, read the original post and relevant comments if accessible; record a barrier when they are not. Never claim a discussion was reviewed from a search result alone.
+## Resource records
 
-Public resource records must include:
+Individually inspect every resource before publishing it as confirmed. Resolve redirects and short links. Read original Reddit posts and relevant accessible comments; record a barrier if they cannot be read. Search results alone do not establish a discussion's contents.
 
-- Stable identifier, name, author or organization.
-- Original URL and canonical URL.
-- Category, description, supported game versions, and platforms.
-- Verification state and separate development status.
+Public resource records require:
+
+- Stable ID, name, author or organization.
+- Original and canonical URLs.
+- Category, description, supported game versions and platforms.
+- Verification state separate from development status.
 - Last meaningful update, with its meaning stated, or an explicit unknown.
-- License, downloads, source-code availability, and documentation availability.
-- Known limitations, related resources, evidence links, and verification date.
+- License, download, source-code and documentation availability.
+- Limitations, related resources, evidence URLs and verification date.
 
-Use `verified` only for the inspected scope. Use `partial` when the resource is accessible but a relevant claim, download, version, or function remains unchecked. Distinguish unverified, inaccessible, archived, superseded, discontinued, and experimental states. Do not equate a status label with verification confidence.
+Use `verified` for the inspected scope and `partial` when a relevant claim, download, version or function remains unchecked. Distinguish accessibility, development status and confidence. A live page is not proof of correct numerical results.
 
-Keep invalid, inaccessible, and unverified candidates in the internal research ledger, with original URL, attempted canonical URL, access result, date, and reason. A 404 observation does not prove that a project never existed. Access blocks and timeouts do not prove a link is permanently dead. Do not place rejected candidates in public comparison tables as real projects.
+Keep invalid, inaccessible and unverified candidates in internal ledgers. Include the attempted original/canonical URLs, access result, date and reason. A timeout or access block is not proof of a dead project; a 404 is a dated endpoint observation, not proof that the project never existed. Rejected candidates do not belong in public project comparison tables.
 
-Recheck historical limitations against current source and releases. A tool's missing feature does not establish an original hardware or file-format restriction. Proposed workarounds need their own evidence and must remain separate from demonstrated solutions.
+Document existing capabilities before suggesting that something is missing. Identify whether a limitation belongs to hardware, a particular executable, a format, one tool, missing documentation, a native runtime or an unverified assumption. Do not turn a tool's missing feature into a claim that the game cannot support it.
 
-## Evidence and attribution
+## Findings and attribution
 
-Technical findings need a stable finding ID, subject, game version, source, observed behavior, verification method, confidence, limitations, and verification date. Include the relevant file, function, offset, address, expected behavior, and reproducible case when applicable. Do not invent values to populate unused fields.
+Technical findings require a stable ID, subject, game version, source, observation, verification method, confidence, limitations and verification date. Include relevant files, functions, offsets, addresses and expected behavior when established. Unused fields may remain absent or explicitly unknown; do not invent values.
 
-Prefer permanent commit-specific source links for changeable technical findings and current homepages for general project references. Cite sources beside claims, with precise function/file/section locators where practical. Link related player and technical pages in both directions.
+Prefer commit-specific links for changing source claims and current homepages for general project references. Cite beside the claim, with file/function/section locators where practical. Cross-link related game-system and technical pages.
 
-Distinguish original developer documentation, existing community research, inspected source code, independently reproduced observations, new findings, unverified observations, and proposals. Documentary review or reading source is not a runtime test. A successful build is not proof that a technical claim is true. A screenshot is not proof of a working application.
+Credit existing researchers. Reading another project's source does not make its discoveries this project's original findings. Distinguish developer documentation, community research, inspected code, reproduced observations, new findings, proposals and unresolved reports.
 
-Write original summaries. Do not copy whole guides, licensed code without compliance, or protected asset collections. Record authors and license boundaries in the credits chapter and relevant resource records. Source availability does not itself grant permission to adapt or redistribute.
+Write original summaries. Do not copy entire guides or import implementation code as documentation. Public source availability does not grant reuse permission. Record authors and license boundaries in resource records and the credits chapter.
 
-## Game versions and technical accuracy
+## Versions and technical accuracy
 
-Always identify the game as well as its platform and version. For the current III research, treat PlayStation NTSC-U, NTSC-J, PAL localizations, PSP regional releases, digital editions, and executable revisions separately. Do not transfer offsets, addresses, structures, mechanics, compatibility, or hashes between releases without evidence.
+For III, distinguish PlayStation NTSC-U, NTSC-J, PAL localizations, PSP regions, digital editions and executable revisions. Never transfer offsets, structures, hashes, mechanics or compatibility between them without evidence.
 
-Each verified release uses the same fields: platform, region, release date, publisher, developer, serial, revision, language, executable information, file structure, gameplay and technical differences, tool/mod/port/decompilation compatibility, sources, and verification date. Retain unknown fields explicitly.
+Every release record uses the same fields: platform, region, date, publisher, developer, serial, revision, language, executable information, file structure, gameplay/technical differences, tool/mod/port/decompilation compatibility, sources and verification date. Retain unknown fields.
 
-Document exact endianness, alignment, pointer behavior, structure sizes, data types, offsets, and addresses only when established. Label undocumented fields and uncertain mappings. Keep file offsets distinct from memory addresses and disc-sector locations.
+Document endianness, alignment, pointers, sizes, types, offsets and addresses only when established. Distinguish file offsets, nested-buffer offsets, disc sectors and RAM addresses. Label unknown mappings.
 
-Separate disassembly, decompilation, binary matching, static recompilation, dynamic recompilation, native ports, reimplementation, emulation, reverse engineering, and modding. For each project document its actual version, architecture, language, build system, dependencies, matching methodology, coverage, platform support, original-file requirements, license, and limitations. Never equate a matching counter such as `428/428` with reconstruction of every subsystem, asset, executable, or platform; explain its measured unit and boundaries.
+Keep disassembly, decompilation, binary matching, static recompilation, dynamic recompilation, native ports, reimplementation, emulation and modding distinct. For existing projects, document actual language, architecture, build system, dependencies, inputs, matching methodology, coverage, platforms, license and limitations.
 
-For limitations, identify whether evidence concerns original hardware, the original executable, a file format, an existing tool, missing documentation, a native port, an unverified assumption, or a limitation already overcome. Unknown is a useful result. Do not say something is impossible because a current tool cannot do it.
+Explain measured units. A counter such as `428/428` may count executable/overlay code images; it does not establish reconstruction of every subsystem, asset, release or platform.
+
+## Map, asset, save and Fairy Village documentation
+
+Consolidate existing evidence about map representation, geometry, tiles, textures, palettes, sprites/models, camera, collision, elevation, entities, events, exits, treasure, encounters and rendering layers. Do not assume another game's architecture applies. Porymap is a workflow reference, not a compatible BoF format.
+
+For Fairy Village, document existing source functions/tables, saved state, unlocks, generation, names, jobs, proficiency, buildings, shops, hunting, exploration, counters, randomness, formulas, dialogue and source relationships. Preserve integer widths, comparison boundaries and caller order. Do not invent missing timing, formulas or outcomes.
+
+Describe existing viewers, editors, parsers and simulations by their demonstrated version-specific scope. Do not add a local application roadmap or recreate their functionality. A numerical example may explain documented arithmetic; it must not be presented as an original-game experiment.
+
+Local research must not fetch proprietary game files. Any permitted user-supplied material remains private and outside commits. Documentation of an upstream extraction command is not a claim that it was run or that its output was validated.
 
 ## Chapter numbering and navigation
 
-Section numbers are game-local namespaces. For example, `bof3:1800` means the `1800` anchor inside the III guide; it is not a series-global identifier. Keep links and search results scoped to the game. Do not renumber III chapters when another game is introduced. A future game may use a suitable consistent chapter plan after its research audit.
+Chapter numbers are game-local. `bof3:1800` means section `1800` in III, not a series-global ID. Preserve published IDs; do not reuse one for another subject.
 
-Keep the established III four-digit chapter IDs:
+Keep III's established major chapters:
 
 ```text
 0000 Introduction                  0100 Game Information
@@ -132,82 +140,56 @@ Keep the established III four-digit chapter IDs:
 1700 Fishing                       1800 Fairy Village
 1900 Save Data                     2000 Events and Scripting
 2100 Modding                       2200 Development Tools
-2300 Interactive Applications      2400 Walkthroughs
+2300 Existing Applications         2400 Walkthroughs
 2500 Research and Discoveries       2600 Known Limitations
 2700 Community Resources           2800 Frequently Asked Questions
 2900 Credits and References        3000 Revision History
 ```
 
-Subsections use unused IDs inside the chapter block, such as `1801` through `1820`. Retain published IDs when renaming or reorganizing sections. Do not reuse an existing ID for another subject. Provide searchable section numbers, direct anchors, a master index, individual chapter contents, related links, and return-to-index navigation. Reserved topics without enough content should be listed honestly in the master index, not linked to empty pages. Keep chapter pages separate; generate a printable/plain-text edition from canonical content where practical.
+Chapter 2300 documents existing applications; it is not authorization to build one. Subsections use unused IDs within their major block. Do not renumber III when adding another game.
 
-## Writing and interface standards
+Provide searchable section IDs, direct anchors, master and chapter contents, related links and return navigation. Reserved topics stay visible in the index without links to empty pages. Generate the plain-text edition from canonical content.
 
-Keep README files short and human. Use simple status text such as "Not yet started" or "In progress". Avoid phrases such as "unaudited coordination scope" in reader-facing summaries. The root README is a game index; game READMEs are brief entry points with useful links. Keep setup and testing commands in CONTRIBUTING.md, not a "Run locally" section in the root README. Keep detailed research methods, evidence classes and limitations in the relevant technical documentation. Use ordinary words and short, direct sentences. Remove slogans, canned transitions and promotional wording. Explain technical terms when needed. Preserve original wording inside quotations and original link URLs.
+## Writing and interface
 
-Use plain English, precise technical vocabulary, concise headings, useful tables, and complete explanations when complexity requires them. Define unfamiliar terminology. Supply actual dependency names and checked commands instead of vague setup instructions. Keep README practical and avoid duplicating the whole website.
+Keep READMEs short, human and practical. The root README is the five-game index, with simple status wording and useful links. Keep setup and testing instructions in [CONTRIBUTING](CONTRIBUTING.md), not a "Run locally" README section.
 
-Use normal hyphens and `>` or `<` when directional notation is necessary. Avoid em dashes, decorative arrows, excessive emojis or icons, marketing language, artificial enthusiasm, generic filler, repeated conclusions, and claims that unfinished placeholders are complete. Do not add development-assistant branding.
+Use plain English and precise technical vocabulary. Define unfamiliar terms. Remove slogans, filler, assistant branding and promotional language. Use normal hyphens; avoid em dashes and decorative arrows in original prose. Preserve original wording inside quotations and original URLs.
 
-The primary presentation reference is a classic GameFAQs guide: compact monospaced identifiers, rules, version/author metadata, dense linked contents, modest headings, and original prose. Adapt the organization rather than reproducing a third-party guide. Default to dark mode, provide light mode, and use the established portfolio palette where helpful.
+Follow compact GameFAQs-style organization: monospaced section IDs, modest headings, dense tables, author/version information, linked contents and source attribution. Default to dark mode and provide light mode. Do not add large heroes, promotional cards, excessive spacing, gradients, glass effects, stock imagery or unnecessary animation.
 
-Do not add oversized heroes, promotional cards, excess whitespace, gradients, glass effects, decorative dashboards, unnecessary animation, stock imagery, or large headings that displace useful content. The homepage must expose indexes, resources, technical and player guides, tools, research, applications, updates, and search promptly.
+The homepage should expose the game index, resources, technical subjects, existing tools, research, updates and search promptly. Search covers IDs, titles, technical/game terms, filenames, functions and relevant names present in canonical content. Keep filters and empty-result states usable.
 
-Search must cover section IDs, page titles, technical/game terms, filenames, function names, map/item/enemy/resource names, and relevant identifiers present in canonical content. Make filters and empty-result states usable. Documentation must remain readable when JavaScript is unavailable; enhancements may require JavaScript and should explain that requirement.
+Use semantic HTML, ordered headings, keyboard navigation, visible focus, descriptive labels, readable contrast and responsive tables. Important documentation remains available without JavaScript. Wide tables and code must scroll accessibly rather than hide data. Respect reduced-motion preferences. Report tested viewports honestly; browser emulation is not physical-device testing.
 
-Use semantic HTML, correct heading order, keyboard navigation, visible focus, descriptive labels, adequate contrast, meaningful image alt text, and responsive tables. Keep important information available on desktop, phones, tablets, handhelds, and dual-screen devices. Narrow screens must scroll tables instead of hiding data. Respect reduced-motion preferences. Test actual viewports; do not claim physical-device compatibility from one desktop preview.
+## Licensing and asset handling
 
-## Map and Fairy Village work
+Original site code is MIT; original prose and structured descriptions are CC BY 4.0, as defined in [LICENSE](LICENSE). Preserve complete license texts and third-party notices. These licenses do not cover linked work, Capcom assets, third-party guides or unrelated code.
 
-Research actual map representation, existing extractors/editors, geometry, tiles, textures, palettes, sprites/models, camera, collision, elevation, event triggers, NPCs, entrances/exits, transitions, treasures, encounters, lighting, and rendering layers. Do not assume RPG Maker or Pokemon architecture. Porymap is a usability reference, not proof of compatible formats.
+Do not redistribute ROMs, ISOs, BIOS files, game images, original executables, proprietary asset archives, extracted game collections or unauthorized commercial guides. Do not fetch or reconstruct protected music. Keep any private saves, supplied game files and temporary research downloads out of commits.
 
-Start with read-only rendering and inspection of user-supplied files. Document map IDs, original locations, connected maps, entities, events, and technical links as verified. Editing requires understood formats, undo/redo, validation, a deliberate export destination, and preserved originals.
+Do not place credentials, personal information, private chat text or secrets in repository files or logs. Follow [SECURITY](SECURITY.md).
 
-Fairy Village phases must remain in order:
+## Documentation build and validation
 
-1. Existing implementations, source functions/tables, original files, mechanics, map/asset formats, and gaps.
-2. Local asset/map inspection and documented relationships.
-3. Read-only rendering with zoom, pan, coordinates, objects, layers, and comparison to the game.
-4. Controlled visual editing with validation and export.
-5. Verified deterministic simulation of statistics, food/resources, progression, jobs, population, events, timing, counters, and random behavior.
-6. Browser application with accessible controls, save/load, original-style interface, responsive behavior, and optional installation when justified.
-7. Accuracy audit against game behavior, screenshots, numerical results, progression, and events, with differences recorded.
+The site uses a small Node build to generate static HTML/CSS/JavaScript from Markdown and JSON. Keep dependencies minimal, local and purposeful; synchronize lockfiles. No backend, database server, paid service or subscription is needed.
 
-Research unlock conditions, generation, reproduction, names, assignments, proficiency, buildings, expansion, shops, hunting, exploration, random events, flags, saves, formulas, UI, dialogue, graphics, animations, and source relationships. Do not invent formulas, assets, timing, or outcomes. A functional approximation must never be called a faithful reconstruction. Prioritize GitHub Pages-compatible browser delivery before considering native targets.
+Support the shared Pages base path and game namespaces such as `bof3/`. Preserve deterministic generation, relative links, small assets and separate game search scope. Generated files stay under ignored `dist/`.
 
-## Asset handling and licensing
+Testing is mandatory. Read `package.json` for current commands. Build before validating generated links. Check schemas, missing fields, duplicate IDs, invalid references, version associations, headings, anchors, navigation, search, tables, examples, attribution, text output and Pages paths. Test real defects rather than repeat implementation details.
 
-Original code is MIT; original prose and original structured descriptions are CC BY 4.0, as defined in [LICENSE](LICENSE). Preserve complete texts and third-party notices. Never assume either license covers linked work, game assets, guides, or third-party code.
+Keep CI concise. External checks distinguish missing endpoints from temporary failures and access blocks; retain dated results and do not automatically delete documentation. Never expose secrets to pull requests or enable unnecessary permissions.
 
-Do not redistribute ROMs, ISOs, BIOS files, commercial game images, original executables, proprietary asset archives, or unauthorized commercial guides. Use workflows that operate on user-supplied copies. Document required versions and verification methods before processing files. Do not bundle protected material merely because an upstream repository includes it.
+Report actual tests, pass/fail counts, skipped checks and limitations. Retain historical executed test observations as history when a feature is removed. Do not describe removed inspector tests as current coverage. Do not claim original-game, upstream runtime or deployment success from a site build.
 
-Do not fetch or reconstruct protected music. Audio support, if added, must respect authorization and the relevant licenses. Keep any user-provided game files, extracted proprietary assets, private saves, and temporary research downloads out of commits.
+## Versions, commits and publication
 
-## Technology, performance, and security
+Use semantic versions for meaningful milestones, starting at `0.1.0`. Do not bump for every correction. Maintain a readable changelog using Added, Changed, Fixed, Removed, Research and Documentation as appropriate. Use real dates.
 
-The site is static HTML/CSS/JavaScript generated from Markdown and JSON with a small Node build. Keep browser dependencies minimal, local, and purposeful. No backend, database server, paid service, or subscription is required. Generated pages must work under the shared GitHub Pages base path and game namespaces such as `bof3/`, as well as ordinary static hosting. The root index lists all five games and links only to published guide content. Search indexes and game data must not mingle unrelated games implicitly. Preserve deterministic generation, relative links, lightweight assets, and a fast initial page.
+Preserve user changes, history and unrelated files. Do not reset history or force-push. Ordinary reversible documentation decisions are authorized; material licensing or architecture changes need explicit scope.
 
-Keep lockfiles synchronized. Evaluate dependencies before introducing them. Do not change architecture or licensing casually. Future parsers must bound lengths and counts, reject invalid/truncated/unsupported inputs, validate references, and avoid writing original files. Follow [SECURITY](SECURITY.md); never place secrets, credentials, personal information, or private chat content in repository instructions or ledgers.
+Commits use the user's ChimeraGaming identity only. Do not add co-authors or development-assistant attribution. Keep commit messages focused and specific. Keep generated output, private research downloads and original game material out of source commits.
 
-Do not delete unrelated files, overwrite user changes, reset history, force-push, or add unrelated dependencies. Do not leave debugging code or broken features presented as finished. Ordinary reversible implementation decisions are authorized; clarify material scope/licensing/architecture changes and irreversible handling when session context does not already authorize them.
+Commit, push or publish only with explicit authorization for the current work. An authorization in one session does not grant future push permission. Run the required checks before an authorized push, and observe deployment success before calling the public site deployed.
 
-## Testing and automation
-
-Testing is mandatory. Read `package.json` for current commands; keep README and contribution instructions synchronized with it. Build the site before evaluating generated links and browser behavior.
-
-Documentation checks must cover internal links, external links, anchors, navigation, search, tables, examples, attribution, responsive layouts, and Pages base paths. Schema checks must catch missing fields, duplicate IDs, invalid references, inconsistent values, and invalid version associations. Tests should fail for real defects rather than merely repeat implementation details.
-
-Tools require valid, invalid, truncated, unsupported, malformed, and boundary inputs; deterministic behavior; and preservation of originals. Applications require desktop/mobile browser checks, keyboard/touch controls, rendering, save/load, state transitions, and numerical comparison to verified behavior. Physical game/hardware tests and browser emulation are separate evidence.
-
-Keep CI concise: build, structural/schema checks, relevant tests, and Pages deployment. External checks should report temporary failures separately from missing links, retain dated results, and never delete documentation automatically. Do not expose secrets to pull requests or enable unnecessary workflow permissions. Deployment success must be observed before calling the public site deployed.
-
-Report tests actually executed, pass/fail counts, skipped checks with reasons, and remaining coverage limitations. Never claim tests, source verification, game fidelity, or deployment passed merely because code was written or a build succeeded.
-
-## Versions, commits, and completion
-
-Use semantic versioning for meaningful milestones; the initial foundation is `0.1.0`. Do not bump the public version for every minor correction. Maintain a readable changelog under Added, Changed, Fixed, Removed, Research, and Documentation where applicable. Record significant discoveries with real dates, not invented milestones.
-
-Use focused commits with imperative, specific messages. Keep generated output out of source commits unless an established workflow explicitly requires it. Commits use the user's ChimeraGaming identity. Do not change the author identity or add co-authors. Push or publish only when the user has explicitly authorized it for the current work. A request to continue or finish work is not, by itself, permission to push. Complete the checks before an authorized push. Preserve attribution in adapted work and describe validation in proposed changes.
-
-A task is done when the requested scope exists, relevant research and verification are complete, claims are sourced, tests ran, documentation is current, existing functionality is preserved, limitations are disclosed, no invented data or unnecessary placeholders remain, and the result follows this design and remains maintainable. A bounded initial audit must disclose outstanding research rather than claim the long-term vision is complete.
-
-Provide specific progress updates while working. At session end report completed work, research findings, files changed, tests and results, known limitations, remaining work, and practical next steps. Keep the report compact and distinguish local changes from pushed or deployed work.
+Completion means the requested documentation exists, claims and references are sourced, checks ran, current status is accurate, credit is preserved and remaining gaps are disclosed. A bounded survey must not be called complete series coverage. Reports should distinguish local changes, committed/pushed work and observed publication, using short, concrete wording.

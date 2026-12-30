@@ -1,8 +1,8 @@
 # [2540] Research coverage and gaps
 
-Reviewed on 2026-12-30 UTC. The initial assignment establishes a working documentation foundation and a bounded source audit. The directory contains inspected resources with explicit scope; it is not an exhaustive catalog of every project, release, guide, forum post or internal mechanic.
+Reviewed on 2026-12-30 UTC. This project documents and consolidates existing knowledge. The III survey contains inspected resources and scoped source findings; it is not an exhaustive catalog of every project, release, guide, forum or mechanic.
 
-This report covers Breath of Fire III. The shared root index also reserves separate scopes for I, II, IV and V: Dragon Quarter; those four games have not received this research audit. Their coordination records do not establish published guides or permit BoF III findings to be applied to them.
+This report covers Breath of Fire III. Work on I, II, IV and V: Dragon Quarter is "Not yet started." Their README entries do not establish research or permit III findings to be transferred to them.
 
 ## [2541] Supplied references
 
@@ -18,7 +18,7 @@ Header checks for the portfolio, EZ-Flash repository, Porymap and design referen
 
 | Requested source area | What was searched or inspected | Remaining work |
 | --- | --- | --- |
-| GitHub | Supplied technical candidates, related project links, selected source files, licenses, histories, releases and issues; source for save editing, randomization and existing maps. | Reproduce builds and behavior; follow more branches, issues and historical references as individual research questions require. |
+| GitHub | Supplied technical candidates, related project links, selected source files, licenses, histories, releases and issues; source for save editing, randomization and existing maps. | Document upstream build/runtime evidence and follow more branches, issues and historical references for specific questions. |
 | GitLab | Targeted searches found libretro PSP metadata and emulator-source mirrors. Direct candidate retrieval failed. | Read the exact dataset before relying on its fields. Separately inspected PPSSPP source provides limited identifier corroboration. |
 | GameFAQs | Targeted guide, village and historical editor searches identified authors and guide/thread records. Direct requests were blocked. | Read original guides and relevant full discussions when accessible; compare numerical rules with named releases. Search excerpts are leads, not a substitute for full review. |
 | Reddit | Both supplied short links resolved; original posts and relevant visible comments reviewed. Additional mod/randomizer discussion leads were followed. | Inspect unresolved source/download links and collapsed reply branches when they become relevant. A community claim is not a reproduced experiment. |
@@ -30,7 +30,7 @@ Header checks for the portfolio, EZ-Flash repository, Porymap and design referen
 | VGMaps | BoF III atlas section and map credits inspected. | Connect useful rendered references to independently established original map identifiers and data. |
 | StrategyWiki and fan-maintained wikis | StrategyWiki and Fandom candidates were found/attempted but unavailable. RRPG and BOFWorld were readable; the separate technical wiki was inspected. | Broaden coverage and compare claims with original sources, code and version-specific tests. |
 | Community websites and historical material | RRPG, BOFWorld, translated 1997 developer interviews, original translation/patch notes and contemporary PSP reporting were inspected. | Recover additional historical sites and identify their revision/platform scope. |
-| Emulator and platform development documentation | psx-spx and PPSSPP documentation reviewed; selected PPSSPP compatibility identifiers read in source. | Verify each platform-level claim needed by a future parser or test; avoid assuming emulator documentation establishes BoF III-specific structures. |
+| Emulator and platform development documentation | psx-spx and PPSSPP documentation reviewed; selected PPSSPP compatibility identifiers read in source. | Verify each relevant platform-level claim; emulator documentation does not establish BoF III-specific structures. |
 
 These searches used multiple targeted questions and followed references found in readable source material. They do not establish that every result page, archive snapshot or forum has been exhausted. Each inaccessible destination remains a dated observation, not proof of permanent disappearance.
 
@@ -40,11 +40,11 @@ The [directory](../resources/index.md) filters categories represented by actual 
 
 | Requested category | Current coverage and boundary |
 | --- | --- |
-| Official resources | A publisher announcement establishes the North American PSP digital-release date. It does not establish current purchase availability. |
+| Official resources | Capcom pages corroborate North American and Japanese PSP digital dates. Current purchase availability remains unchecked. |
 | Technical documentation, decompilation and reverse engineering | Upstream wiki/status/source work and scoped findings are documented. Source inspection and upstream matching reports remain separate from independent reproduction. |
 | Recompilation and native ports | Distinct implementation pipelines, inputs, build requirements and limitations are described in the technical audit and resource records. A download hub is explicitly identified as a hub, not another game implementation. |
-| Game guides and walkthroughs | Accessible player references provide immediate entry points. Original player databases and a complete locally written walkthrough remain future documentation work. |
-| Maps and graphics | Existing extraction/rendering work and rendered asset catalogs are identified. A complete internal map database and original-format reference remain incomplete. |
+| Game guides and walkthroughs | Accessible guides and source-based game-system chapters provide entry points. Complete character, item, enemy and progression coverage remains unfinished. |
+| Maps and graphics | Existing extraction/rendering pipelines, formats, distinct grids and asset catalogs are documented. Complete map IDs, event meanings and version comparisons remain incomplete. |
 | Audio | Tool documentation and license metadata were reviewed. No protected music was downloaded, reconstructed or played. |
 | Save editors and modding tools | Existing source and historical leads are distinguished; no original file was loaded or modified. |
 | Randomizers | Existing version-specific source/table work is documented. No seed was generated or tested against a game image. |
@@ -59,14 +59,14 @@ Each [release record](../releases/index.md) retains the same fields, including e
 
 Exact North American PS1, market-specific PAL and European PSP release dates need further primary evidence. The Japanese original's date has a recorded catalog disagreement. Budget and digital packaging are separated without asserting binary equivalence. The claimed Chinese Windows conversion is a technical-project input lead; official retail editions and publisher/date provenance remain unresolved, so it is not promoted into a verified official-release row.
 
-Fairy Village now has source-traced food, upkeep, timing, construction and random-outcome logic, plus an explicit saved-state layout and read-only inspector. These are source observations and synthetic parser tests, not original-game reproduction. For maps, source-level representations and existing tools have been compared; rendering, retail fixtures and editing/export still need direct validation. See [Fairy Village](../fairy-village/index.md), [maps](../maps/index.md), the [local inspectors](../tools/index.md#2202) and [known limitations](../limitations/index.md).
+Fairy Village has source-traced food, upkeep, timing, construction and random-outcome logic, plus a saved-state layout. These are inspected-source observations, not original-game reproduction. Map representations and existing tools have also been compared. The project consolidates this evidence and does not implement inspectors, rendering, editing or a simulation. See [Fairy Village](../fairy-village/index.md), [maps](../maps/index.md), [existing tools](../tools/index.md) and [known limitations](../limitations/index.md).
 
 ## [2545] Next evidence deliverables
 
 1. Resolve disputed retail dates with original-publisher or market-specific publication records; preserve conflicting evidence.
-2. Trace Fairy Village state, callers, counters and randomness through pinned source, then compare controlled cases with the same game release.
+2. Extend village source traces where fields, callers, random draws or reported regional behavior remain unresolved.
 3. Compare existing Studio and PixelNavigator map pipelines, their format coverage, missing inputs and validation methods.
-4. Establish permitted local fixtures and input manifests before running extractors, save editors or patchers.
+4. Document the inputs, version constraints, original-file requirements and reported tests of existing extractors, editors and patchers.
 5. Broaden guide/forum/archive coverage and investigate inaccessible leads without presenting search results as completed research.
 
-Documentation build, schema, link and browser results belong in the current validation report. Original-game runs, independent upstream rebuilds, complete playthroughs, patch application, save editing and physical-device tests require separate evidence and are not implied by this coverage report.
+Documentation build, schema, link and browser results belong in the validation reports. Original-game runs, upstream builds, playthroughs, patch application, save editing and physical-device tests require separate evidence. Source consolidation does not imply those results or a plan to recreate the software.

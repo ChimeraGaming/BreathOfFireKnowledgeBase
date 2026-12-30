@@ -1,46 +1,28 @@
-# [2216] Read-Only EMI Inspector
+# [2216] Archive Inspection References
 
-The local inspector lists an EMI archive's directory and payload ranges. It reads a file supplied by the user and produces metadata. It does not extract, decompress, render, execute or play payloads, and it does not modify the input.
+This page connects the documented [EMI layout](../file-formats/emi.md) to existing projects that inspect or manipulate Breath of Fire III files. The knowledge base consolidates their research; it supplies no game-file parser or archive application.
 
-The implementation is original project code based on the factual [EMI layout](../file-formats/emi.md) and the recovered [`include/sys/emi.h`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/emi.h) declarations. It does not copy the upstream Tools parser whose license markers conflict.
+## [2217] Existing archive work
 
-## [2217] Run the command
+| Resource | Inspected contribution | Boundary |
+| --- | --- | --- |
+| [BOF3 Tools](../resources/index.md#resource-bof3-tools) | EMI directory reader, typed payload codecs, CLI and integrated Studio | Pinned USA scope; source inspection does not establish a local retail test; custom license conflict remains recorded |
+| [BOF3 Studio](../resources/index.md#resource-bof3-studio) | GUI project workflow over extracted files, changed entries and separate rebuilt output | Standalone Studio and the copy inside Tools have different revision/dependency identities |
+| [PixelNavigator](../resources/index.md#resource-pixelnavigator) | Version-specific map extraction, upload/palette reconstruction and geometry export | App exports such as `B3G1` are derived representations, not original EMI formats |
+| [SadNES cITy / Brisma and Locke](../resources/index.md#resource-sadnes-bof3-italian) | Translation notes describe text/graphic extraction and reinsertion | Tool source distribution and general-purpose availability were not established; no patch was downloaded or applied |
 
-Install Node.js 24. From the repository root:
+The [tool comparison](comparison.md) records actual map/editor capabilities. The [community audit](../research/community-audit.md#2535) preserves the translation's specific PSX input/readme scope rather than treating its PSP references as tested compatibility.
 
-```text
-node scripts/inspect-emi.mjs --help
-node scripts/inspect-emi.mjs PATH/AREA007.EMI
-node scripts/inspect-emi.mjs PATH/AREA007.EMI --json NEW-REPORT.json --game-version psx-us-slus-00422
-node scripts/inspect-emi.mjs PATH/AREA007.EMI --strict-profile
-```
+## [2218] Reading archive evidence
 
-`PATH/AREA007.EMI` stands for an archive from the user's own files. No such retail fixture is bundled. Commands were exercised with synthetic archives; compatibility with a supplied original AREA archive remains untested.
+An EMI directory row provides stored size, a type-dependent load argument, cached first word, type and padding. Payload positions follow aligned preceding lengths. A CPU load address is not a file offset, and some load arguments are selectors or graphics descriptors rather than pointers. For the documented USA AREA layout, type 0 at `0x80104000` identifies a map-bundle candidate only in its archive context. [Directory and payload description](../file-formats/emi.md), [map blocks](../maps/representation.md).
 
-| Argument | Behavior |
-| --- | --- |
-| `INPUT.EMI` | Required input path; the signature and structure matter, not its extension |
-| `--json NEW-REPORT.json` | Create a new metadata report; an existing file is never overwritten |
-| `--game-version psx-us-slus-00422` | Label the caller-declared USA PlayStation reference |
-| `--strict-profile` | Reject an archive when an implemented profile warning is present |
-| `--help` | Show usage without reading an archive |
+The generic upstream reader checks header, signature, table and payload bounds. The wiki's USA corpus observations also describe version, row/fill bytes and end-of-file behavior. Those are separate evidence: a parser accepting an input does not prove retail identity, and a profile deviation alone does not prove corruption. [Pinned reader](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/src/emi.rs), [USA format research](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/emi.md).
 
-Without `--json`, JSON metadata is printed to standard output. The default game-version label is `unknown`; the header does not prove region or revision. Other game-version labels and EMI format versions other than 1 are rejected. Success returns exit status 0; invalid arguments, unsupported inputs and file errors return 1.
+## [2219] Preservation, licenses and test status
 
-The report output must differ from the input. Its parent directory must already exist. Preserve original archives outside this repository and keep local reports out of commits when they contain private file information.
+Studio's documented workflow retains original extracted inputs, stores edits in a project, rebuilds to a separate output folder and reads the rebuilt archive back for comparison. That is an inspected upstream workflow, not an export run performed here. Its specific formats and restrictions remain in the [comparison](comparison.md#2206).
 
-## [2218] Read the report
+The Tools tree has custom `LicenseRef-MITNC-1.0` license files despite some MIT/CC0 markers. Source availability does not supply ordinary MIT reuse permission. Translation patch conditions and PixelNavigator's GPL terms have separate scopes. No upstream implementation code, game archive, proprietary asset or audio is included with this documentation. [License comparison](comparison.md#2209), [credits](../credits/index.md).
 
-For every entry, the report gives the directory-row offset, derived payload offset/end, stored size, type, type-dependent load argument, cached first word, cached-word comparison and row padding. All offsets are byte offsets within the archive. A CPU destination is reported as a numeric load argument, not dereferenced on the host.
-
-The type describes a loader operation. For the documented USA AREA layout, a type-0 entry with load argument `0x80104000` is the map-bundle candidate. That address does not make every type-0 entry a map, and a generic archive report does not establish that the selected payload renders correctly. See [area representation](../maps/representation.md).
-
-The tool rejects truncated headers/directories/payloads, bad signatures, unsupported versions, and directories that do not fit before the first `0x800`-byte payload sector. This layout permits at most 127 rows. The independent **128 MiB input cap is a local tool limit**, not a discovered game-engine restriction.
-
-Profile warnings cover row padding, cached-word differences, empty entries, unknown directory types, directory/inter-entry fill and trailing bytes. `--strict-profile` promotes these implemented warnings to an error. It is not complete proof that every byte matches the upstream USA corpus: defined but unobserved entry types, semantic bank relationships and original-game compatibility require additional evidence. Without strict mode, a warning-bearing report can still be useful for investigation.
-
-## [2219] Validation and limits
-
-Synthetic tests cover little-endian fields, exact sector boundaries, 127-row directories, zero/short payloads, ArrayBuffer/DataView/Buffer slices, every truncated prefix of a test archive, deterministic mutation cases and input preservation. CLI tests check metadata output, new report creation, rejection of existing/same-input outputs, invalid arguments and regular-file requirements.
-
-These tests establish behavior of this inspector on its fixtures. No retail archive, original disc, PSP file, decompression result or rendered map was compared for this tool. Do not present a successful metadata parse as a faithful map viewer, validated editor export or game-file repair.
+No original archive, extractor, editor export or patch was tested during this reference audit. Version support and functionality are limited to the inspected source/documentation claims in the [resource records](../resources/index.md).

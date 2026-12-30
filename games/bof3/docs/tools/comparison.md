@@ -18,7 +18,7 @@ Sources: [Tools editor guide](https://github.com/raulcorreia7/bof3-tools/blob/70
 
 The inspected Studio documentation describes a default local HTTP/Canvas2D interface and an optional native GPUI interface. These are upstream application modes, not components embedded in this knowledge base. Feature coverage must be checked for the particular mode and build.
 
-In its documented project workflow, Studio reads the extracted disc, writes changed entry bytes under the project, and rebuilds edited archives into the project's output disc folder. Export then reads the rebuilt archive back and compares it with the intended entries. Load-argument edits have their own project records. An unchanged entry retains its stored bytes and original argument. This provides a useful preservation model to compare before designing another editor. [Source: project storage and export description](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md).
+In its documented project workflow, Studio reads the extracted disc, writes changed entry bytes under the project, and rebuilds edited archives into the project's output disc folder. Export then reads the rebuilt archive back and compares it with the intended entries. Load-argument edits have their own project records. An unchanged entry retains its stored bytes and original argument. These details establish its documented preservation workflow. [Source: project storage and export description](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md).
 
 The source tree also includes a synthetic map fixture and tests for byte-local edits, bounds, camera views and retail round trips. Retail coverage returns early when its disc input is absent. Merely running a suite without the original files would not reproduce the reported retail assertions. [Source: Studio area tests](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/gui/bof3-studio/src/view/area/tests.rs).
 
@@ -54,6 +54,6 @@ The Tools tree needs particular care: its root and crate license files use custo
 
 ## [2210] Comparison still requiring original files
 
-The most useful next test is the same original AREA archive through each relevant inspection path, with the release, tool commit, palette/upload inputs, camera, layer switches and output recorded. Compare structure first, then terrain, textures, height queries, actors and behavior as distinct results.
+An independent runtime comparison would identify the same original AREA archive, release, tool commit, palette/upload inputs, camera, layer switches and output for each inspection path. Structure, terrain, textures, height queries, actors and behavior are distinct results.
 
-Synthetic fixtures can establish bounds checking, descriptor selection and deterministic output. They cannot establish that a whole original scene is accurate. No disc, extraction, editor export or rendering comparison was executed for the research behind this page. The local [applications chapter](../applications/index.md) tracks what this repository actually implements.
+No disc, extraction, editor export or rendering comparison was executed for the research behind this page. Source-level capability descriptions do not establish that a whole original scene is accurate. The [existing applications chapter](../applications/index.md) summarizes the upstream projects.

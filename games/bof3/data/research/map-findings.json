@@ -29,7 +29,7 @@
     "observation": "Upstream reports version 1, row pad 0x2E2E, 0x2E directory fill, 0x5F inter-payload fill and exact end-of-file after the last payload across its USA corpus. The inspected parse function checks header, signature, table and payload bounds but does not enforce those version/fill/trailing-byte observations.",
     "method": "Compared the pinned format page with the complete parse function; kept observed corpus properties separate from parser rejection conditions.",
     "confidence": "High for the documented policy difference; upstream corpus measurements not rerun",
-    "limitations": ["Unexpected profile bytes are not automatically proof of corruption.", "A version policy for a new local inspector must be stated explicitly.", "No other localization or PSP container profile is established."],
+    "limitations": ["Unexpected profile bytes are not automatically proof of corruption.", "A parser's version acceptance policy is separate from the documented corpus profile.", "No other localization or PSP container profile is established."],
     "verifiedOn": "2026-12-30"
   },
   {
