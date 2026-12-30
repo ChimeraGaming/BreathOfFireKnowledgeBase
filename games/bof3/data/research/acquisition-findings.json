@@ -1,0 +1,146 @@
+[
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned theft effects, ability/effect dispatch, complete drop collection, event rate writes, enemy loading, result sorting/display and inventory grant consumers. Compared credited original notes and readable player discussion; no original game data or upstream runtime used.",
+    "confidence": "High for inspected source; original-game acquisition outcomes not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "LOOT-001",
+    "subject": "Pilfer and Steal share stealing odds but dispatch different damage effects",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1861-L1862",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L2159-L2160",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L2149-L2163",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L591-L721",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L144-L149",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L732-L739",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic065/00/pilfer.c#L152-L160",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic216/00/steal.c#L33-L101"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_attack_command.c; src/overlays/battle/battle/15/battle_item_effects.c; src/overlays/bmagic/magic065/00/pilfer.c",
+    "function": "g_BattleAbilityEffectIds; g_BattleItemEffects; Battle_DealHalfWeaponDamage; Battle_DealNoDamage; BMagic_PilferCloneMarkDamaged",
+    "observation": "Pilfer ability 65 maps to effect 1F, Battle_DealHalfWeaponDamage, which sets hp_change from weapon-element CalcDamage shifted right once. Steal ability 216 maps to effect 0x00, DealNoDamage, which only marks damage processing complete. Pilfer's clone step separately calls Battle_MarkDamaged. Sharing first-row steal odds does not establish identical damage or action timing.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save, inventory or battle runtime was loaded.",
+      "No full animation/interruption or damage-versus-steal execution order was reproduced.",
+      "The theft odds were already documented; this record adds distinct effect consumers."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned theft effects, ability/effect dispatch, complete drop collection, event rate writes, enemy loading, result sorting/display and inventory grant consumers. Compared credited original notes and readable player discussion; no original game data or upstream runtime used.",
+    "confidence": "High for inspected source; original-game acquisition outcomes not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "LOOT-002",
+    "subject": "Theft inserts immediately while failure messages combine different causes",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic216/00/steal.c#L69-L101",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic065/00/pilfer.c#L67-L118",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c"
+    ],
+    "file": "src/overlays/bmagic/magic216/00/steal.c; src/overlays/bmagic/magic065/00/pilfer.c",
+    "function": "BMagic_StealRoll; BMagic_PilferStart; BMagic_PilferReport; Item_Add",
+    "observation": "A passed roll with nonzero first-row item attempts Item_Add(category,index,1,0) directly. Only insertion success clears both item and rate; it does not enqueue the stolen item for victory. Steal resources 0x38/0x39/0x3A mean insertion success, insertion failure or failed nonzero-rate roll, and no-item/zero-rate branches respectively. Pilfer stores the same IDs as decimal 56/57/58 for its later report. The common failure report does not distinguish random failure from inventory rejection.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save, inventory or battle runtime was loaded.",
+      "Arbitrary edited item/rate pairs can take branches unlike ordinary enemy rows.",
+      "Escape and scripted-ending inventory persistence were not separately traced."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned theft effects, ability/effect dispatch, complete drop collection, event rate writes, enemy loading, result sorting/display and inventory grant consumers. Compared credited original notes and readable player discussion; no original game data or upstream runtime used.",
+    "confidence": "High for inspected source; original-game acquisition outcomes not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "LOOT-003",
+    "subject": "Rate-only enemy events do not reset Charm's per-row marker",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_setup.c#L223-L245",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1461-L1492",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_event_effects.c#L51-L60",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Spells/Manipulation/Charm.md"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_enemy_event_effects.c; src/overlays/battle/battle/15/battle_item_effects.c; src/overlays/battle/battle/15/battle_enemy_setup.c",
+    "function": "Battle_LoadEnemyBattler; Battle_CastCharm; Battle_ApplyEnemyEvent",
+    "observation": "The loader copies both complete drop rows from the area record. Charm marks each eligible row's flags bit 0 separately and does not refill a zero rate or item. ITEM_RATES selector bit 0x02 writes row 0's rate; bit 0x01 writes row 1's rate. That event case changes neither item nor flags, so replacing a rate alone does not rearm a marked row for another Charm increase. Red Herring's original Charm assembly notes retain discovery credit.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save, inventory or battle runtime was loaded.",
+      "The already documented +2/+1 rate changes are context, not a newly claimed discovery.",
+      "Not every original enemy event packet or reloading caller was catalogued."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned theft effects, ability/effect dispatch, complete drop collection, event rate writes, enemy loading, result sorting/display and inventory grant consumers. Compared credited original notes and readable player discussion; no original game data or upstream runtime used.",
+    "confidence": "High for inspected source; original-game acquisition outcomes not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "LOOT-004",
+    "subject": "Drop collection has sixteen storage slots but only fifteen counted entries",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_events.c#L16-L69",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L222-L243",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L295-L310",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_levelup.c#L248-L264",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_events.c; include/battle/records.h",
+    "function": "Battle_RollEnemyDrops; Battle_GrantQueuedItems; Battle_DrawResultDrops",
+    "observation": "The collector merges equal full item halfwords by incrementing a byte count, otherwise writes a new item/count before conditionally increasing drop_count. It clears the enemy item, leaves rate unchanged and performs no inventory insertion. BattleDrops has 16 halfword references and 16 byte counts, size 0x30; the count cap is 15. At a hypothetical count 15, a new distinct item writes slot 15 but count stays 15, outside later slot below count loops. Existing counted references still merge. Native count clamps do not move the write or add a full-list rejection.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save, inventory or battle runtime was loaded.",
+      "No retail encounter producing sixteen distinct rewards was established.",
+      "Byte-count overflow and arbitrary edited counts were not executed.",
+      "Matching count clamps are no-ops; native checks are not retail list validation."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned theft effects, ability/effect dispatch, complete drop collection, event rate writes, enemy loading, result sorting/display and inventory grant consumers. Compared credited original notes and readable player discussion; no original game data or upstream runtime used.",
+    "confidence": "High for inspected source; original-game acquisition outcomes not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "LOOT-005",
+    "subject": "Victory sorts and displays the queued list independently of insertion success",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L222-L243",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_levelup.c#L248-L264",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_levelup.c#L331-L350",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L295-L332"
+    ],
+    "file": "src/overlays/battle/batl_end/00/battle_victory.c; src/overlays/battle/batl_end/00/battle_levelup.c",
+    "function": "Battle_EndVictoryScreen; Battle_DrawResultDrops; Battle_DrawResultDropRow; Battle_GrantQueuedItems",
+    "observation": "Counted reward references sort by complete numeric halfword, with quantity bytes swapped alongside them. Result rows read this queue rather than Item_Add outcomes; zero ID/count rows are omitted, counts>=2 get a printed quantity. The later grant waits for EMI readiness and follows Zenny payout in the reward dispatch table. Sorting is not a rarity order or a reroll.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save, inventory or battle runtime was loaded.",
+      "No UI frame timing, player input or loaded-archive behavior was measured.",
+      "The normal victory dispatcher does not establish every scripted result path."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned theft effects, ability/effect dispatch, complete drop collection, event rate writes, enemy loading, result sorting/display and inventory grant consumers. Compared credited original notes and readable player discussion; no original game data or upstream runtime used.",
+    "confidence": "High for inspected source; original-game acquisition outcomes not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "LOOT-006",
+    "subject": "Queued drops use unchecked inventory insertion and can be partially accepted",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/batl_end/00/battle_victory.c#L295-L310",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c"
+    ],
+    "file": "src/overlays/battle/batl_end/00/battle_victory.c; src/engine/party/item/item_add.c",
+    "function": "Battle_GrantQueuedItems; Item_Add",
+    "observation": "The grant calls Item_Add(category,index,queued byte count,0) for every counted entry without testing the result, revising its displayed count or restoring the enemy item. For a hypothetical ordinary existing stack 98 plus award 2, Item_Add clamps to 99 and returns false, so one fits although the queue says two. New-slot insertion stores the byte count directly. Unlike normal shop quantity checks, this caller does not separately sum equipped ownership.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save, inventory or battle runtime was loaded.",
+      "The example is source arithmetic, not an original-game transaction.",
+      "A displayed reward does not prove all items fit in inventory.",
+      "The helper is not a universal cap/validator for edited counts."
+    ]
+  }
+]

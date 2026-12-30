@@ -38,6 +38,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Rewards, steal and drops](../combat/rewards.md) add enemy definition fields, probability-table widths, annotated agility boundaries, payout states and growth rows. The historical and annotated steal formulas disagree; complete native acquisition and Charm behavior remain unresolved.
 
+[Master state and counters](../masters/index.md) add meeting/progress indexing, contextual pupil selection, counter aggregation and bounded comparisons with player lists. Native giver returns and unexplained reward-table address roles remain open.
+
 <!-- findings -->
 
 ## [2503] Access results and candidates

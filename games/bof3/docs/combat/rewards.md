@@ -87,6 +87,8 @@ The general result loader selects victory/defeat overlays for random battles, th
 
 ## [1250] Version and safety boundaries
 
+The [item acquisition reference](../items/steal-and-drops.md) traces drop-list storage, sorting, display and the later unchecked inventory grant separately from the EXP and Zenny payouts above.
+
 This page does not establish PAL, Japanese or PSP equivalence, a complete EXP table, every scripted payout, or measured RNG frequencies. No game image, save or executable was run. Original source observations remain attributed to the linked researchers.
 
 Native safeguards are separate from the matching path. For example, `Battle_RollEnemyDrops` calls `Port_ClampU8`, which is a no-op under `MATCHING=1`; `PORT_EXPR` selects the direct retail rate-table index there and a bounded reader in the native branch. Those native checks must not be described as retail reward-list validation. Sources: [drop routine][defeat], [portability definitions][port]. Drop chances and inventory limits are covered in [Enemies](../enemies/index.md#1403) and [Equipment and Items](../items/index.md).

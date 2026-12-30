@@ -202,13 +202,15 @@
       "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/movement.odin",
       "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/npc_swap.odin",
       "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/teacher.odin",
-      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/rewards.odin"
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/rewards.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin"
     ]
   },
   {
     "id": "bof4-herring-notes",
     "name": "Breath of Fire IV technical notes",
-    "author": "Red Herring (glitch-in-the-herring)",
+    "author": "Red Herring (glitch-in-the-herring); Tony H credited for Momo milestone location",
     "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes",
     "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes",
     "category": "Original community research",
@@ -250,7 +252,8 @@
       "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Elemental%20Combos.md",
       "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/In-a-Row%20Combo.md",
       "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/General%20Table.md",
-      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md"
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Masters.md"
     ]
   },
   {

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "VSHOP-001",
+    "subject": "Six merchant catalogues follow subtype and style",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L29-L48",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1438-L1467",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1167-L1198",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1537-L1587"
+    ],
+    "observation": "The US option renderer and labels map subtype 0/1/2 to Weapons/Items/Handyman and style 0/1 to Speed/Ability. The first merchant worker receives stock ID 17+2*subtype+style, selecting rows 17 through 22. Each row contains eleven fixed references; Weapons rows also contain armor.",
+    "method": "Read pinned original source, option tables, worker ordering, stock-count callback, shared dispatch and shop consumers; compared attributed player references without loading game files.",
+    "confidence": "Source observation and stated arithmetic; retail behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, merchant interaction or timing sequence was run.",
+      "Complete callback timing, unusual edited states and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "VSHOP-002",
+    "subject": "Room level controls a fixed stock prefix",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L156-L162",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L739-L766",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_object.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L22-L125",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1537-L1587",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c#L222-L284"
+    ],
+    "observation": "Fairy_StockShopFromJob copies the actor-linked room level to the selected global stock row count without changing its eleven references. Scene-object index 10 contains this callback. The shop reads that row and count directly. Full interaction-script timing and duplicate-room opening sequences remain untraced.",
+    "method": "Read pinned original source, option tables, worker ordering, stock-count callback, shared dispatch and shop consumers; compared attributed player references without loading game files.",
+    "confidence": "Source observation and stated arithmetic; retail behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, merchant interaction or timing sequence was run.",
+      "Complete callback timing, unusual edited states and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "VSHOP-003",
+    "subject": "Catalogue position and culture jointly constrain selected purchases",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1537-L1587",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L305-L385"
+    ],
+    "observation": "The progression cap is culture+4 in normal states. Angling Rod is Handyman/Ability position 5 versus Handyman/Speed position 7, requiring cap culture of at least 1 versus 3. Ouroboros is Weapons/Ability position 11, requiring culture 7. These are necessary cap conditions, not instant unlocks or measured purchases.",
+    "method": "Read pinned original source, option tables, worker ordering, stock-count callback, shared dispatch and shop consumers; compared attributed player references without loading game files.",
+    "confidence": "Source observation and stated arithmetic; retail behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, merchant interaction or timing sequence was run.",
+      "Complete callback timing, unusual edited states and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "VSHOP-004",
+    "subject": "The style wait difference can disappear at the five-battle minimum",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1438-L1467",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L305-L385"
+    ],
+    "observation": "With active assigned workers, the interval is max(5,12+6*style-sum(roster byte 7)). Style zero is Speed; one is Ability. A sum of 5 yields intervals 7 and 13, while a sum of 13 yields 5 for both. These source arithmetic examples retain the existing timer/cap and byte-width caveats.",
+    "method": "Read pinned original source, option tables, worker ordering, stock-count callback, shared dispatch and shop consumers; compared attributed player references without loading game files.",
+    "confidence": "Source observation and stated arithmetic; retail behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, merchant interaction or timing sequence was run.",
+      "Complete callback timing, unusual edited states and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "VSHOP-005",
+    "subject": "First shopkeeper selection differs from room development power",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L88-L280",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L29-L48",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L305-L385"
+    ],
+    "observation": "The active job scan and per-room ordinal select the first encountered worker for the shop interaction. Later workers get message roles. Selection does not choose the highest merchant stat, but all active assigned workers contribute roster byte 7 to development.",
+    "method": "Read pinned original source, option tables, worker ordering, stock-count callback, shared dispatch and shop consumers; compared attributed player references without loading game files.",
+    "confidence": "Source observation and stated arithmetic; retail behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, merchant interaction or timing sequence was run.",
+      "Complete callback timing, unusual edited states and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "VSHOP-006",
+    "subject": "Player-guide expedition waits differ from the checked US source",
+    "version": "USA PlayStation SLUS-00422 source at b88c9bb; RRPG Japanese terminology with executable revision unspecified",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L388-L445",
+      "https://rrpg.jp/breath_of_fire_3/work.html"
+    ],
+    "observation": "The inspected US deadline comparison uses (subtype+1)*6 battles, giving 6/12/18. RRPG lists 10/20/30. No Japanese executable or controlled retail timing was examined, so this remains a source disagreement without an established regional cause.",
+    "method": "Read the complete US trip deadline and the original Japanese job-guide statement; kept timing units and version evidence separate.",
+    "confidence": "Directly observed source disagreement; regional explanation unresolved",
+    "limitations": [
+      "No original-game timing comparison was performed.",
+      "A Japanese-language guide does not identify a specific executable revision."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

@@ -79,6 +79,8 @@ The US notes place growth data at `0x8019BBF8` in the GAME overlay: 800 bytes pe
 
 Threshold helper `0x801956EC` sums rows 1 through the current level, doubled. Level-up helper `0x80196EB8` applies the current row before raising the level, adds signed master bonuses from `0x8019DE28` and clamps negative gains to zero. The notes describe HP cap 9999 and AP/stat caps 999, followed by stat rebuild `0x801961B4`. This is a source-defined progression path, not a complete master or character-growth calculator. [Level-up growth and record fields][battle].
 
+[Master state and counters](../masters/index.md) separately tracks apprenticeship, visit progress and requirement readers.
+
 Original item acquisition flags, Charm's caller, complete EXP weights, exceptional growth cases and regional equivalents still need their original consumers or controlled observations. No reward, item, character or save was modified here.
 
 [Combat](index.md) | [Combo counters](combos.md) | [Skill learning](learning.md) | [Save fields](../save-data/index.md) | [Master index](../master-index.md)

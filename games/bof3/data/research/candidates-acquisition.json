@@ -1,0 +1,57 @@
+[
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/53068552",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/53068552",
+    "result": "Direct original discussion access failed",
+    "reason": "Fresh steal/drop/Terence searches returned original research excerpts. Direct thread and page0 alternatives failed; RNG and drop experiments were not adopted as reviewed evidence from snippets.",
+    "method": "Original-research query and direct discussion/page0 alternatives"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/57525",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/57525",
+    "result": "Direct original FAQ access failed",
+    "reason": "second_advent's Enemy Database appeared in targeted stealing/Charm searches, but direct retrieval failed. Existing pinned formulas and new named consumers were read instead; a guide identity is not runtime verification.",
+    "method": "Steal/Charm formula queries and direct original-guide request"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/81626-hidden.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/81626-hidden.html",
+    "result": "Direct preserved guide access failed",
+    "reason": "The Secrets FAQ mirror appeared in item-rate searches but direct retrieval failed. Displayed excerpt formulas and equipment-luck claims were not treated as inspected guide evidence.",
+    "method": "Alternative preserved mechanics-reference query and direct request"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/80344313",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/80344313",
+    "result": "Partial original thread access; later body failed",
+    "reason": "The opening question and first reply's table were visible. The reply identifies Fandom material mixed with personal notes, so it is not credited as an original formula discovery. A targeted later-body request failed; later one-item-only claims visible in search were not adopted. The pinned generic collector iterates both rows.",
+    "method": "Common/rare-drop query, original thread read and targeted body follow-up"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435",
+    "result": "Relevant original discussion posts reviewed",
+    "reason": "Read KidKupo's question and second_advent's post 2 with visible first-page context. It describes Charm, a distinct drop surviving theft and armor-state changes. Exact armor odds, HP-break condition, later pages and edited behavior were not verified by the generic-source pass.",
+    "method": "Original stealing/drop-condition query and direct first-page retrieval",
+    "resourceId": "second-advent-gideon-drops"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/56809815",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/56809815",
+    "result": "Relevant original discussion read; broader claims outside scope",
+    "reason": "Read second_advent's post 2 and visible replies on Midas Stone, Charm and acquisition. Its general +1 wording for both steal/drop levels is less precise than the pinned +2/+1 consumer. Broader clear-file and other acquisition claims were not established in this pass.",
+    "method": "Midas/Charm acquisition query and direct original-thread retrieval"
+  }
+]

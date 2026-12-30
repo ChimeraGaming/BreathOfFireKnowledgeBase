@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bozo-checkpoint-reference",
+    "name": "BozoEngine 0.7.93 save-state source",
+    "author": "The Bozos (boubou666 and Arzaroth)",
+    "originalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/docs/save-states.md",
+    "canonicalUrl": "https://github.com/TheBozos/BozoEngine/tree/82209c15ccd9918ee78c4f4fa2fada8d455ea611",
+    "category": "Technical references",
+    "versions": [
+      "BozoEngine v0.7.93, inspected tag 82209c15; V d96abd4 default dependency"
+    ],
+    "platforms": [
+      "Native Windows/Linux targets documented by the V port"
+    ],
+    "description": "Existing engine archive, section and save-state API used by the native checkpoint reference.",
+    "verification": "partial",
+    "status": "Source inspected; runtime compatibility not tested",
+    "lastUpdate": null,
+    "license": "MIT for inspected engine code; dependencies and commercial game data have separate terms.",
+    "downloads": null,
+    "sourceCode": "https://github.com/TheBozos/BozoEngine/tree/82209c15ccd9918ee78c4f4fa2fada8d455ea611",
+    "documentation": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/docs/save-states.md",
+    "limitations": [
+      "V declares the default version; a local engine override can differ.",
+      "Source archive and expected hash were not independently checked.",
+      "No checkpoint or runtime was executed; retail save/SOL/emulator-state compatibility is not established.",
+      "Last meaningful update date unknown; source tag is the inspected version boundary."
+    ],
+    "related": [
+      "bofdq-recomp",
+      "universal-save-editor-bof5"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/docs/save-states.md",
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/include/bozo/state.h",
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/core/state.cpp",
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/LICENSE",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/CMakeLists.txt",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine.json",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine_fetch.cmake"
+    ]
+  }
+]

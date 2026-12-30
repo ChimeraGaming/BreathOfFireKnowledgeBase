@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bof2-kwhazit-commands",
+    "name": "KWhazit's Breath of Fire II battle commands",
+    "author": "KWhazit; site credits Ben Siron's technical background",
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/skills.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/skills.html",
+    "category": "Player and mechanics reference",
+    "versions": [
+      "Japanese/English SNES comparison context; exact images unspecified; site includes separate GBA remarks"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance comparison context"
+    ],
+    "description": "Japanese/English command names and attributed mechanics notes for ordinary and transformed abilities. Uncertain success checks and Jab's penalty remain marked in the original.",
+    "verification": "partial",
+    "status": "Accessible reference",
+    "lastUpdate": null,
+    "license": "No general reuse permission established; original prose, translations and game text retain separate rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kwhazit.ucoz.net/trans/BoF2/skills.html",
+    "limitations": [
+      "Individual command-page revision date unknown; site-wide update dates do not date every claim.",
+      "Some effects are explicitly uncertain in the original.",
+      "No full instruction trace or independent battle test establishes every formula or GBA equivalence."
+    ],
+    "related": [
+      "bof2-kwhazit-spells",
+      "bof2-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://kwhazit.ucoz.net/trans/BoF2/skills.html",
+      "https://kwhazit.ucoz.net/trans/BoF2/index.html"
+    ]
+  }
+]

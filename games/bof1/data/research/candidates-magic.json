@@ -1,0 +1,40 @@
+[
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630",
+    "canonicalUrl": null,
+    "result": "Fresh request failed without HTTP status",
+    "statusCode": null,
+    "reason": "Novalia Spirit's previously read guide remains credited. This retry did not supply new body evidence and does not establish permanent removal.",
+    "method": "Original-page retrieval and alternative-source comparison",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-novalia-magic"
+  },
+  {
+    "originalUrl": "https://bof1.pidlio.com/magic.html",
+    "canonicalUrl": "https://bof1.pidlio.com/magic.html",
+    "result": "Japanese spell page returned; creator and technical provenance pending",
+    "statusCode": null,
+    "reason": "Selected magic-list material was readable. No complete catalogue was copied and no formula or authorship was adopted without further evidence.",
+    "method": "Original-page retrieval and alternative-source comparison",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://way78.com/info.html",
+    "canonicalUrl": "https://way78.com/info.html",
+    "result": "About page returned with garbled character decoding",
+    "statusCode": null,
+    "reason": "The battle page and homepage maintainer identification were readable. Garbled terms were not interpreted as reuse permission.",
+    "method": "Original-page retrieval and alternative-source comparison",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-way78-combat"
+  },
+  {
+    "originalUrl": "https://gist.github.com/spiiin/5081d3698e5fd743fb53ac861d6b81d4",
+    "canonicalUrl": "https://gist.github.com/spiiin/5081d3698e5fd743fb53ac861d6b81d4",
+    "result": "Fresh editor searches reached an accessible historical tool catalogue",
+    "statusCode": null,
+    "reason": "Numeric-title, room/tile-editor and Japanese map-tool searches did not establish an additional I map editor. The inspected Breath of Fire catalogue matches concerned II's Painsong and monster editor, not a demonstrated I editing tool. This is bounded search coverage, not an absence claim.",
+    "method": "English/Japanese map and tile editor searches followed by inspection of the catalogue's Breath of Fire matches",
+    "checkedOn": "2026-12-30"
+  }
+]

@@ -58,4 +58,6 @@ Novalia Spirit's [Magic Guide](https://gamefaqs.gamespot.com/snes/563529-breath-
 
 The author also states that several element and status labels are descriptive names rather than known official terminology. Use the original guide for spell-specific exceptions. No full spell list is reproduced.
 
+The [magic reference](magic.md#1234) adds the source-recorded original status thresholds and keeps the optional rebalance values separate. The complete Wisdom selector still needs tracing.
+
 [Combat index](index.md) | [Maps and encounter groups](../maps/index.md) | [Save data](../save-data/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bof1-way78-combat",
+    "name": "攻略大作戦: Breath of Fire I status and combat",
+    "author": "和尚油/しゃけ (site maintainer); 攻略大作戦",
+    "originalUrl": "https://way78.com/sfc/1993/bof1/battle.html",
+    "canonicalUrl": "https://way78.com/sfc/1993/bof1/battle.html",
+    "category": "Player and mechanics reference",
+    "versions": [
+      "Japanese Super Famicom guide; exact image/revision unspecified"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide to derived statistics, defending, elements, ailments and battle rewards. The site homepage identifies its maintainer.",
+    "verification": "partial",
+    "status": "Accessible reference",
+    "lastUpdate": null,
+    "license": "No general reuse permission established; guide text and linked game material remain separate.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://way78.com/sfc/1993/bof1/battle.html",
+    "limitations": [
+      "Battle page has no established update date or test-image identification.",
+      "Reported rules were not independently reproduced or proved equivalent to USA SNES source.",
+      "The about page returned garbled character decoding; no license terms were inferred from that response."
+    ],
+    "related": [
+      "bof1-novalia-magic",
+      "bof1-snes-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://way78.com/sfc/1993/bof1/battle.html",
+      "https://way78.com/"
+    ]
+  }
+]

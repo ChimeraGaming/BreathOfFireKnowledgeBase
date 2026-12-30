@@ -16,6 +16,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - I/II event and spell references, III learning and form restoration, IV field geometry and Dragon Quarter GS texture-transfer notes.
 - I/II sprite and animation notes, III shop pricing and status checks, IV sprite/talk dispatch and Dragon Quarter inventory references.
 - I save-state formats, II original save consumers, III fishing trades and reprisals, IV steal/rewards and Dragon Quarter module-registration references.
+- I spell records and original rules, II magic/dragon arithmetic, III theft/drop and Fairy merchant paths, IV master counters and Dragon Quarter native-port checkpoints.
 
 ### Changed
 
@@ -23,6 +24,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Updated author credits and distinguished native-port safeguards from original-game behavior.
 - Explained II's differing encounter bases and III's master-byte ordering and zero-Zenny Mygas path through their original consumers.
 - Compared item-mask conventions, II's money-addition cap, III's escape-formula differences and IV's unresolved full-slot learning behavior with their sources.
+- Added USA release labels to the map editor index.
 
 ## 0.2.0 - 2026-12-30
 

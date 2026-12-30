@@ -20,6 +20,8 @@ Use the [version register](../releases/index.md), [format notes](../file-formats
 
 The [module reference](../file-formats/modules.md) distinguishes retained-symbol counts, generated section choices and runtime identity from function-body matching or complete game coverage.
 
+The [checkpoint reference](../save-data/checkpoints.md) pins the default BozoEngine dependency and separates host archives, optional dependency overrides and retail save/SOL formats.
+
 [prepare]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py
 [wrap]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py
 [license]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/LICENSE

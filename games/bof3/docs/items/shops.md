@@ -58,7 +58,7 @@ The shop's equip branch removes one purchased copy from inventory, attempts to a
 
 ## [1328] Remaining checks
 
-Fairy merchant stock generation, every shop-entry caller, unusual full/edited inventories, all region-specific stock changes and PSP comparisons still need separate evidence. Inventory capacity, total ownership and price-field width should not be treated as the same limit.
+The [Fairy merchant reference](../fairy-village/merchants.md) traces fixed catalogues and the room-level stock count. Every shop-entry caller, unusual full/edited inventories, all region-specific stock changes and PSP comparisons still need separate evidence. Inventory capacity, total ownership and price-field width should not be treated as the same limit.
 
 [Equipment and items](index.md) | [Fairy Village](../fairy-village/index.md) | [Manillo trades](../fishing/index.md#1705) | [Master index](../master-index.md)
 

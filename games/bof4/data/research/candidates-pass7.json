@@ -1,0 +1,90 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Master fields, counter readers, pupil selection or gift-call locators.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Master fields, counter readers, pupil selection or gift-call locators.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Master fields, counter readers, pupil selection or gift-call locators.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/master_faces.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/master_faces.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Portrait reader does not establish native giver callbacks; no image data fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Masters.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Masters.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Milestone/reward note, unresolved address roles and Tony H attribution.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://beto-b4.webnode.com.br/dicas-breath-of-fire-iv/localiza%C3%A7%C3%A3o%20dos%20mestres%20e%20suas%20skills/",
+    "canonicalUrl": "https://beto-b4.webnode.com.br/dicas-breath-of-fire-iv/localiza%C3%A7%C3%A3o%20dos%20mestres%20e%20suas%20skills/",
+    "result": "Selected entries inspected",
+    "statusCode": null,
+    "reason": "Two player-list entries compared; region and individual entry authors unstated.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bof4-beto-masters"
+  },
+  {
+    "originalUrl": "https://www.rrpg.jp/breath_of_fire_4/master.html",
+    "canonicalUrl": "https://www.rrpg.jp/breath_of_fire_4/master.html",
+    "result": "Unconfirmed candidate path unavailable",
+    "statusCode": null,
+    "reason": "Attempted path did not yield a verified IV guide; no resource promoted.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_IV/Masters",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_IV/Masters",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Direct guide retrieval failed; no unseen mechanics adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Existing editor source rechecked",
+    "statusCode": null,
+    "reason": "Fresh IV/V map and level query variants: no additional editing-capable project was confirmed among the checked results. Existing port scope retained.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

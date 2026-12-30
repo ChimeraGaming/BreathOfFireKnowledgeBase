@@ -49,6 +49,8 @@ The [inventory reference](inventory.md) adds live bag/key representations and na
 
 The [memory-card reference](containers.md) separates physical pages/ECC, directory allocation and extracted payloads. Page-level ECC is not evidence that any game-specific payload check is absent or understood.
 
+[Native-port checkpoints](checkpoints.md) have their own host archive, dependency version and restore scope. They do not establish original save/SOL serialization.
+
 Needed evidence includes recognized regional payloads, exact container boundaries, any original integrity fields, save/load round trips, raw inventory and story flags, SOL transfer fields and malformed-input behavior. The [research register](../research/index.md) preserves the distinction between inspected reader code and tested game behavior.
 
 [table]: https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt

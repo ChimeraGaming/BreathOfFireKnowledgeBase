@@ -21,7 +21,7 @@
 | StarryKnights; Ben Siron | Earlier GameFAQs research credited by the disassembly's provenance; original pages inaccessible in this review |
 | Fionordequester; Arceor_Koga | Forum walkthrough and related Reddit text, credited as separate accounts |
 | Nitrodon | Mechanics research credited by those walkthrough notes; no blanket attribution of every displayed value |
-| KWhazit | Spell research and translation comparisons, with Ben Siron's technical background credited separately |
+| KWhazit | Spell and battle-command research, translation comparisons and explicit uncertainties, with Ben Siron's technical background credited separately |
 | KingMike; Super Famicom Development Wiki | Preserved dictionary/text-control research and its host |
 | Barack Obama (VG Resource account); Random Talking Bush | [Archived sprite research](https://archive.vg-resource.com/printthread.php?tid=43428) and credited bsnes-rawpalettes viewer; viewer source and linked assets not inspected |
 | The_Fake_God; outsider and Zophar's Domain | Historical [state-editor announcements](../save-data/native-saves.md#1927); creator, announcement writer and host retain separate roles |

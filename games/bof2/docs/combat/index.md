@@ -51,7 +51,7 @@ No patch or modded image was retrieved. Patch compatibility, exact altered instr
 
 Complete damage and resistance formulas, action ordering, all enemy behavior conditions, reward/drop comparisons and SNES/GBA differences remain unverified here. Current readers, optional fixes and a rebalance mod each need their own version scope.
 
-The [spell metadata reference](spell-records.md) now traces description references, target setup and field/battle use gates. Displayed AP cost remains separate from actual execution cost and damage.
+The [spell metadata reference](spell-records.md) traces description references, target setup and field/battle use gates. The [magic damage reference](magic-damage.md) separately traces ordinary target rolls, Wisdom and resistance coefficients, ordered effect stages and dragon AP consumption. Displayed AP cost remains separate from ordinary execution cost and final HP application.
 
 [Shaman selection and bonus arithmetic](shaman-union.md) now trace the original combination lookup, coefficient origin, full-width multiplication, sign controls and selected application caps. The unused luck step remains separate from calculated bonus data.
 

@@ -14,6 +14,8 @@ The [mechanics notes](mechanics.md) and [village state/save layout](state.md) tr
 
 The [job, nickname and copy-request notes](jobs-and-names.md) connect saved jobs to visible workers, distinguish name padding from message termination, and trace the menu checks before a copy job begins.
 
+The [merchant reference](merchants.md) maps room settings to six fixed catalogues, explains the visible stock prefix and separates the first shopkeeper's role from supporting workers.
+
 ## [1802] Mechanics research queue
 
 | Research group | Questions to trace |

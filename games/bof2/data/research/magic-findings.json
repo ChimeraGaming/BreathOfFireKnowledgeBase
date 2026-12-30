@@ -1,0 +1,159 @@
+[
+  {
+    "id": "BOFII-049",
+    "subject": "Ordinary magic dispatch rerolls for each accepted target",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11155",
+    "observation": "code_024C0B uses nonnegative $28 as a single target, negative $8000 for six enemy positions $1400..$1680 spaced $80, and other negative selectors for four party positions $1000..$11E0 spaced $A0. Occupancy requires a nonzero first byte; party targets also require word +$44 nonnegative. Each accepted target calls loc_024C61 and adds Random() & 7 to base power.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "Loop bounds do not establish all possible fighter storage.",
+      "Random distribution/correlation and full selector producers remain unverified.",
+      "Live work records are distinct from persistent save records."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_024C0B; loc_024C61",
+    "address": "CPU 0xC24C0B"
+  },
+  {
+    "id": "BOFII-050",
+    "subject": "Original magic uses strict party Wisdom breakpoints and a separate enemy class table",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11208",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L143",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10606",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_definitive.c#L4"
+    ],
+    "observation": "Party target +$68 uses upper-exclusive thresholds 15,31,47,79,111,159,207 with coefficients 317,296,276,266,245,235,215,194. Enemy +$68 instead indexes eight coefficients 296,286,276,266,258,245,235,225 beginning at data_018FBD+8. The routine multiplies base plus random addition by the coefficient, takes product bits 8..23 and caps this intermediate at 999. Optional Bof2DeWisdom routes enemies through the party branch.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "No local enemy-class bounds check; classes 0..7 are the upstream-described ordinary range.",
+      "Formula assumes ordinary values without 16-bit intermediate overflow.",
+      "This intermediate is not final HP damage; optional replacement is separate."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank01H.asm; bank00L.asm",
+    "function": "loc_024C61; code_005D0D; Bof2DeWisdom",
+    "addresses": [
+      "CPU 0xC24C61; 0xC18FC5"
+    ]
+  },
+  {
+    "id": "BOFII-051",
+    "subject": "Magic postprocessing has ordered stages after its first cap",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11264",
+    "observation": "Ordinary magic calls loc_024D21, code_024D7B, code_024DCB and loc_024F74 in that order before writing target +$72. loc_024D21 adds floor(d/2) when caster +$6B bit 7 is set, then caps at 999. Later handlers can change the value again, including zeroing it.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "The caster state bit's complete meaning and producers remain unassigned.",
+      "Result field +$72 is not itself a traced HP subtraction.",
+      "A cap at one stage does not establish a universal final cap."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_024CD8; loc_024D21; code_024D7B; code_024DCB; loc_024F74",
+    "address": "CPU 0xC24CD8",
+    "offsets": [
+      "Caster +0x6B bit 7",
+      "Target +0x72"
+    ]
+  },
+  {
+    "id": "BOFII-052",
+    "subject": "Party element resistance counts three equipment matches with nonmultiplicative coefficients",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11524",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11405",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L143"
+    ],
+    "observation": "code_024E8C tests work $4A & $0F against item-row +$0C for equipment IDs at target +$58,+$5A,+$5C. Each matching piece adds two to Y. code_024DCB selects retained coefficients 256,208,176,144 over 256 for zero through three matches, truncates, and enforces 1..999. One item contributes at most one match regardless of matching bit count.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "Accessories are not counted by this loop, but may affect other paths.",
+      "Element bit names and every item compatibility rule not assigned here.",
+      "This handler's minimum/cap can be changed by subsequent exceptions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank01H.asm",
+    "function": "code_024E8C; code_024DCB; data_018FBD",
+    "addresses": [
+      "CPU 0xC24E8C; 0xC24DCB; 0xC18FBD"
+    ]
+  },
+  {
+    "id": "BOFII-053",
+    "subject": "Enemy element/trait handling prioritizes the first matching work bit",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11427",
+    "observation": "The enemy branch tests work $4A bits $01,$02,$04,$08,$10,$20,$40 in order and reads target +$5D masks. Depending on the first selected branch it leaves, halves, doubles or zeros the input. Exactly-zero work has its own mask-$01 half check. Halving truncates with minimum 1; doubling is a 16-bit shift without a local 999 cap. The accompanying chapter records the exact masks and branch priority.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "No untraced element/monster-type names assigned to the masks.",
+      "Mixed-bit behavior follows priority, not a combined multiplicative rule.",
+      "Later processing and complete trait producers remain untraced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_024DCB; loc_024DF3; loc_024E7B; code_024E85",
+    "address": "CPU 0xC24DF3"
+  },
+  {
+    "id": "BOFII-054",
+    "subject": "Dragon AP scaling halves both AP values before a fixed-point squared ratio",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11706",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10669",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10606",
+      "https://kwhazit.ucoz.net/trans/BoF2/magic.html"
+    ],
+    "observation": "loc_024FDC reads current AP +$4C and immediately clears it, then reads maximum AP +$4E. For 0<=current<=maximum<=511 and maximum>=2, q=floor(256*floor(current/2)/floor(maximum/2)), s=max(1,floor(q*q/256)), raw=floor(base*s/256), before element handling. The divide helper consumes only the low byte of its divisor; XBA follows the current-AP shift. With base 256/max 127, current AP 126/125/63 yield raw 256/246/61 as derived arithmetic examples.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "Domain is a mathematical boundary for the described byte operations, not a claimed gameplay AP cap.",
+      "Zero-divisor and altered/out-of-domain behavior are not represented by the simplified formula.",
+      "Examples were calculated from source operations, not observed in battles.",
+      "Group-selector relationship to the subsequent element call still needs caller tracing."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank00L.asm",
+    "function": "loc_024FDC; code_005D8F; code_005D0D",
+    "address": "CPU 0xC24FDC",
+    "offsets": [
+      "Caster current AP +0x4C; maximum AP +0x4E"
+    ]
+  },
+  {
+    "id": "BOFII-055",
+    "subject": "Three AP-scaled dragon entries and a neighboring fixed write are distinct",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L14032",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L11706"
+    ],
+    "observation": "CPU $C2:6028,$C2:602E,$C2:6034 load base powers 256, 512, 999 and jump to loc_024FDC. CPU $C2:603A instead writes 999 directly to $1472. loc_024FDC calls the element handler once and then stores one result to a selected target or occupied enemy positions in $1400..$1680; it does not call the ordinary target-Wisdom/random-addition path.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "Individual form/spell ID dispatch remains untraced.",
+      "A single pre-loop element call is not proof of per-enemy resistance recalculation.",
+      "Special direct-write entry must not inherit the generic AP formula."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_026028; loc_024FDC; loc_025025",
+    "addresses": [
+      "CPU 0xC26028; 0xC2602E; 0xC26034; 0xC2603A"
+    ]
+  }
+]

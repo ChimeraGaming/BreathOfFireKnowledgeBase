@@ -30,6 +30,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Module images and registration](../file-formats/modules.md) compare header endpoints, ELF32/BSS output, executable-boundary heuristics and retained symbols. The generic constructor helper and V scanner have an unresolved input-boundary relationship; native constructor/header semantics remain open.
 
+[Native-port checkpoints](../save-data/checkpoints.md) add the declared engine/tag boundary, host-byte archive, ordered sections and V cache restore paths. This does not resolve original saves or SOL transfer behavior. The translation repository's inspected tree supplies documentation/images rather than verified implementation source.
+
 <!-- findings -->
 
 ## [2503] Research gaps

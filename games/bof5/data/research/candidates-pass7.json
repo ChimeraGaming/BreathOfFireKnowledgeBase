@@ -1,0 +1,132 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_state.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_state.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "V checkpoint hook, tag, cache restore or default/override dependency wiring.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_main.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_main.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "V checkpoint hook, tag, cache restore or default/override dependency wiring.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "V checkpoint hook, tag, cache restore or default/override dependency wiring.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/CMakeLists.txt",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/CMakeLists.txt",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "V checkpoint hook, tag, cache restore or default/override dependency wiring.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine.json",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine.json",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "V checkpoint hook, tag, cache restore or default/override dependency wiring.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine_fetch.cmake",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine_fetch.cmake",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "V checkpoint hook, tag, cache restore or default/override dependency wiring.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/docs/save-states.md",
+    "canonicalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/docs/save-states.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "BozoEngine 0.7.93 tag source and license; no runtime or snapshot used.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bozo-checkpoint-reference"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/include/bozo/state.h",
+    "canonicalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/include/bozo/state.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "BozoEngine 0.7.93 tag source and license; no runtime or snapshot used.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bozo-checkpoint-reference"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/core/state.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/core/state.cpp",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "BozoEngine 0.7.93 tag source and license; no runtime or snapshot used.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bozo-checkpoint-reference"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/LICENSE",
+    "canonicalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/LICENSE",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "BozoEngine 0.7.93 tag source and license; no runtime or snapshot used.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bozo-checkpoint-reference"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/README.md",
+    "canonicalUrl": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/README.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "BozoEngine 0.7.93 tag source and license; no runtime or snapshot used.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "bozo-checkpoint-reference"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/dhverso/breath-of-fire-5-ps2-ptbr/git/trees/10cd5eace391b411114832bf423156620c9ee9e8?recursive=1",
+    "canonicalUrl": "https://api.github.com/repos/dhverso/breath-of-fire-5-ps2-ptbr/git/trees/10cd5eace391b411114832bf423156620c9ee9e8?recursive=1",
+    "result": "Pinned tree inspected",
+    "statusCode": null,
+    "reason": "Documentation/license/images found; implementation source not established. No assets downloaded.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "dhverso-ptbr"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original listing rechecked",
+    "statusCode": null,
+    "reason": "ISO editor/randomizer labels do not establish map-editing support; no package fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or repository-tree inspection",
+    "resourceId": "tony-bofdq-editor"
+  }
+]

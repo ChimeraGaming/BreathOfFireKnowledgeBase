@@ -1,0 +1,43 @@
+[
+  {
+    "id": "second-advent-gideon-drops",
+    "name": "gideon's garb: stealing, Charm and changing enemy state",
+    "author": "second_advent",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435",
+    "category": "Community discussions",
+    "versions": [
+      "Breath of Fire III PlayStation discussion; region and executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Original GameFAQs research explanation in post 2 answering KidKupo: stealing a different item need not remove the armor drop, and enemy state changes can affect its availability. The generic acquisition reference separately traces live rows, Charm/event writes, collection and inventory grant. GameFAQs is the host; second_advent wrote the inspected explanation.",
+    "verification": "partial",
+    "status": "archived discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original poster. GameFAQs is the host.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this discussion reference.",
+    "documentation": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435",
+    "limitations": [
+      "Post 2 and visible first-page context were inspected; the remaining discussion page was not reviewed.",
+      "Exact region, executable revision and post dates were not established from the relative date display; lastUpdate remains unknown.",
+      "The reported armor odds and HP-break trigger were not verified by this generic consumer trace.",
+      "No retail drop, theft, encounter or frequency was independently reproduced."
+    ],
+    "related": [
+      "bof3-decomp",
+      "glitch-bof3-notes",
+      "rrpg-bof3"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic216/00/steal.c#L69-L101",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_events.c#L16-L49",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1461-L1492",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_event_effects.c#L51-L60"
+    ]
+  }
+]

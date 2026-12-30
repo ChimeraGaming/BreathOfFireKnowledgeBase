@@ -1,0 +1,38 @@
+[
+  {
+    "id": "almars-bof3-village",
+    "name": "Rebuilding the Faerie Village Side Quest",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/PS1/Games/BreathofFireIII/FaerieVillage/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/faerievillage/",
+    "category": "Player mechanics references",
+    "versions": [
+      "PlayStation guide; regional revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Player reference describing village work, three merchant kinds and Speed/Ability choices. Its broad shop descriptions are compared with the inspected US record categories.",
+    "verification": "partial",
+    "status": "Available player guide",
+    "lastUpdate": null,
+    "license": "Original author copyright; no general reuse permission established. Linked rather than copied.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/faerievillage/",
+    "limitations": [
+      "No exact revision or page-update date was established.",
+      "Tentative culture explanations are not adopted as integer formulas.",
+      "No gameplay or complete compatibility test was performed."
+    ],
+    "related": [
+      "bof3-decomp",
+      "rrpg-fairy"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/faerievillage/",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1537-L1587"
+    ]
+  }
+]

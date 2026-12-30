@@ -133,7 +133,9 @@
       "https://rrpg.jp/breath_of_fire_3/basic.html",
       "https://rrpg.jp/breath_of_fire_3/magic.html",
       "https://rrpg.jp/breath_of_fire_3/skill.html",
-      "https://rrpg.jp/breath_of_fire_3/learn.html"
+      "https://rrpg.jp/breath_of_fire_3/learn.html",
+      "https://rrpg.jp/breath_of_fire_3/work.html",
+      "https://rrpg.jp/breath_of_fire_3/shop.html"
     ]
   },
   {
@@ -159,7 +161,8 @@
     "documentation": "https://rrpg.jp/breath_of_fire_3/community.html",
     "limitations": [
       "Treat rules as an attributed player-guide account until tested against a named release.",
-      "No underlying source functions or RNG implementation are provided."
+      "No underlying source functions or RNG implementation are provided.",
+      "Its exploration waits of 10/20/30 battles disagree with the inspected US source comparison of 6/12/18; no regional cause was demonstrated."
     ],
     "related": [
       "https://rrpg.jp/breath_of_fire_3/work.html"

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "DQ-053",
+    "subject": "V default dependency and inspected engine tag are separately identified",
+    "version": "V USA port d96abd4; declared BozoEngine 0.7.93, inspected tag 82209c15",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/CMakeLists.txt",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine.json",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/cmake/bozo_engine_fetch.cmake"
+    ],
+    "observation": "The default V configuration declares BozoEngine 0.7.93; its resolved tag source is 82209c15. BOZO_ENGINE_DIR permits an override.",
+    "method": "Read pinned engine and port source; compare declared dependency and serializer paths. No runtime or snapshot used.",
+    "confidence": "Source-defined host checkpoint behavior",
+    "limitations": [
+      "The release source archive/hash was not downloaded or verified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-054",
+    "subject": "Checkpoint header and scalar encoding belong to the host archive",
+    "version": "V USA port d96abd4; declared BozoEngine 0.7.93, inspected tag 82209c15",
+    "source": [
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/core/state.cpp",
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/include/bozo/state.h",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_main.cpp"
+    ],
+    "observation": "The file has BOZOSAVE, u32 version 1, u64 tag length and tag bytes. V supplies SLUS-20499. Scalar io uses native host bytes without endian conversion.",
+    "method": "Read pinned engine and port source; compare declared dependency and serializer paths. No runtime or snapshot used.",
+    "confidence": "Source-defined host checkpoint behavior",
+    "limitations": [
+      "Matching header/tag does not establish all section or cross-endian compatibility."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-055",
+    "subject": "Section order and exact consumption affect compatibility",
+    "version": "V USA port d96abd4; declared BozoEngine 0.7.93, inspected tag 82209c15",
+    "source": [
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/core/state.cpp",
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/include/bozo/state.h"
+    ],
+    "observation": "Named sections have counted names and u64 payload lengths. Reads enforce section bounds and complete consumption. Missing sections require an absent callback; duplicate registration names are rejected.",
+    "method": "Read pinned engine and port source; compare declared dependency and serializer paths. No runtime or snapshot used.",
+    "confidence": "Source-defined host checkpoint behavior",
+    "limitations": [
+      "No arbitrary archive or malformed input was tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-056",
+    "subject": "Snapshots use an engine safe point and typed continuations",
+    "version": "V USA port d96abd4; declared BozoEngine 0.7.93, inspected tag 82209c15",
+    "source": "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/docs/save-states.md",
+    "observation": "The design takes states at a dispatcher safe point without guest calls on the host stack. Pending nonserializable components can defer saving; typed continuation data replaces arbitrary saved C++ stacks.",
+    "method": "Read pinned engine and port source; compare declared dependency and serializer paths. No runtime or snapshot used.",
+    "confidence": "Source-defined host checkpoint behavior",
+    "limitations": [
+      "Other-game design examples are not V validation results."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-057",
+    "subject": "V section and texture-cache rebuilding have distinct roles",
+    "version": "V USA port d96abd4; declared BozoEngine 0.7.93, inspected tag 82209c15",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_state.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp"
+    ],
+    "observation": "Section bofdq calls audioState, texture state and VIF1/VU1 state. The texture hook saves backing data and clears decoded caches/CLUT slot descriptors on load. The V notice says GS registers are rebuilt by game writes.",
+    "method": "Read pinned engine and port source; compare declared dependency and serializer paths. No runtime or snapshot used.",
+    "confidence": "Source-defined host checkpoint behavior",
+    "limitations": [
+      "These are port choices, not retail-save or original-hardware state claims."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-058",
+    "subject": "Runtime load recovery differs from disk replacement",
+    "version": "V USA port d96abd4; declared BozoEngine 0.7.93, inspected tag 82209c15",
+    "source": [
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/docs/save-states.md",
+      "https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/runtime/core/state.cpp"
+    ],
+    "observation": "The design describes pre-load runtime recovery. writeFile separately writes a temporary file, closes, removes the old target and renames. In-memory cards do not prove every external resource is rewound.",
+    "method": "Read pinned engine and port source; compare declared dependency and serializer paths. No runtime or snapshot used.",
+    "confidence": "Source-defined host checkpoint behavior",
+    "limitations": [
+      "No transactional filesystem, SOL transfer or cross-build recovery was reproduced."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

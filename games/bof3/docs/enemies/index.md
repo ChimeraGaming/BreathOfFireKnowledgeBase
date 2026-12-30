@@ -14,6 +14,8 @@ The header gives separate IDs to repeated encounters: Nue `0x0D`/`0x0E`, Beyd `0
 
 ## [1403] Two drop rows
 
+The [acquisition reference](../items/steal-and-drops.md) follows these live rows through theft, Charm/event changes, collection, display and inventory insertion.
+
 Each enemy has two four-byte drop rows: an item halfword, rate index and flags byte. `Battle_RollEnemyDrops` considers both. Pilfer and Steal consider only the first. Successful stealing clears the first row's item and rate, preventing it from also dropping later. The second row remains separate. Sources: [layout][enemy], [drop routine][drops], [Steal][steal], [Pilfer][pilfer].
 
 For a nonzero item and rate, the drop succeeds when `chance[rate] >= (rand() & 255)`. Assuming a uniform masked byte:

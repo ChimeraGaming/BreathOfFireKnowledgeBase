@@ -1,0 +1,56 @@
+[
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
+    "canonicalUrl": null,
+    "result": "Fresh original Handbook request did not return readable body",
+    "statusCode": null,
+    "reason": "Ben Siron is credited through original researchers' references. Search snippets were not substituted for inspection of his formula text.",
+    "method": "Original-page retrieval and alternative-source comparison",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://andaplus.com/game/index.php/en/?catid=585&id=3078&view=article",
+    "canonicalUrl": null,
+    "result": "Alternative Ben Siron mirror route failed",
+    "statusCode": null,
+    "reason": "A changed site route was retried after earlier mirror barriers. Body completeness, guide revision and formula text remain unchecked.",
+    "method": "Original-page retrieval and alternative-source comparison",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://ngplus.net/index.php?/forums/topic/1006-breath-of-fire-2-defiance-of-fate/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/1006-breath-of-fire-2-defiance-of-fate/",
+    "result": "Read-only preservation returned the original opening discussion",
+    "statusCode": null,
+    "reason": "The preserved opening post identifies praetarius5018 and presents proposed changes. Later progress, package scope and implementation are not established by that proposal; no payload was retrieved.",
+    "method": "Original-page retrieval and alternative-source comparison",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gist.github.com/spiiin/5081d3698e5fd743fb53ac861d6b81d4",
+    "canonicalUrl": "https://gist.github.com/spiiin/5081d3698e5fd743fb53ac861d6b81d4",
+    "result": "Historical catalogue identifies a separate monster-editor lead",
+    "statusCode": null,
+    "reason": "spiiin's catalogue lists utility 1180 as Breath of Fire II Monster Editor, zanto, SNES/Windows. The listed game-specific category and name do not establish map editing or identity with themi2696's separate utilities.",
+    "method": "Fresh room/tile/map-editor searches and direct inspection of the named catalogue row",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/utilities/1180/",
+    "canonicalUrl": null,
+    "result": "Original utility listing inaccessible without HTTP status",
+    "statusCode": null,
+    "reason": "Follow-up to the zanto catalogue lead failed. Actual features, versions, source, license and package remain unchecked; not added as a confirmed directory resource.",
+    "method": "Original-page retrieval and alternative-source comparison",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/78812056?page=1",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/78812056?page=1",
+    "result": "Selected original discussion posts readable; later command post not inspected",
+    "statusCode": null,
+    "reason": "Accessible posts retain FionordeQuester's Nitrodon credit. A later command-formula search result was not treated as a reviewed post or used to prove Shot/Wake behavior.",
+    "method": "Original discussion read with a separate boundary for unread search-result text",
+    "checkedOn": "2026-12-30"
+  }
+]

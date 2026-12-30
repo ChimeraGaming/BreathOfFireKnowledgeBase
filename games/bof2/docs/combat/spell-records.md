@@ -32,7 +32,7 @@ KWhazit identifies the requirement as Mood and discusses targeting exceptions in
 
 The battle menu initially copies the stored cost at row +8. If byte +$0E bit $20 is set, it replaces the displayed value with the selected work record's current AP at +$4C. The field menu performs a corresponding substitution using its live AP fields. [Battle display](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8156), [field display](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L3770).
 
-A displayed current-AP value does not prove that the table's stored cost changed, nor does this path establish the damage or actual AP drain of every dragon transformation.
+A displayed current-AP value does not prove that the table's stored cost changed, nor does this path establish the damage or actual AP drain of every dragon transformation. The [separate dragon effect consumer](magic-damage.md#1286) now establishes AP clearing and selected integer arithmetic for its own entries.
 
 ## [1265] Keep source coordinates and interpretations explicit
 
@@ -42,6 +42,6 @@ The page also offers spell-specific exceptions and expressly credits Ben Siron's
 
 ## [1266] Remaining spell questions
 
-Full effect dispatch, targeting overrides, Mood updates, casting interruption, real AP deductions and damage/critical formulas still need separate traces. A flag used by a menu does not guarantee that every later execution path follows it. No original spell, battle or modified image was run here.
+Full effect dispatch, targeting overrides, Mood updates, casting interruption, ordinary AP deductions and critical formulas still need separate traces. Selected [magic-damage stages](magic-damage.md) now have original consumers, including a separately scoped dragon AP path. A flag used by a menu does not guarantee that every later execution path follows it. No original spell, battle or modified image was run here.
 
 [Combat index](index.md) | [Native event flags](../scripting/native-events.md) | [Table fields](../file-formats/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

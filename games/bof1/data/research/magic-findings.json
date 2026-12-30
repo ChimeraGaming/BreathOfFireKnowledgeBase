@@ -1,0 +1,116 @@
+[
+  {
+    "id": "BOFI-046",
+    "subject": "Spell rows expose flags, cost and level fields, with a separate host display fallback",
+    "version": "Breath of Fire I, SNES USA source target at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L40",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L434"
+    ],
+    "observation": "draw_magic selects CPU $8B:900C + spell_id*17 after rejecting IDs >=80. Source comments identify +8 bits 0/5/6/7 as multiple targets, fallen-target access, battle and field use; +9 supplies AP cost, +0A fire/ice label bits, +0E required level. Its BATTLE ONLY display also covers the case when both use bits are zero. Additional element labels are conditional on optional Definitive balance.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "Host reader bounds do not establish all original action IDs.",
+      "Labels and display fallbacks are not a complete execution-eligibility or element-effect trace.",
+      "Original targeting consumers are identified by upstream comments, not independently run."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c",
+    "function": "draw_magic",
+    "address": "CPU 0x8B900C",
+    "offsets": [
+      "Spell row +0x08; +0x09; +0x0A; +0x0E"
+    ]
+  },
+  {
+    "id": "BOFI-047",
+    "subject": "Counted spell lists and Bo/Ox learning exceptions are separate from rows",
+    "version": "Breath of Fire I, SNES USA source target at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L434",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/tools/defx/gen_balance.py#L155"
+    ],
+    "observation": "The reader uses the low byte at CPU $8B:AF80 + character_id*2 minus $80 modulo 256, reads the count at $8B:AF7F + that value and spell IDs at $8B:AF80 + that value. Ordinary live level +$4A is compared with spell +$0E; IDs 1 and 3 bypass it. Upstream identifies original field comparisons $80:E0BD/$80:E0C1 and battle comparisons $83:CAA9/$83:CAAD; optional balance changes those exceptions.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "This low-byte reader does not establish a general 16-bit pointer format.",
+      "ID meanings and offsets are USA SNES scoped.",
+      "No altered or original spell list was executed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c; tools/defx/gen_balance.py",
+    "function": "draw_magic; OPS",
+    "addresses": [
+      "CPU 0x8BAF80",
+      "CPU 0x80E0BD; 0x80E0C1; 0x83CAA9; 0x83CAAD"
+    ]
+  },
+  {
+    "id": "BOFI-048",
+    "subject": "Battle special-command routing and level-up announcements use separate consumers",
+    "version": "Breath of Fire I, SNES USA source target at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L449",
+    "observation": "Upstream identifies CPU $83:CB8B as the battle ability-slot table: Ryu dragons, Gobi fish, Karn fusions, Mogu Dig, others magic. BofDeMoguMagic is a replacement route. The same source identifies original $83:D4A1 as naming learned spells only for Nina/Deis through $8B:BDEC; its replacement searches altered lists.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "Original identities are the upstream researcher's annotations.",
+      "A command-table entry is not a complete form/effect dispatcher.",
+      "Announcement conditions must not be substituted for learned-list eligibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance.c",
+    "function": "BofDeMoguMagic; BofDeLearnMsg",
+    "addresses": [
+      "CPU 0x83CB8B; 0x83D4A1; 0x8BBDEC"
+    ]
+  },
+  {
+    "id": "BOFI-049",
+    "subject": "Original status thresholds differ from optional rebalance operands",
+    "version": "Breath of Fire I, SNES USA source target at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance_data.c",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/tools/defx/gen_balance.py#L149"
+    ],
+    "observation": "kBofDeOps annotates original CMP thresholds 6 and 4 at CPU $84:D5A5 and $84:D5CE, replaced by 12 and 8. The source describes success when random low nibble is below the threshold. Under uniform low-nibble values, original rates are 6/16 and 4/16; replacements are 12/16 and 8/16. gen_balance reads original and patched operands separately.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "Threshold-selection branch, complete affected status list and exceptions not traced.",
+      "Random distribution and correlations not measured.",
+      "Agreement with historical 37.5%/25% reports does not prove every Wisdom condition."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance_data.c; tools/defx/gen_balance.py",
+    "function": "kBofDeOps; OPS",
+    "addresses": [
+      "CPU 0x84D5A5; 0x84D5CE"
+    ]
+  },
+  {
+    "id": "BOFI-050",
+    "subject": "Defend-gated magic reduction and caster-Wisdom scaling must retain option boundaries",
+    "version": "Breath of Fire I, SNES USA source target at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L398",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L910"
+    ],
+    "observation": "Original guard at CPU $84:D21D loads target +$78, compares with 4 and branches. Upstream identifies the subsequent cut as 220/256 for defending targets; optional BofDeMagicCut sends every magic hit through it. BofDeWisdom optionally changes base damage at $84:D1F1; original guarded instructions store X into $0F14 and $0000.",
+    "method": "Pinned source and selected instruction consumers inspected; arithmetic examples are derived, not battle tests.",
+    "confidence": "High for the cited source behavior; complete gameplay and regional equivalence not established",
+    "limitations": [
+      "220/256 is the source's description of one step, not a complete damage formula.",
+      "Optional INT scaling is not presented as original behavior.",
+      "No original or modified battle case tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_debalance.c; recomp/bank04.cfg",
+    "function": "BofDeMagicCut; BofDeWisdom",
+    "addresses": [
+      "CPU 0x84D21D; 0x84D1F1"
+    ]
+  }
+]

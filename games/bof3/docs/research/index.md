@@ -20,6 +20,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Reprisals and Counter](../combat/reprisals.md) follow party/enemy eligibility, reply scheduling, temporary flags and selected story overrides. [Status and hit checks](../combat/status-application.md) cover the separate resistance and physical-accuracy paths.
 
+[Stealing and battle drops](../items/steal-and-drops.md) separate action-time theft, live item-rate changes, the reward list and later inventory writes. [Fairy merchant stock](../fairy-village/merchants.md) connects room settings and development to six fixed catalogues.
+
 <!-- findings -->
 
 ## [2503] Next research tasks

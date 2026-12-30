@@ -1,0 +1,104 @@
+[
+  {
+    "id": "BOFIV-063",
+    "subject": "Apprenticeship and pupil selection use separate fields",
+    "version": "IV PS1 US tracker 8906ac0; other note/player revisions scoped separately",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Masters.md"
+    ],
+    "observation": "Master is u8 character-record +0x84. The tracker scans six indices at 0x8011AD88, separate from the battle-order list. The Lyta fragment compares a record master with Gyosil ID 6.",
+    "method": "Read pinned source and attributed notes; compare fields and reader behavior. No game experiment.",
+    "confidence": "Source observation with native/host limits",
+    "limitations": [
+      "Complete prerequisite loops and native eligibility remain unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-064",
+    "subject": "Meeting bits and progress bytes use different indexing",
+    "version": "IV PS1 US tracker 8906ac0; other note/player revisions scoped separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+    "observation": "Meeting bits start at 0x8011B6A0. Progress base 0x8011B6A1 is indexed by one-based master ID, so ID 1 progress is 0x8011B6A2. The reader treats 0xFF as done.",
+    "method": "Read pinned source and attributed notes; compare fields and reader behavior. No game experiment.",
+    "confidence": "Source observation with native/host limits",
+    "limitations": [
+      "Native update paths and complete overlay identity remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-065",
+    "subject": "Next-reward display distinguishes known skills from items",
+    "version": "IV PS1 US tracker 8906ac0; other note/player revisions scoped separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+    "observation": "master_next skips known skills through the shared bitset, but does not skip item entries by that test. master_met can accept a current pupil as host display evidence when the meeting bit is absent.",
+    "method": "Read pinned source and attributed notes; compare fields and reader behavior. No game experiment.",
+    "confidence": "Source observation with native/host limits",
+    "limitations": [
+      "Display fallback does not prove the native flag or complete reward processing."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-066",
+    "subject": "Counter readers aggregate distinct record shapes",
+    "version": "IV PS1 US tracker 8906ac0; other note/player revisions scoped separately",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin"
+    ],
+    "observation": "The tracker sums thirty fishing u16 values, population-counts eight species words, scans twenty faerie records and counts active inventory ID/quantity pairs. The latter does not sum quantities or deduplicate IDs.",
+    "method": "Read pinned source and attributed notes; compare fields and reader behavior. No game experiment.",
+    "confidence": "Source observation with native/host limits",
+    "limitations": [
+      "Host scan bounds and its u16 level read do not establish universal native types or capacities."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-067",
+    "subject": "Reward note leaves callback roles unresolved and credits Tony H",
+    "version": "IV PS1 US tracker 8906ac0; other note/player revisions scoped separately",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Masters.md",
+    "observation": "The note describes 24-byte reward tables with four two-byte references and unexplained address data. It credits Tony H for Momo milestones at AREAS002.EMI +0x89160.",
+    "method": "Read pinned source and attributed notes; compare fields and reader behavior. No game experiment.",
+    "confidence": "Source observation with native/host limits",
+    "limitations": [
+      "No alias expansion, milestone width or trailing callback role is inferred."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-068",
+    "subject": "Additional lists narrow two milestone omissions",
+    "version": "IV PS1 US tracker 8906ac0; other note/player revisions scoped separately",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Masters.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin",
+      "https://beto-b4.webnode.com.br/dicas-breath-of-fire-iv/localiza%C3%A7%C3%A3o%20dos%20mestres%20e%20suas%20skills/"
+    ],
+    "observation": "The tracker and Beto-b4 list include Lyta level-35 Benediction and Kahn Focus at 300/Shout at 400. The note lists three Lyta milestones and calls Kahn 400 apparently empty.",
+    "method": "Read pinned source and attributed notes; compare fields and reader behavior. No game experiment.",
+    "confidence": "Source observation with native/host limits",
+    "limitations": [
+      "Player-list region and entry authors are unstated; the native giver loop remains unverified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-069",
+    "subject": "Master insertion locator is not a complete giver trace",
+    "version": "IV PS1 US tracker 8906ac0; other note/player revisions scoped separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "observation": "US notes list MASTER caller 0x801ACDFC reaching SKILL_ADD 0x80194DA8. The complete giver-return loop is not supplied here.",
+    "method": "Read pinned source and attributed notes; compare fields and reader behavior. No game experiment.",
+    "confidence": "Source observation with native/host limits",
+    "limitations": [
+      "Result handling, full-slot behavior and item insertion need original consumers."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

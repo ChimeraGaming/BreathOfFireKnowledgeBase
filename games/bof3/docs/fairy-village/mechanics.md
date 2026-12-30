@@ -56,11 +56,15 @@ The culture threshold table is `15, 18, 21, 24, 27, 30, 40`. Job progress expose
 
 Merchant rooms are type 5. A level of zero initializes to 1 and stamps the room timer. For an already initialized room with workers, the interval is `max(5, 6*style + 12 - sum(rosterByte7))`. Whole intervals since its timer increase the level, subject to culture plus 4, and the timer resets to `B`. The source stores the intermediate level as a byte before its final comparison. [Source: merchant routine](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L305-L385).
 
+The [merchant stock reference](merchants.md) connects this level to the displayed item count and maps Speed/Ability plus Weapons/Items/Handyman to stock rows 17 through 22.
+
 Music rooms are type 11. A level of zero initializes to 5. With workers, later progress uses integer `(B - roomTimer)/(6 - workerCount)`, then clamps to the culture-dependent cap. Ordinary room assignment permits at most three workers. The culture-indexed caps are `8, 13, 17, 21, 25, 29, 33, 39`. This describes selection/progression metadata only; no music is supplied or reproduced here. [Source: room progression](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L549-L629), [cap table](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L676).
 
 ## [1827] Exploration states and random draws
 
 Explorer rooms are type 9. Their subtype makes the trip take 6, 12, or 18 battles from the worker's anchor. Before the deadline, record state is 1. Once it is reached, a record below state 2 is resolved. The first roll tests loss using `tripFactor = 2*subtype + 1` and `chance = tripFactor * (10 - rosterByte5)`, stored as a byte. A threatened last fairy is retained and given the empty-result state instead. [Source: trip resolution](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L388-L445).
+
+RRPG's Japanese [job guide](https://rrpg.jp/breath_of_fire_3/work.html) instead lists 10, 20 and 30 battles. The checked US comparison uses `(subtype + 1) * 6`. This is a documented source disagreement; no Japanese executable or retail timing was checked to establish a regional cause.
 
 Both trip rolls take a masked seven-bit value and subtract 100 only when it is above 100. Values 1 through 27 therefore have two preimages; this is not a uniform 0 through 99 roll. If the surviving worker's next folded roll is below the subtype threshold `65, 55, 15`, state becomes 3; otherwise it becomes 2. The reward handler explicitly treats state 3 as finding nothing and state 2 as an item attempt. Do not describe the threshold values as direct success percentages despite the header's naming. [Source: reward handling](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L421-L487).
 

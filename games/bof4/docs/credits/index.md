@@ -7,6 +7,8 @@ The game and its original code, art, text and other assets belong to Capcom and 
 | Contributor | Work used in this guide |
 | --- | --- |
 | Red Herring, glitch-in-the-herring | IV mechanics and data notes; save layout/name research; EMI text editor and save-editor source |
+| Tony H, as named in Red Herring's footnote | Momo milestone location; no unverified alias expansion |
+| Beto-b4 Dicas de Games | Inspected player-list host; individual entry authors and regional scope unstated |
 | plaught-armor | Odin recompilation, disc-file and overlay research, graphics and architecture documentation |
 | lionheartuk and puggsoy | Original February 2015 model/texture discussion, preserved from ZenHAX by ResHax |
 | rages4calm | C++ recompilation, release/support documentation and later technical consolidation |

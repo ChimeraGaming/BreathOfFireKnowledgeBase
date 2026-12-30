@@ -1,0 +1,177 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/commu01_07.h",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_object.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_object.c",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/shop.c",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the named original-source consumers and tables; Raúl Correia and contributors retain credit. No original game file or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "result": "Relevant source and reference sections read",
+    "statusCode": null,
+    "reason": "Read the attributed Japanese job reference; retained its expedition timing disagreement without inventing a regional explanation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-fairy",
+    "method": "Pinned source retrieval and direct original-reference reading"
+  },
+  {
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/PS1/Games/BreathofFireIII/FaerieVillage/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/faerievillage/",
+    "result": "Readable original guide with normalized lower-case destination",
+    "statusCode": null,
+    "reason": "Reviewed merchant and village descriptions; credited Almar's Guides and kept tentative explanations separate from source formulas.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "almars-bof3-village",
+    "method": "Direct web retrieval"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3739",
+    "canonicalUrl": null,
+    "result": "Direct retrieval unavailable in this check",
+    "statusCode": null,
+    "reason": "Fresh original-route attempts failed; accessible RRPG, Almar and pinned source supplied the published evidence instead. No claims adopted from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Web search followed by original and alternative references"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3740",
+    "canonicalUrl": null,
+    "result": "Direct retrieval unavailable in this check",
+    "statusCode": null,
+    "reason": "Fresh original-route attempts failed; accessible RRPG, Almar and pinned source supplied the published evidence instead. No claims adopted from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Web search followed by original and alternative references"
+  },
+  {
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "canonicalUrl": null,
+    "result": "Direct retrieval unavailable in this check",
+    "statusCode": null,
+    "reason": "Fresh original-route attempts failed; accessible RRPG, Almar and pinned source supplied the published evidence instead. No claims adopted from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Web search followed by original and alternative references"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/fairy.html",
+    "canonicalUrl": null,
+    "result": "Direct retrieval unavailable in this check",
+    "statusCode": null,
+    "reason": "The guessed RRPG path was not usable; following its actual navigation recovered community.html and work.html.",
+    "checkedOn": "2026-12-30",
+    "method": "Web search followed by original and alternative references"
+  },
+  {
+    "originalUrl": "https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough02.txt",
+    "canonicalUrl": "https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough02.txt",
+    "result": "Different document; excluded from merchant evidence",
+    "statusCode": null,
+    "reason": "The attempted numbered preservation identifies EternalSpirit's Enemy Skill FAQ, rather than the sought village guide. Its formulas were not reviewed or promoted.",
+    "checkedOn": "2026-12-30",
+    "method": "Alternative preservation route and title/author check"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/",
+    "result": "Existing map experiment reidentified; no new editor confirmed",
+    "statusCode": null,
+    "reason": "Fresh compact-title and level-editor searches returned the previously documented experiment and general port catalogues. No additional editing-capable project was confirmed among the checked results.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "reddit-custom-dungeon",
+    "method": "Fresh title variants and level-editor queries; existing reviewed evidence comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/README.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/README.md",
+    "result": "Existing editor scope and editing support rechecked",
+    "statusCode": null,
+    "reason": "The pinned README identifies US PlayStation SLUS-00422; the editor document describes terrain, cell, tile and actor editing through project/output files. No game data or tool runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "Connected GitHub source retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "result": "Existing editor scope and editing support rechecked",
+    "statusCode": null,
+    "reason": "The pinned README identifies US PlayStation SLUS-00422; the editor document describes terrain, cell, tile and actor editing through project/output files. No game data or tool runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "Connected GitHub source retrieval"
+  }
+]

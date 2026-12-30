@@ -4,6 +4,8 @@ Compare weight, element and special effects as well as Power or Defense. A stron
 
 This is a selected reference for US PlayStation `SLUS-00422`, based on the source reconstruction at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It is not a complete catalogue or a retail playthrough. PSP, Japanese and PAL data need separate checks.
 
+Read [stealing and battle drops](steal-and-drops.md) for immediate theft, Pilfer damage, Charm/event state, collected rewards and inventory insertion.
+
 ## [1301] Choosing equipment
 
 There are six equipment slots: weapon, shield, helmet, body armor and two accessories. Weapons add Power; shield, helmet and body rows add Defense. Each equipped row's weight subtracts from current Agility before its special bonuses apply, including accessory weight. The ordinary stat helper bounds adjusted values to `0..999`. Sources: [weapon/stat helpers][modifiers], [armor][armor], [accessories][accessories].

@@ -4,10 +4,10 @@ Section numbers belong to the IV guide. A number such as 1900 does not point to 
 
 <!-- chapters -->
 
-Further references: [0740 Text banks](file-formats/text.md), [1020 Field actors and sprite banks](graphics/sprites.md), [1240 Poison and regeneration](combat/status.md), [1260 Skill learning](combat/learning.md), [1280 Combo state](combat/combos.md), [1290 Rewards, steal and drops](combat/rewards.md), [1920 Save origins](save-data/origins.md), [1940 Active/inactive inventory](save-data/inventory.md), [2020 NPC talk and shops](scripting/talk.md).
+Further references: [0740 Text banks](file-formats/text.md), [1020 Field actors and sprite banks](graphics/sprites.md), [1240 Poison and regeneration](combat/status.md), [1260 Skill learning](combat/learning.md), [1280 Combo state](combat/combos.md), [1290 Rewards, steal and drops](combat/rewards.md), [1600 Master state and counters](masters/index.md), [1920 Save origins](save-data/origins.md), [1940 Active/inactive inventory](save-data/inventory.md), [2020 NPC talk and shops](scripting/talk.md).
 
 ## Not yet covered
 
-A full walkthrough, equipment/enemy catalogs, masters, fishing, dragon forms, the fairy settlement and complete event/AI documentation are not yet consolidated here. Existing technical foundations and their gaps are listed in [research](research/index.md).
+A full walkthrough, equipment/enemy catalogs, complete master rewards/prerequisites, fishing, dragon forms, the fairy settlement and complete event/AI documentation are not yet consolidated here. Existing technical foundations and their gaps are listed in [research](research/index.md).
 
 Use [search](search.md) for source filenames, addresses, project names and section numbers. [Return to the introduction](index.md).
