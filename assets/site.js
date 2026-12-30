@@ -33,7 +33,7 @@ if(artworkRegion){
     const src=sourceFor(record);
     frame.replaceChildren();
     if(src){
-      const img=document.createElement('img');img.src=src;img.alt=card.querySelector('.game-card-title').textContent+' - '+caption;img.width=record.width;img.height=record.height;img.loading='lazy';img.decoding='async';img.dataset.artworkRegion=record.region;frame.append(img);
+      const img=document.createElement('img');img.src=src;img.alt=card.querySelector('.game-card-title').textContent+' - '+caption;img.width=record.width;img.height=record.height;img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.dataset.artworkRegion=record.region;frame.append(img);
     }else{
       const note=document.createElement('span');note.className='art-placeholder';note.textContent='Artwork source below.';frame.append(note);
     }

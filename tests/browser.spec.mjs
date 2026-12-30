@@ -77,6 +77,13 @@ test('series index links each researched game to its own guide',async({page,base
   await expect(page.getByRole('heading',{level:2,name:'Browse the games',exact:true})).toBeVisible();
   const entries=page.locator('ul#game-index > li');
   await expect(entries).toHaveCount(games.length);
+  const covers=entries.locator('.art-frame img');
+  await expect(covers).toHaveCount(games.length);
+  for(const cover of await covers.all()){
+    await cover.scrollIntoViewIfNeeded();
+    await expect.poll(()=>cover.evaluate(img=>img.complete&&img.naturalWidth>0),{timeout:20000}).toBe(true);
+  }
+  await page.evaluate(()=>scrollTo(0,0));
   const mapTable=page.getByRole('table',{name:'Map editors by game'});
   await expect(mapTable.getByRole('columnheader')).toHaveText(['Game','Map editor','Description']);
   await expect(mapTable.getByRole('row')).toHaveCount(games.length+1);
