@@ -27,6 +27,14 @@ The bot's general flag handler addresses story words from `0x00766AC0`, using wo
 | Job formulas and progression timing | Not established from an original routine in this pass |
 | Exact save/SOL persistence | Requires the colony structures and transfer calls |
 
-A public script can help locate the next source question without proving all the surrounding mechanics. No colony simulator, reconstruction, job formula or copied colony map is supplied.
+A public script can help locate the next source question without proving all the surrounding mechanics.
+
+## [1804] Reports about parallel laboratories
+
+December 14, 2010 posts 35 and 37 describe separate item-research progress for each laboratory. Post 37 attributes speed to the assigned ants' combined INT and describes rebuilding a laboratory to repeat its item rewards. Neither post supplies a timing formula or identifies a disc revision. [Preserved discussion][labs].
+
+The original posts are credited to IDs `IB2bLJ0i` and `ludtU6tS`; 家庭用ゲームNEWS！ preserves them. Its June 2011 publication date is distinct from the posts' dates. This is player evidence, with the original progress counters and reset calls still unidentified.
 
 [Ranking and SOL](../combat/ranking-and-sol.md) | [Research](../research/index.md) | [Master index](../master-index.md)
+
+[labs]: https://famicom.doorblog.jp/archives/50299457.html

@@ -1,0 +1,198 @@
+[
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "Article text, reproduced publisher statements and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-ascii-account-notice",
+    "name": "DMM test-account notice preserved by ASCII",
+    "author": "ちゅーやん (writer); ASCII.jp (publication); Capcom official account (reproduced notice)",
+    "originalUrl": "https://ascii.jp/elem/000/001/098/1098096/",
+    "canonicalUrl": "https://ascii.jp/elem/000/001/098/1098096/",
+    "category": "Service history and technical references",
+    "versions": [
+      "December 2015 account instructions for the forthcoming public test"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Contemporary reproduction of the account notice, separating the earlier COG test from the forthcoming DMM route.",
+    "lastUpdate": "2015-12-25",
+    "documentation": "https://ascii.jp/elem/000/001/098/1098096/",
+    "limitations": [
+      "lastUpdate is the dated article publication, not a client or server build timestamp.",
+      "The original tweet was not recovered directly; no production-provider migration or earlier-test data transfer is certified."
+    ],
+    "evidence": [
+      "https://ascii.jp/elem/000/001/098/1098096/"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "Article text, reproduced publisher statements and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-gapsis-character-id",
+    "name": "Closure report identifying the displayed character code",
+    "author": "GAPSIS editorial staff (report and publication); Capcom (announced closure)",
+    "originalUrl": "https://www.gapsis.jp/2017/07/bof6-end.html",
+    "canonicalUrl": "https://www.gapsis.jp/2017/07/bof6-end.html",
+    "category": "Service history and technical references",
+    "versions": [
+      "July 2017 closure reporting"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Dated report distinguishing the displayed friend/character code from login and store identities.",
+    "lastUpdate": "2017-07-28",
+    "documentation": "https://www.gapsis.jp/2017/07/bof6-end.html",
+    "limitations": [
+      "lastUpdate is the dated article publication, not a client or server build timestamp.",
+      "Web retrieval failed, but the complete relevant text and byline were read through a direct HTML request.",
+      "No client, private identifier or current account-recovery service was accessed."
+    ],
+    "evidence": [
+      "https://www.gapsis.jp/2017/07/bof6-end.html"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "Article text, reproduced publisher statements and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-update-chapter6",
+    "name": "March 2016 chapter 6 implementation report",
+    "author": "maru (report); 4Gamer (publication); Capcom (reproduced announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160324084/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160324084/",
+    "category": "Service history and technical references",
+    "versions": [
+      "24 March 2016 service update"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Reported implementation of story chapter 6, kept separate from a binary revision.",
+    "lastUpdate": "2016-03-24",
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160324084/",
+    "limitations": [
+      "lastUpdate is the dated article publication, not a client or server build timestamp.",
+      "No complete patch manifest, client revision or content file was supplied."
+    ],
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160324084/"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "Article text, reproduced publisher statements and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-update-ver11",
+    "name": "Ver.1.1 community-system implementation report",
+    "author": "Junpoco (report); 4Gamer (publication); Capcom (reproduced announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160428021/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160428021/",
+    "category": "Service history and technical references",
+    "versions": [
+      "27 April 2016 Ver.1.1 service update"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Dated group/chat implementation notice, including the thirty-member limit.",
+    "lastUpdate": "2016-04-28",
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160428021/",
+    "limitations": [
+      "lastUpdate is the dated article publication, not a client or server build timestamp.",
+      "The update date is April 27; the article date is April 28.",
+      "The label is not a verified operating-system client version."
+    ],
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160428021/"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "Article text, reproduced publisher statements and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-update-base60",
+    "name": "May 2016 base-level and dragon-growth report",
+    "author": "早苗月 ハンバーグ食べ男 (report); 4Gamer (publication); Capcom (reproduced announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160517030/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160517030/",
+    "category": "Service history and technical references",
+    "versions": [
+      "17 May 2016 service update"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Published base-level cap change and separately described dragon-growth items.",
+    "lastUpdate": "2016-05-17",
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160517030/",
+    "limitations": [
+      "lastUpdate is the dated article publication, not a client or server build timestamp.",
+      "The report does not supply a complete EXP formula or later cap history."
+    ],
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160517030/"
+    ]
+  },
+  {
+    "verification": "partial",
+    "status": "Historical reference",
+    "license": "Article text, reproduced publisher statements and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "id": "bof6-update-chapter8",
+    "name": "October 2016 chapter and crafting implementation report",
+    "author": "S.K.Y (report); 4Gamer (publication); Capcom (reproduced announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "category": "Service history and technical references",
+    "versions": [
+      "18 October 2016 service update"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Chapter 8 implementation and completion/material gates for a smith weapon family.",
+    "lastUpdate": "2016-10-18",
+    "documentation": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "limitations": [
+      "lastUpdate is the dated article publication, not a client or server build timestamp.",
+      "Narrative marketing and item descriptions do not identify internal flags, drop records or client builds."
+    ],
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20161018071/"
+    ]
+  }
+]

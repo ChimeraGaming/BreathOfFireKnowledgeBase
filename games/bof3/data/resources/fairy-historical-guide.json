@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fraundorf-bof3-faq-preserved",
+    "name": "Fritz Fraundorf's Breath of Fire III FAQ",
+    "author": "Fritz Fraundorf",
+    "originalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5126",
+    "canonicalUrl": "https://www.mogelpower.de/cheats/loesung.php?id=5126",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation-era FAQ; executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "MogelPower preserves version 4.2. lastUpdate is its stated July 6, 1998 revision date, not the host's update.",
+    "verification": "partial",
+    "status": "Preserved historical guide",
+    "lastUpdate": "1998-07-06",
+    "license": "Copyright 1998 Fritz Fraundorf. Permits unchanged, credited noncommercial distribution; restricts use as source material for other FAQs without permission.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.mogelpower.de/cheats/loesung.php?id=5126",
+    "limitations": [
+      "Header, selected Jobs text and disclaimer inspected; full guide not verified.",
+      "Original Cosmo Canyon homepage inaccessible; host is not author.",
+      "No regional or PSP equivalence established."
+    ],
+    "related": [
+      "bof3-decomp",
+      "rrpg-fairy"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.mogelpower.de/cheats/loesung.php?id=5126"
+    ]
+  }
+]

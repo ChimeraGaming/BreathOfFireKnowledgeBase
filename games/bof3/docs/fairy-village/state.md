@@ -48,6 +48,8 @@ The construction counter is reached through the source's pointer from job progre
 
 The record for index `i` begins at payload `0xCF0 + 8*i`, with `0 <= i < 60`.
 
+The [gift save/load trace](gifts.md#1813) shows that serialization carries both these anchors and the shared battle word. [Ordinary rest helpers](gifts.md#1812) use a separate master streak and do not reset the gift operands.
+
 | Record offset | Type | Meaning and limits |
 | --- | --- | --- |
 | `+0` | `u8` | `active`; zero is inactive |

@@ -1,0 +1,52 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "result": "Original action and cleanup callers inspected",
+    "statusCode": 200,
+    "reason": "Read direct action-table indexing, menu backtracking, next-round per-actor reservation return, whole-round command path and outcome cleanup/continuations. Raw bank02L and bank02H source requests returned 200. Outcome-flag names and all escape callers remain open.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-disassembly"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
+    "canonicalUrl": null,
+    "result": "Original Handbook route still unavailable",
+    "statusCode": null,
+    "reason": "The direct original URL failed again; the separately inspected preservation provides selected header and combat overview, not a complete verification of all formulas.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "canonicalUrl": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "result": "Selected original header and combat overview recovered",
+    "statusCode": null,
+    "reason": "Read the author/maintainer header, edition date and selected combat/action overview. The uploader and host retain separate roles. No guide package was downloaded.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-siron-handbook"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-ii/faqs/1817914-f.html",
+    "canonicalUrl": null,
+    "result": "Alternative original-guide route unavailable",
+    "statusCode": null,
+    "reason": "The indexed cless alvein collaboration guide could not be read directly. No cancellation, item or action rules were adopted from its search excerpt.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gesato.com/sfc/bof2/koneta.html",
+    "canonicalUrl": "https://gesato.com/sfc/bof2/koneta.html",
+    "result": "Japanese SFC experiment notes inspected as an alternative",
+    "statusCode": null,
+    "reason": "The actual page separates observed tests, tentative damage approximations and unresolved addresses. Its action/item and equipment remarks do not label the checked USA reservation callers or establish regional differences. Exact revision and individual author credit remain unchecked, so it stays a candidate.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://retrohackers.net/utility-details.php?id=1799",
+    "canonicalUrl": "https://retrohackers.net/utility-details.php?id=1799",
+    "result": "Historical editor listing inspected; map editing not established",
+    "statusCode": null,
+    "reason": "The actual v1.3 listing credits Tony Hedstrom and technical contributors Maeson, praetarius5018 and ThegreatBen. Its starting-stat, spell, equipment, cooking, shop and acquisition features do not establish map geometry editing. The listing's release-date field differs from its embedded v1.3 update date; current Code Hut versions and binary behavior remain separate.",
+    "checkedOn": "2026-12-30"
+  }
+]

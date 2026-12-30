@@ -60,6 +60,8 @@ Red Herring separately locates Defender's Barrier trigger at `BTLMOVE.EMI` file 
 
 [Inventory records](../save-data/inventory.md) describe stored goods, [battle rewards](../combat/rewards.md) describe a separate acquisition path, [Master rewards](../masters/index.md) include variable item IDs, and [Fairy Village crops](../fairy-village/index.md) have their own recipe and timing state.
 
+The [armor-consumer reference](armor-consumers.md) adds the original dispatch range, halfword Wisdom stores and Midas' damage-to-payout arithmetic. It does not resolve automatic-spell scheduling.
+
 The smith note labels part of its junk-source list as wiki information not checked in code. Exact junk drops, input validation, complete armor-trigger ordering and non-USA equivalents remain open. The port's optional restored-shop stock and prices are separate changes, not original smith behavior.
 
 [Research](../research/index.md) | [Source credits](../credits/index.md) | [Master index](../master-index.md)

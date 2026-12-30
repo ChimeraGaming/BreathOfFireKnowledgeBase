@@ -12,7 +12,7 @@
     "platforms": [
       "Unspecified"
     ],
-    "description": "Original player count report and relevant visible replies; its ring counts differ from the checked US source table.",
+    "description": "Original player count report and relevant visible replies; its ring counts differ from the checked US source table. A later reply by an account now shown as deleted reports Spirit Ring at 500 or more.",
     "verification": "partial",
     "status": "Historical discussion",
     "lastUpdate": null,
@@ -29,7 +29,8 @@
     ],
     "verifiedOn": "2026-12-30",
     "evidence": [
-      "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/"
+      "https://www.reddit.com/r/breathoffire/comments/mky18p/bof3_gift_shop_i_counted_how_many_battles_you/",
+      "https://www.reddit.com/r/breathoffire/comments/mky18p/comment/ljly44v/"
     ]
   },
   {

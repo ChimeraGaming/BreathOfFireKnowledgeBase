@@ -34,7 +34,9 @@ The Thundercleese/Incossee guide attributes better fortunes to Intelligence and 
 
 `Fairy_InitVillage` rolls the table when current and previous area IDs differ, before its entry updates. It calls `Fairy_StartJobs` afterward, including when the area-change condition is false. The [entry mechanics](mechanics.md#1822) cover the other calculations in that branch. [Initializer][init].
 
-`Game_MenuReturn` also reloads `COMMU00` and rolls the table when `AREA_LOAD_FLAG_FAIRY_VILLAGE` is set. This call rebuilds the shared choices. An actor already holds a copied message ID; table rebuilding alone does not prove when that actor's displayed fortune changes. All relabel callers and original interaction timing remain open. [Menu-return path][menu], [copy to actor][labels].
+`Game_MenuReturn` and `Game_ShopReturn` also reload `COMMU00` and roll the table when `AREA_LOAD_FLAG_FAIRY_VILLAGE` is set. The shop return then restores field mode and calls `Area_RunFrame`; it does not directly call the fortune-label setter or `Fairy_StartJobs`. Neither selected return function increments the battle counter. [Menu-return path][menu], [shop-return path][shop], [copy to actor][labels].
+
+These calls rebuild the shared choices. An actor already holds a copied message ID; table rebuilding alone does not prove when that actor's displayed fortune changes. Complete relabel timing and original interaction behavior remain open.
 
 ## [1875] Record messages read saved values
 
@@ -47,13 +49,21 @@ The inn's first worker gets the service label; later workers get `0xC000 | ordin
 
 `g_PlayClock` aliases the saved clock. The five listed counters are `u32` fields. These offsets belong to `SaveData`, rather than an exported memory-card wrapper or an actor record. [Save declarations][save], [aliases][aliases].
 
-These readers do not increment the counters or reset a job anchor. Their labels do not establish that every fight, item addition or interaction counts. [Battle-entry counting](gifts.md#1804), [chest/search writers](../scripting/flags.md#2028), [casino gross-payment accounting](casino.md#1898) and [fishing-session entry](../fishing/mechanics.md#1731) show why each producer needs its own interpretation. Complete dialogue dispatch and all counter producers remain open.
+These readers do not increment the counters or reset a job anchor. Their labels do not establish that every fight, item addition or interaction counts. [Battle-entry counting](gifts.md#1804), [chest/search writers](../scripting/flags.md#2028), [casino gross-payment accounting](casino.md#1898) and [fishing-session entry](../fishing/mechanics.md#1731) show why each producer needs its own interpretation. The selected dispatch is traced below; all counter producers remain open.
 
 ## [1876] Sources and remaining questions
 
 Raúl Correia and contributors provide the source. The player guide is listed under Thundercleese, bylined Incossee and credits Jim Irwin for corrections; Likander uploaded its readable Scribd preservation. RRPG supplies the separately scoped Japanese reference. Only the selected guide sections were compared; no fortune text was reproduced.
 
+Fritz Fraundorf's FAQ version 4.2, dated July 6, 1998 and preserved by MogelPower, also assigns Fortune the light-blue skill and describes three fortunes. Its selected Jobs section does not supply a formula. [Preserved FAQ, XI / Jobs][fraundorf].
+
 Still needed: all label-refresh callers, exact dialogue-ID meanings by localization, original draw frequencies, complete counter producers and regional/PSP behavior. [Village report pages](mechanics.md#1835) use a separate transient queue and are not these saved play-record counters.
+
+## [1877] The second and third inn workers select different callbacks
+
+The normal later-worker selectors `0xC001` and `0xC002` select area setup-list entries 1 and 2. Across the checked village area modules 175-185, those chains suppress an ordinary dialogue start and install callback indexes **3** and **4** respectively. The shared scene-object table maps them through `func_801F1318` and `func_801F13B8` to the play-record and drawer-record readers above. This is why worker ordinal 1 selects the clock/battle/Zenny message and ordinal 2 selects chest/search/fishing counters. [Area 175 chains][chains], [area 176 list][chains176], [table][callbacks], [symbol names][symbols], [dispatch explanation](gifts.md#1811).
+
+The service worker instead uses `vars[3] = 5`, message `0xCA`, and shop arguments `1,1`. When its interaction ends without an active message request, `Actor_EndInteraction` routes that mode to the shop screen. The record readers are therefore separate from the first worker's inn service; reading a record is not a rest or a counter reset. [Inn labels][inn], [interaction completion][end].
 
 [Fairy Village](index.md) | [State layout](state.md) | [Jobs and names](jobs-and-names.md) | [Research register](../research/index.md#2502) | [Master index](../master-index.md)
 
@@ -67,9 +77,16 @@ Still needed: all label-refresh callers, exact dialogue-ID meanings by localizat
 [jobs]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L89-L279
 [init]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L62
 [menu]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L284-L316
+[shop]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c#L160-L182
 [inn]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L51-L61
 [records]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L165-L192
 [save]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L135-L153
 [aliases]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h
 [faq]: https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide
 [rrpg]: https://rrpg.jp/breath_of_fire_3/work.html
+[fraundorf]: https://www.mogelpower.de/cheats/loesung.php?id=5126
+[chains]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area175/13/area175_13.c#L638-L666
+[chains176]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area176/13/area176_13.c#L50-L67
+[callbacks]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L739-L768
+[symbols]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi+etc+commu00+00.toml#L49-L51
+[end]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_wander.c#L395-L424

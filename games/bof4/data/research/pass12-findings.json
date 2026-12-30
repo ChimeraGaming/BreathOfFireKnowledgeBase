@@ -1,0 +1,90 @@
+[
+  {
+    "id": "BOFIV-106",
+    "subject": "Original armor-side dispatch accepts IDs 10 through 69",
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964; wider US SLUS_013.24 context at 8906ac0",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Armor%20Side%20Effect%20Call.md",
+    "observation": "The annotated dispatcher at RAM 0x80193960 loads unsigned byte record+0x81, subtracts 10 and tests the unsigned result below 60. IDs 10-69 index a table of 32-bit function addresses at RAM 0x8018D978 by multiplying the adjusted ID by 4. The note places the table and shown code at GAME.EMI file offsets 0x978 and 0x6960 respectively.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "No full set of target bodies, equipment validation or regional mapping is established.",
+      "The table contains code addresses, not ordinary four-byte armor records."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Equipment/Armor/Armor Side Effect Call.md",
+    "address": "RAM 0x80193960; table 0x8018D978",
+    "offset": "BIN/SYSTEM/GAME.EMI: 0x6960; table 0x978"
+  },
+  {
+    "id": "BOFIV-107",
+    "subject": "Selected Wisdom armor consumers store halfword additions",
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964; wider US SLUS_013.24 context at 8906ac0",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Sage%27s%20Frock.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Psychometer.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Spirit%20Armor.md"
+    ],
+    "observation": "Sage's Frock, Psychometer and Spirit Armor fragments load record+0x48 with lhu, add 5/20/10 respectively and store with sh in jump delay slots. The local stored result is the sum modulo 65536; no saturating branch appears in these fragments. Their RAM entries are 0x80193AD8/0x80193B88/0x80193C0C.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "Earlier/later rebuild constraints are not shown; no ordinary stat-overflow or stacking exploit is inferred.",
+      "Field/character rebuild storage must stay separate from the battle-copy armor byte."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Equipment/Armor/Sage's Frock.md; Psychometer.md; Spirit Armor.md",
+    "offset": "BIN/SYSTEM/GAME.EMI: 0x6AD8; 0x6B88; 0x6C0C"
+  },
+  {
+    "id": "BOFIV-108",
+    "subject": "Midas Armor reads a battle-copy ID and signed HP/AP change",
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964; wider US SLUS_013.24 context at 8906ac0",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Midas%27%20Armor.md",
+    "observation": "At RAM 0x801D9608 the annotated fragment compares unsigned armor byte combatant+0x11D with 0x2E. It follows incoming a1+0x10 and reads a signed word at that work+0x0C. Only positive changes enter the shown money-addition path; zero/negative values branch to 0x801D9660, whose body is absent.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "The complete caller and the absent continuation remain open.",
+      "No healing-payment rule or complete zero/negative behavior is inferred."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Equipment/Armor/Midas' Armor.md",
+    "address": "RAM 0x801D9608; 0x801D9660"
+  },
+  {
+    "id": "BOFIV-109",
+    "subject": "Midas Armor adds 25 before dividing positive damage by 50",
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964; wider US SLUS_013.24 context at 8906ac0",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Midas%27%20Armor.md",
+    "observation": "For positive damage d without signed 32-bit overflow in d+25, the shown signed multiply by 0x51EB851F, high-word extraction, right shift 4 and sign correction implement floor((d+25)/50). Thus damage 1-24 adds 0, 25-74 adds 1 and 1000 adds 20, rather than adding 25 Zenny after taking 2% of damage. These are arithmetic deductions from the original instructions.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "Extreme edited values, final damage clamping and complete hit caller remain unverified.",
+      "The note's opening prose is ambiguous; the equation follows its annotated instructions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Equipment/Armor/Midas' Armor.md",
+    "address": "RAM 0x801D9630-0x801D9654"
+  },
+  {
+    "id": "BOFIV-110",
+    "subject": "Midas Armor accumulates a payout word before any proved wallet transfer",
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964; wider US SLUS_013.24 context at 8906ac0",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Midas%27%20Armor.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md"
+    ],
+    "observation": "The shown load/add/store uses base 0x8011DF30 plus 0x1C, RAM 0x8011DF4C. Red Herring identifies that word as total Zenny payout. The fragment does not directly write the field wallet; armor effect, battle reward accumulation and final currency delivery are separate consumers.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "All later caps, reward modifiers, wallet transfer and non-USA revisions remain open.",
+      "This does not resolve Defender/Quicksilver turn-start versus battle-start descriptions or the village crop timer."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Equipment/Armor/Midas' Armor.md; docs/battle.md",
+    "address": "RAM 0x8011DF4C"
+  }
+]

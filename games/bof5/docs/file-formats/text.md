@@ -40,9 +40,18 @@ The existing [archive readers](index.md#0701) return declared payload slices. Th
 
 This establishes a documented compressed-data path, not its bitstream variant. Token flags, back-reference widths, length encoding, expanded-size source and malformed-stream behavior are not specified by that note. No independently inspected standalone decoder is identified here. Do not substitute a guessed LZ77/LZSS variant or call a raw-entry extractor a universal decompressor. [Runtime research notes][notes]; [model-load hook commentary][port].
 
+## [0745] European importer checks and bank pointers
+
+At `d8a149b`, `translations` first requires the filename `SLES_514.96` in its case-normalized file list. This check identifies an expected input name; it does not hash the donor executable or establish every European revision's compatibility. [`translations`][importer].
+
+The extra block's B/C bank offsets are read at `+4/+8`, with the low bit cleared before use. A resulting zero skips that bank. The low bit's original meaning is not identified. Each output language must contain the `system` and `extra` keys; this does not validate every message. [`table` and `translations`][importer].
+
+Scene records use `setdefault`: the first encountered block for a canonical scene name is kept. Later copies are not compared or merged. The importer's exact language-flag dictionary selects German, French, Spanish and Italian, leaving English out of that export loop. This reader's output alone cannot establish that repeated scene copies are identical. [`archive` and `translations`][importer].
+
 [Archives and modules](index.md) | [Enemy record links](../scripting/actors.md) | [Master index](../master-index.md)
 
 [runtime]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp
 [translations]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/TRANSLATIONS.md
 [notes]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md
 [port]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp
+[importer]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/bofdq_text_import.py

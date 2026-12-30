@@ -1,0 +1,101 @@
+[
+  {
+    "id": "BOFVI-019",
+    "subject": "Store links preserve distribution identifiers without client fingerprints",
+    "version": "Japanese Android/iOS listing links in the 12 July 2016 report",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160712059/"
+    ],
+    "observation": "The article HTML preserves Google Play product ID jp.co.capcom.bof6.android and App Store item ID 885330374. These are listing identifiers, not observed manifest versions, bundle identifiers, executable names or hashes. Both current store endpoints returned HTTP 404 on a header-only check.",
+    "method": "Read dated reporting, reproduced publisher statements and preserved outbound links; compare identifiers and stated scope without retrieving a client.",
+    "confidence": "Documentary evidence for the attributed platform and date",
+    "limitations": [
+      "No package, executable, manifest or store binary was retrieved.",
+      "An old link does not certify present availability or a particular historical build."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-020",
+    "subject": "A reproduced December account notice distinguishes two test periods",
+    "version": "25 December 2015 report about the forthcoming February 2016 public test",
+    "source": "https://ascii.jp/elem/000/001/098/1098096/",
+    "observation": "ちゅーやん reproduces the official request that prior COG-test participants prepare DMM accounts. The report separately permits the forthcoming public test’s progress to carry into formal service. That does not certify migration from the earlier test or between later production providers.",
+    "method": "Read dated reporting, reproduced publisher statements and preserved outbound links; compare identifiers and stated scope without retrieving a client.",
+    "confidence": "Documentary evidence for the attributed platform and date",
+    "limitations": [
+      "The original tweet endpoint remains a separate inaccessible lead.",
+      "The August 2016 COG production route is a different event."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-021",
+    "subject": "A displayed friend code was reported as the historical character ID",
+    "version": "Japanese service closure reporting, 28 July 2017",
+    "source": "https://www.gapsis.jp/2017/07/bof6-end.html",
+    "observation": "GAPSIS editorial staff identifies the home screen’s Friends/Add Friend code as the character ID requested for the historical refund procedure. This is distinct from a DMM/COG login or store product ID.",
+    "method": "Read dated reporting, reproduced publisher statements and preserved outbound links; compare identifiers and stated scope without retrieving a client.",
+    "confidence": "Documentary evidence for the attributed platform and date",
+    "limitations": [
+      "The report does not identify the code’s generation or storage layout.",
+      "The historical procedure and service have ended; no present account-recovery route is established."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-022",
+    "subject": "Chapter 6 implementation has a dated PC/Android report",
+    "version": "PC/Android service, 24 March 2016",
+    "source": "https://www.4gamer.net/games/227/G022777/20160324084/",
+    "observation": "maru’s report and the reproduced Capcom statement describe chapter 6, シュタール城, as implemented on March 24. This supplies a content milestone without a client revision or downloadable file identity.",
+    "method": "Read dated reporting, reproduced publisher statements and preserved outbound links; compare identifiers and stated scope without retrieving a client.",
+    "confidence": "Documentary evidence for the attributed platform and date",
+    "limitations": [
+      "The date is a reported service event, not an executable build timestamp."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-023",
+    "subject": "Ver.1.1 names a service update with a bounded community feature",
+    "version": "PC/Android service, update 27 April 2016; report 28 April",
+    "source": "https://www.4gamer.net/games/227/G022777/20160428021/",
+    "observation": "Junpoco’s report and Capcom’s statement identify Ver.1.1 and the implementation of 白竜団 groups for up to 30 Muraosa with dedicated chat. The label is not linked to an Android version code, iOS bundle version or Windows executable revision.",
+    "method": "Read dated reporting, reproduced publisher statements and preserved outbound links; compare identifiers and stated scope without retrieving a client.",
+    "confidence": "Documentary evidence for the attributed platform and date",
+    "limitations": [
+      "This does not establish that every earlier announced feature shipped in this update.",
+      "No original online manual body or binary was recovered."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-024",
+    "subject": "May growth changes distinguish base level from dragon EXP",
+    "version": "PC/Android service, 17 May 2016",
+    "source": "https://www.4gamer.net/games/227/G022777/20160517030/",
+    "observation": "The reproduced statement raises Muraosa base level from 50 to 60 and describes separate dragon-growth items I/II, listed as raising dragon level from 1 to 9/10. It compares II with a maximum-level four-star Fellow’s dragon EXP contribution; it does not provide a full growth formula.",
+    "method": "Read dated reporting, reproduced publisher statements and preserved outbound links; compare identifiers and stated scope without retrieving a client.",
+    "confidence": "Documentary evidence for the attributed platform and date",
+    "limitations": [
+      "The base cap is not generalized to Fellows, dragon level or every later revision.",
+      "These are published item descriptions, not independently reproduced EXP measurements."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-025",
+    "subject": "Chapter 8 completion gates a later crafting family in the published notice",
+    "version": "PC/iOS/Android service, 18 October 2016",
+    "source": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "observation": "S.K.Y’s report and Capcom’s statement identify chapter 8, リーゼン山脈, and describe a smith family unlocked by completing it. Materials from later missions, episode 5 onward, support that crafting path.",
+    "method": "Read dated reporting, reproduced publisher statements and preserved outbound links; compare identifiers and stated scope without retrieving a client.",
+    "confidence": "Documentary evidence for the attributed platform and date",
+    "limitations": [
+      "No underlying quest flag, material drop table or recipe record was inspected.",
+      "The story’s advertised final-battle wording does not establish complete narrative coverage."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

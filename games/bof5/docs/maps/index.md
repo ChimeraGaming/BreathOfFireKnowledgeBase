@@ -49,6 +49,8 @@ Still needed: complete original collision responses, native warp bounds and cond
 
 [Enemy route-search timing](route-timing.md) identifies an original Timer 0 work budget and the port's separate calibrated replacement. It does not define the route-node or collision-file formats.
 
+[Doors, lifts and teleporter triggers](interactions.md) distinguish segment crossings, interaction-driven movement and special collision triangles.
+
 [Technical specifications](../technical/index.md) | [Master index](../master-index.md)
 
 [generator]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_warps_gen.py

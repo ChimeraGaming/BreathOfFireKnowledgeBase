@@ -18,7 +18,8 @@
 | Nintendo | Original Japanese GBA catalogue |
 | Jonathan Metts / Nintendo World Report | Contemporary GBA hands-on preview |
 | Martin Korth / no$gba | GBATEK hardware documentation |
-| StarryKnights; Ben Siron | Earlier GameFAQs research credited by the disassembly's provenance; original pages inaccessible in this review |
+| StarryKnights | Earlier GameFAQs research credited by the disassembly's provenance; original page inaccessible in this review |
+| Ben Siron; James Greene | Handbook writer and maintainer; selected original sections recovered through a preservation uploaded by lizardon and hosted by Scribd |
 | Fionordequester; Arceor_Koga | Forum walkthrough and related Reddit text, credited as separate accounts |
 | Nitrodon | Mechanics research credited by those walkthrough notes; no blanket attribution of every displayed value |
 | KWhazit | Spell and battle-command research, translation comparisons and explicit uncertainties, with Ben Siron's technical background credited separately |
@@ -30,7 +31,7 @@
 | Dindo; denim; Taihen; SatY; Venom Snake | [Portuguese VWF project](../modding/index.md#2105), with roles and Ryusui/d4s foundation preserved |
 | Mystica; creaothceann; ximwix | Historical [background-viewer discussion](../tools/index.md#2205); participants and preservation host credited separately |
 
-The [recovery reference](../combat/recovery.md) credits rages4calm's original instruction consumers and HP-application commentary. KWhazit's player summaries and FionordeQuester's healer reports retain separate scopes, with Ben Siron's technical background credited without claiming that his inaccessible original Handbook was read.
+The [recovery reference](../combat/recovery.md) credits rages4calm's original instruction consumers and HP-application commentary. KWhazit's player summaries and FionordeQuester's healer reports retain separate scopes, with Ben Siron's technical background credited. The [later action-outcome reference](../combat/action-outcomes.md#1216) separately uses selected recovered Handbook sections.
 
 The [step-rate reference](../maps/encounter-steps.md) distinguishes rages4calm's USA instruction consumers from Fionordequester/Arceor_Koga's player reports and their Nitrodon/Ben Siron credit. Taihen's own [dated translation announcement](../modding/index.md#2105) supplies contributor evidence separate from the forum host and patch-package verification.
 

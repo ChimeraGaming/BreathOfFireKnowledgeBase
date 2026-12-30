@@ -1,0 +1,103 @@
+[
+  {
+    "id": "BOFII-086",
+    "subject": "Battle action IDs are byte offsets in a word-pointer table",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1519",
+    "observation": "code_020A45 copies actor +$6F to work $43 and +$6E to $42, transfers that action byte directly to X and jumps through the word table $C2:0A55. Stored action $04 reaches spell execution and $06 reaches item execution. Printed ordinal table comments 02/03 are not the stored action values.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "No general action bounds check is shown at this entry.",
+      "Odd/out-of-range edited actions and complete dispatch remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020A45; binary_020A55",
+    "address": "CPU 0xC20A45; table 0xC20A55"
+  },
+  {
+    "id": "BOFII-087",
+    "subject": "Menu backtracking returns a selected earlier actor reservation",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L413",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L571"
+    ],
+    "observation": "Input $00DC bit $08 reaches loc_0203B5, which backs up selection and skips actors with +$45 low-byte mask $C0, +$6C mask $44 or +$86 mask $10. loc_020400 clears item action $06 and, for nonnegative reservation +$89, increments the whole bag high byte at $7E5061+offset and writes $FFFF to the reservation before reopening actor selection.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "Exact physical-button mapping and full status names remain open.",
+      "The sign predicate does not validate an arbitrary bag offset."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020295; loc_0203B5; loc_020400",
+    "address": "CPU 0xC203B5; 0xC20400"
+  },
+  {
+    "id": "BOFII-088",
+    "subject": "Next-round actor setup returns unused reservations separately from execution",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1982",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12050"
+    ],
+    "observation": "code_020D50 advances round byte $19 with an $FF saturation case, clears queued selections and begins four party work handlers. For each present actor code_02531A returns a nonnegative reservation by incrementing the bag high byte and clearing action +$6E, then sets reservation +$89 to $FFFF in the common path. This does not require old action $06 and differs from the item execution retention roll.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "Other temporary-state meanings and all interrupted-round callers remain open.",
+      "Empty blocks skip this per-actor path; no malformed-offset safety claim."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020D50; code_020D70; code_020D76; code_020D7C; code_02531A",
+    "address": "CPU 0xC20D50; 0xC2531A"
+  },
+  {
+    "id": "BOFII-089",
+    "subject": "A whole-round command path has another four-actor reservation return",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L778",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L381",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8696",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8728"
+    ],
+    "observation": "code_020521 selects state $10, dispatched to code_023B24. The initial handler gates on $F0, work $2D bit $20 and code_0244AA. Its alternative writes substate $0A: code_023BC6 selects block $1000 and rejoins loc_023B74. Both initial branches visit the same four actor handlers, which return nonnegative reservations after writing $FFFF. Their continuations differ: code_023BB0 versus code_023BCB, which later writes $14 for code_023BDA.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "Complete success/escape meanings of the initial gates and all downstream outcomes remain unassigned.",
+      "No claim that every successful or failed Run follows the same local branch."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020521; code_023B24; code_023B40; loc_023B74; code_023BC6; code_023BCB",
+    "address": "CPU 0xC20521; 0xC23B24; 0xC23B74"
+  },
+  {
+    "id": "BOFII-090",
+    "subject": "Outcome cleanup and subsequent flag priority are separate stages",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1799",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1891",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L2017",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L25"
+    ],
+    "observation": "code_020C16 reaches the four-actor refund loop when work $F1 is nonzero. With $F1 zero, its eight-bit LDA from absolute $1DD0 tests byte bit 7 through BPL; a set bit causes $F1 bit $40 to be set. That loop accepts any reservation unequal to $FFFF, returns it and then cleans zero-count bag entries. Continuation tests $F1 bits $80/$40/$20/$10/$08 in priority order. code_020D82 can jump directly to the continuation after different round cleanup.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "Equality with $FFFF differs from the other paths' sign checks and does not validate arbitrary offsets.",
+      "Full outcome names/producers, direct-caller cases and regional/GBA equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_020C16; loc_020C91; loc_020CC3; code_020D82",
+    "address": "CPU 0xC20C16; 0xC20C91; 0xC20CC3"
+  }
+]

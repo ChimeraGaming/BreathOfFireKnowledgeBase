@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bof2-siron-handbook",
+    "name": "Breath of Fire 2 Handbook, preserved third edition",
+    "author": "Ben Siron (writer); James Greene (maintainer); lizardon (preservation uploader); Scribd (host)",
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
+    "canonicalUrl": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "category": "Mechanics research",
+    "versions": [
+      "SNES English guide; exact image/revision unspecified"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Selected original header and combat overview recovered through a readable preservation. Internal edition date: May 12, 2001; preserved wrapper: May 20, 2001.",
+    "verification": "partial",
+    "status": "Historical guide preserved by a third-party host; original route inaccessible",
+    "lastUpdate": "2001-05-12",
+    "license": "Original header requests retained attribution and contact for use; no general open-content license established. Scribd labels All Rights Reserved.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "limitations": [
+      "Last update records the internal edition date, not the different wrapper date or upload time.",
+      "Only selected header and combat/action sections inspected; full guide and numerical formulas not comprehensively verified.",
+      "OCR/layout and missing link markers can obscure tables. No guide file downloaded, copied or independently tested.",
+      "Maintainer and uploader roles do not transfer original research authorship."
+    ],
+    "related": [
+      "bof2-disassembly",
+      "bof2-kwhazit-spells",
+      "bof2-fire-flames-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+      "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436"
+    ]
+  }
+]

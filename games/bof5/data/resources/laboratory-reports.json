@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dq-laboratory-reports",
+    "name": "Preserved 2010 Ant Colony laboratory discussion",
+    "author": "Original posters IB2bLJ0i and ludtU6tS; 家庭用ゲームNEWS！ (preservation host)",
+    "originalUrl": "https://famicom.doorblog.jp/archives/50299457.html",
+    "canonicalUrl": "https://famicom.doorblog.jp/archives/50299457.html",
+    "category": "Original community research",
+    "versions": [
+      "Dragon Quarter; disc revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Dated player reports about separate laboratory progress and assigned-ant stats.",
+    "verification": "partial",
+    "status": "Historical discussion preserved by a later blog",
+    "lastUpdate": "2011-06-30",
+    "license": "No reuse license verified; links and brief attributed summaries only.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://famicom.doorblog.jp/archives/50299457.html",
+    "limitations": [
+      "Posts 35/37 are dated 2010-12-14; the blog date is separate.",
+      "No formula, measured timing or original-thread replay verified.",
+      "Original-thread URL not recovered; both source URL fields identify the preserved copy."
+    ],
+    "related": [
+      "bierbrauer-colony"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://famicom.doorblog.jp/archives/50299457.html"
+    ]
+  }
+]

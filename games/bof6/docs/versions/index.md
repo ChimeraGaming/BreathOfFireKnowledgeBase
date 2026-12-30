@@ -21,7 +21,7 @@ Times follow the Japanese service announcements, expressed here as Japan Standar
 
 The July developer interview describes easier early dragon transformation and rebalanced story chapters 1-3 alongside the iOS launch. Those changes should not be read back into September 2015 or February 2016 test reports. [笹本勇人 interviewing 清川一郎](https://games.app-liv.jp/archives/153084/).
 
-The three platform records retain unknown client revisions, executable names and file layouts. COG's later launch is an account/service route, not evidence of a new operating-system platform or a verified DMM-to-COG save transfer.
+The [selected update chronology](updates.md) adds March/April/May/October implementation reporting, including the Ver.1.1 label. The three platform records retain unknown client revisions, executable names and file layouts. COG's later launch is an account/service route, not evidence of a new operating-system platform or a verified DMM-to-COG save transfer.
 
 ## [0303] What closure establishes
 

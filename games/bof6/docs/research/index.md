@@ -4,6 +4,8 @@ This initial reference covers the Japanese service through surviving documents. 
 
 [Client delivery and compatibility](../technical/client-and-requirements.md) adds a developer's EXE explanation, an image-selection report, conflicting dated Android requirements and the boundary between test feedback and a patch manifest.
 
+[Distribution and account boundaries](../technical/distribution-and-accounts.md) add preserved store IDs, ASCII's reproduced test-account notice and a separately reported character code. [Selected updates](../versions/updates.md) add dated community, level-growth and chapter/crafting changes without assigning those labels to client binaries.
+
 ## [2501] Evidence collected
 
 | Source family | Useful scope |

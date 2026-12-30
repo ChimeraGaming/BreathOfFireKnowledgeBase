@@ -56,6 +56,8 @@ The [SNES movement reference](../maps/movement.md) distinguishes original step/f
 
 The [status and casting reference](../combat/status-and-casting.md) adds sleep/silence stores, the Star shield byte gate and original word AP subtraction. Field menu indices, Ryu's display-only original list and Gobi's underwater gate remain distinct from optional changes. Full original item-handler bodies and AP affordability/reversion callers are still open. Novalia Spirit's original item guide, an alternative guide route and the escape-guide retry remained inaccessible. A newly read beta state-editor page explicitly lacks real-state verification and remains a candidate rather than a confirmed resource. ABFX/collision/event-editor searches reidentified Go-Iowa's requested tools, not an implemented map editor.
 
+The [effect-gate reference](../combat/effect-gates.md) adds original undead-type and robe comparisons, the result-flag clear and flat ATK-up inputs. It preserves the unresolved earlier AP affordability check. Fresh item/GBA map and English/Japanese editor alternatives supplied bounded player references and the known editor proposal, not another confirmed map editor.
+
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 
 [Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

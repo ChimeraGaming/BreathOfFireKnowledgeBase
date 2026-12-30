@@ -36,7 +36,7 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Fortune and record messages](../fairy-village/fortune-and-records.md) explain worker battle anchors, shared message choices, refresh callers and saved record counters.
 
-[Gift workers and battle counts](../fairy-village/gifts.md) add all reward windows, counted-entry timing, inventory continuation steps and an unresolved original player-report discrepancy.
+[Gift workers and battle counts](../fairy-village/gifts.md) add all reward windows, counted-entry timing, setup-chain dispatch, inventory continuation steps and rest/save distinctions. Conflicting original player counts remain separately attributed. [Inn record callbacks](../fairy-village/fortune-and-records.md#1877), shop-return fortune rebuilding and the [nickname-service entry](../fairy-village/jobs-and-names.md#1867) distinguish their selectors and remaining dialogue questions.
 
 <!-- findings -->
 

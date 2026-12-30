@@ -5,7 +5,7 @@
     "platforms": [
       "NTT DoCoMo i-mode",
       "J-Phone J-Sky / Vodafone live!",
-      "au EZweb"
+      "au EZweb (Java; phase3 edition documented in 2004)"
     ],
     "description": "A daifugō card game featuring the IV cast, released by Capcom for three Japanese mobile services in 2003.",
     "sources": [
@@ -18,6 +18,11 @@
         "title": "Official mobile demo distribution, June 1, 2004",
         "url": "https://game.watch.impress.co.jp/docs/20040601/capcom.htm",
         "credit": "GAME Watch / Impress, 石田賀津男; confirms the Vodafone live! service name and the official trial."
+      },
+      {
+        "title": "EZweb Java phase3 edition report, October 13, 2004",
+        "url": "https://game.watch.impress.co.jp/docs/20041013/capk.htm",
+        "credit": "滝沢修 (report); GAME Watch / Impress (publication); Capcom (game publisher). Identifies an existing phase2 edition and the new phase3 edition."
       }
     ]
   },
@@ -44,7 +49,7 @@
       {
         "title": "BREW release report, October 14, 2005",
         "url": "https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html",
-        "credit": "ITmedia Mobile; reports Capcom's October 13, 2005 EZweb/BREW release."
+        "credit": "ITmedia Mobile (report and publication); Capcom (game publisher). Reports the October 13, 2005 EZweb/BREW release and its fishing-specific handset list."
       }
     ]
   },
@@ -71,7 +76,7 @@
       {
         "title": "Contemporary mobile release coverage, November 1, 2007",
         "url": "https://www.inside-games.jp/article/2007/11/01/24711.html",
-        "credit": "Inside; contemporary Capcom release coverage describing a new action RPG episode."
+        "credit": "階堂 綾野 (byline); Inside / IID (publication); Capcom (game publisher). The game's controls and companion shortcuts are separate from neighboring titles in the article."
       }
     ]
   },

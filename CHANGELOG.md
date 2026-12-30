@@ -8,6 +8,8 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Split the search filter into Main series and Official Spinoffs, with a separate filter for each title.
 - Removed the inner artwork frames and outer search-panel boxes.
 - Replaced the theme button with an animated day/night switch, with keyboard controls and reduced-motion support.
+- Added III gift and inn callbacks, saved battle/worker history and Fortune refresh notes.
+- Expanded I/II action and equipment notes, IV armor calculations, Dragon Quarter interactions and VI distribution/update references, with further official mobile-game details.
 
 ## 0.3.0 - 2026-12-30
 

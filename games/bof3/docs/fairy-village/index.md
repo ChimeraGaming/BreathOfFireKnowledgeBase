@@ -20,7 +20,7 @@ The [casino reference](casino.md) follows the saved payout selector, both multip
 
 [Fortune and record messages](fortune-and-records.md) connect worker battle anchors and room order to shared hint choices, and separate the inn's saved counters from village report queues.
 
-[Gift workers and battle counts](gifts.md) give the complete reward windows, the entry-count writer, per-worker progress and collection failure steps.
+[Gift workers and battle counts](gifts.md) give the complete reward windows, the interaction dispatch, per-worker progress, collection failure steps and [rest/save distinctions](gifts.md#1812).
 
 ## [1802] Mechanics research queue
 
@@ -52,4 +52,4 @@ Use the resource directory to compare the decompilation, technical wiki, save ed
 
 Documented source paths cover village entry, food, joining and loss, research, construction, room progression, exploration, copying, gifts and saved state. Complete story prerequisites, localized terminology, nickname encoding, original RNG traces and cross-release behavior still need evidence. The existing projects provide useful starting points for those questions.
 
-Additional subsection IDs in `1811` through `1817` remain available for documented mechanics. The stable IDs above are retained as the chapter expands.
+Additional subsection IDs in `1814` through `1817` remain available for documented mechanics. The stable IDs above are retained as the chapter expands.

@@ -1,0 +1,63 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Armor%20Side%20Effect%20Call.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Armor%20Side%20Effect%20Call.md",
+    "result": "Original annotated armor dispatch and selected stat stores inspected",
+    "statusCode": 200,
+    "reason": "Read the unsigned ID range, table origin and indirect jump; cross-read Sage's Frock, Psychometer and Spirit Armor halfword stores. The neighboring Armor Code.md file is empty at this pin. Raw requests returned 200; absence of content here is not a complete original implementation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Midas%27%20Armor.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Midas%27%20Armor.md",
+    "result": "Original annotated Midas consumer inspected",
+    "statusCode": 200,
+    "reason": "Read the battle-copy armor byte, positive signed-change gate, add-25-before-divide-by-50 arithmetic and payout-word store. The omitted continuation and complete caller prevent claims about healing, edited extremes or final wallet caps.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Original-path notes and source tree checked",
+    "statusCode": 200,
+    "reason": "The crop section still identifies locators without the complete ripening equation or group-quirk branches. The public tree supplies no separate crop routine body; the empty Red Herring armor note likewise cannot fill missing implementation. Armor dispatch/stat fragments provide a bounded alternative expansion.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://history.ffonline.it/guide/BoFIV/1_501/Lista_Armor_-_Breath_of_Fire_IV-it/",
+    "canonicalUrl": "https://history.ffonline.it/guide/BoFIV/1_501/Lista_Armor_-_Breath_of_Fire_IV-it/",
+    "result": "Credited first-page player list inspected",
+    "statusCode": null,
+    "reason": "The page names Kloud Von Doomegar and June 16, 2007. Selected Midas and automatic-effect descriptions were compared, preserving disagreements with original notes; both pages were not exhaustively checked.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-kloud-armor-list"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/equipement/armures.htm",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/equipement/armures.htm",
+    "result": "Alternative armor and village references inspected",
+    "statusCode": null,
+    "reason": "The armor table describes damage-to-Zenny without a numeric equation and calls Defender a battle-start Barrier. The village page describes ten-battle report updates, not a code-backed crop timer. Individual author/revision scope was not established for this comparison.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618?page=1",
+    "canonicalUrl": null,
+    "result": "Original later crop posts remain inaccessible",
+    "statusCode": null,
+    "reason": "The second-page body request failed again. No unpublished timer ratio or complete later-thread formula was inferred from indexed excerpts.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Existing editor source rechecked after fresh searches",
+    "statusCode": 200,
+    "reason": "English numeric/Roman editor and Japanese map-editor searches reidentified this implementation. The inspected source still changes loaded map work and saves .edit files through the native port. No additional editing-capable project or retail-disc repacking claim was confirmed.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

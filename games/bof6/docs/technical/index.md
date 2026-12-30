@@ -4,6 +4,8 @@ These notes describe the published Japanese service interface. They do not infer
 
 [Client delivery and compatibility reports](client-and-requirements.md) compares developer testimony, dated mobile requirements and test feedback.
 
+[Distribution IDs and account boundaries](distribution-and-accounts.md) separate preserved store links, test-account instructions and a character-facing code from client revisions and login identities.
+
 ## [0601] Platforms and client delivery
 
 The service supported Windows PCs, Android devices and later iOS. Contemporary Kultur reporting says the Windows member-site Start button launched a **client**, rather than running the game inside the browser. 杉浦一徳 separately confirms the EXE choice in a developer interview. Android used a store-distributed application. Earlier browser-game descriptions should therefore retain their date and source. No client binary or launcher protocol was inspected. [Kultur, 19 February 2016](https://kultur2.blog.fc2.com/blog-entry-3413.html), [developer testimony](https://gamebiz.jp/news/157095), [platform launch dates](../versions/index.md#0301).

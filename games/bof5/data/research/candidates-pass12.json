@@ -1,0 +1,99 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp",
+    "result": "Pinned interaction consumers inspected",
+    "statusCode": null,
+    "reason": "Read lift/ladder commentary, exitSegment, talk/attack guards and walking button decisions.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md",
+    "result": "Pinned native trigger notes inspected",
+    "statusCode": null,
+    "reason": "Read teleporter triangle attributes and native function/move-state associations, keeping the complete route algorithm unresolved.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/bofdq_text_import.py",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/bofdq_text_import.py",
+    "result": "Pinned European importer inspected",
+    "statusCode": null,
+    "reason": "Read filename recognition, extra-bank masks, exact language flags, first-copy scene retention and required blocks.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://famicom.doorblog.jp/archives/50299457.html",
+    "canonicalUrl": "https://famicom.doorblog.jp/archives/50299457.html",
+    "result": "Preserved Japanese discussion read",
+    "statusCode": null,
+    "reason": "Read dated posts 35/37 and identify poster IDs separately from the blog host; exclude the unrelated pasted template in post 3.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches",
+    "resourceId": "dq-laboratory-reports"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "result": "Direct page unavailable; selected indexed sections recovered",
+    "statusCode": null,
+    "reason": "Retrieved selected signed FAQ/job text through search results. Direct original and Neoseeker replay failed; no full-table inspection or complete job formula claimed.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches",
+    "resourceId": "bierbrauer-colony"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "result": "Index/author credit recovered; direct page unavailable",
+    "statusCode": null,
+    "reason": "Search exposed the signed version/author/index but the direct body was unavailable. The mirror credits RyuKaiserDragonX; GameFAQs lists Arc_Baltic.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches",
+    "resourceId": "bierbrauer-colony"
+  },
+  {
+    "originalUrl": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "canonicalUrl": "https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/",
+    "result": "Direct retry unavailable",
+    "statusCode": null,
+    "reason": "The known guide route remained inaccessible through this retrieval; prior recorded observations remain, without invented scoring endpoints.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/561476-breath-of-fire-dragon-quarter/74598564",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/561476-breath-of-fire-dragon-quarter/74598564",
+    "result": "Direct discussion unavailable",
+    "statusCode": null,
+    "reason": "Retried the Ant Colony/time discussion without obtaining the body; search excerpts do not resolve its full version-specific claims.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches"
+  },
+  {
+    "originalUrl": "https://www.silver-intention.com/Game/BOF5/",
+    "canonicalUrl": "https://www.silver-intention.com/Game/BOF5/",
+    "result": "Historic linked guide unavailable",
+    "statusCode": null,
+    "reason": "Followed an alternative cited by the preserved Japanese thread; no readable page obtained.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original map-editor lead rechecked",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese terrain/map/level queries and the original Code Hut listing did not establish another map editor. Its ISO editor and randomizer labels do not prove terrain editing.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected GitHub source reads, targeted web retrieval and alternative-source searches",
+    "resourceId": "tony-bofdq-editor"
+  }
+]

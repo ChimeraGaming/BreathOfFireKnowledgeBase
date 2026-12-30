@@ -1,0 +1,42 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c",
+    "result": "Pinned original contracts and optional replacements compared",
+    "statusCode": 200,
+    "reason": "Read the undead/HolyLite, robe, magic-result flag and flat ATK-up contracts against bank04.cfg. Raw source requests returned 200. Bank14.cfg corroborated another field cost reader without supplying the full preceding AP affordability path.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/lists/items/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/lists/items/",
+    "result": "Original item-reference body inspected",
+    "statusCode": null,
+    "reason": "The author describes ROM mining but does not identify a tested executable revision or instruction bodies. Selected item names/effects are player-reference context, not a complete original effect map or evidence for GBA equivalence.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/11656",
+    "canonicalUrl": null,
+    "result": "Original guide body unavailable",
+    "statusCode": null,
+    "reason": "A fresh AP/equipment query reidentified Caldor's guide. Its direct body request failed; the indexed excerpt did not resolve the original affordability consumer and was not treated as inspected evidence.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://omoteura.com/breath-of-fire/map-list.html",
+    "canonicalUrl": "https://omoteura.com/breath-of-fire/map-list.html",
+    "result": "GBA map-name index inspected",
+    "statusCode": null,
+    "reason": "The page explicitly adopts names from the Advance menu, orders places by its walkthrough and labels an invented uninhabited-island name. It is a player map index, not a binary map-ID table or implemented map editor. Exact revision and creator identity were not established.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "canonicalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "result": "Historical editor proposal rechecked",
+    "statusCode": null,
+    "reason": "Fresh numeric/Roman/GBA and Japanese map-editor queries again led to Go-Iowa's September 30, 2012 request for map/adventure editors. Its original body supplies a proposal rather than a working editor. No additional editing-capable I map project was confirmed.",
+    "checkedOn": "2026-12-30"
+  }
+]

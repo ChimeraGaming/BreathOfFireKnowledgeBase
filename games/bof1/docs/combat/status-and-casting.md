@@ -46,6 +46,6 @@ The adjacent Ryu implementation reuses those effect descriptions for optional fi
 
 ## [1257] Remaining questions
 
-Complete status loaders and cures, every instant-death gate, original AP affordability/reversion callers, field-item bodies and regional/GBA equivalents remain open. The guards verify selected expected instructions in the source configuration; they were not checked against a supplied game image. The original-code annotations remain credited to rages4calm.
+[Selected effect gates](effect-gates.md) add original undead-type, robe and ATK-up consumers, plus the separate magic-result flag clear. Complete status loaders and cures, every instant-death gate, original AP affordability/reversion callers, field-item bodies and regional/GBA equivalents remain open. The guards verify selected expected instructions in the source configuration; they were not checked against a supplied game image. The original-code annotations remain credited to rages4calm.
 
 [Combat index](index.md) | [Magic records](magic.md) | [Attack effects](attack-effects.md) | [Items](../items/index.md) | [Save-state fields](../save-data/states.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

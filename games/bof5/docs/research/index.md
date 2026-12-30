@@ -44,6 +44,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Enemy route-search timing](../maps/route-timing.md) adds named original search/timer consumers, thirteen read sites and the port's checkpoint-based count. PSI-Rockin's timer reference supports the hardware register interpretation; selected PCSX2 calibration remains distinct from real-PS2 timing and a complete route algorithm.
 
+[Interaction triggers](../maps/interactions.md) separate lifts, ladders and teleporter triangles. The [European importer follow-up](../file-formats/text.md#0745) records filename recognition, extra-bank pointer handling and first-copy scene selection. [Laboratory reports](../fairy-colony/index.md#1804) add original poster credits and distinguish separate research progress from an established timing formula.
+
 ## [2503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.

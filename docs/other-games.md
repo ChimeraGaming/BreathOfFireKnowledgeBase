@@ -10,6 +10,10 @@ A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003
 
 A June 2004 official trial report uses the later Vodafone live! branding alongside i-mode and EZweb. That carrier-name change does not create another game entry. [Trial report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
 
+### Java edition and rules
+
+滝沢修's October 13, 2004 report identifies a new EZアプリ **Java phase3** edition, with phase2 already available. It describes card exchange based on the previous result and an elimination mode ending when the player falls to second-last place or below. This is a documented runtime-family distinction, not a verified Java version string or a new game title. [GAME Watch's phase3 report](https://game.watch.impress.co.jp/docs/20041013/capk.htm).
+
 ## Breath of Fire: Ryū no Tsurishi
 
 **Japanese title:** ブレス オブ ファイア 竜の釣り師
@@ -20,6 +24,10 @@ A standalone fishing game. Capcom's preserved product page describes 34 fish spe
 
 The December 1, 2004 GAME Watch digest records a Vodafone release. ITmedia separately reports an au EZweb/BREW release on October 13, 2005. The 2005 date therefore belongs to that carrier version, not the first confirmed appearance of the game. An initial i-mode launch day is not established by these sources. [2004 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200412.htm), [BREW launch report, ITmedia Mobile](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
 
+### BREW handset scope
+
+The 2005 ITmedia report lists these fishing-compatible handsets: W22H, W21CA, W21K, talby, A5503SA, A5502K, A5501T and A1402S. Its different Mega Man 2 handset list and later Ace Attorney BREW 2.0/2.1 note concern neighboring games; they do not establish this game's compatibility or BREW revision. [Fishing-specific listing](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
+
 ## Breath of Fire IV: Honō no Ken to Kaze no Mahō
 
 **Japanese title:** ブレス オブ ファイアIV アクションRPG ～炎の剣と風の魔法～
@@ -29,6 +37,20 @@ The December 1, 2004 GAME Watch digest records a Vodafone release. ITmedia separ
 A new action RPG episode in which Ryu and Nina explore five dungeons. The November 1, 2007 GAME Watch digest records its i-mode release; Inside's same-day coverage describes the new story and switching between the two characters. [2007 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200711.htm), [contemporary release coverage, Inside](https://www.inside-games.jp/article/2007/11/01/24711.html).
 
 Capcom's March 25, 2010 archived catalogue separately lists DoCoMo, au and SoftBank versions. It distinguishes monthly DoCoMo access from per-download au/SoftBank pricing. Exact initial au and SoftBank release days remain unchecked; their copyright years are not used as release dates. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325165049id_/http://www.capcom.co.jp/keitai/action/action37.html).
+
+### Controls and companion shortcuts
+
+階堂 綾野's November 2007 Inside coverage describes the DoCoMo edition's controls:
+
+| Input | Reported role |
+| --- | --- |
+| Direction keys | Move and fight on the field |
+| Confirm | Main actions such as attacking |
+| `#` | Switch Ryu and Nina |
+| Left soft key | Open magic, item and companion menus |
+| Right soft key | Use one assigned magic, item or companion shortcut |
+
+The report also says assigning a companion can trigger events. Its separate sections for Ghosts 'n Goblins and Resident Evil have different controls and platform claims; those are not applied to this title. [Original controls and shortcuts section](https://www.inside-games.jp/article/2007/11/01/24711.html).
 
 ## Breath of Fire IV: Yōsei-tachi to Hikari no Kagi
 

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "DQ-086",
+    "subject": "Lift and ladder interactions differ from boundary crossings",
+    "version": "USA SLUS-20499 v1.00 / European SLES-51496 donor where stated; The Bozos d8a149b",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp#L473-L477",
+    "observation": "The exitSegment commentary identifies lift/ladder segment families and associates Pl_decide_scr_check with elevator move state 0x0E and ladder state 9, followed by a warp.",
+    "method": "Read the pinned implementation and attributed native commentary, or the preserved original posts; no game files or upstream runtime used.",
+    "confidence": "Source observation within the stated consumer",
+    "limitations": [
+      "Attributed original-path commentary, not an independently inspected native routine."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-087",
+    "subject": "Special collision triangles supply teleporter attributes",
+    "version": "USA SLUS-20499 v1.00 / European SLES-51496 donor where stated; The Bozos d8a149b",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L830-L834",
+    "observation": "The notes identify pointer/count fields at collision block +0x10/+0x14, eight-byte triangles with three u16 vertex indices and attribute +7, and values 0x21..0x24 leading to move state 18.",
+    "method": "Read the pinned implementation and attributed native commentary, or the preserved original posts; no game files or upstream runtime used.",
+    "confidence": "Source observation within the stated consumer",
+    "limitations": [
+      "Byte +6, triangle selection, height tests and regional layouts remain unspecified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-088",
+    "subject": "Field attack is not reliable evidence of dialogue starting",
+    "version": "USA SLUS-20499 v1.00 / European SLES-51496 donor where stated; The Bozos d8a149b",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp#L1513-L1524",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_bot.cpp#L1880-L1893"
+    ],
+    "observation": "The bot distinguishes plmove_attack from talk beginning because the former does not call Pl_map_check. Its door proximity and repeated CROSS presses are host control decisions.",
+    "method": "Read the pinned implementation and attributed native commentary, or the preserved original posts; no game files or upstream runtime used.",
+    "confidence": "Source observation within the stated consumer",
+    "limitations": [
+      "The bot does not define the complete native interaction range or all original door checks."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-089",
+    "subject": "European donor recognition checks an executable filename",
+    "version": "USA SLUS-20499 v1.00 / European SLES-51496 donor where stated; The Bozos d8a149b",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/bofdq_text_import.py#L114-L124",
+    "observation": "The importer requires SLES_514.96 in its case-normalized file list before reading text. It does not hash that donor executable in this path.",
+    "method": "Read the pinned implementation and attributed native commentary, or the preserved original posts; no game files or upstream runtime used.",
+    "confidence": "Source observation within the stated consumer",
+    "limitations": [
+      "Filename recognition alone does not verify arbitrary PAL revisions, modified files or a supported European gameplay executable."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-090",
+    "subject": "European extra-bank offsets clear the low bit",
+    "version": "USA SLUS-20499 v1.00 / European SLES-51496 donor where stated; The Bozos d8a149b",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/bofdq_text_import.py#L125-L148",
+    "observation": "The extra-block reader takes B/C offsets at +4/+8, clears each low bit and skips a zero result. It requires system and extra output keys for each language.",
+    "method": "Read the pinned implementation and attributed native commentary, or the preserved original posts; no game files or upstream runtime used.",
+    "confidence": "Source observation within the stated consumer",
+    "limitations": [
+      "The original low-bit meaning and native malformed-input behavior remain unknown."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-091",
+    "subject": "Repeated canonical scenes retain the first imported block",
+    "version": "USA SLUS-20499 v1.00 / European SLES-51496 donor where stated; The Bozos d8a149b",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/tools/bofdq_text_import.py#L138-L152",
+    "observation": "Scene imports use setdefault, retaining the first encountered block for a canonical scene name. Later copies are not compared or merged; the language dictionary selects four non-English flags.",
+    "method": "Read the pinned implementation and attributed native commentary, or the preserved original posts; no game files or upstream runtime used.",
+    "confidence": "Source observation within the stated consumer",
+    "limitations": [
+      "This does not establish equality of repeated scene copies or classify every possible EMI flag combination."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-092",
+    "subject": "Player reports describe separate laboratory progress",
+    "version": "Dragon Quarter; regional revision not identified in the preserved 2010 posts",
+    "source": "https://famicom.doorblog.jp/archives/50299457.html",
+    "observation": "Posts 35/37 report independent lab progress, speed linked to assigned ants and combined INT, and repeated rewards after rebuilding.",
+    "method": "Read the pinned implementation and attributed native commentary, or the preserved original posts; no game files or upstream runtime used.",
+    "confidence": "Attributed player report",
+    "limitations": [
+      "Posts dated 2010-12-14 identify no disc revision or timing formula; original counters and reset calls remain untraced."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

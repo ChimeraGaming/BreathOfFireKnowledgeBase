@@ -1,0 +1,79 @@
+[
+  {
+    "id": "BOFI-074",
+    "subject": "Selected undead effects test live target type 7",
+    "version": "Breath of Fire I, USA SNES 1.0 target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L900",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L378"
+    ],
+    "observation": "At CPU $84:D13E the original byte guard compares target Y+$54 with 7 and routes inequality to $84:D147. The source identifies Banish, Expel and Kyrie as sharing the gate. The guarded HolyLite entry at $84:D136 loads X=250 and branches through the gate; its optional replacement bypasses that test.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "The full damage/miss bodies and every caller remain untraced.",
+      "Spell names and the original interpretation are credited to rages4calm; Japanese/GBA equivalence is not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank04.cfg; src/bof_debalance.c",
+    "address": "CPU 0x84D13E; 0x84D136"
+  },
+  {
+    "id": "BOFI-075",
+    "subject": "Original magic robe checks differ from altered accessory checks",
+    "version": "Breath of Fire I, USA SNES 1.0 target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L929",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L566"
+    ],
+    "observation": "Original byte guards at $84:D296 and $84:D2CD compare target Y+$6C with $29 and $16 respectively, branching to $84:D2BE or $84:D2EE on inequality. rages4calm identifies absorbing and halving robes. Native Ivory replacements instead examine accessory bytes +$44/+46; those are optional changes.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "Only the byte gates are established, not complete absorption, resistance or equipment validation.",
+      "Robe-name/localization mapping and all later adjustments remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank04.cfg; src/bof_debalance.c",
+    "address": "CPU 0x84D296; 0x84D2CD"
+  },
+  {
+    "id": "BOFI-076",
+    "subject": "A magic-result tail clears its separate flag byte",
+    "version": "Breath of Fire I, USA SNES 1.0 target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L916",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L424"
+    ],
+    "observation": "The guarded sequence at $84:D51D stores X to $0F14 and $0F3A, clears byte $0F17 at $84:D523 and returns. BofDeKeepFlag optionally skips the clear to retain replacement element state. Replacement flag meanings do not establish a complete original enumeration.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "A result store is not the final target HP write.",
+      "Other original writers/readers of the flag and all spell paths remain untraced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank04.cfg; src/bof_debalance.c",
+    "address": "CPU 0x84D51D; work 0x0F14, 0x0F3A, 0x0F17"
+  },
+  {
+    "id": "BOFI-077",
+    "subject": "Flat original ATK-up inputs have a zombie gate",
+    "version": "Breath of Fire I, USA SNES 1.0 target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L919",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L431",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/BUGFIXES.md#fixes"
+    ],
+    "observation": "The original-code annotations supply 20 at $84:D0CF for the item effect and 50 at $84:D0D6 for Might. The shared $84:D0E1 guard tests target Y+$49 bit $40 and skips to $84:D104 when set before reading Y+$74. The source identifies zombie exclusion and once-per-battle behavior. Optional percentage increases, changed caps and zombie eligibility remain separate.",
+    "method": "Read pinned original instruction guards or annotated disassembly and follow the cited consumers; no game input or upstream execution.",
+    "confidence": "High for the cited instructions; caller and version limits remain explicit",
+    "limitations": [
+      "The full once-only bit producers and combinations of item/Might effects are not assigned.",
+      "The preceding AP affordability callers remain unresolved despite inspecting the distinct field and battle cost guards."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank04.cfg; src/bof_debalance.c; docs/BUGFIXES.md",
+    "address": "CPU 0x84D0CF; 0x84D0D6; 0x84D0E1"
+  }
+]

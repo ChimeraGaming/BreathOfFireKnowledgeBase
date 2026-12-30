@@ -29,7 +29,7 @@ The later interview's claim about corrected image selection is more specific tha
 
 原孝則 handled the interview and structure; 御簾納直彦 wrote it. 杉浦一徳 and 清川一郎 supplied developer testimony. Social Game Info, now gamebiz, published it. 坂本ビス太 reported the Famitsu event. Capcom supplied the feedback statement and product description; 4Gamer preserves those separately from its own reporting.
 
-Still needed: original requirement notices, dated client identifiers, exact Windows requirements, final iOS exclusions, asset-selection rules and subsequent changes. No client or game resource was downloaded or run.
+The [distribution reference](distribution-and-accounts.md) now preserves store listing IDs; client build identifiers remain unknown. Still needed: original requirement notices, exact Windows requirements, final iOS exclusions, asset-selection rules and subsequent changes. No client or game resource was downloaded or run.
 
 [Technical specifications](index.md) | [Service history](../versions/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 

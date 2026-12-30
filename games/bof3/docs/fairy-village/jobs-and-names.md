@@ -51,6 +51,12 @@ The [later resolution routine](mechanics.md#1828) also has an unsellable-item br
 
 Localized text encodings, all name-fragment contents, original random-draw sequences, retail behavior after failed item removal and cross-release nickname layouts remain unverified. Worker rendering also needs its scene/resource definitions to explain every animation and placement. These findings document inspected source relationships, not a complete village reproduction.
 
+## [1867] The third casino worker selects the nickname event
+
+`Fairy_SetLabelRoomType12` adds the worker's zero-based room ordinal to `0xC005`. The third worker therefore receives selector `0xC007`. In the checked village setup lists, entry 7 sets message `0x00ED` and callback **9**. That callback is `func_801F1538`, named `Fairy_StartNicknameScene` by the pinned symbol table. It retains the actor and selects scene mode **23**, event selection **3**. `Fairy_UpdateCommu02Events` uses that selection to run `Fairy_UpdateNickname`. [Worker labels][nicknameEntry], [area chain][nicknameChain], [callback table][nicknameCallbacks], [symbol mapping][nicknameSymbols], [entry helper][nicknameStart], [event dispatch][nicknameEvents], [event table][nicknameTable].
+
+These particular label, setup-chain and scene-entry functions contain no explicit completed-game flag test. That observation does not establish when the service is usable: message `0xED`, its answer handling and the complete progression context need their own trace. The [name writers](#1863) remain separate from this service-entry route. Do not infer a localized dialogue meaning or a before-ending unlock from a callback name alone.
+
 [Village overview](index.md) | [Mechanics](mechanics.md) | [Save layout](state.md) | [Finding register](../research/index.md#2502)
 
 [jobs]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c
@@ -60,3 +66,10 @@ Localized text encodings, all name-fragment contents, original random-draw seque
 [bounds]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h
 [copy]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu04/06/fairy_scene.c
 [remove]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_remove.c
+[nicknameEntry]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L137-L146
+[nicknameChain]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area175/13/area175_13.c#L650-L666
+[nicknameCallbacks]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L739-L768
+[nicknameSymbols]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi+etc+commu00+00.toml#L53-L57
+[nicknameStart]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L229-L235
+[nicknameEvents]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L505-L508
+[nicknameTable]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L771-L773

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bof4-kloud-armor-list",
+    "name": "FFONLINE Breath of Fire IV armor list",
+    "author": "Kloud Von Doomegar (writer); FFONLINE historical archive (host)",
+    "originalUrl": "https://history.ffonline.it/guide/BoFIV/1_501/Lista_Armor_-_Breath_of_Fire_IV-it/",
+    "canonicalUrl": "https://history.ffonline.it/guide/BoFIV/1_501/Lista_Armor_-_Breath_of_Fire_IV-it/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation-era English-named equipment; region/revision unstated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Credited Italian armor list with stats and effect descriptions. Selected Midas/Defender/Quicksilver entries compared with original instruction notes; the list does not supply a Midas equation.",
+    "verification": "partial",
+    "status": "Historical guide available in the FFONLINE archive",
+    "lastUpdate": "2007-06-16",
+    "license": "No general reuse permission established; original guide text retains its owners' rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://history.ffonline.it/guide/BoFIV/1_501/Lista_Armor_-_Breath_of_Fire_IV-it/",
+    "limitations": [
+      "The displayed date is the page's stated last update.",
+      "Selected first-page entries inspected, not a complete verification of both pages.",
+      "The table repeats Stout Mail with differing data and gives Defender/Quicksilver effects that differ from the source notes.",
+      "No native instruction trace, tested image or regional cause is provided by this player list."
+    ],
+    "related": [
+      "bof4-herring-notes",
+      "bof4-odin-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://history.ffonline.it/guide/BoFIV/1_501/Lista_Armor_-_Breath_of_Fire_IV-it/",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Midas%27%20Armor.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Ershin%27s%20Special%20Armor.md"
+    ]
+  }
+]

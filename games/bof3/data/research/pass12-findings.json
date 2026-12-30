@@ -1,0 +1,196 @@
+[
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, declarations, setup lists and callers by Raúl Correia and contributors; no retail or upstream runtime.",
+    "confidence": "High for the selected source paths; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or dialogue bank was loaded.",
+      "Regional and PSP equivalence remain unverified.",
+      "This follows ordinary source dispatch, not every story state or malformed actor."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "GIFT-006",
+    "subject": "Gift interaction separates setup index 3, callback index 5 and scene mode 21",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L64-L68",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area175/13/area175_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area176/13/area176_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area177/13/area177_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area178/13/area178_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area179/13/area179_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area180/13/area180_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area181/13/area181_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area182/13/area182_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area183/13/area183_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area184/13/area184_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area185/13/area185_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_wander.c#L351-L424",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_scroll_route.c#L30-L38",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_update.c#L11-L21",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_object.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L713-L768",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi+etc+commu00+00.toml#L49-L58"
+    ],
+    "observation": "Gift workers receive 0xC003. Actor_StartMessage uses low 12 bits to run setup list 3. All checked village modules 175-185 set temporary message 0xFFFF and callback 5 there. The original C003 selector is restored; interaction completion routes bit 0x4000 through Scene_DispatchObject to callback 5, func_801F1444/Fairy_StartGiftScene. This selects mode 21 and the actor's saved-job index, leading to Fairy_RunGiftScene and its grant step.",
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_SetLabelRoomType7; Actor_StartMessage; Actor_EndInteraction; Game_ScenarioDispatchRecord; Scene_DispatchObject; Fairy_StartGiftScene"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, declarations, setup lists and callers by Raúl Correia and contributors; no retail or upstream runtime.",
+    "confidence": "High for the selected source paths; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or dialogue bank was loaded.",
+      "Regional and PSP equivalence remain unverified.",
+      "Not every scripted-rest caller or subsequent village-entry side effect was traced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "GIFT-007",
+    "subject": "Selected rest helpers leave gift battle counts and anchors unchanged",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L18-L48",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_run_inn.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_rebuild_stats.c#L7-L45"
+    ],
+    "observation": "Shop_RestoreParty modes 0 and 1 do not write battle_count or village progress anchors. Its conditional battle-streak reset concerns the distinct master_battle_streak. Scene_RunInn invokes Char_RebuildPartyStats in both sleep sequences; that helper rebuilds joined character records and active party copies without writing village anchors.",
+    "file": "src/overlays/menu/shop/00/menu_save_slots.c",
+    "function": "Shop_RestoreParty; Scene_RunInn; Char_RebuildPartyStats"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, declarations, setup lists and callers by Raúl Correia and contributors; no retail or upstream runtime.",
+    "confidence": "High for the selected source paths; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or dialogue bank was loaded.",
+      "Regional and PSP equivalence remain unverified.",
+      "Payload offsets are not memory-card wrapper, disc or RAM addresses.",
+      "Later area-entry changes and every external save format remain outside this observation."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "GIFT-008",
+    "subject": "Save serialization carries the shared battle word and every job anchor",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L148-L190",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L50-L113",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_load_game.c#L265-L315",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save.h#L22-L26",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h"
+    ],
+    "observation": "battle_count at payload +0x754 and 60 eight-byte FairyJob rows at +0xCF0, each with progress_anchor at row +4, belong to SaveData. SAVE_BuildSlotImage copies SAVE_BLOCK_SIZE 0x10B0 bytes; SAVE_RunLoadVerify copies the same length into g_SaveBlockBytes, an alias of g_SaveData's start. Thus this load path restores both operands of a gift elapsed-count calculation; unsaved later battles are not a separate persistent gift counter.",
+    "file": "src/overlays/menu/start/08/menu_load_game.c",
+    "function": "SAVE_BuildSlotImage; SAVE_RunLoadVerify",
+    "offsets": [
+      "SaveData payload battle_count +0x754",
+      "SaveData payload fairy_jobs +0xCF0; stride 8; progress_anchor row +4"
+    ]
+  },
+  {
+    "id": "GIFT-009",
+    "subject": "A later original-thread reply reports the 500-plus Spirit Ring boundary",
+    "version": "Player reports in the Breath of Fire III gift-count discussion; platform, region and revision unspecified",
+    "source": [
+      "https://www.reddit.com/r/breathoffire/comments/mky18p/comment/ljly44v/"
+    ],
+    "observation": "A later reply whose account is now shown as deleted reports Shaman's Ring after passing 396 battles, then adds that Spirit Ring arrived at 500 or more. It is a separate report from u/guiguipvn's 396 claim and is consistent with the pinned table's final threshold, without establishing controlled counts or explaining the earlier discrepancy.",
+    "method": "Read the actual visible reply and surrounding original post on Reddit; no game experiment.",
+    "confidence": "High for the visible report's contents; gameplay conditions unverified",
+    "limitations": [
+      "The deleted account's identity and exact reply/edit dates were not established.",
+      "No platform/revision, saved starting anchors or reproducible count log was supplied.",
+      "A later comment does not amend the original post or prove regional equivalence."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, declarations, setup lists and callers by Raúl Correia and contributors; no retail or upstream runtime.",
+    "confidence": "High for the selected source paths; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or dialogue bank was loaded.",
+      "Regional and PSP equivalence remain unverified.",
+      "Full Area_RunFrame and relabel timing remain unresolved.",
+      "Game_ReturnFromBattle is a different function and is not this caller."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FORTUNE-006",
+    "subject": "Shop return rebuilds the shared fortune table without directly relabeling workers",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c#L160-L182",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L284-L316",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L70-L86"
+    ],
+    "observation": "Game_ShopReturn, like Game_MenuReturn, reloads COMMU00 and invokes Fairy_RollType8Labels when AREA_LOAD_FLAG_FAIRY_VILLAGE is set. It then restores field state and calls Area_RunFrame. These selected return routines do not directly call Fairy_SetLabelRoomType8 or Fairy_StartJobs and do not increment battle_count; a shared-table reroll alone does not establish when copied actor message IDs change.",
+    "file": "src/engine/state/mode/game_camera_look.c",
+    "function": "Game_ShopReturn; Game_MenuReturn"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, declarations, setup lists and callers by Raúl Correia and contributors; no retail or upstream runtime.",
+    "confidence": "High for the selected source paths; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or dialogue bank was loaded.",
+      "Regional and PSP equivalence remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FORTUNE-007",
+    "subject": "Inn record workers select callback indexes 3 and 4",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L51-L61",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L165-L192",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area175/13/area175_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area176/13/area176_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area177/13/area177_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area178/13/area178_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area179/13/area179_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area180/13/area180_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area181/13/area181_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area182/13/area182_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area183/13/area183_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area184/13/area184_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area185/13/area185_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_wander.c#L395-L424",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L739-L768",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi+etc+commu00+00.toml#L49-L51"
+    ],
+    "observation": "The second and third inn workers receive 0xC001 and 0xC002. Checked setup lists 175-185 install callbacks 3 and 4, mapping to func_801F1318/Fairy_ShowPlayRecordMessage and func_801F13B8/Fairy_ShowDrawerRecordMessage. The first worker instead uses service vars[3]=5, message CA and shop args 1,1; Actor_EndInteraction routes that mode to the shop screen. Reading records is distinct from inn service and contains no counter increment or anchor reset.",
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_SetLabelRoomType6; Fairy_ShowPlayRecordMessage; Fairy_ShowDrawerRecordMessage; Actor_EndInteraction"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, declarations, setup lists and callers by Raúl Correia and contributors; no retail or upstream runtime.",
+    "confidence": "High for the selected source paths; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or dialogue bank was loaded.",
+      "Regional and PSP equivalence remain unverified.",
+      "Message ED, answer handling and complete progression prerequisites remain unresolved.",
+      "Absence of a flag test in these selected helpers does not establish a before-ending unlock."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-027",
+    "subject": "Third casino worker routes to scene mode 23 and nickname event 3",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L137-L140",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L229-L235",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L505-L508",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L771-L773",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area175/13/area175_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area176/13/area176_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area177/13/area177_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area178/13/area178_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area179/13/area179_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area180/13/area180_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area181/13/area181_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area182/13/area182_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area183/13/area183_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area184/13/area184_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area185/13/area185_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L739-L768",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi+etc+commu00+00.toml#L53-L57"
+    ],
+    "observation": "Fairy_SetLabelRoomType12 assigns C005 plus zero-based room ordinal. The third worker's C007 selects setup chain 7, which sets message 00ED and callback 9. That callback maps to Fairy_StartNicknameScene, retaining the actor and choosing scene mode 23 / selection 3; the COMMU02 event table selects Fairy_UpdateNickname. These selected label, setup and entry helpers contain no explicit completed-game flag test.",
+    "file": "src/overlays/commu/commu00/00/fairy_events.c",
+    "function": "Fairy_SetLabelRoomType12; Fairy_StartNicknameScene; Fairy_UpdateCommu02Events"
+  }
+]

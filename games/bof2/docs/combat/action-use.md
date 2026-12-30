@@ -62,7 +62,7 @@ At `loc_020400`, actor action byte `+$6E == $06` is cleared, and a nonnegative r
 
 At `loc_020C97`, another cleanup loop visits the four work blocks `$1000, $10A0, $1140, $11E0`. For a nonzero block-start byte and a reservation unequal to `$FFFF`, it restores one high-byte count and clears that reservation. It then calls `code_03B613`, the bag cleanup that removes zero-count entries. [Four-block loop and bag cleanup](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1865), [inventory cleanup](../items/index.md#1301).
 
-The sign test in the selected-actor path and equality test in the four-block loop are different predicates. Neither establishes safe behavior for an arbitrary invalid offset, and these excerpts do not identify every caller's visible cancellation or battle-outcome condition.
+The sign test in the selected-actor path and equality test in the four-block loop are different predicates. Neither establishes safe behavior for an arbitrary invalid offset. [Additional callers](action-outcomes.md) now distinguish backtracking, next-round setup, whole-round handling and outcome continuations without assigning every visible result.
 
 ## [1257] Item effect selection is another step
 
@@ -79,6 +79,6 @@ These are IDs and selector values in this consumer, not item names or independen
 
 Complete action dispatch, status names/producers, every reservation caller, item-specific break rates, full selector-to-effect mappings and field/GBA/regional equivalents remain open. Ordinary cost deduction, special-effect AP drains and displayed cost are documented separately. No original game, save or upstream runtime was used.
 
-The original disassembly and its findings are credited to rages4calm and contributors. KWhazit's complementary spell research explicitly credits Ben Siron's technical background; neither an inaccessible Handbook nor a search excerpt was used as an instruction trace.
+The original disassembly and its findings are credited to rages4calm and contributors. KWhazit's complementary spell research explicitly credits Ben Siron's technical background; selected original Handbook sections are now readable through a [separately credited preservation](action-outcomes.md#1216), but are not substituted for an instruction trace.
 
 [Combat index](index.md) | [Spell records](spell-records.md) | [Magic and dragon AP](magic-damage.md) | [Recovery](recovery.md) | [Items](../items/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)
