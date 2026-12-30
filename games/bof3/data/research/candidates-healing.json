@@ -1,0 +1,88 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "result": "Pinned handlers, tables and callers inspected",
+    "statusCode": null,
+    "reason": "Read complete queued/ordinary HP writers, healing and revival handlers, KO/Guts phases, member persistence and round-end consumer, plus dispatch tables and record layouts at b88c9bb. Fresh file reads confirmed the cached snapshot; code search located references but did not supply version scope.",
+    "method": "Pinned source review and caller/table searches",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Formulae/Healing%20Formula.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Formulae/Healing%20Formula.md",
+    "result": "Original formula and related notes read",
+    "statusCode": null,
+    "reason": "Read Healing Formula, Resistance, HP-AP Change, Rest and Snooze at 7091821. Credited their existing research, compared exact fields and consumers, and retained incomplete display-text scope and the Snooze header discrepancy. Overlay file locators were not checked against a retail image.",
+    "method": "Pinned notebook API and source comparison",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+    "result": "Original question and research reply reviewed",
+    "statusCode": null,
+    "reason": "Read Clankgun72's credited formula in post 1 and second_advent's reply in post 3. Only selected consumer relationships were corroborated; wider rest/equipment claims remain scoped.",
+    "method": "Fresh willpower queries and actual discussion retrieval",
+    "checkedOn": "2026-12-30",
+    "resourceId": "willpower-margin-discussion"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/magic.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/magic.html",
+    "result": "Selected original Japanese recovery list read",
+    "statusCode": null,
+    "reason": "Read the recovery entries and approximate quarter/full revival descriptions. They provide player wording, without establishing exact US rounding or regional executable equivalence.",
+    "method": "Japanese recovery query and direct original-page retrieval",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2",
+    "result": "Previously inspected thread inaccessible on this retry",
+    "statusCode": null,
+    "reason": "Direct retrieval failed during the healing/revival pass. Its existing resource retains earlier scoped verification; this retry did not extend that record to healing formulas seen only in search excerpts.",
+    "method": "Direct retry of credited original formula source",
+    "checkedOn": "2026-12-30",
+    "resourceId": "second-advent-status-formula"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/58266239?page=1",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/58266239?page=1",
+    "result": "Original discussion body inaccessible",
+    "statusCode": null,
+    "reason": "Searches surfaced a second_advent explanation distinguishing recipient Holy from caster healing. Direct access failed, so that explanation was not adopted as inspected new post evidence. The pinned calculator independently identifies the recipient read.",
+    "method": "Holy/healing research query and direct source request",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/80791124?page=4",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/80791124?page=4",
+    "result": "Original theoretical-healing post inaccessible",
+    "statusCode": null,
+    "reason": "Searches surfaced meth962's theoretical healing values in post 47. Direct retrieval failed. No rounded values or proposed formula from the unseen body were adopted; examples were calculated from the pinned source instead.",
+    "method": "Healing-rounding query and actual discussion request",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/psp/928759-breath-of-fire-iii/faqs/78018/overview",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/psp/928759-breath-of-fire-iii/faqs/78018/overview",
+    "result": "Original equipment overview inaccessible",
+    "statusCode": null,
+    "reason": "BoringEnormous's Holy/healing overview appeared in searches, but direct access failed. No PSP affinity reachability or cross-version equivalence was inferred from its excerpt.",
+    "method": "Healing/Holy alternative search and original FAQ request",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/81626-hidden.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/81626-hidden.html",
+    "result": "Preserved Secrets FAQ retry inaccessible",
+    "statusCode": null,
+    "reason": "The candidate supplied a willpower lead in searches. Direct access failed again in this check, so no unseen guide wording, author expansion or Guts probability claim was adopted.",
+    "method": "Fresh Guts queries and preserved-guide retry",
+    "checkedOn": "2026-12-30"
+  }
+]

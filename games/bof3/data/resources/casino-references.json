@@ -1,0 +1,38 @@
+[
+  {
+    "id": "thundercleese-fairy-guide",
+    "name": "Faerie Village Mini-Guide v1.35",
+    "author": "Thundercleese (listing) / Incossee (byline); Jim Irwin credited for corrections",
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3739",
+    "canonicalUrl": "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
+    "category": "Player guides",
+    "versions": [
+      "Breath of Fire III PlayStation guide; exact region/revision unspecified"
+    ],
+    "platforms": [
+      "Web preservation of a PlayStation player guide"
+    ],
+    "description": "Preserved guide with casino explanations and payout/prize lists. The listing and body retain different displayed author names; Scribd uploader Likander is separate from the writers.",
+    "verification": "partial",
+    "status": "Readable preservation; original endpoint inaccessible in this check",
+    "lastUpdate": "2004-09-02",
+    "license": "Author requires prior written approval for reposting the guide; no general reuse permission established. Link and credit; do not reproduce it.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
+    "limitations": [
+      "Read the header, casino section and original credits, not every section or complete guide history.",
+      "lastUpdate is the printed original-guide revision date, not the mirror upload date.",
+      "The payout list corresponds to source set1; its complete selector conditions and claim of up to five visible cards are not established by the pinned USA path.",
+      "No retail playthrough, download, protected audio or linked artwork was used."
+    ],
+    "related": [
+      "bof3-decomp",
+      "rrpg-bof3"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide"
+    ]
+  }
+]

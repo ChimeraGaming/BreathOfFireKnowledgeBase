@@ -94,7 +94,8 @@
     "documentation": "https://github.com/Adeelshah001/bof1-Decomp",
     "limitations": [
       "Reported matching count was not reproduced and does not measure all assets, regions or runtime correctness.",
-      "No root license found in the inspected tree."
+      "No root license found in the inspected tree.",
+      "Named matching targets can bundle neighboring definitions with different status; duplicate helper definitions were not combined into a verified program."
     ],
     "related": [
       "bof1-gba-recomp",
@@ -103,7 +104,15 @@
     "verifiedOn": "2026-12-30",
     "evidence": [
       "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/README.md",
-      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h"
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08031940.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080327A4.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0803238C.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080483D4.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0804AB80.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0807F5CC.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08048284.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/best/sub_080482EC.c"
     ]
   },
   {

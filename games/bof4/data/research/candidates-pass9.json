@@ -1,0 +1,147 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Camp-menu call-site filtering, vblank/control gates, failed-write bookkeeping and explicit restoration set.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/save_to_mcd.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/save_to_mcd.odin",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Raw-save length, directory allocation, name selection, integrity layers and output ordering; no execution.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://psx-spx.consoledev.net/controllersandmemorycards/",
+    "canonicalUrl": "https://psx-spx.consoledev.net/controllersandmemorycards/",
+    "result": "Original reference section inspected",
+    "statusCode": null,
+    "reason": "Memory Card Data Format and source credits followed; stable source pinned separately.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-psx-card-reference"
+  },
+  {
+    "originalUrl": "https://psx-spx.consoledev.net/memorycarddataformat/",
+    "canonicalUrl": null,
+    "result": "Unconfirmed candidate path unavailable",
+    "statusCode": null,
+    "reason": "This guessed standalone section path did not yield readable content. The actual controllersandmemorycards page was then inspected.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up"
+  },
+  {
+    "originalUrl": "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/controllersandmemorycards.md",
+    "canonicalUrl": "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/controllersandmemorycards.md",
+    "result": "Pinned reference inspected",
+    "statusCode": null,
+    "reason": "Stable source section cross-checks card frame/block/directory meanings; general platform scope only.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-psx-card-reference"
+  },
+  {
+    "originalUrl": "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/aboutcredits.md",
+    "canonicalUrl": "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/aboutcredits.md",
+    "result": "Pinned credits inspected",
+    "statusCode": null,
+    "reason": "Martin Korth's original documentation and earlier contributors remain credited separately from later hosting.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-psx-card-reference"
+  },
+  {
+    "originalUrl": "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/memorycarddataformat.md",
+    "canonicalUrl": null,
+    "result": "Incorrect source path returned 404",
+    "statusCode": 404,
+    "reason": "Stable tree instead contains controllersandmemorycards.md; a path mistake is not evidence that the reference is absent.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up"
+  },
+  {
+    "originalUrl": "https://github.com/psx-spx/psx-spx.github.io/blob/581b3f9bc5342d0a76a5a425891c30084f139738/docs/memorycarddataformat.md",
+    "canonicalUrl": null,
+    "result": "Incorrect source path returned 404",
+    "statusCode": 404,
+    "reason": "A nonmatching path on a different branch was not used as technical evidence. Stable source was located and inspected.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up"
+  },
+  {
+    "originalUrl": "https://github.com/psx-spx/psx-spx.github.io/blob/581b3f9bc5342d0a76a5a425891c30084f139738/LICENSE",
+    "canonicalUrl": null,
+    "result": "Guessed license path returned 404",
+    "statusCode": 404,
+    "reason": "This endpoint did not supply an overall license; no blanket reuse permission was inferred.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up"
+  },
+  {
+    "originalUrl": "https://problemkaputt.de/psx-spx.htm",
+    "canonicalUrl": "https://problemkaputt.de/psx-spx.htm",
+    "result": "Original reference endpoint inspected",
+    "statusCode": null,
+    "reason": "Original PSX-SPX origin also identified in the source credits; selected card fields are cited to the pinned stable consolidation.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-psx-card-reference"
+  },
+  {
+    "originalUrl": "https://johnssaveeditors.com/games/breath-of-fire-iv/",
+    "canonicalUrl": "https://johnssaveeditors.com/games/breath-of-fire-iv/",
+    "result": "Original editor page inspected",
+    "statusCode": null,
+    "reason": "Author-reported PC-save check and untested card-image scope retained; no file supplied.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-john-save-editor"
+  },
+  {
+    "originalUrl": "https://johnssaveeditors.com/about.html",
+    "canonicalUrl": "https://johnssaveeditors.com/about.html",
+    "result": "Original author/terms page inspected",
+    "statusCode": null,
+    "reason": "Server-side processing and all-rights-reserved terms read; no implementation or field map copied.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-john-save-editor"
+  },
+  {
+    "originalUrl": "https://johnssaveeditors.com/about/",
+    "canonicalUrl": null,
+    "result": "Unconfirmed candidate path unavailable",
+    "statusCode": null,
+    "reason": "The guessed path failed. The page's actual About link resolved to about.html and was inspected.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up"
+  },
+  {
+    "originalUrl": "https://johnssaveeditors.com/app.js",
+    "canonicalUrl": "https://johnssaveeditors.com/app.js",
+    "result": "Public interface bundle inspected",
+    "statusCode": null,
+    "reason": "Public interface source does not establish review of the server's IV format implementation. No code was executed or save uploaded.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-john-save-editor"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Existing editor source rechecked",
+    "statusCode": null,
+    "reason": "Fresh Roman/numeric and Japanese map/level/editor source searches retained the known native-port field editor. No additional editing-capable project was confirmed among the checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original page or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

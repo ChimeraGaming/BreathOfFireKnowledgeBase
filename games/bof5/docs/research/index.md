@@ -32,6 +32,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Native-port checkpoints](../save-data/checkpoints.md) add the declared engine/tag boundary, host-byte archive, ordered sections and V cache restore paths. This does not resolve original saves or SOL transfer behavior. The translation repository's inspected tree supplies documentation/images rather than verified implementation source.
 
+[Save pictures](../save-data/pictures.md) connect named original capture functions to later save/checksum consumers and distinguish the port's deferred renderer bridge. The native checksum body, full span and picture file offset remain unresolved.
+
 <!-- findings -->
 
 [Map and warp consumers](../maps/index.md) add direct-table fields, symbol-relative origins, destination filtering and the attributed native warp contract. [Pixel Navigator's Android snapshot reader](../maps/tracking.md) supplies separate field/battle records and scene-selection guards. Neither host routing nor companion display establishes native collision behavior or editing.

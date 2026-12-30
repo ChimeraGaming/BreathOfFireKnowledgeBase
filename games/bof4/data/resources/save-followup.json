@@ -1,0 +1,75 @@
+[
+  {
+    "id": "bof4-psx-card-reference",
+    "name": "PSX-SPX memory-card data format",
+    "author": "Martin Korth (original PSX-SPX) and PSX-SPX contributors; earlier sources retained in its credits",
+    "originalUrl": "https://problemkaputt.de/psx-spx.htm",
+    "canonicalUrl": "https://psx-spx.consoledev.net/controllersandmemorycards/",
+    "category": "Platform documentation",
+    "versions": [
+      "General PS1 card filesystem; used to contextualize the IV converter, not certify its payload or regions"
+    ],
+    "platforms": [
+      "PlayStation memory cards"
+    ],
+    "description": "Card frames, blocks, directory fields and per-frame XOR. Inspected the Memory Card Data Format section at stable source pin 6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f and its original-research credits.",
+    "verification": "verified",
+    "status": "Reference documentation",
+    "lastUpdate": null,
+    "license": "An overall reuse license was not established. Individual source and contributor rights remain separate.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://psx-spx.consoledev.net/controllersandmemorycards/",
+    "limitations": [
+      "General platform documentation is not IV-specific serialization or regional compatibility evidence.",
+      "No memory card, hardware transaction or converter was tested.",
+      "Overall documentation reuse terms were not established; summaries here do not relicense it."
+    ],
+    "related": [
+      "bof4-odin-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/controllersandmemorycards.md#memory-card-data-format",
+      "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/aboutcredits.md",
+      "https://psx-spx.consoledev.net/controllersandmemorycards/"
+    ]
+  },
+  {
+    "id": "bof4-john-save-editor",
+    "name": "John's Save Editors: Breath of Fire IV",
+    "author": "John (John's Save Editors; full name not stated)",
+    "originalUrl": "https://johnssaveeditors.com/games/breath-of-fire-iv/",
+    "canonicalUrl": "https://johnssaveeditors.com/games/breath-of-fire-iv/",
+    "category": "Save editors",
+    "versions": [
+      "PC BOF4-NN.DAT; storefront and executable revision unstated",
+      "PS1 card-image input claimed; the page says this was not tested"
+    ],
+    "platforms": [
+      "Web browser; server-side save processing"
+    ],
+    "description": "Separate web editor advertising currency and selected first-three-character stats. The author reports a PC-save check; this record verifies the page and stated scope rather than reproducing the edit.",
+    "verification": "partial",
+    "status": "Available web editor",
+    "lastUpdate": null,
+    "license": "All rights reserved according to the About page. No permission to mirror the site, field maps or implementation is inferred.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://johnssaveeditors.com/games/breath-of-fire-iv/",
+    "limitations": [
+      "No save uploaded or edited; the author's PC-save check was not independently reproduced.",
+      "PC storefront/revision and strict card handling remain unknown.",
+      "The About page states server-side processing; this is not documented as a local-only editor.",
+      "An implementation repository and a reuse license were not established."
+    ],
+    "related": [
+      "bof4-herring-save"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://johnssaveeditors.com/games/breath-of-fire-iv/",
+      "https://johnssaveeditors.com/about.html"
+    ]
+  }
+]

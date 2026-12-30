@@ -75,6 +75,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Jeff 'Cosmos' Vughs; comments thank Gorash, Enhasa and the SDA community | [Dragon Quarter segmented-route technical comments](https://speeddemosarchive.com/BreathOfFire5.html) |
 | Jeff Ludwig (ludmeister) | [Breath of Fresh Fire](https://www.jeffludwig.com/bof2/download.php) |
 | Jim Bierbrauer; GameFAQs lists the guide under Arc_Baltic | [Ant Colony FAQ v2](https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003) |
+| John (John's Save Editors; full name not stated) | [John's Save Editors: Breath of Fire IV](https://johnssaveeditors.com/games/breath-of-fire-iv/) |
 | Jonathan Metts / Nintendo World Report | [Breath of Fire II GBA hands-on preview](https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance) |
 | KWhazit; site credits Ben Siron's technical background | [KWhazit's Breath of Fire II battle commands](https://kwhazit.ucoz.net/trans/BoF2/skills.html) |
 | KWhazit; technical background credits Ben Siron | [KWhazit's Breath of Fire II spell research](https://kwhazit.ucoz.net/trans/BoF2/magic.html) |
@@ -87,6 +88,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Lucasifium; IV layout and names credited to Red Herring | [Universal Save Editor: Breath of Fire IV](https://universalsaveeditor.com/breath-of-fire-iv-save-editor/) |
 | Makoto Ikehara and Tatsuya Yoshikawa; original Sony PS Style interview, translation hosted by shmuplations | [2002 Dragon Quarter developer interview](https://shmuplations.com/dragonquarter/) |
 | Martin "nocash" Korth; psx-spx contributors | [psx-spx PlayStation specifications](https://psx-spx.consoledev.net/) |
+| Martin Korth (original PSX-SPX) and PSX-SPX contributors; earlier sources retained in its credits | [PSX-SPX memory-card data format](https://psx-spx.consoledev.net/controllersandmemorycards/) |
 | Martin Korth / no$gba | [GBATEK: GBA technical data and memory map](https://problemkaputt.de/gbatek.htm) |
 | Meeplelard (compilation); Elfboy and Twil (credited research); other thread contributors | [Breath of Fire (Full): historical mechanics discussion](https://www.rpgdl.com/forums/index.php?topic=1759.0) |
 | Mr.Mouse; script reproduced by squall789 on The VG Resource | [Breath of Fire IV EMI MexScript](https://archive.vg-resource.com/thread-32750.html) |
@@ -124,6 +126,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | The_Fake_God; groat wrote Zophar's release announcement | [Breath of Fire I Save State Editor](https://www.zophar.net/utilities/snescheat/breath-of-fire-i.html) |
 | The_Fake_God; outsider wrote Zophar's release announcements | [Breath of Fire II Save State Editor](https://www.zophar.net/utilities/snescheat/breath-of-fire-ii.html) |
 | ThegreatBen; Bregalad and Asaki credited for earlier work | [Breath of Fire Improved](https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/) |
+| Thundercleese (listing) / Incossee (byline); Jim Irwin credited for corrections | [Faerie Village Mini-Guide v1.35](https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide) |
 | Tony Hedstrom | [Breath of Fire ROM Editor](https://codehut.gshi.org/NES-SNESdownload.html), [Breath of Fire IV PC data editors](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire 4 PS1 ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Breath of Fire IV PC Save File Editor](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire III ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Dragon Quarter ISO Editor](https://codehut.gshi.org/PS2download.html), [Dragon Quarter Randomizer](https://codehut.gshi.org/PS2download.html) |
 | Tony Hedstrom (The Code Hut) | [Breath of Fire II Editor v1.7](https://codehut.gshi.org/NES-SNESdownload.html) |
 | Twil (credited by the RPGDL compilation); twilkitri.fewiki.net host | [Breath of Fire enemy-stat notes](https://twilkitri.fewiki.net/stuff/bof1enemystats.txt) |
@@ -146,6 +149,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | rages4calm; GaiaLabs core by Azarem; cited community researchers | [Breath of Fire II Disassembly](https://github.com/rages4calm/BreathOfFire2-Disassembly) |
 | rages4calm; RetroPortingToolKit/snesrecomp contributors | [Breath of Fire SNES Recompilation](https://github.com/rages4calm/BreathOfFireSNESRecomp) |
 | second_advent | [gideon's garb: stealing, Charm and changing enemy state](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435), [I'm coming back!: Intelligence and status success formula](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2) |
+| second_advent (research reply); Clankgun72 (question and credit) | [Several questions on the usefulness of the Willpower stat](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708) |
 | u/Creepy_Daikon_3344 (original creator post) | [Breath of Fire III min-max stat spreadsheet](https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing) |
 | u/Ok_Potential359 and discussion participants | [Custom dungeon preview discussion](https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/) |
 | u/Scroutines and discussion participants | [Decompilation and port discussion](https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/) |

@@ -26,6 +26,8 @@ The [GS transfer and texture-state reference](../file-formats/gs-textures.md) gi
 
 ## [1004] Remaining format work
 
+The [save-picture reference](../save-data/pictures.md) follows a concrete framebuffer consumer, its crop/storage units and the port's deferred readback. It keeps native capture comments separate from host resampling and empty-picture fallback.
+
 Still missing here: a versioned model/container specification, mesh and skeleton records, animation compression, complete material/lighting data, original-file examples and independently checked rendering traces. The reported display frame and host presentation settings must also be kept separate from model-space coordinates.
 
 No model, texture, palette, font, screenshot or protected audio was downloaded or reconstructed for this chapter.

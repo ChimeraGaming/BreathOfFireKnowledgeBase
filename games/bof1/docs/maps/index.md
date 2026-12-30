@@ -78,4 +78,6 @@ It checks cartridge identity, loaded layout counts, display mode, background set
 
 These reader conditions are not a complete engine-state specification or proof of all revisions. Static map indices, live graphics and collision meanings remain different questions. [Source scope and historical findings](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/ReverseEngineering/BreathOfFire.md).
 
+The original-source [GBA position-query chain](../engine/gba-state.md#0822) reads object words +2/+6, adds a selected offset pair and queries another reader. Its coordinate units and collision interpretation remain unassigned; the live reader above is separate evidence.
+
 [Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

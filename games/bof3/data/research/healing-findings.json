@@ -1,0 +1,199 @@
+[
+  {
+    "id": "HEAL-001",
+    "subject": "Battle healing uses prepared caster Intelligence and recipient Holy",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2557-L2578",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L3078-L3079",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1870-L1885",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L8-L143",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Formulae/Healing%20Formula.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Resistance.md"
+    ],
+    "observation": "CalcHeal forms Power*(prepared caster Intelligence+100), multiplies by the recipient's Holy factor and divides by 10000 with signed truncation, then returns signed16 of the negated result. Factors 0-7 are -300,-200,-100,0,50,100,200,400. It reads no target Intelligence and calls no random variance. Meditation can alter prepared Intelligence first. Heal/Rejuvenate/Restore powers 20/40/120 give arithmetic amounts 72/145/436 at Intelligence 264 and Holy 5 before caps. Red Herring's earlier formula and resistance research are credited.",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Ordinary representable inputs are assumed; the signed-16 return precedes the queued clamp.",
+      "Examples are arithmetic, not measured rolls.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Battle_CalcHeal; Battle_ApplyHeal; Battle_ApplyQueuedHit",
+    "address": "0x800B497C (US overlay label for g_BattleHealRates)"
+  },
+  {
+    "id": "HEAL-002",
+    "subject": "Item and ability healing names select different effects",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L560-L720",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L258-L305",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L868-L915",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1799-L1800",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L2149-L2163",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1275-L1282",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1383-L1388",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1782-L1785",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L2063-L2066",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1443-L1446",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L48-L51"
+    ],
+    "observation": "Item IDs 3/4/5 route Healing Herb/Vitamin/MultiVitamin to fixed 40/100/maximum-HP requests without CalcHeal. Ability 33 is also Healing Herb but selects CalcHeal at Power 40. Rest requests 5 HP/1 AP; Snooze attempts Sleep then requests 20 HP/4 AP. Cure 168 uses CalcHeal at Power 120 and separately cures the ailment mask. Moon Tears 15 instead cures that mask and requests maximum-HP recovery. The ailment mask excludes KO.",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Battle dispatch is distinct from field-menu behavior.",
+      "Snooze's recovery writes do not depend on accepting a new Sleep bit.",
+      "Maximum-HP requests still pass signed storage and common HP processing.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "g_BattleCategoryEffectIds; g_BattleAbilityEffectIds; Battle_CastRest; Battle_CastSnooze; Battle_CastCure; Battle_FullRestore"
+  },
+  {
+    "id": "HEAL-003",
+    "subject": "Quarter revival has a party guard, chance call and upward rounding",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L510-L558",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L560-L720",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L2149-L2163",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h#L440-L446",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/common/util.h",
+      "https://rrpg.jp/breath_of_fire_3/magic.html"
+    ],
+    "observation": "Raise Dead 76, Benediction 169 and Ouroboros weapon-as-item 40 select effect 1C. ReviveQuarterHP requires a party target, then evaluates rand()&3 before testing KO. Nonzero results pass; success writes (-max_hp)>>2, increments living_party_count and cures KO. Matching arithmetic shift requests ceil(max_hp/4), so 101 requests 26. The outer party guard means its nested enemy arm does not establish usable enemy revival. RRPG's approximate quarter-HP description retains a separate version scope.",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Three of four mask results is the nominal gate, not a measured RNG distribution.",
+      "Complete target selection and scripted invocation remain incompletely traced.",
+      "No revival or rounding case was executed.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Battle_ReviveQuarterHP; g_BattleItemEffects; g_BattleAbilityEffectIds"
+  },
+  {
+    "id": "HEAL-004",
+    "subject": "One-HP and full revival change KO and counts before HP application",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L343-L367",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L510-L558",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L8-L143",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L560-L720",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L2149-L2163"
+    ],
+    "observation": "Ammonia 14 selects effect 11, requiring KO, requesting one HP, clearing KO and incrementing that side's living count; non-KO gets zero pending HP. Resurrect 77 selects effect 1D, guarded to party KO targets, writing -10000 before curing KO and incrementing party count. The queued path subsequently clamps that request to -9999. Ordinary negative HP changes do not clear KO or repair living counts themselves.",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "The one-HP handler has both side branches, but ordinary enemy-target availability was not established.",
+      "Names do not promise unlimited recovery for edited maxima.",
+      "All living-count writers and unusual scripted states remain open.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Battle_ReviveOneHP; Battle_ReviveFullHP; Battle_ApplyQueuedHit"
+  },
+  {
+    "id": "HEAL-005",
+    "subject": "Queued effects precede immunity, bounds and saturating HP writes",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L8-L143",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c#L705-L778"
+    ],
+    "observation": "ApplyQueuedHit executes the effect before target damage immunity zeros pending HP/AP, without rolling back earlier status/count writes. Pending changes are bounded to -9999..9999. Positive HP damage saturates at zero; negative changes saturate at maximum HP. Equality takes the maximum branch, setting HP_MAX and clearing HP_LANDED without replacing the pending amount with the actual gain. Enemy current HP FFFF skips the generic HP block; scripted callbacks retain separate scope.",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "This is queued Ability/Item processing, not every point-change routine.",
+      "No immunity-plus-revival combination was reproduced or claimed as an attainable exploit.",
+      "The enemy sentinel is not a universal HP maximum or complete invulnerability rule.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Battle_ApplyQueuedHit; Battle_EnemyDamageStart"
+  },
+  {
+    "id": "HEAL-006",
+    "subject": "Guts uses a strict overkill margin and halves current willpower",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L8-L143",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1714-L1768",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L728-L787",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L892-L929",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2388-L2403",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L948-L991",
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708"
+    ],
+    "observation": "Attack and queued lethal positive HP writes mark WILLPOWER_SURVIVED when damage-currentHP is strictly below current willpower and neither Weretiger nor active dragon flags are set. Those tests contain no random call. Knockout dispatch prioritizes the flag; survival restores one HP, clears KO, right-shifts current willpower once and clears the flag without the ordinary living-count decrement. Normal member save copies current willpower. Soul Gem/Manly Clothes instead consume gear, restore maximum HP and copy derived willpower. Clankgun72 credits second_advent for the margin formula; second_advent also explains halving.",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Random damage can change a deterministic margin result.",
+      "Other reset/result callers may change willpower; this is not a complete rest or equipment-bonus model.",
+      "This credits existing research; no Guts frequency was reproduced.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Battle_ApplyDamage; Battle_ApplyQueuedHit; Battle_PartyKnockoutStart; Battle_PartySurviveWithOneHP; Battle_SaveMemberStats"
+  },
+  {
+    "id": "HEAL-007",
+    "subject": "Attack and round-end recovery have separate HP consumers",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L469-L574",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c#L705-L778",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1714-L1768",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L794-L866",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L1056-L1107"
+    ],
+    "observation": "Hit entry clears pending changes and routes Attack to ApplyDamage, while Ability/Item use ApplyQueuedHit. Round-end recovery instead accumulates a change and selects the HP-change phase. PartyApplyHPChange has its own KO/cap comparisons and neither calls the queued writer nor contains its 9999 clamp or Guts-margin test. Enemy hit callbacks and events remain separate stages.",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "This does not establish an attainable lethal round-end recovery case.",
+      "Selected callers are not an exhaustive inventory of HP writers.",
+      "Combat1206 already records selected producers; this adds their consumption path.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Battle_PartyDamageStart; Battle_EnemyDamageStart; Battle_ApplyTurnDamage; Battle_PartyApplyHPChange"
+  },
+  {
+    "id": "HEAL-008",
+    "subject": "Pending HP/AP use signed original-layout battle offsets",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/state.h#L68-L85",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L267-L282",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/state.h#L269-L314",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h#L389-L449",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/HP-AP%20Change.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Spells/Healing%20Spells/Snooze.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/ability.h"
+    ],
+    "observation": "BattleTurn stores signed16 hp_change/ap_change at +4/+6. Party turn base 118 yields offsets 11C/11E and stride 140; enemy turn base F4 yields F8/FA and stride 118. Current character HP/AP are unsigned16 and current willpower is a separate byte. Red Herring's HP/AP note gives those offsets. Its Snooze header contains inconsistent spell IDs; US enums identify Snooze 152 (98 hex) and Rest 117 (75 hex).",
+    "method": "Read Raúl Correia and contributors' pinned complete handlers, tables and callers; compared credited original references without running the game or upstream tools.",
+    "confidence": "high for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "These are RAM record offsets, not save or portable host offsets.",
+      "The original note's incomplete display discussion is not a complete indicator specification.",
+      "No retail memory or display behavior was tested.",
+      "Regional, PSP and native host-layout equivalence were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "BattleTurn; PartyMember; EnemyBattler; Character",
+    "offsets": [
+      "PartyMember +0x11C/+0x11E (pending HP/AP)",
+      "EnemyBattler +0xF8/+0xFA (pending HP/AP)"
+    ]
+  }
+]

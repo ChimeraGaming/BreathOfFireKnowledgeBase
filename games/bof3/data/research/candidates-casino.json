@@ -1,0 +1,157 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+    "result": "Pinned casino consumers, declarations or macros read",
+    "statusCode": null,
+    "reason": "Followed the original source and relevant callers/tables; credited Raúl Correia and contributors. No game files or upstream application used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and direct reading"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3739",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3739",
+    "result": "Direct FAQ retrieval unavailable",
+    "statusCode": null,
+    "reason": "A fresh direct attempt failed; selected header, casino and credit sections were recovered through an attributed preservation instead.",
+    "checkedOn": "2026-12-30",
+    "method": "Original endpoint retry and readable preservation alternative"
+  },
+  {
+    "originalUrl": "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
+    "canonicalUrl": "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
+    "result": "Selected preserved guide sections inspected",
+    "statusCode": null,
+    "reason": "Listing names Thundercleese, body is bylined Incossee, and credits thank Jim Irwin. Likander is the uploader, not the guide author. Read the header, casino and credits, not the entire guide; no download or linked artwork retrieved.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "thundercleese-fairy-guide",
+    "method": "Fresh targeted search and original-credit preservation reading"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "result": "Direct mirror retrieval unavailable",
+    "statusCode": null,
+    "reason": "Retried VegasDave route after targeted casino searches. No unseen formulas adopted; pinned code and readable preservation supplied the published facts.",
+    "checkedOn": "2026-12-30",
+    "method": "Fresh original-guide and alternative-mirror queries"
+  },
+  {
+    "originalUrl": "https://rpggamers.com/walkthrough/breath-of-fire-3",
+    "canonicalUrl": "https://rpggamers.com/walkthrough/breath-of-fire-3",
+    "result": "Host header inspected; no new author attribution promoted",
+    "statusCode": null,
+    "reason": "The host displays contributor Zedd U., while indexed text resembles another credited guide and names Alex Pelton for selected tables. Original authorship and preservation relationships remain unresolved here. No new resource or formula was adopted from this route.",
+    "checkedOn": "2026-12-30",
+    "method": "Alternative guide retrieval and provenance check"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "result": "Original Japanese casino/job section reread",
+    "statusCode": null,
+    "reason": "Separate player reference for fees and game types. Pinned USA rows remain distinct from broad guide descriptions and unknown regional identity.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Original-reference reread and source comparison"
+  },
+  {
+    "originalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "result": "Historical editor catalogue reread and actual III link followed",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map/editor queries recovered Kyrios's catalogue, whose III entry credits XtraT and links an original GameFAQs Modding Tool discussion. The credited role remains unclear; the list itself establishes no map editing or tool creator identity.",
+    "checkedOn": "2026-12-30",
+    "method": "Fresh map/editor searches, historical source reading and actual-link follow-up"
+  },
+  {
+    "originalUrl": "https://www.gamefaqs.com/boards/196817-breath-of-fire-iii/73895724",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73895724",
+    "result": "Linked original discussion and canonical-host retry unavailable",
+    "statusCode": null,
+    "reason": "Followed the catalogue's real link, then retried the canonical host. Neither yielded readable content. No map-editing claim, implementation or creator was adopted from the inaccessible discussion.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-link retrieval and canonical-host alternative"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_zenny.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_zenny.c",
+    "result": "Wallet clamp and earned-counter consumer read",
+    "statusCode": null,
+    "reason": "Followed the actual casino cash-out helper and the saved-counter alias/display. Gross award accounting and wallet clamping have different order and scope.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned source retrieval and caller comparison"
+  }
+]

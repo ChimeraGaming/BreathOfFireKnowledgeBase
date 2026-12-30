@@ -26,6 +26,10 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Area changes and camp returns](../maps/transitions.md) distinguish exit lookup from request issuance, world-map points from camp selection, and return-record writers from their consumers.
 
+[Healing, revival and HP changes](../combat/healing-and-hp.md) follow Holy-based healing, fixed recovery, separate revival/count handling and the credited Guts margin formula.
+
+[Casino rules and prize selection](../fairy-village/casino.md) cover the shared saved selector, both payout rows, early reveals, guess scoring and inventory-full behavior.
+
 <!-- findings -->
 
 ## [2503] Next research tasks

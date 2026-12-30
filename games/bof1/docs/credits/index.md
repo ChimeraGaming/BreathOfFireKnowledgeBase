@@ -18,6 +18,8 @@ The historical combat references credit Meeplelard's compilation, Elfboy's tests
 
 The [attack-effect notes](../combat/attack-effects.md) attribute original-loop, weapon AP, type-bonus and field-dispatch observations to rages4calm. Diagnostic hook source and guarded instructions have their own narrower evidential scope.
 
+The [USA GBA state consumers](../engine/gba-state.md) credit Adeelshah001 and contributors' named source targets. Their duplicate helper definitions and function-status boundaries remain explicit; no complete source implementation is copied. gbadev.net's contributors supply the separate IWRAM/EWRAM reference.
+
 Fuindin supplies the [state-editor research](../save-data/states.md); its MIT license names Jack Reed. Snes9x's contributors supply the separately licensed snapshot format. The_Fake_God created the older editor, while groat and Zophar's Domain provide its preserved announcement and hosting.
 
 ## [2902] Rights and evidence

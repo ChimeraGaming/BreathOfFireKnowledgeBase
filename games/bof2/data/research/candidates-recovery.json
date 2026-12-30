@@ -1,0 +1,40 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12828",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12828",
+    "resourceId": "bof2-disassembly",
+    "result": "Original recovery consumers inspected",
+    "statusCode": null,
+    "reason": "Followed fixed/full healing, group loops, revival, state cleanup, HP/AP absorption and AP restoration. The native source and bankc2 guards corroborate two result subtraction sites. Complete spell/item dispatch and field/GBA equivalents remain open.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review and fresh English/Japanese map/editor searches; no linked game payload or tool execution."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
+    "canonicalUrl": null,
+    "result": "Original Ben Siron Handbook retry inaccessible",
+    "statusCode": null,
+    "reason": "The original body could not be read through the current route. Its search excerpts were not substituted for direct review. KWhazit's separately accessible spell research supplies the attributed 70%/quarter-HP report; the source's sampled-byte gate remains distinct.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review and fresh English/Japanese map/editor searches; no linked game payload or tool execution."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/79137882?page=1",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/79137882?page=1",
+    "resourceId": "bof2-fire-flames-notes",
+    "result": "Selected original posts read; later direct retry failed",
+    "statusCode": null,
+    "reason": "FionordeQuester's answer about healing target selection and Hoods' Herb choice was read in the original discussion. A subsequent line-targeted request failed, so access is intermittent. The retranslation-context report was not promoted to a universal original AI rule.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review and fresh English/Japanese map/editor searches; no linked game payload or tool execution."
+  },
+  {
+    "originalUrl": "https://ameblo.jp/kaizouburoguzz/entry-11964443327.html",
+    "canonicalUrl": "https://ameblo.jp/kaizouburoguzz/entry-11964443327.html",
+    "result": "Fresh Japanese map/editor search recovered a graphics tutorial, not map editing",
+    "statusCode": null,
+    "reason": "The original blog's chapter 23 describes YY-CHR inspection and names II town units, transformed Tapeta and Ryu battle graphics. It supplies no checked offsets, version identity or game-map editing implementation. Creator identity beyond the blog account and original YY-CHR download provenance remain unverified; linked images, music articles and downloads were not retrieved.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review and fresh English/Japanese map/editor searches; no linked game payload or tool execution."
+  }
+]

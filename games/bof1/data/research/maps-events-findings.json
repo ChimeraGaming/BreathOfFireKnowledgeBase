@@ -138,7 +138,8 @@
     "limitations": [
       "No original game file or runtime test.",
       "No cross-region or cross-platform offset equivalence established.",
-      "Fragments contain neighboring/duplicated functions; src placement does not prove a complete matching build or a universal entity stride."
+      "Fragments contain neighboring/duplicated functions; src placement does not prove a complete matching build or a universal entity stride.",
+      "The loop has its own named file under best; duplicate helper definitions elsewhere in the same source group differ."
     ],
     "verifiedOn": "2026-12-30",
     "id": "BOFI-021",
@@ -147,9 +148,10 @@
     "source": [
       "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080319D0.c",
       "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0804833C.c",
-      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h"
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/best/sub_080482EC.c"
     ],
-    "observation": "One fragment dispatches D_080FA530 by byte +0x50 shifted right once. Another represents a 13-record scan with a local 0xE0-byte struct, active byte +0x3A, selector +0x3C and callback +0x64.",
+    "observation": "The named sub_080319D0 target dispatches D_080FA530 by byte +0x50 shifted right once; sub_0804833C dispatches D_080FC848 by byte +0x3C. A bundled sub_080482EC definition describes a 13-record, 0xE0-stride loop, but its own named file is under best rather than src. Its placement beside a src dispatcher does not establish matching status or a retail pool limit.",
     "file": "src/sub_080319D0.c; src/sub_0804833C.c",
     "function": "sub_080319D0; sub_080482EC; sub_0804833C"
   }

@@ -42,6 +42,6 @@ The page also offers spell-specific exceptions and expressly credits Ben Siron's
 
 ## [1266] Remaining spell questions
 
-Full effect dispatch, targeting overrides, Mood updates, casting interruption, ordinary AP deductions and critical formulas still need separate traces. Selected [magic-damage stages](magic-damage.md) now have original consumers, including a separately scoped dragon AP path. A flag used by a menu does not guarantee that every later execution path follows it. No original spell, battle or modified image was run here.
+Full effect dispatch, targeting overrides, Mood updates, casting interruption, ordinary AP deductions and critical formulas still need separate traces. Selected [magic-damage stages](magic-damage.md) have original consumers, including a separately scoped dragon AP path. The [recovery entries](recovery.md) add healing/revival state and AP-result arithmetic without assigning every effect to a spell ID. A flag used by a menu does not guarantee that every later execution path follows it. No original spell, battle or modified image was run here.
 
 [Combat index](index.md) | [Native event flags](../scripting/native-events.md) | [Table fields](../file-formats/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

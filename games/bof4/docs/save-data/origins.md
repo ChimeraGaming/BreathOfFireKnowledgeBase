@@ -38,4 +38,4 @@ Red Herring's [Field Party Data note](https://github.com/glitch-in-the-herring/b
 
 The note is retained as a disagreement, rather than silently corrected or explained by an invented header. Checking its original input/export convention, history or a version-identified serialization trace would resolve the remaining question. The formula above is not permission to apply runtime addresses to whole cards, emulator states or arbitrary PC storefront files.
 
-[Save Data](index.md) | [Story flags](../scripting/index.md#2001) | [Master index](../master-index.md)
+[Save Data](index.md) | [Save operation boundaries](operations.md) | [Card allocation](cards.md) | [Story flags](../scripting/index.md#2001) | [Master index](../master-index.md)

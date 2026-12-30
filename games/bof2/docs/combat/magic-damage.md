@@ -106,6 +106,6 @@ KWhazit's [magic page](https://kwhazit.ucoz.net/trans/BoF2/magic.html) separatel
 
 ## [1289] Remaining effect questions
 
-Full action dispatch, per-enemy decisions, state-bit producers, ordinary AP deductions, final HP application, dragon group-element callers, special-case effects and SNES/GBA comparisons remain open. These notes summarize existing source and research. No original battle, ROM, save or modified game was run.
+Full action dispatch, per-enemy decisions, state-bit producers, ordinary AP deductions, complete HP/death application, dragon group-element callers, special-case effects and SNES/GBA comparisons remain open. The [recovery reference](recovery.md) now identifies selected original HP subtraction sites and traces healing, revival and absorption consumers. These notes summarize existing source and research. No original battle, ROM, save or modified game was run.
 
 [Physical damage consumers](physical-damage.md) | [Combat index](index.md) | [Spell metadata](spell-records.md) | [Items](../items/index.md) | [Shaman arithmetic](shaman-union.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

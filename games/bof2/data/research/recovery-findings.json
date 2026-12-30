@@ -1,0 +1,169 @@
+[
+  {
+    "id": "BOFII-063",
+    "subject": "Selected HP application sites subtract the staged result",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12828",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_cheats.c#L1",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/recomp/bankc2.cfg#L1"
+    ],
+    "observation": "Original healing consumers store negative HP results at fighter u16 +$72. rages4calm identifies original gauge and committed-HP subtractions at CPU C2:1334 and C2:13BB with target direct page D; both configuration guards require instruction bytes E5 72 (SBC $72). Optional Bof2GodBlow adds back nonnegative party damage before subtraction and leaves negative healing alone.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "Gauge/commit roles are the original researcher's trace, not a new gameplay test.",
+      "The selected guards do not expose every death, cap or final-write branch.",
+      "The +$72 word also serves AP/display paths, so it is not universally an HP delta.",
+      "Optional refills and scripted-loss exceptions are native option behavior."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; src/bof2_cheats.c; recomp/bankc2.cfg",
+    "function": "code_0257E8; Bof2GodBlow",
+    "address": "CPU 0xC21334; 0xC213BB; fighter-relative u16 +0x72"
+  },
+  {
+    "id": "BOFII-064",
+    "subject": "Healing caps party targets and uses different word flags for sign reversal",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12828",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12870"
+    ],
+    "observation": "The -40/-100 entries reject empty targets. Party targets below $1400 reject negative word +$44, reverse the result for word +$44 bit 14 and otherwise cap healing to missing HP. These word tests use byte +$45 bits 7 and 6. Enemy targets instead reverse the result when word +$5D is negative, testing byte +$5E bit 7, without the party cap at this entry. Normal results set word +$78 bit $0080; the reversal branch skips that update. code_02583D supplies currentHP-maximumHP to the same checks.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "Formula assumes valid ordinary HP values; arbitrary wrapped inputs are not characterized.",
+      "Complete status/enemy flag producers and later enemy HP caps remain unknown.",
+      "Exact action IDs and regional/GBA equivalents are not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_0257E8; loc_0257ED; loc_0257F7; loc_025823; code_02583D",
+    "address": "CPU 0xC257E8 through 0xC25847"
+  },
+  {
+    "id": "BOFII-065",
+    "subject": "Group healing preserves the requested amount between target records",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L12897",
+    "observation": "loc_025849 supplies -120 and uses bit 14 of word $28 to choose four party starts $1000..$11E0 at stride $A0 or six enemy starts $1400..$1680 at stride $80. PHY/PLY preserves the original Y across every helper call, so one target's cap does not reduce the next requested amount. code_025878 traverses the same ranges for full healing.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "Visits are work slots, not guaranteed occupied targets or a universal actor limit.",
+      "Selector producers and individual spell IDs remain separate questions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_025849; code_025878",
+    "address": "CPU 0xC25849; 0xC25878"
+  },
+  {
+    "id": "BOFII-066",
+    "subject": "Quarter-HP revival has a sampled-byte threshold distinct from published percentages",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13052",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11857",
+      "https://kwhazit.ucoz.net/trans/BoF2/magic.html"
+    ],
+    "observation": "CPU C2:5940 calls Random, keeps its low byte and rejects values >=$C0. Accepted paths require negative target word +$44, shift maximum HP right twice and negate the result into +$72. loc_02595A instead restores full maximum HP after the same target-word test. The gate accepts 192 of 256 byte values. KWhazit reports Renew at 70% with quarter HP and Renew X with full HP; exact action-to-entry dispatch remains unresolved.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "Accepted byte count is not a measured gameplay probability or proof of uniform sampling.",
+      "Complete action dispatch, field-mode comparison and regional causes for the published percentage remain unknown.",
+      "No minimum-one operation occurs at this point; later handling of zero remains untraced.",
+      "KWhazit's page credits Ben Siron's technical background."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "CPU C2:5940 entry within code_025909; loc_02595A; loc_02596A; Random",
+    "address": "CPU 0xC25940; 0xC2595A"
+  },
+  {
+    "id": "BOFII-067",
+    "subject": "Revival resets different party and enemy fields before common cleanup",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13077",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13129"
+    ],
+    "observation": "After writing the restoration result, the party branch clears +$8B, sets +$86=$40, calls code_02187B and clears byte +$45; the enemy branch instead sets +0=$81 and clears +$55. Common cleanup sets byte +$78 bit $80, masks byte +$6C with $4A, clears +$76/+$77 and calls code_02488B under target direct page. code_0259BC applies selected reset paths and full healing across four occupied party slots.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "Enemy reset code does not establish ordinary player-command eligibility for enemy revival.",
+      "Not every cleared field's semantic name or callback effect is established.",
+      "The combined group entry's action/item identity remains unassigned."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_02596A; loc_025986; loc_02599C; code_0259BC",
+    "address": "CPU 0xC2596A through 0xC259E8"
+  },
+  {
+    "id": "BOFII-068",
+    "subject": "HP and AP absorption use an integer coefficient and different application paths",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13428",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13470",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10606",
+      "https://kwhazit.ucoz.net/trans/BoF2/magic.html"
+    ],
+    "observation": "After code_02476B returns carry set, AP entry C2:5BCA and HP entry code_025C22 compute min(30,floor(current*76/256)) using the multiply result word at $0005. AP absorption directly subtracts target AP and directly caps caster AP, recording +$72 on both blocks. HP absorption schedules target +$72 but directly caps caster HP and calls code_022DF0. KWhazit's Sap/Drain summary gives 30% capped at 30; source coefficient 76/256 yields 29 at current value 100.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "Integer examples are source-derived, not battle measurements.",
+      "Complete success checks, action dispatch and target exclusions remain open.",
+      "Result storage and direct current-value changes differ between the two paths."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "CPU C2:5BCA entry; code_025C22; code_005D0D",
+    "address": "CPU 0xC25BCA; 0xC25C22"
+  },
+  {
+    "id": "BOFII-069",
+    "subject": "Status-clearing entries use distinct masks and a special reset",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13025",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13406"
+    ],
+    "observation": "code_025909 masks byte +$45 with $CF on one ordinary path; a neighboring entry uses $87 and also masks byte +$6C with $FA. Bit-$40 targets route to a separate reset. loc_025BA2 normally clears +$8B and masks the word at +$45 with $FFDF, preserving the following byte; its bit-$40 path retains byte +$45 bit 0, calls code_02187B and enters loc_025A04.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "No universal clear-all-status operation is inferred.",
+      "Complete effect IDs, status names and flag producer traces remain open.",
+      "The word at +$45 must not be mistaken for an eight-bit store."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_025909; loc_02592D; loc_025BA2; loc_025BB7",
+    "address": "CPU 0xC25909; 0xC2592D; 0xC25BA2"
+  },
+  {
+    "id": "BOFII-070",
+    "subject": "An AP restore records 20 even when the actual gain is capped",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; separate native commentary at f4035f3 where cited",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L13382",
+    "observation": "code_025B7D rejects a negative target word +$44, directly stores min(currentAP+20,maximumAP) at +$4C and then stores constant 20 at +$72. For an otherwise valid target missing only 3 AP, the actual AP gain is 3 while the recorded result remains 20.",
+    "method": "Selected original instruction consumers, source guards and attributed community references inspected; no original input or game-tool execution.",
+    "confidence": "High for selected source behavior; dispatch and gameplay coverage remain bounded",
+    "limitations": [
+      "The example assumes ordinary bounded AP values.",
+      "Exact item/action identity and result-display flags remain untraced.",
+      "+$72 cannot universally be treated as the actual HP/AP delta."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_025B7D",
+    "address": "CPU 0xC25B7D"
+  }
+]

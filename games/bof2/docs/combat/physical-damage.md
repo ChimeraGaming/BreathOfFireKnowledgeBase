@@ -80,6 +80,6 @@ That account differs from both the stored coefficient sequence and the order vis
 
 ## [1277] Remaining physical-combat questions
 
-Complete hit/evasion/critical decisions, every lookup value and weight, selector producers, the enemy additive field's loader, final HP application and regional/GBA equivalents remain open. Source constants and range branches are not a measured damage distribution. No original game, retranslation, native port or editor was run.
+Complete hit/evasion/critical decisions, every lookup value and weight, selector producers, the enemy additive field's loader, complete HP/death application and regional/GBA equivalents remain open. The [recovery reference](recovery.md#1291) identifies two guarded HP-result subtraction sites, without establishing the full commit path. Source constants and range branches are not a measured damage distribution. No original game, retranslation, native port or editor was run.
 
 [Combat index](index.md) | [Magic damage](magic-damage.md) | [Enemy records](../file-formats/index.md) | [Existing editors](../tools/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

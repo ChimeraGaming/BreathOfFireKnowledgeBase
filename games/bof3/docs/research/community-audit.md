@@ -17,7 +17,7 @@ The first discussion also mentions projects for Breath of Fire IV and Dragon Qua
 
 [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/) provides a usable player-facing starting point with separate walkthrough, equipment, skills, genes, masters, fishing and village indexes. Its [village page](https://rrpg.jp/breath_of_fire_3/community.html) describes development beginning in the adult portion, progress tied to battles, food management, four colored attributes, up to 20 active fairies and eight rooms with up to three assignments each. These are attributed guide statements for Japanese terminology, not independently measured formulas or proof of regional equivalence. Its [jobs page](https://rrpg.jp/breath_of_fire_3/work.html) separates the available businesses and reward systems.
 
-GameFAQs search records identified Thundercleese / Incossee's Faerie Village Guide, Solar_God's Fairy Village Guide and VegasDave's newer guide. Direct GameFAQs and Neoseeker mirror requests were blocked. They remain in the internal candidate ledger; their full text was not reviewed and their numerical rules have not been silently imported.
+Direct GameFAQs and Neoseeker requests for the village guides remained blocked. A [readable preservation](https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide) recovered the header, casino section and credits of the guide listed under Thundercleese and bylined Incossee. It credits Jim Irwin for input/corrections; Likander is the uploader. The [casino reference](../fairy-village/casino.md) compares selected claims with pinned USA source. Full-guide verification, Solar_God's guide and VegasDave's newer guide remain open.
 
 Existing code provides stronger starting points for technical work:
 

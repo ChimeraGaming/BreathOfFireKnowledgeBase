@@ -28,4 +28,6 @@ rages4calm's [`src/bof_gamedata.c`](https://github.com/rages4calm/BreathOfFireSN
 
 This is an existing researcher's source observation, not an independent trace of the retail executable. A full event-flag map, collision model, map-loader call chain and cross-revision hook validation have not yet been established here.
 
+The [USA GBA state consumers](../engine/gba-state.md) keep IWRAM state bytes, EWRAM word stores, object-relative fields and ROM table addresses distinct. A live RAM setter is not a save serializer.
+
 [File formats](../file-formats/index.md) | [Save data](../save-data/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

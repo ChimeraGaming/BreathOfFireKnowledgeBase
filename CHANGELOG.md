@@ -20,6 +20,8 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - I attack and weapon-effect references, II physical-damage stages, III action order and camp returns, IV field collision/encounters and Dragon Quarter warp records.
 - Scoped Android map and actor reader references for IV and Dragon Quarter.
 - II monster-editor, translation and viewer references, with original credits and checked limitations.
+- I USA GBA state/object notes, II recovery/absorption, III healing/Guts and casino rules, IV save/card operations and Dragon Quarter save-picture consumers.
+- A recovered Fairy Village guide and further original discussion, platform and editor references, with author and preservation credits kept separate.
 
 ### Changed
 
@@ -29,6 +31,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Compared item-mask conventions, II's money-addition cap, III's escape-formula differences and IV's unresolved full-slot learning behavior with their sources.
 - Added USA release labels to the map editor index.
 - Corrected II's shared damage flag to the high byte used by the original sixteen-bit test.
+- Kept I's bundled GBA object loop separate from named matching functions.
 
 ## 0.2.0 - 2026-12-30
 

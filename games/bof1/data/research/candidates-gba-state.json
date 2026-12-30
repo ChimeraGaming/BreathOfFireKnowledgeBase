@@ -1,0 +1,31 @@
+[
+  {
+    "originalUrl": "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08031940.c",
+    "canonicalUrl": "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08031940.c",
+    "resourceId": "bof1-usa-decomp",
+    "result": "Named USA GBA consumers inspected",
+    "statusCode": null,
+    "reason": "Followed sub_080327A4 and sub_0803238C to document u16 position reads, offset selection and the query chain. No separately named sub_08038AB4 path was found in the pinned tree, and its body was not located among inspected files; query semantics remain open.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review and fresh English/Japanese map/editor searches; no linked game payload or tool execution."
+  },
+  {
+    "originalUrl": "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08048284.c",
+    "canonicalUrl": "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08048284.c",
+    "resourceId": "bof1-usa-decomp",
+    "result": "Duplicate helper discrepancy and named-target boundary inspected",
+    "statusCode": null,
+    "reason": "The named source indexes a nine-word copy with arg1>>1; the definition bundled beside sub_0804833C instead uses arg1. The bundled pool loop has its own named path under best. Matching was not rebuilt, and the 13-record loop is not promoted to a matching retail limit.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review and fresh English/Japanese map/editor searches; no linked game payload or tool execution."
+  },
+  {
+    "originalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "canonicalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "result": "Fresh ABFE/map-editing and Japanese tool searches reidentified a proposal",
+    "statusCode": null,
+    "reason": "The original Go-Iowa thread was reread. Its wanted map editor remains a request, not a demonstrated program. GBA/ABFE/map-editing and Japanese map/modification/tool searches also returned a general reversing catalogue and other-game tools. No additional I map editor was confirmed among the checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review and fresh English/Japanese map/editor searches; no linked game payload or tool execution."
+  }
+]

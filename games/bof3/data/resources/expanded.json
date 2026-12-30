@@ -166,6 +166,7 @@
       "The Masters note reverses the last two growth labels and describes a nonzero Mygas condition. The USA source's enrollment, level-up and payment consumers are compared in the Masters reference; no regional difference or retail test is established.",
       "The Escape note's per-critical-member bonus and strict random comparison differ from the inspected USA source, which adds one low-HP bonus and accepts equality. The encounter/escape reference separates matching and native indexing and retains the original-memory and frequency gaps.",
       "The Turns summary omits item priority and gives strict/minimum EX conditions where the inspected USA helpers accept equality and use a maximum. Its 48-99 multiplier band also needs a separate level-99 table-boundary check. These differences do not establish a regional cause.",
+      "Healing Formula, Resistance, HP-AP Change, Rest and Snooze were also read. The Snooze header combines inconsistent spell IDs; the US enum identifies Snooze as 152 (0x98), distinct from Rest 117 (0x75). HP/AP display-text notes remain incomplete.",
       "The latest inspected commit date describes repository activity, not a software release."
     ],
     "related": [
@@ -184,6 +185,11 @@
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Navigation/Walking.md",
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Turns.md",
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Technical/Bugs/Permanent%20Extra%20Turn.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Formulae/Healing%20Formula.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Resistance.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/HP-AP%20Change.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Spells/Healing%20Spells/Rest.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Spells/Healing%20Spells/Snooze.md",
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/LICENSE.txt"
     ],
     "id": "glitch-bof3-notes",

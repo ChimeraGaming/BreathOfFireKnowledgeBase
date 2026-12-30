@@ -13,6 +13,8 @@ This chapter describes the inspected US PlayStation source layout. A game payloa
 
 The single frame starts with an `SC` header. This header is not proof of game identity, region or executable revision. Its presence and a matching length are structural checks only. Sources: [save constants and assertions](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save.h), [SaveData fields](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h), [frame header writer](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/09/save_card.c).
 
+The [casino payout selector](../fairy-village/casino.md#1891) is a shared saved byte at payload `0x01A`; it affects both casino games and is separate from room records.
+
 ## [1902] Checksums
 
 The inspected writer sums the `0x10B0` payload bytes with its checksum halfword treated as zero, then stores the low 16 bits. The checksum halfword is at payload `0x70`, equivalent to `0x270` in the single frame. The load path performs its own agreement check. Sources: [save writer](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c), [load validation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_load_game.c).

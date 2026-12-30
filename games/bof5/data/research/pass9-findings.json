@@ -1,0 +1,91 @@
+[
+  {
+    "id": "DQ-068",
+    "subject": "Save picture producers have a named original sequence",
+    "version": "V USA PS2 SLUS-20499 v1.00; source d96abd4, host/native distinction stated",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_scshot.cpp",
+    "observation": "The comments identify Mc_scshot_buff_copy at 0x2667B0 and Mc_scshot_send_to_memory at 0x2616C0. A sprite copies the field after the fade-out but before the final black tile, then the store-image sequence writes the picture to EE memory.",
+    "method": "Inspect pinned original-function commentary and host consumers; no game, picture, save or runtime executed.",
+    "confidence": "Source-defined host behavior with attributed native contract",
+    "limitations": [
+      "This native sequence is an upstream source observation, not a new original-game trace."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Mc_scshot_buff_copy; Mc_scshot_send_to_memory"
+  },
+  {
+    "id": "DQ-069",
+    "subject": "Picture capture dimensions, GS storage and EE destination differ from file offsets",
+    "version": "V USA PS2 SLUS-20499 v1.00; source d96abd4, host/native distinction stated",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_scshot.cpp",
+    "observation": "The source describes logical frame 512 by 224, crop u 0..512/v 32..192, output 128 by 80 PSMCT16S and 0x5000 bytes at EE 0x1E30000. Object texture-page +4 gives block and +6 width in 64-pixel units.",
+    "method": "Inspect pinned original-function commentary and host consumers; no game, picture, save or runtime executed.",
+    "confidence": "Source-defined host behavior with attributed native contract",
+    "limitations": [
+      "The example X014 block 0x24C0 is not universal. Neither raw-save picture offset nor regional equivalence follows."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x007CD5A8; 0x01E30000"
+  },
+  {
+    "id": "DQ-070",
+    "subject": "Named save/checksum consumers narrow the unresolved integrity question",
+    "version": "V USA PS2 SLUS-20499 v1.00; source d96abd4, host/native distinction stated",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_scshot.cpp",
+    "observation": "The comments identify savefile_save and newfile_create as later picture consumers, with make_check_sum and mc_write used before the data is written with the save.",
+    "method": "Inspect pinned original-function commentary and host consumers; no game, picture, save or runtime executed.",
+    "confidence": "Source-defined host behavior with attributed native contract",
+    "limitations": [
+      "The native checksum body, algorithm, full span and picture's extracted-file offset are not present in this inspected path. Card ECC is separate."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "savefile_save; newfile_create; make_check_sum; mc_write"
+  },
+  {
+    "id": "DQ-071",
+    "subject": "Host capture hooks recognize the intended native draw point",
+    "version": "V USA PS2 SLUS-20499 v1.00; source d96abd4, host/native distinction stated",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_scshot.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.h"
+    ],
+    "observation": "Instruction site 0x2667B4 sets register 3 to 0xFF and arms the host picture. drawn accepts the armed PSMCT16S target when framebuffer base times 32 equals its recorded block; the GS reader queues a copy into auxiliary renderer image 2. install overrides 0x2616C0.",
+    "method": "Inspect pinned original-function commentary and host consumers; no game, picture, save or runtime executed.",
+    "confidence": "Source-defined host behavior with attributed native contract",
+    "limitations": [
+      "The renderer image and bridge are host implementation, not recovered original PS2 framebuffer code."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "native instruction dispatch; arm; drawn; install"
+  },
+  {
+    "id": "DQ-072",
+    "subject": "Host picture resampling defines its own byte packing",
+    "version": "V USA PS2 SLUS-20499 v1.00; source d96abd4, host/native distinction stated",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_scshot.cpp",
+    "observation": "picture scales the source crop to the actual renderer image and averages integer source ranges into 128 by 80 outputs. Top-five-bit RGB channels fill bits 0-14, bit 0x8000 is set, and words are emitted little-endian. An unreadable/invalid renderer image returns the initially zero-filled buffer.",
+    "method": "Inspect pinned original-function commentary and host consumers; no game, picture, save or runtime executed.",
+    "confidence": "Source-defined host behavior with attributed native contract",
+    "limitations": [
+      "No pixel comparison or headless capture was executed. Source comments associate the empty fallback with no-presentation cases; it is not normal retail save behavior."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "picture"
+  },
+  {
+    "id": "DQ-073",
+    "subject": "Deferred memory transfer synchronizes host capture completion",
+    "version": "V USA PS2 SLUS-20499 v1.00; source d96abd4, host/native distinction stated",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_scshot.cpp",
+    "observation": "sendToMemory synchronizes drawing and defers while a copy is armed or seen. frameEnd synchronizes, creates a completed or empty picture, uploads it to the texture store and performs a pending EE store. An armed unseen draw with a pending store takes the empty branch.",
+    "method": "Inspect pinned original-function commentary and host consumers; no game, picture, save or runtime executed.",
+    "confidence": "Source-defined host behavior with attributed native contract",
+    "limitations": [
+      "No timing test or file round trip ran. This host completion path does not establish the native integrity algorithm or cross-region save compatibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "sendToMemory; frameEnd"
+  }
+]

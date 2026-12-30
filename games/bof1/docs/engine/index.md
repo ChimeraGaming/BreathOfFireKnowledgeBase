@@ -28,12 +28,14 @@ The original event-flag store has a documented hook boundary at CPU $80:CE25. Th
 
 Adeelshah001's [function-level decompilation](https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080319D0.c) represents sub_080319D0 as a dispatch through D_080FA530 indexed by object byte +0x50 shifted right once. Its [0x080483xx group](https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0804833C.c) represents another selector at object +0x3C and an update callback at +0x64.
 
-The latter source describes a 13-record scan using a locally declared 0xE0-byte structure, ignoring inactive +0x3A records and initializing a missing callback before calling it. This structure is specific to that source group. It is not a universal size for every field/battle object: Pixel Navigator's [live reader](../maps/index.md#0906) has distinct strides for different pools.
+The latter file also bundles a 13-record scan using a local 0xE0-byte structure, but that loop's own named file is under [best](https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/best/sub_080482EC.c). Its presence beside a named src function does not establish a matching retail pool limit. Pixel Navigator's separately scoped [live reader](../maps/index.md#0906) has distinct strides for different pools.
 
 Names remain unknown in these fragments. No dialogue-opcode meaning, NPC identity or collision role is inferred from a callback alone. The fragment files can contain neighboring or duplicated functions; being under src does not independently establish a complete matching build. [Shared context](https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h).
 
 ## [0805] Remaining engine work
 
-Needed evidence includes original callers for each GBA dispatch, complete task-stack formats, event operands, object lifetimes and version-specific collision handlers. The [event chapter](../scripting/index.md) now identifies one bank-$90 flag operand and several native entry contracts, with full-command meanings still open. This chapter documents existing research and introduces no replacement engine.
+The [GBA state and object consumers](gba-state.md) add a gated IWRAM byte increment, adjusted position query, callback initialization, two-stage countdown and three-word RAM setter. A duplicate helper's differing index expression remains explicit rather than combined into a verified program.
+
+Needed evidence includes original callers for each GBA dispatch, complete task-stack formats, event operands, object lifetimes and version-specific collision handlers. The [event chapter](../scripting/index.md) identifies one bank-$90 flag operand and several native entry contracts, with full-command meanings still open.
 
 [Maps](../maps/index.md) | [Technical addresses](../technical/index.md) | [Master index](../master-index.md)

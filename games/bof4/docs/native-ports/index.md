@@ -29,6 +29,8 @@ The [overlay research](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0
 
 ## [0404] Research and compatibility limits
 
+The [save-operation reference](../save-data/operations.md) follows the Odin port's limited camp-menu hooks, autosave timing and failed-write bookkeeping. Its [card converter](../save-data/cards.md) has a separate raw-file and allocation boundary.
+
 No project was built or played for this guide. No generated game code, original data or binaries are included. Matching methodology, exact disc hashes, mod combinations, full-playthrough behavior and physical-device performance remain separate checks.
 
 The C++ project's function documentation credits plaught-armor's research for names and descriptions. This guide also credits the original source: an address repeated by a later project is not a new discovery here. See [credits](../credits/index.md) and [technical specifications](../technical/index.md).

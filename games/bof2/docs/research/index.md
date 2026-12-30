@@ -19,6 +19,7 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 | Original save consumers | One-bit slot selection, SRAM/WRAM transfer, signature and sum order, selected erase entry and distinct position snapshots |
 | Magic-effect consumers | Per-target rolls, strict Wisdom breakpoints, enemy-class coefficients, equipment/trait priority and truncated dragon AP arithmetic |
 | Physical consumers and additional community work | Live power/tier calculations, modifier widths, a preserved formula disagreement, zanto1's editor source, text-comparison/VWF projects and historical background-viewer guidance |
+| Recovery consumers | Negative HP results, guarded subtraction sites, party/enemy healing branches, group loops, revival resets, integer absorption and AP-restoration result differences |
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
@@ -56,5 +57,7 @@ The [magic-effect reference](../combat/magic-damage.md) adds original arithmetic
 The [physical-effect reference](../combat/physical-damage.md) adds derived-stat subtraction, tier consumers, state-bit widths and scenario branches. The original table's enemy coefficients and their application order differ from Arceor_Koga/Fionordequester's reported formula; no cause is assigned. Complete lookup weights, field loaders, bit producers and final HP application remain open.
 
 Following original provenance recovered [zanto1's editor source](../tools/index.md#2206), whose README links utility 1180. Fixed offsets, unsaved names, the old drop-rate label and overwrite behavior constrain its inspected scope. Wanderbar's download/source endpoint, vSNES's homepage and Dindo's later project page remained inaccessible after alternatives. Their readable original descriptions and credited historical discussion retain narrower directory records. Fresh map/tilemap searches did not turn a monster editor, a background capture viewer or a font/UI credit into a confirmed map editor.
+
+The [recovery reference](../combat/recovery.md) narrows selected HP-application and status questions. The revival gate's accepted-byte count remains distinct from KWhazit's published Renew percentage; exact action dispatch and regional/field comparisons are still needed. Ben Siron's original Handbook retry remained inaccessible, while selected original FionordeQuester posts were readable before a later request failed. Fresh English terrain/level-editor and Japanese map-editor searches recovered a YY-CHR graphics tutorial, not an editing-capable II map tool. Its unspecified revision, offsets and creator identity remain candidate limitations.
 
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

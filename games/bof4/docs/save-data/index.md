@@ -81,6 +81,6 @@ Red Herring's [Field Party Data note](https://github.com/glitch-in-the-herring/b
 
 plaught-armor's [disc-file notes](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md) additionally identify resume fields at complete-save +0x180 +0xE75 (section byte), +0xE76 (u16 map ID), and +0xE78 (two u16 tile coordinates). These are documentary source findings, not an independently tested warp format. Story flags, all checks, text encodings and revision differences still need their original call sites or controlled observations.
 
-Related: [game versions](../releases/index.md), [file formats](../file-formats/index.md), [research findings](../research/index.md#2502).
+Related: [save command and autosave](operations.md), [raw saves and PS1 cards](cards.md), [game versions](../releases/index.md), [file formats](../file-formats/index.md), [research findings](../research/index.md#2502).
 
 [Return to the master index](../master-index.md)

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "CASINO-001",
+    "subject": "One saved selector controls both casino reward sets",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L212-L227",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L97-L111",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1128-L1180"
+    ],
+    "observation": "g_CasinoPayoutSet aliases the saved byte at payload 0x01A. The alternate scene callback sets it to 1; the ordinary callback does not reset it. High & Low uses it as a multiplier-row index and Numbers as a 48-byte bank offset. Complete entry conditions, other writers and reset paths remain open.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CASINO-002",
+    "subject": "High & Low rounds its pot and stops continuation at 10000",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L93-L161",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L507-L566"
+    ],
+    "observation": "The editor clamps a new bet to 0..100 and available Zenny, and a confirmed nonzero stake is immediately deducted. A win computes integer((pot*multiplier+50)/100); loss sets zero. Pot >=10000 forces payment rather than capping that winning pot. Payment calls Party_AddZenny(pot,0) and clears the transient stake.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CASINO-003",
+    "subject": "High & Low has two batch-length multiplier rows",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c#L51-L54",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L507-L533",
+      "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide"
+    ],
+    "observation": "Set 0 hundredths are 120,180,325,700,1815,3600,7200,14400; set 1 is 100,110,240,920,2900,5800,21700,56000. The successful batch length selects one entry. The preserved Thundercleese/Incossee guide prints set 1, which does not replace both source rows or establish selector-entry conditions.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CASINO-004",
+    "subject": "The checked bonus-reveal path exposes at most four cards",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L250-L315",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L659-L713",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L8-L10",
+      "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide"
+    ],
+    "observation": "The nine-card shuffle rejects values outside 1..9 and duplicate values. A zero two-bit draw enables bonus reveals; a four-bit draw chooses one extra for 0..7, two for 8..13 or three for 14..15. Unique positions after the first card yield at most four visible cards total. The preserved guide reports up to five. No regional cause is established; nonmatching stalled-draw fallback is separate.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CASINO-005",
+    "subject": "Numbers permits repeated guess digits but draws a unique answer",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L992-L1032",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1080-L1153",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1183-L1223"
+    ],
+    "observation": "The answer routine subtracts 500 and draws three distinct digits 1..9; its own affordability check is absent. Eight guess rows are available. The editor permits repeats and scoring counts exact positions first, then every equal cross-position pair. Answer123/guess111 therefore yields one hit and two blows, rather than one-to-one matching.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CASINO-006",
+    "subject": "Numbers prize candidates have a conditional weighting",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c#L91-L140",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1154-L1180",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h#L145-L151",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/commu02_08.h#L207-L215",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h"
+    ],
+    "observation": "Each payout set has eight groups of three item/category pairs. The byte offset is 48*set+6*zero_based_attempt+2*candidate. A two-bit 0..2 selects directly; 3 subtracts another two-bit draw and clamps to 0..2 using the signed cursor. Under independent uniform draws the weights are 5/16,5/16,6/16. Repeated table pairs can combine item odds. ReturnIfOob is inactive under MATCHING=1.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CASINO-007",
+    "subject": "Failed Numbers insertion leaves the prize-award step",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1226-L1271"
+    ],
+    "observation": "NumbersGivePrize recomputes the selected item/category and calls Item_Add for one item. Failure opens the inventory-full/discard message. Both success and failure move to substep6, the play-again prompt, rather than retaining the award step as copy-shop outcomes do. Full-inventory runtime behavior was not tested.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "CASINO-008",
+    "subject": "Cash-out adds the gross pot to earned Zenny before the wallet cap",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L536-L566",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L93-L161",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_zenny.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L165-L177",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h"
+    ],
+    "observation": "Casino payment calls Party_AddZenny(pot,0). It adds the full amount to total_zenny_earned before clamping the wallet at 9999999; the caller ignores its return and clears the stake. The original bet was subtracted directly, so the recorded amount is the gross cash-out rather than net profit or only what fits below the wallet cap. Fairy_ShowPlayRecordMessage displays that saved counter.",
+    "method": "Read pinned original-source consumers, tables, declarations and matching/native macros from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, casino interaction or upstream runtime was used.",
+      "Complete scene prerequisites, selector resets, unusual wallet states, original RNG behavior and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

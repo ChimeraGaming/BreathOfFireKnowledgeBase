@@ -1,0 +1,40 @@
+[
+  {
+    "id": "willpower-margin-discussion",
+    "name": "Several questions on the usefulness of the Willpower stat",
+    "author": "second_advent (research reply); Clankgun72 (question and credit)",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+    "category": "Community discussions",
+    "versions": [
+      "Breath of Fire III PlayStation discussion; region and executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Original question by Clankgun72 crediting second_advent's Guts formula, followed by second_advent's reply about current/base willpower and halving. GameFAQs hosts these posts.",
+    "verification": "partial",
+    "status": "archived discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original posters. GameFAQs is the host.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this discussion.",
+    "documentation": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+    "limitations": [
+      "Posts 1 and 3 and visible reply context were inspected; exact region, revision and post dates remain unknown.",
+      "The rest/equipment explanations were not all traced or independently reproduced."
+    ],
+    "related": [
+      "bof3-decomp",
+      "glitch-bof3-notes",
+      "second-advent-status-formula"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1714-L1768",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L892-L929",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2388-L2403"
+    ]
+  }
+]

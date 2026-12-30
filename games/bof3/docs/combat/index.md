@@ -12,6 +12,8 @@ Read [reprisals and Counter](reprisals.md) for reply eligibility, party/enemy ch
 
 Read [action order and EX-turn state](turn-order.md) for command priorities, enemy roll tables, equal-score ordering, queue consumers and the third-position EX flag bug.
 
+Read [healing, revival and HP changes](healing-and-hp.md) for Holy-based recovery, fixed items, revival handlers, HP limits and Guts.
+
 ## [1201] Turn order and EX turns
 
 An Agility lead helps, but ordinary action order is not a simple comparison of the status-screen values. `Battle_BuildTurnOrder` adds command-dependent, level-scaled priority to party Agility. Enemy ranking adds a level-indexed random table value. It then sorts the resulting ranks from high to low. [Source: turn-order routines](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).

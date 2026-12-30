@@ -1,0 +1,134 @@
+[
+  {
+    "id": "BOFIV-080",
+    "subject": "Save-anywhere substitution is restricted to two camp-menu callers",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "observation": "map_kind first calls the previous AREA_KIND function and substitutes result 1 only for camp-confirm return address 0x801AA40C or drawing return address 0x801AB668 when enabled. Other callers keep the prior result.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "This is a native-port menu option, not retail save behavior. AREA_KIND has other consumers, including encounter eligibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "map_kind"
+  },
+  {
+    "id": "BOFIV-081",
+    "subject": "Autosave waits for continuous control on a different map",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "observation": "field_tick requires field mode, leader state 1 and a valid field map, then waits 30 vblanks after control begins on that map. It compares map IDs rather than section IDs. Disabled autosave marks the current map saved, so enabling it waits for a later map.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "Vblank count is not claimed as a wall-clock duration or universal frame-rate rule."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "field_tick",
+    "address": "0x80116FB0+4"
+  },
+  {
+    "id": "BOFIV-082",
+    "subject": "Failed autosave writes do not clear the prior map bookkeeping",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "observation": "field_tick assigns saved_map before autosave writes card slot 2. On card_write_file failure, autosave reports and returns without clearing saved_map. Remaining on the same map therefore does not immediately retry solely because that write failed.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "This is a control-flow deduction, not an injected-failure test; later transitions can permit a different attempt."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "field_tick; autosave"
+  },
+  {
+    "id": "BOFIV-083",
+    "subject": "Autosave builder restores an explicit selected state set",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/save.odin",
+    "observation": "build_save preserves the SAVE overlay slot, game region, save-screen slot, general registers, HI and LO around the original builder call and host icon/XOR steps. These are the explicit copies and assignments visible in the helper.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "The source does not establish a complete CPU/device checkpoint, transaction or independently verified absence of other side effects."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "build_save"
+  },
+  {
+    "id": "BOFIV-084",
+    "subject": "Raw save length differs from allocated card block length",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/save_to_mcd.odin",
+    "observation": "save-to-mcd accepts a 0x1880-byte IV file, allocates a 0x2000-byte block in a 0x20000-byte raw card, records 0x2000 as the directory size and zero-fills the remaining 0x780 block bytes.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "No card or conversion was executed. The allocation policy does not establish every regional or PC export convention."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "save_to_mcd_main"
+  },
+  {
+    "id": "BOFIV-085",
+    "subject": "Save number and selected physical block are separate",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/save_to_mcd.odin",
+    "observation": "The converter formats BASLUS-01324BOF4 with zero-based digits from a user number 1-15. free_block first reuses a matching 0x51 entry with one-block size, else takes the first directory entry whose state masked with 0xF0 equals 0xA0.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "The filename is USA-specific; raw Windows compatibility is an attributed source comment, not a current Steam/GOG test."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "free_block; dir_name; save_to_mcd_main"
+  },
+  {
+    "id": "BOFIV-086",
+    "subject": "Card-frame integrity is separate from the IV raw XOR byte",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/save_to_mcd.odin",
+      "https://github.com/psx-spx/psx-spx.github.io/blob/6d7d1bc106a7e0b616b0330fe58401ab1ba57f0f/docs/controllersandmemorycards.md#memory-card-data-format"
+    ],
+    "observation": "seal writes frame byte 0x7F as XOR of that frame's first 0x7F bytes. Directory state/size/link/name fields are relative to a 0x80-byte frame; 0xFFFF is the last/only link. These container checks differ from complete-IV-file XOR byte 0x184F.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "General PS1 card documentation is not an IV serialization or regional-compatibility proof."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "seal; put_dir"
+  },
+  {
+    "id": "BOFIV-087",
+    "subject": "Converter acceptance and temporary output do not constitute full card validation",
+    "version": "IV USA PS1 port source 8906ac0; tool and platform scope stated separately",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/save_to_mcd.odin",
+    "observation": "The converter checks raw length/XOR and card length/MC prefix, then selects a directory entry without first validating all directory frame checksums, chains or broken-sector records. Output is written to a .tmp path before rename.",
+    "method": "Inspect named source functions and compare control flow or format fields. No save, card or upstream tool executed.",
+    "confidence": "Source observation with stated native/host boundaries",
+    "limitations": [
+      "No malformed-card or crash-recovery behavior was tested; source ordering alone does not establish atomic replacement on every host."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "save_to_mcd_main; free_block"
+  },
+  {
+    "id": "BOFIV-088",
+    "subject": "A separate web editor reports a narrower PC-save check",
+    "version": "IV PC-save editor page; storefront, region and revision unstated; PS1 card input untested",
+    "source": [
+      "https://johnssaveeditors.com/games/breath-of-fire-iv/",
+      "https://johnssaveeditors.com/about.html"
+    ],
+    "observation": "John's Save Editors advertises currency and selected first-three-character edits for a PC IV save, reports an author PC-save check and leaves PS1 card-image input untested on that page. Its About page states server-side file processing and all-rights-reserved terms.",
+    "method": "Read the original editor description and About terms. No save supplied and no edit reproduced.",
+    "confidence": "Verified page claims; runtime and input compatibility unverified",
+    "limitations": [
+      "PC storefront/revision and an implementation repository were not established. No file was submitted or editor behavior reproduced."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

@@ -11,6 +11,8 @@ The game and its original code, art, text and other assets belong to Capcom and 
 | Beto-b4 Dicas de Games | Inspected player-list host; individual entry authors and regional scope unstated |
 | plaught-armor | Odin recompilation, disc-file and overlay research, graphics and architecture documentation |
 | ChimeraGaming | Pixel Navigator's USA IV Android map/actor readers and supported-game documentation; separate from the native-port editor |
+| Martin Korth and PSX-SPX contributors | General PS1 card-frame/block reference and original-source credits; stable source pin retained |
+| John, John's Save Editors | Original web-editor page, stated PC/card scope and server-processing terms; full name unstated |
 | lionheartuk and puggsoy | Original February 2015 model/texture discussion, preserved from ZenHAX by ResHax |
 | rages4calm | C++ recompilation, release/support documentation and later technical consolidation |
 | Lucasifium | Universal Save Editor and its IV parser; upstream explicitly credits Red Herring's layout and names |

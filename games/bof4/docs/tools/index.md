@@ -51,6 +51,8 @@ The older branch's larger number does not establish that it supersedes the Steam
 
 The [save chapter](../save-data/index.md) keeps source-confirmed fields separate from UI caps and unsupported container assumptions.
 
+[John's Save Editors](https://johnssaveeditors.com/games/breath-of-fire-iv/) is a separate browser interface whose author reports a PC-save check; its PS1 card input remains untested on that page. The [card reference](../save-data/cards.md#1985) records its server-side processing, unstated storefront/revision and all-rights-reserved terms. No file was submitted here.
+
 ## [2205] Translation work
 
 The [TRAF CRHack record](https://traf.romhack.org/?aff=coms&p=patchs&pid=602) lists French patch 1.0a, dated April 27, 2010. It specifies PAL-E and NTSC-U source games, excludes Japanese PS1 and PC, and credits its full team. kipy is credited for hacking and tool programming alongside translation and graphics work.

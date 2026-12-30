@@ -40,6 +40,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Master state and counters](../masters/index.md) add meeting/progress indexing, contextual pupil selection, counter aggregation and bounded comparisons with player lists. Native giver returns and unexplained reward-table address roles remain open.
 
+[Save-operation boundaries](../save-data/operations.md) add call-site filtering, control/vblank gates and failed-write bookkeeping. [Raw saves and PS1 cards](../save-data/cards.md) separate allocation, filenames and frame integrity from the IV payload, with original platform-reference credits and a separately scoped web-editor listing.
+
 <!-- findings -->
 
 [Field steps and collision](../maps/movement.md) add paired-edge, height and diagonal-layer checks. [Encounters](../maps/encounters.md) identify leader-step budget consumers and separate port rate controls. [Pixel Navigator's Android readers](../maps/tracking.md) supply a separate USA map/actor consumer, with prepared packs kept distinct from retail formats.

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "BOFI-057",
+    "subject": "GBA state advance uses an IWRAM byte and a helper gate",
+    "version": "Breath of Fire I, USA GBA ABFE; decompilation at 34333fb",
+    "source": [
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08007B1C.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0800312C.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h",
+      "https://gbadev.net/gbadoc/memory.html"
+    ],
+    "observation": "sub_08007B1C skips its body when byte D_030023DC equals 1; otherwise it calls sub_0800312C(0x10,4) and increments u8 D_03004830[0x2B]. The named helper clears D_030023DC, sets D_03001694 bit 0 and forwards the task result to sub_08058728. Address 0x03004830 is IWRAM despite an EWRAM header annotation.",
+    "method": "Pinned named-function source, repository tree and related address references inspected; no matching rebuild or runtime test.",
+    "confidence": "High for the cited source representation; retail behavior not independently reproduced",
+    "limitations": [
+      "No state name, event opcode or scheduling rate established.",
+      "Only the named functions' own bodies are summarized.",
+      "USA addresses do not transfer to multilingual GBA or SNES."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/sub_08007B1C.c; src/sub_0800312C.c; include/common.h",
+    "function": "sub_08007B1C; sub_0800312C",
+    "address": "GBA IWRAM 0x0300485B; 0x030023DC; 0x03001694"
+  },
+  {
+    "id": "BOFI-058",
+    "subject": "GBA position offsets feed a separate u16 field query",
+    "version": "Breath of Fire I, USA GBA ABFE; decompilation at 34333fb",
+    "source": [
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08031940.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080327A4.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0803238C.c"
+    ],
+    "observation": "sub_080327A4 reads object u16 +2 and +6 and calls sub_0803238C. That helper uses D_03002AB0[0x61] to select one of four u16 pairs at D_080A63A8, adds them with u16 result stores and updates D_03004120/D_03004100. sub_08031940 passes the adjusted pair to sub_08038AB4 and forwards its u16 output to sub_0802E788 with the original argument.",
+    "method": "Pinned named-function source, repository tree and related address references inspected; no matching rebuild or runtime test.",
+    "confidence": "High for the cited source representation; retail behavior not independently reproduced",
+    "limitations": [
+      "The queried reader's body was not located among the inspected files; no separately named path was found at the pin.",
+      "Coordinate units, selector producer, query flags and collision meaning remain unknown.",
+      "The four-entry selector has no bounds check in the inspected helper."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/sub_08031940.c; src/sub_080327A4.c; src/sub_0803238C.c",
+    "function": "sub_08031940; sub_080327A4; sub_0803238C"
+  },
+  {
+    "id": "BOFI-059",
+    "subject": "Two GBA object initializers choose callbacks and conditional state",
+    "version": "Breath of Fire I, USA GBA ABFE; decompilation at 34333fb",
+    "source": [
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08048358.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080483D4.c"
+    ],
+    "observation": "sub_08048358 installs callback sub_08048620 at +0x64, writes u16 +0x2A=0x021E, calls sub_08048284 and then applies (byte+0x41 & 0xCF)|0x10. sub_080483D4 initially installs sub_0804AC0C with +0x2A=0x00EA; after helper calls, nonzero byte +0x3B sets +0x54=0x10 and selects sub_0804AB80. Global u16 D_030023E0+0xA4 equal to 0x0088 sets object u16 +0x1C to 0x01D0.",
+    "method": "Pinned named-function source, repository tree and related address references inspected; no matching rebuild or runtime test.",
+    "confidence": "High for the cited source representation; retail behavior not independently reproduced",
+    "limitations": [
+      "Constants are not assigned character, map or animation names.",
+      "Helpers can affect state before later tests and masked writes.",
+      "No universal entity layout or serialized callback pointer is inferred."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/sub_08048358.c; src/sub_080483D4.c",
+    "function": "sub_08048358; sub_080483D4"
+  },
+  {
+    "id": "BOFI-060",
+    "subject": "A GBA callback consumes two byte counters",
+    "version": "Breath of Fire I, USA GBA ABFE; decompilation at 34333fb",
+    "source": [
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0804AB80.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_080483D4.c"
+    ],
+    "observation": "sub_0804AB80 calls sub_08037C98, decrements u8 +0x54 and calls sub_0803A974 when it remains nonzero. On zero it decrements u8 +0x3B; zero replaces callback +0x64 with sub_0804AC30, otherwise +0x54 reloads 0x10 before calls with constant 0x25 and argument 0. sub_080483D4 supplies the initial 0x10 on the nonzero +0x3B branch.",
+    "method": "Pinned named-function source, repository tree and related address references inspected; no matching rebuild or runtime test.",
+    "confidence": "High for the cited source representation; retail behavior not independently reproduced",
+    "limitations": [
+      "A callback invocation is not proven to equal one video frame.",
+      "Called helper effects, scheduling and object identity remain untraced.",
+      "No total-duration formula is inferred from the reload alone."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/sub_0804AB80.c; src/sub_080483D4.c",
+    "function": "sub_0804AB80; sub_080483D4"
+  },
+  {
+    "id": "BOFI-061",
+    "subject": "A GBA three-word setter writes live RAM before a notification call",
+    "version": "Breath of Fire I, USA GBA ABFE; decompilation at 34333fb",
+    "source": "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0807F5CC.c",
+    "observation": "sub_0807F5CC stores its three s16 argument patterns as u16 at D_0202DBD0+0x290, +0x16 and +0x1A, respectively. It then writes byte D_03004584=1 and calls sub_08002BBC(D_03004F50[0x5B]). The concrete destinations are 0x0202DE60, 0x0202DBE6 and 0x0202DBEA.",
+    "method": "Pinned named-function source, repository tree and related address references inspected; no matching rebuild or runtime test.",
+    "confidence": "High for the cited source representation; retail behavior not independently reproduced",
+    "limitations": [
+      "Argument meanings and producer callers remain unknown.",
+      "Live RAM offsets do not establish persistent save-file offsets.",
+      "No scene/position equivalence with the SNES save setters is assumed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/sub_0807F5CC.c",
+    "function": "sub_0807F5CC",
+    "address": "GBA EWRAM 0x0202DE60; 0x0202DBE6; 0x0202DBEA"
+  },
+  {
+    "id": "BOFI-062",
+    "subject": "Named GBA helper source differs from its bundled neighbor",
+    "version": "Breath of Fire I, USA GBA ABFE; decompilation at 34333fb",
+    "source": [
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/README.md",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_08048284.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/src/sub_0804833C.c",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/best/sub_080482EC.c"
+    ],
+    "observation": "The named src/sub_08048284.c copies nine u16 entries and indexes them with arg1>>1, while its bundled definition in src/sub_0804833C.c uses arg1 directly. The 13-record sub_080482EC loop is bundled beside that dispatcher but has its own named file under best, not src. README status applies to named function targets, not every neighboring definition in one C file.",
+    "method": "Pinned named-function source, repository tree and related address references inspected; no matching rebuild or runtime test.",
+    "confidence": "High for the cited source representation; retail behavior not independently reproduced",
+    "limitations": [
+      "Reported matching status was not independently reproduced.",
+      "Duplicate definitions cannot be combined into a verified complete program.",
+      "The loop does not establish a matching retail pool limit or universal entity stride."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/sub_08048284.c; src/sub_0804833C.c; best/sub_080482EC.c",
+    "function": "sub_08048284; sub_080482EC; sub_0804833C"
+  }
+]
