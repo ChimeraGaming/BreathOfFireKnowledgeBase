@@ -18,6 +18,8 @@ The inspected README describes Windows and Linux distributions. It also describe
 
 Use the [version register](../releases/index.md), [format notes](../file-formats/index.md) and [source directory](../resources/index.md) for the detailed input and licensing boundaries.
 
+The [module reference](../file-formats/modules.md) distinguishes retained-symbol counts, generated section choices and runtime identity from function-body matching or complete game coverage.
+
 [prepare]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py
 [wrap]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py
 [license]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/LICENSE

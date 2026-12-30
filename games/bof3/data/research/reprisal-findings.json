@@ -1,0 +1,194 @@
+[
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-001",
+    "subject": "Generic reprisal eligibility is controlled by action and target flags",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L587-L627",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c#L802-L843",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h#L787-L808",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/ability.h"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_party.c; src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_PartyDamageEnd; Battle_EnemyDamageEnd",
+    "observation": "Generic damage-ending callers consider Attack or an ability with attack-pose mask 0x0800, require target_selector side bits 0xC0 clear and reject the ability All-target bit. In the ability branch the chance helper runs before the All-target check. These shown predicates do not explicitly check positive hp_change or a landed-hit flag, so that absence alone is not a complete miss-reaction trace.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "Every multihit/missed-animation entry path was not traced.",
+      "Attack-pose classification is not interchangeable with all physical-damage formulas."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-002",
+    "subject": "Party reprisal chance is checked after status and command-state blockers",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2235-L2270",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L638-L651"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c",
+    "function": "Battle_CanPartyReprisal",
+    "address": "0x801DD448",
+    "observation": "An already pending reply is cleared and rejected if this helper is called. It rejects Examining, a player attacker, target Paralysis/Confusion/Sleep/Egg/KO, incoming Timed Blow and an active action lock without target exemption. Only then does the Counter damage flag return true or random%100<current reprisal_chance decide. There is no Agility comparison or matching Defending rejection in this helper.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "This is the generic helper, not every compiled encounter response."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-003",
+    "subject": "Generic enemy reprisals use an enabling event bit and fixed seventy threshold",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c#L847-L871",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/enemy.h#L264-L275",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L386-L413"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_CanEnemyReprisal; Battle_RescaleStats",
+    "address": "0x801E4368",
+    "observation": "The enemy helper requires a party attacker and ENEMY_EVENT_REPRISAL bit 0x02. Paralysis/Confusion/Sleep/KO, Timed Blow and action-lock conditions block it. Egg is absent from this helper's mask. After event-bit eligibility, Counter guarantees success; otherwise random%100<70 applies. It does not read the reprisal_chance stat even though the stat-rebuilding code calculates that field.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "A modified enemy chance field alone cannot be used to infer this consumer's odds.",
+      "Scripted reactions and unknown callers can differ from this generic route."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-004",
+    "subject": "A reprisal swaps actor slots and skips the next turn-queue pick",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L159-L208",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_data.c#L58-L82",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L399-L538",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L587-L627",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c#L802-L843",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_data.c#L358-L373"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_round_end.c; src/overlays/battle/battle/03/battle_commands.c",
+    "function": "Battle_TurnEnd; Battle_TurnNextStart; Battle_TurnNextPick; Battle_TurnActionAttack",
+    "address": "Battle_TurnEnd 0x801D43EC",
+    "observation": "Damage end sets battle flag 0x0040 Pending. TurnEnd waits for action completion/no pending actor work, swaps active/target slots, forces Attack, copies the new attacker stats and selects Reprisal or Counter text. Step 0/sub-step 1 dispatches NextStart instead of NextPick, so this generic reply path does not consume or advance another queue entry. The reply target's damage-end branch converts Pending to Done 0x1000 rather than testing another reprisal, and TurnEnd clears Done. KO branches can instead clear Pending.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "Boss restart hooks can replace the forced Attack.",
+      "This does not establish every frame or animation transition.",
+      "The Agility-based EX system is separate."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-005",
+    "subject": "Counter sets a temporary damage flag whose reset belongs to the command lifecycle",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1786-L1787",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L2149-L2163",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L591-L721",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L1937-L1947",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1469-L1485",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L11-L23",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L950-L997",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c#L2039-L2055",
+      "https://rrpg.jp/breath_of_fire_3/skill.html"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_item_effects.c; src/overlays/battle/battle/03/battle_result.c",
+    "function": "Battle_GrantReprisal; Battle_ClearTurnRecords; Battle_StartCommands; Battle_WaitVoiceSlots; Battle_CastSanctuary",
+    "observation": "Counter ability 26 costs 0 AP and its effect 0x6B dispatches GrantReprisal, setting active-user damage flag 0x8000 rather than changing the rate byte. ClearTurnRecords zeroes all party/enemy damage flags and commands at command-phase start and normal return-to-commands. Sanctuary also explicitly clears Counter and immunity flags. RRPG's Japanese use-turn/direct-attack description is attributed separately; these source gates narrow that broad wording.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "Counter still obeys the earlier eligibility and state checks.",
+      "No universal lifetime across every boss rewrite or exceptional EX path is asserted."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-006",
+    "subject": "The inspected party chance path has no separate ninety-five-percent cap",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L734-L744",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L248-L267",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L460-L479",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2680-L2690",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2235-L2270",
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_hit_results.c; src/engine/party/character/char_modifiers.c; src/overlays/battle/battle/03/battle_result.c",
+    "function": "Battle_ApplyFormationStats; Char_AddPercent; Battle_RescalePanel; Battle_ScaleRate; Battle_CanPartyReprisal",
+    "observation": "Attack formation adds the leader's base reprisal chance to itself. Ordinary input 50 becomes 100, later ScaleRate clamps to 0..100, and the chance consumer compares random%100 directly with current rate without an additional 90/95 cap. This does not bypass the caller or status gates. Char_AddPercent uses byte addition and a signed-byte test before its upper clamp, so the ordinary example is not a universal saturating-add spec. crono_b and Blackest_Knight's earlier discussion is credited for the reported Peco behavior and doubling explanation; Peco/item requirements were not independently reproduced.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "The formation doubling itself was already documented; this record adds the downstream bound and consumer scope.",
+      "Edited out-of-domain byte values and original gameplay frequencies were not tested."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-007",
+    "subject": "Story restart hooks can replace a pending reprisal with Whelp Breath",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L159-L208",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss001/13/boss001_13.c#L184-L204",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss004/13/boss004_13.h#L38-L53",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss007/16/boss007_16.c#L72-L140"
+    ],
+    "file": "src/overlays/boss/boss001/13/boss001_13.c; src/overlays/boss/boss004/13/boss004_13.h; src/overlays/boss/boss007/16/boss007_16.c",
+    "function": "Boss_RunBattleEvent; BOSS_EVENT_RESTART_BEGIN; BOSS_EVENT_RESTART_END",
+    "observation": "The three inspected story hooks notice Pending with target slot 0 at Restart Begin and set boss flag bit 0. Restart End then writes an ability command, enemy-side target selector and Whelp Breath ID for party slot 0. The generic swap-to-Attack operation is therefore not necessarily the final action in a scripted encounter.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "Only these selected hooks were traced; not every boss callback or story scene was catalogued.",
+      "Source overlay paths identify the reviewed cases without transferring behavior to every same-named enemy."
+    ]
+  },
+  {
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned reprisal callers, predicates, effect lookup/dispatch, turn-phase tables, state-reset consumers, stat helpers and selected compiled boss hooks. Compared readable attributed player references; no original game data or game runtime used.",
+    "confidence": "High for inspected source paths; retail execution and frequencies not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "REPRISAL-008",
+    "subject": "Native actor swapping preserves fields rather than copying PlayStation-sized spans",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h#L124-L138",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h#L991-L1019",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L405-L427"
+    ],
+    "file": "include/battle/records.h; src/overlays/battle/battle/03/battle_commands.c",
+    "function": "BATTLE_SWAP_ACTOR_SLOTS; Battle_SwapActorSlotsHost; Battle_TurnNextPick",
+    "observation": "Matching swaps two 0x10-byte BattleActorSlot spans containing battler/action type, screen coordinates and actor/action pointers. Native host code explicitly swaps fields because pointer alignment changes host layout. The turn picker also separates matching GAME_NONE checking from native index bounds checking; native safeguards are not retail structure or invalid-input behavior.",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "No original executable, save or battle runtime was loaded.",
+      "No native or matching executable was built or run.",
+      "PlayStation slot size must not be used as a host ABI stride."
+    ]
+  }
+]

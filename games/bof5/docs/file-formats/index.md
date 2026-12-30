@@ -20,7 +20,7 @@ The text reader advances to the next payload by `sector_count * 0x800`, while re
 
 The module scanner recognizes `MWo3` at a payload start and reads load address, text size, data size and BSS size from the module header. Its header name occupies `0x20..0x3F`. The scanner's retained identity is `0x40` bytes, while the wrapper maps a `0x80`-byte module prefix before executable code.
 
-The wrapper adds `0x40` to the stored text-size field to obtain its image-relative text endpoint. It places the initial executable entry at load address plus `0x80`. It also handles constructor code and functions extending past the nominal text end. These conventions belong to this reader and this module variant; another CodeWarrior game can use a different size origin. [Scanner][prepare]; [wrapper and provenance][wrap].
+The wrapper adds `0x40` to the stored text-size field to obtain its image-relative text endpoint. It places the initial executable entry at load address plus `0x80` and can extend uncertain text boundaries. Its conditional constructor branch has an unresolved relationship to V's scanner trimming; the [module reference](modules.md) explains that limitation and the symbol/registration pipeline. These conventions belong to this reader and module variant. [Scanner][prepare]; [wrapper and provenance][wrap].
 
 ## [0703] Text blocks and messages
 

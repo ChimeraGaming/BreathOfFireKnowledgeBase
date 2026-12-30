@@ -62,7 +62,7 @@ For practical species/lure and location tables, use the [Japanese guide](https:/
 
 Manillo accepts fish in exchange for items. The inspected US data contains 55 trade rows and a 17-row shop-stock index; empty entries use `FF`. Those are different tables: the first describes exchanges, while the second selects exchanges for a shop. Source: [`g_FishingTrades` and `g_FishingShopStock`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c).
 
-At 2,000 points, check [Giotto's recruitment](../masters/index.md#1604). Player references also associate high ranks with postgame fishing rewards. Exact reward-state conditions and regional equivalence need separate source/runtime checks before a complete local reward table is published.
+At 2,000 points, check [Giotto's recruitment](../masters/index.md#1604). The [trade and reward reference](trades-and-rewards.md) follows fish payment, quantity limits, stored rank and the Ding Frog, Master's Rod and Fountain Pen branches. The complete postgame unlock flow and regional equivalence remain open.
 
 ## [1706] Technical scope
 
@@ -72,6 +72,8 @@ At 2,000 points, check [Giotto's recruitment](../masters/index.md#1604). Player 
 | Species, gear, trade and stock tables | `src/overlays/area/area030/04/data.c` |
 | Rank thresholds and icon rows | `src/overlays/area/area030/04/fishing_anchors.c` |
 | Catch scoring and total score | `src/overlays/area/area030/04/area030_04.c` |
+| Trade checks and payment | [Manillo companion overlay](trades-and-rewards.md#1741) |
+| Fisherman gifts and state | [Area-114 reward receiver](trades-and-rewards.md#1744) |
 | Catching and cursor research | [Original technical notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md) |
 
 Source inspection was performed for the US reconstruction. No game, save, fishing input sequence or physical controller was tested. See [versions](../releases/index.md), [development tools](../tools/index.md), [research findings](../research/index.md#2502) and [limitations](../limitations/index.md).

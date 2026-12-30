@@ -17,6 +17,7 @@ Initial Breath of Fire I technical survey, checked 30 December 2026. Findings cr
 | Inventory and acquisition consumers | Pinned menu comparison, bag handling and location readers | Separate item categories, equipment masks, shop bytes, chest and hidden-item flags |
 | Event-facing consumers | Flag-operand guard, flag observation groups and native entry contracts | One established operand location; no global bytecode table inferred |
 | Sprite and graphics readers | Object emission, visibility windows, dynamic tile-patch slots and USA GBA portraits | Live work fields and selected byte layouts; original and optional port behavior kept separate |
+| State and party readers | Fuindin's editor, original Snes9x format source and port save observers | Separate live/persistent copies, reader limits, roster matching and an unresolved HP/AP label conflict |
 
 No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
 
@@ -35,6 +36,8 @@ The [item reference](../items/index.md) distinguishes live bag words, ROM record
 The [event reference](../scripting/index.md) adds a bank-$90 flag operand, separate flag families and party/message entry contracts. Complete command dispatch and cursor rules remain open. A second report cited by built-in flag labels is also absent at its pinned path.
 
 The [graphics reference](../assets/index.md) adds sprite ownership contracts, an ordinary 13-bit visibility window, four dynamic tile-patch slots, bridge destinations and interleaved USA GBA portrait rows. Complete animation timing and graphics-bank loading remain open. The original Terminus translation page was read, but its package label differs from the dated TRAF catalogue; no compression codec was inferred from that credit.
+
+The [state-reader reference](../save-data/states.md) credits Fuindin's party/mask research and distinguishes Snes9x state blocks from battery slots. Lucasifium and Fuindin reverse the HP/AP pair labels; the live panel reader supports Fuindin's live order, while full persistent/GBA validation remains open. Historical state-editor listings were recovered, but The_Fake_God's original site and the body of Beast1029's guide could not be read. Fresh level/map-editor searches supplied a request lead, not an additional confirmed map editor.
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 

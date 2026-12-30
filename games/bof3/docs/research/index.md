@@ -16,7 +16,9 @@ An accessible resource can be useful even when its runtime behavior has not been
 
 Recent notes cover [event flags](../scripting/flags.md), [enemy AI](../combat/enemy-ai.md), [fishing mechanics](../fishing/mechanics.md) and [PlayStation/PSP differences](../technical/psp.md).
 
-Further references follow [shop prices and transactions](../items/shops.md), [learning and Skill Notes](../combat/learning.md), [gene selection and Fusion](../dragons/selection.md), [encounters and escape](../combat/encounters-and-escape.md), [message banks](../file-formats/text.md), [compression](../file-formats/compression.md), [EXP and rewards](../combat/rewards.md) and [master payment/growth callers](../masters/index.md#1605).
+Further references follow [shop prices and transactions](../items/shops.md), [Manillo trades and fishing gifts](../fishing/trades-and-rewards.md), [learning and Skill Notes](../combat/learning.md), [gene selection and Fusion](../dragons/selection.md), [encounters and escape](../combat/encounters-and-escape.md), [message banks](../file-formats/text.md), [compression](../file-formats/compression.md), [EXP and rewards](../combat/rewards.md) and [master payment/growth callers](../masters/index.md#1605).
+
+[Reprisals and Counter](../combat/reprisals.md) follow party/enemy eligibility, reply scheduling, temporary flags and selected story overrides. [Status and hit checks](../combat/status-application.md) cover the separate resistance and physical-accuracy paths.
 
 <!-- findings -->
 

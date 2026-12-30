@@ -15,6 +15,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - Equipment and item chapters for I and II, III gene/Fusion and encounter/escape references, IV learning/combo notes and Dragon Quarter AP/turn-state notes.
 - I/II event and spell references, III learning and form restoration, IV field geometry and Dragon Quarter GS texture-transfer notes.
 - I/II sprite and animation notes, III shop pricing and status checks, IV sprite/talk dispatch and Dragon Quarter inventory references.
+- I save-state formats, II original save consumers, III fishing trades and reprisals, IV steal/rewards and Dragon Quarter module-registration references.
 
 ### Changed
 

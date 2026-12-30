@@ -12,6 +12,8 @@ The GS field reference credits [PSI-Rockin's PS2Tek upstream](https://github.com
 
 The Bozos' [module-wrapper source](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py) also credits its Onimusha_Recomp and VP2S_Recomp origins. Their technical work, Lucasifium's table readers and the other linked projects retain their own terms. Reading them does not make their discoveries original work by this knowledge base.
 
+The [module follow-up](../file-formats/modules.md#0766) pins those upstream wrappers and their MIT notices, crediting The Bozos and each project's contributors while retaining their different target conventions.
+
 The [PS2 memory-card helper](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py) credits `TLOTR_TTA_Recomp`'s `build/scratch` as its origin and describes The Bozos' timestamp adaptation. It is a generic container helper, separate from Dragon Quarter payload-layout research.
 
 ## [2902] Licensing

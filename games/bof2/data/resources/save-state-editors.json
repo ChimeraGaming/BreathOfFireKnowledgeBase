@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bof2-fake-god-state-editor",
+    "name": "Breath of Fire II Save State Editor",
+    "author": "The_Fake_God; outsider wrote Zophar's release announcements",
+    "originalUrl": "https://www.zophar.net/utilities/snescheat/breath-of-fire-ii.html",
+    "canonicalUrl": "https://www.zophar.net/utilities/snescheat/breath-of-fire-ii.html",
+    "category": "Save-state editor",
+    "versions": [
+      "SNES; exact region and emulator-state revision unknown"
+    ],
+    "platforms": [
+      "Windows 9x"
+    ],
+    "description": "Historical editor for supported character, enemy, item and miscellaneous state values. A v1.1 announcement reports item-editor corrections.",
+    "verification": "partial",
+    "status": "Preserved listing and historical v1.0/v1.1 announcements",
+    "lastUpdate": "2001-08-11",
+    "license": "No source or redistribution license established from inspected pages.",
+    "downloads": "https://www.zophar.net/utilities/snescheat/breath-of-fire-ii.html",
+    "sourceCode": null,
+    "documentation": "https://www.zophar.net/news-archive/breath-of-fire-ii-save-state-editor-v1.1-2564.html",
+    "limitations": [
+      "Date is the v1.1 announcement; listing separately labels its package update 2001-08-10.",
+      "Original author site inaccessible; no package or source inspected.",
+      "Exact state format and current Windows compatibility unknown; no map editing established."
+    ],
+    "related": [
+      "bof2-universal-save"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.zophar.net/utilities/snescheat/breath-of-fire-ii.html",
+      "https://www.zophar.net/news-archive/breath-of-fire-ii-save-state-editor-v1.0-2424.html",
+      "https://www.zophar.net/news-archive/breath-of-fire-ii-save-state-editor-v1.1-2564.html"
+    ]
+  }
+]

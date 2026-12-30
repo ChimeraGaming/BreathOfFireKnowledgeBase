@@ -1,0 +1,82 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Image spans, symbol filter, constructor guard and registration boundaries; no game input.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Image spans, symbol filter, constructor guard and registration boundaries; no game input.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_modules_gen.py",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_modules_gen.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Image spans, symbol filter, constructor guard and registration boundaries; no game input.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Onimusha_Recomp/blob/0cd7aef45b246a3381f010c45834318cd49c4788/tools/wrap_elf.py",
+    "canonicalUrl": "https://github.com/TheBozos/Onimusha_Recomp/blob/0cd7aef45b246a3381f010c45834318cd49c4788/tools/wrap_elf.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Onimusha wrapper provenance, size origins or MIT notice.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Onimusha_Recomp/blob/0cd7aef45b246a3381f010c45834318cd49c4788/LICENSE",
+    "canonicalUrl": "https://github.com/TheBozos/Onimusha_Recomp/blob/0cd7aef45b246a3381f010c45834318cd49c4788/LICENSE",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Onimusha wrapper provenance, size origins or MIT notice.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/VP2S_Recomp/blob/6beec53bef2f70c3693b6a0c7152744c519b7eeb/tools/wrap_elf.py",
+    "canonicalUrl": "https://github.com/TheBozos/VP2S_Recomp/blob/6beec53bef2f70c3693b6a0c7152744c519b7eeb/tools/wrap_elf.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "VP2S wrapper provenance, size origins or MIT notice.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/VP2S_Recomp/blob/6beec53bef2f70c3693b6a0c7152744c519b7eeb/LICENSE",
+    "canonicalUrl": "https://github.com/TheBozos/VP2S_Recomp/blob/6beec53bef2f70c3693b6a0c7152744c519b7eeb/LICENSE",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "VP2S wrapper provenance, size origins or MIT notice.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original listing rechecked",
+    "statusCode": null,
+    "reason": "ISO editor/randomizer labels do not establish map editing. No package fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "tony-bofdq-editor"
+  }
+]

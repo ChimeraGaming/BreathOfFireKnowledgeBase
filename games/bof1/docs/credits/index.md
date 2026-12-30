@@ -14,6 +14,8 @@ The [resource directory](../resources/index.md) preserves the Terminus team's in
 
 The historical combat references credit Meeplelard's compilation, Elfboy's tests, Twil's RAM/code research and linked enemy-stat notes, and Novalia Spirit's original Magic Guide. Those authors' terminology and qualifications remain distinct from later port-source interpretations. [Combat references](../combat/growth-and-drops.md#1226).
 
+Fuindin supplies the [state-editor research](../save-data/states.md); its MIT license names Jack Reed. Snes9x's contributors supply the separately licensed snapshot format. The_Fake_God created the older editor, while groat and Zophar's Domain provide its preserved announcement and hosting.
+
 ## [2902] Rights and evidence
 
 The knowledge base's original prose and structured descriptions are CC BY 4.0. That license does not cover linked code, game data, patch text or guides.

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "BOFIV-056",
+    "subject": "Enemy reward definitions differ from live combatants",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "observation": "The battle entry at 0x801F5800 has a 0xA0-byte formation prefix then 0x108-byte enemy definitions. Selected fields are u16 Zenny +0x10, u16 EXP +0x12 and u32 HP +0x28. Won-battle u32 totals are separately at 0x8011DF48/0x8011DF4C.",
+    "method": "Read pinned research and code; compare instruction annotations, field origins and implementation branches. No original-game experiment.",
+    "confidence": "Attributed source observation with unresolved behavior retained",
+    "limitations": [
+      "Definition, live combatant and payout fields have different origins.",
+      "No formation or original file was loaded."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-057",
+    "subject": "Steal and drop share a u16 probability table",
+    "version": "IV PS1; Red Herring note revision not separately stated",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md",
+    "observation": "The table at RAM 0x801E526C contains P values 0,2,4,16,32,64,128,256. The annotated steal access uses a halfword. Its index is not a percentage and the two roll formulas use different ranges.",
+    "method": "Read pinned research and code; compare instruction annotations, field origins and implementation branches. No original-game experiment.",
+    "confidence": "Attributed source observation with unresolved behavior retained",
+    "limitations": [
+      "Table scope does not establish complete item eligibility or Charm behavior.",
+      "Exact regional equivalents remain unchecked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x801E526C",
+    "offset": "BTLMOVE.EMI +0x1D26C"
+  },
+  {
+    "id": "BOFIV-058",
+    "subject": "Annotated agility bounds include equality omitted by the printed formula",
+    "version": "IV PS1; Red Herring annotated steal fragment",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md",
+    "observation": "The branches use factor zero below -30, floor((difference+40)/10) from -30 through 40, and eight from 41 upward. One divide comment says 100, while its expression and instruction sequence give ten in the evaluated range.",
+    "method": "Read pinned research and code; compare instruction annotations, field origins and implementation branches. No original-game experiment.",
+    "confidence": "Attributed source observation with unresolved behavior retained",
+    "limitations": [
+      "This interprets the supplied annotation rather than independently executing retail instructions.",
+      "The full steal caller and all combo indices remain unknown."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x801DBC38",
+    "offset": "BTLMOVE.EMI +0x13C38"
+  },
+  {
+    "id": "BOFIV-059",
+    "subject": "Historical and annotated steal formulas disagree",
+    "version": "IV; historical discussion revision unspecified",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md",
+      "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/56040099"
+    ],
+    "observation": "Alltra attributes a 0..4095 inclusive steal comparison to ForteGSOmega. Red Herring's annotated sequence uses remainder 2048 and a strict negative branch.",
+    "method": "Read pinned research and code; compare instruction annotations, field origins and implementation branches. No original-game experiment.",
+    "confidence": "Source conflict; original runtime behavior unresolved",
+    "limitations": [
+      "The original linked topic was inaccessible.",
+      "No regional explanation or definitive resolution is inferred."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-060",
+    "subject": "Payout waits for the idle screen and separates allocation from counting",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/rewards.odin"
+    ],
+    "observation": "BTLEND_INIT at 0x801CCA50 waits for screen state 4. Notes describe conditional rounded-up halving, allocation into pending member amounts, then later EXP/Zenny counting. The optional hook scales totals before that call and applies its shared ceiling.",
+    "method": "Read pinned research and code; compare instruction annotations, field origins and implementation branches. No original-game experiment.",
+    "confidence": "Attributed source observation with unresolved behavior retained",
+    "limitations": [
+      "Exact level weights are not reconstructed.",
+      "The shared host ceiling does not independently establish the native currency cap."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "BTLEND_INIT; scale_reward"
+  },
+  {
+    "id": "BOFIV-061",
+    "subject": "Growth rows pack multiple gains and use pre-increment level indexing",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "observation": "The source gives 800 bytes per character and eight-byte rows at 0x8019BBF8. Rows store half-sized EXP values, HP, nibble-paired gains and learned spells. The level-up helper applies the current row before raising level, adds signed master bonuses and clamps negative gains to zero.",
+    "method": "Read pinned research and code; compare instruction annotations, field origins and implementation branches. No original-game experiment.",
+    "confidence": "Attributed source observation with unresolved behavior retained",
+    "limitations": [
+      "Source-defined caps and progression were not independently tested.",
+      "Exceptional growth and complete master conditions remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "0x801956EC; 0x80196EB8; 0x801961B4"
+  },
+  {
+    "id": "BOFIV-062",
+    "subject": "The drop note is a documented formula rather than a complete consumer trace",
+    "version": "IV PS1; Red Herring note revision not separately stated",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md",
+    "observation": "The drop section describes success below P for a stated 0..255 roll. P=256 spans that stated range; the section does not provide an annotated drop-consumer sequence like the steal section.",
+    "method": "Read pinned research and code; compare instruction annotations, field origins and implementation branches. No original-game experiment.",
+    "confidence": "Attributed community formula; full native consumer unverified",
+    "limitations": [
+      "This does not prove all item-acquisition checks or measured frequencies.",
+      "No complete steal/drop item relationship or Charm implementation is established."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

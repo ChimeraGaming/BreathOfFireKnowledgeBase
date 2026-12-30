@@ -45,6 +45,8 @@ This is a selected field map, not a claim that the other bytes are unused. Red H
 
 A u16 or u32 storage width does not determine the engine's valid stat cap. Universal Save Editor's editing ranges are UI policy. Its ASCII-name check also does not document Japanese name encoding.
 
+The [growth reference](../combat/rewards.md#1296) separately identifies US level-up consumers and their documented row fields and caps.
+
 ## [1903] Currency and inventory
 
 The [Rust module](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/bof4.rs) reads Zenny as a little-endian u32 at complete-save +0x5B4. Four categories start at +0x5CC and use a 0x200-byte stride: items, weapons, armor and accessories. It exposes 128 pairs of one-byte item ID and one-byte quantity in each category.

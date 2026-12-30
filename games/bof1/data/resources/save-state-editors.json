@@ -1,0 +1,83 @@
+[
+  {
+    "id": "bof1-fuindin-state-editor",
+    "name": "Breath of Fire Save State Editor",
+    "author": "Fuindin; LICENSE copyright Jack Reed",
+    "originalUrl": "https://github.com/Fuindin/BreathOfFireSaveEditor",
+    "canonicalUrl": "https://github.com/Fuindin/BreathOfFireSaveEditor",
+    "category": "Save-state editor",
+    "versions": [
+      "SNES, English examples; exact game region/revision undeclared",
+      "Advertised state input: Snes9x 1.63"
+    ],
+    "platforms": [
+      "Windows",
+      ".NET 10 Windows Forms"
+    ],
+    "description": "Existing C# editor for supported party statistics, gold and consumable quantities, with source research on live records, persistent copies and dragon-form bits.",
+    "verification": "partial",
+    "status": "Public repository, develop branch inspected; no GitHub release entries observed",
+    "lastUpdate": "2026-09-01",
+    "license": "MIT for the project code; LICENSE copyright 2026 Jack Reed. Game-derived material retains separate rights.",
+    "downloads": null,
+    "sourceCode": "https://github.com/Fuindin/BreathOfFireSaveEditor",
+    "documentation": "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/README.md",
+    "limitations": [
+      "Date is the latest inspected commit, not a packaged release date.",
+      "No build, executable download or save-edit test; repository ZIP not inspected.",
+      "No exact game identity check in the inspected load path.",
+      "HP/AP labels differ from Universal Save Editor's table; complete persistent-copy behavior remains unverified.",
+      "Decimal block lengths omit Snes9x's extended binary-length case; backup is replaced on each save."
+    ],
+    "related": [
+      "bof1-universal-save-editor",
+      "bof1-snes-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/README.md",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/LICENSE",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/BreathOfFireSaveEditor.csproj",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/Snes9xState.cs",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofSave.cs",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofCharacter.cs",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofSpells.cs"
+    ]
+  },
+  {
+    "id": "bof1-fake-god-state-editor",
+    "name": "Breath of Fire I Save State Editor",
+    "author": "The_Fake_God; groat wrote Zophar's release announcement",
+    "originalUrl": "https://www.zophar.net/utilities/snescheat/breath-of-fire-i.html",
+    "canonicalUrl": "https://www.zophar.net/utilities/snescheat/breath-of-fire-i.html",
+    "category": "Save-state editor",
+    "versions": [
+      "SNES; exact regional revision unknown",
+      "Separate historical ZSNES and Snes9x packages"
+    ],
+    "platforms": [
+      "Windows 9x"
+    ],
+    "description": "Preserved listing for an older editor of supported character and gold fields. This is separate from Fuindin's later source project.",
+    "verification": "partial",
+    "status": "Historical v1.0 announcement and download listing",
+    "lastUpdate": "2001-11-23",
+    "license": "No source or redistribution license established from inspected listing.",
+    "downloads": "https://www.zophar.net/utilities/snescheat/breath-of-fire-i.html",
+    "sourceCode": null,
+    "documentation": "https://www.zophar.net/news-archive/breath-of-fire-i-save-state-editor-1.0-3332.html",
+    "limitations": [
+      "Date is the listing's package-update date; announcement is 2001-11-17.",
+      "Original author website inaccessible; packages and source not inspected.",
+      "Exact emulator-state versions and modern host compatibility unknown."
+    ],
+    "related": [
+      "bof1-fuindin-state-editor"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.zophar.net/utilities/snescheat/breath-of-fire-i.html",
+      "https://www.zophar.net/news-archive/breath-of-fire-i-save-state-editor-1.0-3332.html"
+    ]
+  }
+]

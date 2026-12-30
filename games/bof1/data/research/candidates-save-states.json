@@ -1,0 +1,29 @@
+[
+  {
+    "originalUrl": "http://www.j2e.org/~tfg/",
+    "canonicalUrl": null,
+    "result": "Original author page inaccessible; HTTPS retry also failed",
+    "statusCode": null,
+    "reason": "Preserved Zophar listing and release announcement were read. Tool packages/source and licensing remain unchecked.",
+    "method": "Original-page retrieval, source comparison and alternative-route follow-up",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/18529",
+    "canonicalUrl": null,
+    "result": "Guide header returned; body requests failed on retry",
+    "statusCode": null,
+    "reason": "Beast1029's save-state guide remains a lead. No body-offset claims were adopted from search snippets.",
+    "method": "Original-page retrieval, source comparison and alternative-route follow-up",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563529-breath-of-fire/81033085?page=2",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/563529-breath-of-fire/81033085?page=2",
+    "result": "Partial original discussion returned; selected later posts unavailable on retry",
+    "statusCode": null,
+    "reason": "Fresh level-editor and Japanese map-editor searches found a request lead, not a confirmed editor. The relevant later post was not independently read, so its proposed functionality remains unverified.",
+    "method": "Original-page retrieval, source comparison and alternative-route follow-up",
+    "checkedOn": "2026-12-30"
+  }
+]

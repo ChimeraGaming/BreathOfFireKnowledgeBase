@@ -1,0 +1,171 @@
+[
+  {
+    "id": "TRADE-001",
+    "subject": "Manillo recipes use eight-byte records",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c#L497-L528",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c#L933-L1014"
+    ],
+    "observation": "The US table at RAM 0x801E2F7C has 55 records; each has received item index/category, three fish indices and three quantities. Fish indices add ITEM_JELLYFISH (56) for inventory access. FF ends a shorter requirement list; this is separate from best-catch lengths.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-002",
+    "subject": "Shop selection uses a separate stock index",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c#L933-L1014"
+    ],
+    "observation": "The 17 by 10 stock index at US RAM 0x801E3134 is selected by g_GameEntryFacing. ItemCount stops at the first FF or ten entries. Populated stock rows are 1, 3, 8, 10, 12, 14 and 16; exact location-name mapping and expansion limits remain unverified.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-003",
+    "subject": "Fish payment uses inventory counts and quantity multiplication",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c#L497-L528",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c"
+    ],
+    "observation": "TradeBlocked compares each inventory-only fish count with recipe quantity times requested quantity. It does not charge fishing score or saved best-catch records.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-004",
+    "subject": "Received-item limits include equipped ownership",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c#L112-L238",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c"
+    ],
+    "observation": "After one-unit fish affordability passes, selection checks inventory plus equipped counts against 99. The quantity selector adjusts by one or ten, clamps to 1 through 99, then reduces against fish affordability and total ownership. Equipped counts include joined characters and accessory rod/lure state.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-005",
+    "subject": "Trade confirmation adds the item before taking fish",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c#L241-L268",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c#L689-L708"
+    ],
+    "observation": "Confirmation calls Item_Add without checking its return, then removes the fish payments using byte-sized multiplied quantities. Earlier menu checks constrain normal transactions; no retail insertion failure or fish-loss case was reproduced.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-006",
+    "subject": "The fisherman has distinct rank-ten and rank-eleven rewards",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area114/13/area114_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_anchors.c"
+    ],
+    "observation": "The receiver switches on stored rank. Rank 10 adds three Ding Frogs and sets event flag 0x96 unless already set. Rank 11 adds a Master's Rod and sets 0x97 unless already set, then adds frogs if 0x96 is clear. US thresholds are 7000 and 9000.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-007",
+    "subject": "Rank-twelve backfill is nested rather than universal",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area114/13/area114_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_vital.c"
+    ],
+    "observation": "Rank 12 exits without gifts if Fountain Pen is already held. Otherwise it attempts to add the pen; missing rod flag permits rod addition, and only inside that branch is the frog flag checked. Ordinary additions are unchecked before flags are set; the vital addition result is also unchecked.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-008",
+    "subject": "Rank rewards consume a saved rank byte",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area114/13/area114_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L7224-L7251",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L159",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/exe+slus_004_22.toml"
+    ],
+    "observation": "Fishing_DrawRank calculates total score and writes g_FishingRank. Its save offset is 0xC14, US RAM alias 0x801454EC. The fisherman receiver reads that byte without recalculating score; every refresh caller and edited-catch behavior remain unverified.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "TRADE-009",
+    "subject": "Fisherman setup tests an event flag and the Fountain Pen",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area114/13/area114_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/task/actor_owner_run.c#L2605-L2623",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_setup_script.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/progress/game_scenario_tests.c"
+    ],
+    "observation": "Area 114 setup chain 1 contains F1 test 0x0C with flag 0x92 and F1 test 0x0D with vital item 0x0F. The dispatcher and implementations establish these test types. The complete ending/load producer and callback dispatch remain unresolved, so this is not a completed postgame-unlock trace.",
+    "method": "Read credited pinned source, record declarations, full trade/reward functions and setup-test consumers; compared a preserved original player FAQ without loading game files.",
+    "confidence": "Source observations; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, fishing session or transaction was run.",
+      "PAL and PSP equivalence remains unverified.",
+      "Complete unlock and rank-refresh callers, unusual inventory states and regional comparisons remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

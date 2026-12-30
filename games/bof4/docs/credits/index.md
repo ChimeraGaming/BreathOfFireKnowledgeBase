@@ -22,6 +22,8 @@ The game and its original code, art, text and other assets belong to Capcom and 
 
 Addresses and formulas attributed to these sources remain their research. Reading them, comparing them or adding a finding record does not make them this project's original discoveries.
 
+The [historical formula comparison](../combat/rewards.md#1294) retains Alltra's attribution to ForteGSOmega; the linked original remains inaccessible.
+
 Red Herring's [hosted IV editor](https://glitch-in-the-herring.github.io/bof4-save-editor/) explicitly thanks ZC_Liu for the IV Enemy and Information Guide and III Secrets FAQ as hidden-stat sources. That upstream credit is retained here; direct IV guide retrieval was unavailable, so it is not presented as a separately reviewed source.
 
 ## [2902] Licenses and reuse boundaries

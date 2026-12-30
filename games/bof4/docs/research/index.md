@@ -36,6 +36,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Field actors and sprite banks](../graphics/sprites.md) connect different live pools to sprite IDs, animation indices and CLUT slots. [NPC talk](../scripting/talk.md) adds event-message selection, contextual merchant indices and scripted type changes. Complete animation commands and the original full-slot learning caller remain open.
 
+[Rewards, steal and drops](../combat/rewards.md) add enemy definition fields, probability-table widths, annotated agility boundaries, payout states and growth rows. The historical and annotated steal formulas disagree; complete native acquisition and Charm behavior remain unresolved.
+
 <!-- findings -->
 
 ## [2503] Access results and candidates

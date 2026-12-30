@@ -29,6 +29,6 @@ Harmonic Ring affects the documented connection threshold. That finding does not
 
 Red Herring's [notes repository](../resources/index.md#0202) has broader battle, spell and equipment research. Future consolidation should preserve those individual sources and distinguish engine formulas from UI descriptions and port balance changes. Complete damage, turn order, status, enemy AI and regional comparisons remain open in this guide.
 
-Related: [skill learning](learning.md), [combo state and substitution](combos.md), [poison and regeneration](status.md), [enemy decisions](decisions.md), [save stat widths](../save-data/index.md#1902), [overlay identity](../technical/index.md#0603), [source credits](../credits/index.md).
+Related: [rewards, steal and drops](rewards.md), [skill learning](learning.md), [combo state and substitution](combos.md), [poison and regeneration](status.md), [enemy decisions](decisions.md), [save stat widths](../save-data/index.md#1902), [overlay identity](../technical/index.md#0603), [source credits](../credits/index.md).
 
 [Return to the master index](../master-index.md)

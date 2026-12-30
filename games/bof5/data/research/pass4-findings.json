@@ -27,7 +27,7 @@
     "confidence": "Source-defined record and reader behavior; version boundaries retained",
     "limitations": [
       "General hardware fields do not establish every Dragon Quarter asset layout.",
-      "A raw 1<<exponent host expression does not certify larger values as valid original dimensions."
+      "A raw 1 << exponent host expression does not certify larger values as valid original dimensions."
     ],
     "verifiedOn": "2026-12-30",
     "function": "decode; GS_TEX0"

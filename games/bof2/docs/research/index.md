@@ -16,6 +16,7 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 | Inventory and commerce | Original bag, equipment filter, weight, price and money routines; distinct packed fields, unit-price rounding and an addition cap |
 | Event and spell consumers | Native scene matcher, flag helper families, packed spell descriptions, target setup and use gates |
 | Sprite and animation consumers | Descriptor bank selection, four-byte pieces, 12-bit visibility, bounded object queues and two distinct timer entries |
+| Original save consumers | One-bit slot selection, SRAM/WRAM transfer, signature and sum order, selected erase entry and distinct position snapshots |
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
@@ -37,12 +38,14 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 | Patch combinations | Authors' compatibility documentation and versioned evidence for the exact order and input |
 | Commercial release coverage | More primary regional dates, serials and revision histories |
 
-The original Data Crystal game page, GameFAQs thread/handbook, ROMhacking.net editor page, Neoseeker guide and SNESdev pages were not readable through the available retrieval route. Their URLs and access observations remain in the internal candidate ledger. A retrieval failure does not establish that a resource is permanently dead. Useful leads named by inspected upstream provenance are credited as indirect sources, not published as independently verified guides.
+The original Data Crystal game page, some GameFAQs routes, ROMhacking.net editor page, Neoseeker guide and SNESdev pages were not readable through the available retrieval route. Their URLs and access observations remain in the internal candidate ledger. A retrieval failure does not establish that a resource is permanently dead. Useful leads named by inspected upstream provenance are credited as indirect sources, not published as independently verified guides.
 
 The [item and commerce reference](../items/index.md) adds original instruction consumers and an accessible community credit trail. Exact patched-game comparisons remain open.
 
 [Native event selection](../scripting/native-events.md) and [spell metadata](../combat/spell-records.md) add original consumer traces. KWhazit's source coordinates retain an unresolved English-image convention; KingMike's preserved notes retain their original credit and stated version limits.
 
 The [sprite and animation reference](../assets/sprites.md) adds original descriptor, emitter, visibility and timer consumers. The signed animation branch uses the old cursor as its base, while a second entry handles negative controls differently. All callers, alternate emitters, tile-bank loading and regional relocation remain open. A separate archived VG Resource discussion supplies credited viewer reports. TCRF's direct and query routes and two Ben Siron guide-mirror routes remained inaccessible; no claims were taken from their search snippets.
+
+The [original save reference](../save-data/native-saves.md) traces transfers, validation, signature/sum write order, selected erase behavior and two coordinate setters. Complete synchronization, gate meanings and regional/GBA equivalents remain open. Historical state-editor announcements were read, but the original author site was inaccessible. Fresh map-editor searches recovered selected themi2696 discussion posts about monster and stats/level-gain utilities; those posts do not establish map editing.
 
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

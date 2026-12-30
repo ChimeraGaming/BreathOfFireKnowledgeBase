@@ -1,0 +1,128 @@
+[
+  {
+    "id": "BOFII-044",
+    "subject": "Original slot selection uses one-hot values and SRAM bus addresses",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6703",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6774",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6954"
+    ],
+    "observation": "code_0037DD converts menu selection at WRAM $1D5F into selector $1D75, with intended values 1, 2 and 4. code_003955 indexes a word table at file 0x1813C. Validation explicitly checks SRAM $30:6000, $30:6AA0 and $30:7540, spaced 0xAA0 bytes apart.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Bus addresses are not ROM offsets.",
+      "The selector helper does not reject arbitrary invalid inputs.",
+      "Mapping to bare save offsets 0, 0xAA0 and 0x1540 assumes the identified 0x2000-byte SRAM container, not an emulator wrapper."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_0037DD; code_003955; code_003847",
+    "addresses": [
+      "WRAM 0x1D75",
+      "SRAM CPU 0x306000; 0x306AA0; 0x307540"
+    ],
+    "offset": "ROM 0x1813C (slot-address table)"
+  },
+  {
+    "id": "BOFII-045",
+    "subject": "Original slot transfers copy 0xAA0 bytes and retain an opaque write gate",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6870",
+    "observation": "code_0038CA copies selected SRAM into WRAM $7E:5000, with words copied backward from offset 0xA9E through zero. code_0038F0 copies back, but returns without transfer when memory byte $0000EF has bit 7 set. The read entry itself does not validate signature or checksum.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Gate byte meaning is not assigned.",
+      "Raw copy behavior does not mean menu callers intentionally accept invalid slots.",
+      "No game-level mapping for every copied byte or GBA compatibility established."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_0038CA; code_0038F0",
+    "offsets": [
+      "0x38CA (load)",
+      "0x38F0 (write)"
+    ],
+    "addresses": [
+      "WRAM 0x7E5000-0x7E5A9F",
+      "Memory byte 0x0000EF, bit 7"
+    ]
+  },
+  {
+    "id": "BOFII-046",
+    "subject": "Original validation and write sequence establish signature and word-sum order",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6774",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6842",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6895"
+    ],
+    "observation": "Validation compares eight signature bytes at slot +2, then sums little-endian words covering [0x02,0xAA0), clearing carry before each addition and comparing the low 16 bits with slot +0. Writing transfers the work block, refreshes the signature and then computes/stores the sum. Valid-slot byte $1D76 uses masks 1, 2 and 4. Signature validation also rejects when memory byte $0000EE has bit 7 set.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Ordinary additive integrity sum, not authentication.",
+      "Meaning of $0000EE bit 7 remains unassigned.",
+      "This original word-sum consumer does not transfer to the GBA byte-sum layout."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_003847; code_003876; code_003884; code_0038A4; code_003922; code_003967",
+    "offsets": [
+      "0x18125 (signature reference)",
+      "Slot-relative 0x00 (stored sum)",
+      "Slot-relative [0x02,0xAA0) (covered bytes)"
+    ],
+    "addresses": [
+      "WRAM 0x1D76 (valid-slot masks)",
+      "Memory byte 0x0000EE, bit 7"
+    ]
+  },
+  {
+    "id": "BOFII-047",
+    "subject": "Selected erase routine zeros eight recognition bytes rather than the slot body",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L6981",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L5700"
+    ],
+    "observation": "code_00397C resolves a selected SRAM slot and writes zero to eight bytes at slot +2. It does not clear the whole 0xAA0-byte body or recompute its sum. Caller code_0030B7 refreshes the validity mask afterward.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Describes this entry only, not all initialization or erase paths.",
+      "Does not establish safe recovery, complete deletion behavior or patched-game compatibility.",
+      "No erased save fixture inspected."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_00397C; code_0030B7",
+    "offsets": [
+      "0x397C (selected erase)",
+      "Slot-relative [0x02,0x0A) (zeroed range)"
+    ]
+  },
+  {
+    "id": "BOFII-048",
+    "subject": "Two original setters use separate map and position fields in the work block",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L7066",
+    "observation": "code_003A20 copies map $0C99 to $5030, actor X $1006 to $5033 and Y $1009 to $5036. code_003A4F copies the same inputs to $503A, $503C and $503E. Additional actor/control bytes differ. Their offsets in the copied $5000 work block begin at +0x30 and +0x3A.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No universal respawn/current-entrance label assigned without full callers.",
+      "These are WRAM setter destinations, not direct ROM offsets.",
+      "Regional/GBA layouts and complete synchronization remain open."
+    ],
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm",
+    "function": "code_003A20; code_003A4F",
+    "addresses": [
+      "WRAM 0x5030; 0x5033; 0x5036",
+      "WRAM 0x503A; 0x503C; 0x503E"
+    ]
+  }
+]

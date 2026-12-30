@@ -41,6 +41,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Author or credited group | Work referenced |
 | --- | --- |
 | Adeelshah001 and contributors | [Breath of Fire GBA Recompilation](https://github.com/Adeelshah001/bof1-Recomp), [Breath of Fire USA GBA Decompilation](https://github.com/Adeelshah001/bof1-Decomp) |
+| Alltra; quoted mechanics credited to ForteGSOmega; question by bookwormbabe29 | [Historical steal/drop formula discussion](https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/56040099) |
 | Almagest | [Spell Name Update v1.1 release notes](https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html) |
 | Almar's Guides | [Breath of Fire Guides and Walkthroughs](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/) |
 | Barack Obama (VG Resource account); Random Talking Bush credited for bsnes-rawpalettes | [Breath of Fire 2 sprite research discussion](https://archive.vg-resource.com/printthread.php?tid=43428) |
@@ -60,10 +61,12 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Creator not confirmed; shared by u/DeathVoid | [BoF3Toolkit stat and leveling planner](https://boemworscht.de/bof3toolkit/) |
 | DHverso | [Dragon Quarter Brazilian Portuguese translation](https://github.com/dhverso/breath-of-fire-5-ps2-ptbr) |
 | Delldongo, Malikuss and Tennee / RPG Soluce | [RPG Soluce Breath of Fire III guide](https://www.rpgsoluce.com/soluces/ps1/bof3/) |
+| ElectroSpecter; credited contributors include Terence, Youko, Ragnarok500, Gohanfan01, DavidK5 and ZC Liu | [Breath of Fire III Fishing FAQ](https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough03.txt) |
 | Fionordequester (forum); Arceor_Koga (Reddit); Nitrodon and Ben Siron (credited research) | [Walkthrough the Fire & Flames: text mechanics notes](https://archive.vg-resource.com/thread-38347.html) |
 | FlamePurge; Justin3009 and Landmine36 credited for technical contributions | [Breath of Fire: War of the Goddess](https://retrohackers.net/hack-details.php?id=6611) |
 | FlamePurge; mziab credited for terminology work | [Breath of Fire Text Cleanup](https://retrohackers.net/hack-details.php?id=1710/) |
 | FlashPV, Readiosys, Copernic, ManZ, Bahamut and Ryusui; TRAF additionally credits Ryusan | [Terminus Traduction French translation](https://terminus.romhack.net/projects/bof/) |
+| Fuindin; LICENSE copyright Jack Reed | [Breath of Fire Save State Editor](https://github.com/Fuindin/BreathOfFireSaveEditor) |
 | GlitchedDragon-dev | [BoF3 Data Documentation](https://glitcheddragon-dev.github.io/BoF3-Data-Doc/) |
 | Impress GAME Watch; Osamu Takizawa | [PSP release and bonus announcement reporting](https://game.watch.impress.co.jp/docs/20050629/capcom.htm) |
 | Jeff 'Cosmos' Vughs; comments thank Gorash, Enhasa and the SDA community | [Dragon Quarter segmented-route technical comments](https://speeddemosarchive.com/BreathOfFire5.html) |
@@ -110,6 +113,8 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | The Bozos (boubou666, Arzaroth) and contributors | [Dragon Quarter native recompilation and technical research](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp) |
 | The VG Resource and individually credited submitters | [The Spriters Resource: Breath of Fire 3](https://www.spriters-resource.com/playstation/breathoffire3/), [The Textures Resource: Breath of Fire 3](https://textures.spriters-resource.com/playstation/breathoffire3/) |
 | TheGreatBen / u/TheGreatBDoyle | [Definitive Edition author announcement](https://www.reddit.com/r/breathoffire/comments/1xrzhok/breath_of_fire_3_definitive_edition_is_live/) |
+| The_Fake_God; groat wrote Zophar's release announcement | [Breath of Fire I Save State Editor](https://www.zophar.net/utilities/snescheat/breath-of-fire-i.html) |
+| The_Fake_God; outsider wrote Zophar's release announcements | [Breath of Fire II Save State Editor](https://www.zophar.net/utilities/snescheat/breath-of-fire-ii.html) |
 | ThegreatBen; Bregalad and Asaki credited for earlier work | [Breath of Fire Improved](https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/) |
 | Tony Hedstrom | [Breath of Fire ROM Editor](https://codehut.gshi.org/NES-SNESdownload.html), [Breath of Fire IV PC data editors](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire 4 PS1 ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Breath of Fire IV PC Save File Editor](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire III ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Dragon Quarter ISO Editor](https://codehut.gshi.org/PS2download.html), [Dragon Quarter Randomizer](https://codehut.gshi.org/PS2download.html) |
 | Tony Hedstrom (The Code Hut) | [Breath of Fire II Editor v1.7](https://codehut.gshi.org/NES-SNESdownload.html) |
@@ -119,6 +124,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | abyssonym | [Painsong Randomizer](https://github.com/abyssonym/painsong) |
 | abyssonym; README credits early research by secondadvent | [The Vast and the Violent randomizer](https://github.com/abyssonym/vast_violence) |
 | asilverthorn; based on the FF6 Worlds Collide framework; patch authors retain their work | [BoF2 Patcher](https://github.com/asilverthorn/BoF2_Patcher) |
+| crono_b and Blackest_Knight | [Peco reprisal counter rate Artemis cap](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883) |
 | gbadev.net documentation contributors | [gbadoc: Memory Layout](https://gbadev.net/gbadoc/memory.html) |
 | glitch-in-the-herring | [Breath of Fire III Save Editor](https://github.com/glitch-in-the-herring/bof3-save-editor), [Breath of Fire III reverse-engineering notes](https://github.com/glitch-in-the-herring/bof3-notes) |
 | lionheartuk and puggsoy; ZenHAX posts preserved by ResHax | [Preserved IV model/texture investigation](https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/) |

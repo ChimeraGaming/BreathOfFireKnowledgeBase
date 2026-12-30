@@ -1,0 +1,135 @@
+[
+  {
+    "id": "BOFI-040",
+    "subject": "State editor's decimal block parser has a narrower scope than Snes9x 1.63",
+    "version": "Breath of Fire I SNES reader e879df2; Snes9x 1.63 at 921f9f7",
+    "source": [
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/Snes9xState.cs",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofSave.cs#L124",
+      "https://github.com/snes9xgit/snes9x/blob/921f9f7b83660eb44ad263022a57a4a029057c37/snapshot.h#L12",
+      "https://github.com/snes9xgit/snes9x/blob/921f9f7b83660eb44ad263022a57a4a029057c37/snapshot.cpp#L2084"
+    ],
+    "observation": "Snes9xState detects gzip and parses named blocks with decimal lengths; BofSave requires a RAM block of at least 0x20000 bytes. Original Snes9x FreezeBlock has a binary length representation above 999,999, which that decimal parser does not implement. The editor accepts a #!s9x header prefix without exact version or game-identity validation.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "The source advertises Snes9x 1.63; exact game region and revision are not declared.",
+      "No state loaded or oversized-block case executed.",
+      "Preserving decompressed bytes does not promise identical compressed-file bytes."
+    ],
+    "file": "Game/Snes9xState.cs; Game/BofSave.cs; Snes9x snapshot.cpp",
+    "function": "Load; ParseBlocks; BofSave.Load; FreezeBlock"
+  },
+  {
+    "id": "BOFI-041",
+    "subject": "Live character stride and persistent-copy stride are different",
+    "version": "Breath of Fire I, SNES reader e879df2; exact image identity unspecified",
+    "source": [
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofSave.cs#L25",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofCharacter.cs#L80"
+    ],
+    "observation": "BofSave considers eight live candidates at WRAM 0x1040 + slot*0xA0. Persistent records begin at save block 0x5000 + 0x1C0 with 0x40 spacing. BofCharacter.PersistentSize is 0x30, and Poke mirrors only that leading range when a counterpart is found. Older full-record introductory wording differs from these implementation constants.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Author's probes are not independently reproduced.",
+      "Eight candidates do not establish eight active battle members or every story party.",
+      "No direct transfer of live A0 stride to a battery slot or GBA format."
+    ],
+    "file": "Game/BofSave.cs; Game/BofCharacter.cs",
+    "function": "BofSave.Load; Poke",
+    "addresses": [
+      "WRAM 0x7E1040 (live array)",
+      "WRAM 0x7E5000 (save block)",
+      "WRAM 0x7E51C0 (first persistent copy)"
+    ]
+  },
+  {
+    "id": "BOFI-042",
+    "subject": "HP and AP label disagreement between two save readers remains explicit",
+    "version": "Breath of Fire I, SNES table adba73b, state reader e879df2 and USA panel reader 492eeec",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire.txt",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofCharacter.cs#L43",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gbaui.c#L570"
+    ],
+    "observation": "Lucasifium labels character fields +0x0C/+0x0E as HP/Max HP and +0x10/+0x12 as AP/Max AP. Fuindin labels them maximum/current. rages4calm's panel uses member +0x4C/+0x4E and +0x50/+0x52 as maximum/current, agreeing with the live arrangement at member +0x40. This corroborates the live order without independently validating every persistent copy.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "The conflict must not be described as a regional difference without an identified pair of revisions.",
+      "No save or damage probe was repeated.",
+      "The GBA table uses similar labels but its game-level order remains a separate question."
+    ],
+    "file": "breath_of_fire.txt; Game/BofCharacter.cs; src/bof_gbaui.c",
+    "function": "BofCharacter field definitions; panel",
+    "offset": "Character-relative 0x0C/0x0E and 0x10/0x12"
+  },
+  {
+    "id": "BOFI-043",
+    "subject": "Roster matching does not pair live and saved records by position",
+    "version": "Breath of Fire I, SNES state editor e879df2; exact game revision unspecified",
+    "source": "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofSave.cs#L240",
+    "observation": "MatchBlockRecords searches eight persistent candidates by four raw name bytes and agreement on the 0x40 flag at record +0x08, avoiding record reuse. MatchRoster walks occupied, unbenched records alongside the 0xFF-terminated ID roster at save block +0x38. Entries past the roster remain unidentified.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Rules describe the existing editor's matching implementation and author's cases, not a universal identity proof.",
+      "Custom duplicate names, every stale record and all story-party changes are not independently tested.",
+      "A character can lack a matched persistent copy."
+    ],
+    "file": "Game/BofSave.cs",
+    "function": "ReadRoster; MatchRoster; MatchBlockRecords; NamesMatch",
+    "offsets": [
+      "Save-block-relative 0x38 (roster)",
+      "Character-relative 0x08, mask 0x40 (standing)"
+    ]
+  },
+  {
+    "id": "BOFI-044",
+    "subject": "Existing dragon-form reader uses mask bits four through twelve",
+    "version": "Breath of Fire I, SNES state editor e879df2; exact game revision unspecified",
+    "source": [
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofSave.cs#L38",
+      "https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/Game/BofSpells.cs#L153"
+    ],
+    "observation": "BlockDragons reads a little-endian word at save block +0x482. Dragons checks nine forms using mask & (1 << (4+i)), for i=0..8. The author reports menu probes supporting those bits; the editor displays the list without offering mask edits.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "No menu probe reproduced and no original trial setter traced.",
+      "Bits outside 4..12 remain outside this reader's form list, with no assigned story meaning.",
+      "Changing a mask does not establish that related events are safely completed."
+    ],
+    "file": "Game/BofSave.cs; Game/BofSpells.cs",
+    "function": "BlockDragons; Dragons; FirstDragonBit",
+    "offset": "Save-block-relative 0x482 (u16)"
+  },
+  {
+    "id": "BOFI-045",
+    "subject": "Port save observers distinguish slot events from title reset",
+    "version": "Breath of Fire I, SNES USA port source 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_stats.c#L15",
+    "observation": "The existing observer documents CPU $80:FC5C as load and $80:FC8E as save, with a zero-based slot in A's low byte. Its BofStatsNewGame comment says $80:F6E6 is reached on the way to the title at boot/reset, rather than at the New Game choice. Host statistics are saved separately from cartridge SRAM.",
+    "method": "Pinned source and selected original instruction consumers inspected; no original game input, save fixture or runtime test.",
+    "confidence": "High for cited source behavior; game observations remain attributed to the original researchers",
+    "verifiedOn": "2026-12-30",
+    "limitations": [
+      "Original entry roles are the existing researcher's reported contract, not a new execution trace.",
+      "The callback name alone must not be used as a game-state enum.",
+      "No full original save or reset call chain established."
+    ],
+    "file": "src/bof_stats.c",
+    "function": "BofStatsSlotLoad; BofStatsSlotSave; BofStatsNewGame",
+    "addresses": [
+      "CPU 0x80FC5C",
+      "CPU 0x80FC8E",
+      "CPU 0x80F6E6"
+    ]
+  }
+]

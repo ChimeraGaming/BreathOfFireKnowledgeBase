@@ -1,0 +1,99 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Steal%20and%20Drop.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Table widths, annotated boundaries and drop formula distinguished from full native consumer proof.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combatant%20Data%20%28Enemy%29.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combatant%20Data%20%28Enemy%29.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Short note supplies only a live base; no complete item fields.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Enemy definitions, payout states and growth rows.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/rewards.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/rewards.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Host multiplier timing and shared cap compared with payout notes.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/examine.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/examine.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Does not settle the complete original loot consumer.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/56040099",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/56040099",
+    "result": "Original discussion inspected",
+    "statusCode": null,
+    "reason": "Alltra credits ForteGSOmega; formulas disagree.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bof4-historical-loot-formula"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53335776",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53335776",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Original topic retrieval failed; no direct-review claim.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53335776?page=1",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53335776?page=1",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Next-page retrieval failed; formula remains unresolved.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire4/faqs/39291-breath-of-fire-iv-misc.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire4/faqs/39291-breath-of-fire-iv-misc.html",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Indexed guide lead not promoted as reviewed text.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Existing editor source rechecked",
+    "statusCode": null,
+    "reason": "Actual port editing retained; no additional editing-capable project was confirmed among the checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/reference retrieval and static comparison",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

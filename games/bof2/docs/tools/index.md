@@ -8,6 +8,7 @@ Contents: [existing tools](#2201), [Code Hut versions](#2202), [research scripts
 | --- | --- | --- |
 | Edit supported SNES/GBA values | Tony Hedstrom's Breath of Fire II Editor | Author's v1.7 announcement and download-page notes |
 | Inspect/edit supported save fields | Lucasifium's Universal Save Editor | Separate source tables and parser; no retail save test |
+| Edit supported emulator-state values | The_Fake_God's historical editor | [Windows 9x listing and v1.0/v1.1 announcements](../save-data/native-saves.md#1927); exact state format and packages unchecked |
 | Randomize a USA SNES image | abyssonym's Painsong | README, Python routine and table definitions |
 | Explore emulator memory and tables | Omquark's Lua scripts | Actual reads/writes and author's proof-of-concept description |
 | Rebuild the identified USA SNES image | rages4calm's disassembly | Source documentation and upstream validation report |

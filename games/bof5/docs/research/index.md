@@ -28,6 +28,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Inventory records and names](../save-data/inventory.md) separate bag slots, key IDs, kind/state bits and host insertion policy. The selected raw/runtime correspondence is an arithmetic lead; original serialization, drops and colony job formulas remain unverified.
 
+[Module images and registration](../file-formats/modules.md) compare header endpoints, ELF32/BSS output, executable-boundary heuristics and retained symbols. The generic constructor helper and V scanner have an unresolved input-boundary relationship; native constructor/header semantics remain open.
+
 <!-- findings -->
 
 ## [2503] Research gaps

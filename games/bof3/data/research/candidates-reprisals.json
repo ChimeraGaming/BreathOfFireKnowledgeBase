@@ -1,0 +1,48 @@
+[
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/78352933",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/78352933",
+    "result": "Relevant body access failed on follow-up",
+    "reason": "Formation/reprisal searches returned claims of a 90-95 cap and doubling. Direct initial retrieval showed the page identity/header; targeted body and explicit page 0 requests failed. Search excerpts were not adopted as reviewed original-post evidence. The published rate bound comes from pinned writers and consumers.",
+    "method": "Fresh reprisal/formation-cap queries, original-page and page 0 alternatives"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/49798331?page=24",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/49798331?page=24",
+    "result": "Relevant body access failed on follow-up",
+    "reason": "The enemy flag-bit lead appeared in searches. Initial direct retrieval identified the thread but did not expose relevant post 245 in the returned body; focused repeat access failed. No discovery or formula was adopted from search excerpts.",
+    "method": "Enemy reprisal-bit query and direct original discussion requests"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=3",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=3",
+    "result": "Direct discussion access failed",
+    "reason": "Searches surfaced original reprisal/formation research and proposed mod changes on a different page of Random stuff. Direct access failed. Proposals in search excerpts were not treated as retail mechanics or as reviewed discussion.",
+    "method": "Reprisal/timed-attack and source-author queries with next-page alternative"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/72828",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/72828",
+    "result": "Direct guide access failed",
+    "reason": "Proudnerd's Enemy Skill FAQ appeared for Counter and Timed Blow. Direct original-guide retrieval failed. RRPG's readable skill page and the pinned US handlers supply the published descriptions; no original-game test or cross-region identity was inferred.",
+    "method": "Selected-skill query and direct original FAQ request"
+  },
+  {
+    "checkedOn": "2026-12-30",
+    "statusCode": null,
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883",
+    "result": "Relevant original posts reviewed",
+    "reason": "Read crono_b's report in post 1, Blackest_Knight's base-rate/Attack-formation explanation in post 2 and the short reply context. Exact executable and dates remain unknown; no accessory requirement or frequency was independently tested. Pinned source establishes the generic operation and 100 bound.",
+    "method": "Specific Peco/counter-cap search and direct original-thread retrieval",
+    "resourceId": "peco-reprisal-discussion"
+  }
+]

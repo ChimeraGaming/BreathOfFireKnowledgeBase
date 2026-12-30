@@ -1,0 +1,20 @@
+[
+  {
+    "originalUrl": "http://www.j2e.org/~tfg/",
+    "canonicalUrl": null,
+    "result": "Original author page inaccessible; HTTPS retry also failed",
+    "statusCode": null,
+    "reason": "Zophar's preserved II listing and both original release announcements were read. No package/source license inspected.",
+    "method": "Original-page retrieval, source comparison and alternative-route follow-up",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/76353201",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/76353201",
+    "result": "Selected original first-page posts returned; follow-up request failed",
+    "statusCode": null,
+    "reason": "Previously unreviewed lead now has selected author posts: themi2696 discusses monster and stats/level-gain utilities. This does not establish terrain or map editing. Regional scope, packages and remaining page not verified.",
+    "method": "Original-page retrieval, source comparison and alternative-route follow-up",
+    "checkedOn": "2026-12-30"
+  }
+]

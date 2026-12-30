@@ -18,9 +18,13 @@ These are existing projects. Their source or descriptions were reviewed; their e
 
 The first two are separate implementations. No license was found in their inspected repository roots. The integrated randomizer follows the port's PolyForm Noncommercial license. Source availability is not permission to copy code.
 
-## [2203] Save editor
+## [2203] Save editors
 
 [Lucasifium's Universal Save Editor](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/Cargo.toml) declares GPL-3.0-or-later and contains separate SNES/GBA table definitions and screens. Its inspected package version is 1.1.1. See [save data](../save-data/index.md) for exact field and checksum interpretations; supported regions and retail-save compatibility remain untested.
+
+[Fuindin's state editor](https://github.com/Fuindin/BreathOfFireSaveEditor/blob/e879df2e260346c30a17a7ec3c1cf4c733217f84/README.md) targets Windows/.NET 10 and advertises Snes9x 1.63 input. It edits supported statistics and quantities while reporting level, equipment and magic. Its [state and party-record reference](../save-data/states.md) explains reader limits, persistent copies and an HP/AP labeling disagreement. No build or edit was tested.
+
+The_Fake_God's older Windows 9x [state-editor listing](https://www.zophar.net/utilities/snescheat/breath-of-fire-i.html) offers distinct Snes9x and ZSNES packages. Those historical formats and source availability remain unchecked; it is a separate project, not an earlier release of Fuindin's tool.
 
 ## [2204] Map viewing and editing scope
 

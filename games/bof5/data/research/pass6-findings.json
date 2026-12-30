@@ -1,0 +1,105 @@
+[
+  {
+    "id": "DQ-047",
+    "subject": "MWo3 endpoint, image span and EMI sector span have different origins",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py"
+    ],
+    "observation": "The scanner checks header +0x18 against load+0x40+stored_text+data, takes that header-derived span and advances archive payloads by stored sectors. The wrapper adds 0x40 to text size but begins initial code at image +0x80.",
+    "method": "Read pinned author-written preparation/wrapper source; compare field accesses, bounds and output construction. No original module processed.",
+    "confidence": "Static source observation with host/native boundaries",
+    "limitations": [
+      "This is the inspected preparation path, not complete original-loader or malformed-input validation.",
+      "Other MWo3 variants require separate size conventions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "find_modules; wrap"
+  },
+  {
+    "id": "DQ-048",
+    "subject": "The wrapper emits ELF32 metadata and virtual BSS",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py"
+    ],
+    "observation": "wrap emits little-endian ELF32 MIPS metadata, entry load+0x80 and NOBITS BSS after the selected image, with memory size greater than file size by the declared BSS. Normal preparation copies ELF flags from the checked USA source.",
+    "method": "Read pinned author-written preparation/wrapper source; compare field accesses, bounds and output construction. No original module processed.",
+    "confidence": "Static source observation with host/native boundaries",
+    "limitations": [
+      "ELF container class is distinct from R5900 architecture naming.",
+      "Standalone defaults do not establish other Dragon Quarter revision compatibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "wrap; main"
+  },
+  {
+    "id": "DQ-049",
+    "subject": "Generic constructor handling conflicts with the V trimmed-image condition",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py"
+    ],
+    "observation": "For a fully trimmed accepted V image of size N, the scanner makes header word18-load equal N. ctor_code_range requires word1C>word18 and word1C-load<=N for a nonempty range; those conditions cannot both hold for that image.",
+    "method": "Read pinned author-written preparation/wrapper source; compare field accesses, bounds and output construction. No original module processed.",
+    "confidence": "Derived source constraint; native interpretation unresolved",
+    "limitations": [
+      "This is a source-level boundary, not proof retail V lacks constructors.",
+      "Original V header semantics and complete constructor coverage remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "find_modules; ctor_code_range"
+  },
+  {
+    "id": "DQ-050",
+    "subject": "Retained symbol counts measure a metadata filter",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+    "observation": "Preparation selects nonempty STT_FUNC metadata from named .bin sections, rebases offsets, then retains candidates starting in executable sections with selected tail return/jump patterns. Printed kept/available counts are not an instruction-body matching percentage.",
+    "method": "Read pinned author-written preparation/wrapper source; compare field accesses, bounds and output construction. No original module processed.",
+    "confidence": "Static source observation with host/native boundaries",
+    "limitations": [
+      "The filter does not recover every code extent or prove gameplay completeness.",
+      "No generated symbol table or original executable was loaded."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "elf_symbols; main symbol retention loop"
+  },
+  {
+    "id": "DQ-051",
+    "subject": "Executable endpoint extension is a bounded wrapper heuristic",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py",
+    "observation": "header_text_end can scan up to 0x1000 beyond an uncertain text end for a return. text_end additionally recognizes selected return tails and sixteen-byte adjusting-thunk forms. These choices affect .text/.data classification.",
+    "method": "Read pinned author-written preparation/wrapper source; compare field accesses, bounds and output construction. No original module processed.",
+    "confidence": "Static source observation with host/native boundaries",
+    "limitations": [
+      "The recognized patterns are not a complete disassembly method.",
+      "No original module was used to reproduce a classification."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "header_text_end; text_end"
+  },
+  {
+    "id": "DQ-052",
+    "subject": "Wrapper ancestry preserves a documented size-origin difference",
+    "version": "V wrapper d96abd4; Onimusha 0cd7aef; VP2S 6beec53",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py",
+      "https://github.com/TheBozos/Onimusha_Recomp/blob/0cd7aef45b246a3381f010c45834318cd49c4788/tools/wrap_elf.py",
+      "https://github.com/TheBozos/VP2S_Recomp/blob/6beec53bef2f70c3693b6a0c7152744c519b7eeb/tools/wrap_elf.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_modules_gen.py"
+    ],
+    "observation": "The V wrapper credits Onimusha_Recomp, which credits VP2S_Recomp. The inspected Onimusha source explicitly adds 0x40 to stored text size and contrasts the VP2S module-start origin. Shared names do not establish interchangeable layouts or target flags.",
+    "method": "Read pinned author-written preparation/wrapper source; compare field accesses, bounds and output construction. No original module processed.",
+    "confidence": "Static source observation with host/native boundaries",
+    "limitations": [
+      "Upstream wrappers belong to different games and inspected pins.",
+      "No cross-game module or relocated image was tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

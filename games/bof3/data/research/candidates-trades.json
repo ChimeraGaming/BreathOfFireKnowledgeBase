@@ -1,0 +1,200 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/05/area030_05.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_count.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area114/13/area114_13.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area114/13/area114_13.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_anchors.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_anchors.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_vital.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_vital.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/exe+slus_004_22.toml",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/exe+slus_004_22.toml",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/task/actor_owner_run.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/task/actor_owner_run.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_setup_script.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_setup_script.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/progress/game_scenario_tests.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/progress/game_scenario_tests.c",
+    "result": "readable; pinned source inspected",
+    "statusCode": null,
+    "reason": "Read the relevant declarations and complete consumers; Raúl Correia and contributors remain credited. No original game data or upstream runtime was used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector and pinned raw text retrieval"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/40847",
+    "canonicalUrl": "https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough03.txt",
+    "result": "original route inaccessible; attributed preservation read",
+    "statusCode": null,
+    "reason": "Read the dated header and relevant reward sections in the attributed preservation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "electrospecter-fishing-faq",
+    "method": "Web retrieval, original route and alternative preservation"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Fishing",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Fishing",
+    "result": "retrieval inaccessible in this check",
+    "statusCode": null,
+    "reason": "Search result was available but direct retrieval failed. No formula or reward claim was adopted from the snippet; accessible primary source and the credited FAQ preservation supplied evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Web search followed by direct retrieval"
+  },
+  {
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html",
+    "result": "retrieval inaccessible in this check",
+    "statusCode": null,
+    "reason": "Search result was available but direct retrieval failed. No formula or reward claim was adopted from the snippet; accessible primary source and the credited FAQ preservation supplied evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Web search followed by direct retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools",
+    "result": "existing editor reidentified; no additional tool confirmed",
+    "statusCode": null,
+    "reason": "Fresh English numeric-title and Japanese map/editor searches returned broad catalogue, port and unrelated editor mentions. None supplied new editing evidence beyond the documented Studio project.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "English and Japanese web searches; existing project comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena16/00/scene_setup.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena16/00/scene_setup.c",
+    "result": "source read; reward-unlock producer not resolved",
+    "statusCode": null,
+    "reason": "Checked scenario source after narrow flag searches returned unrelated excerpts. The examined files did not establish the complete event-flag 0x92 producer; scene and event flag banks were kept distinct.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned raw source retrieval and targeted call/flag reads"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena15/00/scene_frame.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena15/00/scene_frame.c",
+    "result": "source read; reward-unlock producer not resolved",
+    "statusCode": null,
+    "reason": "Checked scenario source after narrow flag searches returned unrelated excerpts. The examined files did not establish the complete event-flag 0x92 producer; scene and event flag banks were kept distinct.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned raw source retrieval and targeted call/flag reads"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena15/00/teepo_myria_fights.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena15/00/teepo_myria_fights.c",
+    "result": "source read; reward-unlock producer not resolved",
+    "statusCode": null,
+    "reason": "Checked scenario source after narrow flag searches returned unrelated excerpts. The examined files did not establish the complete event-flag 0x92 producer; scene and event flag banks were kept distinct.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned raw source retrieval and targeted call/flag reads"
+  }
+]

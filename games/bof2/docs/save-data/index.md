@@ -1,6 +1,6 @@
 # [1900] Save Data
 
-Contents: [source and scope](#1901), [SNES](#1902), [GBA](#1903), [field comparison](#1904), [sums and limits](#1905).
+Contents: [source and scope](#1901), [SNES](#1902), [GBA](#1903), [field comparison](#1904), [sums and limits](#1905), [original SNES save consumers](native-saves.md).
 
 ## [1901] Source and scope
 
@@ -55,6 +55,8 @@ Sources: [SNES layout](https://github.com/Lucasifium/universal-save-editor/blob/
 ## [1905] Sums, ranges and missing evidence
 
 The parser's additive-sum implementation reads units in the declared byte order and stores the result in the declared output width. For these layouts that means a 16-bit stored sum, with word units on SNES and byte units on GBA. These are ordinary save integrity sums, not authentication. [`How::Add` and `number`](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs).
+
+The [original USA SNES consumers](native-saves.md) independently establish a 0xAA0-byte transfer, signature comparison and word-sum range. They also separate one-bit slot selection, menu validation, an opaque write gate and an erase entry that clears only the recognition bytes. Those original instructions do not establish GBA behavior.
 
 The tables allow edits such as money up to 999,999 and experience up to 9,999,999. Those decimal limits belong to the editor interface; they do not prove in-game caps, safe outcomes or every revision's behavior.
 

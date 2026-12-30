@@ -1,0 +1,42 @@
+[
+  {
+    "id": "peco-reprisal-discussion",
+    "name": "Peco reprisal counter rate Artemis cap",
+    "author": "crono_b and Blackest_Knight",
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883",
+    "category": "Community discussions",
+    "versions": [
+      "Breath of Fire III PlayStation discussion; exact region and executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "crono_b reports Peco's Attack-position reprisal behavior in post 1; Blackest_Knight explains in post 2 that the formation doubles the base rate and says the accessory is not required. GameFAQs hosts the discussion. The combat reference distinguishes this earlier player account from pinned source bounds and later eligibility gates.",
+    "verification": "partial",
+    "status": "archived discussion",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original posters. GameFAQs is the host.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this discussion reference.",
+    "documentation": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883",
+    "limitations": [
+      "The relevant posts 1/2 and visible short reply context were inspected; this record does not verify every possible build or equipment configuration.",
+      "Exact post dates and executable revision were not established from relative date labels; lastUpdate remains unknown.",
+      "No Peco gameplay test, rate measurement or item requirement was independently reproduced.",
+      "Japanese, PAL and PSP equivalence was not established."
+    ],
+    "related": [
+      "bof3-decomp",
+      "rrpg-bof3"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L734-L744",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L248-L267",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2680-L2690",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2235-L2270"
+    ]
+  }
+]

@@ -74,6 +74,8 @@ These are payload-relative offsets and list capacities, not complete memory-card
 
 The Change command first checks for the Fountain Pen vital item. Without it, inventory must contain Skill Ink; the confirmation step removes one Ink before opening the exchange panels. With the Fountain Pen it bypasses both that item check and the removal-confirmation route. [Entry and confirmation][ink].
 
+See [fishing rewards](../fishing/trades-and-rewards.md#1744) for the pen's acquisition branch and its separate unlock questions.
+
 The exchange handler swaps one character Skill byte with one stock byte. It accepts a move when either side is nonzero; two empty entries are rejected. It does not remove another Ink per swap. Characters available in this menu are built from their joined-party flags. The normal return-to-Notes command also calls the stock insertion helper and clears the selected character slot without removing Ink. It leaves the helper's failure result unchecked. [Swap][swap], [member list][members], [return command][note].
 
 Cameron Hamm's PlayStation review, dated January 4, 1999, independently describes a single Ink allowing multiple transfers in one session. That player account supplies context, not evidence of byte-identical regional code. [RPGFan review][review].

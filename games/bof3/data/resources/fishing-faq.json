@@ -1,0 +1,40 @@
+[
+  {
+    "id": "electrospecter-fishing-faq",
+    "name": "Breath of Fire III Fishing FAQ",
+    "author": "ElectroSpecter; credited contributors include Terence, Youko, Ragnarok500, Gohanfan01, DavidK5 and ZC Liu",
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/40847",
+    "canonicalUrl": "https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough03.txt",
+    "category": "Player mechanics references",
+    "versions": [
+      "PlayStation guide; exact regional revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Dated player reference covering fish, gear, ranks and exchanges, with named contributors.",
+    "verification": "partial",
+    "status": "Preserved historical guide",
+    "lastUpdate": "2007-04-19",
+    "license": "Original author copyright; SuperCheats preserves the guide.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough03.txt",
+    "limitations": [
+      "Original route inaccessible; attributed preservation read.",
+      "Region unspecified; some thresholds disagree with the US source.",
+      "Gameplay not independently reproduced."
+    ],
+    "related": [
+      "bof3-decomp",
+      "glitch-bof3-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough03.txt",
+      "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/40847",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area114/13/area114_13.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_anchors.c"
+    ]
+  }
+]
