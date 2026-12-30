@@ -1,0 +1,71 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Healing%20Spells.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Healing%20Spells.md",
+    "result": "Annotated field and battle healing consumers read",
+    "statusCode": null,
+    "reason": "Compared displayed arithmetic, FF entry and final signed sequela division with prose and Python sketch; missing branches retained.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Heal%20Data.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Heal%20Data.md",
+    "result": "Profile layout cross-read with four named spell pages",
+    "statusCode": null,
+    "reason": "Separated field +3 power from battle +2 power and separate Rest HP/AP profiles.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Healability.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Healability.md",
+    "result": "Original healing-state masks read",
+    "statusCode": null,
+    "reason": "OR and AND instructions preserve unrelated bits; provisional name is not complete eligibility semantics.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Crop and armor scheduling gaps rechecked",
+    "statusCode": null,
+    "reason": "Pinned crop summary still lacks the complete timer equation and group-quirk branches. Existing armor-trigger descriptions remain unresolved.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618?page=1",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/53323618?page=1",
+    "result": "Direct later crop posts remained unavailable",
+    "statusCode": null,
+    "reason": "Retried the actual thread page without a readable body; no formula adopted from excerpts.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire4/faqs/39291-breath-of-fire-iv-misc.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire4/faqs/39291-breath-of-fire-iv-misc.html",
+    "result": "Alternative historical guide body unavailable",
+    "statusCode": null,
+    "reason": "The indexed crop passage was a lead only; direct retrieval did not recover its body. No guide resource or timing equation promoted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_editor.odin",
+    "result": "Derived editing support inspected",
+    "statusCode": null,
+    "reason": "Fresh numeric/Roman/Japanese map, level and editor queries led to Yorae. Its source edits field work and calls map_mods_save; the companion source writes text .edit patches. Credit remains with plaught-armor's inherited implementation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-yorae"
+  },
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/README.md",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/README.md",
+    "result": "Alternative map feature distinguished from editing",
+    "statusCode": null,
+    "reason": "Read the existing project's guide/map feature descriptions; no new editing-capable implementation was established from that README.",
+    "checkedOn": "2026-12-30"
+  }
+]

@@ -72,6 +72,8 @@ GBA transitions use the separate base-plus-offset tables above. After a counted 
 
 ## [0906] GBA live state and display checks
 
+For the separate USA SNES field effect, see [Warp's visit flags and destination readers](../combat/warp.md). These are not GBA table addresses.
+
 The existing [Bof1GbaState.readScene](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffiregba/Bof1GbaState.java) reads globals from IWRAM 0x03002300. Within that buffer, type/bank/map are u16 fields at +0x180/+0x182/+0x184. The hero coordinates are at +0x7B2/+0x7B6. The sector grid comes from EWRAM 0x0202B1C0.
 
 It checks cartridge identity, loaded layout counts, display mode, background setup and palette availability before accepting a scene. Enemy records can remain in memory after battle, so record presence alone is not its battle detector. Field actors, scenery and battle enemies use different strides. The original source retains those distinctions.

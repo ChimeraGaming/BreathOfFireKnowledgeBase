@@ -58,6 +58,8 @@ The generated list below gives each reviewed resource's author, license, exact e
 
 <!-- credits -->
 
+Red Herring's [healing notes](../combat/healing.md) supply the annotated instructions and spell profiles, including unresolved differences between displayed code and abbreviated formulas. The [Yorae editor follow-up](../maps/index.md#0906) credits richenberg's project separately from plaught-armor's inherited field-editor implementation.
+
 ## [2904] Verification limits
 
 Attribution and source access are not an endorsement or a successful compatibility test. The [research chapter](../research/index.md) records the checked pins, source disagreements and remaining work. Additional contributors should be credited at the point where their individual research is incorporated.

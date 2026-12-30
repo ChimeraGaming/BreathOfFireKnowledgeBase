@@ -64,7 +64,11 @@ if(artworkRegion){
   document.addEventListener('error',event=>{if(event.target.tagName==='IMG'&&event.target.closest('[data-game-card]'))artworkFailed(event.target);},true);
   for(const img of document.querySelectorAll('[data-game-card] img'))if(img.complete&&!img.naturalWidth)artworkFailed(img);
 }
-if (navigation && matchMedia('(max-width: 760px)').matches) navigation.open = false;
+if (navigation) {
+  const narrowNavigation = matchMedia('(max-width: 760px)');
+  navigation.open = !narrowNavigation.matches;
+  narrowNavigation.addEventListener('change', event => {navigation.open = !event.matches;});
+}
 let printDetails=[];
 window.addEventListener('beforeprint',()=>{printDetails=[...document.querySelectorAll('details')].map(element=>({element,open:element.open}));printDetails.forEach(({element})=>{element.open=true;});});
 window.addEventListener('afterprint',()=>{printDetails.forEach(({element,open})=>{element.open=open;});printDetails=[];});

@@ -103,6 +103,8 @@ Actor spawning maps roster indices to twenty task slots and uses source-index mo
 
 `WorldMap_RunFairyEntry` selects a destination using the highest set event bit in the inspected range 246 through 255, and stores the return position/area before requesting the village destination. The selected coordinate is fixed by that routine. This is an entry-selection path; it does not alone prove every story prerequisite for unlocking village management. [Source: world-map entry](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c).
 
+The [entry and story reference](entry-and-story.md) adds the menu warp consumer, the exact highest-flag formula, Tiara quantity handling and the childhood scenario's separate flag writers.
+
 The earlier dolphin scenario includes a distinct scripted transition and sets bit 2 in its scenario flag row after the stream completes. A full unlock account must connect that scenario, later story progression, world-map availability and the management overlay rather than treating one bit as the complete condition. [Source: dolphin sequence](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/fairy_village_dolphin.c).
 
 ## [1848] Outstanding checks

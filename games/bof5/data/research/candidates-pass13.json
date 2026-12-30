@@ -1,0 +1,71 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_cheats.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_cheats.cpp",
+    "result": "HP widths, zero-maximum guards and action-frame fallback read",
+    "statusCode": null,
+    "reason": "Kept original field annotations separate from concrete host refill and one-hit policies.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp",
+    "result": "Native counter-addition hook inspected",
+    "statusCode": null,
+    "reason": "Read exact instruction site and register addition; the replacement delta filter is not a full native caller list.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#spells-and-items-2026-12-05",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#spells-and-items-2026-12-05",
+    "result": "Attributed action replay read",
+    "statusCode": null,
+    "reason": "Selected Heal Kit and Magic Circle observations remain separate from host input timing and all-target guarantees.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://www.rpgdl.com/forums/index.php?topic=228.0",
+    "canonicalUrl": "https://www.rpgdl.com/forums/index.php?topic=228.0",
+    "result": "Credited research and later correction inspected",
+    "statusCode": null,
+    "reason": "Separated player model, earlier claims, contributor roles and duelling assumptions.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "dq-rpgdl-damage"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/bof5/love.html",
+    "canonicalUrl": null,
+    "result": "Migrated-looking formula route returned 404",
+    "statusCode": 404,
+    "reason": "Web retrieval failed; direct HTTP body was a hosted 404 page. No formula adopted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/log/bof5faq.html",
+    "canonicalUrl": null,
+    "result": "Indexed historical FAQ returned 404",
+    "statusCode": 404,
+    "reason": "Direct HTTP retry returned 404 despite an indexed extract. No missing source claims promoted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "http://homepage1.nifty.com/tsukac/bof/bof5/love.html",
+    "canonicalUrl": "http://homepage1.nifty.com/tsukac/bof/bof5/love.html",
+    "result": "Original cited formula URL remained unavailable",
+    "statusCode": null,
+    "reason": "Followed the original route named by preserved Japanese discussions; web retrieval failed. The later-looking hostname was tried separately.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original editor listing rechecked",
+    "statusCode": null,
+    "reason": "Fresh Dragon Quarter/Breath of Fire 5 map and level editor searches in English and Japanese, source catalogues and the Code Hut listing did not confirm an additional editing-capable project among checked results. ISO editor 1.8 and randomizer 0.8a labels do not establish map editing.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "tony-bofdq-editor"
+  }
+]

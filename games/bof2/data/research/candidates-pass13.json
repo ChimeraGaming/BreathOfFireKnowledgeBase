@@ -1,0 +1,70 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "result": "Escape calculation and direct caller inspected",
+    "statusCode": 200,
+    "reason": "Read code_023B40, code_0244AA, success continuation and helpers. Read pinned bank00L, bank00H and bank01H source for division, multiplication, HP/condition inputs and four coefficients; raw requests returned 200. No game data or upstream execution.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-disassembly"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/lji48h/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/lji48h/walkthrough_the_fire_flames_with_breath_of_fire/",
+    "result": "Original Run-formula post inspected",
+    "statusCode": null,
+    "reason": "Read Arceor_Koga's actual post and its Nitrodon credit. Its negative boundary and zero-input percentage differ from selected USA instructions. Exact retranslation revision and all comments remain unverified.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-fire-flames-notes"
+  },
+  {
+    "originalUrl": "https://archive.vg-resource.com/archive/index.php/thread-38347.html",
+    "canonicalUrl": "https://archive.vg-resource.com/archive/index.php/thread-38347.html",
+    "result": "Selected preserved walkthrough sections inspected",
+    "statusCode": null,
+    "reason": "Read Fionordequester's Run section and the introductory credit to Nitrodon and Ben Siron. No linked media was retrieved; this is a retranslation-context report.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-fire-flames-notes"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/78812056?page=1",
+    "canonicalUrl": null,
+    "result": "Later original Run discussion body inaccessible",
+    "statusCode": null,
+    "reason": "Fresh formula queries indexed the discussion and a count/HP-bug explanation, but the direct body failed. No new claim was adopted from the search excerpt.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/bof2/tips.html",
+    "canonicalUrl": null,
+    "result": "Japanese alternative body inaccessible",
+    "statusCode": null,
+    "reason": "The direct regional-comparison/monster-note page remained unavailable. Indexed snippets were not used to establish Japanese escape behavior or regional equality.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html",
+    "canonicalUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html",
+    "result": "Official Japanese battle instructions inspected",
+    "statusCode": null,
+    "reason": "The actual page identifies the whole-party withdrawal command and the enemy-turn consequence of failure. It supplies player terminology, not USA offsets or a probability equation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-nintendo-vc-battle"
+  },
+  {
+    "originalUrl": "https://github.com/Omquark/RandomStuff",
+    "canonicalUrl": "https://github.com/Omquark/RandomStuff",
+    "result": "Original research README rechecked as a map-editor lead",
+    "statusCode": null,
+    "reason": "README describes personal notes and a map-pointer proof of concept for Snes9x Rerecording. The checked description does not establish terrain/event editing or export. AGPL-3.0 source and emulator scripts retain their separate scope.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "result": "Original editor feature listing rechecked",
+    "statusCode": null,
+    "reason": "Tony Hedstrom's II v1.7 listing names higher maximum EXP and older Definitive support/name changes. Those stated features do not demonstrate map editing; no binary was downloaded or tested.",
+    "checkedOn": "2026-12-30"
+  }
+]

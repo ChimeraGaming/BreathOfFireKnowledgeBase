@@ -1,0 +1,27 @@
+[
+  {
+    "id": "bof2-nintendo-vc-battle",
+    "name": "Nintendo Japanese Virtual Console battle instructions",
+    "author": "Capcom (game); Nintendo (Virtual Console documentation publisher and host)",
+    "originalUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html",
+    "canonicalUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html",
+    "category": "Official documentation",
+    "versions": ["Japanese Wii Virtual Console release documentation"],
+    "platforms": ["Wii Virtual Console; SNES game"],
+    "description": "Official command descriptions, including withdrawal, the enemy-turn consequence of failure and AP-using abilities. This is a Japanese player reference, separate from USA disassembly addresses.",
+    "verification": "partial",
+    "status": "Historical official page accessible",
+    "lastUpdate": null,
+    "license": "Publisher documentation and game imagery retain their owners' rights; no general reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html",
+    "limitations": [
+      "The inspected page supplies command descriptions, not formulas, executable identity or regional equality.",
+      "Button images were not retrieved or interpreted as a complete controller mapping."
+    ],
+    "related": ["bof2-disassembly"],
+    "verifiedOn": "2026-12-30",
+    "evidence": ["https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html"]
+  }
+]

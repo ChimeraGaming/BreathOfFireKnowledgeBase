@@ -1,0 +1,146 @@
+[
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, record tables, macros and callers by Raúl Correia and contributors; source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or message bank was loaded.",
+      "Other regional PlayStation releases and PSP were not verified.",
+      "The original prompt-bank record selecting the answer callback and localized choice wording were not inspected."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-028",
+    "subject": "Flower-ring requests and Tiara prompt ownership checks are separate stages",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c#L233-L260",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c#L13-L58",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/UI_MessageClearOnCancel.inc.c#L5-L10",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area151/13/area151_13.c#L296-L308",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/gameui.h#L183-L188"
+    ],
+    "observation": "Game_WorldMapRequest requires the world-map load flag and configured enter input, then cell AE selects scene mode 55 without counting the Tiara locally. WorldMap_RunFairyEntry chooses prompt 21 when Item_Count for the ordinary Tiara is nonzero, otherwise prompt 20. Its enter state is step 2; the world-area answer helper sets that step for raw choice index zero and clears the message request.",
+    "file": "src/engine/state/mode/game_action_requests.c",
+    "function": "Game_WorldMapRequest; WorldMap_RunFairyEntry; UI_MessageClearOnCancel"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, record tables, macros and callers by Raúl Correia and contributors; source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or message bank was loaded.",
+      "Other regional PlayStation releases and PSP were not verified.",
+      "This extends the previously documented broad flag scan with both callers and the exact derived mapping.",
+      "Noncontiguous flags and post-request placement were not tested in the game."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-029",
+    "subject": "Both Tiara routes select the highest construction flag and retain a return point",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c#L31-L56",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_item_use.c#L291-L324",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L320-L345"
+    ],
+    "observation": "Both routes begin with destination 185 and scan saved event flags 255 down through 246, decrementing destination after each unset bit. Highest set flag f selects f-70; no set flag selects area 175. The culture flag 245 is excluded. Both store current X/Y/area; the prompt requests village cell 67,22 facing down-right, while the menu stages g_MenuWarpAreaId for Game_MenuReturn, whose camp-request branch has priority. These selected writes do not set return_point.pending or record current facing.",
+    "file": "src/overlays/menu/start/08/menu_item_use.c",
+    "function": "WorldMap_RunFairyEntry; Menu_Item_UseFaerieTiara; Game_MenuReturn"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, record tables, macros and callers by Raúl Correia and contributors; source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or message bank was loaded.",
+      "Other regional PlayStation releases and PSP were not verified.",
+      "Quantity conservation assumes an ordinary owned stack and a successful add.",
+      "The 99 case is a source-derived branch, not a retail experiment or general edited-inventory guarantee."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-030",
+    "subject": "Ordinary menu Tiara use balances an addition against the caller's deduction",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1055",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c#L825-L867",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_item_use.c#L291-L324",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_items.c#L250-L280",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/gameui.h#L185-L195",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c#L6-L55"
+    ],
+    "observation": "Item 87 has the story-item flag and command byte 20 hex, selecting Menu_Item_UseFaerieTiara directly. That handler adds one Tiara, stages the warp and returns zero. Menu_ItemsChooseItem decrements the selected story-item quantity through TIMER_EXPIRED, defined as --quantity == 0. An ordinary successful add therefore cancels that deduction. The handler ignores Item_Add's result; at existing quantity 99, Item_Add caps at 99 and returns false before the caller decrements.",
+    "file": "src/overlays/menu/start/08/menu_start_items.c",
+    "function": "Menu_ItemsChooseItem; Menu_Item_UseFaerieTiara; Item_Add"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, record tables, macros and callers by Raúl Correia and contributors; source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or message bank was loaded.",
+      "Other regional PlayStation releases and PSP were not verified.",
+      "The complete battle result, story progression and original dialogue-bank wiring remain unresolved.",
+      "Scenario-row bits must not be treated as global scene-event flags or completed-game markers."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-031",
+    "subject": "Childhood village flags mark separate scene phases, including the fight request",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena06/00/battle_28.c#L369-L382",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scene_frame.c#L1192-L1208",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scene_frame.c#L1225-L1261",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scene_frame.c#L1457-L1463",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scenario_triggers.c#L541-L548",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/fairy_village_dolphin.c#L24-L64",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Fairy_Answers.inc.c#L1-L9",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/scenario/flags.h#L18-L22"
+    ],
+    "observation": "Scene_RunBeaconLight sets Rhapala-row bit 2C hex and gives a Tiara when substep 22 sees script variable 0 equal to 49 hex. The Angel Tower row is separate: intro completion sets bit 0, requesting BATTLE_ENC_DOLPHIN immediately sets bit 1, and the later sleep/stream scene sets bit 2. The beach trigger requires bit 0 set and bit 1 clear in X24-45/Y32-36; hut re-entry selects the later scene when bit 1 is set and bit 2 clear. Nightfall choice zero selects substep 3, nonzero selects 2. Bit 1's write is not a victory test.",
+    "file": "src/overlays/scenario/scena07/00/scene_frame.c",
+    "function": "Scene_RunBeaconLight; Scene_RunDolphinIntro; Scene_RunDolphinBattle; Scene_ModeEnterArea; Scene_FairyVillageDolphinRun"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, record tables, macros and callers by Raúl Correia and contributors; source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or message bank was loaded.",
+      "Other regional PlayStation releases and PSP were not verified.",
+      "Message-bank callback selection, choice wording and full service-unlock prerequisites remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-032",
+    "subject": "Nickname answers cancel entry, choose a target branch and retain raw choice bytes",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Fairy_Answers.inc.c#L175-L215",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area175/13/area175_13.c#L668-L695",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/ui/message/ui_message.c#L662-L681",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/worlds/world04.h#L44-L50",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/gameui.h#L183-L188",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c#L184-L217"
+    ],
+    "observation": "Area 175 answer entries 21-25 cover nickname help, target, new-name choice, acceptance and repetition. Declining help clears the actor callback; target choice zero selects event step 1/fairies and nonzero step 2/members. ThinkNew and Like callbacks copy raw selection to primary/secondary bytes. KeepMaking choice zero returns to step 0; nonzero requests farewell and step 4. MENU_SELECTION_IDLE and ARMED mean choice zero/nonzero in these callbacks, not waiting/finished UI states.",
+    "file": "src/overlays/area/shared/Fairy_Answers.inc.c",
+    "function": "FairyNickname_AnswerHelpNicknames; FairyNickname_AnswerWhoGivesNicknames; FairyNickname_AnswerThinkNewNickname; FairyNickname_AnswerLikeNickname; FairyNickname_AnswerKeepMakingNicknames"
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned source, record tables, macros and callers by Raúl Correia and contributors; source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "limitations": [
+      "No original game, save or message bank was loaded.",
+      "Other regional PlayStation releases and PSP were not verified.",
+      "Raw choice values are documented without assuming localized Yes/No ordering.",
+      "Original character grids, malformed names, random-draw sequences and retail timing remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-033",
+    "subject": "Nickname confirmation polarity depends on the generated or entered branch",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1936-L2087",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L2265-L2423",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c#L184-L217",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c#L478-L535"
+    ],
+    "observation": "For both targets, primary choice zero selects substep 6/generated and nonzero selects 7/entry. Generated confirmation on secondary zero resets to generate again; nonzero advances toward applying. Entered confirmation advances on secondary zero and returns to the editor otherwise. For fairy entry completion, a nonzero completion flag with scratch byte 0 equal to zero copies five bytes from g_Fairies[row], the original roster, before the final question; zero completion instead exits toward farewell.",
+    "file": "src/overlays/commu/commu02/08/fairy_casino.c",
+    "function": "Fairy_NameFairyWaitPickAnswer; Fairy_NameFairyWaitConfirm; Fairy_NameFairyEntrySlideOut; Fairy_NameFairyWaitLike; Fairy_NameMemberWaitConfirm; Fairy_NameMemberWaitLike"
+  }
+]

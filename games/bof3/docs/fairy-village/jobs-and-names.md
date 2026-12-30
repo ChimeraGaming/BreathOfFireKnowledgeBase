@@ -55,7 +55,29 @@ Localized text encodings, all name-fragment contents, original random-draw seque
 
 `Fairy_SetLabelRoomType12` adds the worker's zero-based room ordinal to `0xC005`. The third worker therefore receives selector `0xC007`. In the checked village setup lists, entry 7 sets message `0x00ED` and callback **9**. That callback is `func_801F1538`, named `Fairy_StartNicknameScene` by the pinned symbol table. It retains the actor and selects scene mode **23**, event selection **3**. `Fairy_UpdateCommu02Events` uses that selection to run `Fairy_UpdateNickname`. [Worker labels][nicknameEntry], [area chain][nicknameChain], [callback table][nicknameCallbacks], [symbol mapping][nicknameSymbols], [entry helper][nicknameStart], [event dispatch][nicknameEvents], [event table][nicknameTable].
 
-These particular label, setup-chain and scene-entry functions contain no explicit completed-game flag test. That observation does not establish when the service is usable: message `0xED`, its answer handling and the complete progression context need their own trace. The [name writers](#1863) remain separate from this service-entry route. Do not infer a localized dialogue meaning or a before-ending unlock from a callback name alone.
+These particular label, setup-chain and scene-entry functions contain no explicit completed-game flag test. That observation does not establish when the service is usable: message `0xED`'s bank wiring and the complete progression context remain unverified. The answer functions below identify its selected continuations. The [name writers](#1863) remain separate from service entry.
+
+## [1868] Answer callbacks select the target and retain choices
+
+The area 175 step table registers five nickname answer functions at indexes 21 through 25. `UI_MessageDispatchAnswerStep` calls the area's step table for a choice step below `0x80`; other step IDs use the global answer dispatcher. The actual message-bank records choosing those IDs were not loaded. [Area table][answerTable], [answer dispatcher][answerDispatch].
+
+| Callback | Choice index 0 | Other choice values |
+| --- | --- | --- |
+| `FairyNickname_AnswerHelpNicknames` | Clear message request | Request farewell and clear the actor callback, cancelling the pending service entry |
+| `FairyNickname_AnswerWhoGivesNicknames` | Set event step 1, the fairy branch | Set event step 2, the joined-party branch |
+| `FairyNickname_AnswerThinkNewNickname` | Copy the raw index to `g_CommuChoicePrimary` | Same copy |
+| `FairyNickname_AnswerLikeNickname` | Copy the raw index to `g_CommuChoiceSecondary` | Same copy |
+| `FairyNickname_AnswerKeepMakingNicknames` | Clear request and return to event step 0 | Request farewell and set event step 4 |
+
+[Shared callbacks][answers], [copy helper][answerCopy], [event-step table][nameTables]. Both `MENU_SELECTION_IDLE()` and `MENU_SELECTION_ARMED()` refer to the raw choice index: zero and nonzero respectively. Here those macro names do not mean that the dialogue is waiting or finished. These are transient choice bytes, separate from the saved five-byte names. [Definitions][choiceMacros], [saved names](state.md#1845).
+
+## [1869] Generated and entered names use different confirmation paths
+
+For both fairies and party members, the primary choice byte selects substep 6 when zero and substep 7 otherwise. Substep 6 runs generation and confirmation; substep 7 runs the editable name grid. The tables, rather than a choice label inferred from English, establish these routes. [Fairy selection][fairyChoice], [party selection][memberChoice], [continuation tables][nameTables].
+
+The generated-name confirmation resets its inner step to zero on a zero secondary byte, causing another generation. A nonzero byte advances toward applying the generated name. The entered-name confirmation instead advances toward applying the entered name on zero, and returns to the entry screen on nonzero. The same stored byte therefore needs its current continuation context. [Generated confirmation][generated], [entered confirmation][entered], [party counterparts][memberNames].
+
+For a fairy, a nonzero entry-completion flag followed by scratch byte 0 equal to zero copies the original roster's five name bytes into scratch before the final question. That fallback reads `g_Fairies[row]`, rather than the current saved-name row. A zero completion flag takes the farewell path. The final writer still applies the [five-byte padding rules](#1863). No localized character grid or malformed entry was tested. [Entry completion and fallback][entered], [name writer][names].
 
 [Village overview](index.md) | [Mechanics](mechanics.md) | [Save layout](state.md) | [Finding register](../research/index.md#2502)
 
@@ -73,3 +95,14 @@ These particular label, setup-chain and scene-entry functions contain no explici
 [nicknameStart]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L229-L235
 [nicknameEvents]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L505-L508
 [nicknameTable]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L771-L773
+[answerTable]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area175/13/area175_13.c#L668-L695
+[answerDispatch]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/ui/message/ui_message.c#L662-L681
+[answers]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Fairy_Answers.inc.c#L175-L215
+[answerCopy]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/worlds/world04.h#L44-L50
+[choiceMacros]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/gameui.h#L183-L188
+[nameTables]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c#L184-L217
+[fairyChoice]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1936-L1949
+[memberChoice]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L2265-L2278
+[generated]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L1953-L1988
+[entered]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L2025-L2087
+[memberNames]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c#L2286-L2423

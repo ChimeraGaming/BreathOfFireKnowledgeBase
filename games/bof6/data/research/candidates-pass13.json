@@ -1,0 +1,132 @@
+[
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "result": "Original test report rechecked",
+    "statusCode": null,
+    "reason": "Solo skill allocation and four-member active party were read in the battle section.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested.",
+    "resourceId": "bof6-play"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "result": "Publisher statement rechecked",
+    "statusCode": null,
+    "reason": "Chain thresholds, multiplayer character scope, duration and selected class examples were read separately.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested.",
+    "resourceId": "bof6-test"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160205083/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160205083/",
+    "result": "Original presentation report inspected",
+    "statusCode": null,
+    "reason": "Writer, event date, presentation wording and its distinction from runtime arithmetic were checked.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested.",
+    "resourceId": "bof6-february-event-systems"
+  },
+  {
+    "originalUrl": "https://www.inside-games.jp/article/2016/02/29/96393.html",
+    "canonicalUrl": "https://www.inside-games.jp/article/2016/02/29/96393.html",
+    "result": "Contemporary summary inspected",
+    "statusCode": null,
+    "reason": "kuma byline and selected chain/Buddy Change descriptions were read.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested.",
+    "resourceId": "bof6-launch-skill-summary"
+  },
+  {
+    "originalUrl": "https://wikiwiki.jp/brew/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E7%AB%9C%E3%81%AE%E9%87%A3%E3%82%8A%E5%B8%AB",
+    "canonicalUrl": "https://wikiwiki.jp/brew/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E7%AB%9C%E3%81%AE%E9%87%A3%E3%82%8A%E5%B8%AB",
+    "result": "Unsigned BREW review inspected",
+    "statusCode": null,
+    "reason": "The February 6, 2006 A5503SA observations are not a client inspection; the review does not identify the individual writer.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested."
+  },
+  {
+    "originalUrl": "https://www.famitsu.com/k_tai/news/1168471_1350.html",
+    "canonicalUrl": "https://www.famitsu.com/k_tai/news/1168471_1350.html",
+    "result": "Original fishing report inaccessible",
+    "statusCode": null,
+    "reason": "Followed the reference from Wikipedia; web retrieval failed. ITmedia supplies a separately checked carrier-specific launch reference.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested."
+  },
+  {
+    "originalUrl": "https://www.rpgamer.com/news/japan/jj101805.html",
+    "canonicalUrl": "https://www.rpgamer.com/news/japan/jj101805.html",
+    "result": "Historical fishing column inaccessible",
+    "statusCode": null,
+    "reason": "Followed the original Jordan Jackson reference; the old endpoint was not readable through web retrieval.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested."
+  },
+  {
+    "originalUrl": "https://www.famitsu.com/k_tai/news/1211639_1350.html",
+    "canonicalUrl": "https://www.famitsu.com/k_tai/news/1211639_1350.html",
+    "result": "Original mobile release report inaccessible",
+    "statusCode": null,
+    "reason": "Followed the original article reference; no unseen article claims were adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested."
+  },
+  {
+    "originalUrl": "https://w.atwiki.jp/gcmatome/pages/3961.html",
+    "canonicalUrl": "https://w.atwiki.jp/gcmatome/pages/3961.html",
+    "result": "Secondary date lead retained",
+    "statusCode": null,
+    "reason": "The November 1, 2004 fishing date lacks a recovered contemporary launch source here; it was not promoted to the release chronology.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested."
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/news/443123.html",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/news/443123.html",
+    "result": "Official mobile announcement rechecked",
+    "statusCode": null,
+    "reason": "The inspected April announcement still does not prove a Kioku post-launch client or handset list.",
+    "checkedOn": "2026-12-30",
+    "method": "Read web text and follow original references; no game files requested."
+  },
+  {
+    "originalUrl": "https://github.com/search?type=repositories&q=%22Breath%20of%20Fire%206%22",
+    "canonicalUrl": "https://github.com/search?type=repositories&q=%22Breath%20of%20Fire%206%22",
+    "result": "No repositories returned for the checked query",
+    "statusCode": null,
+    "reason": "Connected GitHub search returned an empty repository list. This query result does not establish exhaustive coverage or exclude unindexed tools.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search by English numeric/Roman titles, a short editor query and the Japanese title."
+  },
+  {
+    "originalUrl": "https://github.com/search?type=repositories&q=%22Breath%20of%20Fire%20VI%22",
+    "canonicalUrl": "https://github.com/search?type=repositories&q=%22Breath%20of%20Fire%20VI%22",
+    "result": "No repositories returned for the checked query",
+    "statusCode": null,
+    "reason": "Connected GitHub search returned an empty repository list. This query result does not establish exhaustive coverage or exclude unindexed tools.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search by English numeric/Roman titles, a short editor query and the Japanese title."
+  },
+  {
+    "originalUrl": "https://github.com/search?type=repositories&q=bof6%20editor",
+    "canonicalUrl": "https://github.com/search?type=repositories&q=bof6%20editor",
+    "result": "No repositories returned for the checked query",
+    "statusCode": null,
+    "reason": "Connected GitHub search returned an empty repository list. This query result does not establish exhaustive coverage or exclude unindexed tools.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search by English numeric/Roman titles, a short editor query and the Japanese title."
+  },
+  {
+    "originalUrl": "https://github.com/search?type=repositories&q=%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A26",
+    "canonicalUrl": "https://github.com/search?type=repositories&q=%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A26",
+    "result": "No repositories returned for the checked query",
+    "statusCode": null,
+    "reason": "Connected GitHub search returned an empty repository list. This query result does not establish exhaustive coverage or exclude unindexed tools.",
+    "checkedOn": "2026-12-30",
+    "method": "Connected repository search by English numeric/Roman titles, a short editor query and the Japanese title."
+  }
+]

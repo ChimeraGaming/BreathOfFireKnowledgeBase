@@ -70,4 +70,15 @@ This is editing support, distinct from a viewer or extractor. It belongs to that
 
 [Pixel Navigator](tracking.md) is a separate existing Android viewer/tracker with inspected USA IV Java readers. Its source does not establish map editing.
 
+## [0906] Yorae retains the upstream field editor
+
+richenberg's Windows Yorae project identifies plaught-armor's port as its base. At pin `29f69709d26aded086490e8cd7bb897784107df8`, its editor requires player control on a field map with the editable loaded block, excluding the world map. Start calls `map_mods_save`, whose implementation writes `<map-id>.edit` text patches for block and overlay bytes. This is inspected editing support, rather than a map preview. [Project scope and credits][yorae], [entry and save command][yoraeEditor], [patch writer][yoraePatches].
+
+The editing implementation is inherited from plaught-armor. It is not a separately discovered retail ISO editor or proof of output compatibility with another port revision. No Yorae package or editor session was run. Its GPL-3.0 license does not cover Capcom's game data. [License][yoraeLicense].
+
 [Technical reference](../technical/index.md) | [Master index](../master-index.md)
+
+[yorae]: https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/README.md
+[yoraeEditor]: https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_editor.odin
+[yoraePatches]: https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_mods.odin
+[yoraeLicense]: https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/LICENSE

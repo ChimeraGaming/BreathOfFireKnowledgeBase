@@ -68,6 +68,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Cameron Hamm; RPGFan (publisher) | [Breath of Fire III review and Skill Ink account](https://www.rpgfan.com/review/breath-of-fire-iii/) |
 | Capcom | [Capcom Online Games launch announcement](https://www.4gamer.net/games/227/G022777/20160809064/), [Capcom Japanese Breath of Fire III product page](https://www.capcom-games.com/product/ja-jp/breathoffire3/) |
 | Capcom (game image); 北村孝和 (report); GAME Watch / Impress (publication). | [Breath of Daifugō: Japanese artwork reference](https://game.watch.impress.co.jp/docs/20030804/cap.htm) |
+| Capcom (game); Nintendo (Virtual Console documentation publisher and host) | [Nintendo Japanese Virtual Console battle instructions](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html) |
 | Capcom (screenshots); ITmedia Mobile (report and publication). | [Breath of Fire: Ryū no Tsurishi: Japanese artwork reference](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html) |
 | Capcom (series history); Famitsu.com (publication) | [Capcom series history carried by Famitsu](https://www.famitsu.com/news/201508/13085819.html) |
 | Capcom (statement); 4Gamer (preservation host) | [September 2015 Android test feedback](https://www.4gamer.net/games/256/G025658/20150929031/) |
@@ -137,6 +138,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Martin Korth (original PSX-SPX) and PSX-SPX contributors; earlier sources retained in its credits | [PSX-SPX memory-card data format](https://psx-spx.consoledev.net/controllersandmemorycards/) |
 | Martin Korth / no$gba | [GBATEK: GBA technical data and memory map](https://problemkaputt.de/gbatek.htm) |
 | Meeplelard (compilation); Elfboy and Twil (credited research); other thread contributors | [Breath of Fire (Full): historical mechanics discussion](https://www.rpgdl.com/forums/index.php?topic=1759.0) |
+| Meeplelard (compiler); Elfboy (damage revisions); OK (estimates); Monkey (AP notes); RPGDL (host) | [RPGDL Dragon Quarter damage research compilation](https://www.rpgdl.com/forums/index.php?topic=228.0) |
 | Mr.Mouse; script reproduced by squall789 on The VG Resource | [Breath of Fire IV EMI MexScript](https://archive.vg-resource.com/thread-32750.html) |
 | Mystica and creaothceann; ximwix preserves the RHDN forum | [Historical Breath of Fire II background-inspection discussion](https://ximwix.net/mirrors/rhdn/index.php@topic=5248.0.html) |
 | Navarchos; Lazarus_DS and FlamePurge in the readme; mirror translation metadata separately names DarknessSavior | [Breath of Fire IV Uncensored](https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/) |
@@ -186,7 +188,9 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Thundercleese (listing) / Incossee (byline); Jim Irwin credited for corrections | [Faerie Village Mini-Guide v1.35](https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide) |
 | Tony Hedstrom | [Breath of Fire ROM Editor](https://codehut.gshi.org/NES-SNESdownload.html), [Breath of Fire IV PC data editors](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire 4 PS1 ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Breath of Fire IV PC Save File Editor](https://codehut.gshi.org/BoF4PC.html), [Breath of Fire III ROM/ISO Editor](https://codehut.gshi.org/PS1download.html), [Dragon Quarter ISO Editor](https://codehut.gshi.org/PS2download.html), [Dragon Quarter Randomizer](https://codehut.gshi.org/PS2download.html) |
 | Tony Hedstrom (The Code Hut) | [Breath of Fire II Editor v1.7](https://codehut.gshi.org/NES-SNESdownload.html) |
+| Tropicon (mapping reports); SkiDragon (request); VGMaps (forum host) | [Tropicon's Breath of Fire mapping discussion](https://www.vgmaps.com/forums/index.php?topic=976.0) |
 | Twil (credited by the RPGDL compilation); twilkitri.fewiki.net host | [Breath of Fire enemy-stat notes](https://twilkitri.fewiki.net/stuff/bof1enemystats.txt) |
+| Unsigned reviewer (observations); BREWまとめ Wiki (community page); WIKIWIKI (host). The page’s April 2007 modification date is not the review or game-release date. | [A5503SA BREW player review, February 6, 2006](https://wikiwiki.jp/brew/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E7%AB%9C%E3%81%AE%E9%87%A3%E3%82%8A%E5%B8%AB) |
 | VGMaps; maps credited to GoldFly Pudding | [VGMaps PlayStation atlas: Breath of Fire III](https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII) |
 | Vg65 | [Gift battle-start and escape explanation](https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/) |
 | Xythar Darkmoon; Video Gamer X site, preserved by GeoCities.ws | [Dragon Quarter review and AP account](https://geocities.ws/wik25/~max/vgxbofdq.htm) |
@@ -196,6 +200,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | crono_b and Blackest_Knight | [Peco reprisal counter rate Artemis cap](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883) |
 | gbadev.net documentation contributors | [gbadoc: Memory Layout](https://gbadev.net/gbadoc/memory.html) |
 | glitch-in-the-herring | [Breath of Fire III Save Editor](https://github.com/glitch-in-the-herring/bof3-save-editor) |
+| kuma (writer); Inside / IID (publication); Capcom and DMM (game service) | [Launch summary of skill chains and Buddy Change](https://www.inside-games.jp/article/2016/02/29/96393.html) |
 | lionheartuk and puggsoy; ZenHAX posts preserved by ResHax | [Preserved IV model/texture investigation](https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/) |
 | loopyd and repository contributors | [Breath of Fire III Reconstruction Project (loopyd)](https://github.com/loopyd/bof3-decompilation) |
 | maru (report); 4Gamer (publication); Capcom (reproduced announcement) | [March 2016 chapter 6 implementation report](https://www.4gamer.net/games/227/G022777/20160324084/) |
@@ -207,6 +212,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | rages4calm and contributors; framework and fan-work credits in upstream README | [Breath of Fire II SNES Recomp](https://github.com/rages4calm/BreathOfFire2SNESRecomp) |
 | rages4calm; GaiaLabs core by Azarem; cited community researchers | [Breath of Fire II Disassembly](https://github.com/rages4calm/BreathOfFire2-Disassembly) |
 | rages4calm; RetroPortingToolKit/snesrecomp contributors | [Breath of Fire SNES Recompilation](https://github.com/rages4calm/BreathOfFireSNESRecomp) |
+| richenberg (Yorae maintainer); plaught-armor (upstream port and field-editor implementation) | [Yorae Project Breath of Fire IV recompilation](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp) |
 | second_advent | [gideon's garb: stealing, Charm and changing enemy state](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435), [I'm coming back!: Intelligence and status success formula](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2) |
 | second_advent (research reply); Clankgun72 (question and credit) | [Several questions on the usefulness of the Willpower stat](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708) |
 | spekkio-kun (report and follow-up); boubou666 (technical explanation) | [Original interrupted-motion report and follow-up](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13) |
@@ -233,6 +239,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 石田賀津男 (report); GAME Watch / Impress (publication); Capcom (announced lineup). | [Capcom mobile lineup and third IV action RPG announcement, April 28, 2011](https://game.watch.impress.co.jp/docs/news/443123.html) |
 | 笹本勇人 (writer); 清川一郎 (interviewee) | [July developer interview](https://games.app-liv.jp/archives/153084/) |
 | 箭本進一 | [February public-test play report](https://www.4gamer.net/games/227/G022777/20160224048/) |
+| 箭本進一 (writer); 4Gamer (publication); 杉浦一徳 and 清川一郎 / Capcom (presentation) | [February presentation and transformation figures](https://www.4gamer.net/games/227/G022777/20160205083/) |
 | 箭本進一 (writer); 杉浦一徳 and 清川一郎 (interviewees) | [Launch-period developer interview](https://www.4gamer.net/games/227/G022777/20160215042/) |
 | 階堂 綾野 (byline); Inside / IID (publication); Capcom (game publisher). The game's controls and companion shortcuts are separate from neighboring titles in the article. | [Contemporary mobile release coverage, November 1, 2007](https://www.inside-games.jp/article/2007/11/01/24711.html) |
 <!-- credits:end -->
@@ -240,6 +247,8 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 Red Herring's [IV editor credits](https://glitch-in-the-herring.github.io/bof4-save-editor/) name ZC_Liu's III Secrets FAQ and IV Enemy and Information Guide as hidden-stat references.
 
 A I e x (Alex Eagleson) wrote the printed guide used as a [layout reference](https://i.redd.it/ft55zfzw5x341.jpg). Its image and text are not included in this project.
+
+Website design references: Paul Bakaus's [Impeccable](https://github.com/pbakaus/impeccable) and Leo Stehlik's [No Slop UI](https://github.com/LeoStehlik/no-slop-ui).
 
 Full source and license records: [I](games/bof1/docs/resources/index.md), [II](games/bof2/docs/resources/index.md), [III](games/bof3/docs/resources/index.md), [IV](games/bof4/docs/resources/index.md), [Dragon Quarter](games/bof5/docs/resources/index.md), [VI](games/bof6/docs/resources/index.md), [other official games](docs/other-games.md) and [artwork](docs/artwork.md).
 

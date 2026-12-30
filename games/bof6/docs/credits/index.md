@@ -16,6 +16,8 @@ Sal Romano supplies the early Gematsu announcement. The Internet Archive supplie
 
 ちゅーやん's ASCII report preserves the dated official test-account notice. GAPSIS editorial staff supplies the separate character-code report. maru, Junpoco, 早苗月 ハンバーグ食べ男 and S.K.Y wrote the selected 4Gamer update reports; their reproduced release statements remain Capcom's. [Distribution and accounts](../technical/distribution-and-accounts.md), [selected updates](../versions/updates.md).
 
+kuma wrote Inside's February 2016 system summary. 箭本進一 also wrote the February event report; the presentation figures belong to Capcom's speakers, separately from the writer's play observations. [Skill and transformation references](../combat/skills-and-transformation.md).
+
 ## [2902] Rights and scope
 
 Linked articles, game images, dialogue and software retain their owners' rights. No reuse license was established for these articles. Source links do not license copying their full text or game content. The resource records state each inspected scope and access limitation.

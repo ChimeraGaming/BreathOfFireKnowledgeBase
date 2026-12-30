@@ -1,0 +1,81 @@
+[
+  {
+    "version": "Dragon Quarter USA SLUS-20499 v1.00 source at d8a149bb453eb7bd3b7c8e0590f91b465344c813",
+    "method": "Read The Bozos' pinned field commentary, helper predicates and attributed replay notes; no runtime or original data.",
+    "confidence": "High for source-defined reads and host behavior; native completeness unverified",
+    "limitations": [
+      "EE coordinates are not raw-save offsets.",
+      "Host policies and upstream observations are not independent retail tests.",
+      "Regional equivalents and complete original consumers remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-093",
+    "subject": "HP helper reads words while AP uses halfwords",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_cheats.cpp",
+    "observation": "The helper reads Save_work record current HP +0x18 and maximum +0x64 as u32, unlike u16 AP +0x1C/+0x6A. Its comment associates HP widths with Pl_hp_calc. Host refill scans four records, skips maximum zero and writes only when current HP is below maximum.",
+    "address": "EE 0x00765340; stride 0x118"
+  },
+  {
+    "version": "Dragon Quarter USA SLUS-20499 v1.00 source at d8a149bb453eb7bd3b7c8e0590f91b465344c813",
+    "method": "Read The Bozos' pinned field commentary, helper predicates and attributed replay notes; no runtime or original data.",
+    "confidence": "High for source-defined reads and host behavior; native completeness unverified",
+    "limitations": [
+      "EE coordinates are not raw-save offsets.",
+      "Host policies and upstream observations are not independent retail tests.",
+      "Regional equivalents and complete original consumers remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-094",
+    "subject": "One-hit safeguard counts host party-action frames",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_cheats.cpp",
+    "observation": "The ordinary option keeps nonzero-maximum enemies above one HP at one. Its fallback counts only at one HP with mode 3, phase 7 and an acting pointer inside the party range, writing zero after count >1800. This is host policy, not a native death timer or measured elapsed duration.",
+    "address": "EE enemy pool 0x007CF9C0; battle phase 0x00550EE0"
+  },
+  {
+    "version": "Dragon Quarter USA SLUS-20499 v1.00 source at d8a149bb453eb7bd3b7c8e0590f91b465344c813",
+    "method": "Read The Bozos' pinned field commentary, helper predicates and attributed replay notes; no runtime or original data.",
+    "confidence": "High for source-defined reads and host behavior; native completeness unverified",
+    "limitations": [
+      "EE coordinates are not raw-save offsets.",
+      "Host policies and upstream observations are not independent retail tests.",
+      "Regional equivalents and complete original consumers remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-095",
+    "subject": "D-Counter freeze filters additions separately from explicit setting",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_cheats.cpp"
+    ],
+    "observation": "The instruction-site hook at 0x0015E88C, Dragon_counter_addition+0x3C, substitutes dCounterDelta into the addition. Freeze returns min(delta,0), preserving decreases. apply separately consumes an explicit set request by writing the counter word.",
+    "address": "EE 0x0015E88C; counter 0x007657AC"
+  },
+  {
+    "id": "DQ-096",
+    "subject": "A credited damage compilation retains a later critical correction",
+    "version": "Dragon Quarter player research; disc revision unspecified",
+    "source": "https://www.rpgdl.com/forums/index.php?topic=228.0",
+    "observation": "Elfboy's later attack-before-defence model and one-third critical correction differ from the compilation's earlier blanket 1.5-times-damage claim.",
+    "method": "Read Meeplelard's credited compilation and its later corrections.",
+    "confidence": "High for the source's claims, not their retail accuracy",
+    "limitations": [
+      "Duelling assumptions and uncertain rounding remain separate from original rules."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "version": "Dragon Quarter USA SLUS-20499 v1.00 source at d8a149bb453eb7bd3b7c8e0590f91b465344c813",
+    "method": "Read The Bozos' pinned field commentary, helper predicates and attributed replay notes; no runtime or original data.",
+    "confidence": "High for source-defined reads and host behavior; native completeness unverified",
+    "limitations": [
+      "EE coordinates are not raw-save offsets.",
+      "Host policies and upstream observations are not independent retail tests.",
+      "Regional equivalents and complete original consumers remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "DQ-097",
+    "subject": "Heal Kit and floor-circle observations have selected replay scope",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#spells-and-items-2026-12-05",
+    "observation": "The upstream replay identifies Heal Kit kind 0/id 11 and reports self-target +50 HP, and describes G-Flare placement on free floor. Delayed presses, placement offsets and one-use-per-turn choices belong to the bot policy; selected PCSX2 HP agreement does not establish every original target, damage formula or full-HP case."
+  }
+]

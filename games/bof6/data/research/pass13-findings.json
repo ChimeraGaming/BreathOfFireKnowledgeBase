@@ -1,0 +1,60 @@
+[
+  {
+    "method": "Read the original dated article body and distinguish publisher descriptions from the writer’s test observations.",
+    "confidence": "Documentary evidence; no client runtime tested",
+    "verifiedOn": "2026-12-30",
+    "id": "BOFVI-026",
+    "subject": "Solo skill allocation is distinct from active party size",
+    "version": "February 2016 public test, reported February 29",
+    "source": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "observation": "The test report allocates two leader skills, one per three Fellows and one friend skill: six skills for a four-member active party.",
+    "limitations": [
+      "No complete skill-slot structure or later revision comparison."
+    ]
+  },
+  {
+    "method": "Read the original dated article body and distinguish publisher descriptions from the writer’s test observations.",
+    "confidence": "Documentary evidence; no client runtime tested",
+    "verifiedOn": "2026-12-30",
+    "id": "BOFVI-027",
+    "subject": "Skill-chain thresholds and multiplayer character counts have separate scopes",
+    "version": "February 19 publisher summary and February 29 launch summary",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160219117/",
+      "https://www.inside-games.jp/article/2016/02/29/96393.html"
+    ],
+    "observation": "Capcom lists chain thresholds 5, 10, 15... and up to eight multiplayer characters through Buddy Change. kuma repeats these descriptions.",
+    "limitations": [
+      "No effect table, timing window or internal counter recovered."
+    ]
+  },
+  {
+    "method": "Read the original dated article body and distinguish publisher descriptions from the writer’s test observations.",
+    "confidence": "Documentary evidence; no client runtime tested",
+    "verifiedOn": "2026-12-30",
+    "id": "BOFVI-028",
+    "subject": "Transformation presentation figures are not recovered arithmetic",
+    "version": "February 4 presentation, reported February 5; February 19 summary",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160205083/",
+      "https://www.4gamer.net/games/227/G022777/20160219117/"
+    ],
+    "observation": "The presentation reports 300%アップ parameters; the publisher summary specifies up to twenty seconds. Neither defines the implemented multiplier or timer.",
+    "limitations": [
+      "No parameter rounding, DP tick rate or complete balance history established."
+    ]
+  },
+  {
+    "method": "Read the original dated article body and distinguish publisher descriptions from the writer’s test observations.",
+    "confidence": "Documentary evidence; no client runtime tested",
+    "verifiedOn": "2026-12-30",
+    "id": "BOFVI-029",
+    "subject": "Selected class examples retain their weapon associations",
+    "version": "February 19, 2016 publisher summary",
+    "source": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "observation": "The examples pair ノービス with a sword, ウィザード with a staff, ハイガード with sword/shield and ローグ with a dagger.",
+    "limitations": [
+      "Examples are not a complete class list or unlock table."
+    ]
+  }
+]

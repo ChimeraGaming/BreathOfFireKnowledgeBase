@@ -1,0 +1,120 @@
+[
+  {
+    "id": "BOFII-091",
+    "subject": "The escape command has roll bypasses and an outcome-bit producer",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8696",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8814"
+    ],
+    "observation": "code_023B40 selects substate $0A without the roll for negative byte $F0, or zero $F0 with work $2D bit $20. Positive $F0 takes the ordinary continuation. The remaining case calls code_0244AA and selects $0A on nonzero. Its later code_023BCB writes substate $14, and code_023BDA waits for absolute $0095 zero before setting work $F1 bit $10.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "This identifies one outcome producer, not all $F0/$2D/$F1 writers.",
+      "The exact upstream reasons for forced success/failure and all scene cases remain untraced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "address": "CPU 0xC23B40; 0xC23BCB; 0xC23BDA"
+  },
+  {
+    "id": "BOFII-092",
+    "subject": "Escape Agility averages have asymmetric predicates and a repeated sixth read",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10040",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10122",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10669"
+    ],
+    "observation": "code_0244AA sums party +$66 fields with sign tests on the corresponding +$44 words and additional membership-word tests for later slots. Enemy headers $1400 through $1680 increment a separate divisor when nonzero. The sixth addition reads $1666 again instead of $16E6, so a six-slot population can count the fifth Agility twice. Each sum is divided with the integer quotient from code_005D8F.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "Exact word predicates must not be replaced with a universal HP/alive check.",
+      "Formation reachability, unequal fifth/sixth values and zero-divisor cases were not tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank00L.asm",
+    "address": "CPU 0xC244AA; 0xC24541"
+  },
+  {
+    "id": "BOFII-093",
+    "subject": "Escape base thresholds include a minus-sixteen boundary and a 256-point decrease",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10136",
+      "https://www.reddit.com/r/breathoffire/comments/lji48h/walkthrough_the_fire_flames_with_breath_of_fire/"
+    ],
+    "observation": "The wrapped sixteen-bit party-minus-enemy average selects rates 8,10,16,22,28,32,36,40,44,48,52,30 across the documented thresholds. CMP #$FFF0 separates -16 through -1 from -32 through -17; the positive 256-through-511 range selects 30 after 200-through-255 selects 52. The original Reddit report credits Nitrodon and publishes a different negative boundary of -8.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "The earlier report is in a retranslation context; no region, patch or revision is assigned as the cause of disagreement.",
+      "Rates precede both modifiers and the sampler, rather than being unconditional final probabilities."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "address": "CPU 0xC2454C through 0xC245D3"
+  },
+  {
+    "id": "BOFII-094",
+    "subject": "Escape condition input has a separate zero case",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L7156",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10203",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L9954",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L77"
+    ],
+    "observation": "code_00C6CD copies long byte $7E5010 into work $38 and clears it when any nonempty party block contributes +$45 bit $08. Nonzero $38 selects coefficients 0,12,25,76 by its top two bits, applying floor(base*(256+c)/256). Zero instead applies base-floor(base*25/256). This literal zero case differs from the earlier published five-percent description.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "The status name and full $5010 timer/save producers remain open.",
+      "The staged integer arithmetic was read from original multiply/scale consumers, not measured through gameplay."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm; bank02L.asm; bank01H.asm",
+    "address": "CPU 0xC0C6CD; 0xC245D3; 0xC24417; table 0xC18E2E"
+  },
+  {
+    "id": "BOFII-095",
+    "subject": "Escape HP adjustment compares two thresholds with party count",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L7053",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10606",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10203"
+    ],
+    "observation": "code_00C607 averages current/max HP with first slot unconditional and later membership-word tests. It selects coefficient zero when current mean exceeds floor(max mean*179/256). Otherwise it compares floor(max mean*102/256), then floor(max mean*51/256), against direct-page $10 still holding party count, selecting 25 or 51 when count is larger and 102 otherwise. The later escape stage applies floor(rate*(256+coefficient)/256).",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "The last two comparisons are with count, not the saved current-HP mean at absolute $0008.",
+      "The literal 179/256 threshold and each integer truncation should not be replaced by exact decimal percentages."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm; bank02L.asm; bank00L.asm",
+    "address": "CPU 0xC0C607; 0xC0C698; 0xC0C6B0; 0xC245EC"
+  },
+  {
+    "id": "BOFII-096",
+    "subject": "Escape hands its scaled low byte to the existing bit-row sampler",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10203",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11875"
+    ],
+    "observation": "After both scale stages, code_0244AA transfers X through A to code_0064A6. That helper masks to the low byte, immediately returns nonzero if either $C0 bit is set, and otherwise samples one of 64 bits in the selected rate row. The caller treats nonzero as success. No general saturating clamp precedes the byte mask.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "The helper and bit-row counts are already documented in encounter-steps; this finding adds the escape caller.",
+      "Abnormal edited words, RNG correlations and regional/GBA equivalents remain unchecked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank00L.asm",
+    "address": "CPU 0xC245EC; 0xC064A6"
+  }
+]

@@ -6,6 +6,8 @@ Capcom created Breath of Fire: Dragon Quarter. Makoto Ikehara and Tatsuya Yoshik
 
 <!-- credits -->
 
+The [HP and damage reference](../combat/hp-and-damage.md) credits The Bozos' original-field observations and separate host safeguards. Its historical comparison credits Meeplelard's compilation and the named Elfboy, OK and Monkey contributions; RPGDL is the host.
+
 Xythar Darkmoon is the named author of the [AP-preview review](https://geocities.ws/wik25/~max/vgxbofdq.htm); Video Gamer X is its site and GeoCities.ws its present host.
 
 The GS field reference credits [PSI-Rockin's PS2Tek upstream](https://github.com/PSI-Rockin/ps2tek), its inspected ISrapps fork, and Lion's [PS2SDK libgs header](https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/ee/libgs/include/libgs.h). The header carries an AFL 2.0 notice; PS2Tek reuse terms remain unverified. These references describe general PS2 interfaces rather than a claimed retail library dependency.

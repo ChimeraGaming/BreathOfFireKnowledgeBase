@@ -28,6 +28,10 @@ The December 1, 2004 GAME Watch digest records a Vodafone release. ITmedia separ
 
 The 2005 ITmedia report lists these fishing-compatible handsets: W22H, W21CA, W21K, talby, A5503SA, A5502K, A5501T and A1402S. Its different Mega Man 2 handset list and later Ace Attorney BREW 2.0/2.1 note concern neighboring games; they do not establish this game's compatibility or BREW revision. [Fishing-specific listing](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
 
+### BREW player observations
+
+An unsigned February 6, 2006 review identifies the handset as **A5503SA** and reports six rods, twenty lures, about fifteen fishing locations and location-specific unlock conditions. Its approximate location count and unknown helper-character effects remain player observations. The wiki's size and network fields do not identify a client build or prove equivalent behavior on other carriers. [BREWまとめ Wiki review, hosted by WIKIWIKI](https://wikiwiki.jp/brew/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E7%AB%9C%E3%81%AE%E9%87%A3%E3%82%8A%E5%B8%AB).
+
 ## Breath of Fire IV: Honō no Ken to Kaze no Mahō
 
 **Japanese title:** ブレス オブ ファイアIV アクションRPG ～炎の剣と風の魔法～

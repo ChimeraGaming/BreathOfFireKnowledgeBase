@@ -14,6 +14,8 @@ Patrick Kulikowski's guide distinguishes ordinary turns from the opening EX Turn
 
 The [AP and turn-state reference](ap-and-turns.md) identifies separate live AP, turn AP and pending movement cost, with selected USA battle-menu checkpoints. Its runtime addresses do not replace raw-save offsets.
 
+[HP consumers and damage reports](hp-and-damage.md) distinguish original field annotations from host refill/death safeguards, counter-delta filtering and separately credited historical damage revisions.
+
 ## [1203] SOL and saved progress
 
 SOL Restore, SOL Restart and a normal load are different operations. Kulikowski's guide describes separate treatment of stored equipment/items, Party XP, character levels, story progress and the counter. Its Restore summary and later level-reset explanation are not worded consistently, so the exact transfer rules need original-code or controlled-save confirmation before a complete table is published here. [SOL explanation][tips].

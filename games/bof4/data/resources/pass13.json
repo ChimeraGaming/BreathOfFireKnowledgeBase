@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bof4-yorae",
+    "name": "Yorae Project Breath of Fire IV recompilation",
+    "author": "richenberg (Yorae maintainer); plaught-armor (upstream port and field-editor implementation)",
+    "originalUrl": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp",
+    "canonicalUrl": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp",
+    "category": "Native ports and recompilations",
+    "versions": [
+      "USA PlayStation SLUS-01324 source target; Yorae pin 29f69709d26aded086490e8cd7bb897784107df8"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Derived Odin port with a retained field editor and text map-patch saving. Selected source and attribution inspected.",
+    "verification": "partial",
+    "status": "Public source; selected editor paths inspected",
+    "lastUpdate": null,
+    "license": "GPL-3.0 per inspected LICENSE; upstream and game material retain separate rights.",
+    "downloads": null,
+    "sourceCode": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp",
+    "documentation": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/README.md",
+    "limitations": [
+      "Inherited editing support, not a newly discovered independent editor implementation.",
+      "No installer, runtime, game data, editor output or retail ISO repacking tested.",
+      "README scopes owned USA disc input and Windows; other revisions unverified."
+    ],
+    "related": [
+      "bof4-odin-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/README.md",
+      "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/LICENSE",
+      "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_editor.odin",
+      "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_mods.odin"
+    ]
+  }
+]

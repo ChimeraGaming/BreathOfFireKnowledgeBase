@@ -49,6 +49,8 @@ No patch or modded image was retrieved. Patch compatibility, exact altered instr
 
 ## [1205] Remaining combat questions
 
+The [original escape calculation](escape.md) now follows its command gates, Agility/HP populations, piecewise rates, modifiers and one outcome-bit writer. Complete forced-mode producers and regional/GBA comparisons remain open.
+
 Complete damage and resistance formulas, action ordering, all enemy behavior conditions, reward/drop comparisons and SNES/GBA differences remain unverified here. Current readers, optional fixes and a rebalance mod each need their own version scope.
 
 The [spell metadata reference](spell-records.md) traces description references, target setup and field/battle use gates. The [action-outcome reference](action-outcomes.md) traces direct action IDs, backtracking, next-round unused-item returns, a whole-round command path and distinct outcome cleanup. The [action-use reference](action-use.md) adds execution-time spell replacements, ordinary AP deductions, item reservations, refund/cleanup paths and selected effect values. The [magic damage reference](magic-damage.md) separately traces ordinary target rolls, Wisdom and resistance coefficients, ordered effect stages and dragon AP consumption. The [physical-damage consumers](physical-damage.md) add live power, tier lookups, ordered modifiers and an unresolved enemy-term disagreement.
@@ -57,6 +59,6 @@ The [recovery consumers](recovery.md) add staged negative HP results, selected s
 
 [Shaman selection and bonus arithmetic](shaman-union.md) now trace the original combination lookup, coefficient origin, full-width multiplication, sign controls and selected application caps. The unused luck step remains separate from calculated bonus data.
 
-The [encounter-step reference](../maps/encounter-steps.md) follows battle eligibility and rate profiles before formation selection. It retains community escape/Vigor reports as attributed leads; the original escape consumer remains open.
+The [encounter-step reference](../maps/encounter-steps.md) follows battle eligibility and rate profiles before formation selection. Its community escape/Vigor reports remain credited alongside the [new original-consumer comparison](escape.md#1227).
 
 [Equipment, weight and items](../items/index.md) | [Enemy ROM fields](../file-formats/index.md) | [Graphics and GBA resources](../assets/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

@@ -117,6 +117,8 @@ Some pinned header names are misleading. Use the actual readers of each bit.
 
 The header calls `0x80` `ITEM_USABLE_MENU`, but battle routing uses it for targeting. The menu predicate checks `0x01`. Symbol names alone are not evidence for semantics. Bit `0x04` is outside the consumer checks summarized here. Sources: [declarations][item], [`Item_PassesTest`][predicate], [`Battle_RouteItemTarget` and target handlers][routing], [upstream interpretation][wiki].
 
+The [Faerie Tiara menu route](../fairy-village/entry-and-story.md#1816) follows its story-item flag through direct handler dispatch and the selected quantity's addition/deduction.
+
 ## [1310] Save fields and references
 
 US `SaveData` inventory ID rows start at `+0x774`, quantities at `+0x974`, and vital IDs at `+0xB74`. Ordinary category `c`, slot `s`, is `base + c * 128 + s`. These are payload offsets. Sources: [save assertions][save], [save containers](../save-data/index.md).

@@ -60,4 +60,6 @@ The [effect-gate reference](../combat/effect-gates.md) adds original undead-type
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 
+The [Warp reference](../combat/warp.md) adds the original map-zero cast gate, visited-town flags and separate name/map consumers. Prima's coordinated changes remain optional replacements; original AP affordability stays open. Tropicon's original mapping discussion supplies historical capture context. Fresh I map-editor checks did not confirm another editor.
+
 [Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

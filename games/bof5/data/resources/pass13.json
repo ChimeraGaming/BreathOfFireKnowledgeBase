@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dq-rpgdl-damage",
+    "name": "RPGDL Dragon Quarter damage research compilation",
+    "author": "Meeplelard (compiler); Elfboy (damage revisions); OK (estimates); Monkey (AP notes); RPGDL (host)",
+    "originalUrl": "https://www.rpgdl.com/forums/index.php?topic=228.0",
+    "canonicalUrl": "https://www.rpgdl.com/forums/index.php?topic=228.0",
+    "category": "Original community research",
+    "versions": [
+      "PlayStation 2; region and revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Attributed damage analysis with visible corrections and duelling assumptions.",
+    "verification": "partial",
+    "status": "Historical forum compilation available",
+    "lastUpdate": null,
+    "license": "No general reuse license verified; brief summaries and source links only.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgdl.com/forums/index.php?topic=228.0",
+    "limitations": [
+      "Not native-code proof; selected sections only."
+    ],
+    "related": [
+      "bofdq-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.rpgdl.com/forums/index.php?topic=228.0"
+    ]
+  }
+]

@@ -2,6 +2,15 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.2 - 2026-12-30
+
+- Applied the new reading layout across the homepage, six guides, search and shared resource pages.
+- Simplified navigation, filters and tables, with matching typography, colors and mobile spacing.
+- Kept the Japanese artwork default, regional fallback, full-site search and animated day/night switch.
+- Added website design-reference credits inside the README's credits section.
+- Expanded III's village entry, story flags and nickname continuations.
+- Added I Warp, II escape, IV healing, Dragon Quarter HP and VI skill references, plus an attributed BREW fishing report.
+
 ## 0.3.1 - 2026-12-30
 
 - Added image cards for the five official mobile games, with source links and credits.

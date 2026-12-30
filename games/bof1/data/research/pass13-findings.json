@@ -1,0 +1,80 @@
+[
+  {
+    "id": "BOFI-078",
+    "subject": "Original Warp field entry requires current map word zero",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank07.cfg#L538",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L195"
+    ],
+    "observation": "The original guard at $87:C9D2 is LDX $0C8E followed by BNE $87:CA37. With the configured sixteen-bit index register, a zero map word falls through to $87:C9D7. rages4calm identifies map zero as the world map. The optional Ocean Floor $011F exception belongs to the field replacement.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "The full AP affordability and failed-cast payment paths are not exposed by this guard.",
+      "Japanese/GBA equivalence and runtime behavior were not checked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank07.cfg; src/bof_definitive.c",
+    "address": "CPU 0x87C9D2; WRAM 0x7E0C8E"
+  },
+  {
+    "id": "BOFI-079",
+    "subject": "Visited Warp flags and a hidden basement entry have separate scope",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L5",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L151",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank00.cfg#L677"
+    ],
+    "observation": "The original-code annotation identifies the visited-town list at $81:90B9 and updater $80:D450. Ordinary Warp slots use event flags $F0 through $FE; list entry 15 is Romero House Basement map $002E and sets $FF, which the original menu does not show. Guards corroborate the $7E549E load at $80:D474 and SEP #$20; RTL at $80:D484.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "The complete original match and flag-store body was not inspected.",
+      "Map IDs, event flags and save-file offsets are distinct."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_definitive.c; recomp/bank00.cfg",
+    "address": "CPU 0x8190B9; 0x80D450; 0x80D474; WRAM 0x7E549E"
+  },
+  {
+    "id": "BOFI-080",
+    "subject": "Warp slot names and destination maps use different tables",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L166",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank07.cfg#L524"
+    ],
+    "observation": "The annotated original $87:CE7B entry reads a name through $87:CE94+X, with X the slot. The $87:98CE contract instead reads a sixteen-bit map from $8A:FD70+X, where X is twice the slot. The $87:98E3 guard compares the resulting map with $01CF. Original guards corroborate the table origins and comparison.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "The slot conventions and load width are credited entry annotations; the guards alone do not expose all preceding setup.",
+      "Every destination, coordinate pair and regional list remains unchecked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_definitive.c; recomp/bank07.cfg",
+    "address": "CPU 0x87CE7B; 0x87CE94; 0x8798CE; 0x8AFD70"
+  },
+  {
+    "id": "BOFI-081",
+    "subject": "Optional Prima Warp changes coordinate several consumers",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L5",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L151",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L236"
+    ],
+    "observation": "The optional field switch replaces the visit producer so Prima $00FD sets event flag $FF and Romero House Basement stops doing so; changes menu operands and slot-15 naming; redirects its map to shrine $0156 with $0C68,$A76C; and separately permits casting on Ocean Floor $011F. The author warns that older saves with basement flag $FF already set can show Prima immediately.",
+    "method": "Read pinned original instructions or explicit original-code annotations and follow the cited consumers. No game image, native runtime or upstream tool was executed.",
+    "confidence": "High for the cited source boundaries; retail and regional tests not performed",
+    "limitations": [
+      "These are optional native changes and an attributed save-compatibility consequence, not original Warp destinations.",
+      "No patch, save migration or cast was tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_definitive.c",
+    "address": "CPU 0x87CE3E; 0x87C7F3; 0x8798CE; WRAM 0x7E549F"
+  }
+]

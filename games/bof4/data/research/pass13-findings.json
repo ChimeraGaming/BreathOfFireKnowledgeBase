@@ -1,0 +1,105 @@
+[
+  {
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "method": "Read Red Herring's pinned annotated instructions, profile descriptions and related tables; no original data or runtime.",
+    "confidence": "High for displayed instructions; omitted branches and callers remain explicit",
+    "limitations": [
+      "Selected source fragments, not a complete healing implementation.",
+      "Non-USA, PC and edited-data equivalence unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFIV-111",
+    "subject": "Field healing divides before adding its base",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Healing%20Spells.md",
+    "observation": "The displayed 0x801AB228 path reads power from record +3 and Wisdom from character +0x48, giving 10*P + floor(10*P*Wisdom/100) for ordinary nonnegative, nonoverflowing intermediates. The target helper reads HP +0x14 and maximum +0x38, but omits branches and its final clamp helper.",
+    "address": "RAM 0x801AB228; 0x801AB4AC"
+  },
+  {
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "method": "Read Red Herring's pinned annotated instructions, profile descriptions and related tables; no original data or runtime.",
+    "confidence": "High for displayed instructions; omitted branches and callers remain explicit",
+    "limitations": [
+      "Selected source fragments, not a complete healing implementation.",
+      "Non-USA, PC and edited-data equivalence unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFIV-112",
+    "subject": "Battle healing profiles separate sequela multipliers, HP and AP",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Heal%20Data.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Heal.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Rejuvenate.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Restore.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Rest.md"
+    ],
+    "observation": "Four-byte profiles place multiplier at +0 and power at +2. Heal/Rejuvenate/Restore and Rest HP/AP first profiles occupy MAGIC044.EMI offsets 0x170E8/0x170F8/0x17108/0x17118/0x17128, with powers 20/40/120/5/1 and four reported multiplier rows 100/110/130/25.",
+    "file": "BIN/BMAGIC/MAGIC044.EMI"
+  },
+  {
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "method": "Read Red Herring's pinned annotated instructions, profile descriptions and related tables; no original data or runtime.",
+    "confidence": "High for displayed instructions; omitted branches and callers remain explicit",
+    "limitations": [
+      "Selected source fragments, not a complete healing implementation.",
+      "Non-USA, PC and edited-data equivalence unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFIV-113",
+    "subject": "The displayed full-heal entry compares exactly unsigned FF",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Healing%20Spells.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Heal%20Data.md"
+    ],
+    "observation": "The entry at 0x801D9D2C loads profile power with lbu and compares with 0xFF. The profile prose's broader suggestion about any negative signed byte is not established by this comparison; the full-heal branch body is omitted.",
+    "address": "RAM 0x801D9D2C"
+  },
+  {
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "method": "Read Red Herring's pinned annotated instructions, profile descriptions and related tables; no original data or runtime.",
+    "confidence": "High for displayed instructions; omitted branches and callers remain explicit",
+    "limitations": [
+      "Selected source fragments, not a complete healing implementation.",
+      "Non-USA, PC and edited-data equivalence unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFIV-114",
+    "subject": "Battle healing reads separate magic and signed holy factors",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Healing%20Spells.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Resistance.md"
+    ],
+    "observation": "The selected ordinary path applies holy in-a-row power, caster Wisdom and staged factors. Magic grade at work +0x28 selects an lbu factor at 0x801E5140; holy grade +0x2E selects an lh factor at 0x801E5148 after index times two. Special grade-1 branch bodies are omitted.",
+    "address": "RAM 0x801D468C-0x801D4758"
+  },
+  {
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "method": "Read Red Herring's pinned annotated instructions, profile descriptions and related tables; no original data or runtime.",
+    "confidence": "High for displayed instructions; omitted branches and callers remain explicit",
+    "limitations": [
+      "Selected source fragments, not a complete healing implementation.",
+      "Non-USA, PC and edited-data equivalence unverified.",
+      "Arithmetic example only; no retail rounding experiment or final HP write traced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFIV-115",
+    "subject": "The final sequela division truncates signed pending changes",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/Healing%20Spells/Healing%20Spells.md",
+    "observation": "The sequence negates the ordinary change, multiplies by the profile sequela and performs signed division by 100 with sign correction before the +0x0C store. For representable products it truncates toward zero, so -3 with multiplier 110 gives -3, unlike floor's -4. The note's Python sketch also omits displayed scaling and final sequela.",
+    "address": "RAM 0x801D4758; 0x801D9DE8-0x801D9E18"
+  },
+  {
+    "version": "Breath of Fire IV, USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "method": "Read Red Herring's pinned annotated instructions, profile descriptions and related tables; no original data or runtime.",
+    "confidence": "High for displayed instructions; omitted branches and callers remain explicit",
+    "limitations": [
+      "Selected source fragments, not a complete healing implementation.",
+      "Non-USA, PC and edited-data equivalence unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "id": "BOFIV-116",
+    "subject": "Dragon healing-state fragments preserve unrelated bits",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Healability.md",
+    "observation": "The provisional byte at combatant +0x1A3 is ORed with 3 at 0x801E7208, later masked by 0xFD and on reversion by 0xFE. Those set/clear bits, rather than assign whole-byte values 3 then 1. The displayed 0x801D3028 store is in a branch delay slot.",
+    "address": "RAM 0x801E7200; 0x801D3014; 0x801C08B0"
+  }
+]

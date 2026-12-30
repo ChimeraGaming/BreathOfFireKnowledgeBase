@@ -1,0 +1,36 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c",
+    "result": "Original Warp contracts and replacement boundaries inspected",
+    "statusCode": 200,
+    "reason": "Read visit-list/flag annotations, name/map/position consumers, original map-zero cast gate and optional Prima changes against bank00/bank07 guards. Raw source requests returned 200. The complete original AP-affordability branch remains unavailable in these selected source bodies.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://www.vgmaps.com/forums/index.php?topic=976.0",
+    "canonicalUrl": "https://www.vgmaps.com/forums/index.php?topic=976.0",
+    "result": "Original cartographer discussion inspected",
+    "statusCode": null,
+    "reason": "Read Tropicon's dated April/May 2009 posts and SkiDragon's request. They distinguish initial/changed world-state captures and report a historical bgmapper difficulty; no current engine limit or game-map editor follows from those posts.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-tropicon-mapping-discussion"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "result": "Original editor feature listing rechecked",
+    "statusCode": null,
+    "reason": "Tony Hedstrom's page lists I SNES v2.6 and the separate SNES/GBA v1.1a. Named additions concern enemy behavior/weaknesses and soldier stats, not demonstrated map editing. No package was retrieved.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+    "result": "Current native-project overview rechecked as a map-tool lead",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map, room, collision and GBA editor queries reidentified the native project and known editor proposal. The inspected overview did not establish a new editing-capable map application. No original image or runtime was used.",
+    "checkedOn": "2026-12-30"
+  }
+]

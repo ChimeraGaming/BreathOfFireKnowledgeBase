@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bof6-february-event-systems",
+    "name": "February presentation and transformation figures",
+    "author": "箭本進一 (writer); 4Gamer (publication); 杉浦一徳 and 清川一郎 / Capcom (presentation)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160205083/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160205083/",
+    "category": "Game-system and contemporary references",
+    "versions": [
+      "February 4, 2016 prelaunch presentation"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Dated presentation report with a separate writer’s demonstration impression.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-05",
+    "license": "Article text and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160205083/",
+    "limitations": [
+      "lastUpdate is article publication, not a client build timestamp.",
+      "No client, asset, save or game runtime inspected."
+    ],
+    "related": [
+      "bof6-test",
+      "bof6-play"
+    ],
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160205083/"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "bof6-launch-skill-summary",
+    "name": "Launch summary of skill chains and Buddy Change",
+    "author": "kuma (writer); Inside / IID (publication); Capcom and DMM (game service)",
+    "originalUrl": "https://www.inside-games.jp/article/2016/02/29/96393.html",
+    "canonicalUrl": "https://www.inside-games.jp/article/2016/02/29/96393.html",
+    "category": "Game-system and contemporary references",
+    "versions": [
+      "February 2016 Windows/Android launch period"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Contemporary system summary corroborating selected publisher descriptions.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-29",
+    "license": "Article text and linked media retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.inside-games.jp/article/2016/02/29/96393.html",
+    "limitations": [
+      "lastUpdate is article publication, not a client build timestamp.",
+      "No client, asset, save or game runtime inspected."
+    ],
+    "related": [
+      "bof6-test",
+      "bof6-play"
+    ],
+    "evidence": [
+      "https://www.inside-games.jp/article/2016/02/29/96393.html"
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

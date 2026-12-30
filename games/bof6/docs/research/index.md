@@ -22,6 +22,8 @@ These records credit original authors separately from hosts. Documentary verific
 
 ## [2502] Findings
 
+[Skill and transformation references](../combat/skills-and-transformation.md) separate six solo skills from eight multiplayer characters, published chain thresholds and a dated transformation-duration claim.
+
 <!-- findings -->
 
 ## [2503] Research gaps

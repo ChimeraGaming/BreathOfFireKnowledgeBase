@@ -12,7 +12,7 @@
     "platforms": [
       "PlayStation"
     ],
-    "description": "Player reference describing village work, three merchant kinds and Speed/Ability choices. Its broad shop descriptions are compared with the inspected US record categories.",
+    "description": "Player reference describing village work, three merchant kinds and Speed/Ability choices. Its broad shop descriptions are compared with the inspected US record categories. Its Chapter 2 also describes Tiara acquisition, flower-ring entry and the childhood dolphin sequence.",
     "verification": "partial",
     "status": "Available player guide",
     "lastUpdate": null,
@@ -23,7 +23,8 @@
     "limitations": [
       "No exact revision or page-update date was established.",
       "Tentative culture explanations are not adopted as integer formulas.",
-      "No gameplay or complete compatibility test was performed."
+      "No gameplay or complete compatibility test was performed.",
+      "Selected Chapter 2 entry instructions were read; no complete walkthrough or original-game run was checked."
     ],
     "related": [
       "bof3-decomp",
@@ -32,7 +33,8 @@
     "verifiedOn": "2026-12-30",
     "evidence": [
       "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/faerievillage/",
-      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1537-L1587"
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1537-L1587",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/"
     ]
   }
 ]

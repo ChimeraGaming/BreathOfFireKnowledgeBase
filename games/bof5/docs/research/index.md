@@ -38,6 +38,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 <!-- findings -->
 
+[HP consumers and damage reports](../combat/hp-and-damage.md) add read widths, host action-frame safeguards, the exact D-Counter increment hook and narrow action observations. RPGDL's historical compilation preserves Elfboy's later damage corrections separately from earlier claims and duelling assumptions; no complete native damage formula is established.
+
 [Motion changes](../graphics/motion.md) add named original pose functions, object/scratch fields and host cache guards. The original issue credits spekkio-kun's report and follow-up separately from boubou666's explanation; its 0.2.7 confirmation remains an upstream report.
 
 [Map and warp consumers](../maps/index.md) add direct-table fields, symbol-relative origins, destination filtering and the attributed native warp contract. [Pixel Navigator's Android snapshot reader](../maps/tracking.md) supplies separate field/battle records and scene-selection guards. Neither host routing nor companion display establishes native collision behavior or editing.

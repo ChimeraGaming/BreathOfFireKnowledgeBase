@@ -2,6 +2,8 @@
 
 These descriptions concern the dated Japanese service reports. They are player-system references, not recovered combat formulas.
 
+[Skill counts and transformation reports](skills-and-transformation.md) distinguish solo skill slots, multiplayer character counts, chain thresholds and dated presentation figures.
+
 ## [1201] Movement and mission structure
 
 The February test report describes clicking or tapping destinations and enemies, automatic ordinary attacks, and manually timed skills with cooldowns. Story missions consumed stamina; multiplayer missions did not. The writer, 箭本進一, explicitly played the prelaunch test. [First-hand report, published 29 February 2016](https://www.4gamer.net/games/227/G022777/20160224048/).

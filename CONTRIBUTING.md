@@ -52,6 +52,8 @@ Retain published four-digit section IDs and anchors within each game namespace. 
 
 Use concise headings, compact tables, plain English, checked commands, and precise technical terms. Keep the GitHub guides compact and numbered. The website presents the same content with more comfortable text and spacing. Use normal hyphens. Avoid decorative arrows, em dashes, promotional filler, oversized layouts, and repetitive introductions. Sources should support adjacent claims, with attribution to the original researcher.
 
+Keep the shared website layout consistent across the homepage, guides, search and reference pages. The README stays a compact text index, with credits at the bottom.
+
 ## Validate changes
 
 Use Node.js 24 and the locked dependencies:

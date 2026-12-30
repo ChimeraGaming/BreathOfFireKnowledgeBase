@@ -45,6 +45,8 @@ The observer reads bit 7 of $0088 as a battle boundary, and distinguishes outcom
 
 ## [1205] GBA USA comparison
 
+The separate [Warp reference](warp.md) follows original field-use, visit-flag and destination consumers, with optional Prima changes kept distinct.
+
 ChimeraGaming's [GBA extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py) also uses 31-byte enemy rows at file 0x2D1698, five-byte rewards at 0x2D4674 and a high-nibble reward multiplier. It reads raw HP, rather than applying the SNES bestiary's effective-HP adjustment. That difference must stay visible when comparing displays.
 
 The [live GBA reader](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffiregba/Bof1GbaState.java) instead reads current/max HP and AP from active battle records after checking display state. Static rows, a calculated bestiary value and current battle work are three different quantities. No cross-platform equality or complete damage formula is established here.

@@ -1,0 +1,298 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "World-map flag/input/cell gates before requesting Fairy entry.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Prompt ownership check, enter/cancel steps, highest-flag destination scan and return-record writes.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_item_use.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_item_use.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Tiara add-back, staged destination byte and shared return-point writes.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Item 87 command byte and the menu handler table; starting-character data was not adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_items.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_items.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Direct story-item dispatch and quantity decrement after a successful handler.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_add.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Shared category count arrays, successful addition and the quantity-99 branch.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_passes_test.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/item/item_passes_test.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked the Tiara's cell AE predicate without treating that test as a complete map-location catalogue.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Tiara item flags at the existing source pin.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/gameui.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/gameui.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Exact raw-choice and quantity-decrement macro definitions.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area151/13/area151_13.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area151/13/area151_13.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "World-area answer table and AreaLoad registration.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/UI_MessageClearOnCancel.inc.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/UI_MessageClearOnCancel.inc.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Choice zero writes scene step 2, independently of the helper's descriptive name.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena06/00/battle_28.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena06/00/battle_28.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "BeaconLight substep 22's Tiara grant and Rhapala-row bit 2C hex.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scene_frame.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scene_frame.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Childhood entry conditions, intro flag and Dolphin battle-request flag timing.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scenario_triggers.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/scenario_triggers.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Beach trigger rectangle and its separate scenario-row flag tests.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/fairy_village_dolphin.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/fairy_village_dolphin.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Later rest/stream sequence and scenario-row bit 2.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/scenario/flags.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/scenario/flags.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rhapala 6, Angel Tower 7 and Adult Dauna 8 namespaces.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_FairyVillageDisarmReturn.inc.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_FairyVillageDisarmReturn.inc.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked the separate adult-scenario initialization gate.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Fairy_Answers.inc.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Fairy_Answers.inc.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Nightfall and nickname raw-choice continuations, service cancellation and transient choice writers.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/worlds/world04.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/worlds/world04.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "UI_MessageAnswerCopy's request clear and raw-byte copy.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/ui/message/ui_message.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/ui/message/ui_message.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Area answer-handler dispatch below step 80 hex; actual bank records were not fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/fairy_casino.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Generated/entered branches, opposite confirmation tests and blank fairy-name fallback.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/overlay_data_2.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Nickname event/substep tables establish target and writer routes.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu02/08/menu_windows.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked the saved-name writers against the new confirmation callers.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source text by Raúl Correia and contributors; repository search used only to locate files"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "result": "Existing editing scope rechecked",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map, Studio, room and tile searches reidentified the existing project. Rechecked its Map/3D editing descriptions; no newly named map editor was confirmed from these searches.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "Pinned source and documentation inspection only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/gui/bof3-studio/src/view/area/edit.rs",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/gui/bof3-studio/src/view/area/edit.rs",
+    "result": "Existing editing scope rechecked",
+    "statusCode": null,
+    "reason": "Read actual corner-height, tile-field and actor-position rewrite paths as editing evidence, separately from viewing/export descriptions. No execution or new tool promotion.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "Pinned source and documentation inspection only"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/raulcorreia7/bof3-tools/commits/HEAD",
+    "canonicalUrl": "https://api.github.com/repos/raulcorreia7/bof3-tools/commits/HEAD",
+    "result": "Current head metadata readable",
+    "statusCode": 200,
+    "reason": "The current head remained 70d10097540ef9e2f5a0c73d39c157a740abf496. Its commit timestamp is not treated as a release or successful game-data edit.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools"
+  },
+  {
+    "originalUrl": "https://www.geocities.ws/gillou.geo/Bof3Walk.html",
+    "canonicalUrl": "https://www.geocities.ws/gillou.geo/Bof3Walk.html",
+    "result": "Preserved original guide sections readable",
+    "statusCode": null,
+    "reason": "Read Henry LaPierre's chapters 25-26 for Tiara acquisition and childhood village entry; the preservation separately credits Gilles Guerrini's formatted adaptation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "hlapierre-preserved-formatted-guide"
+  },
+  {
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/",
+    "result": "Player-route alternative readable",
+    "statusCode": null,
+    "reason": "Almar's Guides Chapter 2 gives Tiara acquisition, flower-ring prompt entry and the childhood dolphin sequence. No executable revision or timing formula is supplied.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "almars-bof3-village"
+  },
+  {
+    "originalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "result": "Original editor-index preservation rechecked",
+    "statusCode": null,
+    "reason": "Kyrios's list, preserved by NGPlus, credits XtraT beside its III Modding Tool link. That catalogue credit does not establish tool authorship, map editing or a newly confirmed editor.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Travel_to_Angel_Tower",
+    "canonicalUrl": null,
+    "result": "Original wiki page inaccessible",
+    "statusCode": 403,
+    "reason": "Web access failed and a direct HTML request returned 403. Search excerpts were not adopted; LaPierre and Almar's actual pages supplied alternatives.",
+    "checkedOn": "2026-12-30",
+    "method": "Web open and direct public-page HTTP request"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/log/9.html",
+    "canonicalUrl": null,
+    "result": "Indexed Japanese nickname discussion inaccessible",
+    "statusCode": 404,
+    "reason": "Web open failed; direct HTTPS and HTTP requests returned 404. Indexed text was not adopted as a reviewed post, and a moved location remains possible.",
+    "checkedOn": "2026-12-30",
+    "method": "English/Japanese nickname searches, web open and direct public-page HTTP retries"
+  },
+  {
+    "originalUrl": "https://www.cheatcodes.com/guide/walkthrough-faq-breath-of-fire-3-playstation-13256/",
+    "canonicalUrl": null,
+    "result": "Guide access failed on retry",
+    "statusCode": null,
+    "reason": "The actual page remained inaccessible. Its search excerpt did not establish the original writer or a verified alternative edition.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3734",
+    "canonicalUrl": null,
+    "result": "Original guide access failed",
+    "statusCode": null,
+    "reason": "The WZafran route surfaced in Tiara-reuse searches but could not be read directly. No reuse claim or contributor identity was adopted from its excerpt.",
+    "checkedOn": "2026-12-30"
+  }
+]

@@ -12,6 +12,7 @@ const pageErrors = new WeakMap();
 const imageFailures = new WeakMap();
 const imageFixture='<svg xmlns="http://www.w3.org/2000/svg" width="12" height="18"><path fill="#788692" d="M0 0h12v18H0z"/></svg>';
 const imageURL=record=>record.previewUrl??record.imageUrl;
+const cardName=name=>new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
 async function failReferenceImage(page,image,reason){
   const url=new URL(await image.getAttribute('src'),page.url());
   url.searchParams.set('artwork-test-failure',reason);
@@ -33,7 +34,7 @@ test('other official games follow the main series and are available in site sear
     await expect(card.locator('[data-art-frame] img')).toHaveAttribute('alt',new RegExp(game.name));
     await expect(card.locator('[data-art-caption]')).toContainText(record.platform+' / '+record.year);
     await expect(card.locator('[data-art-source]')).toHaveAttribute('href',record.sourcePage);
-    await expect(card.getByRole('link',{name:game.name,exact:true})).toHaveCount(1);
+    await expect(card.getByRole('link',{name:cardName(game.name)})).toHaveCount(1);
   }
   await page.locator('#other-game-index .game-card').first().click();
   expect(new URL(page.url()).pathname).toBe(new URL('other-games.html',seriesURL).pathname);
@@ -149,11 +150,11 @@ test('series index links each researched game to its own guide',async({page,base
     const entry=entries.nth(i);
     await expect(entry.locator('.game-card-title')).toHaveText(games[i].name);
     await expect(entry.locator('p').first()).toHaveText(/\S/);
-    await expect(entry.getByRole('link',{name:games[i].name,exact:true})).toHaveCount(games[i].guide?1:0);
-    if(games[i].guide) await expect(entry.getByRole('link',{name:games[i].name,exact:true})).toHaveAttribute('href',new URL('../'+games[i].guide,baseURL).pathname);
+    await expect(entry.getByRole('link',{name:cardName(games[i].name)})).toHaveCount(games[i].guide?1:0);
+    if(games[i].guide) await expect(entry.getByRole('link',{name:cardName(games[i].name)})).toHaveAttribute('href',new URL('../'+games[i].guide,baseURL).pathname);
     else await expect(entry).toContainText('No guide published');
   }
-  const guide=entries.nth(2).getByRole('link',{name:games[2].name,exact:true});
+  const guide=entries.nth(2).getByRole('link',{name:cardName(games[2].name)});
   await expect(guide).toHaveAttribute('href',new URL('index.html',baseURL).pathname);
   await guide.click();
   await expect(page.locator('main h1')).toContainText('[0000]');
@@ -161,7 +162,7 @@ test('series index links each researched game to its own guide',async({page,base
   await expect(page.locator('#game-index')).toBeVisible();
   await page.addScriptTag({path:axePath});
   const violations=await page.evaluate(async()=>{
-    const result=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});
+    const result=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
     return result.violations.map(item=>({id:item.id,nodes:item.nodes.map(node=>node.target)}));
   });
   expect(violations).toEqual([]);
@@ -296,6 +297,25 @@ test('320px layout keeps navigation and tables available to touch or keyboard',a
   await page.screenshot({path:path.join(screenshots,`${testInfo.project.name}-home.png`)});
 });
 
+test('guide navigation remains usable when the viewport changes',async({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('index.html');
+  const navigation=page.locator('#navigation');
+  await expect(navigation).not.toHaveAttribute('open','');
+  await page.setViewportSize({width:1280,height:900});
+  await expect(navigation).toHaveAttribute('open','');
+  const summary=navigation.locator('summary');
+  await summary.click();
+  await expect(navigation).not.toHaveAttribute('open','');
+  await summary.click();
+  await expect(page.getByRole('navigation',{name:'Chapters'})).toBeVisible();
+  await page.setViewportSize({width:390,height:844});
+  await expect(navigation).not.toHaveAttribute('open','');
+  await summary.focus();
+  await summary.press('Enter');
+  await expect(page.getByRole('navigation',{name:'Chapters'})).toBeVisible();
+});
+
 test('documents and chapter links remain readable without JavaScript',async({browser,baseURL})=>{
   const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
   const page=await context.newPage();
@@ -318,7 +338,7 @@ test('representative pages pass automated WCAG A and AA checks in both themes',a
     if(route.startsWith('search')) await expect(page.locator('#search-results a').first()).toBeVisible();
     await page.addScriptTag({path:axePath});
     const inspect=()=>page.evaluate(async()=>{
-      const result=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});
+      const result=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
       return result.violations.map(item=>({id:item.id,impact:item.impact,help:item.help,nodes:item.nodes.map(node=>node.target)}));
     });
     expect(await inspect(),route+' dark').toEqual([]);
@@ -426,7 +446,7 @@ test('320px home search supports keyboard use and labeled readable results',asyn
   await expect(labels.first()).toBeVisible();
   await page.addScriptTag({path:axePath});
   const violations=await page.evaluate(async()=>{
-    const result=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});
+    const result=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
     return result.violations.map(item=>({id:item.id,nodes:item.nodes.map(node=>node.target)}));
   });
   expect(violations).toEqual([]);

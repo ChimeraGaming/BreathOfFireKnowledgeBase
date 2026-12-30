@@ -22,6 +22,8 @@ The [casino reference](casino.md) follows the saved payout selector, both multip
 
 [Gift workers and battle counts](gifts.md) give the complete reward windows, the interaction dispatch, per-worker progress, collection failure steps and [rest/save distinctions](gifts.md#1812).
 
+[Entry and story state](entry-and-story.md) follows the flower-ring prompt, Tiara item use, village-area selection and childhood scenario flags. [Nickname answer paths](jobs-and-names.md#1868) distinguish service cancellation, target selection and confirmation.
+
 ## [1802] Mechanics research queue
 
 | Research group | Questions to trace |
@@ -52,4 +54,4 @@ Use the resource directory to compare the decompilation, technical wiki, save ed
 
 Documented source paths cover village entry, food, joining and loss, research, construction, room progression, exploration, copying, gifts and saved state. Complete story prerequisites, localized terminology, nickname encoding, original RNG traces and cross-release behavior still need evidence. The existing projects provide useful starting points for those questions.
 
-Additional subsection IDs in `1814` through `1817` remain available for documented mechanics. The stable IDs above are retained as the chapter expands.
+The stable section IDs above are retained as the chapter expands.

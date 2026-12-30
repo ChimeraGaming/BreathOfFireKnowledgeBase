@@ -46,6 +46,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 <!-- findings -->
 
+[Healing amounts and dragon state](../combat/healing.md) add original field/battle readers, separate spell profiles, signed rounding and bit-mask changes. Omitted full-heal and special resistance branches remain explicit. The [Yorae follow-up](../maps/index.md#0906) confirms inherited field editing and patch saving, without treating that derivative as an independent editor implementation.
+
 [Guard and KO recovery](../combat/recovery.md) distinguish mark/rebuild consumers from optional camp and Guard AP behavior. [Fairy Village](../fairy-village/index.md) adds a limited crop-state/recipe reference and separately attributed inn-counter observations; complete timers, group branches and village jobs remain open.
 
 [Items and crafting](../items/index.md) add the original junk-smith state, ordered recipe rules and a separate armor-trigger timing disagreement. [New faerie profiles and crop reports](../fairy-village/profiles-and-reports.md) add Red Herring's birth-stat table and Alltra's contradictory high-score drink observations. The crop timer and complete group branch remain unresolved. [Armor consumers](../items/armor-consumers.md) add original ID dispatch, Wisdom store widths and Midas' add-before-divide arithmetic, with the payout word kept separate from the wallet.

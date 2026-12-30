@@ -38,6 +38,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Gift workers and battle counts](../fairy-village/gifts.md) add all reward windows, counted-entry timing, setup-chain dispatch, inventory continuation steps and rest/save distinctions. Conflicting original player counts remain separately attributed. [Inn record callbacks](../fairy-village/fortune-and-records.md#1877), shop-return fortune rebuilding and the [nickname-service entry](../fairy-village/jobs-and-names.md#1867) distinguish their selectors and remaining dialogue questions.
 
+[Village entry and story state](../fairy-village/entry-and-story.md) connects flower-ring requests and Tiara item use to flag-selected destinations and separate childhood story flags. [Nickname answer continuations](../fairy-village/jobs-and-names.md#1868) follow the selected target, raw choice bytes and generated/entered-name confirmation paths.
+
 <!-- findings -->
 
 ## [2503] Next research tasks

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "bof1-tropicon-mapping-discussion",
+    "name": "Tropicon's Breath of Fire mapping discussion",
+    "author": "Tropicon (mapping reports); SkiDragon (request); VGMaps (forum host)",
+    "originalUrl": "https://www.vgmaps.com/forums/index.php?topic=976.0",
+    "canonicalUrl": "https://www.vgmaps.com/forums/index.php?topic=976.0",
+    "category": "Mapping research",
+    "versions": ["Original Breath of Fire SNES mapping project; exact regional input not stated in the inspected posts"],
+    "platforms": ["SNES"],
+    "description": "Dated 2009 cartographer posts distinguishing initial and changed world-map captures, daylight choices and a historical bgmapper difficulty. The discussion documents mapping work, not a map editor.",
+    "verification": "partial",
+    "status": "Historical discussion accessible",
+    "lastUpdate": null,
+    "license": "No reuse license established for the posts or linked map images.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmaps.com/forums/index.php?topic=976.0",
+    "limitations": [
+      "Only the actual discussion was inspected; linked map images and an exact source revision were not checked.",
+      "A historical capture-tool report does not establish a current game-format limit or editing support."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": ["https://www.vgmaps.com/forums/index.php?topic=976.0"]
+  }
+]
