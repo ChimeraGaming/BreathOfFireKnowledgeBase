@@ -1,0 +1,228 @@
+[
+  {
+    "id": "BOFI-001",
+    "subject": "Separate SNES and GBA target identities",
+    "version": "SNES USA; GBA Europe ABFX revision 0; GBA USA ABFE",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/rom_identity.txt",
+      "https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/Makefile",
+      "https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/README.md",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/README.md"
+    ],
+    "observation": "The SNES target is a 1572864-byte bare LoROM image. European and USA GBA projects specify different hashes and game codes. These are three source-described targets, not one shared offset space.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Reference hashes were not calculated from local images.",
+      "Retail dates, cartridge serials and unlisted regions remain unchecked."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFI-002",
+    "subject": "SNES room item table consumer",
+    "version": "SNES USA bare image; vinheim3/randomizers commit 4871072c754783ed3a14d824408b9d626bf12005",
+    "source": [
+      "https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/src/js/bof.js",
+      "https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/src/js/bof/utils.js",
+      "https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/bof.html"
+    ],
+    "observation": "The consumer reads little-endian room offsets from converted 0A:A000 through 0A:A3E0 exclusive, skips zero/repeated offsets, begins each list at converted 0A:(A000+offset+1), advances six bytes, reads the item word at +4 and stops on record byte 0 bit 0. Input CRC32 is c788b696.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Other record bytes, geometry and collision are not identified.",
+      "The loop guard is a tool safeguard, not an engine limit.",
+      "The word's high nibble is used as type by this consumer; full semantics remain incomplete."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/js/bof.js",
+    "function": "randomize",
+    "offsets": [
+      "0x52000..0x523E0 (bare input file; room-offset directory)"
+    ]
+  },
+  {
+    "id": "BOFI-003",
+    "subject": "GBA memory and SRAM interface",
+    "version": "GBA Europe multilingual; StanHash/bof_old commit 600557b156ab34ecdd998de96742546a632a70e8",
+    "source": [
+      "https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/bof.lds",
+      "https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/src/main.c",
+      "https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/src/agbsram.c"
+    ],
+    "observation": "The linker defines EWRAM at 02000000 (256 KiB), IWRAM at 03000000 (32 KiB) and a ROM aperture at 08000000 (32 MiB). AgbMain clears EWRAM and IWRAM minus 0x200 bytes. SRAM_V111 routines use bytewise transfers and configure wait states.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "The ROM aperture is not the game's file length.",
+      "Storage routines do not identify save-slot fields or actual save capacity."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/agbsram.c",
+    "function": "ReadSram, WriteSram, VerifySram",
+    "addresses": [
+      "0x02000000 (EWRAM)",
+      "0x03000000 (IWRAM)",
+      "0x08000000 (ROM aperture)"
+    ]
+  },
+  {
+    "id": "BOFI-004",
+    "subject": "USA GBA matching metric",
+    "version": "GBA USA ABFE; Adeelshah001/bof1-Decomp commit 34333fb2dc858e72d24485332b3a09f304692bfa",
+    "source": "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/README.md",
+    "observation": "The README reports 4985/7814 matched functions (63.8%), 1899 best attempts and 49 excluded set-aside functions. This measures the project's function matching, not assets or all subsystems.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Author-reported counts; not rebuilt or independently recalculated.",
+      "No coverage conclusion for other regions, original assets or runtime behavior."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "README.md"
+  },
+  {
+    "id": "BOFI-005",
+    "subject": "SNES native/interpreted execution boundary",
+    "version": "SNES USA; BreathOfFireSNESRecomp commit 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/README.md",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/generate.toml"
+    ],
+    "observation": "The recompiler contract distinguishes interpreted emit=false boundaries from emit=true analysis requests. Only supported, proven-safe variants emit native code. Generation enables instruction blocks, region-paced execution and AOT resume.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "No measured native share, timing equivalence or gameplay stability was reproduced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/README.md"
+  },
+  {
+    "id": "BOFI-006",
+    "subject": "European GBA text and graphics build facts",
+    "version": "GBA Europe multilingual; Normmatt/bof commit 6e322d6aa970300ae4734c50d2e437ad052aecdb",
+    "source": [
+      "https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/charmap.txt",
+      "https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/graphics_file_rules.mk"
+    ],
+    "observation": "The character map encodes space as 02, digits beginning at 20, uppercase at 2A and lowercase at 48. Graphics rules convert one intro-credit PNG to .4bpp and its palette to .gbapal.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Not a complete text-engine or graphics-format specification.",
+      "No inference of USA or SNES equivalence."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "charmap.txt; graphics_file_rules.mk"
+  },
+  {
+    "id": "BOFI-007",
+    "subject": "SNES save table interpretation",
+    "version": "SNES battery saves; region unspecified; Universal Save Editor commit adba73b20203911d325c744ca78f91a74d6ffca8",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs"
+    ],
+    "observation": "The table accepts 0x2000-byte files, declares three 0xA00-spaced slots, CAPCOM!! at slot +2, u24 gold at +20 and eight 0x40-byte character records starting +1C0. It declares a 0x500-byte copy at +500 and a u16 byte sum over [2,500) stored at +0. Offsets are hexadecimal.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Parser and table observations only; no original save tested.",
+      "No region/revision declared; inconsistent-copy recovery and unlisted fields unknown.",
+      "Original layout researcher not established by the inspected third-party notice; consuming project credited."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/tables/breath_of_fire.txt"
+  },
+  {
+    "id": "BOFI-008",
+    "subject": "GBA save table interpretation",
+    "version": "GBA battery saves; region unspecified; Universal Save Editor commit adba73b20203911d325c744ca78f91a74d6ffca8",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_gba.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs"
+    ],
+    "observation": "The table accepts 0x8000 or 0x10000 bytes and declares three 0xA00-spaced slots, CAPCOM at +29E, u32 gold at +20 and eight 0x3C-byte character records starting +24. It declares a copy at +500 of length 500 and a u32 byte sum over [4,4FB) at +0. Offsets are hexadecimal.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Accepted lengths are editor recognition rules, not independently established cartridge capacities.",
+      "No region, emulator wrapper or retail-save compatibility tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/tables/breath_of_fire_gba.txt"
+  },
+  {
+    "id": "BOFI-009",
+    "subject": "ROM editor version split",
+    "version": "SNES editor 2.6; older SNES/GBA editor 1.1a",
+    "source": [
+      "https://codehut.gshi.org/NES-SNESdownload.html",
+      "https://codehut.gshi.org/index.html"
+    ],
+    "observation": "Tony Hedstrom lists the newer SNES editor separately from the older dual-platform editor. His changelog dates SNES 2.6 to 27 September 2026.",
+    "method": "Original author site and dated changelog reviewed; binary not downloaded.",
+    "confidence": "High for the author's listed versions and update date.",
+    "limitations": [
+      "Exact revision requirements, source and executable behavior not checked."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFI-010",
+    "subject": "GBA recompilation patch version scope",
+    "version": "GBA USA plus Improved 2.2; bof1-Recomp commit 1b85f95bb329880818c9d95adc18498568a99262",
+    "source": [
+      "https://github.com/Adeelshah001/bof1-Recomp/blob/1b85f95bb329880818c9d95adc18498568a99262/README.md",
+      "https://github.com/Adeelshah001/bof1-Recomp/blob/1b85f95bb329880818c9d95adc18498568a99262/docs/building.md",
+      "https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/"
+    ],
+    "observation": "The recompilation documents Improved 2.2 as its patch input and Windows x64 as its current release target. An accessible mirrored patch listing is version 2.4; its existence does not establish interchangeability with 2.2.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "No patch was retrieved or applied.",
+      "Other host platforms or patch versions are not established by this pinned setup."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFI-011",
+    "subject": "Translation repacks and loader scope",
+    "version": "SNES USA; BreathOfFireSNESRecomp commit 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/LANGUAGES.md",
+      "https://www.brgames.org/traducao/314/breath-of-fire"
+    ],
+    "observation": "The port documents Hexagon 1.1 repacks with different copier-header expectations. It recognizes resulting image digests, imports selected data and keeps translated saves separate. This is a port loader contract, not proof of universal patch compatibility.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Original translator packages and port runtime were not tested.",
+      "Other documented languages were not individually verified from original packages."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/LANGUAGES.md"
+  },
+  {
+    "id": "BOFI-012",
+    "subject": "Pelador randomizer output preservation path",
+    "version": "SNES USA; Pelador commit 4379ba8dc623461ed0b6114c822d313988a1aba9",
+    "source": [
+      "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/BreathofFireRando.cs",
+      "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/BreathofFireRandomiser.csproj"
+    ],
+    "observation": "The source reads the input image and writes a separate seeded BoFR_<seed>_<flags>.smc path. The Windows Forms project targets .NET Framework 4.8.",
+    "method": "Pinned source/documentation review; no retail execution or binary comparison.",
+    "confidence": "High for the inspected source behavior; retail compatibility untested.",
+    "limitations": [
+      "Source path observation only; no executable or filesystem experiment performed.",
+      "Completion safety and correctness of randomized game behavior remain untested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "BreathofFireRando.cs",
+    "function": "SaveRom"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-001",
+    "subject": "Persistent scenario, event and treasure banks",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/scenario/flags.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h"
+    ],
+    "file": "include/menu/save_data.h; include/scenario/flags.h; include/match/bss_aliases.h",
+    "offsets": [
+      "SaveData +0x5B0:20*8-byte scenario rows",
+      "+0x650:40 event bytes",
+      "+0x6EC:32 search bytes",
+      "+0x72C:32 chest bytes",
+      "+0x75C:chests_opened u32",
+      "+0x760:search_spots_found u32"
+    ],
+    "observation": "The persistent structure asserts separate scenario, event, searchable-object and chest banks. Legacy global aliases target the saved arrays. The treasure counters are separate u32 fields, not array lengths or counts computed from set bits.",
+    "method": "Read widths, counts, offset assertions and alias targets.",
+    "confidence": "High for source layout; original save bytes untested",
+    "limitations": [
+      "Offsets are relative to SaveData, not an arbitrary card image.",
+      "Storage alone does not identify every quest bit.",
+      "No original files were read or edited; other releases are outside scope."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-002",
+    "subject": "Flag helper index masking and scenario-row spill",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/sys/flags/flags.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/systems/scenario.md"
+    ],
+    "file": "src/engine/sys/flags/flags.c; include/menu/save_data.h; systems/scenario.md",
+    "function": "SYS_SetFlag; SYS_ClearFlag; SYS_TestFlag; SYS_ToggleFlag",
+    "observation": "The helpers use byte (index & 0xFF) >> 3 and bit index & 7, with LSB-first numbering. Index 0x100 aliases zero. An eight-byte row has no helper-enforced boundary: index 64 reaches following row storage. From the event-bank base the masked index covers only the first 32 of its 40 bytes.",
+    "method": "Read all four bodies and derived their address range against the declared layout; compared the wiki caution.",
+    "confidence": "High for source arithmetic; physical execution not reproduced",
+    "limitations": [
+      "The final eight event bytes are not proven unused.",
+      "Logical row size differs from the helper's address range.",
+      "No flag manipulation was performed."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-003",
+    "subject": "Reset paths differ from saved-state restoration",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_start.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_event.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_load_game.c"
+    ],
+    "file": "scene_start.c; scene_event.c; game/00/data.c; menu_save_slots.c; menu_load_game.c",
+    "function": "Scene_Start; Scene_ResetEventState; SAVE_BuildSlotImage; SAVE_RunLoadRestore",
+    "observation": "Scene_Start clears only the first u32 of the chosen eight-byte row. Event reset overwrites only the first 16 event bytes; 08 00 00 0A then zeros sets bits 3,25,27 in that range. Saving snapshots the scenario and variables and copies the persistent block. Load restore reinstates them and calls Scene_LoadOverlay, not Scene_Start.",
+    "method": "Compared stores, loop bounds, reset data, snapshot/copy operations and load call sequence.",
+    "confidence": "High for the inspected lifecycle branches; no original save/load test",
+    "limitations": [
+      "Saved does not mean unchanged by every later path.",
+      "Reset bits are not assigned invented quest names.",
+      "Portable guards do not establish retail malformed-input checks."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-004",
+    "subject": "Setup bit-test context differs from script value semantics",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/script.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_setup_script.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/progress/game_scenario_tests.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/script/script_read_value.c"
+    ],
+    "file": "include/game/script.h; area_setup_script.c; game_scenario_tests.c; script_read_value.c",
+    "function": "Area_RunSetupRecords; Area_RunSetupBranch; Game_TestSceneFlag; Game_TestEventFlag; Script_ReadValue",
+    "observation": "Setup starts g_ScriptScenarioId at the live scenario; F9 changes it and FA restores it. Condition 2 tests an operand-selected bit in that context row, while value selector 2 returns the first word at g_SceneFlags. Condition 12 tests an event bit, while its value selector returns the first LE event word. Selector 9 concerns live flags_01 bit 0.",
+    "method": "Compared context controls, selector declarations and separate condition/value consumers.",
+    "confidence": "High for directly inspected branches",
+    "limitations": [
+      "A selector name alone does not define its operands.",
+      "These examples do not reconstruct the complete language.",
+      "No original stream was executed."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-005",
+    "subject": "Conditional exit priority and disputed index field",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/game_00.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_link_request.c",
+      "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/systems/areas.md"
+    ],
+    "file": "game_00.h; area_link_request.c; systems/areas.md",
+    "function": "Area_RequestLinkAtCell",
+    "offsets": [
+      "GameLocale size 0x0C; index +0x04; alt +0x06",
+      "GameLocaleChoice size 0x0A; flag row +0x06; bit +0x07; facing +0x08"
+    ],
+    "observation": "The reader scans exits backward. Key 0xFFFF selects a list using link->index at +0x04, then picks the first counted row with its scenario bit set or the next untested default row. The pinned wiki instead names alt at +0x06. Packed coordinates convert with (value << 8) & 0xFF8000.",
+    "method": "Compared the full reader, declarations and wiki Doors description; retained the disagreement.",
+    "confidence": "High for source field and priority; no retail transition trace",
+    "limitations": [
+      "The disagreement was not independently resolved against original bytes.",
+      "A default row lies beyond the counted tests.",
+      "No complete per-area exit database or custom tool is provided."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-006",
+    "subject": "AREA006 house variants read scenario-2 bits 32 and 28",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area006/13/payload.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_link_request.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena02/00/scene_frame.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h"
+    ],
+    "file": "area006/13/payload.c; area_link_request.c; scena02/00/scene_frame.c; include/area/map.h",
+    "function": "Area_RequestLinkAtCell; Scene_RunFarmReturn; Scene_RunBunyanRecovery",
+    "offsets": [
+      "g_AreaExits +0x0C conditional exit",
+      "list at g_AreaExits +0x18: two counted rows plus default"
+    ],
+    "observation": "The reconstructed exit at cells (20..21, 3) selects area 12 if row 2 bit 32 is set, else area 11 if bit 28 is set, otherwise area 5. Destination is (10, 47), facing byte 1. FarmReturn sub-step 6 sets bit 28 when script variable 0 equals 0x11; BunyanRecovery sub-step 7 sets bit 32 when variable 0 equals 0x0F before chapter advance.",
+    "method": "Derived fields from the public C byte initializer using the inspected reader, then located the writer branches; no archive extraction.",
+    "confidence": "High for table/consumer relationship; inferred runtime outcome not played",
+    "limitations": [
+      "Writer conditions are not complete quest prerequisites.",
+      "Only one conditional list is covered.",
+      "Function/area names are credited upstream interpretations; other releases were not compared."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-007",
+    "subject": "Treasure marker and counter updates follow distinct grant branches",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/task/actor_turn_step.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/task/actor_spawn_search_spot.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_climb_ladder.c"
+    ],
+    "file": "item.h; actor_turn_step.c; actor_spawn_search_spot.c; area_climb_ladder.c",
+    "function": "Actor_LeaderExamineChest; Actor_SpawnSearchSpot; Area_SearchGive; Area_SearchEnd",
+    "observation": "Ordinary chest marking and counting follow successful Item_Add; failure changes neither. Zenny and marker 0xFF have different counter/mark conditions. Search spots use another bank, with type 9 byte 8 selecting their marker and affecting spawn state. Both grant paths suppress setting marker 0xFF yet still perform the initial lookup with that index.",
+    "method": "Traced fields through grant, failure, sentinel and spawn/finish branches.",
+    "confidence": "High for inspected branches; original inventory-full behavior untested",
+    "limitations": [
+      "The sentinel is not an unconditional flag-check bypass.",
+      "No actual save's bit 255 was examined.",
+      "Counters cannot be substituted for set-bit counts.",
+      "No treasure database or game edit was created."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422 reconstruction at b88c9bb",
+    "verifiedOn": "2026-12-30",
+    "id": "FLAG-008",
+    "subject": "Early scene consumers connect treasure and scenario markers",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena01/00/bunyan_before_nue.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena01/00/scenario_triggers.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_start.c"
+    ],
+    "file": "scena01/00/bunyan_before_nue.c; scena01/00/scenario_triggers.c; scene_start.c",
+    "function": "Scene_RunBunyanRaid; Scene_BeginCubsScene; Scene_Start",
+    "observation": "BunyanRaid requires message request 2, message flags bit 1 and chest marker 4 before its first transition; the next sub-step sets active-row bit 6. BeginCubsScene checks active-row bit 20 before arming controller step 0x12 and marking it. Scene_Start establishes the active row association.",
+    "method": "Read relevant branches and connected bank bases to the scenario pointer lifecycle.",
+    "confidence": "High for source conditions; narrower than a played quest route",
+    "limitations": [
+      "A one-time function gate is not a complete quest catalog.",
+      "Scene labels are credited to the reconstruction.",
+      "Other writers/reset callers and other versions need separate traces.",
+      "No original message text or runtime scene was reproduced."
+    ]
+  }
+]

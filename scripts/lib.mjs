@@ -4,8 +4,12 @@ import MarkdownIt from 'markdown-it';
 
 export const root = path.resolve(import.meta.dirname, '..');
 export const gameRoot = path.join(root,'games','bof3');
+export function gameDirectory(gameId='bof3') {
+  if(!/^bof[1-5]$/.test(gameId))throw new Error('Unknown game namespace.');
+  return path.join(root,'games',gameId);
+}
 export const readJSON = async file => JSON.parse((await fs.readFile(path.join(root, file), 'utf8')).replace(/^\uFEFF/, ''));
-export const readGameJSON = file => readJSON(`games/bof3/${file}`);
+export const readGameJSON = (file,gameId='bof3') => readJSON(`${path.relative(root,gameDirectory(gameId))}/${file}`);
 export const escapeHTML = value => String(value ?? 'Unknown').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 export const slug = text => text.match(/^\[(\d{4})\]/)?.[1] ?? text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const route = file => file.replace(/\.md$/, '.html').replaceAll('\\', '/');
@@ -18,15 +22,19 @@ export async function walk(directory, extension) {
   const nested = await Promise.all(entries.map(entry => entry.isDirectory() ? walk(path.join(directory, entry.name), extension) : entry.name.endsWith(extension) ? [path.join(directory, entry.name)] : []));
   return nested.flat().sort();
 }
-export async function resources() {
-  const files = await walk(path.join(gameRoot, 'data/resources'), '.json');
+export async function resources(gameId='bof3') {
+  const files = await walk(path.join(gameDirectory(gameId), 'data/resources'), '.json');
   return (await Promise.all(files.map(file => fs.readFile(file, 'utf8').then(text => JSON.parse(text.replace(/^\uFEFF/, '')))))).flat().sort((a,b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
 }
-export async function findings() {
-  const files = (await walk(path.join(gameRoot, 'data/research'), '.json')).filter(file=>path.basename(file).endsWith('-findings.json'));
+export async function findings(gameId='bof3') {
+  const files = (await walk(path.join(gameDirectory(gameId), 'data/research'), '.json')).filter(file=>path.basename(file).endsWith('-findings.json'));
   return (await Promise.all(files.map(file=>fs.readFile(file,'utf8').then(text=>JSON.parse(text.replace(/^\uFEFF/,'')))))).flat();
 }
-export function markdown(base, repository) {
+export async function allResources() {
+  const games=await readJSON('data/games.json');
+  return (await Promise.all(games.filter(game=>game.guide).map(game=>resources(game.id)))).flat();
+}
+export function markdown(base, repository, sourceRoot='games/bof3/docs') {
   const md = new MarkdownIt({html:true, linkify:false, typographer:false});
   for(const rule of ['fence','code_block']){
     const render=md.renderer.rules[rule];
@@ -44,7 +52,7 @@ export function markdown(base, repository) {
     if (href && !/^(?:[a-z]+:|\/|#)/i.test(href)) {
       const [file, hash] = href.split('#');
       const resolved = path.posix.normalize(path.posix.join(path.posix.dirname(env.file ?? 'index.md'), file));
-      if (resolved.startsWith('../')) token.attrSet('href',`${repository}/blob/main/${resolved.slice(3)}${hash?'#'+hash:''}`);
+      if (resolved.startsWith('../')) token.attrSet('href',`${repository}/blob/main/${path.posix.normalize(path.posix.join(sourceRoot,resolved))}${hash?'#'+hash:''}`);
       else if (file.endsWith('.md')) token.attrSet('href',`${base}${route(resolved)}${hash?'#'+hash:''}`);
     }
     return defaultLink(tokens, idx, options, env, self);

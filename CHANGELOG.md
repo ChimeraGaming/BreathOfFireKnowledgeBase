@@ -2,6 +2,22 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.2.0 - 2026-12-30
+
+### Added
+
+- Technical guides for Breath of Fire I, II, IV and V: Dragon Quarter, with game-specific sources, findings, version records and research gaps.
+- III notes on event flags, enemy AI, fishing mechanics and PlayStation/PSP differences.
+- Further references to existing editors, translations, randomizers, save layouts, disassemblies and native projects, with original-author credit.
+- Homepage search across all five guides, with game labels, a game filter and more results available as needed.
+
+### Changed
+
+- Published separate navigation, search, resource directories and plain-text guides for all five games.
+- Extended validation to every game while keeping section numbers, findings and source records within their own game.
+- Combined source credits in the root README while retaining distinct projects that share a directory page.
+- Made the website easier to read and navigate while keeping the GitHub guides compact and numbered.
+
 ## 0.1.0 - 2026-12-30
 
 ### Added

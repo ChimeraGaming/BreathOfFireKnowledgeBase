@@ -1,0 +1,34 @@
+# [2500] Research and Sources
+
+This survey consolidates inspected public documentation and source readers. It does not claim complete Dragon Quarter coverage or independent reproduction of upstream runtime results.
+
+## [2501] Evidence collected
+
+| Source family | Inspected scope |
+| --- | --- |
+| The Bozos | USA input checks, module preparation, native-port scope, text readers and runtime field notes |
+| Lucasifium | Raw save recognition, character/stat offsets, table grammar, interface configuration and license metadata |
+| Tony Hedstrom | Original tool listings, author identity and dated update notices; packages not tested |
+| DHverso | Separate European PS2 and USA native-port targets, translation scope and terms |
+| RCGS and PSX Data Center | Packaging, identifiers, languages and release-date evidence with remaining conflicts |
+| Original developers / shmuplations | Rendering-design testimony and original interview provenance |
+| Patrick Kulikowski, Rexdawn, Jeff 'Cosmos' Vughs | Player-system and route observations, kept separate from implementation proof |
+
+Every public [resource record](../resources/index.md) retains its author, version scope, evidence and inspection date. Reuse licenses differ between projects. No upstream implementation was imported into this repository.
+
+## [2502] Findings
+
+<!-- findings -->
+
+## [2503] Research gaps
+
+- Complete regional executable, archive and save comparisons, including budget/digital editions.
+- Original-game verification of raw save fields, containers, checksums and SOL transfers.
+- Model, animation, collision, navigation, actor and event references.
+- Exact D-Ratio scoring boundaries and complete Ant Colony mechanics.
+- Full input/feature verification for existing editors and randomizers.
+- Historical guides and forum posts whose direct pages were blocked.
+
+GameFAQs, Neoseeker, PCSX2 Wiki and ROMhacking.net leads were found, but direct retrieval barriers prevented full review of some pages. Indexed author/title information does not certify their detailed mechanics. Attempted URLs and access results remain in this game's internal candidate records.
+
+No original game images, executables, saves, protected music, patch binaries or external editor executables were downloaded or run. The website's validation checks documentation structure and links, not original-game fidelity.

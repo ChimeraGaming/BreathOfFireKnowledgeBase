@@ -1,0 +1,23 @@
+# [2900] Credits and References
+
+The knowledge base summarizes existing work in original prose. Discoveries remain credited to the researchers and projects that supplied them.
+
+[Creators](#2901) | [Rights](#2902)
+
+## [2901] Creators and hosts
+
+<!-- credits -->
+
+Additional translation credits in the inspected SNES port documentation: Vegetal Translations, Terminus Traduction, Clomax and Bad Company. Their individual original packages have not all been reviewed. Retrohackers, Retro Replay, BR Games and João13 are credited as hosts or mirrors, separately from patch authors.
+
+## [2902] Rights and evidence
+
+The knowledge base's original prose and structured descriptions are CC BY 4.0. That license does not cover linked code, game data, patch text or guides.
+
+The SNES recompilation uses [PolyForm Noncommercial 1.0.0](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/LICENSE). Universal Save Editor declares [GPL-3.0-or-later](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/Cargo.toml). No root license was found in the inspected Normmatt, StanHash, Adeelshah001, Pelador or vinheim3 trees. [Tony Hedstrom reserves rights](https://codehut.gshi.org/index.html) on his site. Do not assume source visibility authorizes adaptation or redistribution.
+
+Only descriptions and factual source observations are consolidated here. Original files, patch packages, guide text and game assets are not bundled.
+
+[Resource directory](../resources/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
+
+[Licensing scope and complete terms](../licensing.md)

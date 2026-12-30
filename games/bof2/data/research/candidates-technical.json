@@ -1,0 +1,184 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "GaiaLabs-based 65816 disassembly and byte accounting, table catalogue, scene research and author-reported byte-identical rebuild. Latest inspected commit is dated 2026-12-21; this is a source-history date, not a release date. Complete byte accounting includes opaque Binary parts and does not mean complete semantic recovery. Rebuild and emulator results are upstream reports, not independently reproduced here. USA SNES input required; no GBA or other regional matching claim.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-disassembly",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2SNESRecomp",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2SNESRecomp",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "Native C/C++ host using generated game code and a remaining interpreter path. Source documents settings, translation integration and native-coverage measurements. Release v0.5.15 was published 2026-12-29; only Windows x64 ZIP and checksum assets were observed in this release, not downloaded. Linux and Android support is documented in source; this review did not build or run any platform. Native coverage is measured over known code and scripted runs, not every possible state. The author says a complete playthrough is still in progress. Requires the unpatched USA SNES ROM; GBA presentation options do not make it a GBA port.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-native-recomp",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://github.com/Omquark/RandomStuff",
+    "canonicalUrl": "https://github.com/Omquark/RandomStuff",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "Personal disassembly notes and emulator Lua scripts covering RNG, encounters, events, cooking and shaman data. Latest inspected commit is dated 2026-10-02, not a packaged release date. The author labels these personal notes; several observations are explicitly tentative. Scripts can write emulator memory and are not all read-only inspectors. Emulator API aliases and experimental addresses need separate validation.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-omquark",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://github.com/abyssonym/painsong",
+    "canonicalUrl": "https://github.com/abyssonym/painsong",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "Seeded randomizer for fusion, treasure, monsters, shops, equipment permissions, characters, spells, cooking and Othello; table definitions are useful technical references. README dates Version 2 to 2015-09-06; 2016-01-15 is the latest inspected source commit, not a release date. Python 2.7 is the documented runtime; the Windows EXE was not fetched or run. The main routine reduces encounter rates after flag processing, so selected flags do not describe every change. No compatibility claim for translation patches, GBA or other revisions.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-painsong",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "Author's editor page and dated update log. Version 1.7 raises editable experience to 9,999,999; earlier notes describe character renaming and specific Definitive Edition support. 2026-04-14 is the author's v1.7 update date, not inferred from a ZIP. Download link was inspected on the page; binary contents and operation were not checked. v1.5/v1.6 notes name Definitive Edition v1.3; they do not establish support for every newer hack. The older ROMhacking.net description was inaccessible during review.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-codehut-editor",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://watercrown.info/translations/",
+    "canonicalUrl": "https://watercrown.info/translations/",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "English retranslation based on d4s and Team BOF2's German overhaul, with English-specific fixes and documented changes to the original patch features. The blog announces v1.2b on 2009-10-09, while its readme lists 2009-10-10; exact date is unresolved. Patch payload was not downloaded and game compatibility was not independently tested. German-patch effects are not automatically present in the English edition.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-ryusui",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "canonicalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "Rust save editor with separate declarative SNES and GBA layouts, slot signatures, sums and character fields. Useful source-level format references. No specific regional image or save fixture is identified in the two inspected table files. Recognition and checksum rules were read from code, not tested against retail saves here. Editing ranges are editor limits, not proof of game caps. THIRD_PARTY_NOTICES credits Almar's Guides for Breath of Fire II Action Replay addresses; the full layout should not be attributed solely to that credit. Last meaningful update date is not established for these particular layouts.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-universal-save",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://github.com/asilverthorn/BoF2_Patcher",
+    "canonicalUrl": "https://github.com/asilverthorn/BoF2_Patcher",
+    "result": "Reviewed source; bounded partial verification",
+    "statusCode": null,
+    "reason": "Python patch-composition project applying the retranslation and Maeson 1.02a variants, then adjusting a non-overworld encounter table. No README was present in the inspected root; source was used for its actual sequence and validation scope. Declared header-size constants do not make the inspected SHA-256 validator header-tolerant. Composition uses allow_conflict=True for some writes; source presence does not prove arbitrary patch combinations are safe. Patch files were not downloaded or redistributed, and the program was not run.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-patcher",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://www.nintendo.co.jp/n08/before/01_1012.html",
+    "canonicalUrl": "https://www.nintendo.co.jp/n08/before/01_1012.html",
+    "result": "Reviewed source page",
+    "statusCode": null,
+    "reason": "Official catalogue listing Breath of Fire II: Shimei no Ko for 2001-12-21 with Capcom as publisher. Confirms the listed Japanese release, not other regions, cartridge revisions or save layouts. Catalogue page has no established last-edit date.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-nintendo-gba",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance",
+    "canonicalUrl": "https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance",
+    "result": "Reviewed source page",
+    "statusCode": null,
+    "reason": "2002 hands-on account describing quick save and item trading, with a North American release date in the site's game metadata. 2002-04-21 is the preview publication date; the release metadata separately says 2002-04-16. A contemporary hands-on account is not a complete code-level comparison or proof of exact reward multipliers.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-nwr-preview",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://problemkaputt.de/gbatek.htm",
+    "canonicalUrl": "https://problemkaputt.de/gbatek.htm",
+    "result": "Reviewed source page",
+    "statusCode": null,
+    "reason": "Hardware reference for ARM7TDMI modes, memory regions and cartridge address space, used to distinguish GBA addresses from SNES addresses. Platform documentation does not establish a Breath of Fire II-specific pointer, structure, save type or runtime behavior. Last meaningful document update was not established in this review.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-gbatek",
+    "method": "Read original page or pinned public GitHub text; no binary/game download."
+  },
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire_II",
+    "canonicalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire_II",
+    "result": "Inaccessible through available retrieval route",
+    "statusCode": null,
+    "reason": "Direct retrieval failed. Omquark links this as a page they contribute to, but page contents were not read.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no HTTP status code was exposed."
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/utilities/1799/",
+    "canonicalUrl": "https://www.romhacking.net/utilities/1799/",
+    "result": "Inaccessible through available retrieval route",
+    "statusCode": null,
+    "reason": "Direct retrieval failed. The original Code Hut site was readable and supplies current editor information; no claim that this older listing was reviewed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no HTTP status code was exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/62767121",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/62767121",
+    "result": "Inaccessible through available retrieval route",
+    "statusCode": null,
+    "reason": "Direct retrieval failed. StarryKnights' data-diving thread is credited indirectly through the inspected disassembly provenance.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no HTTP status code was exposed."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
+    "result": "Inaccessible through available retrieval route",
+    "statusCode": null,
+    "reason": "Direct retrieval failed. Ben Siron's handbook is credited indirectly through inspected upstream provenance.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no HTTP status code was exposed."
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-ii/faqs/56515-township.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-ii/faqs/56515-township.html",
+    "result": "Inaccessible through available retrieval route",
+    "statusCode": null,
+    "reason": "Direct retrieval failed; romz12 Township guide candidate not used as a confirmed public resource.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no HTTP status code was exposed."
+  },
+  {
+    "originalUrl": "https://snes.nesdev.org/wiki/Memory_map",
+    "canonicalUrl": "https://snes.nesdev.org/wiki/Memory_map",
+    "result": "Inaccessible through available retrieval route",
+    "statusCode": null,
+    "reason": "Direct retrieval failed; no page-content claim adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no HTTP status code was exposed."
+  },
+  {
+    "originalUrl": "https://snes.nesdev.org/wiki/HiROM",
+    "canonicalUrl": "https://snes.nesdev.org/wiki/HiROM",
+    "result": "Inaccessible through available retrieval route",
+    "statusCode": null,
+    "reason": "Direct retrieval failed; game-specific address convention sourced instead to the inspected USA ROM map.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval; no HTTP status code was exposed."
+  },
+  {
+    "originalUrl": "https://github.com/dpsullivan/accursed_brood",
+    "canonicalUrl": "https://github.com/dpsullivan/accursed_brood",
+    "result": "Excluded: different game",
+    "statusCode": null,
+    "reason": "Actual README identifies a Breath of Fire III USA PlayStation randomizer, not a Breath of Fire II project. Not added to the II public directory.",
+    "checkedOn": "2026-12-30",
+    "method": "Read repository README."
+  }
+]

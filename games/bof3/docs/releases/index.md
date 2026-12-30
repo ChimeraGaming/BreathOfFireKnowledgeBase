@@ -14,4 +14,6 @@ Compatibility records should identify required filenames, sizes and verification
 
 ## [0303] Unresolved coverage
 
+Read the [PlayStation/PSP technical comparison](../technical/psp.md) for attributed archive, display and battle differences reported for particular UMD inputs. These findings do not establish budget or digital edition equivalence.
+
 The [community audit](../research/community-audit.md) records source conflicts and inaccessible leads. Regional budget editions, digital packaging, executable revisions, localization-specific data, and cross-version behavior require additional evidence. Keep these questions separate so a confirmed release date does not imply confirmed binary compatibility.

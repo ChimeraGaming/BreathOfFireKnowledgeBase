@@ -1,0 +1,261 @@
+[
+  {
+    "id": "BOFII-001",
+    "subject": "USA SNES image identity shared by independent projects",
+    "version": "Breath of Fire II, SNES USA headerless input",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/README",
+      "https://github.com/asilverthorn/BoF2_Patcher/blob/d199fb8aa8248daab8e0c18359a3693f484fb11a/valid_rom_file.py",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/rom_identity.txt"
+    ],
+    "observation": "The disassembly, Painsong README and native identity describe the 3,145,728-byte USA image. The patcher and native identity use SHA-256 fede9d4aec8c35ed11e2868c3c517bce53ee3e6af724085c92500e99e43e63de; Painsong supplies matching MD5 e1ff1ed4ad5dbdbe86774920dfb5e9d4 and CRC32 67CDACC5.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "Digests were read from upstream sources, not calculated from an acquired game file.",
+      "This does not establish other regions, revisions or prefixed images."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFII-002",
+    "subject": "Full byte accounting is not full semantic recovery",
+    "version": "Breath of Fire II, SNES USA; disassembly commit 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/VALIDATION.md",
+    "observation": "The author reports all 3,145,728 bytes accounted for and zero rebuild differences, including 257,833 Code bytes, 2,886,015 Binary bytes, 1,800 asset bytes and 80 header bytes. Opaque binary preservation is part of the result.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "These are upstream measured units, not independently reproduced tests.",
+      "Exact bytes do not prove every semantic label, runtime path or GBA compatibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/docs/VALIDATION.md"
+  },
+  {
+    "id": "BOFII-003",
+    "subject": "Enemy drop-related field labels differ in earlier research",
+    "version": "Breath of Fire II, SNES USA headerless ROM",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/monster_table.txt"
+    ],
+    "observation": "The normalized catalogue and Painsong place a one-byte treasure-class/drop-rate field at enemy-record offset 0x1A. Offset 0x13 is a distinct byte called ms/unknown; the catalogue notes an older drop-rate interpretation there.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "A field location does not establish a complete probability formula.",
+      "The original GameFAQs discussion could not be independently read."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "tables/monster_table.txt",
+    "offset": "Enemy table 0x59000, 32-byte records; record-relative 0x13 and 0x1A"
+  },
+  {
+    "id": "BOFII-004",
+    "subject": "Scene metadata pointers are relative to their table",
+    "version": "Breath of Fire II, SNES USA headerless ROM",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/SCENE_TABLES.md",
+    "observation": "The scene loader documentation identifies 768 little-endian u16 pointers at 0x6CF00, relative to 0x6CF00. Example value 0x0600 resolves to 0x6D500. Its upstream pass reports 466 nonzero scene IDs sharing 382 unique variable-length records.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "Loader and record checks are upstream research, not independently repeated here.",
+      "The table's 768 entries are not 768 unique maps."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/docs/SCENE_TABLES.md",
+    "function": "bank01L.code_01008B",
+    "offsets": [
+      "0x1008B",
+      "0x6CF00",
+      "0x6D500"
+    ]
+  },
+  {
+    "id": "BOFII-005",
+    "subject": "Eight regular growth tables and a lower-confidence overlap",
+    "version": "Breath of Fire II, SNES USA headerless ROM",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/tables_list.txt"
+    ],
+    "observation": "The normalized map distinguishes eight regular 98-entry, four-byte stat-gain tables over 0x571B0-0x57DF0. Painsong requests nine LevelUpObject instances; the catalogue separately labels the Bleu growth interpretation at 0x57DF0 probable and overlapping formation data.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "The overlap is retained as a source confidence boundary, not resolved with local bytes or runtime tests."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "0x571B0-0x57DF0, end exclusive"
+  },
+  {
+    "id": "BOFII-006",
+    "subject": "SNES save recognition, slot geometry and fields",
+    "version": "Breath of Fire II, SNES save layout; region/revision unspecified by upstream table",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs"
+    ],
+    "observation": "Lucasifium's table accepts a 0x2000-byte file, three 0xAA0-byte slots starting at zero, SAN!BOF2 at slot+2, money u24 at slot+0x4A, and nine character entries at slot+0x1E0 with 0x40-byte stride.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "No version-identified retail save was tested.",
+      "Editor coverage is not a complete inventory/event/flag map.",
+      "THIRD_PARTY_NOTICES separately credits Almar's Guides for Action Replay address facts."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/tables/breath_of_fire_2.txt"
+  },
+  {
+    "id": "BOFII-007",
+    "subject": "GBA save layout differs from SNES",
+    "version": "Breath of Fire II, GBA save layout; region/revision unspecified by upstream table",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2_gba.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs"
+    ],
+    "observation": "The GBA table accepts 0x8000 or 0x10000-byte files and three slots 0x6DC bytes apart, with CAPCOM at slot+2. It places money u32 at slot+0x50 and character entries at slot+0x1DC with 0x38-byte stride. Agility is entry+0x14 and EXP entry+0x30, compared with SNES +0x13 and +0x2E.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "Container acceptance does not identify a physical save chip, quick-save layout or interchange format.",
+      "Regions and revisions are not declared in the two tables."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/tables/breath_of_fire_2_gba.txt"
+  },
+  {
+    "id": "BOFII-008",
+    "subject": "Separate additive save-sum rules",
+    "version": "Breath of Fire II, SNES and GBA editor-supported save layouts",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2_gba.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs"
+    ],
+    "observation": "Both tables declare a 16-bit stored sum at slot offset zero. The SNES declaration sums u16 units over [0x02,0xAA0); the GBA declaration sums u8 units over [0x02,0x514). The parser reads the declared byte order and writes the declared output width.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "These are inspected integrity-sum implementations, not tests of original game save routines.",
+      "No retail checksum fixture was independently reproduced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/tables.rs",
+    "function": "How::Add; number; Sum::bytes"
+  },
+  {
+    "id": "BOFII-009",
+    "subject": "Retranslation input and conflicting v1.2b dates",
+    "version": "Breath of Fire II, Ryusui English retranslation v1.2b for SNES USA",
+    "source": [
+      "https://watercrown.info/media/readme_bof2.txt",
+      "https://watercrown.info/category/breath-of-fire-2/",
+      "https://watercrown.info/translations/"
+    ],
+    "observation": "Ryusui's original readme requires unheadered USA SNES input and credits d4s/Team BOF2's earlier German work. The readme dates v1.2b to 2009-10-10, while the author's announcement is dated 2009-10-09.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the documented conflict; exact release day unresolved",
+    "limitations": [
+      "Exact release date remains unresolved; no date chosen for lastUpdate.",
+      "Patch payload and operation were not tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFII-010",
+    "subject": "Author's current editor is v1.7",
+    "version": "Breath of Fire II, Tony Hedstrom SNES/GBA editor",
+    "source": [
+      "https://codehut.gshi.org/index.html",
+      "https://codehut.gshi.org/NES-SNESdownload.html"
+    ],
+    "observation": "Tony Hedstrom's original site lists the v1.7 update on 2026-04-14. Its description raises editable EXP to 9,999,999; earlier v1.5/v1.6 notes name Definitive Edition v1.3 support and character renaming.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "Download link presence was checked, not its payload.",
+      "Specific v1.3 hack support does not establish every later Definitive Edition version."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFII-011",
+    "subject": "Painsong changes encounter rate after flag selection",
+    "version": "Breath of Fire II, Painsong at commit 8f36bb8",
+    "source": "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/randomizer.py",
+    "observation": "The randomize routine copies input to a seed-named output, performs selected flag-dependent changes, then calls lower_encounter_rate(outfile) outside those flag blocks. A narrow flag selection therefore does not describe all output changes.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "No randomized ROM was produced.",
+      "Python 2.7 and the randomtools dependency affect reproducibility.",
+      "No patch-combination or GBA compatibility claim."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "randomizer.py",
+    "function": "randomize; lower_encounter_rate"
+  },
+  {
+    "id": "BOFII-012",
+    "subject": "Native-code coverage uses different denominators",
+    "version": "Breath of Fire II SNES Recomp, report at commit f4035f3",
+    "source": "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/docs/NATIVE_CODE.md",
+    "observation": "The author's native report covers 12 scripted scenarios, 210,489 frames. The final dated row gives 99.32% known code native, 69.11% time native and 79.01% time without waiting. It describes a remaining interpreter path and selected exclusions in WRAM comparisons.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "Known code is analyzer/runtime-discovered, not proof all code has been found.",
+      "Reported scenario checks and exclusions were read, not rerun.",
+      "Source README says the full playthrough is still in progress."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/NATIVE_CODE.md"
+  },
+  {
+    "id": "BOFII-013",
+    "subject": "Exploratory encounter overlay has a base discrepancy",
+    "version": "Breath of Fire II, Omquark SNES Lua and later USA catalogue",
+    "source": [
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md"
+    ],
+    "observation": "Omquark's Bof2Util.lua uses overworld formation base 0xC55660, while the normalized ROM map places the confirmed zone-formation table at file 0x55668, canonical bus 0xC55668. The Lua also reads and writes RNG state; it is not purely read-only.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "The eight-byte discrepancy is not independently resolved.",
+      "Emulator address aliases such as 0x8100D6 should not be silently treated as physical WRAM addresses."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Bof2Util.lua",
+    "function": "Run; DisplayMobGrid; GenerateRNG",
+    "addresses": [
+      "0xC55660",
+      "0xC55668",
+      "0x7E0C99",
+      "0x7E0D39",
+      "0x7E0D3B"
+    ]
+  },
+  {
+    "id": "BOFII-014",
+    "subject": "Patcher validator does not strip a copier prefix",
+    "version": "Breath of Fire II, asilverthorn BoF2_Patcher at d199fb8",
+    "source": "https://github.com/asilverthorn/BoF2_Patcher/blob/d199fb8aa8248daab8e0c18359a3693f484fb11a/valid_rom_file.py",
+    "observation": "HEADER_SIZE=0x200 and HEADER_FILE_SIZE are declared, but valid_rom_file hashes the whole supplied path and compares it to the headerless USA SHA-256. Those constants alone do not establish header-tolerant validation.",
+    "method": "Read the cited pinned source or original author documentation; no retail game or tool execution.",
+    "confidence": "High for the source statement; runtime correctness not independently tested",
+    "limitations": [
+      "Only this validation function was inspected; other memory/input routines may perform additional work.",
+      "No prefixed or unprefixed game file was tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "valid_rom_file.py",
+    "function": "valid_rom_file; get_sha256_hex"
+  }
+]

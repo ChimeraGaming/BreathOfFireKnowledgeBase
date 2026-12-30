@@ -201,8 +201,8 @@
     "language": "Japanese",
     "executable": null,
     "fileStructure": null,
-    "gameplayDifferences": null,
-    "technicalDifferences": null,
+    "gameplayDifferences": "bof3x documents event-battle 0x1B end handling and an area 198/event 0x37 first-item word change. No original-game playthrough was performed here; see the PSP comparison notes.",
+    "technicalDifferences": "bof3x reports release-scoped EMI representation changes and a separate native PSP executable; its European presentation study distinguishes logical draw, intermediate frame and display rectangles. These are attributed reports, not independent local binary comparisons.",
     "toolCompatibility": null,
     "modCompatibility": null,
     "portCompatibility": null,
@@ -210,7 +210,10 @@
     "sources": [
       "https://www.bofworld.com/sorties-breath-of-fire-iii",
       "https://game.watch.impress.co.jp/docs/20050629/capcom.htm",
-      "https://github.com/hrydgard/ppsspp/blob/0dfe44b313d0b2c54d5ec82a7502b4b6492f6910/assets/compat.ini#L1409"
+      "https://github.com/hrydgard/ppsspp/blob/0dfe44b313d0b2c54d5ec82a7502b4b6492f6910/assets/compat.ini#L1409",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/region-diff.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-code-diff.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-battle-changes.md"
     ],
     "verifiedOn": "2026-12-30",
     "notes": "Release date has contemporary reporting and community corroboration. PPSSPP groups ULJM05029 with the game in its compatibility source. Complete file structure and executable revisions remain unverified."
@@ -228,8 +231,8 @@
     "language": "English",
     "executable": null,
     "fileStructure": null,
-    "gameplayDifferences": null,
-    "technicalDifferences": null,
+    "gameplayDifferences": "bof3x documents event-battle 0x1B end handling and an area 198/event 0x37 first-item word change. No original-game playthrough was performed here; see the PSP comparison notes.",
+    "technicalDifferences": "bof3x reports release-scoped EMI representation changes and a separate native PSP executable; its European presentation study distinguishes logical draw, intermediate frame and display rectangles. These are attributed reports, not independent local binary comparisons.",
     "toolCompatibility": "P-SPatchator historical notes name ULES-00193; runtime availability untested.",
     "modCompatibility": null,
     "portCompatibility": null,
@@ -237,7 +240,11 @@
     "sources": [
       "https://www.bofworld.com/sorties-breath-of-fire-iii",
       "https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html",
-      "https://github.com/hrydgard/ppsspp/blob/0dfe44b313d0b2c54d5ec82a7502b4b6492f6910/assets/compat.ini#L1409"
+      "https://github.com/hrydgard/ppsspp/blob/0dfe44b313d0b2c54d5ec82a7502b4b6492f6910/assets/compat.ini#L1409",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/region-diff.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-code-diff.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-battle-changes.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-widescreen.md"
     ],
     "verifiedOn": "2026-12-30",
     "notes": "Exact European release date unresolved: BOFWorld lists 2006-02-10; other contemporary/archived catalog leads report 2006-02-03. No date is chosen without market-specific evidence."

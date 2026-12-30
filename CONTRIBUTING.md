@@ -4,7 +4,7 @@ Contributions should make the guide more accurate, useful, and reproducible. Sta
 
 ## Choose the game scope
 
-The series index covers Breath of Fire I, II, III, IV, and V: Dragon Quarter. Current work focuses on III. The other games are "Not yet started." Identify the game before proposing a correction or resource. Never transfer III offsets, mechanics, matching counters, or tool compatibility to another game.
+The series index covers Breath of Fire I, II, III, IV, and V: Dragon Quarter. All five guides are in progress, with different amounts of verified source coverage. Identify the game before proposing a correction or resource. Never transfer III offsets, mechanics, matching counters, or tool compatibility to another game.
 
 Per-game prose, data and chapter numbering belong under `games/<game-id>/`. Shared site configuration and the game registry belong under root `data/`. Collect and check sources before publishing a guide for another game.
 
@@ -28,7 +28,7 @@ README credits come from the resource records. After adding or correcting an aut
 
 ## Edit canonical content
 
-- `games/<game-id>/docs/` holds original game prose and technical explanations; III is the current published scope.
+- `games/<game-id>/docs/` holds original game prose and technical explanations, with each game kept in its own namespace.
 - `games/<game-id>/data/resources/` holds resource facts used by the directory.
 - `games/<game-id>/data/releases/` holds consistently structured release records.
 - `games/<game-id>/data/research/` holds evidence records and candidate checks.
@@ -42,7 +42,7 @@ Generate tables and indexes from their authoritative records instead of maintain
 
 Retain published four-digit section IDs and anchors within each game namespace. Identify a section by both game and number when discussing cross-game changes; repeated numeric IDs in different games must not produce ambiguous links or search results. Add subsections inside the appropriate chapter block. Reserve an unused ID before creating a new section and check for duplicate IDs. Maintain chapter contents, related links, and a path back to the master index.
 
-Use concise headings, compact tables, plain English, checked commands, and precise technical terms. Use normal hyphens. Avoid decorative arrows, em dashes, promotional filler, oversized layouts, and repetitive introductions. Sources should support adjacent claims, with attribution to the original researcher.
+Use concise headings, compact tables, plain English, checked commands, and precise technical terms. Keep the GitHub guides compact and numbered. The website presents the same content with more comfortable text and spacing. Use normal hyphens. Avoid decorative arrows, em dashes, promotional filler, oversized layouts, and repetitive introductions. Sources should support adjacent claims, with attribution to the original researcher.
 
 ## Validate changes
 
@@ -57,7 +57,7 @@ npm run test:browser
 npm run check-links
 ```
 
-Build before checking generated links. Review the browser results at desktop and narrow widths, with keyboard navigation and visible focus. Confirm table overflow, section links, search terms and section numbers, resource filtering, themes, the series root index, the `bof3/` game namespace, and the Pages project base path. Read the plain-text guide when changing headings or generation.
+Build before checking generated links. Review the browser results at desktop and narrow widths, with keyboard navigation and visible focus. Confirm table overflow, section links, homepage search across all five games, game filters, additional results, resource filtering, themes, each game's separate navigation and search, and the Pages project base path. Read the plain-text guide when changing headings or generation.
 
 Network checks need interpretation. Report missing pages separately from access blocks, timeouts, or rate limits; keep dated results and do not remove a resource just because one request failed. Source verification remains a human research task in addition to automated checks.
 

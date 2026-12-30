@@ -1,0 +1,34 @@
+# [1200] Combat
+
+This initial combat reference covers one piece of existing US PlayStation research: combo connection checks. It is not a complete combat formula guide.
+
+## [1201] Combo connection thresholds
+
+Red Herring's [Success Rate note](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md) includes annotated US battle-overlay instructions. It identifies these threshold constants:
+
+| Connection check | Base threshold | Harmonic Ring modifier shown |
+| --- | --- | --- |
+| First attack to second | 85 | +10 |
+| Second attack to third | 75 | +10 |
+
+The note locates the constants at RAM 0x801B25E8 and 0x801B25D0, with the modifier at 0x801B2620. These addresses belong to a battle overlay. They are not offsets in every BWORLD file; the same overlay can occur at different offsets in different containers.
+
+## [1202] What the shown test establishes
+
+The annotated instruction sequence reduces the random result modulo 100, subtracts the threshold and extracts the sign bit. Its arithmetic test is therefore:
+
+    remainder < threshold
+
+Equality does not produce a negative result. The original note's displayed failure inequality omits equality, so this guide records the assembly-level distinction rather than repeating that incomplete inequality.
+
+The constants are commonly presented as 85% and 75% in the note. Those labels are useful shorthand, but this review did not establish the exact distribution of the generator's remainders, independence between checks, or all conditions for a combo to be attempted. Do not multiply the two nominal rates into a proven three-action success probability without those conditions. Source reading is not a measured combat experiment. [Original research and assembly](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md).
+
+## [1203] Player use and remaining research
+
+Harmonic Ring affects the documented connection threshold. That finding does not mean every selected action can participate in a combo, or that the ring overrides targeting, turn order, elements or skill-specific eligibility.
+
+Red Herring's [notes repository](../resources/index.md#0202) has broader battle, spell and equipment research. Future consolidation should preserve those individual sources and distinguish engine formulas from UI descriptions and port balance changes. Complete damage, turn order, status, enemy AI and regional comparisons remain open in this guide.
+
+Related: [save stat widths](../save-data/index.md#1902), [overlay identity](../technical/index.md#0603), [source credits](../credits/index.md).
+
+[Return to the master index](../master-index.md)

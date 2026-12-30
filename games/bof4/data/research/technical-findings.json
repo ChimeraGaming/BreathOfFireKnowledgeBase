@@ -1,0 +1,257 @@
+[
+  {
+    "id": "BOFIV-001",
+    "subject": "Indexed disc-file lookup",
+    "version": "PS1 US SLUS-01324",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Meta/File%20System.md"
+    ],
+    "observation": "Both collections identify a table of u32 starting LBAs at executable file offset 0x7AC10 and RAM address 0x80172C10. The Odin project's mapping lists 1009 file indices.",
+    "method": "Cross-read original community notes and pinned port documentation; no disc examined.",
+    "confidence": "High for agreement of cited research",
+    "limitations": [
+      "File offset and RAM address use different coordinate systems.",
+      "Count is the port's reported mapping, not an independent audit."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "SLUS_013.24; docs/disc-files.md",
+    "offset": "Executable file +0x7AC10",
+    "address": "PS1 RAM 0x80172C10"
+  },
+  {
+    "id": "BOFIV-002",
+    "subject": "EMI directory and payload alignment",
+    "version": "PS1 US SLUS-01324",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/emi_tools.py"
+    ],
+    "observation": "Odin notes describe a little-endian u32 count, MATH_TBL at +0x08, 16-byte entries from +0x10 and 0x800-aligned payloads. Red Herring's reader checks the signature and uses this arrangement but reads only the low 16 bits of count.",
+    "method": "Pinned documentation and reader source review.",
+    "confidence": "High for documented layout; width disagreement retained",
+    "limitations": [
+      "No container tested.",
+      "One tool's smaller read does not establish a 16-bit format limit."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/disc-files.md; bof_text_editor/emi_tools.py",
+    "offset": "EMI +0x00, +0x08, +0x10, +0x800"
+  },
+  {
+    "id": "BOFIV-003",
+    "subject": "Overlay addresses need resident identity",
+    "version": "PS1 US SLUS-01324",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/overlays.md",
+    "observation": "Multiple overlays reuse fixed RAM slots. The port identifies the resident overlay with its first-word global ID and a short function signature; map code occupies slot 0x801F0800.",
+    "method": "Pinned port architecture and overlay notes review.",
+    "confidence": "High for upstream implementation description",
+    "limitations": [
+      "No original runtime trace reproduced.",
+      "Overlay/function counts are not binary-matching coverage."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/overlays.md",
+    "address": "PS1 map overlay slot 0x801F0800"
+  },
+  {
+    "id": "BOFIV-004",
+    "subject": "Tiled texture data and contextual CLUTs",
+    "version": "PS1 US SLUS-01324",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md",
+    "observation": "Entry type 3 is described as tiled VRAM data with 32 by 32 halfwords per 2048-byte tile. The consumer chooses 4/8-bit texels and palette association; kind 0x80036400 identifies CLUT data in these notes.",
+    "method": "Pinned original reverse-engineering documentation review.",
+    "confidence": "Medium-high; source documentation only",
+    "limitations": [
+      "No image rendered or palette association independently established.",
+      "Do not infer a single texture-plus-palette pair from the container alone."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/disc-files.md"
+  },
+  {
+    "id": "BOFIV-005",
+    "subject": "Map-number to container relationship",
+    "version": "PS1 US SLUS-01324",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md",
+    "observation": "Documented map bits select M (0x1000), S (0x0200), D (0x0400) or E (0x0800), and the low byte selects the numbered AREA file. Example 0x0805 selects WORLD/AREAE005.EMI.",
+    "method": "Pinned port disc-file notes review.",
+    "confidence": "Medium-high; not independently reproduced",
+    "limitations": [
+      "Examples do not establish every bit combination or a complete map catalog."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "docs/disc-files.md"
+  },
+  {
+    "id": "BOFIV-006",
+    "subject": "Save size and XOR byte",
+    "version": "IV save files accepted by inspected PC/PS1 readers",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/bof4.rs",
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/memcard.ts",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md"
+    ],
+    "observation": "The Rust module accepts 0x1880-byte saves or 0x2000-byte blocks and checks byte 0x184F against the XOR of preceding bytes. Red Herring's checksum writer and Odin notes agree on the byte and range.",
+    "method": "Cross-read two reader/writer implementations and port notes.",
+    "confidence": "High for implementation agreement",
+    "limitations": [
+      "No actual save or game round-trip used.",
+      "XOR is an error check, not cryptographic authentication.",
+      "A raw memory card is a separate container; 0x2000 is one block."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/bof4.rs; src/utils/memcard.ts",
+    "function": "looks; checksum",
+    "offset": "Save-file byte 0x184F"
+  },
+  {
+    "id": "BOFIV-007",
+    "subject": "Seven character records and field widths",
+    "version": "IV save files accepted by inspected readers",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/bof4.rs",
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/loaders/loadCharacters.ts",
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/load.ts"
+    ],
+    "observation": "Both readers place seven 0x98-byte character records at save +0x180. Level is one byte at record +0x0A; EXP, HP and AP are little-endian u32 at +0x0C, +0x14 and +0x18; base PWR/DEF/AGL/WIS use u16 at +0x66/+0x68/+0x6A/+0x6C.",
+    "method": "Compare exact offsets in pinned Rust and TypeScript readers.",
+    "confidence": "High for reader agreement",
+    "limitations": [
+      "Data width does not establish a gameplay maximum.",
+      "Seven records do not mean seven active party slots.",
+      "No Japanese text encoding verified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/bof4.rs; src/utils/loaders/loadCharacters.ts",
+    "offset": "Save +0x180 + index*0x98"
+  },
+  {
+    "id": "BOFIV-008",
+    "subject": "Inventory categories and currency",
+    "version": "IV save files accepted by Universal Save Editor",
+    "source": "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/bof4.rs",
+    "observation": "The module reads Zenny at +0x5B4 and four inventory categories starting +0x5CC with 0x200-byte stride. Each category exposes 128 item-ID/quantity byte pairs.",
+    "method": "Pinned Rust parser review.",
+    "confidence": "High for implementation",
+    "limitations": [
+      "Unused bytes within each stride are not interpreted here.",
+      "UI size and input caps are not established engine limits.",
+      "No item list copied or edited save tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/fmt/bof4.rs",
+    "offset": "Save +0x5B4; +0x5CC + category*0x200"
+  },
+  {
+    "id": "BOFIV-009",
+    "subject": "Save base wording differs between notes and readers",
+    "version": "US-focused IV notes compared with save readers",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Field%20Party%20Data.md",
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/load.ts",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/bof4.rs"
+    ],
+    "observation": "Field Party Data states save +0x106, while both readers use complete-file +0x180 for the first character. The discrepancy is retained rather than merged into one offset.",
+    "method": "Cross-source documentary comparison.",
+    "confidence": "High that sources differ; cause unresolved",
+    "limitations": [
+      "Possible coordinate-origin or note error unresolved.",
+      "No claim is made that the note's RAM base 0x8011A94C is wrong."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Mechanics/Field Party Data.md; src/utils/load.ts",
+    "offset": "Note +0x106 versus complete-save +0x180",
+    "address": "Note's PS1 party RAM base 0x8011A94C"
+  },
+  {
+    "id": "BOFIV-010",
+    "subject": "PC DAT archive reader capabilities",
+    "version": "PC IV archives; exact release unspecified",
+    "source": "https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_86.java",
+    "observation": "Plugin_DAT_86 names Breath Of Fire 4 and PC. It derives directory count from first offset divided by 16, reads offset/length plus eight skipped bytes per row, and disables writing, replacement and renaming.",
+    "method": "Pinned Java plugin source review.",
+    "confidence": "High for plugin behavior",
+    "limitations": [
+      "No original PC/GOG/Steam archive tested.",
+      "The .DAT extension does not distinguish archives from saves.",
+      "Its rejection of a count of one is tool behavior, not a format impossibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/org/watto/ge/plugin/archive/Plugin_DAT_86.java",
+    "function": "read; getMatchRating"
+  },
+  {
+    "id": "BOFIV-011",
+    "subject": "Combo connection thresholds",
+    "version": "PS1 US per Red Herring's notes",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md",
+    "observation": "Documented instruction constants are 85 for first-to-second and 75 for second-to-third connection, with +10 when Harmonic Ring applies. The shown test extracts the sign of random modulo 100 minus threshold, so equality does not satisfy the negative test.",
+    "method": "Review original annotated assembly; distinguish constants from measured probabilities.",
+    "confidence": "Medium-high for cited assembly; no runtime reproduction",
+    "limitations": [
+      "The note's displayed failure inequality omits equality.",
+      "Exact RNG distribution, independence, eligibility rules and per-skill exceptions not established here.",
+      "Thresholds do not guarantee arbitrary actions can combo."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "Mechanics/Battle/Combos/Success Rate.md",
+    "address": "Documented US overlay RAM 0x801B25D0, 0x801B25E8, 0x801B2620"
+  },
+  {
+    "id": "BOFIV-012",
+    "subject": "Two distinct PS1 static recompilations",
+    "version": "US SLUS-01324; pinned project versions",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/README.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/README.md",
+      "https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/LICENSE",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/LICENSE"
+    ],
+    "observation": "rages4calm targets C++ with psxrecomp and PolyForm Noncommercial terms; plaught-armor targets Odin with ps-recomp and GPL-3.0. Both require the US PS1 game and recreate PlayStation hardware around translated code.",
+    "method": "Review pinned READMEs, architecture notes and license texts.",
+    "confidence": "High for declared architecture and terms",
+    "limitations": [
+      "No builds or game sessions executed.",
+      "Neither is the official Windows port or evidence of complete matching source decompilation.",
+      "Do not transfer platform test claims or optional modifications between them."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-013",
+    "subject": "Separate current Windows distributions",
+    "version": "Official GOG 2025 and Steam 2026 editions",
+    "source": [
+      "https://www.gog.com/en/game/breath_of_fire_iv",
+      "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/"
+    ],
+    "observation": "GOG edition 1.0 is dated April 24, 2025; Steam lists April 1, 2026. Published DRM descriptions differ; common executable identity is not established.",
+    "method": "Official product metadata and GOG changelog review.",
+    "confidence": "High for storefront statements",
+    "limitations": [
+      "No game download, executable hash or patch comparison.",
+      "GOG's historical 2003 product date is not its edition launch."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-014",
+    "subject": "High EMI destination is not a sufficient code test",
+    "version": "US IV overlay extractor at pinned Odin port source",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/emi_extract.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md"
+    ],
+    "observation": "The EMI overview uses address >=0x80000000 as code shorthand, but also documents CLUT kind 0x80036400. Actual emi_extract checks the high address and is_code, which examines return instructions or an overlay header. Address range alone therefore does not describe the extractor classification.",
+    "method": "Compare exact extractor implementation with its format overview.",
+    "confidence": "High for source-level distinction",
+    "limitations": [
+      "The extractor uses a heuristic; it is not a complete native EMI type specification.",
+      "No container or extracted code was processed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "tools/emi_extract.odin; docs/disc-files.md",
+    "function": "emi_extract; is_code"
+  }
+]

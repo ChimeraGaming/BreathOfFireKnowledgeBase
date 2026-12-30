@@ -3,7 +3,7 @@ import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 import Ajv from 'ajv';
 import MarkdownIt from 'markdown-it';
-import {root, gameRoot, readJSON, readGameJSON, walk, resources as loadResources, findings as loadFindings, basePath} from './lib.mjs';
+import {root, gameDirectory, readJSON, readGameJSON, walk, resources as loadResources, findings as loadFindings, basePath} from './lib.mjs';
 import {syncReadmeCredits} from './credits.mjs';
 
 export function isCalendarDate(value) {
@@ -144,7 +144,7 @@ const decodeAttribute = value => value.replace(/&(?:amp|quot|apos|lt|gt|#39|#x[0
   return Number.isFinite(code) && code <= 0x10ffff ? String.fromCodePoint(code) : entity;
 });
 
-export function validateReferences({htmlPages, files, entries = [], base, origin, chapters = [], masterPage = 'master-index.html', searchBase = base}) {
+export function validateReferences({htmlPages, files, entries = [], base, origin, chapters = [], masterPage = 'master-index.html', searchBase = base, searchPage = 'search.html', checkPageLinks = true}) {
   const errors = [], idsByPage = new Map();
   let checked = 0;
   for (const [file, html] of htmlPages) {
@@ -182,14 +182,17 @@ export function validateReferences({htmlPages, files, entries = [], base, origin
     if (!files.has(target)) { errors.push(`${label}: missing local target ${target}`); return; }
     if (anchor && target.endsWith('.html') && !idsByPage.get(target)?.has(anchor)) errors.push(`${label}: missing anchor ${target}#${anchor}`);
   }
-  for (const [file, html] of htmlPages) {
+  if(checkPageLinks) for (const [file, html] of htmlPages) {
     for (const tag of html.matchAll(/<[a-z][^>]*>/gi)) for (const match of tag[0].matchAll(/(?:^|\s)(?:href|src)\s*=\s*(["'])(.*?)\1/gi)) check(match[2], file, `${file}: ${match[2]}`);
   }
   for (const [index, entry] of entries.entries()) {
     if (!entry || ['title','context','url','text'].some(key => typeof entry[key] !== 'string' || !entry[key].trim())) errors.push(`search-index/${index}: missing text fields`);
     else {
-      if (!entry.url.startsWith(searchBase)) errors.push(`search-index/${index}: target escapes game search scope`);
-      check(entry.url, 'bof3/search.html', `search-index/${index}`, true);
+      try {
+        const normalized = new URL(decodeAttribute(entry.url), `${localOrigin}${base}${searchPage}`);
+        if (!normalized.pathname.startsWith(searchBase)) errors.push(`search-index/${index}: target escapes game search scope`);
+      } catch { /* The reference check below reports malformed URLs. */ }
+      check(entry.url, searchPage, `search-index/${index}`, true);
     }
   }
   const masterIds = idsByPage.get(masterPage);
@@ -197,56 +200,130 @@ export function validateReferences({htmlPages, files, entries = [], base, origin
   return {errors, checked};
 }
 
+export function validateAggregateSearch({entries,games,base,origin,gameIndexes=new Map(),manifest}) {
+  if(!Array.isArray(entries))return ['site search-index: must be an array'];
+  const errors=[],published=games.filter(game=>game.guide),byId=new Map(published.map(game=>[game.id,game]));
+  const localOrigin=new URL(origin).origin;
+  for(const [index,entry] of entries.entries()){
+    const label=`site search-index/${index}`;
+    if(!entry||['title','context','url','text'].some(key=>typeof entry[key]!=='string'||!entry[key].trim())){
+      errors.push(`${label}: missing text fields`);continue;
+    }
+    let target,pathname;
+    try{
+      target=new URL(decodeAttribute(entry.url),`${localOrigin}${base}search.html`);
+      pathname=path.posix.normalize(decodeURIComponent(target.pathname));
+    }catch{errors.push(`${label}: malformed target`);continue;}
+    if(target.origin!==localOrigin||!pathname.startsWith(base))errors.push(`${label}: target must stay within the website`);
+    if(Object.hasOwn(entry,'gameId')){
+      const game=byId.get(entry.gameId);
+      if(!game){errors.push(`${label}: unknown or unpublished gameId`);continue;}
+      if(entry.gameName!==game.name)errors.push(`${label}: gameName differs from the game registry`);
+      if(!entry.context.startsWith(game.name+' / '))errors.push(`${label}: context must identify its game`);
+      if(typeof entry.keywords!=='string'||!entry.keywords.trim())errors.push(`${label}: missing game search keywords`);
+      if(!pathname.startsWith(`${base}${game.id}/`))errors.push(`${label}: target escapes its game namespace`);
+    }else{
+      if(Object.hasOwn(entry,'gameName'))errors.push(`${label}: gameName requires gameId`);
+      if(games.some(game=>pathname.startsWith(`${base}${game.id}/`)))errors.push(`${label}: game target is missing gameId`);
+    }
+  }
+  const signature=entry=>JSON.stringify([entry.title,entry.context,entry.url,entry.text,entry.summary??null]);
+  for(const game of published){
+    const local=gameIndexes.get(game.id);
+    if(!Array.isArray(local))continue;
+    const aggregate=entries.filter(entry=>entry?.gameId===game.id);
+    if(aggregate.length!==local.length)errors.push(`site search-index/${game.id}: entry count differs from game search index`);
+    const expected=local.map(entry=>signature({...entry,context:`${game.name} / ${entry.context}`})).sort();
+    const actual=aggregate.map(signature).sort();
+    if(JSON.stringify(expected)!==JSON.stringify(actual))errors.push(`site search-index/${game.id}: content differs from game search index`);
+    if(manifest&&manifest.games?.find(row=>row.id===game.id)?.searchEntries!==local.length)errors.push(`${game.id}: stale manifest searchEntries count`);
+  }
+  if(manifest&&manifest.searchEntries!==entries.length)errors.push('build-manifest: stale aggregate searchEntries count');
+  return errors;
+}
+
 export async function validateRepository({outputDirectory = path.join(root, 'dist'), expectedBase} = {}) {
-  const researchFiles = await walk(path.join(gameRoot, 'data/research'), '.json');
-  const candidates = (await Promise.all(researchFiles.filter(file => path.basename(file).startsWith('candidates-')).map(async file => JSON.parse((await fs.readFile(file, 'utf8')).replace(/^\uFEFF/, ''))))).flat();
-  const data = {site:await readJSON('data/site.json'), games:await readJSON('data/games.json'), chapters:await readGameJSON('data/chapters.json'), resources:await loadResources(), releases:await readGameJSON('data/releases/releases.json'), findings:await loadFindings(), candidates};
-  const errors = validateData(data);
+  const site=await readJSON('data/site.json'),games=await readJSON('data/games.json');
+  const errors=validateData({site,games,chapters:[],resources:[],releases:[],findings:[],candidates:[]});
+  const datasets=[],sources=[];
   try{if(!await syncReadmeCredits({check:true}))errors.push('README credits are out of date. Run npm run credits.');}
   catch(error){errors.push(`README credits: ${error.message}`);}
-  for (const game of data.games) {
-    try {
-      const directory = path.resolve(root, game.directory);
-      if (!directory.startsWith(path.join(root, 'games') + path.sep) || !(await fs.stat(directory)).isDirectory()) errors.push(`games/${game.id}: source directory is missing or unsafe`);
-      const readme = await fs.readFile(path.join(directory, 'README.md'), 'utf8');
-      if (!readme.includes(game.name)) errors.push(`games/${game.id}: README does not identify the registered game`);
-    } catch { errors.push(`games/${game.id}: missing source directory or README`); }
+  for(const game of games){
+    let directory;
+    try{
+      directory=gameDirectory(game.id);
+      const readme=await fs.readFile(path.join(directory,'README.md'),'utf8');
+      if(!readme.includes(game.name))errors.push(`games/${game.id}: README does not identify the registered game`);
+      sources.push({file:`${game.directory}/README.md`,source:readme});
+    }catch(error){errors.push(`games/${game.id}: missing or unsafe source directory/README`);continue;}
+    if(!game.guide)continue;
+    try{
+      const researchFiles=await walk(path.join(directory,'data/research'),'.json');
+      const candidates=(await Promise.all(researchFiles.filter(file=>path.basename(file).startsWith('candidates-')).map(async file=>JSON.parse((await fs.readFile(file,'utf8')).replace(/^\uFEFF/,''))))).flat();
+      const data={site,games,chapters:await readGameJSON('data/chapters.json',game.id),resources:await loadResources(game.id),releases:await readGameJSON('data/releases/releases.json',game.id),findings:await loadFindings(game.id),candidates};
+      errors.push(...validateData(data).map(error=>`${game.id}: ${error}`));
+      const pages=await Promise.all((await walk(path.join(directory,'docs'),'.md')).map(async file=>({file:path.relative(path.join(directory,'docs'),file).replaceAll('\\','/'),source:(await fs.readFile(file,'utf8')).replace(/^\uFEFF/,'')})));
+      errors.push(...validateDocumentation(pages,data.chapters).map(error=>`${game.id}: ${error}`));
+      sources.push(...pages.map(page=>({...page,file:`${game.directory}/docs/${page.file}`})));
+      datasets.push({game,data,pages});
+    }catch(error){errors.push(`${game.id}: cannot read published guide data: ${error.message}`);}
   }
-  const pages = await Promise.all((await walk(path.join(gameRoot, 'docs'), '.md')).map(async file => ({file:path.relative(path.join(gameRoot, 'docs'), file).replaceAll('\\', '/'), source:(await fs.readFile(file, 'utf8')).replace(/^\uFEFF/, '')})));
-  errors.push(...validateDocumentation(pages, data.chapters));
-  const repositoryMarkdown = ['README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'SECURITY.md', ...data.games.map(game => `${game.directory}/README.md`)];
-  const sources = pages.map(page => ({...page, file:`games/bof3/docs/${page.file}`}));
-  for (const file of repositoryMarkdown) {
-    try { sources.push({file, source:await fs.readFile(path.join(root, file), 'utf8')}); }
-    catch { errors.push(`${file}: required repository documentation is missing`); }
+  for(const file of ['README.md','AGENTS.md','CONTRIBUTING.md','SECURITY.md']){
+    try{sources.push({file,source:await fs.readFile(path.join(root,file),'utf8')});}
+    catch{errors.push(`${file}: required repository documentation is missing`);}
   }
-  const sourceLinks = await validateSourceLinks(sources);
+  const sourceLinks=await validateSourceLinks(sources);
   errors.push(...sourceLinks.errors);
-  const base = basePath(expectedBase ?? process.env.BASE_PATH ?? data.site.basePath);
-  const gameBase = `${base}bof3/`;
-  let manifest, allOutput, entries;
-  try {
-    manifest = JSON.parse(await fs.readFile(path.join(outputDirectory, 'build-manifest.json'), 'utf8'));
-    entries = JSON.parse(await fs.readFile(path.join(outputDirectory, 'bof3/search-index.json'), 'utf8'));
-    allOutput = await walk(outputDirectory, '');
-  } catch (error) { return {errors:[...errors, `Generated output unavailable: ${error.message}. Run npm run build first.`], checked:0}; }
-  if (manifest.base !== base) errors.push(`build-manifest: base ${manifest.base} differs from expected ${base}`);
-  if (manifest.gameBase !== gameBase) errors.push(`build-manifest: game base ${manifest.gameBase} differs from expected ${gameBase}`);
-  if (manifest.version !== data.site.version) errors.push('build-manifest: version differs from source');
-  for (const [field, values] of [['resources', data.resources], ['releases', data.releases], ['findings', data.findings]]) if (manifest[field] !== values.length) errors.push(`build-manifest: stale ${field} count`);
-  const sourceRoutes = new Set(['index.html', ...pages.map(page => `bof3/${page.file.replace(/\.md$/, '.html')}`)]);
-  for (const route of manifest.pages ?? []) if (route !== '404.html' && !sourceRoutes.has(route)) errors.push(`build-manifest: page without source ${route}`);
-  for (const route of sourceRoutes) if (!manifest.pages?.includes(route)) errors.push(`build-manifest: missing source page ${route}`);
-  const files = new Set(allOutput.map(file => path.relative(outputDirectory, file).replaceAll('\\', '/')));
-  for (const game of data.games) if (game.guide && !files.has(game.guide)) errors.push(`games/${game.id}: registered guide has no generated output`);
-  const htmlPages = new Map(await Promise.all(allOutput.filter(file => file.endsWith('.html')).map(async file => [path.relative(outputDirectory, file).replaceAll('\\', '/'), await fs.readFile(file, 'utf8')])));
-  const references = validateReferences({htmlPages, files, entries, base, origin:data.site.origin, chapters:data.chapters, masterPage:'bof3/master-index.html', searchBase:gameBase});
+  const base=basePath(expectedBase??process.env.BASE_PATH??site.basePath);
+  let manifest,allOutput;
+  try{
+    manifest=JSON.parse(await fs.readFile(path.join(outputDirectory,'build-manifest.json'),'utf8'));
+    allOutput=await walk(outputDirectory,'');
+  }catch(error){return {errors:[...errors,`Generated output unavailable: ${error.message}. Run npm run build first.`],checked:0};}
+  if(manifest.base!==base)errors.push(`build-manifest: base ${manifest.base} differs from expected ${base}`);
+  if(manifest.version!==site.version)errors.push('build-manifest: version differs from source');
+  const totals=Object.fromEntries(['resources','releases','findings','candidates'].map(field=>[field,datasets.reduce((count,{data})=>count+data[field].length,0)]));
+  for(const field of ['resources','releases','findings'])if(manifest[field]!==totals[field])errors.push(`build-manifest: stale ${field} count`);
+  const sourceRoutes=new Set(['index.html','search.html',...datasets.flatMap(({game,pages})=>pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`))]);
+  for(const route of manifest.pages??[])if(!sourceRoutes.has(route))errors.push(`build-manifest: page without source ${route}`);
+  for(const route of sourceRoutes)if(!manifest.pages?.includes(route))errors.push(`build-manifest: missing source page ${route}`);
+  const expectedIds=datasets.map(({game})=>game.id).sort(),actualIds=(manifest.games??[]).map(game=>game.id).sort();
+  if(JSON.stringify(expectedIds)!==JSON.stringify(actualIds))errors.push('build-manifest: published game list differs from source');
+  const files=new Set(allOutput.map(file=>path.relative(outputDirectory,file).replaceAll('\\','/')));
+  for(const file of ['index.html','search.html'])if(!files.has(file))errors.push(`Website is missing ${file}`);
+  for(const game of games)if(game.guide&&!files.has(game.guide))errors.push(`games/${game.id}: registered guide has no generated output`);
+  const htmlPages=new Map(await Promise.all(allOutput.filter(file=>file.endsWith('.html')).map(async file=>[path.relative(outputDirectory,file).replaceAll('\\','/'),await fs.readFile(file,'utf8')])));
+  const references=validateReferences({htmlPages,files,base,origin:site.origin});
   errors.push(...references.errors);
-  if (!files.has('.nojekyll')) errors.push('GitHub Pages output is missing .nojekyll');
-  const guide = await fs.readFile(path.join(outputDirectory, 'bof3/guide.txt'), 'utf8');
-  if (/<!--\s*[\w-]+\s*-->/.test(guide)) errors.push('bof3/guide.txt: unresolved build directive');
-  if (hasHTMLTags(guide)) errors.push('bof3/guide.txt: raw HTML remains in the plain-text guide');
-  return {errors, checked:references.checked, sourceLinks:sourceLinks.checked, pages:htmlPages.size, resources:data.resources.length, releases:data.releases.length, findings:data.findings.length, candidates:candidates.length};
+  let checked=references.checked;
+  const gameIndexes=new Map();
+  for(const {game,data,pages} of datasets){
+    const gameBase=`${base}${game.id}/`,summary=manifest.games?.find(row=>row.id===game.id);
+    if(summary?.base!==gameBase)errors.push(`${game.id}: manifest game base differs from source`);
+    for(const field of ['resources','releases','findings'])if(summary?.[field]!==data[field].length)errors.push(`${game.id}: stale manifest ${field} count`);
+    const expectedPages=pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`).sort();
+    if(JSON.stringify([...(summary?.pages??[])].sort())!==JSON.stringify(expectedPages))errors.push(`${game.id}: manifest page list differs from source`);
+    try{
+      const entries=JSON.parse(await fs.readFile(path.join(outputDirectory,game.id,'search-index.json'),'utf8'));
+      if(!Array.isArray(entries))throw Error('search index must be an array');
+      gameIndexes.set(game.id,entries);
+      const scoped=validateReferences({htmlPages,files,entries,base,origin:site.origin,chapters:data.chapters,masterPage:`${game.id}/master-index.html`,searchBase:gameBase,searchPage:`${game.id}/search.html`,checkPageLinks:false});
+      errors.push(...scoped.errors.map(error=>`${game.id}: ${error}`));checked+=scoped.checked;
+      const guide=await fs.readFile(path.join(outputDirectory,game.id,'guide.txt'),'utf8');
+      if(/<!--\s*[\w-]+\s*-->/.test(guide))errors.push(`${game.id}/guide.txt: unresolved build directive`);
+      if(hasHTMLTags(guide))errors.push(`${game.id}/guide.txt: raw HTML remains in the plain-text guide`);
+    }catch(error){errors.push(`${game.id}: missing search index or plain-text guide: ${error.message}`);}
+  }
+  try{
+    const entries=JSON.parse(await fs.readFile(path.join(outputDirectory,'search-index.json'),'utf8'));
+    errors.push(...validateAggregateSearch({entries,games,base,origin:site.origin,gameIndexes,manifest}));
+    if(Array.isArray(entries)){
+      const aggregate=validateReferences({htmlPages,files,entries,base,origin:site.origin,searchPage:'search.html',checkPageLinks:false});
+      errors.push(...aggregate.errors.map(error=>`site: ${error}`));checked+=aggregate.checked;
+    }
+  }catch(error){errors.push(`Website search index unavailable: ${error.message}`);}
+  if(!files.has('.nojekyll'))errors.push('GitHub Pages output is missing .nojekyll');
+  return {errors:[...new Set(errors)],checked,sourceLinks:sourceLinks.checked,pages:htmlPages.size,...totals,games:datasets.map(({game,data,pages})=>({id:game.id,pages:pages.length,resources:data.resources.length,findings:data.findings.length}))};
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {

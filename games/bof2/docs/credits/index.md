@@ -1,0 +1,49 @@
+# [2900] Credits and References
+
+## [2901] Original creators and researchers
+
+| Creator | Work used in this guide |
+| --- | --- |
+| Capcom | Original Breath of Fire II and its game data; rights remain with their owners |
+| rages4calm and contributors | USA SNES disassembly, table/scene research, reported rebuild validation and separate native recompilation |
+| Azarem / GaiaLabs | Gaia core credited by the disassembly |
+| abyssonym | Painsong randomizer, source table layouts and reproducibility notes |
+| Omquark | Personal technical notes and emulator Lua scripts |
+| Ryusui / Watercrown Productions | English retranslation, version history, input requirements and full contributor readme |
+| d4s and Team BOF2 | German overhaul underlying Ryusui's English work |
+| Tony Hedstrom / The Code Hut | SNES/GBA editor and original dated update notes |
+| Lucasifium | Universal Save Editor, declarative SNES/GBA layouts and parser |
+| Almar's Guides | Action Replay address facts explicitly credited in the save editor's third-party notices |
+| asilverthorn | BoF2 Patcher source and input validator; its FF6 Worlds Collide framework relationship is described by the repository |
+| Nintendo | Original Japanese GBA catalogue |
+| Jonathan Metts / Nintendo World Report | Contemporary GBA hands-on preview |
+| Martin Korth / no$gba | GBATEK hardware documentation |
+| StarryKnights; Ben Siron | Earlier GameFAQs research credited by the disassembly's provenance; original pages inaccessible in this review |
+
+The linked translation readme and upstream project credits name additional testers, contributors and patch authors. Listing a host does not replace credit to the creator. [Disassembly provenance](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md), [native credits](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md), [translation credits](https://watercrown.info/media/readme_bof2.txt), [save editor notices](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md).
+
+## [2902] License boundaries
+
+Original prose and structured summaries in this knowledge base follow the repository's own license. Third-party material keeps its own terms:
+
+| Work | Inspected terms |
+| --- | --- |
+| Disassembly | GPL-3.0 and a separate Gaia attribution notice |
+| Omquark repository | GNU AGPL v3 |
+| Universal Save Editor | GPL-3.0-or-later |
+| SNES Recomp project source | PolyForm Noncommercial 1.0.0; framework/dependency terms separate |
+| asilverthorn's root LICENSE | MIT; bundled patches and additional notices separate |
+| Painsong | No top-level license located in inspected root |
+| Ryusui patch | Readme's conditional redistribution permission |
+| Code Hut documents/programs | Author rights statement; no general reuse permission established |
+| Game assets, commercial text and other guides | Not licensed by this knowledge base |
+
+This guide links to original work and writes original summaries. It does not redistribute game images, proprietary assets, patch payloads, protected audio, full third-party guides or third-party source implementations.
+
+## [2903] Reviewed reference records
+
+<!-- credits -->
+
+[Resource directory](../resources/index.md) | [Research register](../research/index.md) | [Return to master index](../master-index.md)
+
+[Licensing scope and complete terms](../licensing.md)

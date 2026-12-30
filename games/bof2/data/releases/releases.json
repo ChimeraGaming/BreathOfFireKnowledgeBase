@@ -1,0 +1,80 @@
+[
+  {
+    "id": "bof2-snes-usa",
+    "name": "Breath of Fire II (USA)",
+    "platform": "SNES",
+    "region": "North America",
+    "releaseDate": null,
+    "publisher": "Capcom",
+    "developer": null,
+    "serial": null,
+    "revision": "Internal version byte 0x00 in the documented input; commercial revision designation not independently established",
+    "language": "English",
+    "executable": "65816 cartridge code; headerless SHA-256 fede9d4aec8c35ed11e2868c3c517bce53ee3e6af724085c92500e99e43e63de",
+    "fileStructure": "HiROM, 0x300000 bytes; internal header at file 0xFFC0; no external copier prefix in this identity",
+    "gameplayDifferences": null,
+    "technicalDifferences": "Addresses in the current exact ROM-table notes are scoped to this input, not GBA or other regions.",
+    "toolCompatibility": "Painsong README, asilverthorn validator and native identity identify this input; no local execution.",
+    "modCompatibility": "Ryusui v1.2b readme requires unheadered USA input; patch operation untested here.",
+    "portCompatibility": "BreathOfFire2SNESRecomp declares this plain unpatched USA input; v0.5.15 release metadata inspected.",
+    "decompCompatibility": "rages4calm disassembly reports a byte-identical rebuild of this exact image.",
+    "notes": "Release date, serial and developer metadata not independently established in this survey. Digests and header fields are source observations.",
+    "sources": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/README",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/rom_identity.txt",
+      "https://watercrown.info/media/readme_bof2.txt"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "bof2-gba-japan",
+    "name": "Breath of Fire II: Shimei no Ko (Japan)",
+    "platform": "GBA",
+    "region": "Japan",
+    "releaseDate": "2001-12-21",
+    "publisher": "Capcom",
+    "developer": null,
+    "serial": null,
+    "revision": null,
+    "language": null,
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": null,
+    "technicalDifferences": null,
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "notes": "Date and publisher confirmed by Nintendo's official catalogue. No serial, revision, executable identity or regional tool/save compatibility established here.",
+    "sources": [
+      "https://www.nintendo.co.jp/n08/before/01_1012.html"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "bof2-gba-north-america",
+    "name": "Breath of Fire II (North America)",
+    "platform": "GBA",
+    "region": "North America",
+    "releaseDate": "2002-04-16",
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "serial": null,
+    "revision": null,
+    "language": null,
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": "Jonathan Metts' 2002 hands-on account describes item trading and quick save. No exact reward-multiplier claim adopted.",
+    "technicalDifferences": null,
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "notes": "Date, developer and publisher are secondary Nintendo World Report game metadata, not an original release manifest. Serial, revision, language set and executable identity remain unverified.",
+    "sources": [
+      "https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance"
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

@@ -1,0 +1,39 @@
+# [2500] Research and Discoveries
+
+A bounded technical survey of Breath of Fire II. Existing findings belong to their original researchers. This register distinguishes source observations, upstream test reports and missing evidence.
+
+## [2501] What was reviewed
+
+| Source family | Scope |
+| --- | --- |
+| Disassembly and byte-accounting research | Pinned rages4calm source documentation, ROM map, structure legend, scene tables and validation |
+| Original modding code | abyssonym's Painsong tables/routine and asilverthorn's patcher/validator |
+| Exploratory research | Omquark's personal notes and actual Lua memory operations |
+| Save-format implementation | Lucasifium's SNES/GBA tables, grammar/parser, Cargo license and research credits |
+| Original author sites | Tony Hedstrom's editor pages; Ryusui's translations page, blog and readme |
+| Platform/release references | Nintendo Japan catalogue, Jonathan Metts' contemporary GBA preview and Martin Korth's GBATEK |
+| Native project | Pinned host/build source, license, declared input, coverage report and release metadata |
+
+Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
+
+## [2502] Finding register
+
+<!-- findings -->
+
+## [2503] Open questions
+
+| Gap | What would resolve it |
+| --- | --- |
+| Regional/revision identity | Original release records and independently checked image manifests; exact serial/revision association |
+| GBA ROM structures | Original research or source with regional input identity and file/bus address distinctions |
+| Save correctness | Authorized, version-identified fixtures and existing researcher tests for slots, sums, quick save and flags |
+| Scene semantics | Loader/caller evidence for uncertain fields, collision, events and shared layout relationships |
+| Encounter-base discrepancy | Compare Omquark's `0xC55660` with the later catalogue's `0xC55668` against the relevant routine |
+| Shaman index conventions | Trace index bases and every bonus calculation before treating a Lua estimate as the game formula |
+| Full native-port fidelity | Broader upstream playthrough and interpreter/native comparisons with exclusions stated |
+| Patch combinations | Authors' compatibility documentation and versioned evidence for the exact order and input |
+| Commercial release coverage | More primary regional dates, serials and revision histories |
+
+The original Data Crystal game page, GameFAQs thread/handbook, ROMhacking.net editor page, Neoseeker guide and SNESdev pages were not readable through the available retrieval route. Their URLs and access observations remain in the internal candidate ledger. A retrieval failure does not establish that a resource is permanently dead. Useful leads named by inspected upstream provenance are credited as indirect sources, not published as independently verified guides.
+
+[Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

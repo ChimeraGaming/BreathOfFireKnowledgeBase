@@ -1,0 +1,47 @@
+[
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire",
+    "canonicalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire",
+    "result": "Inaccessible through research tool",
+    "statusCode": null,
+    "reason": "Game page could not be read through the research tool; no HTTP status returned.",
+    "checkedOn": "2026-12-30",
+    "method": "In-chat web open; no original game or patch download."
+  },
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire/ROM_map",
+    "canonicalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire/ROM_map",
+    "result": "Inaccessible through research tool",
+    "statusCode": null,
+    "reason": "ROM map could not be read; offsets were not inferred from search snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "In-chat web open; no original game or patch download."
+  },
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire/RAM_map",
+    "canonicalUrl": "https://datacrystal.tcrf.net/wiki/Breath_of_Fire/RAM_map",
+    "result": "Inaccessible through research tool",
+    "statusCode": null,
+    "reason": "RAM map could not be read; no retail memory map verified.",
+    "checkedOn": "2026-12-30",
+    "method": "In-chat web open; no original game or patch download."
+  },
+  {
+    "originalUrl": "https://snes.nesdev.org/wiki/LoROM",
+    "canonicalUrl": "https://snes.nesdev.org/wiki/LoROM",
+    "result": "Inaccessible through research tool",
+    "statusCode": null,
+    "reason": "Platform page could not be read through the research tool.",
+    "checkedOn": "2026-12-30",
+    "method": "In-chat web open; no original game or patch download."
+  },
+  {
+    "originalUrl": "https://retrohackers.net/hack-details.php?id=7597",
+    "canonicalUrl": "https://retrohackers.net/hack-details.php?id=7597",
+    "result": "Inaccessible through research tool",
+    "statusCode": null,
+    "reason": "Direct listing access failed; original Definitive Edition package/instructions not inspected.",
+    "checkedOn": "2026-12-30",
+    "method": "In-chat web open; no original game or patch download."
+  }
+]

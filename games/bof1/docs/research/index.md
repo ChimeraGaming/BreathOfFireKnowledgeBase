@@ -1,0 +1,32 @@
+# [2500] Research and Discoveries
+
+Initial Breath of Fire I technical survey, checked 30 December 2026. Findings credit existing researchers and preserve the platform/version boundaries of their work.
+
+[Coverage](#2501) | [Findings](#2502) | [Gaps](#2503)
+
+## [2501] Survey coverage
+
+| Source family | Inspected material | Result |
+| --- | --- | --- |
+| Disassembly/decompilation | Three GBA repositories, target descriptions, Makefiles, linker/startup/SRAM source | Separate European and USA targets; no independent matching run |
+| Native recompilation | SNES and GBA repositories, build documents, execution/translation contracts | Different requirements, execution models and licenses |
+| Editors/randomizers | Tony Hedstrom's original site; Pelador and vinheim3 source | Version-specific editor descriptions and an item-record consumer |
+| Save formats | Lucasifium's two game tables and parser | Distinct SNES/GBA structures and additive checksums |
+| Patches/translations | Accessible listings, mirrors and port documentation | Rewrite/rebalance/translation distinctions; no applied patches |
+| Player/platform references | RRPG, Almar's Guides and gbadoc | External walkthrough and memory references; no copied guides |
+
+No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
+
+## [2502] Evidence records
+
+<!-- findings -->
+
+## [2503] Gaps and access barriers
+
+Data Crystal's game/ROM/RAM pages and the SNESdev LoROM page could not be read through the research tool. Those attempts are retained in the candidate ledger, with unknown HTTP status where none was returned. They are not treated as confirmed public resources.
+
+A dedicated SNES disassembly, complete ROM/RAM maps, release catalogues, map/collision/animation formats, event opcodes and quest flags still need direct source evidence. Several translations are known only through another project's integration notes. Definitive Edition's original instructions were not inspected. These are open questions, not claims that the work does not exist.
+
+The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
+
+[Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

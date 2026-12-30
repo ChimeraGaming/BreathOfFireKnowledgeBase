@@ -1,0 +1,40 @@
+[
+  {
+    "id": "glitcheddragon-data-doc",
+    "name": "BoF3 Data Documentation",
+    "author": "GlitchedDragon-dev",
+    "originalUrl": "https://glitcheddragon-dev.github.io/BoF3-Data-Doc/",
+    "canonicalUrl": "https://glitcheddragon-dev.github.io/BoF3-Data-Doc/",
+    "category": "Technical documentation",
+    "versions": [
+      "Breath of Fire III PlayStation; exact region/revision unspecified"
+    ],
+    "platforms": [
+      "Web",
+      "mdbook source"
+    ],
+    "description": "Separate community research on EMI, overlays, textures, palettes and status portraits. The pages explicitly identify their work as incomplete.",
+    "verification": "partial",
+    "status": "Source snapshot reviewed",
+    "lastUpdate": null,
+    "license": "No reuse license found in the inspected source tree.",
+    "downloads": null,
+    "sourceCode": "https://github.com/GlitchedDragon-dev/BoF3-Data-Doc",
+    "documentation": "https://glitcheddragon-dev.github.io/BoF3-Data-Doc/",
+    "limitations": [
+      "Some texture-width and strip descriptions need comparison with newer loader evidence.",
+      "The 2025-04-09 source commit is not a release date or proof of current maintenance.",
+      "No pictures, game data or implementation snippets copied."
+    ],
+    "related": [
+      "bof3-wiki",
+      "bof3-tools"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/GlitchedDragon-dev/BoF3-Data-Doc/blob/c700f9b55000ed681917941f008745abd61d0124/README.md",
+      "https://github.com/GlitchedDragon-dev/BoF3-Data-Doc/blob/c700f9b55000ed681917941f008745abd61d0124/src/DataStructures/3_TextureAndPalette.md",
+      "https://github.com/GlitchedDragon-dev/BoF3-Data-Doc/tree/c700f9b55000ed681917941f008745abd61d0124"
+    ]
+  }
+]

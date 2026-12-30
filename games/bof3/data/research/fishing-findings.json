@@ -1,0 +1,188 @@
+[
+  {
+    "id": "FISH-001",
+    "subject": "Rod fields govern distinct casting and cursor operations",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L538",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L654",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L1030",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/fishing.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Equipment.md"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c; src/overlays/area/area030/04/data.c; include/area/fishing.h; include/game/item.h",
+    "function": "Fishing_CastGaugeSweep; Fishing_LureCast; Fishing_ReelGaugeUpdate",
+    "observation": "The rod table gives independent cast-step/sweep, range, cursor size, signed cursor speeds and failure-counter thresholds. Gauge sweep modes reflect, wrap or use changing velocity. Launch distance is floor(range_byte*power/255)+8 and target y subtracts distance<<15. A zero cursor-size byte still gives a 24-unit band; sizes 1 and 2 give 32 and 40.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "Range-byte comments and source-coordinate displacement are not a demonstrated physical-metre conversion.",
+      "Cast-bar or cursor speed is not automatically caught-fish travel speed.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FISH-002",
+    "subject": "Lure velocities, type fields and bottom-snag gates",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L4275",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Lure.md"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.h; src/overlays/area/area030/04/data.c; src/overlays/area/area030/04/area030_04.c",
+    "function": "FishingTarget; Fishing_WaitInput; Fishing_LureFloat",
+    "observation": "The local FishingTarget declaration and assertions place three signed 32-bit 16.16 velocities at +0,+4,+8 in a 20-byte row. Idle, reel and sideways branches select different values. Type low nibbles 0..5 select preferences; a separate signed chance byte controls terrain-contact snag tests against rand()&15 when (frame_count&15)==0. Stored group thresholds are sinker 2, worm 0, frog 8, popper 16, Coin/Ding Frog 0.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "The older note calls the velocity groups 16-bit despite four-byte spans; this finding establishes the reconstructed declaration/consumers, not an independent retail-byte comparison.",
+      "The snag test is gated by bottom contact and a frame-counter mask; thresholds are not per-second probabilities.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FISH-003",
+    "subject": "Technique recognition raises a temporary lure attraction tier",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L5827",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_tech_steps.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c; src/overlays/area/area030/04/data.c; src/overlays/area/area030/04/fishing_tech_steps.c; src/overlays/area/area030/04/area030_04.h",
+    "function": "Fishing_UpdateButtonFlag; Fishing_StepLabelSlots; Fishing_LureFloat",
+    "observation": "Four simultaneous fresh-press/pause trackers give additions 1,2,3,4. Nonterminal steps set a 12-update timer; required presses are accepted below 4 remaining and pause steps at zero without a new press. Success offers base tier plus addition, replaces current tier only if at least as high, and refreshes the decay counter. Normal lure rows use counter 30; elevated tier falls by one per expiry back toward base.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "Update counts are not milliseconds or a reproduced controller timing window.",
+      "A held button is not an additional fresh press; the technique changes runtime attraction, not the permanent item.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FISH-004",
+    "subject": "Range, preference and bite gates survive the high-lure flag",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L6882",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L6180",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L6918",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c; src/overlays/area/area030/04/area030_04.h; src/overlays/area/area030/04/data.c",
+    "function": "Fishing_LureInRange; Fishing_FishChase; Fishing_CheckAnchorSettle",
+    "observation": "Range depends on waiting/lure state and current-minus-base attraction tier. Manillo/Coin has a special range branch, but bite proximity still checks x/y deltas <=0x7FFF and integer height delta <0x400, no existing hook and no blocking popup. Flag 0x80 bypasses the species bite random test; preference value 9 still prohibits hooking. Chase headings depend on clamped attraction-minus-preference difference -1..3.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "The flag's descriptive name must not be generalized to guaranteed universal bites.",
+      "Shared Actor_IsInRange internals and every spot layout were not independently traced.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FISH-005",
+    "subject": "Cursor failure thresholds select different loss paths",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L6343",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L6764",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L4970",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c; src/overlays/area/area030/04/data.c",
+    "function": "Fishing_FishFight; Fishing_CursorDistanceFlag; Fishing_LureConsume",
+    "observation": "Cursor bounds are center +/- (4*rod_size+12). Consecutive outside comparisons advance a counter; overlap resets it. Reaching a rod threshold resets the counter and invokes additional distance/random conditions rather than certain failure. The upper-side branch can select line-broken; the lower-side branch selects escaped. Snagged and line-broken dispatch first to lure consumption; escaped starts without that call. No rod-removal call appears in these paths.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "The distance helper uses signed fish bytes, unsigned boundary bytes, byte-masked arithmetic and random thresholds 1,2,4,8,14; simplified continuous-distance probabilities can differ.",
+      "The older notes describe both sides as snapping. Item_Remove returning zero is recorded as a raw result, not assigned an unchecked API meaning.",
+      "No exact relation between update counts and displayed frame timing was reproduced.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FISH-006",
+    "subject": "Spawn length folding, lower clamp and bonus precede different stages",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L5898",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Fish.md"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c; src/overlays/area/area030/04/data.c; src/overlays/area/area030/04/area030_04.h",
+    "function": "Fishing_SpawnFish",
+    "observation": "An eight-bit draw is repeatedly reduced by floor(catch_limit/2) until at most the limit, then clamped upward to at least half the limit. Stamina initializes as floor(species_scale*floor(10*length/limit)/10). Most fish at exactly the limit can gain length through a bounded random-bit loop after stamina initialization; species index 0x15 is excluded. The loop includes the floor(limit/10) endpoint and does not recompute stamina after the bonus.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "This is a source algorithm, not a measured fish-size distribution or universal maximum-length claim.",
+      "It extends the earlier note's fold/stamina description with the lower clamp and bonus ordering.",
+      "Saved byte width, unusual overrange outcomes and complete spot distributions were not runtime tested.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FISH-007",
+    "subject": "Fight grades and pull odds have an offset table relationship",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L6343",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L6736",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c; src/overlays/area/area030/04/area030_04.h; src/overlays/area/area030/04/data.c",
+    "function": "Fishing_FishFight; Fishing_FishStaminaAdd; Fishing_GetPullOdds",
+    "observation": "For maximum stamina M, the grade checks current stamina against floor(M/4), floor(M/2), and 3*floor(M/4), producing grades 3,2,1,0. Decision timers are (8-grade)*((rand()&3)+1). Stamina changes clamp to 0..M; jump selection subtracts 5. Cue 0 reads the separate 16-byte pull-pattern block, while cues 1..22 address the preceding species row's pull_odds. The native-port helper preserves this relationship while avoiding host out-of-object pointer access.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "Sequential random branches are not one categorical roll and were not assigned simple unconditional percentages.",
+      "Portable pointer handling is distinguished from the original matching pointer arithmetic.",
+      "The special Manillo record is 20 bytes and lacks its own pull_odds, unlike the 22 ordinary 36-byte rows.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FISH-008",
+    "subject": "Record update precedes fish insertion and session increment precedes spawning",
+    "version": "PlayStation USA SLUS-00422; reconstructed source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L4575",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c#L4740",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c"
+    ],
+    "file": "src/overlays/area/area030/04/area030_04.c; src/engine/state/mode/game_camera_look.c; include/menu/save_data.h; src/overlays/area/area030/04/data.c",
+    "function": "Fishing_CatchRecord; Fishing_CatchPage; Game_FishingEnd",
+    "observation": "A landed length updates its best-catch byte only when larger, before the catch page attempts ordinary fish Item_Add. Inventory failure takes a separate message path with no record rollback in the inspected path; Manillo uses shop-choice handling. Game_FishingEnd increments saved fishing_sessions at payload +0x764 immediately before spawning fish during the scene setup sequence; the inspected cast/catch handlers do not increment that counter.",
+    "method": "Read Raul Correia and contributors' pinned source, declarations, relevant complete functions and data; compared glitch-in-the-herring's original fishing notes where cited. Source review only.",
+    "confidence": "high for the described source path; retail behavior not independently reproduced",
+    "limitations": [
+      "This finding concerns record/inventory order and a separate counter, not the scoring formula already recorded in PLAYER-004.",
+      "The counter name and Game_FishingEnd name alone do not identify a cast or catch statistic.",
+      "No full-inventory or shop transition was reproduced.",
+      "No original game files, gameplay run or regional/PSP comparison was used."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

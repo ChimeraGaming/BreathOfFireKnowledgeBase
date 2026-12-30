@@ -1,0 +1,382 @@
+[
+  {
+    "id": "bofdq-recomp",
+    "name": "Dragon Quarter native recompilation and technical research",
+    "author": "The Bozos (boubou666, Arzaroth) and contributors",
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "category": "Native ports",
+    "versions": [
+      "PS2 USA SLUS-20499; exact executable checked upstream",
+      "European SLES-51496 text donor, not a separately supported executable"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "description": "Existing static recompilation built on BozoEngine. Inspected sources document module loading, retained symbols, text formats, selected runtime comparisons and original-file requirements.",
+    "verification": "verified",
+    "status": "Active; gameplay coverage reported",
+    "lastUpdate": "2026-12-27",
+    "license": "MIT for project-owned files; BozoEngine and third-party components have separate terms.",
+    "downloads": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/releases",
+    "sourceCode": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "documentation": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "limitations": [
+      "The README reports scripted story coverage and selected comparisons; some route testing uses cheats.",
+      "Module translation and a scripted route do not prove every optional system or regional revision.",
+      "No game image, generated game code, release binary or independent playthrough was tested here.",
+      "Last-update date refers to the pinned source/README commit, not an independently established release date."
+    ],
+    "related": [
+      "dhverso-ptbr",
+      "universal-save-editor-bof5"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/README.md",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/LICENSE",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_export.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_import.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp"
+    ]
+  },
+  {
+    "id": "tony-bofdq-editor",
+    "name": "Dragon Quarter ISO Editor",
+    "author": "Tony Hedstrom",
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "category": "Modding tools",
+    "versions": [
+      "PS2; exact accepted regions/revisions not confirmed from listing"
+    ],
+    "platforms": [
+      "PS2 game images; host requirements not confirmed"
+    ],
+    "description": "Original author listing for ISO Editor version 1.8. The homepage dates that update to 2026-10-26.",
+    "verification": "partial",
+    "status": "Version 1.8 listed",
+    "lastUpdate": "2026-10-26",
+    "license": "Author retains copyright and requests permission before reuse; no source-code reuse license confirmed.",
+    "downloads": "Package linked on author page; not downloaded or executed.",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/PS2download.html",
+    "limitations": [
+      "Package readme, input detection and feature coverage remain unchecked.",
+      "The linked ROMhacking.net discussion could not be retrieved."
+    ],
+    "related": [
+      "tony-bofdq-randomizer"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/PS2download.html",
+      "https://codehut.gshi.org/index.html"
+    ]
+  },
+  {
+    "id": "tony-bofdq-randomizer",
+    "name": "Dragon Quarter Randomizer",
+    "author": "Tony Hedstrom",
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "category": "Randomizers",
+    "versions": [
+      "PS2; exact accepted regions/revisions not confirmed from listing"
+    ],
+    "platforms": [
+      "PS2 game images; host requirements not confirmed"
+    ],
+    "description": "Original author listing for the separate randomizer, version 0.8a. The homepage announces the project on 2026-11-12.",
+    "verification": "partial",
+    "status": "Version 0.8a listed",
+    "lastUpdate": "2026-11-12",
+    "license": "Author retains copyright and requests permission before reuse; no source-code reuse license confirmed.",
+    "downloads": "Package linked on author page; not downloaded or executed.",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/PS2download.html",
+    "limitations": [
+      "No randomization settings, seed behavior, input hash or output was independently checked.",
+      "The linked ROMhacking.net discussion could not be retrieved."
+    ],
+    "related": [
+      "tony-bofdq-editor"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/PS2download.html",
+      "https://codehut.gshi.org/index.html"
+    ]
+  },
+  {
+    "id": "universal-save-editor-bof5",
+    "name": "Universal Save Editor: Dragon Quarter layout",
+    "author": "Lucasifium and contributors",
+    "originalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "canonicalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "category": "Save editors",
+    "versions": [
+      "Raw 0x7F20-byte payload recognized by the inspected table; retail region unspecified"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "Browser"
+    ],
+    "description": "Existing source defines raw-file recognition and fields for money, Party XP, the D-Counter and four character records. The interface config is separate from the binary-layout table.",
+    "verification": "verified",
+    "status": "Active; version 1.1.1 in inspected package metadata",
+    "lastUpdate": null,
+    "license": "GPL-3.0-or-later per Cargo.toml and README; dependencies and credited layouts retain their own terms.",
+    "downloads": "https://github.com/Lucasifium/universal-save-editor/releases",
+    "sourceCode": "https://github.com/Lucasifium/universal-save-editor",
+    "documentation": "https://universalsaveeditor.com/",
+    "limitations": [
+      "The game table does not identify every regional revision or certify whole-card compatibility.",
+      "Its editable bounds are not proven original-game maxima.",
+      "No original save or write/load round trip was tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/data/games/breath-of-fire-dragon-quarter-playstation-2.toml",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/Cargo.toml",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/README.md",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md"
+    ]
+  },
+  {
+    "id": "dhverso-ptbr",
+    "name": "Dragon Quarter Brazilian Portuguese translation",
+    "author": "DHverso",
+    "originalUrl": "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr",
+    "canonicalUrl": "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr",
+    "category": "Translations",
+    "versions": [
+      "PS2 Europe SLES-51496 patch",
+      "USA-based The Bozos native port 0.2.10 or later"
+    ],
+    "platforms": [
+      "PS2 target; author reports emulator testing",
+      "The Bozos native port"
+    ],
+    "description": "Author documentation separates the European disc patch from native-port text/texture data, identifies version requirements and lists translated content.",
+    "verification": "verified",
+    "status": "Translation published; complete coverage claimed by author",
+    "lastUpdate": "2026-12-29",
+    "license": "Custom free, noncommercial-sharing terms requiring credits; not an ordinary MIT/GPL license.",
+    "downloads": "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr/releases",
+    "sourceCode": "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr",
+    "documentation": "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr",
+    "limitations": [
+      "The author states that a physical PS2 was not tested.",
+      "No patch or translation package was downloaded or applied here.",
+      "The native-port and PS2 packages use different base releases.",
+      "Last-update date refers to the pinned source/README commit, not an independently established release date."
+    ],
+    "related": [
+      "bofdq-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr/blob/10cd5eace391b411114832bf423156620c9ee9e8/README.md",
+      "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr/blob/10cd5eace391b411114832bf423156620c9ee9e8/LICENSE.txt",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/README.md"
+    ]
+  },
+  {
+    "id": "rcgs-bof5",
+    "name": "RCGS Japanese physical-package catalog",
+    "author": "Ritsumeikan Center for Game Studies",
+    "originalUrl": "https://collection.rcgs.jp/page/PACKAGE0005400",
+    "canonicalUrl": "https://collection.rcgs.jp/page/PACKAGE0005400",
+    "category": "Release references",
+    "versions": [
+      "Japan PS2 SLPM-65196"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "University catalog records the original Japanese package, 2002-11-14 date, serial and Japanese-language packaging metadata.",
+    "verification": "verified",
+    "status": "Reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://collection.rcgs.jp/page/PACKAGE0005400",
+    "limitations": [
+      "Package metadata does not establish executable revision, hash or budget-edition binary equivalence."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://collection.rcgs.jp/page/PACKAGE0005400"
+    ]
+  },
+  {
+    "id": "psxdc-bof5",
+    "name": "PSX Data Center: Dragon Quarter release records",
+    "author": "PSX Data Center contributors",
+    "originalUrl": "https://psxdatacenter.com/psx2/games2/SLUS-20499.html",
+    "canonicalUrl": "https://psxdatacenter.com/psx2/games2/SLUS-20499.html",
+    "category": "Release references",
+    "versions": [
+      "USA SLUS-20499",
+      "Europe SLES-51496"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Separate catalog pages identify regional serials, languages and dates. Old emulator settings are historical observations, not current recommended settings.",
+    "verification": "verified",
+    "status": "Reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://psxdatacenter.com/psx2/games2/SLUS-20499.html",
+    "limitations": [
+      "The North American date disagrees with indexed GameFAQs metadata and remains unresolved here.",
+      "Some shared descriptive text does not reliably distinguish regional temporary-save behavior.",
+      "Old PCSX2/plugin settings are not a current compatibility test."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://psxdatacenter.com/psx2/games2/SLUS-20499.html",
+      "https://psxdatacenter.com/psx2/games2/SLES-51496.html"
+    ]
+  },
+  {
+    "id": "bof5-developer-interview",
+    "name": "2002 Dragon Quarter developer interview",
+    "author": "Makoto Ikehara and Tatsuya Yoshikawa; original Sony PS Style interview, translation hosted by shmuplations",
+    "originalUrl": "https://shmuplations.com/dragonquarter/",
+    "canonicalUrl": "https://shmuplations.com/dragonquarter/",
+    "category": "Developer interviews",
+    "versions": [
+      "Original Dragon Quarter development"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Developer testimony covers the transition to real-time 3D, outlines and shading, free battle movement and the intended role of the counter.",
+    "verification": "verified",
+    "status": "Reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://shmuplations.com/dragonquarter/",
+    "limitations": [
+      "A translated interview is design testimony, not an executable or complete rendering specification.",
+      "The original interview and translation retain their own rights."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://shmuplations.com/dragonquarter/"
+    ]
+  },
+  {
+    "id": "kulikowski-bof5",
+    "name": "Dragon Quarter player-system notes",
+    "author": "Patrick Kulikowski",
+    "originalUrl": "https://patrick-kulikowski.squarespace.com/blog/2022/1/17/tips-for-playing-breath-of-fire-dragon-quarter-playstation-2",
+    "canonicalUrl": "https://patrick-kulikowski.squarespace.com/blog/2022/1/17/tips-for-playing-breath-of-fire-dragon-quarter-playstation-2",
+    "category": "Game-system references",
+    "versions": [
+      "PS2; guide includes regional remarks"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Signed 17 January 2022 notes cover AP, initiative, D-Counter and SOL concepts. Conflicting wording in its Restore-level summary remains unresolved; later revision history was not established.",
+    "verification": "verified",
+    "status": "Reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://patrick-kulikowski.squarespace.com/blog/2022/1/17/tips-for-playing-breath-of-fire-dragon-quarter-playstation-2",
+    "limitations": [
+      "Selected explanatory rules were read, not reproduced in the original game.",
+      "The SOL Restore summary and later level-reset explanation differ in wording; no definitive transfer table is inferred."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://patrick-kulikowski.squarespace.com/blog/2022/1/17/tips-for-playing-breath-of-fire-dragon-quarter-playstation-2"
+    ]
+  },
+  {
+    "id": "cosmos-bof5",
+    "name": "Dragon Quarter segmented-route technical comments",
+    "author": "Jeff 'Cosmos' Vughs; comments thank Gorash, Enhasa and the SDA community",
+    "originalUrl": "https://speeddemosarchive.com/BreathOfFire5.html",
+    "canonicalUrl": "https://speeddemosarchive.com/BreathOfFire5.html",
+    "category": "Speedrun research",
+    "versions": [
+      "PAL route described by the runner"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Original 2010 segmented-run comments describe regional save-token use, initial-state effects, loaded-state variation and route constraints.",
+    "verification": "verified",
+    "status": "Reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "Run media linked upstream; text comments only inspected.",
+    "sourceCode": null,
+    "documentation": "https://speeddemosarchive.com/BreathOfFire5.html",
+    "limitations": [
+      "Historical route observations are not a complete RNG or timing specification.",
+      "No video or audio was retrieved, and no current record ranking is claimed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://speeddemosarchive.com/BreathOfFire5.html"
+    ]
+  },
+  {
+    "id": "rexdawn-bof5",
+    "name": "Dragon Quarter seeded-route notes",
+    "author": "Rexdawn",
+    "originalUrl": "https://www.speedrun.com/breath_of_fire_dragon_quarter/runs/yo94qj0y",
+    "canonicalUrl": "https://www.speedrun.com/breath_of_fire_dragon_quarter/runs/yo94qj0y",
+    "category": "Speedrun research",
+    "versions": [
+      "USA / NTSC PS2 run identified on the page"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Runner notes describe a selected New Game seed and its relation to encounter, shop and item patterns.",
+    "verification": "verified",
+    "status": "Reference",
+    "lastUpdate": null,
+    "license": "No reuse license established; link and credit the original.",
+    "downloads": "Run media linked upstream; text comments only inspected.",
+    "sourceCode": null,
+    "documentation": "https://www.speedrun.com/breath_of_fire_dragon_quarter/runs/yo94qj0y",
+    "limitations": [
+      "The run description does not establish every seed, event or regional implementation.",
+      "No media or original-game trace was fetched; no current record claim is made."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.speedrun.com/breath_of_fire_dragon_quarter/runs/yo94qj0y"
+    ]
+  }
+]

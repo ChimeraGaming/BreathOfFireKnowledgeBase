@@ -1,0 +1,419 @@
+[
+  {
+    "id": "bof2-disassembly",
+    "name": "Breath of Fire II Disassembly",
+    "author": "rages4calm; GaiaLabs core by Azarem; cited community researchers",
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly",
+    "category": "Disassembly",
+    "versions": [
+      "SNES USA, headerless image identified by SHA-256"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "GaiaLabs-based 65816 disassembly and byte accounting, table catalogue, scene research and author-reported byte-identical rebuild.",
+    "verification": "partial",
+    "status": "Public repository; not archived at review",
+    "lastUpdate": "2026-12-21",
+    "license": "GPL-3.0; bundled Gaia core credited in NOTICE.md; original game data excluded",
+    "downloads": null,
+    "sourceCode": "https://github.com/rages4calm/BreathOfFire2-Disassembly",
+    "documentation": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/README.md",
+    "limitations": [
+      "Latest inspected commit is dated 2026-12-21; this is a source-history date, not a release date.",
+      "Complete byte accounting includes opaque Binary parts and does not mean complete semantic recovery.",
+      "Rebuild and emulator results are upstream reports, not independently reproduced here.",
+      "USA SNES input required; no GBA or other regional matching claim."
+    ],
+    "related": [
+      "bof2-painsong",
+      "bof2-patcher",
+      "bof2-omquark"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/README.md",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/NOTICE.md",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/VALIDATION.md"
+    ]
+  },
+  {
+    "id": "bof2-native-recomp",
+    "name": "Breath of Fire II SNES Recomp",
+    "author": "rages4calm and contributors; framework and fan-work credits in upstream README",
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2SNESRecomp",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2SNESRecomp",
+    "category": "Native ports and recompilations",
+    "versions": [
+      "SNES USA, plain headerless image"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "description": "Native C/C++ host using generated game code and a remaining interpreter path. Source documents settings, translation integration and native-coverage measurements.",
+    "verification": "partial",
+    "status": "Release v0.5.15 and current source inspected",
+    "lastUpdate": "2026-12-29",
+    "license": "Project source: PolyForm Noncommercial 1.0.0; framework and dependencies have separate licenses; game data excluded",
+    "downloads": "https://github.com/rages4calm/BreathOfFire2SNESRecomp/releases/tag/v0.5.15",
+    "sourceCode": "https://github.com/rages4calm/BreathOfFire2SNESRecomp",
+    "documentation": "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md",
+    "limitations": [
+      "Release v0.5.15 was published 2026-12-29; only Windows x64 ZIP and checksum assets were observed in this release, not downloaded.",
+      "Linux and Android support is documented in source; this review did not build or run any platform.",
+      "Native coverage is measured over known code and scripted runs, not every possible state.",
+      "The author says a complete playthrough is still in progress.",
+      "Requires the unpatched USA SNES ROM; GBA presentation options do not make it a GBA port."
+    ],
+    "related": [
+      "bof2-disassembly",
+      "bof2-ryusui"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/LICENSE",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/rom_identity.txt",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/docs/NATIVE_CODE.md",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/host_contract.c",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/CMakeLists.txt",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/releases/tag/v0.5.15"
+    ]
+  },
+  {
+    "id": "bof2-omquark",
+    "name": "Breath of Fire 2 Useful Stuff",
+    "author": "Omquark",
+    "originalUrl": "https://github.com/Omquark/RandomStuff",
+    "canonicalUrl": "https://github.com/Omquark/RandomStuff",
+    "category": "Technical research",
+    "versions": [
+      "SNES; scripts and notes use USA-oriented tables, exact image hash not declared"
+    ],
+    "platforms": [
+      "SNES",
+      "Snes9x Rerecording"
+    ],
+    "description": "Personal disassembly notes and emulator Lua scripts covering RNG, encounters, events, cooking and shaman data.",
+    "verification": "partial",
+    "status": "Public notes and proof-of-concept scripts; not a matching disassembly",
+    "lastUpdate": "2026-10-02",
+    "license": "GNU AGPL v3 in repository LICENSE; game-derived material remains separate",
+    "downloads": null,
+    "sourceCode": "https://github.com/Omquark/RandomStuff",
+    "documentation": "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/README.md",
+    "limitations": [
+      "Latest inspected commit is dated 2026-10-02, not a packaged release date.",
+      "The author labels these personal notes; several observations are explicitly tentative.",
+      "Scripts can write emulator memory and are not all read-only inspectors.",
+      "Emulator API aliases and experimental addresses need separate validation."
+    ],
+    "related": [
+      "bof2-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/README.md",
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/LICENSE",
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/BoF2%20Notes.txt",
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua",
+      "https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/BoF2%20Shamans.lua"
+    ]
+  },
+  {
+    "id": "bof2-painsong",
+    "name": "Painsong Randomizer",
+    "author": "abyssonym",
+    "originalUrl": "https://github.com/abyssonym/painsong",
+    "canonicalUrl": "https://github.com/abyssonym/painsong",
+    "category": "Randomizers",
+    "versions": [
+      "SNES USA; input identity documented in README"
+    ],
+    "platforms": [
+      "SNES",
+      "Python 2.7",
+      "Windows"
+    ],
+    "description": "Seeded randomizer for fusion, treasure, monsters, shops, equipment permissions, characters, spells, cooking and Othello; table definitions are useful technical references.",
+    "verification": "partial",
+    "status": "Version 2 documented; repository not archived at review",
+    "lastUpdate": "2016-01-15",
+    "license": "No top-level license found in inspected repository; source availability is not permission to reuse",
+    "downloads": "https://github.com/abyssonym/painsong",
+    "sourceCode": "https://github.com/abyssonym/painsong",
+    "documentation": "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/README",
+    "limitations": [
+      "README dates Version 2 to 2015-09-06; 2016-01-15 is the latest inspected source commit, not a release date.",
+      "Python 2.7 is the documented runtime; the Windows EXE was not fetched or run.",
+      "The main routine reduces encounter rates after flag processing, so selected flags do not describe every change.",
+      "No compatibility claim for translation patches, GBA or other revisions."
+    ],
+    "related": [
+      "bof2-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/README",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/randomizer.py",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/tables_list.txt",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/character_table.txt",
+      "https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/monster_table.txt"
+    ]
+  },
+  {
+    "id": "bof2-codehut-editor",
+    "name": "Breath of Fire II Editor v1.7",
+    "author": "Tony Hedstrom (The Code Hut)",
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "category": "Editors",
+    "versions": [
+      "SNES",
+      "GBA",
+      "Definitive Edition v1.3 as described for earlier editor updates"
+    ],
+    "platforms": [
+      "SNES",
+      "GBA",
+      "Desktop utility; payload requirements not checked"
+    ],
+    "description": "Author's editor page and dated update log. Version 1.7 raises editable experience to 9,999,999; earlier notes describe character renaming and specific Definitive Edition support.",
+    "verification": "partial",
+    "status": "v1.7 listed by author",
+    "lastUpdate": "2026-04-14",
+    "license": "Author reserves rights and requests permission for republication; no software reuse license established",
+    "downloads": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "limitations": [
+      "2026-04-14 is the author's v1.7 update date, not inferred from a ZIP.",
+      "Download link was inspected on the page; binary contents and operation were not checked.",
+      "v1.5/v1.6 notes name Definitive Edition v1.3; they do not establish support for every newer hack.",
+      "The older ROMhacking.net description was inaccessible during review."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/index.html",
+      "https://codehut.gshi.org/NES-SNESdownload.html"
+    ]
+  },
+  {
+    "id": "bof2-ryusui",
+    "name": "Breath of Fire II English Retranslation v1.2b",
+    "author": "Ryusui / Watercrown Productions; d4s and Team BOF2",
+    "originalUrl": "https://watercrown.info/translations/",
+    "canonicalUrl": "https://watercrown.info/translations/",
+    "category": "Translations",
+    "versions": [
+      "SNES USA, unheadered input"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "English retranslation based on d4s and Team BOF2's German overhaul, with English-specific fixes and documented changes to the original patch features.",
+    "verification": "partial",
+    "status": "v1.2b available from author's site",
+    "lastUpdate": null,
+    "license": "Readme permits distribution only with its readme attached; not a general source-code or prose reuse license",
+    "downloads": "https://watercrown.info/translations/",
+    "sourceCode": null,
+    "documentation": "https://watercrown.info/media/readme_bof2.txt",
+    "limitations": [
+      "The blog announces v1.2b on 2009-10-09, while its readme lists 2009-10-10; exact date is unresolved.",
+      "Patch payload was not downloaded and game compatibility was not independently tested.",
+      "German-patch effects are not automatically present in the English edition."
+    ],
+    "related": [
+      "bof2-patcher",
+      "bof2-native-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://watercrown.info/translations/",
+      "https://watercrown.info/media/readme_bof2.txt",
+      "https://watercrown.info/category/breath-of-fire-2/"
+    ]
+  },
+  {
+    "id": "bof2-universal-save",
+    "name": "Universal Save Editor: Breath of Fire II layouts",
+    "author": "Lucasifium; Almar's Guides credited for Action Replay address facts",
+    "originalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "canonicalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "category": "Save data",
+    "versions": [
+      "SNES, region/revision unspecified by table",
+      "GBA, region/revision unspecified by table"
+    ],
+    "platforms": [
+      "SNES",
+      "GBA",
+      "Desktop",
+      "Web"
+    ],
+    "description": "Rust save editor with separate declarative SNES and GBA layouts, slot signatures, sums and character fields. Useful source-level format references.",
+    "verification": "partial",
+    "status": "Public source; Cargo version 1.1.1 at inspected commit",
+    "lastUpdate": null,
+    "license": "GPL-3.0-or-later; upstream third-party research notices retained separately",
+    "downloads": "https://github.com/Lucasifium/universal-save-editor",
+    "sourceCode": "https://github.com/Lucasifium/universal-save-editor",
+    "documentation": "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/README.md",
+    "limitations": [
+      "No specific regional image or save fixture is identified in the two inspected table files.",
+      "Recognition and checksum rules were read from code, not tested against retail saves here.",
+      "Editing ranges are editor limits, not proof of game caps.",
+      "THIRD_PARTY_NOTICES credits Almar's Guides for Breath of Fire II Action Replay addresses; the full layout should not be attributed solely to that credit.",
+      "Last meaningful update date is not established for these particular layouts."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2_gba.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/Cargo.toml",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/README.md"
+    ]
+  },
+  {
+    "id": "bof2-patcher",
+    "name": "BoF2 Patcher",
+    "author": "asilverthorn; based on the FF6 Worlds Collide framework; patch authors retain their work",
+    "originalUrl": "https://github.com/asilverthorn/BoF2_Patcher",
+    "canonicalUrl": "https://github.com/asilverthorn/BoF2_Patcher",
+    "category": "Patching",
+    "versions": [
+      "SNES USA image identified by SHA-256"
+    ],
+    "platforms": [
+      "SNES",
+      "Python"
+    ],
+    "description": "Python patch-composition project applying the retranslation and Maeson 1.02a variants, then adjusting a non-overworld encounter table.",
+    "verification": "partial",
+    "status": "Public repository; last observed push in 2022, maintenance not established",
+    "lastUpdate": null,
+    "license": "Root LICENSE is MIT, copyright 2022 asilverthorn; bundled third-party patches and other notices have separate terms",
+    "downloads": null,
+    "sourceCode": "https://github.com/asilverthorn/BoF2_Patcher",
+    "documentation": "https://github.com/asilverthorn/BoF2_Patcher/blob/d199fb8aa8248daab8e0c18359a3693f484fb11a/bof2.py",
+    "limitations": [
+      "No README was present in the inspected root; source was used for its actual sequence and validation scope.",
+      "Declared header-size constants do not make the inspected SHA-256 validator header-tolerant.",
+      "Composition uses allow_conflict=True for some writes; source presence does not prove arbitrary patch combinations are safe.",
+      "Patch files were not downloaded or redistributed, and the program was not run."
+    ],
+    "related": [
+      "bof2-ryusui",
+      "bof2-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/asilverthorn/BoF2_Patcher/blob/d199fb8aa8248daab8e0c18359a3693f484fb11a/bof2.py",
+      "https://github.com/asilverthorn/BoF2_Patcher/blob/d199fb8aa8248daab8e0c18359a3693f484fb11a/valid_rom_file.py",
+      "https://github.com/asilverthorn/BoF2_Patcher/blob/d199fb8aa8248daab8e0c18359a3693f484fb11a/LICENSE"
+    ]
+  },
+  {
+    "id": "bof2-nintendo-gba",
+    "name": "Nintendo Japan GBA release catalogue, October-December 2001",
+    "author": "Nintendo",
+    "originalUrl": "https://www.nintendo.co.jp/n08/before/01_1012.html",
+    "canonicalUrl": "https://www.nintendo.co.jp/n08/before/01_1012.html",
+    "category": "Release references",
+    "versions": [
+      "GBA Japan"
+    ],
+    "platforms": [
+      "GBA"
+    ],
+    "description": "Official catalogue listing Breath of Fire II: Shimei no Ko for 2001-12-21 with Capcom as publisher.",
+    "verification": "verified",
+    "status": "Historical official catalogue",
+    "lastUpdate": null,
+    "license": "Nintendo website copyright; linked for factual reference",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendo.co.jp/n08/before/01_1012.html",
+    "limitations": [
+      "Confirms the listed Japanese release, not other regions, cartridge revisions or save layouts.",
+      "Catalogue page has no established last-edit date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.nintendo.co.jp/n08/before/01_1012.html"
+    ]
+  },
+  {
+    "id": "bof2-nwr-preview",
+    "name": "Breath of Fire II GBA hands-on preview",
+    "author": "Jonathan Metts / Nintendo World Report",
+    "originalUrl": "https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance",
+    "canonicalUrl": "https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance",
+    "category": "Contemporary coverage",
+    "versions": [
+      "GBA North America"
+    ],
+    "platforms": [
+      "GBA"
+    ],
+    "description": "2002 hands-on account describing quick save and item trading, with a North American release date in the site's game metadata.",
+    "verification": "verified",
+    "status": "Historical preview",
+    "lastUpdate": "2002-04-21",
+    "license": "Nintendo World Report / NINWR copyright; original summaries only",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance",
+    "limitations": [
+      "2002-04-21 is the preview publication date; the release metadata separately says 2002-04-16.",
+      "A contemporary hands-on account is not a complete code-level comparison or proof of exact reward multipliers."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance"
+    ]
+  },
+  {
+    "id": "bof2-gbatek",
+    "name": "GBATEK: GBA technical data and memory map",
+    "author": "Martin Korth / no$gba",
+    "originalUrl": "https://problemkaputt.de/gbatek.htm",
+    "canonicalUrl": "https://problemkaputt.de/gbatek.htm",
+    "category": "Platform references",
+    "versions": [
+      "GBA hardware; not game-specific"
+    ],
+    "platforms": [
+      "GBA"
+    ],
+    "description": "Hardware reference for ARM7TDMI modes, memory regions and cartridge address space, used to distinguish GBA addresses from SNES addresses.",
+    "verification": "verified",
+    "status": "Public hardware reference",
+    "lastUpdate": null,
+    "license": "Author's documentation terms; no reproduction of the full reference",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://problemkaputt.de/gbatek.htm",
+    "limitations": [
+      "Platform documentation does not establish a Breath of Fire II-specific pointer, structure, save type or runtime behavior.",
+      "Last meaningful document update was not established in this review."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://problemkaputt.de/gbatek.htm"
+    ]
+  }
+]

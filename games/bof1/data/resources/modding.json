@@ -1,0 +1,139 @@
+[
+  {
+    "id": "bof1-war-goddess",
+    "name": "Breath of Fire: War of the Goddess",
+    "author": "FlamePurge; Justin3009 and Landmine36 credited for technical contributions",
+    "originalUrl": "https://retrohackers.net/hack-details.php?id=6611",
+    "canonicalUrl": "https://retrohackers.net/hack-details.php?id=6611",
+    "category": "Patch",
+    "versions": [
+      "SNES USA, bare image SHA-1 b8a9e3023b92e0f4139428f6d7a9e0f9db70f60e"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "English rewrite and gameplay changes. Listing v1.06 is dated 22 January 2024. Retrohackers is the host, not the patch author.",
+    "verification": "partial",
+    "status": "Released patch listing",
+    "lastUpdate": "2024-01-22",
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://retrohackers.net/hack-details.php?id=6611",
+    "limitations": [
+      "Date describes patch v1.06, not the original game.",
+      "Package, source license and runtime compatibility unchecked."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://retrohackers.net/hack-details.php?id=6611"
+    ]
+  },
+  {
+    "id": "bof1-text-cleanup",
+    "name": "Breath of Fire Text Cleanup",
+    "author": "FlamePurge; mziab credited for terminology work",
+    "originalUrl": "https://retrohackers.net/hack-details.php?id=1710/",
+    "canonicalUrl": "https://retrohackers.net/hack-details.php?id=1710/",
+    "category": "Patch",
+    "versions": [
+      "GBA Mode7-modified USA; clean USA compatibility claimed"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "GBA text/name cleanup listing v0.9, dated 7 March 2020. Its modified-image hash is not a clean USA release fingerprint.",
+    "verification": "partial",
+    "status": "Listing calls it superseded by the SNES rewrite",
+    "lastUpdate": "2020-03-07",
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://retrohackers.net/hack-details.php?id=1710/",
+    "limitations": [
+      "The SNES successor is not an equivalent GBA patch.",
+      "Clean-image compatibility was not tested.",
+      "Package and license unchecked."
+    ],
+    "related": [
+      "bof1-war-goddess",
+      "bof1-improved"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://retrohackers.net/hack-details.php?id=1710/"
+    ]
+  },
+  {
+    "id": "bof1-improved",
+    "name": "Breath of Fire Improved",
+    "author": "ThegreatBen; Bregalad and Asaki credited for earlier work",
+    "originalUrl": "https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/",
+    "canonicalUrl": "https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/",
+    "category": "Patch",
+    "versions": [
+      "GBA; mirror targets Mode7-modified USA"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Mirrored rebalance listing v2.4, dated 24 April 2020. This differs from the GBA recompilation's specified Improved 2.2 input.",
+    "verification": "partial",
+    "status": "Released patch listing",
+    "lastUpdate": "2020-04-24",
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/",
+    "limitations": [
+      "Original release package, license and patch behavior unchecked.",
+      "Do not infer port compatibility between versions 2.2 and 2.4.",
+      "No protected audio fetched or reproduced."
+    ],
+    "related": [
+      "bof1-text-cleanup",
+      "bof1-gba-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://retro-replay.com/romhacking/hacks/breath-of-fire-improved/"
+    ]
+  },
+  {
+    "id": "bof1-hexagon-translation",
+    "name": "Breath of Fire Brazilian Portuguese Translation",
+    "author": "ShadowJake, GreenGoblin and Hexagon",
+    "originalUrl": "https://www.brgames.org/traducao/314/breath-of-fire",
+    "canonicalUrl": "https://www.brgames.org/traducao/314/breath-of-fire",
+    "category": "Translation",
+    "versions": [
+      "SNES USA, bare image SHA-1 b8a9e3023b92e0f4139428f6d7a9e0f9db70f60e"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "BR Games hosts a v1.1-named package and credits the translators. The inspected port guide distinguishes repacks with different copier-header requirements.",
+    "verification": "partial",
+    "status": "Released translation listing",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.brgames.org/traducao/314/breath-of-fire",
+    "limitations": [
+      "Hosts are distinct from translators.",
+      "No package downloaded; exact release date and license unchecked.",
+      "Header convention depends on the particular repack."
+    ],
+    "related": [
+      "bof1-snes-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.brgames.org/traducao/314/breath-of-fire",
+      "https://joao13traducoes.com/2018/04/snes-breath-of-fire-v11-hexagon/",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/LANGUAGES.md"
+    ]
+  }
+]

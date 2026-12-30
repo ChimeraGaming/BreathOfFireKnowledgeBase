@@ -2,6 +2,8 @@
 
 Fishing provides usable fish, barter goods and a score used by the master Giotto. This guide gives practical entry points and explains the score recorded by the inspected US PlayStation source. Localized guide descriptions remain attributed where they have not been reproduced.
 
+The [source mechanics](mechanics.md) cover rods, casting, lure techniques, bite checks, stamina, failures and spawning.
+
 ## [1701] Getting started
 
 Enter a world-map fishing spot with a rod and lure. Use the fishing screen's built-in GUIDE for casting and reeling controls. Rods differ in casting behavior and the reeling cursor; lures differ in movement and which fish they attract. A compatible lure matters as much as casting distance.

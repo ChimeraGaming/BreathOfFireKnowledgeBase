@@ -1,0 +1,76 @@
+[
+  {
+    "id": "herring-emi-extractor",
+    "name": "Historical EMI section extractor",
+    "author": "Red Herring (glitch-in-the-herring)",
+    "originalUrl": "https://github.com/glitch-in-the-herring/emi-extractor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/emi-extractor",
+    "category": "Modding tools",
+    "versions": [
+      "EMI inputs with MATH_TBL and the reader's payload convention; exact game/region compatibility not declared"
+    ],
+    "platforms": [
+      "GCC / Make; original host requirements not fully documented"
+    ],
+    "description": "Existing C extractor for raw archive sections. Its small parser is useful historical source evidence, not a model or texture decoder.",
+    "verification": "partial",
+    "status": "Source snapshot reviewed",
+    "lastUpdate": null,
+    "license": "MIT; copyright credited to Red Herring.",
+    "downloads": null,
+    "sourceCode": "https://github.com/glitch-in-the-herring/emi-extractor",
+    "documentation": "https://github.com/glitch-in-the-herring/emi-extractor",
+    "limitations": [
+      "Reads the entry count as one byte and assumes initial payload offset 0x800.",
+      "File-length and read-result validation are absent from the inspected path.",
+      "README says the requested output prefix is ignored.",
+      "The 2022-02-28 commit date is not an established release date; no game input was tested."
+    ],
+    "related": [
+      "bof4-herring-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/glitch-in-the-herring/emi-extractor/blob/d92ecb83bdc982caf9834d1f362309b5a9a90efa/README.md",
+      "https://github.com/glitch-in-the-herring/emi-extractor/blob/d92ecb83bdc982caf9834d1f362309b5a9a90efa/extractor.c",
+      "https://github.com/glitch-in-the-herring/emi-extractor/blob/d92ecb83bdc982caf9834d1f362309b5a9a90efa/LICENSE"
+    ]
+  },
+  {
+    "id": "mrmouse-emi-mexscript",
+    "name": "Breath of Fire IV EMI MexScript",
+    "author": "Mr.Mouse; script reproduced by squall789 on The VG Resource",
+    "originalUrl": "https://wiki.xentax.spektr.name/index.php?title=EMI&oldid=42576",
+    "canonicalUrl": "https://archive.vg-resource.com/thread-32750.html",
+    "category": "Technical documentation",
+    "versions": [
+      "Breath of Fire IV PlayStation; region/revision unspecified"
+    ],
+    "platforms": [
+      "MexScript / QuickBMS-family archive workflow"
+    ],
+    "description": "Preserved historical archive script and a 2018 user report. It extracts unnamed raw sections; the discussion does not establish successful model viewing.",
+    "verification": "partial",
+    "status": "Source snapshot reviewed",
+    "lastUpdate": null,
+    "license": "No script reuse license established; link and credit the original.",
+    "downloads": null,
+    "sourceCode": "https://archive.vg-resource.com/thread-32750.html",
+    "documentation": "https://archive.vg-resource.com/thread-32750.html",
+    "limitations": [
+      "The displayed padding arithmetic always adds a sector after integer division; it is not adopted as a verified rule for aligned payload sizes.",
+      "The magic-string comment says MATH_LAB; preserve the historical text without treating it as authoritative.",
+      "Linked original game samples were not retrieved.",
+      "The original Xentax page was unavailable through root web retrieval; the reproduced script was readable."
+    ],
+    "related": [
+      "bof4-herring-notes",
+      "bof4-game-extractor"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://archive.vg-resource.com/thread-32750.html",
+      "https://wiki.xentax.spektr.name/index.php?title=EMI&oldid=42576"
+    ]
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "bof1-normmatt-disassembly",
+    "name": "Breath of Fire GBA Disassembly",
+    "author": "Normmatt and contributors",
+    "originalUrl": "https://github.com/Normmatt/bof",
+    "canonicalUrl": "https://github.com/Normmatt/bof",
+    "category": "Disassembly",
+    "versions": [
+      "GBA Europe multilingual, ABFX revision 0"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "European multilingual disassembly with baseline-image requirements, build rules and a target hash. Latest meaningful release date is unknown.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": "https://github.com/Normmatt/bof",
+    "documentation": "https://github.com/Normmatt/bof",
+    "limitations": [
+      "User baserom.gba required; no rebuild or binary comparison performed.",
+      "No root license found in the inspected tree; source visibility does not authorize reuse."
+    ],
+    "related": [
+      "bof1-stanhash-decomp",
+      "bof1-usa-decomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/README.md",
+      "https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/Makefile",
+      "https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/charmap.txt"
+    ]
+  },
+  {
+    "id": "bof1-stanhash-decomp",
+    "name": "Breath of Fire GBA Decompilation (archived)",
+    "author": "StanHash and contributors",
+    "originalUrl": "https://github.com/StanHash/bof_old",
+    "canonicalUrl": "https://github.com/StanHash/bof_old",
+    "category": "Decompilation",
+    "versions": [
+      "GBA Europe multilingual, ABFX revision 0"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Archived European-target decompilation. Startup, SRAM routines and linker layout were inspected; archive status is separate from usefulness.",
+    "verification": "partial",
+    "status": "Archived on GitHub",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": "https://github.com/StanHash/bof_old",
+    "documentation": "https://github.com/StanHash/bof_old",
+    "limitations": [
+      "Original image, agbcc and devkitARM required by documented build.",
+      "No matching counter or runtime behavior independently verified; no root license found."
+    ],
+    "related": [
+      "bof1-normmatt-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/README.md",
+      "https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/src/agbsram.c",
+      "https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/bof.lds"
+    ]
+  },
+  {
+    "id": "bof1-usa-decomp",
+    "name": "Breath of Fire USA GBA Decompilation",
+    "author": "Adeelshah001 and contributors",
+    "originalUrl": "https://github.com/Adeelshah001/bof1-Decomp",
+    "canonicalUrl": "https://github.com/Adeelshah001/bof1-Decomp",
+    "category": "Decompilation",
+    "versions": [
+      "GBA USA, ABFE"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "USA matching project using decompdecomp and agbcc. The pinned README reports 4,985/7,814 functions matched; this is a function metric.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": "https://github.com/Adeelshah001/bof1-Decomp",
+    "documentation": "https://github.com/Adeelshah001/bof1-Decomp",
+    "limitations": [
+      "Reported matching count was not reproduced and does not measure all assets, regions or runtime correctness.",
+      "No root license found in the inspected tree."
+    ],
+    "related": [
+      "bof1-gba-recomp",
+      "bof1-normmatt-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/README.md",
+      "https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/include/common.h"
+    ]
+  },
+  {
+    "id": "bof1-snes-recomp",
+    "name": "Breath of Fire SNES Recompilation",
+    "author": "rages4calm; RetroPortingToolKit/snesrecomp contributors",
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+    "category": "Native recompilation",
+    "versions": [
+      "SNES USA, bare image SHA-1 b8a9e3023b92e0f4139428f6d7a9e0f9db70f60e"
+    ],
+    "platforms": [
+      "SNES source game",
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "description": "Recompilation with interpreted fallback, original-image identity data and optional user-supplied modifications. Host platforms are upstream claims.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "PolyForm Noncommercial 1.0.0 (root); dependency, game and patch rights remain separate.",
+    "downloads": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases",
+    "sourceCode": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+    "documentation": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+    "limitations": [
+      "Original USA image required; not every instruction path runs natively.",
+      "No build, platform test or playthrough performed here."
+    ],
+    "related": [
+      "bof1-gba-recomp",
+      "bof1-hexagon-translation"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/README.md",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/LICENSE",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/rom_identity.txt",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/README.md",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/LANGUAGES.md"
+    ]
+  },
+  {
+    "id": "bof1-gba-recomp",
+    "name": "Breath of Fire GBA Recompilation",
+    "author": "Adeelshah001 and contributors",
+    "originalUrl": "https://github.com/Adeelshah001/bof1-Recomp",
+    "canonicalUrl": "https://github.com/Adeelshah001/bof1-Recomp",
+    "category": "Native recompilation",
+    "versions": [
+      "GBA USA, ABFE with Improved 2.2"
+    ],
+    "platforms": [
+      "Game Boy Advance source game",
+      "Windows x64"
+    ],
+    "description": "Windows-target GBARecomp project requiring a clean USA image, Improved 2.2 and local TinyCC compilation. Build guide and README inspected.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": "https://github.com/Adeelshah001/bof1-Recomp/releases",
+    "sourceCode": "https://github.com/Adeelshah001/bof1-Recomp",
+    "documentation": "https://github.com/Adeelshah001/bof1-Recomp",
+    "limitations": [
+      "Requires user image and documented patch input; no build performed.",
+      "Widescreen edge-tile problems documented upstream.",
+      "A component's MIT license does not establish a whole-project license; no root license found."
+    ],
+    "related": [
+      "bof1-usa-decomp",
+      "bof1-improved"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Adeelshah001/bof1-Recomp/blob/1b85f95bb329880818c9d95adc18498568a99262/README.md",
+      "https://github.com/Adeelshah001/bof1-Recomp/blob/1b85f95bb329880818c9d95adc18498568a99262/docs/building.md"
+    ]
+  },
+  {
+    "id": "bof1-gbadoc",
+    "name": "gbadoc: Memory Layout",
+    "author": "gbadev.net documentation contributors",
+    "originalUrl": "https://gbadev.net/gbadoc/memory.html",
+    "canonicalUrl": "https://gbadev.net/gbadoc/memory.html",
+    "category": "Platform reference",
+    "versions": [
+      "Game Boy Advance hardware; not game-specific"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Platform memory reference. Useful for separating hardware memory windows from Breath of Fire image sizes and game fields.",
+    "verification": "verified",
+    "status": "Accessible documentation",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gbadev.net/gbadoc/memory.html",
+    "limitations": [
+      "General platform material; does not identify game-specific offsets."
+    ],
+    "related": [
+      "bof1-stanhash-decomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://gbadev.net/gbadoc/memory.html"
+    ]
+  }
+]

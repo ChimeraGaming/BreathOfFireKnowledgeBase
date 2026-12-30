@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {root, readJSON, walk, resources} from './lib.mjs';
+import {root, readJSON, walk, allResources} from './lib.mjs';
 
 const pause = milliseconds => new Promise(resolve => setTimeout(resolve, milliseconds));
 const decodeHTML = value => value.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replace(/&#(\d+);/g, (_, number) => String.fromCodePoint(Number(number)));
@@ -32,12 +32,24 @@ export async function discoverLinks() {
     const html = await fs.readFile(file, 'utf8');
     for (const match of html.matchAll(/\bhref\s*=\s*["'](https?:\/\/[^"']+)["']/gi)) add(match[1], path.relative(root, file).replaceAll('\\','/'));
   }
-  for (const record of await resources()) {
+  for (const record of await allResources()) {
     for (const field of ['canonicalUrl','originalUrl','evidence']) {
       for (const value of [record[field]].flat()) if (typeof value === 'string') add(value, `resource:${record.id}:${field}`);
     }
   }
-  return [...destinations].map(([url,sources]) => ({url,sources:[...sources].sort()})).sort((a,b)=>a.url.localeCompare(b.url));
+  const sourcePrefix = `${site.repository}/blob/main/`;
+  const links = await Promise.all([...destinations].map(async ([url,sources]) => {
+    // Current-branch source links are checked against the workspace before publication.
+    // New source files need not exist on GitHub until the authorized push completes.
+    if(url.startsWith(sourcePrefix)) {
+      try {
+        const target = path.resolve(root,decodeURIComponent(url.slice(sourcePrefix.length).split('?')[0]));
+        if(target.startsWith(root+path.sep)&&(await fs.stat(target)).isFile())return null;
+      } catch { /* Missing local sources still receive an external availability check. */ }
+    }
+    return {url,sources:[...sources].sort()};
+  }));
+  return links.filter(Boolean).sort((a,b)=>a.url.localeCompare(b.url));
 }
 
 export async function checkURL(url, {timeout = 12000, retries = 1, delay = 700, fetchImpl = fetch} = {}) {
@@ -103,7 +115,7 @@ export async function checkAll({incremental = false} = {}) {
     }
   }));
   const counts = Object.fromEntries(['verified','missing','access-blocked','transient','review-needed','skipped-media'].map(label => [label,checks.filter(check=>check.result===label).length]));
-  const report = {checkedAt:new Date().toISOString(),method:'GET with redirects, 12-second whole-attempt timeout, one retry for 404/410 and transient failures, concurrency up to four. Response bodies are cancelled. URL fragments are not fetched. Internal deployment/canonical targets and unverified candidate ledgers are excluded. Incremental mode preserves earlier verified/blocked/media observations with their original dates; missing/transient/review-needed and new destinations are requested again.',incremental,requested,reused:links.length-requested,counts,total:links.length,checks};
+  const report = {checkedAt:new Date().toISOString(),method:'GET with redirects, 12-second whole-attempt timeout, one retry for 404/410 and transient failures, concurrency up to four. Response bodies are cancelled. URL fragments are not fetched. Internal deployment/canonical targets, existing workspace files linked through this repository main branch, and unverified candidate ledgers are excluded. Source links are validated locally. Incremental mode preserves earlier verified/blocked/media observations with their original dates; missing/transient/review-needed and new destinations are requested again.',incremental,requested,reused:links.length-requested,counts,total:links.length,checks};
   await fs.mkdir(path.join(root,'.cache'),{recursive:true});
   await fs.writeFile(path.join(root,'.cache/external-links.json'),JSON.stringify(report,null,2)+'\n');
   console.log(JSON.stringify({report:'.cache/external-links.json',total:links.length,requested,reused:links.length-requested,...counts}));

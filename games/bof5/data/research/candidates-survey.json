@@ -1,0 +1,149 @@
+[
+  {
+    "originalUrl": "https://www.romhacking.net/forum/index.php?topic=38442.0",
+    "canonicalUrl": "https://www.romhacking.net/forum/index.php?topic=38442.0",
+    "result": "access barrier",
+    "statusCode": null,
+    "reason": "Linked editor forum did not provide readable content through web retrieval.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.romhacking.net/forum/index.php?topic=41948.0",
+    "canonicalUrl": "https://www.romhacking.net/forum/index.php?topic=41948.0",
+    "result": "access barrier",
+    "statusCode": null,
+    "reason": "Linked randomizer forum did not provide readable content through web retrieval.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/20342",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/20342",
+    "result": "access barrier",
+    "statusCode": null,
+    "reason": "Kouli D-Ratio FAQ identified in search, but direct retrieval failed; full indexed threshold table not adopted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "result": "access barrier",
+    "statusCode": 403,
+    "reason": "Jim Bierbrauer / RyuKaiserDragonX / Arc_Baltic Ant Colony FAQ identified in index; direct HTTP 403, so detailed mechanics remain unverified.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/64495-breath-of-fire-v-d.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire5/faqs/64495-breath-of-fire-v-d.html",
+    "result": "access barrier",
+    "statusCode": 403,
+    "reason": "DavidK5 walkthrough identified in index; direct HTTP 403, so detailed scoring/transfer claims not adopted.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://wiki.pcsx2.net/Breath_of_Fire:_Dragon_Quarter",
+    "canonicalUrl": "https://wiki.pcsx2.net/Breath_of_Fire:_Dragon_Quarter",
+    "result": "access barrier",
+    "statusCode": 403,
+    "reason": "Game compatibility wiki returned 403; current compatibility not inferred from indexed or old catalog settings.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "partially inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "tony-bofdq-editor"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "partially inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "tony-bofdq-randomizer"
+  },
+  {
+    "originalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "canonicalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "universal-save-editor-bof5"
+  },
+  {
+    "originalUrl": "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr",
+    "canonicalUrl": "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "dhverso-ptbr"
+  },
+  {
+    "originalUrl": "https://collection.rcgs.jp/page/PACKAGE0005400",
+    "canonicalUrl": "https://collection.rcgs.jp/page/PACKAGE0005400",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rcgs-bof5"
+  },
+  {
+    "originalUrl": "https://psxdatacenter.com/psx2/games2/SLUS-20499.html",
+    "canonicalUrl": "https://psxdatacenter.com/psx2/games2/SLUS-20499.html",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "psxdc-bof5"
+  },
+  {
+    "originalUrl": "https://shmuplations.com/dragonquarter/",
+    "canonicalUrl": "https://shmuplations.com/dragonquarter/",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof5-developer-interview"
+  },
+  {
+    "originalUrl": "https://patrick-kulikowski.squarespace.com/blog/2022/1/17/tips-for-playing-breath-of-fire-dragon-quarter-playstation-2",
+    "canonicalUrl": "https://patrick-kulikowski.squarespace.com/blog/2022/1/17/tips-for-playing-breath-of-fire-dragon-quarter-playstation-2",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "kulikowski-bof5"
+  },
+  {
+    "originalUrl": "https://speeddemosarchive.com/BreathOfFire5.html",
+    "canonicalUrl": "https://speeddemosarchive.com/BreathOfFire5.html",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "cosmos-bof5"
+  },
+  {
+    "originalUrl": "https://www.speedrun.com/breath_of_fire_dragon_quarter/runs/yo94qj0y",
+    "canonicalUrl": "https://www.speedrun.com/breath_of_fire_dragon_quarter/runs/yo94qj0y",
+    "result": "inspected",
+    "statusCode": null,
+    "reason": "Read the cited primary pages/source within the scope and limitations recorded in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rexdawn-bof5"
+  }
+]

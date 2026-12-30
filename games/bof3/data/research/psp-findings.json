@@ -1,0 +1,69 @@
+[
+  {
+    "id": "PSP-001",
+    "subject": "PSP native execution must be distinguished from code retained in EMI archives",
+    "version": "Breath of Fire III Japanese and European PSP UMD inputs compared with specified PlayStation inputs by bof3x",
+    "source": [
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/region-diff.md",
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-code-diff.md"
+    ],
+    "observation": "The regional survey reports Japanese PlayStation code retained in PSP EMI files. The separate code survey identifies a native PSP executable containing counterparts of PlayStation executable and overlay functions. Its 9,624 of 13,134 paired PlayStation functions concern PSP-JP; a separate 15-pair manual check covers JP and EU. The pairing count measures matcher coverage, not byte-identical output or complete semantic equivalence.",
+    "method": "Read the pinned bof3x comparison reports by Kevin Kline and contributors; no original executable or game image was fetched or compared locally.",
+    "confidence": "Attributed upstream technical report; original-file and runtime results not independently reproduced",
+    "limitations": [
+      "Pairing normalizes compiler differences and has unpaired/weakly paired functions.",
+      "No matching PSP build or runtime verification was performed here."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PSP-002",
+    "subject": "PSP EMI representation changes need release-specific readers",
+    "version": "Breath of Fire III Japanese and European PSP UMD inputs compared with specified PlayStation inputs by bof3x",
+    "source": [
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/region-diff.md"
+    ],
+    "observation": "The reported PSP inputs store the compared type-1 arenas decompressed, clear destination bit 31 and set bit 0 in some image descriptors. Types 6, 10 and 7 use PPHD, pPMS and pBVC blocks. Those changes do not establish general payload interchangeability with PlayStation EMI files.",
+    "method": "Read the pinned bof3x comparison reports by Kevin Kline and contributors; no original executable or game image was fetched or compared locally.",
+    "confidence": "Attributed upstream technical report; original-file and runtime results not independently reproduced",
+    "limitations": [
+      "Reports concern the stated disc inputs, not every budget/digital revision.",
+      "No audio, sample bank or proprietary archive was downloaded."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PSP-003",
+    "subject": "PSP presentation has separate draw, intermediate and display rectangles",
+    "version": "Breath of Fire III Japanese and European PSP UMD inputs compared with specified PlayStation inputs by bof3x",
+    "source": [
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-widescreen.md"
+    ],
+    "observation": "The European PSP presentation study reports a 320x240 original draw environment, a 384x240 intermediate frame with primitive X shifted by 32, and ordinary presentation from (0,12,384,216) to a 480x272 display. Boot-shell crop states and individual culling/UI changes are separate.",
+    "method": "Read the pinned bof3x comparison reports by Kevin Kline and contributors; no original executable or game image was fetched or compared locally.",
+    "confidence": "Attributed upstream technical report; original-file and runtime results not independently reproduced",
+    "limitations": [
+      "The source distinguishes measured instructions from inferred state behavior.",
+      "480/384 and 272/216 are different scale ratios.",
+      "No physical display or PSP runtime was tested."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "PSP-004",
+    "subject": "Reported PSP battle exceptions include an item-field correction",
+    "version": "Breath of Fire III Japanese and European PSP UMD inputs compared with specified PlayStation inputs by bof3x",
+    "source": [
+      "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-battle-changes.md"
+    ],
+    "observation": "The report describes continuing event battle 0x1B when end bit 0 is set and bit 2 is clear, without clearing the byte. Area 198/event 0x37 writes item word 0x0317. PSP enemy record +0x98 is the first item word, corresponding to PC +0xA8; it must not be interpreted as the party Agility field. The adjacent class/rate byte is unchanged.",
+    "method": "Read the pinned bof3x comparison reports by Kevin Kline and contributors; no original executable or game image was fetched or compared locally.",
+    "confidence": "Attributed upstream technical report; original-file and runtime results not independently reproduced",
+    "limitations": [
+      "The documented host-port self-tests are not an original-game playthrough.",
+      "An item word alone does not establish a successful steal or drop.",
+      "The upstream report corrects its earlier Agility interpretation."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

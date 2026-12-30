@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tony-bof3-editor",
+    "name": "Breath of Fire III ROM/ISO Editor",
+    "author": "Tony Hedstrom",
+    "originalUrl": "https://codehut.gshi.org/PS1download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS1download.html",
+    "category": "Modding tools",
+    "versions": [
+      "PlayStation; exact supported region/revision not confirmed from the inspected listing"
+    ],
+    "platforms": [
+      "PlayStation game data; host requirements not confirmed"
+    ],
+    "description": "Author listing for version 2.3. Update notes mention shops, dragon abilities, masters, fishing and Manillo shop inventory. The home page dates the 2.3 update to 2026-12-17.",
+    "verification": "partial",
+    "status": "Version 2.3 listed by author",
+    "lastUpdate": "2026-12-17",
+    "license": "Author retains copyright and requests permission before reuse; no source-code reuse license confirmed.",
+    "downloads": "Package linked from author page; not downloaded or tested.",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/PS1download.html",
+    "limitations": [
+      "The package readme, executable and exact input validation were not inspected.",
+      "A dated author listing does not prove successful editing or compatibility with every PlayStation revision."
+    ],
+    "related": [
+      "bof3-tools",
+      "vast-violence"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/PS1download.html",
+      "https://codehut.gshi.org/index.html"
+    ]
+  }
+]

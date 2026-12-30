@@ -1,0 +1,11 @@
+[
+  {
+    "originalUrl": "https://codehut.gshi.org/PS1download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS1download.html",
+    "result": "partially inspected",
+    "statusCode": 200,
+    "reason": "Read original author listing and dated homepage updates; package and supported input checks remain untested.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "tony-bof3-editor"
+  }
+]

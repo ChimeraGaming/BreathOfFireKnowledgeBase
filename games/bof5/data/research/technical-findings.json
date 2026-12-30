@@ -1,0 +1,200 @@
+[
+  {
+    "id": "DQ-001",
+    "subject": "Resident code and overlay load slots need different identities",
+    "version": "PS2 USA SLUS-20499 v1.00 as targeted by the pinned The Bozos source",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py"
+    ],
+    "observation": "The preparation source defines resident EE code from 0x100000 to 0x26E700 and overlay families at 0x1000000, 0x10C0000 and 0x1140000. It keeps 64-byte header identities and rejects distinct code with identical identities.",
+    "method": "Read constants, module collection and identity checks in the pinned preparation script.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "Shared slots are not unique module identifiers.",
+      "The original executable and modules were not processed here."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-002",
+    "subject": "EMI sector counts and flags share a stored word",
+    "version": "PS2 USA SLUS-20499 v1.00 as targeted by the pinned The Bozos source",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_export.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_import.py"
+    ],
+    "observation": "The readers use 16-byte directory entries: payload size at +0, a 16-bit sector count at +4, flags/kind at +6, destination at +8 and an uninterpreted word at +0xC. Payload advancement uses the low 16 sector bits times 0x800.",
+    "method": "Compared the preparation reader's <IHHI unpack with the text readers' <IIII unpack and sector mask.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "This is a PS2 Dragon Quarter reader, not BoF III format compatibility.",
+      "The final directory word and all flag meanings are not established."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-003",
+    "subject": "MWo3 text sizes and identity prefixes use different origins",
+    "version": "PS2 USA SLUS-20499 v1.00 as targeted by the pinned The Bozos source",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py"
+    ],
+    "observation": "The scanner retains a 0x40-byte module identity, while the wrapper maps a 0x80-byte prefix before executable code. The wrapper adds 0x40 to the stored text-size field to obtain its image-relative text endpoint and enters at load+0x80.",
+    "method": "Read module-header parsing, TEXT_BASE, .modhdr/.text construction and ELF entry selection.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "The wrapper credits Onimusha_Recomp and VP2S_Recomp origins.",
+      "Constructor code and functions extending past nominal text size have separate handling."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-004",
+    "subject": "Text message tables and enemy names have separate layouts",
+    "version": "PS2 USA SLUS-20499 v1.00 as targeted by the pinned The Bozos source",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_export.py"
+    ],
+    "observation": "The exporter identifies common, extra and scene blocks by destination, reads relative u16 message offsets with a first-offset table length, and respects control-code operand lengths while scanning zero-terminated messages. Enemy names are 24 bytes in 0xF8-byte records, not ordinary message-bank entries.",
+    "method": "Read table(), message(), names(), block constants and record widths.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original dialogue or name collection was extracted.",
+      "These consumers do not describe every visible caption or font path."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-005",
+    "subject": "European text flags and the special oe mapping are explicit",
+    "version": "PS2 Europe SLES-51496 text donor used by the pinned importer",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_import.py"
+    ],
+    "observation": "The comments identify English flag 0x200, while the importer selects only German/French/Spanish/Italian flags 0x300/0x400/0x600/0x700 for export. It decodes Latin-1 except 0xB1 maps to the oe ligature. Picture captions use a separate path.",
+    "method": "Read archive(), LANGUAGES, SPECIAL, as_text() and the picture-import delegation.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "A donor-language mapping does not certify the European executable as a supported native-port base.",
+      "No text, caption or subtitle assets were extracted."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-006",
+    "subject": "Raw save recognition is narrower than regional compatibility",
+    "version": "Dragon Quarter raw payload accepted by the pinned Universal Save Editor table; retail region unspecified",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs"
+    ],
+    "observation": "The table recognizes length 0x7F20, name markers and a numeric bound. It declares no region identifier or checksum rule. General fields include Zenny 0x4B8 with a declared mirror at 0x38, D-Counter 0x4BC and Party XP 0x4C0.",
+    "method": "Compared the game table with the shared table-reader grammar and parsing path.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "No raw save or full card was loaded.",
+      "Missing checksum metadata does not prove that every original container is checksum-free."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-007",
+    "subject": "Raw character-value base differs from runtime record origin",
+    "version": "Dragon Quarter raw payload accepted by the pinned Universal Save Editor table; retail region unspecified",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp"
+    ],
+    "observation": "The raw table starts character values at 0x68 with stride 0x118 and HP at relative zero. The USA runtime notes place HP at +0x18 within Save_work records at 0x765340. These are different origins; raw-file offsets must not be used as EE addresses.",
+    "method": "Compared independently attributed raw-table offsets with the native project's named runtime field notes.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original-file serialization mapping or write/load round trip was reproduced.",
+      "Four stored named records do not prove a four-member active party."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-008",
+    "subject": "D-Counter units and editable bounds are different claims",
+    "version": "PS2 USA SLUS-20499 v1.00 as targeted by the pinned The Bozos source; raw editor payload separately scoped",
+    "source": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp"
+    ],
+    "observation": "Both sources describe hundredths of one percent. Runtime notes clamp to 0..10000, while the raw editor permits changes only to 0..9999. The editing bound does not redefine the 100-percent game-over threshold.",
+    "method": "Read the game table's field label/bounds and the runtime counter commentary.",
+    "confidence": "High for inspected source handling; original-game behavior not independently reproduced",
+    "limitations": [
+      "Counter modification by host cheats is not an original recovery mechanic.",
+      "No actual counter value was measured from a game run."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-009",
+    "subject": "Developer describes ordinary shading plus outline processing",
+    "version": "Original Dragon Quarter development, 2002 interview",
+    "source": [
+      "https://shmuplations.com/dragonquarter/"
+    ],
+    "observation": "Tatsuya Yoshikawa describes rejecting the initial conventional toon-shader approach and using ordinary shading with special outline processing. This is more specific than calling the whole implementation cel-shaded.",
+    "method": "Read the translated PS Style interview, preserving the original speaker and translation-host attribution.",
+    "confidence": "Attributed developer testimony through a translation",
+    "limitations": [
+      "Developer testimony does not specify every rendering pass or shader."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-010",
+    "subject": "Translation packages have different base-release requirements",
+    "version": "DHverso European PS2 patch and USA native-port package",
+    "source": [
+      "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr/blob/10cd5eace391b411114832bf423156620c9ee9e8/README.md",
+      "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr/blob/10cd5eace391b411114832bf423156620c9ee9e8/LICENSE.txt"
+    ],
+    "observation": "The author separates SLES-51496 PS2 patching from a SLUS-20499-based port package requiring native-port version 0.2.10 or later. The author reports emulator testing and no physical PS2 test. Terms require free noncommercial sharing with credits.",
+    "method": "Read the pinned author README, target requirements, test boundary and terms.",
+    "confidence": "High for the documented requirements and author-reported test scope",
+    "limitations": [
+      "No patch was downloaded or applied.",
+      "Translation coverage and compatibility remain author reports."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-011",
+    "subject": "Native coverage reports must be separated from full fidelity",
+    "version": "PS2 USA SLUS-20499 v1.00 as targeted by the pinned The Bozos source",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/README.md"
+    ],
+    "observation": "The project reports resident/302-overlay translation, scripted story coverage and selected PCSX2 comparisons. Some route testing uses cheats; selected tests without cheats are distinguished. Those reports do not establish every optional subsystem or revision.",
+    "method": "Read the pinned status/comparison sections without executing the port.",
+    "confidence": "Attributed upstream coverage report",
+    "limitations": [
+      "No independent build, gameplay or physical Linux/GPU test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-012",
+    "subject": "Route observations separate New Game patterns from loaded variation",
+    "version": "PAL route comments by Vughs and USA/NTSC run described by Rexdawn",
+    "source": [
+      "https://speeddemosarchive.com/BreathOfFire5.html",
+      "https://www.speedrun.com/breath_of_fire_dragon_quarter/runs/yo94qj0y"
+    ],
+    "observation": "The runners describe initial-state-dependent encounters and shops, with additional variation on loading and a selected seed used for a particular route. These are version-scoped observations rather than a complete RNG specification.",
+    "method": "Read original text run descriptions; no media or game trace was retrieved.",
+    "confidence": "Attributed runner observations; not independently reproduced",
+    "limitations": [
+      "No universal spawn, drop or seed formula is inferred.",
+      "The two route reports concern different inputs and run methods."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

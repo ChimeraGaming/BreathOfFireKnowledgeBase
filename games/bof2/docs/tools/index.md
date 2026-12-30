@@ -1,0 +1,40 @@
+# [2200] Development Tools
+
+Contents: [existing tools](#2201), [Code Hut versions](#2202), [research scripts](#2203), [limitations](#2204).
+
+## [2201] Existing tools by task
+
+| Task | Existing work | Checked scope |
+| --- | --- | --- |
+| Edit supported SNES/GBA values | Tony Hedstrom's Breath of Fire II Editor | Author's v1.7 announcement and download-page notes |
+| Inspect/edit supported save fields | Lucasifium's Universal Save Editor | Separate source tables and parser; no retail save test |
+| Randomize a USA SNES image | abyssonym's Painsong | README, Python routine and table definitions |
+| Explore emulator memory and tables | Omquark's Lua scripts | Actual reads/writes and author's proof-of-concept description |
+| Rebuild the identified USA SNES image | rages4calm's disassembly | Source documentation and upstream validation report |
+| Compose a specific patch sequence | asilverthorn's BoF2 Patcher | Python source, SHA-256 validator and license |
+
+The [resource directory](../resources/index.md) supplies primary links, authors, dates, terms and limitations. These programs are existing community work; this project documents them.
+
+## [2202] Tony Hedstrom's editor versions
+
+The Code Hut home page credits Tony Hedstrom for its codes, documents and programs. It lists **BoF2 Editor v1.7 on 2026-04-14**, superseding the older version references visible elsewhere. The download page distinguishes:
+
+| Editor version note | Stated change |
+| --- | --- |
+| v1.5 | Adds Definitive Edition v1.3 support and an option concerning editor notices |
+| v1.6 | Character renaming for Definitive Edition v1.3 |
+| v1.7 | Experience edits up to 9,999,999 |
+
+Sources: [author's dated update log](https://codehut.gshi.org/index.html), [author's editor page](https://codehut.gshi.org/NES-SNESdownload.html). Download availability was inspected on the page; the utility payload, operating-system requirements and actual edits were not tested. The old ROMhacking.net utility page was inaccessible, so it cannot override the author's current notes.
+
+## [2203] Research scripts have different risks and purposes
+
+Omquark describes personal notes and a map-pointer proof of concept for Snes9x Rerecording. `Bof2Util.lua` displays RNG, step/encounter information and also writes RNG memory when locking is enabled. `BoF2 Shamans.lua` reads selected-shaman and character values and estimates displayed bonuses. Those calculations remain the script author's model until checked against game code or runtime evidence. [README](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/README.md), [utility Lua](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua), [shaman Lua](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/BoF2%20Shamans.lua).
+
+A desktop editor, emulator Lua, ROM patcher, save parser and disassembly build are not interchangeable tools. Their data addresses belong to different containers and execution environments. See [technical conventions](../technical/index.md#0601) and [save layouts](../save-data/index.md).
+
+## [2204] Review limitations
+
+No binaries, game assets, patches or ROMs were fetched for this guide. An accessible source file establishes its implementation at that commit, not that the utility works on every named version. A license on one repository does not cover bundled third-party patches or Capcom data.
+
+[Research gaps](../research/index.md#2503) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

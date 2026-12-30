@@ -1,0 +1,28 @@
+# [0000] Introduction
+
+Breath of Fire I has separate Super Nintendo and Game Boy Advance implementations. This guide brings together existing technical research, tools, patches and player references. Initial source review: 30 December 2026.
+
+[Scope](#0001) | [Contents](#0002)
+
+## [0001] What is covered
+
+The first survey inspected project source, build files, save-layout tables and patch documentation. It establishes several useful version-specific structures. No retail game, save, patch or native port was run for this survey. Map rendering, complete event opcodes and a full ROM/RAM map remain open research.
+
+## [0002] Guide contents
+
+| Start here | Contents |
+| --- | --- |
+| [Master index](master-index.md) | Every published chapter |
+| [Resource directory](resources/index.md) | Existing work and its creators |
+| [Game versions](versions/index.md) | Distinct target images and fingerprints |
+| [Native ports](ports/index.md) | SNES and GBA recompilation projects |
+| [Decompilation](decompilation/index.md) | GBA disassembly and matching projects |
+| [Technical specifications](technical/index.md) | Address models and memory |
+| [File formats](file-formats/index.md) | Room records, text and graphics |
+| [Save data](save-data/index.md) | Separate SNES and GBA layouts |
+| [Modding](modding/index.md) | Patches and translations |
+| [Development tools](tools/index.md) | Editors and randomizers |
+| [Research](research/index.md) | Evidence and remaining gaps |
+| [Credits](credits/index.md) | Researchers, creators and rights |
+
+[Search](search.md) | [Master index](master-index.md)

@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {root,resources} from './lib.mjs';
+import {root,allResources} from './lib.mjs';
 
 export const CREDIT_START='<!-- credits:start -->';
 export const CREDIT_END='<!-- credits:end -->';
@@ -9,7 +9,11 @@ const text=value=>String(value).replace(/\r?\n/g,' ').replace(/[\\|<>\[\]]/g,cha
 const compare=(a,b)=>a<b?-1:a>b?1:0;
 export function creditsMarkdown(records){
   const authors=new Map();
+  const seen=new Set();
   for(const record of [...records].sort((a,b)=>compare(a.id,b.id))){
+    const key=record.author+'\n'+record.canonicalUrl+'\n'+record.name;
+    if(seen.has(key))continue;
+    seen.add(key);
     if(!authors.has(record.author))authors.set(record.author,[]);
     authors.get(record.author).push(record);
   }
@@ -22,7 +26,7 @@ export function replaceCredits(readme,records){
   return readme.slice(0,start+CREDIT_START.length)+'\n'+creditsMarkdown(records)+'\n'+readme.slice(end);
 }
 export async function syncReadmeCredits({check=false}={}){
-  const filename=path.join(root,'README.md'),current=await fs.readFile(filename,'utf8'),expected=replaceCredits(current,await resources());
+  const filename=path.join(root,'README.md'),current=await fs.readFile(filename,'utf8'),expected=replaceCredits(current,await allResources());
   if(current===expected)return true;
   if(check)return false;
   await fs.writeFile(filename,expected);return true;

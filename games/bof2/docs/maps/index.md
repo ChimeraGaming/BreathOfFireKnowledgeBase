@@ -1,0 +1,39 @@
+# [0900] Maps and World Data
+
+Contents: [scene metadata](#0901), [layout and actors](#0902), [encounters](#0903), [remaining questions](#0904).
+
+## [0901] Scene metadata pointers
+
+The disassembly's scene-table document identifies 768 little-endian 16-bit pointers at file `0x6CF00-0x6D500`. Their base is the **table start, `0x6CF00`**, not the start of bank 06. Its example first pointer, `0x0600`, resolves to file `0x6D500`.
+
+The documented loader is `bank01L.code_01008B`, file `0x1008B`. Its table reads establish that relative base. The upstream pass reports 302 zero entries, 466 nonzero scene IDs and 382 unique variable-length records. Shared pointers mean scene IDs are not a count of unique records. [SCENE_TABLES.md, loader and record format](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/SCENE_TABLES.md).
+
+Record length depends on flags. The source describes optional bytes, a palette/layout word, variable extra data and tile payload streams. Several destination-derived field names remain working terminology. Treating every record as a fixed struct, or every pointer difference as a unique scene length, would discard that distinction.
+
+## [0902] Different tables use different bases
+
+| Structure | File location | Documented pointer rule |
+| --- | --- | --- |
+| Scene metadata pointers | `0x6CF00` | 16-bit offset relative to `0x6CF00` |
+| Map-layout pointers | `0x6BD00` | 16-bit offset relative to bank-06 base `0x60000` |
+| Scene-actor index | `0x260000` | 364 16-bit offsets relative to `0x260000` |
+| Actor-list descriptors | `0x2602D8-0x262906` | 3-byte descriptors, not tile records |
+| Actor-tile windows | Banks 25, 26 and 27 | Four-byte actor-tile records selected through the documented descriptor/bank behavior |
+
+The source reports 132 nonzero layout pointers with 131 unique targets. Its actor-tile windows are not a ready-made list of map objects, collision cells or named NPCs. [Scene and actor table research](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/SCENE_TABLES.md).
+
+No map rendering or proprietary asset extraction was performed here. This chapter records an existing researcher's structures and the boundaries of their interpretation.
+
+## [0903] Encounter links
+
+The USA catalogue confirms 64 zone-formation rows at `0x55668-0x55868`, each containing eight one-byte formation IDs. Formations at `0x57DF0-0x584F0` have seven bytes: a mould byte, five enemy IDs and a terminator. The map-to-zone bytes and encounter-rate table retain probable confidence. [ROM map, Enemies, formations, encounters](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
+
+Omquark's `Bof2Util.lua` reads map state near RAM `0x7E0C99`, coordinates at `0x7E0D39/0x7E0D3B`, and ROM formation/enemy data for an encounter overlay. Its overworld formation base is `0xC55660`, differing from the later catalogue's `0xC55668`. That mismatch remains a source-level comparison to resolve, not a corrected runtime claim. [Lua source](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua).
+
+The Lua also includes RNG locking and writes emulator memory. It should not be described as a purely read-only viewer.
+
+## [0904] Remaining map questions
+
+A complete map-ID/name catalogue, collision interpretation, object-event links, every portal group and a GBA map format are not established by this review. The ROM map specifically limits its portal claims to a seven-byte record size and first 64-word pointer table; its larger portal-block span remains probable. [ROM map, Warps / map portals](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
+
+[File formats](../file-formats/index.md) | [Research gaps](../research/index.md#2503) | [Return to master index](../master-index.md)

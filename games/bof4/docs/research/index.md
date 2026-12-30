@@ -1,0 +1,48 @@
+# [2500] Research and Discoveries
+
+This survey consolidates original community work. Findings describe the evidence inspected for this guide; they do not claim its authors' discoveries as new research by this project.
+
+Contents: [method](#2501), [findings](#2502), [access log](#2503), [open work](#2504).
+
+## [2501] Scope and method
+
+Checked December 30, 2026, using in-chat web pages, GitHub metadata and pinned source files. No computer use, browser session, game-file processing, port build or gameplay test was performed.
+
+| Source | Inspected pin or scope |
+| --- | --- |
+| rages4calm/BreathOfFire4PSXRecomp | d1cf021ba2660f5773b63bdbea9aaaf586b41a80; v0.2.5 release metadata |
+| plaught-armor/bof4-recomp | 8906ac0181269f2f9845b8f4d2cd9e44de643fc4 |
+| Red Herring's bof4-notes | f66873128e54f778d429f16bf950e93d4c0e6964 |
+| Red Herring's save editor | main 456c6d67a1aa887f214eb9ccff58ab0ae3ce0155; default gh-pages branch checked separately |
+| Red Herring's text editor | 7b8147b274a79e2f1038731c3cadc53d56337a2e |
+| Lucasifium's Universal Save Editor | adba73b20203911d325c744ca78f91a74d6ffca8; IV module, game definitions, manifest and credits |
+| watto studios' Game Extractor | 1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a; IV DAT plugin |
+| Official and community pages | Only the exact pages cited by each finding/resource |
+
+Source review records a documented structure, a parser's behavior or a project's declared platform support. Independent reproduction would require a specified input, controlled test and observed result. No source-review entry here is labeled a retail runtime test.
+
+When original research and later tools agree, both are credited. When they differ, the disagreement stays visible: see the [EMI count width](../file-formats/index.md#0702), [party save-base wording](../save-data/index.md#1906) and [regional release dates](../releases/index.md#0302).
+
+## [2502] Findings
+
+<!-- findings -->
+
+## [2503] Access results and candidates
+
+The [candidate ledger](../../data/research/candidates-survey.json) preserves attempted URLs and the reason a source could not be used. Dragnier's release/About pages were readable, while its version-differences page returned a verification challenge. The RRPG and Capcom product attempts returned access errors without a reliable HTTP status.
+
+Those failures do not establish dead links. Search snippets were treated as leads, not reviewed technical evidence. Branch/path mistakes were also kept separate from project absence: the Red Herring save editor stores its application on main, despite a different default branch.
+
+## [2504] Open work
+
+- Identify hashes and revisions for each regional PS1 executable and original PC distribution.
+- Compare current GOG/Steam files and archive revisions without assuming their DRM or patch compatibility is identical.
+- Reconcile the party note's save origin with complete-file readers.
+- Follow game-side save functions to check layout, encodings and integrity scope against the original executable.
+- Consolidate existing enemy AI, collision, scenario and battle formula research with overlay identities.
+- Review additional original translation tools and player guides, keeping access barriers explicit.
+- Verify any tool's input and output behavior separately from its source-defined UI ranges.
+
+No complete IV file catalog, world map, item database, walkthrough or game reconstruction is claimed. Existing [tools](../tools/index.md) and [original researchers](../credits/index.md) remain the starting points.
+
+[Return to the master index](../master-index.md)

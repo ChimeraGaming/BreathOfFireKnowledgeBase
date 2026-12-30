@@ -1,6 +1,6 @@
 # [2500] Research and Discoveries
 
-This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. The current survey focuses on III and does not claim complete series coverage.
+This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. This guide covers III; the other four games have separate guides. Research is still in progress.
 
 ## [2501] Method and audit reports
 
@@ -16,6 +16,8 @@ This project consolidates existing technical knowledge and references. Source ob
 An accessible resource can be useful even when its runtime behavior has not been independently tested. Invalid and inaccessible candidates stay in the internal ledgers. They do not become confirmed projects because a search result or plausible name exists.
 
 ## [2502] Finding register
+
+Recent notes cover [event flags](../scripting/flags.md), [enemy AI](../combat/enemy-ai.md), [fishing mechanics](../fishing/mechanics.md) and [PlayStation/PSP differences](../technical/psp.md).
 
 <!-- findings -->
 

@@ -1,0 +1,40 @@
+[
+  {
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "result": "Verification challenge",
+    "statusCode": null,
+    "reason": "Web response requests verification; comparison contents were not inspected.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-dragnier",
+    "method": "Direct in-chat web open"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_4/",
+    "canonicalUrl": null,
+    "result": "Access failure",
+    "statusCode": null,
+    "reason": "Web tool returned not accessible; no conclusion about permanent availability.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct in-chat web open"
+  },
+  {
+    "originalUrl": "https://www.capcom-games.com/product/ja-jp/breathoffire4/",
+    "canonicalUrl": null,
+    "result": "Access failure",
+    "statusCode": null,
+    "reason": "Web tool returned an internal/access error; primary Japanese product details were not inspected.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct in-chat web open"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-save-editor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-save-editor",
+    "result": "Default branch differs from source branch",
+    "statusCode": 200,
+    "reason": "Default gh-pages branch contains only README.MD and LICENSE; main has application source. A missing source file on gh-pages does not establish project absence.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-save",
+    "method": "GitHub API metadata, branch and tree review"
+  }
+]

@@ -1,5 +1,5 @@
 # Breath of Fire I
 
-Not yet started.
+In progress. Technical research covers the SNES and Game Boy Advance releases, existing projects, saves, editors and patches.
 
-[Back to game index](../../README.md)
+[Guide](docs/index.md) | [Resources](docs/resources/index.md) | [Research](docs/research/index.md) | [Game index](../../README.md)

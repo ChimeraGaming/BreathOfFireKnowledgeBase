@@ -1,0 +1,132 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.c",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/area030_04.h",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_tech_steps.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/fishing_tech_steps.c",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/fishing.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/fishing.h",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Reviewed relevant declarations, complete functions or tables. Raul Correia and contributors remain credited; no original game files or retail execution used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Read the original research note. Preserved differences in lure widths, special-species size, failure paths and frame/update wording.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Equipment.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Equipment.md",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Read the original research note. Preserved differences in lure widths, special-species size, failure paths and frame/update wording.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Fish.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Fish.md",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Read the original research note. Preserved differences in lure widths, special-species size, failure paths and frame/update wording.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Lure.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Lure.md",
+    "result": "readable; described source scope inspected",
+    "statusCode": null,
+    "reason": "Read the original research note. Preserved differences in lure widths, special-species size, failure paths and frame/update wording.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes",
+    "method": "GitHub connector; pinned text source"
+  },
+  {
+    "originalUrl": "https://raw.githubusercontent.com/glitch-in-the-herring/bof3-notes/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Fish.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Fish.md",
+    "result": "raw access barrier; pinned blob retry read",
+    "statusCode": null,
+    "reason": "Initial raw retrieval returned no readable source to this review; the exact pinned GitHub blob retry succeeded. No HTTP code, redirect or permanent failure inferred.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes",
+    "method": "GitHub connector; pinned text source"
+  }
+]

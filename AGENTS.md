@@ -6,7 +6,7 @@ Document and consolidate existing knowledge about Breath of Fire I, II, III, IV 
 
 This is a documentation project. Do not create a remake, port, game engine, map viewer/editor, save editor, asset extractor, Fairy Village reconstruction, simulator or other custom game tool. Existing applications and their source may be researched and compared. Their inclusion in the directory is not a plan to recreate or integrate them. Search, navigation, filtering and themes belong to the documentation website and remain in scope.
 
-Current research focuses on Breath of Fire III. Work on I, II, IV and V: Dragon Quarter is "Not yet started." Do not invent content or create empty chapter pages for those games.
+Research now covers all five games. III has the most detailed coverage; I, II, IV and V: Dragon Quarter have initial technical surveys. Every guide remains in progress. Do not invent content, claim complete game coverage or create empty chapter pages.
 
 Project name: `Breath of Fire Knowledge Base`. Repository: `ChimeraGaming/BreathOfFireKnowledgeBase`, renamed from `BoF3-Knowledge-Base` with its repository identity preserved. GitHub Pages base: `/BreathOfFireKnowledgeBase/`. Read the current Git origin before repository operations. Do not rename the repository again without authorization. Preserve dated evidence about its original identity and previous publication state.
 
@@ -23,9 +23,9 @@ Documentation is the deliverable. Missing evidence is a research question, not p
 
 ## Current state
 
-The initial repository audit found only `.gitattributes` and Git history at baseline `cc9d9e3`. Version `0.1.0` establishes the documentation foundation and static website. The III audit is bounded; it does not establish complete game or series coverage.
+The initial repository audit found only `.gitattributes` and Git history at baseline `cc9d9e3`. Version `0.1.0` established the III documentation foundation and static website. Version `0.2.0` extends researched guides to all five games and adds further III source notes. These are bounded surveys, not complete game or series coverage.
 
-Canonical game prose lives under `games/<game-id>/docs/`. Game-specific resource, release, chapter and research records live under `games/<game-id>/data/`. Implemented research content is currently under `games/bof3/`. Shared site configuration, the five-game registry and schemas remain under root `data/`. Generated output belongs under ignored `dist/`.
+Canonical game prose lives under `games/<game-id>/docs/`. Game-specific resource, release, chapter and research records live under `games/<game-id>/data/`. Each of the five game directories now contains researched content. Shared site configuration, the five-game registry and schemas remain under root `data/`. Generated output belongs under ignored `dist/`.
 
 Earlier work briefly included local EMI and village-state inspectors. Those implementations were removed from scope. Historical validation may describe their executed tests, but must identify them as removed work rather than current features. Source findings about EMI and saves remain useful documentation. No original game data is bundled.
 
@@ -33,8 +33,7 @@ Read the current [README](README.md), [changelog](CHANGELOG.md), [III research i
 
 ## Repository organization
 
-- `games/bof1/README.md`, `games/bof2/README.md`, `games/bof4/README.md` and `games/bof5/README.md`: brief entries marked "Not yet started."
-- `games/bof3/README.md`: brief entry point to the currently researched game.
+- `games/bof1/README.md` through `games/bof5/README.md`: short entry points to each game's guide.
 - `games/<game-id>/docs/`: game-specific chapters and evidence-based explanations.
 - `games/<game-id>/data/resources/`: authoritative public resource records.
 - `games/<game-id>/data/releases/`: consistently structured version records with explicit unknowns.
@@ -46,7 +45,7 @@ Read the current [README](README.md), [changelog](CHANGELOG.md), [III research i
 - `scripts/`, `assets/`, `tests/` and `.github/workflows/`: documentation build, interface, validation and publication.
 - `LICENSES/`: complete license texts; root [LICENSE](LICENSE) defines their scope.
 
-Use data status `not-started` and visible wording "Not yet started" for the four games without work. The series index links only to published guides. Keep each game's sources, findings and identifiers separate. A III offset, matching counter, mechanic or compatibility claim must never silently become a series-wide fact.
+Use data status `not-started` and visible wording "Not yet started" only when research has not begun. All five current guides use `active-research`. The series index links only to written, validated guides. Keep each game's sources, findings and identifiers separate. A III offset, matching counter, mechanic or compatibility claim must never silently become a series-wide fact.
 
 Create directories only for meaningful content. Preserve unrelated files and user changes. Avoid unnecessary fragmentation, placeholder databases and dependencies.
 
@@ -67,7 +66,7 @@ Search beyond supplied candidates and the first result page. Relevant sources in
 
 Record useful old work. Distinguish an archive flag, an author's discontinuation notice, a dated release and an inference about maintenance. Do not invent release dates from commit timestamps, filenames or copyright years.
 
-Use connected sources, web retrieval and CLI research. Respect the active restriction against computer use and browser automation. Do not use a personal browser profile or silently change research methods when access fails.
+Use connected sources, in-chat web retrieval and CLI research. Do not use computer-use tools or control a personal browser profile. Isolated headless tests of this documentation site are allowed for validation. Do not silently change research methods when access fails.
 
 ## Resource records
 
@@ -101,7 +100,7 @@ Write original summaries. Do not copy entire guides or import implementation cod
 
 ## Versions and technical accuracy
 
-For III, distinguish PlayStation NTSC-U, NTSC-J, PAL localizations, PSP regions, digital editions and executable revisions. Never transfer offsets, structures, hashes, mechanics or compatibility between them without evidence.
+For I and II, distinguish SNES from GBA, copier headers, memory coordinates and regional revisions. For III, distinguish PlayStation NTSC-U, NTSC-J, PAL localizations, PSP regions, digital editions and executable revisions. For IV, separate PlayStation, original Windows and later GOG/Steam editions. For V, separate regional PS2 inputs from changes in the existing native port. Never transfer offsets, structures, hashes, mechanics or compatibility between them without evidence.
 
 Every release record uses the same fields: platform, region, date, publisher, developer, serial, revision, language, executable information, file structure, gameplay/technical differences, tool/mod/port/decompilation compatibility, sources and verification date. Retain unknown fields.
 
@@ -156,9 +155,9 @@ Keep READMEs short, human and practical. The root README is the five-game index,
 
 Use plain English and precise technical vocabulary. Define unfamiliar terms. Remove slogans, filler, assistant branding and promotional language. Use normal hyphens; avoid em dashes and decorative arrows in original prose. Preserve original wording inside quotations and original URLs.
 
-Follow compact GameFAQs-style organization: monospaced section IDs, modest headings, dense tables, author/version information, linked contents and source attribution. Default to dark mode and provide light mode. Do not add large heroes, promotional cards, excessive spacing, gradients, glass effects, stock imagery or unnecessary animation.
+Keep GitHub documentation compact and numbered, following the requested GameFAQs-style organization: section IDs, modest headings, tables, author/version information, linked contents and source attribution. The website should use readable text, comfortable spacing, clear navigation and usable controls while preserving the same sourced content and section anchors. Default to dark mode and provide light mode. Do not add large heroes, promotional wording, gradients, glass effects, stock imagery or unnecessary animation.
 
-The homepage should expose the game index, resources, technical subjects, existing tools, research, updates and search promptly. Search covers IDs, titles, technical/game terms, filenames, functions and relevant names present in canonical content. Keep filters and empty-result states usable.
+The homepage should show search and the five-game index promptly. Website-wide search covers all published guides, resource records, release records, findings, credits and license text. Label each result with its game, offer a game filter and make every matching result reachable. Search covers IDs, titles, technical/game terms, filenames, functions and relevant names present in canonical content. Keep game-specific search available within each guide. Keep filters and empty-result states usable.
 
 Use semantic HTML, ordered headings, keyboard navigation, visible focus, descriptive labels, readable contrast and responsive tables. Important documentation remains available without JavaScript. Wide tables and code must scroll accessibly rather than hide data. Respect reduced-motion preferences. Report tested viewports honestly; browser emulation is not physical-device testing.
 

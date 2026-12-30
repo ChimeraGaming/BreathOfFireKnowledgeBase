@@ -5,6 +5,7 @@ import {createRequire} from 'node:module';
 
 const require = createRequire(import.meta.url);
 const axePath = require.resolve('axe-core/axe.min.js');
+const games=JSON.parse(await fs.readFile(new URL('../data/games.json',import.meta.url),'utf8'));
 const pageErrors = new WeakMap();
 test.beforeEach(async({page})=>{
   const errors=[];
@@ -13,19 +14,22 @@ test.beforeEach(async({page})=>{
 });
 test.afterEach(async({page})=>expect(pageErrors.get(page)).toEqual([]));
 
-test('series index lists five games and publishes a guide only for III',async({page,baseURL},testInfo)=>{
+test('series index links each researched game to its own guide',async({page,baseURL},testInfo)=>{
   const seriesURL=new URL('../index.html',baseURL).href;
   await page.goto(seriesURL);
-  await expect(page.locator('main h1')).toHaveText('Five-game index');
-  const rows=page.locator('#game-index tbody tr');
-  await expect(rows).toHaveCount(5);
-  const names=['Breath of Fire I','Breath of Fire II','Breath of Fire III','Breath of Fire IV','Breath of Fire V: Dragon Quarter'];
-  for(let i=0;i<names.length;i++) {
-    await expect(rows.nth(i).locator('td').first()).toHaveText(names[i]);
-    await expect(rows.nth(i).getByRole('link')).toHaveCount(i===2?1:0);
-    if(i!==2) await expect(rows.nth(i)).toContainText('No guide published');
+  await expect(page.locator('main h1')).toHaveText('Breath of Fire Knowledge Base');
+  await expect(page.getByRole('heading',{level:2,name:'Browse the games',exact:true})).toBeVisible();
+  const entries=page.locator('ul#game-index > li');
+  await expect(entries).toHaveCount(5);
+  for(let i=0;i<games.length;i++) {
+    const entry=entries.nth(i);
+    await expect(entry.locator('a,strong').first()).toHaveText(games[i].name);
+    await expect(entry.locator('p').first()).toHaveText(/\S/);
+    await expect(entry.getByRole('link')).toHaveCount(games[i].guide?1:0);
+    if(games[i].guide) await expect(entry.getByRole('link')).toHaveAttribute('href',new URL('../'+games[i].guide,baseURL).pathname);
+    else await expect(entry).toContainText('No guide published');
   }
-  const guide=page.locator('#game-index a');
+  const guide=entries.nth(2).getByRole('link');
   await expect(guide).toHaveAttribute('href',new URL('index.html',baseURL).pathname);
   await guide.click();
   await expect(page.locator('main h1')).toContainText('[0000]');
@@ -178,4 +182,166 @@ test('representative pages pass automated WCAG A and AA checks in both themes',a
     expect(await inspect(),route+' light').toEqual([]);
     await page.getByRole('button',{name:'Switch to dark theme'}).click();
   }
+});
+
+test('every published game keeps navigation and search in its own namespace',async({page,baseURL})=>{
+  const seriesURL=new URL('../',baseURL);
+  for(const game of games.filter(game=>game.guide)){
+    const gameURL=new URL(game.id+'/',seriesURL);
+    await page.goto(new URL('index.html',gameURL).href);
+    await expect(page.locator('.masthead-title')).toContainText(game.name.toUpperCase());
+    await expect(page.locator('main h1')).toContainText('[0000]');
+    const links=page.getByRole('navigation',{name:'Chapters'}).getByRole('link');
+    for(const href of await links.evaluateAll(elements=>elements.map(element=>element.getAttribute('href'))))expect(href).toContain(gameURL.pathname);
+    await page.goto(new URL('search.html?q=0600',gameURL).href);
+    const result=page.locator('#search-results a').filter({hasText:'[0600]'}).first();
+    await expect(result).toBeVisible();
+    expect(await result.getAttribute('href')).toContain(gameURL.pathname);
+    await result.click();
+    await expect(page.locator('main h1')).toContainText('[0600]');
+    await page.locator('.utility-bar').getByRole('link',{name:'Five-game index',exact:true}).click();
+    await expect(page.locator('#game-index')).toBeVisible();
+  }
+});
+
+test('home search distinguishes the same chapter number across all five games',async({page,baseURL})=>{
+  const seriesURL=new URL('../',baseURL);
+  const published=games.filter(game=>game.guide);
+  expect(published).toHaveLength(5);
+  await page.goto(new URL('index.html',seriesURL).href);
+  const input=page.locator('#search-query');
+  await expect(input).toBeVisible();
+  await expect(input).toHaveAccessibleName(/.+/);
+  await input.fill('0600');
+  await input.press('Enter');
+  await expect(page.locator('#search-status')).toContainText(/\d+ results? for/);
+  const chapterLinks=page.locator('#search-results a').filter({hasText:/^\[0600\]/});
+  await expect(chapterLinks).toHaveCount(5);
+  for(const game of published){
+    const gamePath=new URL(game.id+'/',seriesURL).pathname;
+    const result=page.locator('#search-results > li').filter({has:page.locator('a[href^="'+gamePath+'"]').filter({hasText:/^\[0600\]/})});
+    await expect(result).toHaveCount(1);
+    await expect(result.locator('.search-context')).toHaveText(new RegExp('^'+game.name+'\\b.*'));
+    const target=new URL(await result.locator('a').getAttribute('href'),page.url());
+    expect(target.pathname.startsWith(gamePath)).toBe(true);
+    expect(target.hash).toBe('#0600');
+  }
+  const selected=page.locator('#search-results a[href^="'+new URL('bof4/',seriesURL).pathname+'"]').filter({hasText:/^\[0600\]/});
+  const target=new URL(await selected.getAttribute('href'),page.url()).href;
+  await selected.click();
+  await expect(page).toHaveURL(target);
+  await expect(page.locator('main h1')).toContainText('[0600]');
+  await expect(page.locator('.masthead-title')).toContainText('BREATH OF FIRE IV');
+});
+
+test('series search URLs restore the query and provide clear empty states',async({page,baseURL})=>{
+  const searchURL=new URL('../search.html',baseURL);
+  searchURL.searchParams.set('q','[0600]');
+  await page.goto(searchURL.href);
+  await expect(page.locator('#search-query')).toHaveValue('[0600]');
+  await expect(page.locator('#search-results a').filter({hasText:/^\[0600\]/})).toHaveCount(5);
+  await page.reload();
+  await expect(page.locator('#search-query')).toHaveValue('[0600]');
+  await expect(page.locator('#search-results a').filter({hasText:/^\[0600\]/})).toHaveCount(5);
+  await page.locator('#search-query').fill('zz-no-matching-series-resource-91827');
+  await expect(page.locator('#search-status')).toContainText('0 results');
+  await expect(page.locator('#search-results li')).toHaveCount(0);
+  expect(new URL(page.url()).searchParams.get('q')).toBe('zz-no-matching-series-resource-91827');
+  await page.locator('#search-query').fill('');
+  await expect(page.locator('#search-status')).toContainText(/Enter|Type/);
+  await expect(page.locator('#search-results li')).toHaveCount(0);
+  await expect.poll(()=>new URL(page.url()).searchParams.has('q')).toBe(false);
+});
+
+test('series search retries the aggregate index after a failed request',async({page,baseURL})=>{
+  const seriesURL=new URL('../',baseURL);
+  const indexURL=new URL('search-index.json',seriesURL).href;
+  await page.route(indexURL,route=>route.abort());
+  await page.goto(new URL('search.html?q=0600',seriesURL).href);
+  await expect(page.locator('#search-status')).toContainText('Search index could not be loaded');
+  await expect(page.locator('#search-results li')).toHaveCount(0);
+  await expect(page.locator('#search-query')).toHaveValue('0600');
+  await page.unroute(indexURL);
+  await page.locator('#search-form').getByRole('button').click();
+  await expect(page.locator('#search-results a').filter({hasText:/^\[0600\]/})).toHaveCount(5);
+  await expect(page.locator('#search-status')).not.toContainText('could not be loaded');
+});
+
+test('320px home search supports keyboard use and labeled readable results',async({page,baseURL})=>{
+  await page.setViewportSize({width:320,height:740});
+  await page.goto(new URL('../index.html',baseURL).href);
+  const input=page.locator('#search-query');
+  await input.focus();
+  await expect(input).toBeFocused();
+  await page.keyboard.type('0600');
+  await page.keyboard.press('Enter');
+  const links=page.locator('#search-results a').filter({hasText:/^\[0600\]/});
+  await expect(links).toHaveCount(5);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
+  const labels=page.locator('#search-results .search-context');
+  await expect(labels.first()).toBeVisible();
+  await page.addScriptTag({path:axePath});
+  const violations=await page.evaluate(async()=>{
+    const result=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});
+    return result.violations.map(item=>({id:item.id,nodes:item.nodes.map(node=>node.target)}));
+  });
+  expect(violations).toEqual([]);
+  const target=new URL(await links.first().getAttribute('href'),page.url()).href;
+  await links.first().focus();
+  await expect(links.first()).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(target);
+  await expect(page.locator('main h1')).toContainText('[0600]');
+});
+
+test('series game filter isolates results and restores all five games',async({page,baseURL})=>{
+  const seriesURL=new URL('../',baseURL);
+  await page.goto(new URL('search.html?q=0600',seriesURL).href);
+  const filter=page.locator('#search-game');
+  await expect(filter).toBeVisible();
+  await expect(filter).toHaveAccessibleName(/.+/);
+  const chapterLinks=page.locator('#search-results a').filter({hasText:/^\[0600\]/});
+  await expect(chapterLinks).toHaveCount(5);
+  for(const game of games.filter(game=>game.guide)){
+    await filter.selectOption(game.id);
+    await expect(chapterLinks).toHaveCount(1);
+    await expect(page.locator('#search-results .search-context').first()).toHaveText(new RegExp('^'+game.name+'\\b.*'));
+    const gamePath=new URL(game.id+'/',seriesURL).pathname;
+    const targets=await page.locator('#search-results a').evaluateAll(links=>links.map(link=>link.href));
+    expect(targets.length).toBeGreaterThan(0);
+    for(const href of targets){
+      const target=new URL(href);
+      expect(target.origin).toBe(seriesURL.origin);
+      expect(target.pathname.startsWith(gamePath)).toBe(true);
+    }
+  }
+  await filter.selectOption('');
+  await expect(chapterLinks).toHaveCount(5);
+  await expect(page.locator('#search-query')).toHaveValue('0600');
+});
+
+test('series search shows the next result batch without losing earlier results',async({page,baseURL})=>{
+  await page.goto(new URL('../search.html?q=Breath',baseURL).href);
+  const results=page.locator('#search-results > li');
+  const more=page.locator('#search-more');
+  await expect(results).toHaveCount(50);
+  await expect(more).toBeVisible();
+  const status=await page.locator('#search-status').textContent();
+  expect(status).toMatch(/(\d+)\s+results?/);
+  const total=Number(status.match(/(\d+)\s+results?/)[1]);
+  expect(total).toBeGreaterThan(50);
+  const first=await results.locator('a').evaluateAll(links=>links.map(link=>link.href));
+  await more.focus();
+  await expect(more).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(results).toHaveCount(Math.min(100,total));
+  const expanded=await results.locator('a').evaluateAll(links=>links.map(link=>link.href));
+  expect(expanded.slice(0,50)).toEqual(first);
+  await page.locator('#search-query').fill('0600');
+  await expect(page.locator('#search-results a').filter({hasText:/^\[0600\]/})).toHaveCount(5);
+  await expect(more).not.toBeVisible();
+  const narrowedStatus=await page.locator('#search-status').textContent();
+  const narrowedTotal=Number(narrowedStatus.match(/(\d+)\s+results?/)[1]);
+  expect(narrowedTotal).toBeLessThan(50);
+  await expect(results).toHaveCount(narrowedTotal);
 });

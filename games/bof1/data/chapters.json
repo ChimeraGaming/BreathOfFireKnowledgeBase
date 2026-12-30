@@ -1,0 +1,74 @@
+[
+  {
+    "id": "0000",
+    "title": "Introduction",
+    "status": "published",
+    "path": "index.md"
+  },
+  {
+    "id": "0200",
+    "title": "Resource Directory",
+    "status": "published",
+    "path": "resources/index.md"
+  },
+  {
+    "id": "0300",
+    "title": "Game Versions",
+    "status": "published",
+    "path": "versions/index.md"
+  },
+  {
+    "id": "0400",
+    "title": "Native Ports and Recompilations",
+    "status": "published",
+    "path": "ports/index.md"
+  },
+  {
+    "id": "0500",
+    "title": "Decompilation",
+    "status": "published",
+    "path": "decompilation/index.md"
+  },
+  {
+    "id": "0600",
+    "title": "Technical Specifications",
+    "status": "published",
+    "path": "technical/index.md"
+  },
+  {
+    "id": "0700",
+    "title": "File Formats",
+    "status": "published",
+    "path": "file-formats/index.md"
+  },
+  {
+    "id": "1900",
+    "title": "Save Data",
+    "status": "published",
+    "path": "save-data/index.md"
+  },
+  {
+    "id": "2100",
+    "title": "Modding",
+    "status": "published",
+    "path": "modding/index.md"
+  },
+  {
+    "id": "2200",
+    "title": "Development Tools",
+    "status": "published",
+    "path": "tools/index.md"
+  },
+  {
+    "id": "2500",
+    "title": "Research and Discoveries",
+    "status": "published",
+    "path": "research/index.md"
+  },
+  {
+    "id": "2900",
+    "title": "Credits and References",
+    "status": "published",
+    "path": "credits/index.md"
+  }
+]

@@ -44,7 +44,7 @@ Physical consoles, phones and handhelds were not tested. Browser emulation provi
 
 ## [2566] Documentation-only checks - 2026-12-30
 
-These checks ran after the custom game tools and their dedicated tests were removed.
+These checks describe the documentation-only snapshot committed as `c989c8a`, after the custom game tools and their dedicated tests were removed. Later research changes require their own checks.
 
 | Check | Result |
 | --- | --- |

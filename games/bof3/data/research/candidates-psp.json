@@ -1,0 +1,42 @@
+[
+  {
+    "originalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/region-diff.md",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/region-diff.md",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned regional/PSP technical notes; attributed reports are separated from independent original-game verification.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-pc-port",
+    "method": "Web search followed by GitHub source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-code-diff.md",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-code-diff.md",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned regional/PSP technical notes; attributed reports are separated from independent original-game verification.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-pc-port",
+    "method": "Web search followed by GitHub source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-widescreen.md",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-widescreen.md",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned regional/PSP technical notes; attributed reports are separated from independent original-game verification.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-pc-port",
+    "method": "Web search followed by GitHub source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-battle-changes.md",
+    "canonicalUrl": "https://github.com/kerokline/BreathOfFire3PCPort/blob/a4508d35525701c13edf4c0a44a667ccbca40c7c/docs/psp-battle-changes.md",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned regional/PSP technical notes; attributed reports are separated from independent original-game verification.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-pc-port",
+    "method": "Web search followed by GitHub source retrieval."
+  }
+]

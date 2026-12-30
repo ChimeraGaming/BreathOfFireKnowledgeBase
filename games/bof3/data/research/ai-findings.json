@@ -1,0 +1,288 @@
+[
+  {
+    "id": "AI-001",
+    "subject": "Packed action choices precede permission and state overrides",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_setup.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_ChooseEnemyAction; g_BattleAIActionSlots",
+    "observation": "A masked two-bit roll selects one of four two-bit entries in actionTable[choice_ai]. Choice 0/1/2/3 means attack/defend/escape/ability. Missing defend/escape/ability permissions fall back to Attack without rerolling. Influence, confusion, charging and scripted callbacks can override later.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "Fractions assume uniformly distributed masked draws; no retail frequencies were measured."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Area Enemy+0x0A; EnemyBattler+0x7E"
+  },
+  {
+    "id": "AI-002",
+    "subject": "Ability slots are sampled before separate execution checks",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_ChooseEnemyAction; Battle_SelectAbility; Battle_EnemyPayCommandAP",
+    "observation": "An ability choice samples skills[rand()&7]. The later target, silence and AP checks can cancel or reject it without selecting a different affordable skill in this path. AP is paid in a later enemy action step.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "Move-specific handlers and every targeting/cost edge case remain incomplete."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "EnemyBattler+0x8C skill bytes"
+  },
+  {
+    "id": "AI-003",
+    "subject": "Formation weights are filtered by eligible party slots",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_data.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_PickFormationTarget; s_BattleFullPartyTargetWeights",
+    "observation": "Three-member weights are Normal 6/6/4, Attack 10/3/3, Defense 6/5/5, Chain 8/5/3, Magic 6/6/4, Refuge 8/5/3. The routine sums only unblocked weights and draws modulo that sum. The two-member table has only three rows: 9/7,12/4,8/8.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "Native guards for empty/invalid inputs are separate from the retail branch; advanced two-member rows must not be invented."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Table RAM 0x801EB39C and partial table 0x801EB394"
+  },
+  {
+    "id": "AI-004",
+    "subject": "Target helper names do not imply sampling every battler",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/Battle_PickRandomTarget.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_PickEnemyTarget; Battle_PickRandomTarget; Battle_CheckInfluenceTarget",
+    "observation": "Attack flag 0x10 selects lowest absolute current party HP with first tie retained. Flag 0x01 can select another enemy. Battle_PickRandomTarget collects slots 3..10 except the excluded slot. Influence can redirect qualifying enemies; ability self/side branches remain distinct.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "The raw target bits are described from consumers rather than given invented global names."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "EnemyBattler+0x80 event flags"
+  },
+  {
+    "id": "AI-005",
+    "subject": "Battle event packets are fixed rows separate from actor bytecode",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_setup.c"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_15.h",
+    "function": "BattleEventPacket; BattleEnemyEvents; BATTLE_ENEMY_EVENTS",
+    "observation": "Four 0x10-byte packets occupy Enemy+0x34. Packet fields are trigger+0,effect+1,selector+2,value+3,choice_ai+4,padding+5,signed16 panel+6,eight skills+8. Live battlers retain the area index and trigger bits, not a full second packet copy.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "This structure is not an opcode table for animation, actor, text or area-setup streams."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "Area Enemy+0x34..0x73; live type+0xE0 and trigger bits+0xE1"
+  },
+  {
+    "id": "AI-006",
+    "subject": "State events rearm and several mutations can accumulate",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_events.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_event_effects.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_enemy_events.c",
+    "function": "Battle_RunEnemyEvents; Battle_ApplyEnemyEvent; Battle_SetEnemyEventTriggered",
+    "observation": "Unblocked enemies and packets are scanned in ascending order. A true condition applies with a clear trigger bit; false clears the bit without undoing earlier changes. Multiple packets can mutate state in one scan; later applications replace the action-choice index and all eight skills.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "Reinitialization/reloading of every battler and trigger bit was not runtime-tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "State scan function RAM 0x8009BFC4"
+  },
+  {
+    "id": "AI-007",
+    "subject": "State predicates use shared rounds, living counts and first-party level",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_events.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_flow.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_enemy_events.c",
+    "function": "Battle_RunEnemyEvents; Battle_RoundEndStartRound",
+    "observation": "Predicates include quarter/half HP, fifth AP, strict over-half HP/AP, particular rounds/parity/modulo3, living counts and first party battler level at least six above the enemy. Other-events requires every other packet to be non-unused and triggered. Type39 tests enemy_event_selector==1.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No full original monster packet catalogue or cross-release trace was extracted."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "AI-008",
+    "subject": "Hit conditions test nonzero HP change and have separate repeatable forms",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_events.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_enemy_events.c",
+    "function": "Battle_TriggerEnemyEvents; Battle_ActionHasElement; Battle_EnemyDamageStart",
+    "observation": "Hit checks run after the scripted hit hook and pending-status merge. Element tests require hp_change!=0, then ability mask or party weapon elements, with the normal-attack Death mask excluded. Repeatable variants bypass once-bit gating. LETHAL_HIT directly tests current hp<=hp_change.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "Enum names alone do not establish pre-hit HP timing or every ability/item path; no retail boundary case was reproduced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Hit scan 0x8009BBE8; element helper 0x8009C8AC"
+  },
+  {
+    "id": "AI-009",
+    "subject": "Event effects use field-specific scaling and always replace choices and skills",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_event_effects.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_records.c"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_enemy_event_effects.c",
+    "function": "Battle_ApplyEnemyEvent; Battle_ScaleEnemyStat; Battle_SetEnemyResistance",
+    "observation": "HP/AP use current*value/10 capped at base maxima; ordinary base stats cap at999; EXP/Zenny cap at65535. The level branch contains an additional value multiplication. Resistance selection skips Status and reaches Death. Every application copies choice_ai and skills, rescales stats and may queue a panel.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "The level branch is not generalized as the ordinary scale equation; status-helper protections and malformed selectors need separate review."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Apply function 0x8009C994; scale function 0x8009CCBC"
+  },
+  {
+    "id": "AI-010",
+    "subject": "Failed escape bypasses the normal state-event setup route",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_commands.c",
+    "function": "Battle_TurnSetupBegin; Battle_FailEscape",
+    "observation": "Normal setup builds turn order then runs Battle_RunEnemyEvents. Failed escape builds turn order, cancels party turns and enters BATTLE_MODE_TURNS directly, without that setup call on the shown route.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No exploit or boss-specific outcome was independently reproduced. Historical second_advent pages were located but direct full-text access was blocked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Setup 0x801D277C; failed escape 0x8009B828"
+  },
+  {
+    "id": "AI-011",
+    "subject": "Compiled enemy hooks and presentation have distinct namespaces",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/handlers.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_flow.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_enemy_ai.c",
+    "function": "Battle_UpdateEnemies; Battle_ChooseEnemyAction; Battle_EnemyDamageStart; Battle_RequestEnemyScript",
+    "observation": "Enemy script hooks use choose0,hit1,tick2. The battle-wide boss_event_hook has a separate event set. Twelve enemy task modes drive action/presentation. Facing-dependent animation records and their mirror bits are distinct from action-choice and event-condition values.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "A scripted encounter may use generic handlers or empty callbacks; not all boss behavior was catalogued."
+    ],
+    "verifiedOn": "2026-12-30",
+    "offset": "EnemyBattler script_handler+0xE4"
+  },
+  {
+    "id": "AI-012",
+    "subject": "Mount Glaus Nue uses a compiled sentinel retreat path",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss002/16/boss002_16.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_enemy_ai.c"
+    ],
+    "file": "src/overlays/boss/boss002/16/boss002_16.c",
+    "function": "Boss_CheckRetreatHP; Boss_TriggerRetreat; Boss_EndFleeAnim",
+    "observation": "The hit callback compares hp-hp_change with max_hp>>2, then sets boss flag bit0 and HP65535. The choose callback forces Escape for that sentinel; custom escape handling performs retreat/victory. Cave Nue has different hooks and ending setup.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "The exact callback expression is retained rather than claiming an independently measured 25-percent threshold."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Boss002 hit hook 0x800C1A4C; choose hook 0x800C1A00"
+  },
+  {
+    "id": "AI-013",
+    "subject": "Empty callbacks coexist with starting-row selection and encounter endings",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss030/16/boss030_16.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/boss/boss038/16/black_ship_ammonite.c"
+    ],
+    "file": "src/overlays/boss/boss030/16/boss030_16.c",
+    "function": "Boss_InitAmmoniteScript; g_BossAmmoniteScriptHandlers; Boss_RunScyllaCharybdisScript",
+    "observation": "Ammonite can reload ENEMY_ID_AMMONITE_ALT for scene flag2 while its three callback bodies are empty. Scylla/Charybdis also have empty choose/hit/tick callbacks and mostly generic modes, with separate encounter/ending logic.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "These examples do not establish that every scripted encounter has only generic AI."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "AI-014",
+    "subject": "EX-turn paths can return before full-round increment",
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_flow.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_enemy_events.c"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_flow.c",
+    "function": "Battle_RoundEndStartRound; Battle_RunEnemyEvents",
+    "observation": "Initialization stores round1. The round-end logic can return into EX-turn processing before the ordinary g_BattleRound increment. The ordinary path advances the round and ticks countdowns; predicates do not count each monster action independently.",
+    "method": "Static review of pinned declarations, table initializers, consuming functions and callers; original summary of existing contributor research.",
+    "confidence": "High for inspected source; retail behavior not independently reproduced",
+    "limitations": [
+      "Japanese, PAL and PSP equivalence was not established.",
+      "No original-game EX-turn or counter-wrap trace was recorded."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Battle_RoundEndStartRound 0x801D4B38"
+  }
+]

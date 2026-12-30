@@ -1,0 +1,81 @@
+[
+  {
+    "id": "ps2-jp",
+    "name": "Japan original PlayStation 2 package",
+    "platform": "PlayStation 2",
+    "region": "Japan",
+    "releaseDate": "2002-11-14",
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "serial": "SLPM-65196",
+    "revision": null,
+    "language": "Japanese",
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": null,
+    "technicalDifferences": null,
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "notes": "Physical-package catalog evidence. Original executable/hash and budget-reissue equivalence remain unchecked.",
+    "sources": [
+      "https://collection.rcgs.jp/page/PACKAGE0005400"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ps2-us",
+    "name": "North American PlayStation 2 release",
+    "platform": "PlayStation 2",
+    "region": "North America",
+    "releaseDate": null,
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "serial": "SLUS-20499",
+    "revision": "USA v1.00 as identified by the native-port source",
+    "language": "English",
+    "executable": "SLUS_204.99; upstream SHA-1 9f50a4f7919a6baf981a196f66c17b4bb4d2cae3; no local original-file verification.",
+    "fileStructure": "IMAGE/ archives and modules described by the existing project; see format notes.",
+    "gameplayDifferences": null,
+    "technicalDifferences": null,
+    "toolCompatibility": "Raw save table has its own recognition rules; ISO-editor input checks not inspected.",
+    "modCompatibility": null,
+    "portCompatibility": "The Bozos native port documents this exact executable target.",
+    "decompCompatibility": null,
+    "notes": "PSX Data Center gives 2003-02-16; indexed GameFAQs game metadata gives 2003-02-18. No primary publication record resolved the conflict.",
+    "sources": [
+      "https://psxdatacenter.com/psx2/games2/SLUS-20499.html",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/README.md",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ps2-eu",
+    "name": "European PlayStation 2 release",
+    "platform": "PlayStation 2",
+    "region": "Europe",
+    "releaseDate": "2003-11-28",
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "serial": "SLES-51496",
+    "revision": null,
+    "language": "English, German, French, Spanish, Italian",
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": null,
+    "technicalDifferences": "Existing importer identifies per-language EMI flags and separately stored pictured text.",
+    "toolCompatibility": null,
+    "modCompatibility": "DHverso documents this PS2 base for its Portuguese patch; no local patch test.",
+    "portCompatibility": "European text donor for the USA-based native port; not proof of European executable support.",
+    "decompCompatibility": null,
+    "notes": "Catalog date; original-publisher date corroboration and exact revision/hash verification remain open. Temporary-save behavior requires separate regional evidence.",
+    "sources": [
+      "https://psxdatacenter.com/psx2/games2/SLES-51496.html",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_import.py",
+      "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr/blob/10cd5eace391b411114832bf423156620c9ee9e8/README.md"
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

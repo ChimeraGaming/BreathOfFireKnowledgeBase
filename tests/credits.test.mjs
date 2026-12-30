@@ -20,4 +20,13 @@ test('updating credits preserves the rest of the handwritten README',()=>{
   assert.throws(()=>replaceCredits('# Guide',[]),/one credits/);
   assert.throws(()=>replaceCredits(`${readme}${CREDIT_START}`,[]),/one credits/);
 });
+test('shared source pages retain distinct credited works across games',()=>{
+  const first={id:'one',name:'First game editor',author:'Original author',canonicalUrl:'https://example.test/editors'};
+  const second={...first,id:'two',name:'Second game editor'};
+  const duplicate={...first,id:'three'};
+  const output=creditsMarkdown([second,first,duplicate]);
+  assert.ok(output.includes('[First game editor]'));
+  assert.ok(output.includes('[Second game editor]'));
+  assert.equal(output.split('[First game editor]').length-1,1);
+});
 test('README credits match the current resource records',async()=>assert.equal(await syncReadmeCredits({check:true}),true));

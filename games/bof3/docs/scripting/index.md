@@ -2,6 +2,8 @@
 
 Several different structures are called scripts in Breath of Fire III. A sprite animation is not an actor's movement/interaction program, an area setup stream, a text record, or a MIPS overlay. The format and interpreter must be identified together. This chapter records source observations for USA PlayStation `SLUS-00422`, checked on 2026-12-30. No retail script was executed here.
 
+The [event flags and persistence reference](flags.md) traces saved flag banks, reset behavior, conditional exits, treasure markers and specific scene consumers.
+
 ## [2001] Contents
 
 - [2002 Representation map](#2002)

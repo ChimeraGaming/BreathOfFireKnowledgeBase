@@ -1,0 +1,28 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/emi-extractor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/emi-extractor",
+    "result": "partially inspected",
+    "statusCode": null,
+    "reason": "Read original source or preserved script; scope and historical reader limitations remain in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "herring-emi-extractor"
+  },
+  {
+    "originalUrl": "https://archive.vg-resource.com/thread-32750.html",
+    "canonicalUrl": "https://archive.vg-resource.com/thread-32750.html",
+    "result": "partially inspected",
+    "statusCode": null,
+    "reason": "Read original source or preserved script; scope and historical reader limitations remain in the resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "mrmouse-emi-mexscript"
+  },
+  {
+    "originalUrl": "https://wiki.xentax.spektr.name/index.php?title=EMI&oldid=42576",
+    "canonicalUrl": "https://wiki.xentax.spektr.name/index.php?title=EMI&oldid=42576",
+    "result": "access barrier",
+    "statusCode": null,
+    "reason": "Original wiki retrieval failed; the script was read in the credited 2018 forum reproduction instead.",
+    "checkedOn": "2026-12-30"
+  }
+]

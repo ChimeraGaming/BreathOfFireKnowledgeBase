@@ -4,6 +4,8 @@ Technical documentation starts with a version and a source. Existing community r
 
 Read the [PlayStation platform and executable reference](platforms.md) for address conventions, the USA executable mapping, ABI differences and inspected build requirements. The [engine chapter](../engine/index.md) follows resident code, overlays, archive loading and area entry through pinned source.
 
+The [PlayStation/PSP comparison](psp.md) collects existing regional archive, presentation and battle-code research, with separate limits for each reported measurement.
+
 ## [0601] Research index
 
 | Area | Start with | Evidence still required here |

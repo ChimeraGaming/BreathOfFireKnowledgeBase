@@ -1,0 +1,68 @@
+[
+  {
+    "id": "0000",
+    "title": "Introduction",
+    "path": "index.md",
+    "status": "published"
+  },
+  {
+    "id": "0200",
+    "title": "Resource Directory",
+    "path": "resources/index.md",
+    "status": "published"
+  },
+  {
+    "id": "0300",
+    "title": "Game Versions",
+    "path": "releases/index.md",
+    "status": "published"
+  },
+  {
+    "id": "0400",
+    "title": "Native Port and Recompilation Research",
+    "path": "native-ports/index.md",
+    "status": "published"
+  },
+  {
+    "id": "0600",
+    "title": "Technical Reference",
+    "path": "technical/index.md",
+    "status": "published"
+  },
+  {
+    "id": "0700",
+    "title": "Archives, Modules and Text",
+    "path": "file-formats/index.md",
+    "status": "published"
+  },
+  {
+    "id": "1200",
+    "title": "Combat and Progression",
+    "path": "combat/index.md",
+    "status": "published"
+  },
+  {
+    "id": "1900",
+    "title": "Save Data",
+    "path": "save-data/index.md",
+    "status": "published"
+  },
+  {
+    "id": "2200",
+    "title": "Existing Tools and Modifications",
+    "path": "tools/index.md",
+    "status": "published"
+  },
+  {
+    "id": "2500",
+    "title": "Research and Sources",
+    "path": "research/index.md",
+    "status": "published"
+  },
+  {
+    "id": "2900",
+    "title": "Credits and References",
+    "path": "credits/index.md",
+    "status": "published"
+  }
+]

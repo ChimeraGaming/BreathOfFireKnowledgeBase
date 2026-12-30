@@ -94,6 +94,8 @@ Area messages use indexed offset tables; fixed-width names have their own record
 
 ## [1009] Existing tools and evidence limits
 
+[GlitchedDragon-dev's earlier graphics notes](https://github.com/GlitchedDragon-dev/BoF3-Data-Doc/blob/c700f9b55000ed681917941f008745abd61d0124/src/DataStructures/3_TextureAndPalette.md) are another original research source. They explicitly mark incomplete texture, palette and portrait work. Their strip/width interpretations need comparison with the load-descriptor paths above; they are not universal dimensions for every texture.
+
 Tools already includes sprite decode/encode, indexed PNG/Aseprite JSON export/import, and preservation of stored bytes for unchanged images. Its sprite-sheet importer rejects conflicting edits to texels shared by multiple frames; section edits must fit the implementation's size constraints. These are inspected capabilities and restrictions of that revision, not runtime tests performed here. [Sprite codec](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/sprite/mod.rs), [sheet import/export](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/sprite/sheet.rs).
 
 The [archive inspection references](../tools/archive-inspector.md) and [existing applications](../applications/index.md) identify upstream workflows. This knowledge base supplies documentation rather than an asset decoder. There is no complete asset database here, no retail rendering comparison, and no established transfer of these structures to PSP or other localizations. Findings `ASSET-001` through `ASSET-004` retain the source boundaries in the [research register](../research/index.md#2502).

@@ -1,0 +1,26 @@
+# [0000] Introduction
+
+Breath of Fire IV technical references, community projects and player research. This guide brings existing work together and credits the people who produced it.
+
+## [0001] Guide index
+
+| Topic | Start here |
+| --- | --- |
+| All published sections | [Master index](master-index.md) |
+| Existing research, editors and releases | [Resource directory](resources/index.md) |
+| PlayStation, original PC, GOG and Steam | [Game versions](releases/index.md) |
+| Community native ports | [Recompilation comparison](native-ports/index.md) |
+| RAM, overlays and graphics | [Technical specifications](technical/index.md) |
+| EMI and PC DAT archives | [File formats](file-formats/index.md) |
+| Combo research | [Combat](combat/index.md) |
+| Character records and save containers | [Save data](save-data/index.md) |
+| Existing extraction and editing tools | [Development tools](tools/index.md) |
+| Evidence and open questions | [Research](research/index.md) |
+
+## [0002] Coverage
+
+In progress. The initial survey covers inspected community source, technical notes, release catalogs and official Windows storefronts, checked on December 30, 2026. Most addresses concern the US PlayStation release, SLUS-01324. No original disc, executable, private save or game asset was used.
+
+Source review establishes what a project implements or documents. It does not establish a successful build, a complete playthrough or compatibility with every release. The [research chapter](research/index.md) records these limits. This repository documents existing knowledge and existing tools.
+
+Use [search](search.md) for a section number, filename, address, author or project name. [Credits](credits/index.md) explain source ownership and licenses.

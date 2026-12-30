@@ -1,0 +1,150 @@
+[
+  {
+    "id": "bof1-tony-editor",
+    "name": "Breath of Fire ROM Editor",
+    "author": "Tony Hedstrom",
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "category": "ROM editor",
+    "versions": [
+      "SNES editor 2.6",
+      "Older SNES/GBA editor 1.1a; regional requirements unchecked"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance",
+      "Host unverified"
+    ],
+    "description": "Author offers SNES 2.6 separately from SNES/GBA 1.1a. His changelog dates the 2.6 update to 27 September 2026.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": "2026-09-27",
+    "license": "Author reserves copyright; redistribution permission not established.",
+    "downloads": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "limitations": [
+      "Packages, regional requirements, source availability and host dependencies unchecked.",
+      "The newer SNES version does not establish GBA support."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/NES-SNESdownload.html",
+      "https://codehut.gshi.org/index.html"
+    ]
+  },
+  {
+    "id": "bof1-pelador-randomizer",
+    "name": "Breath of Fire Rando",
+    "author": "Pelador and contributors",
+    "originalUrl": "https://github.com/pelador/Breath-of-Fire-Rando",
+    "canonicalUrl": "https://github.com/pelador/Breath-of-Fire-Rando",
+    "category": "Randomizer",
+    "versions": [
+      "SNES USA, bare image SHA-1 b8a9e3023b92e0f4139428f6d7a9e0f9db70f60e"
+    ],
+    "platforms": [
+      "SNES source game",
+      "Windows"
+    ],
+    "description": "C# Windows Forms randomizer with item/chest readers and an offset catalogue. The project targets .NET Framework 4.8 and writes separate seeded output.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": "https://github.com/pelador/Breath-of-Fire-Rando",
+    "documentation": "https://github.com/pelador/Breath-of-Fire-Rando",
+    "limitations": [
+      "No build or seed-completion test; source/output-path review only.",
+      "No root license found."
+    ],
+    "related": [
+      "bof1-vinheim-randomizer"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/README.md",
+      "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/BreathofFireRando.cs",
+      "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/BreathofFireRandomiser.csproj",
+      "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/tables/tables_list.txt"
+    ]
+  },
+  {
+    "id": "bof1-vinheim-randomizer",
+    "name": "Breath of Fire Browser Randomizer",
+    "author": "vinheim3 repository contributors",
+    "originalUrl": "https://github.com/vinheim3/randomizers",
+    "canonicalUrl": "https://github.com/vinheim3/randomizers",
+    "category": "Randomizer",
+    "versions": [
+      "SNES USA, bare image SHA-1 b8a9e3023b92e0f4139428f6d7a9e0f9db70f60e"
+    ],
+    "platforms": [
+      "SNES source game",
+      "Web browser"
+    ],
+    "description": "Browser chest randomizer v0.0.0. JavaScript checks bare USA CRC32, copies input and walks six-byte room item records.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": "https://github.com/vinheim3/randomizers",
+    "documentation": "https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/bof.html",
+    "limitations": [
+      "No browser execution or completion test.",
+      "Repository contributors are credited; individual original-layout attribution is not established.",
+      "No root license found."
+    ],
+    "related": [
+      "bof1-pelador-randomizer"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/bof.html",
+      "https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/src/js/bof.js",
+      "https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/src/js/bof/utils.js"
+    ]
+  },
+  {
+    "id": "bof1-universal-save-editor",
+    "name": "Universal Save Editor: Breath of Fire Tables",
+    "author": "Lucasifium and contributors",
+    "originalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "canonicalUrl": "https://github.com/Lucasifium/universal-save-editor",
+    "category": "Save editor",
+    "versions": [
+      "SNES battery saves; regions unspecified",
+      "GBA battery saves; regions unspecified"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance",
+      "Desktop/browser editor; hosts untested"
+    ],
+    "description": "Separate SNES/GBA tables define slots, character fields, copies and byte-sum checksums. Package 1.1.1 inspected at a pinned commit.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "GPL-3.0-or-later declared by Cargo.toml; third-party notices apply.",
+    "downloads": null,
+    "sourceCode": "https://github.com/Lucasifium/universal-save-editor",
+    "documentation": "https://github.com/Lucasifium/universal-save-editor",
+    "limitations": [
+      "Source observation, not retail-save verification.",
+      "Original game-specific layout researchers were not identified in inspected notices; credit here is to the consuming project.",
+      "Region coverage, emulator states and inconsistent-copy recovery are unestablished."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/Cargo.toml",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_gba.txt",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables.rs",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md"
+    ]
+  }
+]

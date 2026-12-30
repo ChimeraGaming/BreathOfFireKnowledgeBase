@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bof1-rrpg",
+    "name": "Breath of Fire: RRPG Guide",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire/",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire/",
+    "category": "Player guide",
+    "versions": [
+      "Japanese Super Famicom"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese reference with eight walkthrough chapters, characters, abilities, equipment, shops and flea-market pages. Index identifies Super Famicom.",
+    "verification": "verified",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire/",
+    "limitations": [
+      "Index, basic information and opening walkthrough inspected; full guide not independently checked.",
+      "Japanese names and version scope may differ from English releases."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire/",
+      "https://rrpg.jp/breath_of_fire/basic.html",
+      "https://rrpg.jp/breath_of_fire/chart_1.html"
+    ]
+  },
+  {
+    "id": "bof1-almar-guide",
+    "name": "Breath of Fire Guides and Walkthroughs",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/",
+    "category": "Player guide",
+    "versions": [
+      "GBA; region unspecified"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "English GBA walkthrough index and opening chapter, useful for location and progression context alongside technical research.",
+    "verification": "verified",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/",
+    "limitations": [
+      "Index and opening chapter inspected; no full mechanics audit or regional comparison."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/",
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/"
+    ]
+  }
+]

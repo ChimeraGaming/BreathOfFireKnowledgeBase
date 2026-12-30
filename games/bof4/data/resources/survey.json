@@ -1,0 +1,565 @@
+[
+  {
+    "id": "bof4-gog",
+    "name": "Breath of Fire IV on GOG",
+    "author": "Capcom and GOG",
+    "originalUrl": "https://www.gog.com/en/game/breath_of_fire_iv",
+    "canonicalUrl": "https://www.gog.com/en/game/breath_of_fire_iv",
+    "category": "Official release",
+    "versions": [
+      "Windows GOG edition, 2025 onward"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Official Windows edition and dated update notes. The store distinguishes its 2025 edition from the historical PC release date.",
+    "verification": "verified",
+    "status": "Commercial release",
+    "lastUpdate": "2026-04-13",
+    "license": "Commercial proprietary game",
+    "downloads": "https://www.gog.com/en/game/breath_of_fire_iv",
+    "sourceCode": null,
+    "documentation": "https://www.gog.com/en/game/breath_of_fire_iv",
+    "limitations": [
+      "Verification covers product metadata and published changelog; no game downloaded.",
+      "lastUpdate is the newest changelog entry inspected, hotfix 7; regional binary identity and mod compatibility are untested."
+    ],
+    "related": [
+      "bof4-steam",
+      "bof4-codehut-pc"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.gog.com/en/game/breath_of_fire_iv"
+    ]
+  },
+  {
+    "id": "bof4-steam",
+    "name": "Breath of Fire IV on Steam",
+    "author": "Capcom and GOG",
+    "originalUrl": "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/",
+    "canonicalUrl": "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/",
+    "category": "Official release",
+    "versions": [
+      "Windows Steam edition, 2026"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Publisher listing for the April 1, 2026 Windows release. The page identifies Enigma Protector DRM.",
+    "verification": "verified",
+    "status": "Commercial release",
+    "lastUpdate": null,
+    "license": "Commercial proprietary game and Steam EULA",
+    "downloads": "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/",
+    "sourceCode": null,
+    "documentation": "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/",
+    "limitations": [
+      "Storefront metadata only; executable identity and compatibility with GOG patches are not established."
+    ],
+    "related": [
+      "bof4-gog",
+      "bof4-codehut-pc"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/"
+    ]
+  },
+  {
+    "id": "bof4-psx-catalog",
+    "name": "PSX Data Center regional entries",
+    "author": "PSX Data Center",
+    "originalUrl": "https://psxdatacenter.com/games/J/B/SLPS-02728.html",
+    "canonicalUrl": "https://psxdatacenter.com/games/J/B/SLPS-02728.html",
+    "category": "Release catalog",
+    "versions": [
+      "PS1 SLPS-02728",
+      "PS1 SLUS-01324",
+      "PS1 SLES-03552"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Serial, language, disc and release metadata for three inspected regional entries.",
+    "verification": "verified",
+    "status": "Reference available",
+    "lastUpdate": null,
+    "license": "No reuse permission established",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://psxdatacenter.com/games/J/B/SLPS-02728.html",
+    "limitations": [
+      "Secondary catalog, not an executable dump audit.",
+      "US and PAL dates conflict with other catalogs; the release ledger leaves those dates unknown."
+    ],
+    "related": [
+      "bof4-dragnier"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://psxdatacenter.com/games/J/B/SLPS-02728.html",
+      "https://www.psxdatacenter.com/games/U/B/SLUS-01324.html",
+      "https://psxdatacenter.com/games/P/B/SLES-03552.html"
+    ]
+  },
+  {
+    "id": "bof4-rages-recomp",
+    "name": "BreathOfFire4PSXRecomp",
+    "author": "rages4calm",
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire4PSXRecomp",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire4PSXRecomp",
+    "category": "Static recompilation",
+    "versions": [
+      "PS1 US SLUS-01324"
+    ],
+    "platforms": [
+      "Windows x64",
+      "Linux x64",
+      "Android ARM64"
+    ],
+    "description": "C++ static recompilation on psxrecomp with emulated PlayStation hardware and an interpreter fallback. Own US disc required.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": "2026-12-29",
+    "license": "PolyForm Noncommercial 1.0.0; dependency terms separate",
+    "downloads": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/tag/v0.2.5",
+    "sourceCode": "https://github.com/rages4calm/BreathOfFire4PSXRecomp",
+    "documentation": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/README.md",
+    "limitations": [
+      "Inspected pin d1cf021ba2660f5773b63bdbea9aaaf586b41a80 and v0.2.5 release metadata; no build, game session or release binary tested.",
+      "lastUpdate is the release publication date, not proof of complete compatibility.",
+      "Author reports automatic story runs with weakened enemies and no complete human playthrough; controller and platform claims have stated test limits.",
+      "Japanese, European and official Windows releases are not accepted inputs."
+    ],
+    "related": [
+      "bof4-odin-recomp",
+      "bof4-crhack"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/README.md",
+      "https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/LICENSE",
+      "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/tag/v0.2.5"
+    ]
+  },
+  {
+    "id": "bof4-odin-recomp",
+    "name": "Breath of Fire IV recomp (Odin)",
+    "author": "plaught-armor",
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp",
+    "category": "Static recompilation and research",
+    "versions": [
+      "PS1 US SLUS-01324"
+    ],
+    "platforms": [
+      "Linux x86-64; Windows scripts untested"
+    ],
+    "description": "Odin static recompilation with ps-recomp, hardware emulation, an interpreter fallback and detailed US-version technical notes.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": "2026-12-08",
+    "license": "GPL-3.0 as declared by upstream",
+    "downloads": null,
+    "sourceCode": "https://github.com/plaught-armor/bof4-recomp",
+    "documentation": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/README.md",
+    "limitations": [
+      "lastUpdate is the inspected main-branch commit date, not a release date.",
+      "No local build or runtime reproduction; Linux is the author's tested build platform.",
+      "Odin dev-2026-10, SDL2, ps-recomp and substantial build memory are required; Vulkan has specific feature requirements and a software fallback.",
+      "Generated game code and original disc files must come from the user's copy; port enhancements are not evidence of original game behavior."
+    ],
+    "related": [
+      "bof4-rages-recomp",
+      "bof4-herring-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/README.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/LICENSE",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/overlays.md"
+    ]
+  },
+  {
+    "id": "bof4-herring-notes",
+    "name": "Breath of Fire IV technical notes",
+    "author": "Red Herring (glitch-in-the-herring)",
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes",
+    "category": "Original community research",
+    "versions": [
+      "PS1 US unless a note states otherwise"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Mechanics, data and assembly notes. The collection includes combo thresholds, party data and the executable file table.",
+    "verification": "verified",
+    "status": "Research notes available",
+    "lastUpdate": "2026-09-22",
+    "license": "CC BY-SA 4.0; original note text retains that license",
+    "downloads": null,
+    "sourceCode": "https://github.com/glitch-in-the-herring/bof4-notes",
+    "documentation": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Breath%20of%20Fire%20IV.md",
+    "limitations": [
+      "lastUpdate is the inspected commit date.",
+      "Only cited sections were inspected; original game behavior was not independently reproduced.",
+      "The notes' hexadecimal display convention is not a statement that all file fields are big-endian.",
+      "Party save-base wording differs from the inspected save readers; the guide records the discrepancy."
+    ],
+    "related": [
+      "bof4-herring-save",
+      "bof4-herring-text",
+      "bof4-odin-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Breath%20of%20Fire%20IV.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/LICENSE.txt",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Meta/File%20System.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md"
+    ]
+  },
+  {
+    "id": "bof4-herring-text",
+    "name": "Breath of Fire Text Editor",
+    "author": "Red Herring (glitch-in-the-herring)",
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof-text-editor",
+    "category": "Text extraction and editing",
+    "versions": [
+      "Breath of Fire III",
+      "Breath of Fire IV"
+    ],
+    "platforms": [
+      "Python"
+    ],
+    "description": "Existing Python EMI text extractor and markup editor with separate III and IV processing paths.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": "2025-09-05",
+    "license": "MIT, copyright 2025 Red Herring",
+    "downloads": null,
+    "sourceCode": "https://github.com/glitch-in-the-herring/bof-text-editor",
+    "documentation": "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/README.md",
+    "limitations": [
+      "lastUpdate is the inspected commit date; no extraction or edited game tested.",
+      "The default edit command patches the target; upstream offers copy and separate-binary options.",
+      "The author warns about the Earley grammar's worst-case cubic parsing cost.",
+      "This reader reads only two bytes for EMI entry count; that implementation choice does not establish the native field width."
+    ],
+    "related": [
+      "bof4-herring-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/README.md",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/LICENSE.md",
+      "https://github.com/glitch-in-the-herring/bof-text-editor/blob/7b8147b274a79e2f1038731c3cadc53d56337a2e/bof_text_editor/emi_tools.py"
+    ]
+  },
+  {
+    "id": "bof4-herring-save",
+    "name": "Breath of Fire IV Save Editor source",
+    "author": "Red Herring (glitch-in-the-herring)",
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-save-editor",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-save-editor",
+    "category": "Save editing research",
+    "versions": [
+      "PS1 US SLUS-01324",
+      "PS1 PAL SLES-03552 identifiers in card reader"
+    ],
+    "platforms": [
+      "TypeScript and React"
+    ],
+    "description": "Work-in-progress save editor source with seven character records, inventory parsing and memory-card entry checks.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "MIT notice on gh-pages branch (2021 Red Herring); main-branch license applicability not separately confirmed",
+    "downloads": null,
+    "sourceCode": "https://github.com/glitch-in-the-herring/bof4-save-editor/tree/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155",
+    "documentation": "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/load.ts",
+    "limitations": [
+      "The default gh-pages branch contains only a README and license at inspected pin 94b37a85af64c3a7a28d265afbc3efefcd5e4343; application source is on main at 456c6d67a1aa887f214eb9ccff58ab0ae3ce0155.",
+      "No hosted application, whole-card correctness, edit round-trip or build tested.",
+      "Source availability and a license on another branch do not establish redistribution permission for every main-branch file.",
+      "The card identifier check permits a US/EU character at each position; it should not be treated as strict validation of either complete identifier."
+    ],
+    "related": [
+      "bof4-universal-save",
+      "bof4-herring-notes"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/load.ts",
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/loaders/loadCharacters.ts",
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/memcard.ts",
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/94b37a85af64c3a7a28d265afbc3efefcd5e4343/LICENSE"
+    ]
+  },
+  {
+    "id": "bof4-universal-save",
+    "name": "Universal Save Editor: Breath of Fire IV",
+    "author": "Lucasifium; IV layout and names credited to Red Herring",
+    "originalUrl": "https://universalsaveeditor.com/breath-of-fire-iv-save-editor/",
+    "canonicalUrl": "https://universalsaveeditor.com/breath-of-fire-iv-save-editor/",
+    "category": "Save editor",
+    "versions": [
+      "PC BOF4-<NN>.DAT",
+      "PS1 single-save payloads and blocks"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "Browser"
+    ],
+    "description": "Existing Rust save editor. The IV module exposes party, currency and inventory fields and checks the save's XOR byte.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "GPL-3.0-or-later; upstream credits Red Herring's MIT layout/name source",
+    "downloads": "https://github.com/Lucasifium/universal-save-editor/releases",
+    "sourceCode": "https://github.com/Lucasifium/universal-save-editor",
+    "documentation": "https://universalsaveeditor.com/breath-of-fire-iv-save-editor/",
+    "limitations": [
+      "Inspected IV module at adba73b20203911d325c744ca78f91a74d6ffca8; no editor session or in-game round-trip performed.",
+      "The IV format module accepts 0x1880 or 0x2000 bytes; whole-card support belongs to separate container handling.",
+      "Game detection heuristics and UI editing caps are not proof of original engine limits or every regional encoding.",
+      "Official Windows storefront revisions have not been compared byte-for-byte."
+    ],
+    "related": [
+      "bof4-herring-save",
+      "bof4-codehut-save"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/bof4.rs",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/Cargo.toml",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/data/games/breath-of-fire-iv.toml"
+    ]
+  },
+  {
+    "id": "bof4-game-extractor",
+    "name": "Game Extractor: Breath of Fire 4 PC DAT plugin",
+    "author": "watto studios",
+    "originalUrl": "https://www.watto.org/game_extractor.html",
+    "canonicalUrl": "https://www.watto.org/game_extractor.html",
+    "category": "Archive extraction",
+    "versions": [
+      "PC Breath of Fire 4 DAT archives; exact release unspecified"
+    ],
+    "platforms": [
+      "Java"
+    ],
+    "description": "Plugin_DAT_86 names the PC game and reads a 16-byte directory-row archive layout. Its write, replace and rename capabilities are disabled.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "Inspected plugin GPL-2.0-or-later; commercial Full edition has separate terms",
+    "downloads": "https://github.com/wattostudios/GameExtractor/releases",
+    "sourceCode": "https://github.com/wattostudios/GameExtractor",
+    "documentation": "https://www.watto.org/game_extractor.html",
+    "limitations": [
+      "Source pin 1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a inspected; no DAT file or binary tested.",
+      "A plugin match is not proof that every .DAT file is an archive; save DAT files are a separate format.",
+      "No verified compatibility matrix for original PC, GOG and Steam revisions.",
+      "General product editing features do not override this plugin's read-only flags."
+    ],
+    "related": [
+      "bof4-herring-text"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_86.java",
+      "https://www.watto.org/game_extractor.html"
+    ]
+  },
+  {
+    "id": "bof4-codehut-psx",
+    "name": "Breath of Fire 4 PS1 ROM/ISO Editor",
+    "author": "Tony Hedstrom",
+    "originalUrl": "https://codehut.gshi.org/PS1download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS1download.html",
+    "category": "Game-data editor",
+    "versions": [
+      "PS1; exact revisions require bundled readme"
+    ],
+    "platforms": [
+      "PlayStation image; host unspecified"
+    ],
+    "description": "Author's listing supplies version 2.1, including accessory editing and later improvements.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No reuse permission established",
+    "downloads": "https://codehut.gshi.org/PS1download.html",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/PS1download.html",
+    "limitations": [
+      "Listing and author identity inspected; archive, bundled readme and edits not tested.",
+      "Exact serial support, source availability and redistribution license remain unchecked.",
+      "Use the author's current listing rather than assuming an older RHDN mirror is current."
+    ],
+    "related": [
+      "bof4-codehut-pc"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/PS1download.html",
+      "https://codehut.gshi.org/"
+    ]
+  },
+  {
+    "id": "bof4-codehut-pc",
+    "name": "Breath of Fire IV PC data editors",
+    "author": "Tony Hedstrom",
+    "originalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "canonicalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "category": "Game-data editor",
+    "versions": [
+      "Steam 2026 and GOG 2025 editor 1.0a",
+      "Older GOG 2025 editor 1.5"
+    ],
+    "platforms": [
+      "Windows PC"
+    ],
+    "description": "Separate current and older PC editor downloads. The older package moves enemy editing into an included separate editor.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": "2026-04-11",
+    "license": "No reuse permission established",
+    "downloads": "https://codehut.gshi.org/BoF4PC.html",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/BoF4PC.html",
+    "limitations": [
+      "lastUpdate is the root update-log date for older GOG editor 1.5; Steam/GOG 1.0a is logged April 10, 2026.",
+      "No archive, executable revision or edited game tested.",
+      "The two packages have different version sequences; 1.5 is not evidence that it supersedes 1.0a for Steam.",
+      "License and source-code availability not established."
+    ],
+    "related": [
+      "bof4-codehut-psx",
+      "bof4-codehut-save",
+      "bof4-gog",
+      "bof4-steam"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/BoF4PC.html",
+      "https://codehut.gshi.org/"
+    ]
+  },
+  {
+    "id": "bof4-codehut-save",
+    "name": "Breath of Fire IV PC Save File Editor",
+    "author": "Tony Hedstrom",
+    "originalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "canonicalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "category": "Save editor",
+    "versions": [
+      "GOG 2025 PC; Steam 2026 claimed"
+    ],
+    "platforms": [
+      "Windows PC"
+    ],
+    "description": "The author's PC page lists save editor 0.8 separately from the game-data editors.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No reuse permission established",
+    "downloads": "https://codehut.gshi.org/BoF4PC.html",
+    "sourceCode": null,
+    "documentation": "https://codehut.gshi.org/BoF4PC.html",
+    "limitations": [
+      "The author says Steam support has not been tested in game; this review did not test either release.",
+      "Archive contents, license and source availability remain unchecked."
+    ],
+    "related": [
+      "bof4-codehut-pc",
+      "bof4-universal-save"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://codehut.gshi.org/BoF4PC.html",
+      "https://codehut.gshi.org/"
+    ]
+  },
+  {
+    "id": "bof4-crhack",
+    "name": "CRHack French translation",
+    "author": "CRHack; hacking/tools by kipy; full team on patch page",
+    "originalUrl": "https://traf.romhack.org/?aff=coms&p=patchs&pid=602",
+    "canonicalUrl": "https://traf.romhack.org/?aff=coms&p=patchs&pid=602",
+    "category": "Fan translation",
+    "versions": [
+      "PS1 PAL-E",
+      "PS1 NTSC-U"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "TRAF lists French patch 1.0a dated April 27, 2010, its contributors and supported source versions.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": "2010-04-27",
+    "license": "No reuse permission established",
+    "downloads": "https://traf.romhack.org/?aff=coms&p=patchs&pid=602",
+    "sourceCode": null,
+    "documentation": "https://traf.romhack.org/?aff=coms&p=patchs&pid=602",
+    "limitations": [
+      "lastUpdate is the patch date on the original community listing; no patch downloaded or tested.",
+      "The listing expressly excludes Japanese PS1 and PC releases.",
+      "The page's 100% label is the team's translation progress claim, not independent technical verification.",
+      "Named team: Alb_a_tort, aquamario, Exeko, Inexpugnable, Jojo_le_héros, kipy and Nightmare. No redistribution license established."
+    ],
+    "related": [
+      "bof4-rages-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://traf.romhack.org/?aff=coms&p=patchs&pid=602"
+    ]
+  },
+  {
+    "id": "bof4-dragnier",
+    "name": "Dragnier: Breath of Fire IV references",
+    "author": "Odjn Ryu and credited contributors",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-release-info/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-release-info/",
+    "category": "Community reference",
+    "versions": [
+      "Regional PlayStation and PC releases"
+    ],
+    "platforms": [
+      "PlayStation",
+      "Windows"
+    ],
+    "description": "Release catalog with links to IV setup guides, player checklists, mods and version comparisons.",
+    "verification": "partial",
+    "status": "Available; runtime not tested",
+    "lastUpdate": null,
+    "license": "No reuse permission established",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-release-info/",
+    "limitations": [
+      "Release and About pages inspected. The version-differences page returned a verification challenge, so its contents were not reviewed.",
+      "Dates differ from PSX Data Center for US and European releases; unresolved dates remain null.",
+      "No assets, guides or game downloads mirrored."
+    ],
+    "related": [
+      "bof4-psx-catalog"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-release-info/",
+      "https://www.dragnier.net/about/"
+    ]
+  }
+]
