@@ -1,0 +1,111 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Learning.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Learning.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Learning, spell fields, combo tables or counter distinctions; original source remains credited.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Elemental%20Combos.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Elemental%20Combos.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Learning, spell fields, combo tables or counter distinctions; original source remains credited.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/In-a-Row%20Combo.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/In-a-Row%20Combo.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Learning, spell fields, combo tables or counter distinctions; original source remains credited.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Sequela.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Sequela.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Learning, spell fields, combo tables or counter distinctions; original source remains credited.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/General%20Table.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/General%20Table.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Learning, spell fields, combo tables or counter distinctions; original source remains credited.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US original-path commentary compared with optional host learning/menu/mastery behavior.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/learning.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/learning.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US original-path commentary compared with optional host learning/menu/mastery behavior.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combos.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combos.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US original-path commentary compared with optional host learning/menu/mastery behavior.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combo_menu.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combo_menu.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US original-path commentary compared with optional host learning/menu/mastery behavior.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://glitch-in-the-herring.github.io/bof4-save-editor/",
+    "canonicalUrl": "https://glitch-in-the-herring.github.io/bof4-save-editor/",
+    "result": "Hosted page inspected",
+    "statusCode": null,
+    "reason": "Footer explicitly credits ZC_Liu and two guides for hidden stats. This is upstream provenance, not direct review of those guides.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source/page inspection or scoped repository search",
+    "resourceId": "bof4-herring-save"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196818-breath-of-fire-iv/faqs/12971",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196818-breath-of-fire-iv/faqs/12971",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Hosted editor footer credits ZC_Liu for hidden-stat research. Direct guide retrieval failed; indexed slivers7 label is not assumed to be an equivalent author alias. No standalone FAQ resource promoted.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct page retrieval"
+  }
+]

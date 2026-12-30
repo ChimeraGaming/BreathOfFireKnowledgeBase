@@ -49,4 +49,4 @@ ChimeraGaming's [GBA extractor](https://github.com/ChimeraGaming/PixelNavigator/
 
 The [live GBA reader](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffiregba/Bof1GbaState.java) instead reads current/max HP and AP from active battle records after checking display state. Static rows, a calculated bestiary value and current battle work are three different quantities. No cross-platform equality or complete damage formula is established here.
 
-[Experience, damage width and drops](growth-and-drops.md) | [Map and encounter relationships](../maps/index.md) | [Engine dispatch](../engine/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)
+[Experience, damage width and drops](growth-and-drops.md) | [Equipment and items](../items/index.md) | [Map and encounter relationships](../maps/index.md) | [Engine dispatch](../engine/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

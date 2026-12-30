@@ -161,9 +161,10 @@
     "sourceCode": "https://github.com/glitch-in-the-herring/bof3-notes",
     "documentation": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Breath%20of%20Fire%20III.md",
     "limitations": [
-      "Repository scope page and selected Masters/Fishing notes were read; the entire notebook was not independently reproduced.",
+      "Repository scope page and selected Masters, Fishing, Escape, Random Encounters and Walking notes were read; the entire notebook was not independently reproduced.",
       "Some pages contain unknowns or incomplete sections.",
       "The Masters note reverses the last two growth labels and describes a nonzero Mygas condition. The USA source's enrollment, level-up and payment consumers are compared in the Masters reference; no regional difference or retail test is established.",
+      "The Escape note's per-critical-member bonus and strict random comparison differ from the inspected USA source, which adds one low-HP bonus and accepts equality. The encounter/escape reference separates matching and native indexing and retains the original-memory and frequency gaps.",
       "The latest inspected commit date describes repository activity, not a software release."
     ],
     "related": [
@@ -177,6 +178,9 @@
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Breath%20of%20Fire%20III.md",
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md",
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Escape.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Random%20Encounters.md",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Navigation/Walking.md",
       "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/LICENSE.txt"
     ],
     "id": "glitch-bof3-notes",

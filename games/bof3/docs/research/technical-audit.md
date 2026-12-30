@@ -51,6 +51,8 @@ The [US map guide](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e2
 
 Upstream reports export validation and retail round trips. Its limitations include actor markers rather than decoded field sprites in this view, encounter zones that remain read-only because their executable is not rebuilt, and unresolved exit targets. These are tool or documentation limitations. They do not establish that adding maps or moving every kind of event is impossible.
 
+The [encounter and escape reference](../combat/encounters-and-escape.md) separately traces the game's movement counters, formation placement, filtering and matching/native escape reads. That source coverage does not remove the editor's executable-writing limitation.
+
 The [standalone Studio README](https://github.com/raulcorreia7/bof3-studio/blob/515f5bff4f31bcda04938ce767831df8ede1a0fe/README.md) pins Tools dependencies, while the Tools workspace also includes its own Studio copy. Do not call the standalone repository abandoned or superseded solely because of that integration. Record which build and pinned revisions a comparison uses.
 
 ## [2525] Fairy Village: recovered source exists

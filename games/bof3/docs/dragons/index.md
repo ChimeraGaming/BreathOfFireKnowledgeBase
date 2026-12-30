@@ -4,13 +4,13 @@ Ryu uses Accession to combine genes and select a dragon form. This chapter separ
 
 ## [1501] Using Accession
 
-Select up to three acquired genes. The chosen genes determine the initial AP cost and the resulting form. Maintaining a transformation consumes AP on later turns; losing the form's HP or its required AP ends the transformation. RRPG describes maintenance as half the initial cost from the second turn. Its account does not settle the US executable's integer rounding rule. [Japanese player reference](https://rrpg.jp/breath_of_fire_3/dragon.html).
+Select up to three acquired genes. The chosen genes determine the initial AP cost and resulting form. Maintenance consumes AP on later eligible turns. The inspected US round-end routine rounds half the initial cost upward and skips the new-form step; see [AP costs and maintenance](selection.md#1521) for its exact payment and reversion conditions. [Japanese player reference](https://rrpg.jp/breath_of_fire_3/dragon.html).
 
 For the inspected US source, the menu has three selection slots and adds the chosen genes' cost-table entries. Special recipes are checked before the ordinary affinity-based forms. [Source: `battle_gene_menu.c`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c).
 
 ## [1502] Gene reference
 
-The names and ID order below follow the US source header. The AP values are the Japanese player guide's listed costs, not an independently extracted US table. Regional equivalence remains a comparison task.
+The names and ID order below follow the US source header. The AP values agree between its cost table and the Japanese player guide. This source comparison does not establish that every regional implementation is identical.
 
 | US ID | Gene | Listed AP |
 | --- | --- | ---: |
@@ -33,7 +33,7 @@ The names and ID order below follow the US source header. The AP values are the 
 | 10 | Fusion | 16 |
 | 11 | Infinity | 40 |
 
-IDs are hexadecimal. Sources: [`GeneId`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/gene.h), [RRPG's gene costs](https://rrpg.jp/breath_of_fire_3/dragon.html). `GENE_EMPTY` is `FF`, outside the 18 valid gene IDs. The unnamed gene is deliberately represented as `???` here rather than given an invented name.
+IDs are hexadecimal. Sources: [`GeneId`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/gene.h), [US cost table](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1772-L1774), [RRPG's gene costs](https://rrpg.jp/breath_of_fire_3/dragon.html). `GENE_EMPTY` is `FF`, outside the 18 valid gene IDs. The unnamed gene is represented as `???`.
 
 ## [1503] Named combinations
 
@@ -62,6 +62,8 @@ The US source describes 11 predetermined recipe rows and four ordinary base form
 The same header describes five elemental affinity columns, five stat columns and four ordinary-form affinity columns. These are implementation categories. Do not assume that a UI description such as "stronger" directly identifies one field or a single multiplier. [Header](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/gene.h), [selection routines](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c).
 
 ## [1505] Locations and further comparison
+
+The [selection and Fusion notes](selection.md) follow recipe precedence, party eligibility, hybrid row IDs, affinity operations and integer stat scaling.
 
 Use [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/dragon.html) or the [PAL gene guide](https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/) for localized acquisition directions. They place optional genes across locations such as the gorge, lighthouse, crash site, colony and container yard. A release-specific, internally identified treasure/map database has not yet been established here.
 

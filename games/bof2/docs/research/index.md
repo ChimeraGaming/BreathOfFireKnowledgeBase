@@ -13,6 +13,7 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 | Original author sites | Tony Hedstrom's editor pages; Ryusui's translations page, blog and readme |
 | Platform/release references | Nintendo Japan catalogue, Jonathan Metts' contemporary GBA preview and Martin Korth's GBATEK |
 | Native project | Pinned host/build source, license, declared input, coverage report and release metadata |
+| Inventory and commerce | Original bag, equipment filter, weight, price and money routines; distinct packed fields, unit-price rounding and an addition cap |
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
@@ -35,5 +36,7 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 | Commercial release coverage | More primary regional dates, serials and revision histories |
 
 The original Data Crystal game page, GameFAQs thread/handbook, ROMhacking.net editor page, Neoseeker guide and SNESdev pages were not readable through the available retrieval route. Their URLs and access observations remain in the internal candidate ledger. A retrieval failure does not establish that a resource is permanently dead. Useful leads named by inspected upstream provenance are credited as indirect sources, not published as independently verified guides.
+
+The [item and commerce reference](../items/index.md) adds original instruction consumers and an accessible community credit trail. Exact patched-game comparisons remain open.
 
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

@@ -22,6 +22,8 @@ Further source consolidation covers [D-Ratio and SOL](../combat/ranking-and-sol.
 
 Additional references cover [message operands and compressed-entry staging](../file-formats/text.md), [enemy record identity](../scripting/actors.md) and [memory-card containers/ECC](../save-data/containers.md). Exact compression tokens and game-specific save integrity remain unresolved.
 
+The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending movement cost, party-unit stride, dragon exclusions and selected menu phases. Its numerical distance formula and original drop path remain open.
+
 <!-- findings -->
 
 ## [2503] Research gaps

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "BOFI-028",
+    "subject": "Bag entries retain category and quantity separately",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gamedata.c",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L317"
+    ],
+    "observation": "Bag readers use two-byte entries at WRAM 7E:5140. Low byte is category-local index, bits 8..11 quantity and bits 12..13 category. The optional unequip helper clears a stale index when quantity is zero. The sorter's preservation key retains non-quantity bits.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "RAM locations are not established save-file offsets.",
+      "Stackability and capacity claims describe the inspected implementation and original-code comments.",
+      "Upper bits 14..15 are not assigned semantics."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_gamedata.c; src/bof_menuinfo.c",
+    "function": "BofGameDataBagSlots; stackable; sorted_bag; BofMenuInfoBeforeFrame",
+    "address": "WRAM 0x7E5140"
+  },
+  {
+    "id": "BOFI-029",
+    "subject": "Category-specific record strides and exclusion masks",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L98",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_rando_gen.c#L307"
+    ],
+    "observation": "The record resolver follows 81:92F2 category base/stride data. The name reader uses A7:F200/14-byte items, A7:E200/16-byte weapons and A7:E800/16-byte armor. classify rejects a nonzero intersection between record +0C and character mask 81:959F; flags distinguish equipment slots and two-handed weapons.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "Source readers, not independent ROM dumps or full eligibility reproduction.",
+      "Optional balance and presentation branches remain separate.",
+      "No GBA mapping."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c; src/bof_rando_gen.c",
+    "function": "record; classify; BofRandoItemName",
+    "offsets": [
+      "0x13F200 (items)",
+      "0x13E200 (weapons)",
+      "0x13E800 (armor)"
+    ],
+    "addresses": [
+      "CPU 0x8192F2",
+      "CPU 0x81959F"
+    ]
+  },
+  {
+    "id": "BOFI-030",
+    "subject": "Container and hidden-item fields use different flag conventions",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_rando_gen.c#L1",
+    "observation": "BofRandoLocate reads six-byte chest entries with two coordinate words and an item word. The leading flag byte selects an eight-bit group; flag=8*group+entry. Coordinate-word low bits identify container kind and termination. Hidden records instead put category/end bits in word 0 and item ID/flag in word 2.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "Reader caps are not independently established engine maxima.",
+      "Coordinate masks are established; every coordinate-unit and special container effect remains open.",
+      "No extraction or map rendering performed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_rando_gen.c",
+    "function": "BofRandoLocate",
+    "addresses": [
+      "CPU 0x8AA000 (chest lists)",
+      "CPU 0x8CD800 (hidden lists)",
+      "WRAM 0x7E5400 (chest flags)"
+    ]
+  },
+  {
+    "id": "BOFI-031",
+    "subject": "Shop stock conversion and common give entries",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L235",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_rando_gen.c#L256",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_give.c",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L14"
+    ],
+    "observation": "Shop stock pointers at CPU A7:F900 select byte IDs. The reader constructs category-0 words for decimal shop numbers below 18; equipment IDs below 0x60 become weapons and others armor with 0x60 subtracted. Source comments distinguish 94:EAAB stack/new-slot gives from 94:EA6C count-in-place gives using direct-page 00/01.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "Stock replacement and shared give hooks can add port behavior.",
+      "A give-entry observation is not a complete original routine trace.",
+      "No regional or GBA reuse established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_menuinfo.c; src/bof_rando_gen.c; src/bof_give.c; src/bof_progress.c",
+    "function": "shop_word; BofRandoShopWord; BofGiveAdd; BofGiveCount",
+    "addresses": [
+      "CPU 0xA7F900",
+      "CPU 0x94EAAB",
+      "CPU 0x94EA6C"
+    ]
+  }
+]

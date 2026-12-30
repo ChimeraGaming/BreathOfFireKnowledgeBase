@@ -1,0 +1,143 @@
+[
+  {
+    "id": "GENE-001",
+    "subject": "Gene costs agree with the US table",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1772-L1774"
+    ],
+    "observation": "The 18 US g_GeneAPCosts entries agree with the Japanese RRPG list already recorded in the guide. Battle_SetGeneCount sums selected entries; the two trailing zeros are padding, outside the selectable IDs.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "GENE-002",
+    "subject": "Dragon maintenance rounds upward",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L874-L925"
+    ],
+    "observation": "Battle_StepBattlers clears the new-form flag without charging that eligible step. Later maintenance is (initial_cost+1)>>1. The reversion branch is current_AP<maintenance; an equal balance is paid and reaches zero at this step. Action locks and later state handling remain separate.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "GENE-003",
+    "subject": "Recipe precedence uses membership rather than slot order",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1071-L1130"
+    ],
+    "observation": "Required genes are found anywhere in the selected list; FF is a wildcard. The first matching recipe wins. True Kaiser precedes the general Infinity row; Infinity plus Failure reaches Failure Kaiser first. Fusion has a special selector rather than ordinary row-6 membership handling.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "GENE-004",
+    "subject": "Fusion needs three living members and a supported companion pair",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1596-L1677",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1488-L1516",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L128-L140"
+    ],
+    "observation": "With Fusion selected and living_party_count equal to 3, the selector checks both orders of the other occupied non-KO player slots. Nina pairs with Garr/Peco, Peco with Garr/Rei, Rei with Nina/Momo, and Momo with Nina/Peco. Garr+Rei and Garr+Momo return zero, allowing later recipe checks; FF selects ordinary fallback.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "GENE-005",
+    "subject": "Hybrid stat rows differ from final form IDs",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L997-L1060",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1596-L1677"
+    ],
+    "observation": "Battle_EnterDragonForm applies a selected stat row then sets form ID to row+4. Base/enhanced rows are 0B/0C for Nina, 0D/0E for Peco, 11/12 for Rei and 13/14 for Momo, hexadecimal. Enhancing genes are Eldritch, Shadow, Force and ??? respectively; the enhanced branches set palette 1.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "GENE-006",
+    "subject": "Reverse, Thorn and Mutant run after ordinary affinity accumulation",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1137-L1223"
+    ],
+    "observation": "The accumulator skips rows for gene IDs 10,11,12. Reverse negates the first ten columns only, Thorn doubles all fourteen, and Mutant changes columns through per-column random branches. The passes follow this fixed order. Ordinary form priority is positive Behemoth, positive Warrior, Dragon>=2, otherwise Whelp.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "GENE-007",
+    "subject": "Ordinary dragon stat units are ten percentage points",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1224-L1304",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1830-L1865",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2657-L2679"
+    ],
+    "observation": "The clamped -2..2 stat-affinity table gives -5,-2,0,3,6 units, added to a base multiplier before multiplying by ten. HP uses saved base maximum HP and subtracts (scaled_HP*fatigue+5)/10, then fills current dragon HP to that value. The other four stats scale the battler base values; helper caps are 9999 HP and 999 other stats.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "GENE-008",
+    "subject": "Fixed and ordinary dragon abilities take separate paths",
+    "version": "PlayStation USA SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1423-L1589"
+    ],
+    "observation": "Predetermined forms use fixed stat, resistance and ability rows through Battle_ApplyFormStats. Ordinary forms use affinity-selected combo abilities with duplicate removal and retain a slot for Restore Form D9. They do not apply both stat paths to one selected form.",
+    "method": "Read pinned source by Raúl Correia and contributors; traced recipe, party-eligibility, scaling and round-end consumers and compared the existing RRPG reference.",
+    "confidence": "Source-defined behavior; not independently reproduced in the original game",
+    "limitations": [
+      "No retail game files, save states or gameplay tests were used.",
+      "Japanese, PAL and PSP equivalence remains unverified.",
+      "Random branches describe source conditions, not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

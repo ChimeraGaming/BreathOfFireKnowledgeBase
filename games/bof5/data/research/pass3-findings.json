@@ -1,0 +1,88 @@
+[
+  {
+    "id": "DQ-030",
+    "subject": "AP preview has a separate turn value and walk cost",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless otherwise specified",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md"
+    ],
+    "observation": "The source identifies current AP at Save_work record +0x1C, maximum +0x6A, current member pointer 0x002BB144, turn AP 0x00550F6A and pending walk cost 0x00550F00. Commentary attributes movement-frame AP rewriting to btl_move_000_20 and action subtraction to ap_set.",
+    "method": "Read the cited pinned source and original player account; compare named fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation with implementation boundaries",
+    "limitations": [
+      "These are EE runtime coordinates, not raw-save or card offsets.",
+      "Distance-to-cost rounding and Movement-stat scaling remain unresolved."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "btl_move_000_20; ap_set"
+  },
+  {
+    "id": "DQ-031",
+    "subject": "Party units and enemy identity units have different strides",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless otherwise specified",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp"
+    ],
+    "observation": "The AP source uses three 0x1C0-byte party units at EE 0x005508E0. The enemy identity reader uses 0x220-byte units elsewhere. Party unit +0x16C points to Save_work; matching relative offsets do not make these record kinds interchangeable.",
+    "method": "Read the cited pinned source and original player account; compare named fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation with implementation boundaries",
+    "limitations": [
+      "Only selected fields from the two readers are documented.",
+      "Neither stride is a universal actor or raw-save record size."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-032",
+    "subject": "Dragon AP handling checks battle and form markers",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless otherwise specified",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md"
+    ],
+    "observation": "Comments describe battle flag 0x4000 and form fields +0x114/+0x176. The concrete dragonRecord helper requires battle mode and flag, then an active party unit with u16 form 4 at +0x114; it does not read +0x176. The port excludes the returned record from ordinary refill because the reported original action repeats while AP remains.",
+    "method": "Read the cited pinned source and original player account; compare named fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation with implementation boundaries",
+    "limitations": [
+      "The exclusion is a host safeguard, not retail AP recovery.",
+      "This does not establish every transformation or forced-story condition."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "dragonRecord; specal_dragon_dive; Battle021_init; specal_cool_down"
+  },
+  {
+    "id": "DQ-033",
+    "subject": "Battle checkpoints distinguish phase, command and step",
+    "version": "Dragon Quarter PS2 USA SLUS-20499 v1.00; The Bozos d96abd4 unless otherwise specified",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_bot.cpp"
+    ],
+    "observation": "The first three work bytes at 0x00550EE0 are phase, command/substate and step. The upstream trace identifies 04 00 02 movement wait, 05 03 01 item wait, 05 00 02 LV1 wait, 06 01 00 targeting and 06 02 00 accepted placement, followed by action phases 07/08.",
+    "method": "Read the cited pinned source and original player account; compare named fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation with implementation boundaries",
+    "limitations": [
+      "Selected upstream observations do not reconstruct every original transition.",
+      "Scripted policy thresholds and timeouts are not engine caps."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x00550EE0"
+  },
+  {
+    "id": "DQ-034",
+    "subject": "A historical player review describes deferred movement AP",
+    "version": "Dragon Quarter PS2; Xythar Darkmoon review, regional revision unspecified",
+    "source": "https://geocities.ws/wik25/~max/vgxbofdq.htm",
+    "observation": "Xythar Darkmoon describes previewed movement AP based on displacement, commitment when an action is taken and a reset-position option. This is a separate player account of pending cost.",
+    "method": "Read the cited pinned source and original player account; compare named fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation with implementation boundaries",
+    "limitations": [
+      "The review does not identify its regional executable or an integer formula.",
+      "Video Gamer X and GeoCities are the site/host rather than the named author."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

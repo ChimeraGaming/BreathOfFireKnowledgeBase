@@ -30,6 +30,8 @@ Additional references now cover [save-builder origins](../save-data/origins.md),
 
 The [text-bank reference](../file-formats/text.md) adds message lookup, pointer origins, control bytes and tool fidelity limits. [Inventory tables](../save-data/inventory.md) explain the inactive halves omitted by selected readers. [Status research](../combat/status.md) preserves exact poison rounding and comparison boundaries alongside regeneration and native-port limits.
 
+[Skill learning](../combat/learning.md) compares integer roll arithmetic, shared ownership, slot modes and an unresolved full-slot disagreement. [Combo state](../combat/combos.md) separates connection, ordered spell substitution, counters and optional port mastery.
+
 <!-- findings -->
 
 ## [2503] Access results and candidates

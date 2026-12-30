@@ -63,7 +63,7 @@ Fresh threshold generation uses `base + min(rand() & 31, cap)` for the current z
 
 The field party is scanned once for any Holy Mantle and once for any Bell Collar. Mantle doubles the intermediate total. Collar then halves its low byte with a right shift. Multiple copies do not repeat the operation. The final threshold is also a byte, so wrap can matter; the accessories do not necessarily cancel. The separate `keep_armed` branch can retain a threshold without rolling afresh. [Source: threshold routine][encounter-check].
 
-`Area_EncounterCanStart` also checks zone/game flags, visibility, map state and placement. Its raw leader counter below `4` scales the step count by integer `7/10`; this review did not establish that counter's player-facing meaning. A nominal threshold does not guarantee an immediate fight. [Source: eligibility routine][encounter-check].
+`Area_EncounterCanStart` also checks zone/game flags, visibility, map state and placement. Its leader movement-pace field below `4` scales the step count by integer `7/10`; the ordinary walking branch uses `3` and running uses `4`. The [encounter reference](../combat/encounters-and-escape.md#1261) traces that caller and its movement-state limits. A nominal threshold does not guarantee an immediate fight. [Source: eligibility routine][encounter-check].
 
 ## [1407] Formation selection
 

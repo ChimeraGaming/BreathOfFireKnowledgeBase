@@ -46,6 +46,7 @@ Source: [structure field order](https://github.com/rages4calm/BreathOfFire2-Disa
 | --- | --- | --- |
 | Character agility | Painsong divides the two bytes into `agility` and `zero3`; the later structure legend uses `u16le` | Preserve the two-byte layout and identify the differing labels |
 | Enemy byte `0x13` | Earlier source interpretation guessed a drop rate; Painsong calls it `ms` | Keep `ms`/unknown separate from `0x1A` |
+| Item bytes `0x0A-0x0B` | Painsong calls them `itemtype` and `unknown`; the later catalogue uses a two-byte description pointer | [Original category construction](../items/index.md#1302) uses item-ID ranges rather than reading those bytes as a type |
 | Fusion bonuses | Omquark's script uses `0xC58B09 + index*8`; the catalogue gives the table's first complete record at file `0x58B10` | The [original coefficient reader](../combat/shaman-union.md#1242) confirms the former origin; form 1 coefficients begin at first-row offset +1 |
 | Growth table count | Painsong lists nine `LevelUpObject` objects; the later map distinguishes eight regular tables and an overlapping Bleu interpretation | Retain the catalogue's confidence boundary |
 
@@ -55,6 +56,6 @@ Sources: [Painsong character schema](https://github.com/abyssonym/painsong/blob/
 
 The catalogue identifies a dictionary data span at `0x22D000-0x22D532` and 256 little-endian 16-bit dictionary offsets at `0x22DE00-0x22E000`. It separately marks the main script span `0x290000-0x2CADA6` probable. Text encoding, script control and compressed token references must be distinguished from plain ASCII strings. [ROM map, Script and text encoding](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
 
-This review has not reproduced a complete script decoder or established a GBA equivalent. See [maps](../maps/index.md), [modding](../modding/index.md) and [research gaps](../research/index.md#2503).
+This review has not reproduced a complete script decoder or established a GBA equivalent. See [item consumers](../items/index.md), [maps](../maps/index.md), [modding](../modding/index.md) and [research gaps](../research/index.md#2503).
 
 [Return to master index](../master-index.md)

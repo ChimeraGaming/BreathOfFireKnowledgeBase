@@ -4,7 +4,7 @@ Section numbers belong to the IV guide. A number such as 1900 does not point to 
 
 <!-- chapters -->
 
-Further references: [0740 Text banks](file-formats/text.md), [1240 Poison and regeneration](combat/status.md), [1920 Save origins](save-data/origins.md), [1940 Active/inactive inventory](save-data/inventory.md).
+Further references: [0740 Text banks](file-formats/text.md), [1240 Poison and regeneration](combat/status.md), [1260 Skill learning](combat/learning.md), [1280 Combo state](combat/combos.md), [1920 Save origins](save-data/origins.md), [1940 Active/inactive inventory](save-data/inventory.md).
 
 ## Not yet covered
 

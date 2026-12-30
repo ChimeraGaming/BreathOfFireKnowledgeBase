@@ -60,6 +60,12 @@
     "status": "published"
   },
   {
+    "id": "1300",
+    "title": "Equipment and Items",
+    "path": "items/index.md",
+    "status": "published"
+  },
+  {
     "id": "1900",
     "title": "Save Data",
     "status": "published",

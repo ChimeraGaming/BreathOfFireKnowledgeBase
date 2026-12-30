@@ -1,0 +1,182 @@
+[
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ENCOUNTER-001",
+    "subject": "Step completion and the movement-pace field explain the scaled encounter counter",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_cell_staging.c#L138-L155",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_leader.c#L277-L315",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_check.c#L12-L182"
+    ],
+    "file": "src/engine/actor/motion/actor_cell_staging.c; src/engine/party/party/party_leader.c; src/engine/area/encounter/area_encounter_check.c",
+    "function": "Actor_EndFieldStep; Party_UpdateWalkSpeed; Area_EncounterCanStart",
+    "observation": "The ordinary completion path adds one encounter-counter unit, or two for FACING_UP_RIGHT and FACING_DOWN_LEFT, before checking encounter eligibility. Party_UpdateWalkSpeed selects field counter 4 for its ordinary running branch and 3 for walking; poison in any field-party record takes the 3 branch. Encounter eligibility scales the unsigned step total by integer 7/10 when that field is below 4 and otherwise uses the unscaled total.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "Other movement tasks, transition branches and forced pace flags prevent equating this with a universal animation-step or per-frame count.",
+      "No retail walking/running distance model was measured."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ENCOUNTER-002",
+    "subject": "Inclusive zone lookup and retained threshold mode have distinct assumptions",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_zone.c#L5-L37",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_check.c#L12-L182",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L103-L154"
+    ],
+    "file": "src/engine/area/encounter/area_encounter_zone.c; src/engine/area/encounter/area_encounter_check.c; src/engine/state/mode/game_update.c",
+    "function": "Area_EncounterFindZoneOf; Area_EncounterFindZone; Area_EncounterRollThreshold; Area_EncounterCanStart; Game_UpdateAreaLoad",
+    "observation": "Zone scans mask coordinates to low bytes and choose the first inclusive rectangle match without an explicit count or missing-match return. Eligibility also checks zero/disabled rate, leader field-status bit 0, hidden party members and area/draw states, then placement and cell-corner tests for local fields. With keep_armed set and an existing threshold, the threshold routine retains a smaller old threshold or stores the new zone's unmodified base without a fresh random/accessory pass. Area loading uses that retained mode.",
+    "offset": "EncounterZone bounds +0x00..+0x03; rate +0x04; eight-byte records",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "Malformed or uncovered zone input was not tested; the unbounded lookup is not documented as safe validation.",
+      "The full meaning of every raw game/draw flag was not established."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ENCOUNTER-003",
+    "subject": "Local encounter attempts rotate direction and rebuild from a camera-aligned origin",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_check.c#L12-L182",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_build.c"
+    ],
+    "file": "src/engine/area/encounter/area_encounter_build.c",
+    "function": "Area_EncounterCanStart; Area_EncounterBuild",
+    "observation": "The local caller uses work_mode 4 and work_index 0. The build increments direction modulo four, takes camera scroll coordinates with low 15 bits cleared as its 16.16 origin, chooses a weighted enemy formation, rolls candidate slots, then attempts party placement, enemy placement, reachability and screen checks. Placement failure does not reset the step counter in Area_EncounterCanStart; a later attempt can rotate direction and roll another group.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "No final formation frequencies or deterministic retail retry trace were measured.",
+      "This adds caller/placement context to existing ENEMY-004/005 instead of replacing their threshold and candidate-table observations."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ENCOUNTER-004",
+    "subject": "Footprint-aware party searches and enemy connection/screen filters alter final groups",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_build.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h"
+    ],
+    "file": "src/engine/area/encounter/area_encounter_build.c",
+    "function": "Area_EncounterPlaceParty; Area_EncounterPlacePartySlot; Area_EncounterPlaceEnemies; Area_EncounterFilterReachableEnemies; Area_EncounterBuild",
+    "observation": "Garr/Peco receive larger footprint keys and are placed first through a sorted working order. Each party slot uses two passes of up to eight half-unit, single-axis probes with random axis order, testing earlier party footprints, connection, map reach and actor occupancy. Enemy base-offset index is placed + rolled*(rolled-1)/2, followed by rotated/spawn-offset searches. Unplaceable enemies are removed; survivors need a connection to at least one party slot, all party footprints must be on screen and off-screen enemies are removed individually. At least one enemy must remain.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "The origin-nudge branch passes origin Y as both starting coordinates; its intent and retail consequences were not established.",
+      "Native source guards unused party-slot mappings where the matching expression has no such validity guard.",
+      "No original map was used to reproduce wall/formation encounter suppression."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ENCOUNTER-005",
+    "subject": "Battle return clears the step counter and requests a fresh threshold",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c#L21-L60",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L103-L154",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_leader.c#L172-L192",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/encounter/area_encounter_check.c#L12-L182"
+    ],
+    "file": "src/engine/state/mode/game_camera_look.c; src/engine/state/mode/game_update.c; src/engine/party/party/party_leader.c",
+    "function": "Game_ReturnFromBattle; Game_UpdateAreaLoad; Party_LeaderWalk",
+    "observation": "The ready battle-return path rebuilds the field party, clears g_EncounterSteps, restores BATTLE_ENC_RANDOM and calls Area_EncounterRollThreshold(0). Ordinary area loading uses keep_armed 1 instead. World-map leader logic requests a battlefield entry/transition separately from local field placement, so local placement checks must not be applied directly to every world-map marker.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "No complete catalogue of world-map marker, desert or scripted-entry routing was produced."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ESCAPE-001",
+    "subject": "Scripted escape restriction precedes the third-attempt and favorable-surprise routes",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L1861-L1913",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_attack_command.c; include/battle/records.h",
+    "function": "Battle_TryEscape; BATTLE_IS_SCRIPTED; BATTLE_ENC_RANDOM",
+    "observation": "Escape increments its byte attempt counter first. Nonzero encounter identifiers select the failure route before the ordinary third-or-later-attempt success check. The first two ordinary attempts calculate and roll the speed threshold; after a failed roll, surprise value 1 also selects success. The favorable-surprise condition therefore does not bypass the scripted branch and still consumes a random draw on those ordinary attempts.",
+    "address": "Battle_TryEscape overlay-local 0x8009B2B0",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "No catalog of scripted fights with custom escape-ending behavior was established.",
+      "Byte-counter wrap and corrupted battle state were not characterized."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ESCAPE-002",
+    "subject": "Matching escape reads shifted enemy records while the native branch corrects the index",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L1861-L1913",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/port.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Escape.md"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_attack_command.c; include/platform/port.h; include/battle/records.h",
+    "function": "Battle_TryEscape; Port_EnemyBattlerIndex; PORT_WHEN",
+    "observation": "The enemy loop tests live battle slots 3..10. Under MATCHING=1, Port_EnemyBattlerIndex returns that slot unchanged, so Agility comes from enemy-array subscripts 3..10 even though the array declares eight records. The native branch subtracts three, yielding normal subscripts 0..7, and guards the enemy/party divisions against zero counts. Both sums are divided by the corresponding living counter. A corrected native average is not a faithful description of the matching memory reads.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "Actual values beyond the declared array and initialization of unused enemy fields require original memory-state evidence.",
+      "The shifted-read issue is credited as prior research in glitch-in-the-herring's notes, not an original discovery here.",
+      "No portable reimplementation of the out-of-array matching read was created."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned encounter and movement callers, placement predicates, escape decision and threshold consumers; expanded matching/native macros and compared original research notes. No retail files or runtime were used.",
+    "confidence": "High for inspected source; arithmetic and memory-read consequences are not retail measurements",
+    "verifiedOn": "2026-12-30",
+    "id": "ESCAPE-003",
+    "subject": "Signed bucket boundaries, one low-HP bonus and inclusive comparison define escape thresholds",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L2096-L2149",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L1861-L1913",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Escape.md"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_attack_command.c",
+    "function": "Battle_CalcEscapeChance; Battle_TryEscape; g_BattleEscapeThresholds",
+    "observation": "The helper divides signed D+32 by 16 toward zero, uses 28 below bucket zero, 56 at bucket six or above and 32/36/40/44/48/52 for buckets zero through five. It adds eight on attempt two and another eight once if any unblocked party slot has status 0x2000, then caps at 64. It breaks after the first low-HP match. Success compares threshold >= (rand()&63), including equality. Under a uniform mask, threshold 40 accepts 41/64 values. The earlier notes' per-critical-member bonus and strict comparison differ from this pinned source.",
+    "address": "Threshold helper overlay-local 0x8009BACC; table 0x800B44F0",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original game payload, executable, save or runtime was loaded.",
+      "The helper input includes the matching/native indexing difference described separately; a correct live-enemy average cannot silently replace it.",
+      "No RNG distribution, real escape frequency or retail critical-member stacking case was measured."
+    ]
+  }
+]

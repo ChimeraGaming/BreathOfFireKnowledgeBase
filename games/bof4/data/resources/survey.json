@@ -193,7 +193,10 @@
       "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
       "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/map_block.odin",
       "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/text-and-ui.md",
-      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/status.odin"
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/status.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/learning.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combos.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combo_menu.odin"
     ]
   },
   {
@@ -236,7 +239,11 @@
       "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md",
       "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Inventory.md",
       "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Status%20Effects/Poison.md",
-      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md"
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Learning.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Elemental%20Combos.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/In-a-Row%20Combo.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/General%20Table.md"
     ]
   },
   {
@@ -306,7 +313,8 @@
       "The default gh-pages branch contains only a README and license at inspected pin 94b37a85af64c3a7a28d265afbc3efefcd5e4343; application source is on main at 456c6d67a1aa887f214eb9ccff58ab0ae3ce0155.",
       "No hosted application, whole-card correctness, edit round-trip or build tested.",
       "Source availability and a license on another branch do not establish redistribution permission for every main-branch file.",
-      "The card identifier check permits a US/EU character at each position; it should not be treated as strict validation of either complete identifier."
+      "The card identifier check permits a US/EU character at each position; it should not be treated as strict validation of either complete identifier.",
+      "Hosted editor footer credits ZC_Liu and the IV Enemy and Information Guide / III Secrets FAQ for hidden stats. Direct IV guide text was inaccessible; author-alias equivalence is not established."
     ],
     "related": [
       "bof4-universal-save",
@@ -317,7 +325,8 @@
       "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/load.ts",
       "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/loaders/loadCharacters.ts",
       "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/456c6d67a1aa887f214eb9ccff58ab0ae3ce0155/src/utils/memcard.ts",
-      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/94b37a85af64c3a7a28d265afbc3efefcd5e4343/LICENSE"
+      "https://github.com/glitch-in-the-herring/bof4-save-editor/blob/94b37a85af64c3a7a28d265afbc3efefcd5e4343/LICENSE",
+      "https://glitch-in-the-herring.github.io/bof4-save-editor/"
     ]
   },
   {

@@ -12,6 +12,8 @@ Director Makoto Ikehara describes ordinary walking as a small contribution and s
 
 Patrick Kulikowski's guide distinguishes ordinary turns from the opening EX Turn: unused EX-turn AP does not carry into the following turn, while waiting in ordinary combat can build AP. His guide also describes field bait/traps and initiating combat before enemy contact. These are player-reference rules, not a complete damage or AI model. [Kulikowski's guide][tips].
 
+The [AP and turn-state reference](ap-and-turns.md) identifies separate live AP, turn AP and pending movement cost, with selected USA battle-menu checkpoints. Its runtime addresses do not replace raw-save offsets.
+
 ## [1203] SOL and saved progress
 
 SOL Restore, SOL Restart and a normal load are different operations. Kulikowski's guide describes separate treatment of stored equipment/items, Party XP, character levels, story progress and the counter. Its Restore summary and later level-reset explanation are not worded consistently, so the exact transfer rules need original-code or controlled-save confirmation before a complete table is published here. [SOL explanation][tips].

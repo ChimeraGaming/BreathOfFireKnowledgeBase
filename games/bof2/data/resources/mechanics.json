@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bof2-fire-flames-notes",
+    "name": "Walkthrough the Fire & Flames: text mechanics notes",
+    "author": "Fionordequester (forum); Arceor_Koga (Reddit); Nitrodon and Ben Siron (credited research)",
+    "originalUrl": "https://archive.vg-resource.com/thread-38347.html",
+    "canonicalUrl": "https://archive.vg-resource.com/thread-38347.html",
+    "category": "Mechanics research",
+    "versions": [
+      "SNES retranslation; exact patch revision unspecified"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Walkthrough text with mechanics explanations and original researcher credits. Related Reddit post and relevant comments were also read.",
+    "verification": "partial",
+    "status": "Accessible text in a read-only forum archive",
+    "lastUpdate": null,
+    "license": "No general reuse license established; original text and linked media remain separate.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://archive.vg-resource.com/thread-38347.html",
+    "limitations": [
+      "Text inspected; linked videos and gameplay cases not tested.",
+      "Exact patched input and numeric glitch explanations need source comparison.",
+      "Forum and Reddit account identities are credited separately."
+    ],
+    "related": [
+      "bof2-disassembly",
+      "bof2-ryusui"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://archive.vg-resource.com/thread-38347.html",
+      "https://archive.vg-resource.com/archive/index.php/thread-38347.html",
+      "https://www.reddit.com/r/breathoffire/comments/k46n69/walkthrough_the_fire_flames_with_breath_of_fire/"
+    ]
+  }
+]

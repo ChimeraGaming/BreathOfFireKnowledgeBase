@@ -1,0 +1,83 @@
+[
+  {
+    "id": "BOFII-030",
+    "subject": "Original bag cleanup and ID-derived category values",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7447",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7757"
+    ],
+    "observation": "code_03B613 scans 48 two-byte bag entries at WRAM 7E:5060 and clears zero-quantity words. code_03B83B returns high-byte values 01,11,21 using item-ID cut points 5C and B3. Thus this category-construction path is separate from the ROM description-pointer bytes.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "Hexadecimal values are given without 0x in the original assembly.",
+      "Normal stack limits and every invalid word remain unverified.",
+      "No save-file address inferred from live RAM."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm",
+    "function": "code_03B613; code_03B83B; code_039A6C",
+    "address": "WRAM 0x7E5060-0x7E50BF"
+  },
+  {
+    "id": "BOFII-031",
+    "subject": "Equip mask and packed weight/type have separate consumers",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L3876",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7292"
+    ],
+    "observation": "code_039A6C accepts a nonzero intersection of item +0D with character mask 34 after category/type tests. code_03B528 masks item +0F with 3F for weight, saturates the accumulator at 255, and is called for shield/armor/helmet by code_03B511. Equipment type bits in the same byte must not count as weight.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "Selected filter and recalculation consumers, not complete item behavior.",
+      "Weapon is absent from this weight loop; that alone is not a claim about all other effects.",
+      "I's exclusion-mask convention must not be reused."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm",
+    "function": "code_039A6C; code_03B511; code_03B528; code_03B4EE",
+    "offset": "Item row +0x0D/+0x0F at table 0x70000"
+  },
+  {
+    "id": "BOFII-032",
+    "subject": "Shop price path halves per unit before multiplying",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16716",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L15315"
+    ],
+    "observation": "code_03F6DA selects base_price*quantity. code_03F6DD first shifts the u16 price right and then multiplies, yielding floor(base_price/2)*quantity. loc_03EDA2 checks code_03B664 before this half-price display; that predicate rejects item +0C bit 7.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "Odd-price examples are arithmetic examples, not a reproduced item transaction.",
+      "No full shop-state or exchange exploit trace.",
+      "No GBA or translated-image equivalence."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm",
+    "function": "code_03F6DA; code_03F6DD; code_03B664; loc_03EDA2",
+    "offset": "Item row +0x08 price"
+  },
+  {
+    "id": "BOFII-033",
+    "subject": "Original money addition differs from editor interface limits",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16833",
+    "observation": "code_03F7A4 adds a 24-bit amount to WRAM 7E:504A..504C and clamps overflow or results >=0x989680 to 0x98967F (9,999,999). code_03F807 does temporary subtraction and returns without updating party-money RAM when funds are insufficient.",
+    "method": "Pinned source readers and original instruction consumers compared; no game data or runtime used.",
+    "confidence": "High for the cited source behavior; retail outcomes not independently reproduced",
+    "limitations": [
+      "A specific original addition path, not proof every money writer enforces the cap.",
+      "Bank reserve and patched-game behavior remain open.",
+      "No transaction or save fixture tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm",
+    "function": "code_03F7A4; code_03F807",
+    "address": "WRAM 0x7E504A-0x7E504C"
+  }
+]

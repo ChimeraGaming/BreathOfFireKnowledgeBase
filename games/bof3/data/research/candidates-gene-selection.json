@@ -1,0 +1,92 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned gene-selection, affinity, Fusion, eligibility or maintenance source; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted source-tree inspection and HTTPS retrieval of original project source."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned gene-selection, affinity, Fusion, eligibility or maintenance source; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted source-tree inspection and HTTPS retrieval of original project source."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned gene-selection, affinity, Fusion, eligibility or maintenance source; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted source-tree inspection and HTTPS retrieval of original project source."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/gene.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/gene.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned gene-selection, affinity, Fusion, eligibility or maintenance source; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted source-tree inspection and HTTPS retrieval of original project source."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read pinned gene-selection, affinity, Fusion, eligibility or maintenance source; no game data processed.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted source-tree inspection and HTTPS retrieval of original project source."
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/dragon.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/dragon.html",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read gene costs and Japanese hybrid party combinations; compared source observations without assuming regional code equivalence.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval."
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/81626-hidden.html",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": 403,
+    "reason": "Direct web retrieval failed and independent CLI retrieval returned HTTP 403. Neoseeker author metadata was not directly read; search indexing is not enough to equate it with a GameFAQs author.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted gene/Fusion search followed by direct web retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/data/records.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/data/records.md",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Followed source-header reference into the already pinned wiki snapshot. It covers area gene objects and inferred archive locations, not the combat-affinity table at this snapshot; not used as independent confirmation of the new battle formulas.",
+    "checkedOn": "2026-12-30",
+    "method": "Narrow pinned source-file retrieval and section inspection."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/30733",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Followed the original link from Red Herring's IV save-editor credits, which attribute this Secrets FAQ to ZC_Liu. Direct guide retrieval failed; no guide formulas adopted from search excerpts.",
+    "checkedOn": "2026-12-30",
+    "method": "Read source-project credits and followed its original reference."
+  },
+  {
+    "originalUrl": "https://glitch-in-the-herring.github.io/bof4-save-editor/",
+    "canonicalUrl": "https://glitch-in-the-herring.github.io/bof4-save-editor/",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read footer attribution to ZC_Liu's III Secrets FAQ and IV Enemy and Information Guide for hidden-stat research; kept researcher and tool author distinct. No save loaded or edited.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval of source-project credit text."
+  }
+]

@@ -9,9 +9,11 @@ The Bozos' USA text runtime links three different enemy representations while tr
 | Loaded common enemy definitions | `0xF8` bytes | 97 records at `0x0116A000`; first 24 bytes hold the name |
 | Loaded boss definitions | `0xF8` bytes | 40 records at `0x01FE1000`; first 24 bytes hold the name |
 | Live enemy status pool (`Em_status_w`) | `0x118` bytes | Base `0x007CF9C0`; reader considers 20 records |
-| Battle-unit pool (`Bem_w`) | `0x220` bytes | Base `0x0054F3A0`; reader considers 10 records; status pointer at `+0x16C`, u8 definition number at `+0x176` |
+| Enemy battle-unit pool (`Bem_w`) | `0x220` bytes | Base `0x0054F3A0`; reader considers 10 records; status pointer at `+0x16C`, u8 definition number at `+0x176` |
 
 The constants describe distinct pools and record types. Twenty status records do not establish twenty active enemies; ten unit records do not establish a party size. The eight-bit definition number is not a pointer. The source associates original `Emdat_ptr_get` with EE `0x01058B70`. [Record comments and constants][text].
+
+The [party AP reader](../combat/ap-and-turns.md#1242) names a separate `0x1C0`-byte party-unit pool. Do not extend this enemy reader's `0x220` stride to all battle units.
 
 ## [2042] Recovering the definition behind a copied name
 

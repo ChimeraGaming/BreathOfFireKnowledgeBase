@@ -141,7 +141,7 @@
     "canonicalUrl": "https://gamefaqs.gamespot.com/snes/563530-breath-of-fire-ii/faqs/5436",
     "result": "Inaccessible through available retrieval route",
     "statusCode": null,
-    "reason": "Direct retrieval failed. Ben Siron's handbook is credited indirectly through inspected upstream provenance.",
+    "reason": "Direct retrieval failed again after an inventory/equipment search. Ben Siron is credited indirectly by inspected source provenance and accessible walkthrough notes; the original handbook remains unreviewed.",
     "checkedOn": "2026-12-30",
     "method": "Direct web retrieval; no HTTP status code was exposed."
   },

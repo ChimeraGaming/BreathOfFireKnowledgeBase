@@ -1,0 +1,35 @@
+[
+  {
+    "id": "xythar-vgx-review",
+    "name": "Dragon Quarter review and AP account",
+    "author": "Xythar Darkmoon; Video Gamer X site, preserved by GeoCities.ws",
+    "originalUrl": "https://geocities.ws/wik25/~max/vgxbofdq.htm",
+    "canonicalUrl": "https://geocities.ws/wik25/~max/vgxbofdq.htm",
+    "category": "Player mechanics references",
+    "versions": [
+      "PS2 Dragon Quarter; regional revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Named review with a player account of movement AP preview, action commitment and resetting position.",
+    "verification": "partial",
+    "status": "Available review",
+    "lastUpdate": null,
+    "license": "No general reuse license stated on the inspected page; linked rather than copied.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://geocities.ws/wik25/~max/vgxbofdq.htm",
+    "limitations": [
+      "Publication date and regional executable are not established by the page.",
+      "Player observations do not supply instruction locators, integer formulas or independent runtime verification."
+    ],
+    "related": [
+      "kulikowski-bof5"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://geocities.ws/wik25/~max/vgxbofdq.htm"
+    ]
+  }
+]

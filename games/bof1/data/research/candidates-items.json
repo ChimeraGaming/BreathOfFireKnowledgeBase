@@ -1,0 +1,31 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/research/design-game-data.md",
+    "canonicalUrl": null,
+    "result": "Pinned source-comment reference returned 404",
+    "statusCode": 404,
+    "reason": "bof_menuinfo.c names this report, but the exact file and docs/research directory are absent at the pin. The implementation itself was read; the claimed separate report could not be checked.",
+    "method": "Pinned file request, then parent directory request",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/79710",
+    "canonicalUrl": null,
+    "result": "SNES page and alternate GBA path could not be retrieved",
+    "statusCode": null,
+    "reason": "Search led to equipment and flea-market notes, but direct pages failed. No complete original guide review claimed.",
+    "method": "Search followed by direct original-page and alternate-path retrieval",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/tables/tables_list.txt",
+    "canonicalUrl": "https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/tables/tables_list.txt",
+    "result": "Version scope of the table list remains unresolved",
+    "statusCode": null,
+    "reason": "Its 0x70000 item table, 0x55668 zones and 0x57DF0 formations match II/Painsong catalogue coordinates. They are not treated as authoritative I table addresses solely because they are in this repository.",
+    "method": "Pinned table list compared with distinct I consumers and Painsong's list",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-pelador-randomizer"
+  }
+]

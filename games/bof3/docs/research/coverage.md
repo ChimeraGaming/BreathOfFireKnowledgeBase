@@ -51,9 +51,11 @@ The [directory](../resources/index.md) filters categories represented by actual 
 
 Each [release record](../releases/index.md) retains the same fields, including explicit unknown values and notes about conflicts. US input revision labels from an existing randomizer are upstream requirements; the audit did not independently reproduce their image hashes. A shared serial does not prove that revisions, offsets or patches are interchangeable.
 
-Exact North American PS1, market-specific PAL and European PSP release dates need further primary evidence. The Japanese original's date has a recorded catalog disagreement. Budget and digital packaging are separated without asserting binary equivalence. The claimed Chinese Windows conversion is a technical-project input lead; official retail editions and publisher/date provenance remain unresolved, so it is not promoted into a verified official-release row.
+Exact North American PS1, market-specific PAL and European PSP release dates need further primary evidence. [Release evidence](../releases/evidence.md) now separates the original Japanese edition from its later budget release and supports a mainland Chinese PC release on 2001-05-24 through contemporary Sina reporting. Taiwan's date and the PC executable's identity remain unresolved. A project's separate Chinese Windows input requirement does not identify that retail executable. Budget and digital packaging do not establish binary equivalence.
 
 Fairy Village has source-traced food, upkeep, timing, construction and random-outcome logic, plus a saved-state layout. These are inspected-source observations, not original-game reproduction. Map representations and existing tools have also been compared. The project consolidates this evidence and does not implement inspectors, rendering, editing or a simulation. See [Fairy Village](../fairy-village/index.md), [maps](../maps/index.md), [existing tools](../tools/index.md) and [known limitations](../limitations/index.md).
+
+[Encounters and escape](../combat/encounters-and-escape.md) now traces movement pace, retained thresholds, placement retries and the different enemy-speed reads in matching and native builds. Final encounter frequencies, the original memory values used by shifted escape reads and reported formation-based encounter suppression still need reproduction.
 
 ## [2545] Next evidence deliverables
 

@@ -1,0 +1,38 @@
+[
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73298417",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73298417",
+    "result": "Access failed",
+    "statusCode": null,
+    "reason": "Search exposed escape-mechanics excerpts, but direct thread access failed. Its discussion, authorship and formula details were not treated as reviewed evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct original-thread request"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=8",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/57738934?page=8",
+    "result": "Access failed",
+    "statusCode": null,
+    "reason": "The search excerpt discusses shifted enemy Agility reads, but direct access to the original page failed. The chapter instead credits the inspected original notes and pinned C/macro paths; no forum formula was adopted from an excerpt.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct original-thread request"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/63425810",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/63425810",
+    "result": "Access failed",
+    "statusCode": null,
+    "reason": "The speedrun-report search excerpt mentions Defense formation, walls and walking, but the original thread could not be opened. Those tactics were not presented as reproduced behavior.",
+    "checkedOn": "2026-12-30",
+    "method": "Search followed by direct original-thread request"
+  },
+  {
+    "originalUrl": "https://www.speedrun.com/bof3/forums/2gr7p",
+    "canonicalUrl": "https://www.speedrun.com/bof3/forums/2gr7p",
+    "result": "Original report inspected; replication unresolved",
+    "statusCode": null,
+    "reason": "Villanover reports Garr/Peco/Ryu in Chain formation suppressing encounters, explicitly says testing was limited and asks for replication. The page showed zero replies. It supplies no exact executable revision or reproducible memory trace, so the report remains a lead rather than a verified universal mechanic.",
+    "checkedOn": "2026-12-30",
+    "method": "Read original post and visible reply count"
+  }
+]

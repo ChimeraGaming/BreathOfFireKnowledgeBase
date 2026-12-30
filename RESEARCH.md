@@ -43,3 +43,25 @@ The II encounter bases describe different index origins: zone 1 at `0x55660 + 8*
 Searches covered growth/EXP consumers, spell and damage research, encounter bases, shaman symbols, text pointer origins, codec labels, compression, inventory/status, PS2 card containers and actor records. Original source families included rages4calm, Omquark, Raúl Correia, Red Herring, Brisma, plaught-armor, The Bozos and their credited predecessors, plus original guide and tool authors. The new references retain their exact pins and individual credits.
 
 Data Crystal remained inaccessible. Some GameFAQs pages were readable initially but failed on retries. Narrow source reads recovered assembly labels that a repository search missed; a guessed tool-module path was corrected rather than treated as a missing project. These attempts remain in the game-specific candidate ledgers. No additional map editor was confirmed among this pass's sources.
+
+## Pass 3 - 2026-12-30, 09:39 UTC
+
+Useful additions found for every game. Started from commit `0675baa`; the consecutive no-new count remains zero.
+
+| Game | Added coverage | Further work |
+| --- | --- | --- |
+| I | [Packed inventory, equipment masks, shops and acquisition records](games/bof1/docs/items/index.md) | Complete item effects, regional/GBA layouts and all delivery consumers |
+| II | [Inventory cleanup, item categories, weight, resale and party-money addition](games/bof2/docs/items/index.md), plus credited community mechanics notes | Normal stack limits, bank/storage behavior, invalid equipment paths and regional comparisons |
+| III | [Gene selection, Fusion and maintenance](games/bof3/docs/dragons/selection.md); [encounter placement and escape](games/bof3/docs/combat/encounters-and-escape.md) | Transformation exits, shifted escape reads in retail memory, final encounter frequencies and regional comparisons |
+| IV | [Enemy-skill learning](games/bof4/docs/combat/learning.md) and [combo state/substitution](games/bof4/docs/combat/combos.md) | Full-slot learning disagreement, complete callers and original-game comparisons |
+| V: Dragon Quarter | [AP values, movement preview and battle phases](games/bof5/docs/combat/ap-and-turns.md) | Distance-to-AP formula, carryover limits, collision effects and complete turn transitions |
+
+The item chapters distinguish I's exclusion masks from II's permission masks. II's original party-money addition clamps at 9,999,999; the lower save-editor interface limit remains separately documented. III's source establishes upward rounding for maintenance, hybrid row/form IDs and per-column affinity operations. Escape's single low-HP bonus and inclusive random comparison differ from earlier notes; the matching enemy index also differs from the corrected native branch. IV's shared skill ownership and eight equipped slots remain separate, with the full-slot source disagreement left open.
+
+Fresh searches covered inventory addresses, item-table categories, equipment eligibility, shop/resale consumers, hidden items, gene precedence, Fusion, round-end maintenance, encounter placement, escape, skill learning, elemental combos and AP preview. Source families included rages4calm's original instruction consumers and port readers, Pelador/Painsong table schemas, Raúl Correia's source and wiki, Red Herring's notes, plaught-armor's research, The Bozos' runtime notes, original community posts and preserved player accounts. Source names and upstream research credits are retained beside the relevant facts.
+
+The I menu source references a report absent at its pinned path; the implementation was read directly. Pelador's table-list coordinates overlap II/Painsong and were not adopted as I addresses. Original GameFAQs guide routes remained inaccessible. The III Secrets FAQ lead also returned HTTP 403 through a separate retrieval route; Red Herring's credit link was followed without adopting inaccessible formulas or merging author aliases. A pinned wiki snapshot covers area gene objects rather than the new combat-affinity claims. These limits are recorded in the candidate ledgers, rather than counted as exhausted research.
+
+No further map editor was confirmed among these sources. The five-game table continues to distinguish III and IV editing support from viewers, extractors and unresolved leads. No original game files, saves or gameplay tests were used.
+
+Validation passed: 27 content tests and 80 browser cases, with no skipped or flaky cases. The build contains 149 HTML pages, 120 resources, 314 findings and 1,271 search entries. Schemas, numbered sections, 997 source links and 13,433 local/output references passed. The incremental external check requested 27 destinations and reused 650 previous results: 662 available, 14 access-blocked, one timeout and none missing. The new forum, preserved review and Speedrun.com blocks differ from successful content retrieval during research; they are not proof of dead pages.

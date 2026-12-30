@@ -58,6 +58,8 @@ The parser's additive-sum implementation reads units in the declared byte order 
 
 The tables allow edits such as money up to 999,999 and experience up to 9,999,999. Those decimal limits belong to the editor interface; they do not prove in-game caps, safe outcomes or every revision's behavior.
 
+The original USA money-addition routine separately clamps party money at 9,999,999. That is evidence for one original consumer, not a replacement interface limit or a bank-reserve specification. [code_03F7A4](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16833), [commerce reference](../items/index.md#1306).
+
 Still missing: independently checked save fixtures, event/inventory bit maps, unused-byte meanings, all regional revisions, quick-save semantics and compatibility with patched games. Keep these separate from [ROM initial-stat records](../file-formats/index.md#0702), which are a different data location.
 
 [Game versions](../releases/index.md) | [Research register](../research/index.md) | [Return to master index](../master-index.md)

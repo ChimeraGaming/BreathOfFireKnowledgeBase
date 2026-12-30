@@ -1,0 +1,151 @@
+[
+  {
+    "id": "BOFIV-035",
+    "subject": "Learnability selects an eight-entry divisor table",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Learning.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/learning.odin",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/General%20Table.md"
+    ],
+    "observation": "Skill records have twelve-byte stride. Byte +2 low nibble gives learning level; zero is non-learnable. Divisors are 1, 2, 4, 8, 12, 16, 32 and 64. Red Herring repeats table label 5, while the later source declares an eight-entry array.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "Printed-label disagreement is not a different game mechanic.",
+      "No regional skill table or original caller was executed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x801CC834",
+    "offset": "BTLMOVE.EMI +0x4834"
+  },
+  {
+    "id": "BOFIV-036",
+    "subject": "Learning uses integer thresholds and inclusive gauge tests",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Learning.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/learning.odin"
+    ],
+    "observation": "The annotated roll caps floor(100*gauge/maxAP) at 25 and integer-divides the stat/base/conditional-bonus total by an adjusted divisor. Gauge at or above shifted quarter and half maxAP lowers the index. Ryu stat 25, gauge zero and level 3 yield threshold 3125 against rand()%10000.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "Gauge purpose is unresolved; upstream reports zero in checked battles.",
+      "Threshold arithmetic does not establish a uniform remainder distribution.",
+      "The original zero-divisor trap differs from the host max(maxAP,1) guard."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "LEARN_CHECK; learn_check",
+    "address": "0x801D8208"
+  },
+  {
+    "id": "BOFIV-037",
+    "subject": "Sources disagree about a learner with full slots",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Learning.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/learning.odin"
+    ],
+    "observation": "Red Herring says guarding members with full slots are skipped. Later source commentary says a successful roll can reach mode 1 and lose the skill when all eight slots are full. The annotated fragment ends at the roll test and does not settle the later caller loop.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "A complete original caller trace or controlled test is still required.",
+      "No definitive full-slot outcome is asserted."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-038",
+    "subject": "Shared skill ownership differs from assigned slots",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/learning.odin"
+    ],
+    "observation": "The source identifies shared SKILL_BITS at 0x8011B5C8 and eight learned-skill slots at character-record +0x2E. SKILL_ADD mode 0 can retain ownership without an assigned slot. The optional sure_learn hook uses mode 0 and ignores its calculated roll result.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "Mode behavior is attributed to original-path commentary and host calls.",
+      "The port guarantee does not establish retail Guard-free learning."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "SKILL_ADD; learn_check",
+    "address": "0x80194DA8"
+  },
+  {
+    "id": "BOFIV-039",
+    "subject": "Combo counters and master records use separate fields",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/In-a-Row%20Combo.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/General%20Table.md"
+    ],
+    "observation": "Sixteen u8 counters at round-state +0x54 begin at 0x8011DF84. The documented combo path uses the skill +8 combo/type mask, distinct from primary element byte +6, and scales power by (100+20*level) percent. Round end updates separate u8 most-hits and u32 most-damage records.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "This is not a complete damage formula or every skill effect.",
+      "Storage width is not a demonstrated valid maximum."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-040",
+    "subject": "Elemental substitution uses ordered elements and following tier",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Elemental%20Combos.md"
+    ],
+    "observation": "The documented cycle is fire/wind/water/earth/fire. Both spells need recognized levels and the second must be the next element. The result table at 0x801E4E50 uses earlier_element*4+following_level. A Fou-Lu chapter condition gives selected dragon spells level 3 for fourth-tier results.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "Result IDs alone do not establish connection or turn adjacency.",
+      "No spell sequence was executed here."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "0x801E4E50",
+    "offset": "BTLMOVE.EMI +0x1CE50"
+  },
+  {
+    "id": "BOFIV-041",
+    "subject": "Melee-result locators agree at the Nina entry",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Elemental%20Combos.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md"
+    ],
+    "observation": "Red Herring begins its listed melee results at 0x801E4EE2 with Nina. The later source uses table base 0x801E4EE0 and index 1 for Nina. Two-byte entries place that result at the same 0x801E4EE2.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "This resolves that entry origin, not every surrounding byte.",
+      "Follow-ups still require prerequisite, type and character checks."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-042",
+    "subject": "Combo planning and mastery belong to the port",
+    "version": "IV PS1 US SLUS_013.24 where specified by plaught-armor; Red Herring notes have no separate revision claim",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combos.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/combo_menu.odin"
+    ],
+    "observation": "The original connection, order and substitution paths are separate from the port tracker, planning menu, shared costs and mastery bonuses. combo_menu.odin adds its own counters and guarantees.",
+    "method": "Read the cited pinned notes and source; compare expressions, fields and branches. No independent game experiment.",
+    "confidence": "Attributed source observation; unresolved behavior retained",
+    "limitations": [
+      "Port additions are not retail combo rules.",
+      "Original ordering still includes action and random effects."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

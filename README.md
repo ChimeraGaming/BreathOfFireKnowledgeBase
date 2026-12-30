@@ -57,6 +57,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Creator not confirmed; shared by u/DeathVoid | [BoF3Toolkit stat and leveling planner](https://boemworscht.de/bof3toolkit/) |
 | DHverso | [Dragon Quarter Brazilian Portuguese translation](https://github.com/dhverso/breath-of-fire-5-ps2-ptbr) |
 | Delldongo, Malikuss and Tennee / RPG Soluce | [RPG Soluce Breath of Fire III guide](https://www.rpgsoluce.com/soluces/ps1/bof3/) |
+| Fionordequester (forum); Arceor_Koga (Reddit); Nitrodon and Ben Siron (credited research) | [Walkthrough the Fire & Flames: text mechanics notes](https://archive.vg-resource.com/thread-38347.html) |
 | FlamePurge; Justin3009 and Landmine36 credited for technical contributions | [Breath of Fire: War of the Goddess](https://retrohackers.net/hack-details.php?id=6611) |
 | FlamePurge; mziab credited for terminology work | [Breath of Fire Text Cleanup](https://retrohackers.net/hack-details.php?id=1710/) |
 | GlitchedDragon-dev | [BoF3 Data Documentation](https://glitcheddragon-dev.github.io/BoF3-Data-Doc/) |
@@ -106,6 +107,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Tony Hedstrom (The Code Hut) | [Breath of Fire II Editor v1.7](https://codehut.gshi.org/NES-SNESdownload.html) |
 | Twil (credited by the RPGDL compilation); twilkitri.fewiki.net host | [Breath of Fire enemy-stat notes](https://twilkitri.fewiki.net/stuff/bof1enemystats.txt) |
 | VGMaps; maps credited to GoldFly Pudding | [VGMaps PlayStation atlas: Breath of Fire III](https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII) |
+| Xythar Darkmoon; Video Gamer X site, preserved by GeoCities.ws | [Dragon Quarter review and AP account](https://geocities.ws/wik25/~max/vgxbofdq.htm) |
 | abyssonym | [Painsong Randomizer](https://github.com/abyssonym/painsong) |
 | abyssonym; README credits early research by secondadvent | [The Vast and the Violent randomizer](https://github.com/abyssonym/vast_violence) |
 | asilverthorn; based on the FF6 Worlds Collide framework; patch authors retain their work | [BoF2 Patcher](https://github.com/asilverthorn/BoF2_Patcher) |

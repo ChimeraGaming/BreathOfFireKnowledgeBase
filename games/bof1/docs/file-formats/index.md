@@ -19,6 +19,8 @@ vinheim3's [randomizer](https://github.com/vinheim3/randomizers/blob/4871072c754
 
 The meanings of the other record bytes are not established by this walk. These are item lists associated with rooms, not proof of map geometry, elevation, collision or event-opcode layout. The tool's 1,000-iteration guard is an implementation safeguard, not a documented engine limit.
 
+Another USA reader now supplies [selected coordinate, container and flag meanings](../items/index.md#1305). It also distinguishes hidden-search records, which use another termination and flag convention.
+
 Pelador's separate [table list](https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/tables/tables_list.txt) names character, formation, monster, chest, dresser, item and palette tables. Some coordinates describe different tables from the room walk above. A name and offset without the corresponding reader are a lead, not a verified structure definition.
 
 ## [0702] GBA text encoding
@@ -31,6 +33,6 @@ The same project's [graphics rules](https://github.com/Normmatt/bof/blob/6e322d6
 
 ## [0704] Formats still needing research
 
-Map layers, tileset references, compression variants, sprite animation, encounters, script opcodes and event persistence need source-to-consumer tracing. [Save layouts](../save-data/index.md) have stronger field-level evidence and are documented separately. No proprietary assets are bundled.
+Map layers, tileset references, compression variants, sprite animation, encounters, script opcodes and event persistence need source-to-consumer tracing. [Category-specific item records](../items/index.md#1302) and [save layouts](../save-data/index.md) are documented separately. No proprietary assets are bundled.
 
 [Technical specifications](../technical/index.md) | [Development tools](../tools/index.md) | [Master index](../master-index.md)
