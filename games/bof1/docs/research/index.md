@@ -1,12 +1,12 @@
-# [2500] Research and Discoveries
+# [12500] Research and Discoveries
 
 [Official release history](../versions/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
 
 Initial Breath of Fire I technical survey, checked 30 December 2026. Findings credit existing researchers and preserve the platform/version boundaries of their work.
 
-[Coverage](#2501) | [Findings](#2502) | [Gaps](#2503)
+[Coverage](#12501) | [Findings](#12502) | [Gaps](#12503)
 
-## [2501] Survey coverage
+## [12501] Survey coverage
 
 | Source family | Inspected material | Result |
 | --- | --- | --- |
@@ -28,11 +28,11 @@ Initial Breath of Fire I technical survey, checked 30 December 2026. Findings cr
 
 No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
 
-## [2502] Evidence records
+## [12502] Evidence records
 
 <!-- findings -->
 
-## [2503] Gaps and access barriers
+## [12503] Gaps and access barriers
 
 Data Crystal's game/ROM/RAM pages and the SNESdev LoROM page could not be read through the research tool. Those attempts are retained in the candidate ledger, with unknown HTTP status where none was returned. They are not treated as confirmed public resources.
 

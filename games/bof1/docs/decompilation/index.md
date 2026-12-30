@@ -1,10 +1,10 @@
-# [0500] Decompilation
+# [10500] Decompilation
 
 A disassembly names and organizes assembly instructions. A matching decompilation replaces code with source that produces the target bytes. A native recompilation changes the execution target. These are different kinds of work.
 
-[Projects](#0501) | [Matching counter](#0502) | [Build paths](#0503)
+[Projects](#10501) | [Matching counter](#10502) | [Build paths](#10503)
 
-## [0501] Inspected GBA projects
+## [10501] Inspected GBA projects
 
 | Project and pinned source | Target | Observed scope |
 | --- | --- | --- |
@@ -14,13 +14,13 @@ A disassembly names and organizes assembly instructions. A matching decompilatio
 
 No dedicated SNES disassembly was confirmed in this survey. A search index classifies Normmatt's project under SNES, but its README and ARM7TDMI Makefile identify GBA. Use the source target rather than the index label.
 
-## [0502] What the matching counter measures
+## [10502] What the matching counter measures
 
 At commit `34333fb2`, the USA README reports 4,985 of 7,814 functions matched (63.8%), 1,899 best attempts and 49 set-aside functions excluded from its coverage count. This is the author's function metric. It does not measure all assets, all source bytes, regional compatibility or playthrough completion. [Pinned progress description](https://github.com/Adeelshah001/bof1-Decomp/blob/34333fb2dc858e72d24485332b3a09f304692bfa/README.md).
 
 These counts were read from source documentation. Neither a rebuild nor a byte comparison was performed here. Buildable source can also depend on baseline image slices through `.incbin`; source availability alone does not make the original files redistributable.
 
-## [0503] Build paths and original-file requirements
+## [10503] Build paths and original-file requirements
 
 Normmatt requires the user's `baserom.gba`, devkitARM and separately built repository tools, then `make` in its documented MSYS environment. Its [Makefile](https://github.com/Normmatt/bof/blob/6e322d6aa970300ae4734c50d2e437ad052aecdb/Makefile) distinguishes the old agbcc path from `MODERN=1`; a modern compiler output is not established as byte-matching.
 

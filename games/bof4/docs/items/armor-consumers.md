@@ -1,10 +1,10 @@
-# [1410] Armor Dispatch, Wisdom and Midas' Armor
+# [41410] Armor Dispatch, Wisdom and Midas' Armor
 
 Red Herring's USA PlayStation notes at `f66873128e54f778d429f16bf950e93d4c0e6964` preserve selected original instructions. plaught-armor's USA `SLUS_013.24` notes at `8906ac0` identify the larger stat-rebuild context. These are different consumers from [junk-smith recipe selection](index.md), with no independent gameplay test.
 
-Contents: [dispatch](#1411), [Wisdom stores](#1412), [Midas gate](#1413), [Midas arithmetic](#1414), [other references](#1415), [limits](#1416).
+Contents: [dispatch](#41411), [Wisdom stores](#41412), [Midas gate](#41413), [Midas arithmetic](#41414), [other references](#41415), [limits](#41416).
 
-## [1411] The stat-side armor switch uses IDs 10 through 69
+## [41411] The stat-side armor switch uses IDs 10 through 69
 
 The annotated original entry at RAM `0x80193960` loads the armor ID as an unsigned byte from record `+0x81`, subtracts 10 and accepts that result only when its unsigned value is below 60. Accepted IDs are therefore decimal 10-69 inclusive. IDs below 10 do not pass the test by wrapping into the range. [Armor Side Effect Call][dispatch].
 
@@ -12,7 +12,7 @@ The accepted result is multiplied by four to index a table of 32-bit code addres
 
 plaught-armor identifies this switch within stat rebuild `0x80193950`. The byte ID at field/character `+0x81` must not be confused with the different battle-copy armor byte at `+0x11D` used below. [Stat and battle layouts][battle].
 
-## [1412] Three Wisdom effects store a halfword
+## [41412] Three Wisdom effects store a halfword
 
 | Armor | Decimal ID | Added amount | Original routine RAM | `GAME.EMI` file offset |
 | --- | --- | --- | --- | --- |
@@ -24,13 +24,13 @@ Each shown sequence reads unsigned halfword `record+0x48`, adds its constant and
 
 These are stat-rebuild effects. They must not be added on every menu opening or treated as cumulative permanent growth just because the fragment contains an addition. The caller supplies the record being rebuilt; repeated consumer entry is not, by itself, a proved stacking exploit.
 
-## [1413] Midas' Armor checks the battle-copy ID and a signed change
+## [41413] Midas' Armor checks the battle-copy ID and a signed change
 
 The separate battle fragment at `0x801D9608` reads armor byte `combatant+0x11D` and compares it with `$2E`, decimal 46. It follows a pointer at incoming `a1+0x10` to the HP/AP-change work and reads the signed change word at that work's `+0x0C`.
 
 Only a value greater than zero enters the displayed addition path. Zero and negative values branch to `0x801D9660`, whose subsequent body is not shown in this note. Do not infer a healing payment or every no-op behavior from that absent continuation. [Midas' Armor, annotated fragment][midas].
 
-## [1414] The 25 is added before division by 50
+## [41414] The 25 is added before division by 50
 
 For an ordinary positive damage value `d`, without 32-bit overflow in `d+25`, the shown multiplication by `0x51EB851F`, high-word extraction and signed shifts implement:
 
@@ -47,13 +47,13 @@ The fragment adds this to the word at RAM `0x8011DF4C`, reached as `0x8011DF30+0
 
 These examples expose an ambiguity in the note's opening description of 2% and 25: the instructions do not add 25 Zenny after taking 2% of damage. They round the positive damage's fiftieth to the nearest integer, with halves upward. The full caller must still establish which damage value is supplied, whether it precedes final HP clamping, and how later reward caps affect the accumulated payout. No extreme signed-word or edited-data safety rule is inferred.
 
-## [1415] Player tables are useful comparisons, with separate limits
+## [41415] Player tables are useful comparisons, with separate limits
 
 Kloud Von Doomegar's FFONLINE armor list, dated June 16, 2007, describes Midas' Armor converting received damage into Zenny without an equation. It also lists Defender as automatically casting Speed and Quicksilver with no additional effect. Those entries disagree with Red Herring's Barrier/Speed assignments; the different claims retain their sources rather than becoming a regional-change claim. [Original credited FFONLINE list][list], [original trigger note][special].
 
-The [earlier trigger comparison](index.md#1405) also retains turn-start versus battle-start wording. None of the fragments on this page resolves that scheduling question. Other displayed weight/equipability lists are not substitutes for the native equipability consumer.
+The [earlier trigger comparison](index.md#41405) also retains turn-start versus battle-start wording. None of the fragments on this page resolves that scheduling question. Other displayed weight/equipability lists are not substitutes for the native equipability consumer.
 
-## [1416] Remaining armor and village questions
+## [41416] Remaining armor and village questions
 
 All dispatcher targets, rebuild caps, armor counterattack scheduling, the complete Midas caller and wallet transfer, regional/PC equivalents and edited-input behavior remain open. The [faerie crop evidence](../fairy-village/index.md) still lacks its full ripening equation and group-selection branches. Neither the small armor fragments nor the crop summary supplies those missing consumers.
 

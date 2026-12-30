@@ -1,4 +1,4 @@
-# [1200] Combat
+# [31200] Combat
 
 Agility, formation, equipment and status can change a fight as much as the displayed Power value. This chapter explains useful rules and their implementation in the US PlayStation source reconstruction at `b88c9bb`. The calculations are source observations; retail and PSP behavior have not been tested here.
 
@@ -14,7 +14,7 @@ Read [action order and EX-turn state](turn-order.md) for command priorities, ene
 
 Read [healing, revival and HP changes](healing-and-hp.md) for Holy-based recovery, fixed items, revival handlers, HP limits and Guts.
 
-## [1201] Turn order and EX turns
+## [31201] Turn order and EX turns
 
 An Agility lead helps, but ordinary action order is not a simple comparison of the status-screen values. `Battle_BuildTurnOrder` adds command-dependent, level-scaled priority to party Agility. Enemy ranking adds a level-indexed random table value. It then sorts the resulting ranks from high to low. [Source: turn-order routines](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
 
@@ -25,18 +25,18 @@ G >= 2 * A
 G >= M
 ```
 
-Equality qualifies. The opposing population uses `Battle_IsBattlerAble`, whose occupied/active and status checks differ from the recipient's lock/surprise checks in `Battle_CanBattlerAct`. See [EX population and recipient eligibility](turn-order.md#1277). This is not a comparison against twice every individual enemy's Agility. Sources: `Battle_FlagPreemptiveTurns`, `Battle_IsPartyAgilityHigh` and `Battle_IsBattlerAble` in the [same source file](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
+Equality qualifies. The opposing population uses `Battle_IsBattlerAble`, whose occupied/active and status checks differ from the recipient's lock/surprise checks in `Battle_CanBattlerAct`. See [EX population and recipient eligibility](turn-order.md#31277). This is not a comparison against twice every individual enemy's Agility. Sources: `Battle_FlagPreemptiveTurns`, `Battle_IsPartyAgilityHigh` and `Battle_IsBattlerAble` in the [same source file](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
 
 | Hypothetical eligible enemy Agility values | Integer average | Maximum | Required party Agility |
 | --- | ---: | ---: | ---: |
 | 20, 40 | 30 | 40 | 60 |
 | 0, 0, 90 | 30 | 90 | 90 |
 
-These examples illustrate the arithmetic, not particular encounters. Weapon and armor weight can reduce current Agility. Chain formation can pass the leader's Agility to the other positions. See [characters and equipment](../characters/index.md#1103).
+These examples illustrate the arithmetic, not particular encounters. Weapon and armor weight can reduce current Agility. Chain formation can pass the leader's Agility to the other positions. See [characters and equipment](../characters/index.md#31103).
 
 EX actions belong to the same full round for ongoing effects. The separate round-end path handles poison, recovery and dragon AP upkeep; they are not charged once per individual EX action. [RRPG's EX-turn explanation](https://rrpg.jp/breath_of_fire_3/basic.html), [round-end state machine](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c).
 
-## [1202] Formations
+## [31202] Formations
 
 The table follows the inspected US routines. Percentage descriptions below summarize integer shifts: adding half uses `floor(value/2)`, and subtracting a quarter uses `floor(value/4)`.
 
@@ -53,9 +53,9 @@ The formation routine changes battle-copy base stats; it does not permanently re
 
 Defense formation's benefit is a damage adjustment in these paths, rather than an added Defense stat in `Battle_ApplyFormationStats`. Refuge is handled by [round-end recovery](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c). Special fixed-damage or HP-based actions require their own handlers to be checked.
 
-Bais, Lee and Wynn supply the additional formations. The [master rewards section](../masters/index.md#1603) records the teacher assignments and the conflicting PAL guide labels.
+Bais, Lee and Wynn supply the additional formations. The [master rewards section](../masters/index.md#31603) records the teacher assignments and the conflicting PAL guide labels.
 
-## [1203] Physical damage
+## [31203] Physical damage
 
 For a party attacker, the ordinary base-damage branch starts with:
 
@@ -74,9 +74,9 @@ The helper sums the `party_count` rows; it does not independently filter them fo
 
 The critical branch is also more specific than simply doubling displayed damage. At that stage it calculates `2*d + integer(unreduced_roll/4)`, where `d` is the current damage and the second roll reruns base damage while skipping Defense subtraction. Later adjustments still apply. In `Battle_CalcDamage`, the final signed result is bounded to `-9999..9999`; a negative result can heal. Weapon families, target status, hit checks, guarding and immunity all have separate branches in that routine. [Physical damage and HP application](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
 
-Use the [equipment chapter entry](../master-index.md#1300) for weapon research and [enemy chapter entry](../master-index.md#1400) for encounter-specific records. A weapon's Power by itself does not establish expected damage against every enemy.
+Use the [equipment chapter entry](../master-index.md#31300) for weapon research and [enemy chapter entry](../master-index.md#31400) for encounter-specific records. A weapon's Power by itself does not establish expected damage against every enemy.
 
-## [1204] Ability damage and Intelligence
+## [31204] Ability damage and Intelligence
 
 `Battle_RollActionDamage` uses the prepared caster and target Intelligence values. For ordinary nonnegative inputs, its initial stages are:
 
@@ -90,9 +90,9 @@ The routine then applies an elemental table factor when appropriate, selects one
 
 In this stage, target Intelligence reduces the multiplier to a floor of 50. Defense formation then subtracts a quarter of positive damage to a party target. The damage-halving flag and immunity are handled afterward. Healing has its own `Battle_CalcHeal` routine, and many special abilities use different handlers. A calculator must identify its ability path before applying this equation.
 
-The source distinguishes elemental damage rates from ailment/death hit rates. A resistance byte is a table index, not a percentage printed directly in the record. Some mixed-element damage routines sum rates; the [ailment selector](status-application.md#1212) instead chooses one of Psionic, Status and Death. See [character records](../characters/index.md#1106), [dragon genes](../dragons/index.md) and the [ability implementation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c).
+The source distinguishes elemental damage rates from ailment/death hit rates. A resistance byte is a table index, not a percentage printed directly in the record. Some mixed-element damage routines sum rates; the [ailment selector](status-application.md#31212) instead chooses one of Psionic, Status and Death. See [character records](../characters/index.md#31106), [dragon genes](../dragons/index.md) and the [ability implementation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_item_effects.c).
 
-## [1205] Status and recovery
+## [31205] Status and recovery
 
 Read [status application and hit checks](status-application.md) for Intelligence-based success, resistance tables, equipment blockers, interrupted actions, Paralyzer and physical accuracy.
 
@@ -108,7 +108,7 @@ Status application considers existing conditions and equipment protection. It is
 
 The normal result paths cure statuses using `STATUS_CURE_MASK`. Poison and confusion are excluded from that mask, together with knockout; low-HP state also has its own write-back handling. Do not assume every condition disappears when combat ends. The [character header](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h) and `Battle_SaveMemberStats` show the distinct masks.
 
-## [1206] End-of-round effects
+## [31206] End-of-round effects
 
 | Effect | Checked calculation |
 | --- | --- |
@@ -120,13 +120,13 @@ The normal result paths cure statuses using `STATUS_CURE_MASK`. Poison and confu
 
 Poison is scheduled before the ordinary recovery pass. The recovery pass combines its applicable HP changes; it does not blindly refill HP once for each row in this table. Action locks, knockout handling, maximum HP and equipment-specific branches still matter. Sources: `Battle_RoundEndStatuses`, `Battle_ApplyPartyPoison` and `Battle_ApplyTurnDamage` in [battle_round_end.c](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c), [`Battle_SetPoisonDamage`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
 
-Dragon AP maintenance is a later round-end step. [Accession](../dragons/index.md#1501) documents its separate cost scope. Restoring HP is also different from removing the [fatigue reduction](../characters/index.md#1105) that can remain after a knockout.
+Dragon AP maintenance is a later round-end step. [Accession](../dragons/index.md#31501) documents its separate cost scope. Restoring HP is also different from removing the [fatigue reduction](../characters/index.md#31105) that can remain after a knockout.
 
-## [1207] Learning from enemies
+## [31207] Learning from enemies
 
 The [learning reference](learning.md) follows the standard/Peco divisors, the single selected learner, later writes and Skill Ink exchanges.
 
-Use Examine deliberately on the enemy that performs the wanted move, leave a free Skill slot, and allow for the learning roll. Examining a different enemy does not satisfy the checked user's condition. The [character skill section](../characters/index.md#1104) explains shared learning flags and list capacity. [Masters](../masters/index.md) offer another route to many skills.
+Use Examine deliberately on the enemy that performs the wanted move, leave a free Skill slot, and allow for the learning roll. Examining a different enemy does not satisfy the checked user's condition. The [character skill section](../characters/index.md#31104) explains shared learning flags and list capacity. [Masters](../masters/index.md) offer another route to many skills.
 
 RRPG's [learning reference](https://rrpg.jp/breath_of_fire_3/learn.html) records move-specific enemy conditions and identifies some opportunities restricted to bosses. Its Japanese names need to be matched to the chosen localization before treating a guide row as an exact US enemy identifier.
 

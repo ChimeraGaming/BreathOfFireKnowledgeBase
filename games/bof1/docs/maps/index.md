@@ -1,10 +1,10 @@
-# [0900] Maps and World Data
+# [10900] Maps and World Data
 
 This chapter compares existing source readers for USA SNES and USA GBA ABFE revision 0. Their addresses and layouts remain separate. No original map data was extracted or rendered for this guide.
 
-Contents: [SNES layers](#0901), [walk attributes](#0902), [doors and flags](#0903), [GBA tables](#0904), [GBA pickups](#0905), [live state](#0906).
+Contents: [SNES layers](#10901), [walk attributes](#10902), [doors and flags](#10903), [GBA tables](#10904), [GBA pickups](#10905), [live state](#10906).
 
-## [0901] SNES shared sheet and layers
+## [10901] SNES shared sheet and layers
 
 rages4calm's [widescreen research](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c) identifies a shared chunk sheet at WRAM $7E:8000. Each byte selects a 256 by 256 pixel chunk, with 32 chunk columns. Its source reports tracing the original row/column builders at $82:94DD and $82:967B and comparing cells with the game's VRAM. Those are upstream observations, not tests repeated here.
 
@@ -21,9 +21,9 @@ The world map uses the first 32 rows and wraps at 8192 pixels in each direction.
 
 The hierarchy is sheet chunk > block > metatile > background entry. A metatile is a larger graphical cell built from smaller tiles. The source separately obtains metatile high bits from WRAM $7E:C000. See EntryAs and ChunkAt in the [reader](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c). A port's display mask is not a native collision record.
 
-The base sheet is not the whole live picture. [Dynamic tile-patch slots](../assets/index.md#1003) can overlay it, using handler-specific triggers and a destination address that can move independently of clipping coordinates.
+The base sheet is not the whole live picture. [Dynamic tile-patch slots](../assets/index.md#11003) can overlay it, using handler-specific triggers and a destination address that can move independently of clipping coordinates.
 
-## [0902] SNES walk attributes
+## [10902] SNES walk attributes
 
 The [Field Guide's attr_at](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) follows the BG1 pointers at $0D00/$0D03, combines three block flag planes and selects a metatile. It then takes the low nibble of WRAM $7E:5500 plus that metatile index. The source relates this path to original checks at $8F:EA67, $8F:F67A and $8F:F964.
 
@@ -31,7 +31,7 @@ Do not reduce that nibble to one universal blocked/open bit. The port's classifi
 
 This is a source-defined lookup relationship. A complete collision/height specification, every terrain label and runtime behavior at edges remain unverified here.
 
-## [0903] SNES doors, chests and flags
+## [10903] SNES doors, chests and flags
 
 BofFgDoors reads a u16 pointer from CPU $A7:AA00 + map*2, uses bank $A7, skips an initial byte-counted list, then reads a count followed by 11-byte transition records. It decodes source x/y, destination x/y and a destination map word masked with $7FFF. The source cites the original reader at $87:ABE2. The final byte and all coordinate flags are not explained by this summary. [Existing reader](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c).
 
@@ -39,7 +39,7 @@ The chest reader is separate. CPU $8A:A000 contains map-relative offsets. A list
 
 Object interaction flags also differ from chest flags. The source's return-later notes test $7E:54E0 + flag/8, bit flag mod 8. It explicitly does not establish which character ability each flagged object needs. That unresolved meaning stays unresolved here.
 
-## [0904] GBA USA map tables
+## [10904] GBA USA map tables
 
 ChimeraGaming's [Pixel Navigator extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py) checks USA ABFE revision 0 against SHA-1 b30533f68037b47d5439bab0182169e4a643a38d before interpreting these file offsets:
 
@@ -57,7 +57,7 @@ The bank pointers use the 0x08000000 ROM address base. The extractor reconstruct
 
 The map descriptor uses the upper nibble as bank, low three bits as type and bit 3 as a special flag. The [author's catalog](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Romhacking/GBA/BOF1/MAPS.md) lists all 496 IDs but marks only particular entries visually checked. A complete ID list does not prove every area was visited or every coordinate is safe.
 
-## [0905] GBA pickups and transitions
+## [10905] GBA pickups and transitions
 
 The same extractor distinguishes two six-byte list types:
 
@@ -70,7 +70,7 @@ Their coordinate masks differ: hidden x uses $7FF0, treasure x uses $FFF0, and y
 
 GBA transitions use the separate base-plus-offset tables above. After a counted prefix, the extractor reads counted 11-byte records containing source x/y, destination x/y, destination map and direction. It associates them with original GBA routine 0x08029A9C. Similar record sizes on SNES do not establish shared pointer bases, map numbering or serialization. [Source: extract](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py).
 
-## [0906] GBA live state and display checks
+## [10906] GBA live state and display checks
 
 For the separate USA SNES field effect, see [Warp's visit flags and destination readers](../combat/warp.md). These are not GBA table addresses.
 
@@ -80,7 +80,7 @@ It checks cartridge identity, loaded layout counts, display mode, background set
 
 These reader conditions are not a complete engine-state specification or proof of all revisions. Static map indices, live graphics and collision meanings remain different questions. [Source scope and historical findings](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/ReverseEngineering/BreathOfFire.md).
 
-The original-source [GBA position-query chain](../engine/gba-state.md#0822) reads object words +2/+6, adds a selected offset pair and queries another reader. Its coordinate units and collision interpretation remain unassigned; the live reader above is separate evidence.
+The original-source [GBA position-query chain](../engine/gba-state.md#10822) reads object words +2/+6, adds a selected offset pair and queries another reader. Its coordinate units and collision interpretation remain unassigned; the live reader above is separate evidence.
 
 The separate [SNES movement reference](movement.md) documents step targets, guarded debug-speed tests, follower destinations and the native port's optional hold-B behavior. These contracts do not establish a complete collision format.
 

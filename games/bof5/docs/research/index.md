@@ -1,10 +1,10 @@
-# [2500] Research and Sources
+# [52500] Research and Sources
 
 [Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
 
 This survey consolidates inspected public documentation and source readers. It does not claim complete Dragon Quarter coverage or independent reproduction of upstream runtime results.
 
-## [2501] Evidence collected
+## [52501] Evidence collected
 
 | Source family | Inspected scope |
 | --- | --- |
@@ -18,7 +18,7 @@ This survey consolidates inspected public documentation and source readers. It d
 
 Every public [resource record](../resources/index.md) retains its author, version scope, evidence and inspection date. Reuse licenses differ between projects. No upstream implementation was imported into this repository.
 
-## [2502] Findings
+## [52502] Findings
 
 Further source consolidation covers [D-Ratio and SOL](../combat/ranking-and-sol.md), [colony entrance evidence](../fairy-colony/index.md), [story words and conditional warps](../scripting/index.md), and [model drawing](../graphics/index.md). These add source relationships without claiming complete scoring, colony or model-file specifications.
 
@@ -46,9 +46,9 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Enemy route-search timing](../maps/route-timing.md) adds named original search/timer consumers, thirteen read sites and the port's checkpoint-based count. PSI-Rockin's timer reference supports the hardware register interpretation; selected PCSX2 calibration remains distinct from real-PS2 timing and a complete route algorithm.
 
-[Interaction triggers](../maps/interactions.md) separate lifts, ladders and teleporter triangles. The [European importer follow-up](../file-formats/text.md#0745) records filename recognition, extra-bank pointer handling and first-copy scene selection. [Laboratory reports](../fairy-colony/index.md#1804) add original poster credits and distinguish separate research progress from an established timing formula.
+[Interaction triggers](../maps/interactions.md) separate lifts, ladders and teleporter triangles. The [European importer follow-up](../file-formats/text.md#50745) records filename recognition, extra-bank pointer handling and first-copy scene selection. [Laboratory reports](../fairy-colony/index.md#51804) add original poster credits and distinguish separate research progress from an established timing formula.
 
-## [2503] Research gaps
+## [52503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.
 - Original-game verification of raw save fields, containers, checksums and SOL transfers.

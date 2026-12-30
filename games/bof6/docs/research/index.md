@@ -1,4 +1,4 @@
-# [2500] Research and Sources
+# [62500] Research and Sources
 
 This initial reference covers the Japanese service through surviving documents. It does not claim complete VI coverage.
 
@@ -6,7 +6,7 @@ This initial reference covers the Japanese service through surviving documents. 
 
 [Distribution and account boundaries](../technical/distribution-and-accounts.md) add preserved store IDs, ASCII's reproduced test-account notice and a separately reported character code. [Selected updates](../versions/updates.md) add dated community, level-growth and chapter/crafting changes without assigning those labels to client binaries.
 
-## [2501] Evidence collected
+## [62501] Evidence collected
 
 | Source family | Useful scope |
 | --- | --- |
@@ -20,13 +20,13 @@ This initial reference covers the Japanese service through surviving documents. 
 
 These records credit original authors separately from hosts. Documentary verification is not a client or server runtime test.
 
-## [2502] Findings
+## [62502] Findings
 
 [Skill and transformation references](../combat/skills-and-transformation.md) separate six solo skills from eight multiplayer characters, published chain thresholds and a dated transformation-duration claim.
 
 <!-- findings -->
 
-## [2503] Research gaps
+## [62503] Research gaps
 
 - Preserve readable official notices with clear provenance; several original member-site pages are inaccessible.
 - Establish exact client revisions, executable names, platform requirements and account-transfer rules for each provider.

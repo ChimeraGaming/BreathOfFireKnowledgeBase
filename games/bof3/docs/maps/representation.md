@@ -1,8 +1,8 @@
-# [0904] Area Representation
+# [30904] Area Representation
 
 This is a source-based description of the USA PlayStation `SLUS-00422` area format. It separates the archive, terrain, rendering data, actor definitions and behavior. Source review establishes where to inspect next; it does not replace a comparison with the original game.
 
-## [0905] One area, several data blocks
+## [30905] One area, several data blocks
 
 `BIN/WORLDnn/AREAnnn.EMI` contains several independently loaded entries. A block's load argument identifies its role more reliably than its row number. AREA layouts vary. [Source: upstream area-format inventory](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/area.md).
 
@@ -17,9 +17,9 @@ This is a source-based description of the USA PlayStation `SLUS-00422` area form
 | `0x80104000` | Map bundle | Terrain, tile descriptors and record regions |
 | `0x801F2C00` | Area program window | Area-specific code or data; not generic event bytecode |
 
-The addresses above are original runtime destinations. They are neither offsets in the EMI file nor safe host pointers. Use the [container directory](../file-formats/emi.md#0706) to find each payload's actual byte range.
+The addresses above are original runtime destinations. They are neither offsets in the EMI file nor safe host pointers. Use the [container directory](../file-formats/emi.md#30706) to find each payload's actual byte range.
 
-## [0906] Map-bundle header
+## [30906] Map-bundle header
 
 The recovered `AreaMapBundle` is 48 bytes. Width and height are bytes; section offsets are little-endian halfwords in four-byte units from the bundle start. Color, scroll and reserved fields are values, not section offsets. [Source: recovered area declarations and assertions](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h).
 
@@ -42,7 +42,7 @@ The recovered `AreaMapBundle` is 48 bytes. Width and height are bytes; section o
 
 The physical order near the end is first list, second list, objects, record cells, then optional height bytes. The object-list field appears later in the header than the record-cell field, so sorting header fields by offset does not recover the payload order.
 
-## [0907] Per-cell sections and bounds
+## [30907] Per-cell sections and bounds
 
 Let `N = width * height`. The inspected codec checks the following relationships:
 
@@ -62,13 +62,13 @@ The final offset can equal the payload length. Otherwise the remaining byte coun
 
 A parser must validate these relationships before reading corners, grids or variable-length records. A declared dimension is not permission to allocate unbounded memory. A profile may impose additional limits, but must identify them as profile or implementation policy.
 
-## [0908] Tile descriptors and texture state
+## [30908] Tile descriptors and texture state
 
 A tile descriptor is a packed 32-bit value. The inspected decoder uses bit 31 for 4bpp versus 8bpp, bits 28-29 for a texture-page selector, bits 24-27 for a palette selector, and bits 16-18 to reorder corners. The UV mode selects either a regular 16-by-16 block, a four-byte rectangle, or an eight-byte explicit UV quad. These are texture references, not embedded pictures. [Source: PixelNavigator's USA decoder](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof3-Maps.py).
 
 Rendering also needs the appropriate graphics uploads, palettes and runtime choices. A mesh exported without that state can accurately preserve geometry while displaying incomplete colors or surfaces. Original texture files and proprietary assets are not part of this documentation.
 
-## [0909] Record regions
+## [30909] Record regions
 
 The four regions are structured sequences, not interchangeable arrays:
 
@@ -80,7 +80,7 @@ The four regions are structured sequences, not interchangeable arrays:
 
 Each region terminates with a zero word. A list parser must reject a zero-sized non-terminator, a record that crosses its region, a nested chain that does not fit its parent, or missing termination. The opcode masks differ between the first two lists (`0x3F` and `0x7F`). Sizes establish record boundaries; they do not establish the meaning of every operand. [Source: record definitions and codec walks](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/bof3-formats/src/map/mod.rs), [recovered record headers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h).
 
-## [0910] Three different grids
+## [30910] Three different grids
 
 | Data | Storage | What is established |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ For the packed grid, the linear index is `x + width * y`; an even index selects 
 
 Calling all three structures a collision map conceals which original data is being shown. A viewer should identify the actual layer and label unconfirmed value meanings. PixelNavigator likewise keeps its Collision Map and 3D Rendering Map paths separate.
 
-## [0911] Actor definitions and animation scripts
+## [30911] Actor definitions and animation scripts
 
 The actor table at `0x800E3800` opens with a little-endian `u32` count and then eight-byte records. The recovered record has an ID, CLUT selector, texture-page and texture-position bytes, texture mode, and animation-script section. The final byte selects a **section**, not a record ordinal. [Source: `AreaActorDef`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h).
 
@@ -100,13 +100,13 @@ The table at `0x800D3800` is a two-level animation index. Its first `u32` is the
 
 Actor placements and conditional area behavior also involve the area program. An animation stream is not a complete event-scripting system. A scene record, actor marker and correctly rendered field sprite are separate capabilities.
 
-## [0912] Geometry and coordinates
+## [30912] Geometry and coordinates
 
 The recovered terrain uses four signed heights per cell in stored order: near corner, next column, next row, then both. A mesh needs perimeter order rather than that crossed storage order. Upstream's terrain exporter uses a unit cell grid with height scaled by 16. PixelNavigator's extraction preview uses cells scaled by 16 and corner heights scaled by 2, while its live renderer has its own conversion path. Their numeric coordinates are not interchangeable without an explicit transform. [Sources: terrain specification](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/area.md), [PixelNavigator extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof3-Maps.py).
 
 PixelNavigator's later geometry pipeline stores quads, indexed textures, palettes and cycle records in its own `B3G1` package. That package is an application export, not the original EMI or map-bundle format. The live drawing path uses sampled camera state; a fixed isometric preview is not proof of matching the original camera. [Source: geometry exporter](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Export-Bof3-Geometry.py), [pipeline guide](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md).
 
-## [0913] Current gaps
+## [30913] Current gaps
 
 The source snapshots differ in naming and completeness. The recovered area header leaves several meanings open; the later wiki and tools give additional interpretations. Preserve the exact source revision with a claim rather than silently treating every label as independently confirmed.
 

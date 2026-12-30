@@ -1,10 +1,10 @@
-# [1600] Masters
+# [31600] Masters
 
 Masters change a character's growth when gaining levels and teach skills after an apprenticeship. Each character can follow one master at a time. Return to the master after gaining the required levels to collect a lesson. The level requirements below count levels gained while enrolled, not the character's total level.
 
 The numerical growth and lesson tables on this page follow the inspected US PlayStation source reconstruction. Recruitment notes also identify player-guide evidence. Exact PSP and other regional binary equivalence has not been established. [Source: master menu and tables](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c).
 
-## [1601] Choosing a master
+## [31601] Choosing a master
 
 Look at the character's natural gain for the next level as well as the master's modifier. A negative modifier reduces that level's gain to a minimum of zero; it does not subtract points already earned. Growth bonuses already added to the base stats remain after leaving a master. Current-apprenticeship resistance and percentage effects are a separate system.
 
@@ -12,7 +12,7 @@ For example, a natural AP gain of 1 with an AP modifier of -2 produces no AP gai
 
 Keep a note of the enrollment level. Leaving clears the active master and growth modifiers; enrolling records a new starting level. The shared learned-skill flags prevent a master lesson from being awarded again to a second character. Skill transfer is handled separately through Skill Ink. [Enrollment, quitting and lessons](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c), [PAL player guide](https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/).
 
-## [1602] Growth modifiers
+## [31602] Growth modifiers
 
 These are additions to each level's natural gain. `0` means no modifier. They are not the character's final statistics. The source table order is HP, AP, Power, Defense, Agility, Intelligence.
 
@@ -38,7 +38,7 @@ These are additions to each level's natural gain. `0` means no modifier. They ar
 
 Source: `s_MenuMasterStats` and `Master_Enroll` in the [pinned master source](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c). Current-apprenticeship effects on resistances, accuracy, evasion, critical/reprisal chance and surprise chance are applied by [`Char_ApplyMaster`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c); this growth table does not attempt to combine those different quantities.
 
-## [1603] Lessons and rewards
+## [31603] Lessons and rewards
 
 Numbers in parentheses are cumulative levels gained under that master. Normal lessons use the shared learned-ability flags. Bais, Lang, Lee and Wynn have dedicated reward branches, so their unused ordinary skill-table rows must not be interpreted as actual lessons.
 
@@ -69,7 +69,7 @@ The normal lessons and special-case conditions are source observations from [`Ma
 
 The US menu path tests successive formation-unlock bits and stores the corresponding formation number. Comparing [`Menu_OpenFormation`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_party.c) with [`PartyFormation`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_15.h) establishes the names used above; the character names embedded in the bit constants are not the formation names.
 
-## [1604] Recruitment checkpoints
+## [31604] Recruitment checkpoints
 
 Some requirements need preparation before returning to a master. The following are attributed player-guide conditions, not newly reproduced game tests.
 
@@ -86,11 +86,11 @@ Some requirements need preparation before returning to a master. The following a
 
 Sources: [RRPG's master guide](https://rrpg.jp/breath_of_fire_3/master.html) and [RPG Soluce's PAL master guide](https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/). Deis also has a dialogue-related recruitment condition, and Hachio asks for ingredients. Consult the original guides for their localized wording before choosing a response or discarding quest items.
 
-Mygas's zero-Zenny requirement has conflicting guide accounts. The checked US acceptance callback has no nonzero-balance test; [the payment path below](#1606) narrows that disagreement.
+Mygas's zero-Zenny requirement has conflicting guide accounts. The checked US acceptance callback has no nonzero-balance test; [the payment path below](#31606) narrows that disagreement.
 
-## [1605] Technical reference
+## [31605] Technical reference
 
-Several levels can arrive in one payout. The [EXP and level-up reference](../combat/rewards.md#1246) traces the thresholds and explains why the result panel's aggregate stat preview can differ from applying each level with a master modifier.
+Several levels can arrive in one payout. The [EXP and level-up reference](../combat/rewards.md#31246) traces the thresholds and explains why the result panel's aggregate stat preview can differ from applying each level with a master modifier.
 
 | Subject | Source locator |
 | --- | --- |
@@ -101,13 +101,13 @@ Several levels can arrive in one payout. The [EXP and level-up reference](../com
 | Shared learned-skill checks | `Master_LessonGrant` in the master menu source |
 | Active-apprenticeship effects | `Char_ApplyMaster` in `src/engine/party/character/char_apply_master.c` |
 
-The [skill-write comparison](../combat/learning.md#1287) follows normal lessons' insertion-success check and shared flag, separately from battle learning and Skill Notes.
+The [skill-write comparison](../combat/learning.md#31287) follows normal lessons' insertion-success check and shared flag, separately from battle learning and Skill Notes.
 
 The last two growth bytes can be traced through their consumers. `MasterStats +0x04` is copied to modifier `[4]`, which `Char_ApplyLevelUps` adds to permanent Agility; `+0x05` goes to modifier `[5]` and permanent Intelligence. Sources: [layout assertions](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L325-L340), [enrollment copies](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L226-L237), [level-up consumers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c#L60-L75).
 
 The [symbol map](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi%2Betc%2Bsisyou%2B00.toml#L64) places this table at `0x801D4154`, the same RAM address given by [glitch-in-the-herring's earlier notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Masters.md). Those notes reverse the final two labels. The checked caller/consumer chain supports Agility then Intelligence for this US source; it does not establish an alternate regional layout. No original save, executable or runtime was tested for this chapter.
 
-## [1606] Mygas's payment callback
+## [31606] Mygas's payment callback
 
 Area 61 is named `AREA_ID_MYGAS` in the US source. Its `Area_StartMasterEvent` selects master ID 1. In `Area_AnswerMasterApprenticeOffer`, answer value 0 sets the wallet directly to zero and requests the apprenticeship offer message. The other branch requests the quit message and closes the master flow. There is no wallet comparison, fixed fee or nonzero test in this handler. Sources: [area ID](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h), [acceptance and event setup](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area061/13/area061_13.c#L13-L55).
 

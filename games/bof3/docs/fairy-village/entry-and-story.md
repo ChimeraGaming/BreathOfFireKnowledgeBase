@@ -1,8 +1,8 @@
-# [1814] Village Entry and Story State
+# [31814] Village Entry and Story State
 
 These notes follow Raúl Correia and contributors' USA PlayStation `SLUS-00422` source at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. The world-map prompt, item-menu warp and childhood story use separate handlers. No game, save or original message bank was loaded.
 
-## [1815] Flower-ring prompt and Tiara menu route
+## [31815] Flower-ring prompt and Tiara menu route
 
 `Game_WorldMapRequest` first requires `AREA_LOAD_FLAG_WORLD_MAP`. Pressing the configured `WORLD_INPUT_ENTER` button on cell code `0xAE` selects scene event `0x37` (55). It does not count the Tiara in that branch. `WorldMap_RunFairyEntry` then counts ordinary-category item `ITEM_FAERIE_TIARA` and selects prompt message `0x21` when present or `0x20` otherwise. [World-map request][request], [prompt handler][prompt], [item identifier][item].
 
@@ -15,13 +15,13 @@ Both this entry handler and `Menu_Item_UseFaerieTiara` scan event flags **255 do
 | Highest set flag is `f`, for `246 <= f <= 255` | `f - 70` |
 | No flag in that range is set | 175 |
 
-For example, flag 246 selects area 176 and flag 255 selects area 185. This uses the highest set flag, rather than the number of set flags. The [construction reference](mechanics.md#1832) documents their progression writers. The culture-related flag 245 is outside this scan. [Prompt selection][prompt], [menu selection][tiara].
+For example, flag 246 selects area 176 and flag 255 selects area 185. This uses the highest set flag, rather than the number of set flags. The [construction reference](mechanics.md#31832) documents their progression writers. The culture-related flag 245 is outside this scan. [Prompt selection][prompt], [menu selection][tiara].
 
-Both routes store the current fixed-point X/Y and area in `return_point`. The prompt directly requests cell `(67,22)` facing down-right. The menu helper instead writes a byte destination to `g_MenuWarpAreaId`; `Game_MenuReturn` consumes that value, requests the same position/facing, then clears it. Its camp-request branch has priority over this warp branch. These writes do not set `return_point.pending` or save the party's current facing. [Prompt][prompt], [menu writer][tiara], [return consumer][return], [return-record distinctions](../maps/transitions.md#0946).
+Both routes store the current fixed-point X/Y and area in `return_point`. The prompt directly requests cell `(67,22)` facing down-right. The menu helper instead writes a byte destination to `g_MenuWarpAreaId`; `Game_MenuReturn` consumes that value, requests the same position/facing, then clears it. Its camp-request branch has priority over this warp branch. These writes do not set `return_point.pending` or save the party's current facing. [Prompt][prompt], [menu writer][tiara], [return consumer][return], [return-record distinctions](../maps/transitions.md#30946).
 
-The menu's [item predicate](../items/index.md#1309) requires cell code `0xAE` for the Tiara. That numeric cell test is separate from a complete list of flower-ring map locations.
+The menu's [item predicate](../items/index.md#31309) requires cell code `0xAE` for the Tiara. That numeric cell test is separate from a complete list of flower-ring map locations.
 
-## [1816] Why ordinary Tiara use preserves its quantity
+## [31816] Why ordinary Tiara use preserves its quantity
 
 The Tiara is ordinary item ID **87**. Its item row has `ITEM_STORY_ITEM`, `ITEM_UNSELLABLE` and `ITEM_TARGET_BOTH`; its command byte is `0x20`, selecting `Menu_Item_UseFaerieTiara`. This story-item path calls the handler without opening the ordinary character target picker. [Item row][row], [command/handler table][commands], [item-screen caller][choose].
 
@@ -29,7 +29,7 @@ The handler adds one Tiara through `Item_Add`, prepares the warp and returns zer
 
 The handler does not test `Item_Add`'s return value. At an existing quantity of 99, that helper caps at 99 and returns false before the caller's deduction. This source branch does not establish safe or identical behavior for every edited inventory, stale slot or regional release.
 
-## [1817] Childhood scene flags differ from management access
+## [31817] Childhood scene flags differ from management access
 
 Henry LaPierre's preserved North American guide describes receiving the Tiara after the lighthouse sequence, entering a flower ring and agreeing to wait at the beach. Gilles Guerrini is credited for its formatted adaptation, hosted by Geocities.ws. Almar's separate [Chapter 2][almar] gives the same player route. These guides do not establish binary flags. [LaPierre, chapters 25-26][lapierre].
 
@@ -46,9 +46,9 @@ The checked source distinguishes these records:
 
 In area 175, the childhood beach trigger requires bit 0 set, bit 1 clear, integer X `24..45` and Y `32..36`. It selects scenario step 2. Re-entering the hut with bit 1 set and bit 2 clear selects scenario step 3 instead. The nightfall answer selects substep 3 for choice zero or substep 2 otherwise; these are scripted continuations, not a real-time wait measured by village battle anchors. [Trigger rectangle][trigger], [entry branches][enter], [answer callback][night].
 
-Village management has the separate adult-scenario gate described in [1834](mechanics.md#1834): `SCENARIO_ADULT_DAUNA` is 8. The [initializer gate][init] does not equate that threshold with any of the childhood bits above. The complete message-bank wiring, all story prerequisites, localized choice wording and PSP/regional behavior remain open.
+Village management has the separate adult-scenario gate described in [31834](mechanics.md#31834): `SCENARIO_ADULT_DAUNA` is 8. The [initializer gate][init] does not equate that threshold with any of the childhood bits above. The complete message-bank wiring, all story prerequisites, localized choice wording and PSP/regional behavior remain open.
 
-Related: [village state](state.md#1847), [gift counts](gifts.md), [nickname answer paths](jobs-and-names.md#1868), [research register](../research/index.md#2502), [master index](../master-index.md).
+Related: [village state](state.md#31847), [gift counts](gifts.md), [nickname answer paths](jobs-and-names.md#31868), [research register](../research/index.md#32502), [master index](../master-index.md).
 
 [request]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_action_requests.c#L233-L260
 [prompt]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c#L13-L58

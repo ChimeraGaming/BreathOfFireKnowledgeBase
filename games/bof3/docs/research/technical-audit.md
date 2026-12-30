@@ -1,14 +1,14 @@
-# [2520] Technical Projects
+# [32520] Technical Projects
 
 Source references checked on 2026-12-30 UTC. These notes compare existing projects, their input requirements, reported matching progress and licenses. Their published capabilities are kept separate from original-game tests.
 
-## [2521] Source records
+## [32521] Source records
 
 The supplied `raulcorreia7/bof3` URL returned HTTP 404 from both GitHub and its repository API. That response cannot establish whether the name is removed, private or never existed. The accessible matching project is [bof3-decomp](https://github.com/raulcorreia7/bof3-decomp). The supplied status and wiki sites returned 200; their source repositories were also inspected. The remaining supplied technical repository URLs were accessible. GitHub resolves the lowercase `kerokline/breathoffire3recomp` spelling to [kerokline/BreathOfFire3Recomp](https://github.com/kerokline/BreathOfFire3Recomp).
 
 The resource JSON is the directory's authoritative metadata. Its evidence URLs identify inspected revisions. The candidate ledger retains negative and uncertain checks without treating a 404 or an API rate limit as proof a project does not exist. Later GitHub API calls hit a public rate limit; direct repository pages, raw text and `git ls-remote` still allowed the additional Player and mod-source repositories to be inspected.
 
-## [2522] What 428/428 measures
+## [32522] What 428/428 measures
 
 The [decompilation README at b88c9bb](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/README.md) describes C89 reconstruction for the US PlayStation `SLUS-00422` release. Its unit of the 428/428 claim is a **code image**: the executable and separately loaded overlay images. It is not a count of every game asset, every function, every regional executable or PSP support. The [build guide](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/docs/build.md) describes historical GCC 2.7.2 PSX plus `maspsx` under CMake/Ninja for the matching build, with a separate modern-compiler native mode.
 
@@ -26,7 +26,7 @@ The [status report at d4cac18](https://github.com/raulcorreia7/bof3-status/blob/
 
 The [status rules](https://github.com/raulcorreia7/bof3-status/blob/d4cac18baa81a57eac9bf91a43b537dc6e0f3b27/docs/site.md) require an exact 100 percent function match and exclude SDK units and handwritten assembly from the game-code totals. All-category and game-category numbers must not be substituted for each other. These figures were parsed and summed from the published JSON; the build was not independently reproduced.
 
-## [2523] Existing implementations and their boundaries
+## [32523] Existing implementations and their boundaries
 
 | Project | Implementation inspected | Input scope | Important boundary |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ The [rages build script](https://github.com/rages4calm/BreathOfFire3PSXRecomp/bl
 
 Disassembly produces readable instructions. Decompilation reconstructs higher-level source. Binary matching checks that a particular toolchain reproduces particular bytes. Static recompilation translates machine code before execution; dynamic recompilation translates during execution. A source port compiles recovered or original source for a new host. An engine reimplementation reconstructs behavior behind a new engine. Emulation models the original machine. A project may combine these techniques, so its actual source and runtime matter more than its repository name.
 
-## [2524] Maps: inspect existing tools first
+## [32524] Maps: inspect existing tools first
 
 The [US map guide](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/guides/maps.md) identifies area archives and separate terrain, cell-grid, actor, encounter and program blocks. This is evidence for investigating the game's own representation; an RPG Maker or Pokemon layout must not be assumed.
 
@@ -55,7 +55,7 @@ The [encounter and escape reference](../combat/encounters-and-escape.md) separat
 
 The [standalone Studio README](https://github.com/raulcorreia7/bof3-studio/blob/515f5bff4f31bcda04938ce767831df8ede1a0fe/README.md) pins Tools dependencies, while the Tools workspace also includes its own Studio copy. Do not call the standalone repository abandoned or superseded solely because of that integration. Record which build and pinned revisions a comparison uses.
 
-## [2525] Fairy Village: recovered source exists
+## [32525] Fairy Village: recovered source exists
 
 The [matching header](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h) defines Fairy Village records, job and room types, queue records and related table declarations. It also marks unknown stat-role semantics and an unverified runtime mapping. Matching bytes do not automatically settle every field's meaning.
 
@@ -63,7 +63,7 @@ The primary implementation entry points are in [fairy_village.c](https://github.
 
 [OpenBOF's simulation source](https://github.com/raulcorreia7/openbof3/blob/15664afc7cc37a51c0f7fbcb7074cb3864d28de4/games/bof3/systems/field/fairy_village_sim.cpp) is an existing implementation to compare, with its own native-engine boundaries and license. Its behavior has not been independently checked against the original game here. Further documentation should connect saved fields and random draws to their source functions, record differences between existing implementations, and identify any questions that need original-game evidence.
 
-## [2526] Build and coverage dimensions
+## [32526] Build and coverage dimensions
 
 These are inspected implementation requirements, not locally tested build recipes. The original PlayStation code is MIPS R3000A machine code; the Chinese PC executable is x86. Input-disc support and the machine that runs a port are different fields.
 
@@ -85,7 +85,7 @@ The checked masentow build guide still links the unavailable `raulcorreia7/bof3`
 
 Issue lists were inspected as a further status check: [bof3x issues](https://github.com/kerokline/BreathOfFire3PCPort/issues) included a crash report and a randomizer request; [rages issues](https://github.com/rages4calm/BreathOfFire3PSXRecomp/issues) included a gamepad request. Issue presence/absence does not establish complete compatibility, and current issues should be consulted before installing.
 
-## [2527] Licenses, dates and remaining verification
+## [32527] Licenses, dates and remaining verification
 
 No third-party code was copied into this project during the audit. Source links and original summaries do not relicense the linked projects. `bof3-decomp` has CC0-1.0 contributor terms with explicit third-party boundaries. Most sibling projects use the custom `LicenseRef-MITNC-1.0`, which is not ordinary MIT. The checked Tools and Downloads READMEs label their projects CC0 while their pinned root LICENSE files contain MITNC. Directory records disclose that conflict. The standalone Studio root license is CC0. The kerokline and rages source licenses are PolyForm Noncommercial 1.0.0. The masentow README says its own license is unchosen. No root license was confirmed for loopyd.
 

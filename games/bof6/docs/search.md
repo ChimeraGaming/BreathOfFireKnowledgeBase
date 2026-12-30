@@ -2,7 +2,7 @@
 
 Search published Breath of Fire VI sections, resources, service editions and findings.
 
-<form id="search-form" role="search" aria-label="Search documentation"><label for="search-query">Section number, name, platform or game term</label><input id="search-query" name="q" type="search" placeholder="0301, DMM, COG, Fellows, DP..." autocomplete="off"><button type="submit">Search</button></form>
+<form id="search-form" role="search" aria-label="Search documentation"><label for="search-query">Section number, name, platform or game term</label><input id="search-query" name="q" type="search" placeholder="60301, DMM, COG, Fellows, DP..." autocomplete="off"><button type="submit">Search</button></form>
 
 <p id="search-status" role="status" aria-live="polite">Enter a section number, name, platform or game term.</p>
 <ol id="search-results"></ol>
@@ -11,6 +11,6 @@ Search published Breath of Fire VI sections, resources, service editions and fin
 
 ## Search tips
 
-Try `0602`, `DMM`, `COG`, `Fellows`, `Skill Connect`, `DP`, `共同体` or `竜結晶`. Results belong to Breath of Fire VI. Include a date or platform when comparing announcements.
+Try `60602`, `DMM`, `COG`, `Fellows`, `Skill Connect`, `DP`, `共同体` or `竜結晶`. Results belong to Breath of Fire VI. Include a date or platform when comparing announcements.
 
 [Master index](master-index.md) | [Introduction](index.md)

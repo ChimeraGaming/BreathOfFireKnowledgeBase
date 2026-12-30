@@ -1,8 +1,8 @@
-# [2900] Credits and References
+# [52900] Credits and References
 
 Capcom created Breath of Fire: Dragon Quarter. Makoto Ikehara and Tatsuya Yoshikawa are credited beside the translated developer interview. The people and projects below supplied the existing research and references consolidated here.
 
-## [2901] Source authors
+## [52901] Source authors
 
 <!-- credits -->
 
@@ -14,7 +14,7 @@ The GS field reference credits [PSI-Rockin's PS2Tek upstream](https://github.com
 
 The Bozos' [module-wrapper source](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py) also credits its Onimusha_Recomp and VP2S_Recomp origins. Their technical work, Lucasifium's table readers and the other linked projects retain their own terms. Reading them does not make their discoveries original work by this knowledge base.
 
-The [module follow-up](../file-formats/modules.md#0766) pins those upstream wrappers and their MIT notices, crediting The Bozos and each project's contributors while retaining their different target conventions.
+The [module follow-up](../file-formats/modules.md#50766) pins those upstream wrappers and their MIT notices, crediting The Bozos and each project's contributors while retaining their different target conventions.
 
 The checkpoint reference separately credits The Bozos, boubou666 and Arzaroth, for [BozoEngine's inspected MIT source](https://github.com/TheBozos/BozoEngine/blob/82209c15ccd9918ee78c4f4fa2fada8d455ea611/LICENSE). Its archive is a framework format rather than Capcom's retail save format.
 
@@ -28,10 +28,10 @@ The [motion reference](../graphics/motion.md) credits The Bozos' source and sepa
 
 The [PS2 memory-card helper](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py) credits `TLOTR_TTA_Recomp`'s `build/scratch` as its origin and describes The Bozos' timestamp adaptation. It is a generic container helper, separate from Dragon Quarter payload-layout research.
 
-## [2902] Licensing
+## [52902] Licensing
 
 Original documentation here is CC BY 4.0 and original site code is MIT. Read the [licensing scope and complete terms](../licensing.md). Those licenses do not cover Capcom's game, linked tools, guides, translations, illustrations or other external material. No commercial game data or copied guide text is bundled.
 
-## [2903] Corrections
+## [52903] Corrections
 
 Corrections should name the game release, page or finding ID, original source and verification method. Preserve researcher credit and stable section links when changing a claim.

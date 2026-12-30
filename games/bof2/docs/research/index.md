@@ -1,10 +1,10 @@
-# [2500] Research and Discoveries
+# [22500] Research and Discoveries
 
 [Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
 
 A bounded technical survey of Breath of Fire II. Existing findings belong to their original researchers. This register distinguishes source observations, upstream test reports and missing evidence.
 
-## [2501] What was reviewed
+## [22501] What was reviewed
 
 | Source family | Scope |
 | --- | --- |
@@ -27,11 +27,11 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
-## [2502] Finding register
+## [22502] Finding register
 
 <!-- findings -->
 
-## [2503] Open questions
+## [22503] Open questions
 
 | Gap | What would resolve it |
 | --- | --- |
@@ -60,13 +60,13 @@ The [magic-effect reference](../combat/magic-damage.md) adds original arithmetic
 
 The [physical-effect reference](../combat/physical-damage.md) adds derived-stat subtraction, tier consumers, state-bit widths and scenario branches. The original table's enemy coefficients and their application order differ from Arceor_Koga/Fionordequester's reported formula; no cause is assigned. Complete lookup weights, field loaders, bit producers and final HP application remain open.
 
-Following original provenance recovered [zanto1's editor source](../tools/index.md#2206), whose README links utility 1180. Fixed offsets, unsaved names, the old drop-rate label and overwrite behavior constrain its inspected scope. Wanderbar's download/source endpoint, vSNES's homepage and Dindo's later project page remained inaccessible after alternatives. Their readable original descriptions and credited historical discussion retain narrower directory records. Fresh map/tilemap searches did not turn a monster editor, a background capture viewer or a font/UI credit into a confirmed map editor.
+Following original provenance recovered [zanto1's editor source](../tools/index.md#22206), whose README links utility 1180. Fixed offsets, unsaved names, the old drop-rate label and overwrite behavior constrain its inspected scope. Wanderbar's download/source endpoint, vSNES's homepage and Dindo's later project page remained inaccessible after alternatives. Their readable original descriptions and credited historical discussion retain narrower directory records. Fresh map/tilemap searches did not turn a monster editor, a background capture viewer or a font/UI credit into a confirmed map editor.
 
 The [recovery reference](../combat/recovery.md) narrows selected HP-application and status questions. The revival gate's accepted-byte count remains distinct from KWhazit's published Renew percentage; exact action dispatch and regional/field comparisons are still needed. Ben Siron's original Handbook retry remained inaccessible, while selected original FionordeQuester posts were readable before a later request failed. Fresh English terrain/level-editor and Japanese map-editor searches recovered a YY-CHR graphics tutorial, not an editing-capable II map tool. Its unspecified revision, offsets and creator identity remain candidate limitations.
 
 The [encounter-step reference](../maps/encounter-steps.md) adds original rate progression and keeps native encounter/Smoke replacements separate. First-member accessory slot priority differs from the native all-party cancellation option. Fresh Run/Vigor searches supplied readable original Reddit and preserved forum reports, but the updated original GameFAQs discussion and Japanese monster-note routes remained inaccessible. The [original escape calculation](../combat/escape.md) is now traced separately; complete RNG distributions and regional/GBA equivalents remain open.
 
-Fresh map/tilemap/editor searches also reached [Taihen's dated release announcement](../modding/index.md#2105) and TileBravo's actual README/package/license. A generic tile/hex editor does not establish II map-format support. The newly linked VWF topic's title was readable before body retries failed. No additional editing-capable II map tool was confirmed among the checked results.
+Fresh map/tilemap/editor searches also reached [Taihen's dated release announcement](../modding/index.md#22105) and TileBravo's actual README/package/license. A generic tile/hex editor does not establish II map-format support. The newly linked VWF topic's title was readable before body retries failed. No additional editing-capable II map tool was confirmed among the checked results.
 
 The [action-use reference](../combat/action-use.md) adds the $FFFF maximum-AP store, sign-bit affordability test, replacement metadata and item reservation/refund/cleanup paths. The item row's power and weight labels therefore need consumer-specific interpretation. All reservation callers, complete selector meanings and field/GBA equivalents remain open. The original Handbook, both known preservation routes and the updated Run discussion remained inaccessible; KWhazit's original page and the credited VG Resource walkthrough supplied narrower alternatives. Fresh SCR TEST/event-editor and Japanese map-tool searches reached a readable uncredited debug-viewer mirror, while original TCRF and printable routes failed. Neither that mirror nor memory/debug viewing establishes a game-map editor.
 

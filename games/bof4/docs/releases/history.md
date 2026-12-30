@@ -1,17 +1,17 @@
-# [0320] Release History
+# [40320] Release History
 
 The original editions and modern Windows storefront releases have different date meanings.
 
-## [0321] Japanese original editions
+## [40321] Japanese original editions
 
 | Platform | Date |
 | --- | --- |
 | PlayStation | 2000-04-27 |
 | Windows | 2003-05-30 |
 
-These Japanese-market dates come from [Capcom's history published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). They do not settle the [conflicting North American and European PS1 dates](index.md#0302).
+These Japanese-market dates come from [Capcom's history published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). They do not settle the [conflicting North American and European PS1 dates](index.md#40302).
 
-## [0322] Modern official Windows releases
+## [40322] Modern official Windows releases
 
 | Edition | Dated evidence |
 | --- | --- |
@@ -20,11 +20,11 @@ These Japanese-market dates come from [Capcom's history published by Famitsu](ht
 
 [GOG's listing](https://www.gog.com/en/game/breath_of_fire_iv) also displays the historical May 30, 2003 date. Its dated edition changelog distinguishes the modern release. [Steam's listing](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/) supplies its separate release date; the [official metadata API](https://store.steampowered.com/api/appdetails?appids=4249150) confirms Windows, Capcom/GOG credits and English/Japanese language support.
 
-## [0323] Regional and storefront differences
+## [40323] Regional and storefront differences
 
-Both modern listings include English and Japanese localizations. The [version index](index.md#0303) records GOG's offline/DRM-free distribution and Steam's listed DRM separately. Matching filenames or titles do not establish interchangeable executables, patches or saves.
+Both modern listings include English and Japanese localizations. The [version index](index.md#40303) records GOG's offline/DRM-free distribution and Steam's listed DRM separately. Matching filenames or titles do not establish interchangeable executables, patches or saves.
 
-## [0324] Coverage and attribution
+## [40324] Coverage and attribution
 
 Capcom supplies the historical chronology, Famitsu publishes that material, and Capcom/GOG supply the modern storefront evidence. Other original Windows regions, PS1 digital editions and budget packages need further checks. Existing serial/revision and compatibility records remain scoped to their identified inputs.
 

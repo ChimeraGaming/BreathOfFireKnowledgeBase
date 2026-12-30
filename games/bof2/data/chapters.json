@@ -1,102 +1,102 @@
 [
   {
-    "id": "0000",
+    "id": "20000",
     "title": "Introduction",
     "path": "index.md",
     "status": "published"
   },
   {
-    "id": "0200",
+    "id": "20200",
     "title": "Resource Directory",
     "path": "resources/index.md",
     "status": "published"
   },
   {
-    "id": "0300",
+    "id": "20300",
     "title": "Game Versions",
     "path": "releases/index.md",
     "status": "published"
   },
   {
-    "id": "0400",
+    "id": "20400",
     "title": "Native Ports and Recompilations",
     "path": "native-ports/index.md",
     "status": "published"
   },
   {
-    "id": "0500",
+    "id": "20500",
     "title": "Disassembly and Source Research",
     "path": "decompilation/index.md",
     "status": "published"
   },
   {
-    "id": "0600",
+    "id": "20600",
     "title": "Technical Specifications",
     "path": "technical/index.md",
     "status": "published"
   },
   {
-    "id": "0700",
+    "id": "20700",
     "title": "File Formats",
     "path": "file-formats/index.md",
     "status": "published"
   },
   {
-    "id": "0900",
+    "id": "20900",
     "title": "Maps and World Data",
     "path": "maps/index.md",
     "status": "published"
   },
   {
-    "id": "1000",
+    "id": "21000",
     "title": "Graphics and Assets",
     "path": "assets/index.md",
     "status": "published"
   },
   {
-    "id": "1200",
+    "id": "21200",
     "title": "Combat",
     "path": "combat/index.md",
     "status": "published"
   },
   {
-    "id": "1300",
+    "id": "21300",
     "title": "Equipment and Items",
     "path": "items/index.md",
     "status": "published"
   },
   {
-    "id": "1900",
+    "id": "21900",
     "title": "Save Data",
     "path": "save-data/index.md",
     "status": "published"
   },
   {
-    "id": "2000",
+    "id": "22000",
     "title": "Text Commands and Dispatch",
     "path": "scripting/index.md",
     "status": "published"
   },
   {
-    "id": "2100",
+    "id": "22100",
     "title": "Modding",
     "path": "modding/index.md",
     "status": "published"
   },
   {
-    "id": "2200",
+    "id": "22200",
     "title": "Development Tools",
     "path": "tools/index.md",
     "status": "published"
   },
   {
-    "id": "2500",
+    "id": "22500",
     "title": "Research and Discoveries",
     "path": "research/index.md",
     "status": "published"
   },
   {
-    "id": "2900",
+    "id": "22900",
     "title": "Credits and References",
     "path": "credits/index.md",
     "status": "published"

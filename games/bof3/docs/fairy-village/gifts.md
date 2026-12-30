@@ -1,18 +1,18 @@
-# [1803] Gift Workers and Battle Counts
+# [31803] Gift Workers and Battle Counts
 
-Gift rewards use each worker's saved battle anchor. These notes extend the [short gift summary](mechanics.md#1829) with its full threshold table and surrounding callers. Source scope: Raúl Correia and contributors' USA PlayStation `SLUS-00422` reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. No original game or save was run.
+Gift rewards use each worker's saved battle anchor. These notes extend the [short gift summary](mechanics.md#31829) with its full threshold table and surrounding callers. Source scope: Raúl Correia and contributors' USA PlayStation `SLUS-00422` reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. No original game or save was run.
 
-[Counting](#1804) | [Reward windows](#1805) | [Worker anchors](#1806) | [Inventory failure](#1807) | [Data and checks](#1808) | [Community comparison](#1809) | [Gaps](#1810)
+[Counting](#31804) | [Reward windows](#31805) | [Worker anchors](#31806) | [Inventory failure](#31807) | [Data and checks](#31808) | [Community comparison](#31809) | [Gaps](#31810)
 
-## [1804] The counter advances on battle entry
+## [31804] The counter advances on battle entry
 
-`Game_UpdateField` increments the saved `u32 battle_count` when it handles `GAME_REQUEST_BATTLE`, after selecting the entrance mode and before the battle result exists. It is not a victory-award counter. Successful [escape](../combat/encounters-and-escape.md#1271) takes the reload/write-back route; the inspected result module does not subtract this increment. [Entry writer][entry], [result module][result].
+`Game_UpdateField` increments the saved `u32 battle_count` when it handles `GAME_REQUEST_BATTLE`, after selecting the entrance mode and before the battle result exists. It is not a victory-award counter. Successful [escape](../combat/encounters-and-escape.md#31271) takes the reload/write-back route; the inspected result module does not subtract this increment. [Entry writer][entry], [result module][result].
 
 This supports Vg65's [earlier player explanation][vg65] that escaped battles count. It does not make every world-map exclamation mark a counted battle: the increment belongs to the actual request branch. Complete scripted exceptions and replacement of state when an older save is loaded need separate treatment.
 
-The [inn's battle-record reader](fortune-and-records.md#1875) displays the same saved word used by gift anchors. [Fahl's resting streak](../characters/field-recovery.md#1121) is a different counter.
+The [inn's battle-record reader](fortune-and-records.md#31875) displays the same saved word used by gift anchors. [Fahl's resting streak](../characters/field-recovery.md#31121) is a different counter.
 
-## [1805] The full reward windows
+## [31805] The full reward windows
 
 The table below derives inclusive ranges from the source's 20 ascending minimum thresholds. At zero elapsed battles there is no reward. Category 0 means ordinary items; category 3 means accessories. The two IDs are kept separate because, for example, ordinary item 27 and accessory 27 identify different things. Every successful gift call requests **one** item. [Gift rows][table], [category and item IDs][ids], [grant][grant].
 
@@ -41,25 +41,25 @@ The table below derives inclusive ranges from the source's 20 ascending minimum 
 
 Thus Coupons require exactly 77 elapsed battles. At 78 the selected row returns to Swallow Eye; the source does not reserve a missed Coupons reward. Spirit Ring is the final row, beginning at 500. These are facts about this pinned table, not a tested equivalence across regions or PSP.
 
-## [1806] Progress belongs to a worker
+## [31806] Progress belongs to a worker
 
-The entry helper copies byte 5 of its UI record into the scene selection. `Fairy_GrantGift` uses that selected saved job's `progress_anchor`, rather than a shared room timer. Successful collection stamps only that job's anchor with the current battle count. Other workers can therefore remain on different reward windows. [Entry helper][start], [grant][grant], [job layout](state.md#1843).
+The entry helper copies byte 5 of its UI record into the scene selection. `Fairy_GrantGift` uses that selected saved job's `progress_anchor`, rather than a shared room timer. Successful collection stamps only that job's anchor with the current battle count. Other workers can therefore remain on different reward windows. [Entry helper][start], [grant][grant], [job layout](state.md#31843).
 
-Assignment changes stamp the moved job's anchor, while room-setting changes can reset matching jobs as described under [room settings](merchants.md#1886). Returning to the village is not itself the gift-reset write. Use the [job/actor mapping](jobs-and-names.md#1861) when distinguishing a saved worker from its visible actor.
+Assignment changes stamp the moved job's anchor, while room-setting changes can reset matching jobs as described under [room settings](merchants.md#31886). Returning to the village is not itself the gift-reset write. Use the [job/actor mapping](jobs-and-names.md#31861) when distinguishing a saved worker from its visible actor.
 
-## [1807] Inventory failure has its own message step
+## [31807] Inventory failure has its own message step
 
 The three handlers are Grant, End and Items Full. Grant starts the received-message path before calling `Item_Add`. A false return advances to step 2 without resetting the anchor; once the message request becomes idle, Items Full starts the full-inventory message and backs the step to End. End waits for idle before clearing the scene and resuming the actor. [Grant and continuations][flow], [handler table][steps].
 
 The item helper returns false for an existing stack already at 99 or when it cannot find a free slot for a new item. Here the requested quantity is one. A failed insertion preserves the anchor, but a later interaction can select another reward if additional battles have passed. [Inventory helper][add], [threshold selection][grant].
 
-## [1808] Data layout and calculation limits
+## [31808] Data layout and calculation limits
 
 `FairyGift` is four bytes: a `u16` minimum at offset 0, item index at 2 and category at 3. Its declared count is 20 and stride is `0x04`. These are source table records, not save offsets or a located disc span. [Structure][layout], [count/stride][constants].
 
 The grant function reads elapsed battles, the selected row and inventory results. It makes no direct roster-stat or RNG call. Its unsigned battle subtraction is not a validated range check for edited anchors. The selected grant path contains no port-specific alternate reward formula. The separate native vital-item guard in `Item_Add` is for category 4; the unmodified gift rows use only categories 0 and 3. This does not certify arbitrary edited categories or indices. [Grant][grant], [item helper][add], [IDs][ids].
 
-## [1809] Earlier reports agree in part and differ in part
+## [31809] Earlier reports agree in part and differ in part
 
 RRPG's [Japanese gift section][rrpg] lists the same narrow 7/77 windows and the 201/500 ring thresholds, and describes separate progress for each worker. Its localized names remain separate from the US source identifiers above.
 
@@ -69,13 +69,13 @@ u/guiguipvn's [original count report][report] instead gives Shaman's Ring after 
 
 A [later reply][later] by an account now shown as deleted reports still receiving Shaman's Ring beyond 396, then obtaining Spirit Ring at 500 or more. This supports the pinned Spirit Ring boundary, but supplies no identified revision, saved anchors or controlled count log. It is a separate report, not an amendment by u/guiguipvn.
 
-## [1810] Credits and remaining gaps
+## [31810] Credits and remaining gaps
 
 Raúl Correia and contributors supply the code and declarations. RRPG, Vg65, u/guiguipvn and the later deleted-account reply supply separately credited player accounts; Reddit hosts the discussions. The source paths below connect the gift interaction, ordinary rest helpers and saved counters. Arbitrary edited state, complete story callers and regional/PSP comparisons remain open.
 
-Other displayed records already have separate producer notes: [earned Zenny](casino.md#1898), [chests/search](../scripting/flags.md#2028) and [fishing sessions](../fishing/mechanics.md#1731). Their units should not be inferred from the inn's message labels.
+Other displayed records already have separate producer notes: [earned Zenny](casino.md#31898), [chests/search](../scripting/flags.md#32028) and [fishing sessions](../fishing/mechanics.md#31731). Their units should not be inferred from the inn's message labels.
 
-## [1811] The gift prompt selects setup chain 3, then callback 5
+## [31811] The gift prompt selects setup chain 3, then callback 5
 
 `Fairy_SetLabelRoomType7` gives every gift worker message selector `0xC003`. The high bit directs `Actor_StartMessage` to the area's setup-list entry `selector & 0x0FFF`, which is entry 3. This is a setup-chain index, not the gift scene mode or the callback index. [Worker label][giftLabel], [message entry][actorMessage].
 
@@ -83,17 +83,17 @@ The checked village area modules **175 through 185** give that entry two type-`0
 
 Once a message request is no longer active, `Actor_EndInteraction` dispatches a pending callback. The restored selector's `0x4000` bit chooses `Scene_DispatchObject`; table entry 5 is `func_801F1444`, identified by the overlay symbols as `Fairy_StartGiftScene`. That helper retains the actor, selects scene mode **21**, and uses byte 5 of the actor record as the selected saved-job index. The scene table then selects `Fairy_RunGiftScene`, whose first step is the grant routine. [Interaction completion][actorEnd], [scenario dispatch][dispatch], [object dispatch][objectDispatch], [callback and scene tables][sceneTables], [name/address mapping][symbols], [entry helper][start], [grant steps][steps].
 
-These are three separate selectors: setup **3**, callback **5**, scene **21**. No battle increment, reward roll or gift-anchor reset occurs in these selected dispatch helpers. Ordinary grant success still performs the per-worker reset described in [1806](#1806).
+These are three separate selectors: setup **3**, callback **5**, scene **21**. No battle increment, reward roll or gift-anchor reset occurs in these selected dispatch helpers. Ordinary grant success still performs the per-worker reset described in [31806](#31806).
 
-## [1812] Resting does not reset this gift count in the checked helpers
+## [31812] Resting does not reset this gift count in the checked helpers
 
-`Shop_RestoreParty(0)` handles camping and mode 1 handles inn recovery. Neither writes `battle_count` or any village job anchor. Its conditional streak reset concerns `master_battle_streak`, the separate Fahl counter. `Scene_RunInn` calls `Char_RebuildPartyStats` in its two sleep sequences; that routine handles joined characters, not village anchors. [Shop recovery][rest], [scene state machine][sceneRest], [character helper][partyRest], [rest callers and differences](../characters/field-recovery.md#1121).
+`Shop_RestoreParty(0)` handles camping and mode 1 handles inn recovery. Neither writes `battle_count` or any village job anchor. Its conditional streak reset concerns `master_battle_streak`, the separate Fahl counter. `Scene_RunInn` calls `Char_RebuildPartyStats` in its two sleep sequences; that routine handles joined characters, not village anchors. [Shop recovery][rest], [scene state machine][sceneRest], [character helper][partyRest], [rest callers and differences](../characters/field-recovery.md#31121).
 
 Thus a rest in these paths does not mean starting gift preparation again. Assignment changes, relevant room-setting changes and successful collection are distinct anchor writes. This does not settle every story-driven rest, village re-entry side effect or externally changed save.
 
-## [1813] Saving and loading carry both sides of the subtraction
+## [31813] Saving and loading carry both sides of the subtraction
 
-The saved `u32 battle_count` is at payload offset `0x754`. The 60 eight-byte job rows begin at `0xCF0`; each row's `u32 progress_anchor` is at row offset `+4`. Both belong to the same `0x10B0`-byte `SaveData`. `SAVE_BuildSlotImage` copies that entire block into the save image; `SAVE_RunLoadVerify` copies the same block back into `g_SaveBlockBytes`, an alias of the start of `g_SaveData`. [Save declarations][saveFields], [job layout](state.md#1843), [save writer][saveWriter], [load reader][loadReader], [alias][saveAlias], [copy length][saveLength].
+The saved `u32 battle_count` is at payload offset `0x754`. The 60 eight-byte job rows begin at `0xCF0`; each row's `u32 progress_anchor` is at row offset `+4`. Both belong to the same `0x10B0`-byte `SaveData`. `SAVE_BuildSlotImage` copies that entire block into the save image; `SAVE_RunLoadVerify` copies the same block back into `g_SaveBlockBytes`, an alias of the start of `g_SaveData`. [Save declarations][saveFields], [job layout](state.md#31843), [save writer][saveWriter], [load reader][loadReader], [alias][saveAlias], [copy length][saveLength].
 
 For an accepted save, this path restores the saved battle count **and** saved worker anchors. Unsaved post-save battles are therefore absent from this stored gift history. This is a source-defined serialization relationship, not a tested memory-card export or a guarantee about later area-entry calculations. Frame, payload and editor origins remain separate in the [save reference](../save-data/index.md).
 

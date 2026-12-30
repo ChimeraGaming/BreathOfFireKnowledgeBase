@@ -1,8 +1,8 @@
-# [0000] Introduction
+# [20000] Introduction
 
 A technical reference for Breath of Fire II, maintained by ChimeraGaming. This guide brings together existing disassembly, ROM tables, save layouts, translations, randomizers and tools. Most exact ROM offsets currently concern the USA SNES release. GBA information has its own scope.
 
-## [0001] Guide index
+## [20001] Guide index
 
 | Topic | Start here |
 | --- | --- |
@@ -18,7 +18,7 @@ A technical reference for Breath of Fire II, maintained by ChimeraGaming. This g
 
 The [master index](master-index.md) lists every published chapter. [Search](search.md) accepts section numbers, filenames, addresses, project names and authors.
 
-## [0002] Evidence boundaries
+## [20002] Evidence boundaries
 
 A source observation describes inspected code or documentation. An author report describes an upstream experiment. No retail ROM, save, patch, editor or port was run for this guide. A build of this website checks the documentation, not game behavior.
 

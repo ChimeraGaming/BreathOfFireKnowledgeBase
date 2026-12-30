@@ -1,8 +1,8 @@
-# [0300] Game Versions and Service History
+# [60300] Game Versions and Service History
 
 Windows, Android and iOS joined the Japanese online service on different dates. Announced targets and test periods should not be used as final release dates.
 
-## [0301] Service timeline
+## [60301] Service timeline
 
 | Date | Event | Evidence |
 | --- | --- | --- |
@@ -17,17 +17,17 @@ Windows, Android and iOS joined the Japanese online service on different dates. 
 
 Times follow the Japanese service announcements, expressed here as Japan Standard Time, UTC+9. These are service milestones, not verified executable build timestamps.
 
-## [0302] Dated coverage matters
+## [60302] Dated coverage matters
 
 The July developer interview describes easier early dragon transformation and rebalanced story chapters 1-3 alongside the iOS launch. Those changes should not be read back into September 2015 or February 2016 test reports. [笹本勇人 interviewing 清川一郎](https://games.app-liv.jp/archives/153084/).
 
 The [selected update chronology](updates.md) adds March/April/May/October implementation reporting, including the Ver.1.1 label. The three platform records retain unknown client revisions, executable names and file layouts. COG's later launch is an account/service route, not evidence of a new operating-system platform or a verified DMM-to-COG save transfer.
 
-## [0303] What closure establishes
+## [60303] What closure establishes
 
 The preserved notice says play would stop and saved data would disappear with service termination. It also expected the application to display refund instructions afterward. Therefore ending gameplay does not mean the client could never launch a screen. No current offline continuation is established by these records. [Closure Q&A, reproduced by ねんね太郎](https://www.inside-games.jp/article/2017/07/27/108809.html).
 
-## [0304] Announcement and development history
+## [60304] Announcement and development history
 
 | Report date | Announced target or change |
 | --- | --- |
@@ -38,7 +38,7 @@ The preserved notice says play would stop and saved data would disappear with se
 
 These targets were superseded by the actual service dates above. The verified regional records remain Japanese; no additional regional launch is established in this guide. Client version strings and a complete patch-by-patch history remain unknown.
 
-## [0305] Platform records
+## [60305] Platform records
 
 <!-- releases -->
 

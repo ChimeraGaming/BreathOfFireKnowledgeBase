@@ -1,12 +1,12 @@
-# [0702] EMI Containers
+# [30702] EMI Containers
 
 An EMI file is a table followed by aligned payloads. The table tells the loader how to handle each payload; the filename alone does not identify the payload's format. This description follows the USA PlayStation `SLUS-00422` reconstruction at commit `b88c9bb` and the inspected upstream parser at `70d1009`.
 
-## [0703] Scope and byte order
+## [30703] Scope and byte order
 
 Multi-byte header and directory fields are little-endian. The recovered `EMIArchiveHeader` and `EMITocEntry` declarations assert their sizes and field positions. The upstream wiki reports the same layout across 880 USA archives. That corpus result is attributed upstream evidence, not a corpus read performed by this knowledge base. [Source: recovered EMI declarations](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/emi.h).
 
-## [0704] Header
+## [30704] Header
 
 | File offset | Size | Type | Meaning |
 | --- | ---: | --- | --- |
@@ -16,7 +16,7 @@ Multi-byte header and directory fields are little-endian. The recovered `EMIArch
 
 The fixed header is `0x10` bytes. Directory rows begin immediately after it. The signature identifies the container structure; it does not prove the game, region, revision, file provenance or payload safety.
 
-## [0705] Directory rows
+## [30705] Directory rows
 
 Each row occupies `0x10` bytes. Row `i` begins at `0x10 + i * 0x10`.
 
@@ -30,7 +30,7 @@ Each row occupies `0x10` bytes. Row `i` begins at `0x10 + i * 0x10`.
 
 The load argument is a CPU destination for some types, a packed GPU upload descriptor for type 3, and a bank selector for several sound-related types. Label it **load argument** until the entry type has been interpreted. The cached word is not an archive checksum. [Source: `EMITocEntry`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/emi.h).
 
-## [0706] Payload offsets
+## [30706] Payload offsets
 
 The first payload begins at file offset `0x800`. Later payload offsets are derived from earlier lengths; the directory does not store a separate file offset.
 
@@ -47,7 +47,7 @@ For a synthetic example, lengths `5` and `3` place payloads at `0x800` and `0x10
 
 The header and complete directory must fit before `0x800`. With a 16-byte header and 16-byte rows, at most 127 rows fit this layout. This is a container-layout limit for the described profile, not a universal limit on game resources or a claim that an expanded loader could never use another format. [Source: inspected `Archive::read_table`](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/src/emi.rs).
 
-## [0707] Entry types
+## [30707] Entry types
 
 | Type | Loader operation | Load-argument interpretation |
 | ---: | --- | --- |
@@ -63,7 +63,7 @@ The header and complete directory must fit before `0x800`. With a 16-byte header
 
 Values 4 and 5 are internal loader states rather than observed USA table entry types. A structural inspector can still report an unknown type numerically without executing it. The local format documentation does not require decoding or playing any audio. [Source: entry and loader-state declarations](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/emi.h), [upstream container observations](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/emi.md).
 
-## [0708] Structural checks and USA-profile checks
+## [30708] Structural checks and USA-profile checks
 
 These checks answer different questions:
 
@@ -82,7 +82,7 @@ The upstream generic parser checks header, signature, table and payload bounds. 
 
 The wiki reports `0x2E` fill between the directory and first payload, `0x5F` between payloads, and exact end-of-file after the final payload for the USA corpus. Keep these observations distinct from the minimum structure needed to enumerate entries. [Sources: parser bounds](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/src/emi.rs), [reported fill profile](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/emi.md).
 
-## [0709] Finding a map payload
+## [30709] Finding a map payload
 
 The [compression reference](compression.md) follows the type-1 stream separately from packed-image LZSS. The same type number can belong to a different enclosing record.
 
@@ -90,7 +90,7 @@ For the documented USA area archives, locate the type-0 payload whose load argum
 
 The runtime address is not the file offset. First derive the payload's archive-relative range from the directory; then interpret the bytes inside that range. An area archive may also contain executable code, graphics and sound data. An inspector must enumerate them without loading them into the host process or executing any entry.
 
-## [0710] Source and reuse boundaries
+## [30710] Source and reuse boundaries
 
 The recovered declaration file belongs to the decompilation's contributor-licensed source. The Tools tree has conflicting license markers: the generic EMI source says `SPDX-License-Identifier: MIT`, while the same revision's crate `LICENSE` contains `LicenseRef-MITNC-1.0`. That source marker is not sufficient evidence for importing the implementation under ordinary MIT terms. This chapter describes factual layout observations and copies no parser code. [Inspected crate license](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/LICENSE).
 

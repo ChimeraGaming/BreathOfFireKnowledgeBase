@@ -1,14 +1,14 @@
-# [2540] Research coverage and gaps
+# [32540] Research coverage and gaps
 
 Reviewed on 2026-12-30 UTC. This project documents and consolidates existing knowledge. The III survey contains inspected resources and scoped source findings; it is not an exhaustive catalog of every project, release, guide, forum or mechanic.
 
 This page covers Breath of Fire III. The other four games have separate guides and research registers. Offsets and mechanics remain specific to their documented game and release.
 
-## [2541] Source references
+## [32541] Source references
 
 The [technical projects](technical-audit.md) and [community sources](community-audit.md) record inspected code, progress reports, guides and discussions. Dated candidate records preserve redirects, inaccessible pages and unresolved leads. A failed request does not establish that a project is permanently unavailable.
 
-## [2542] Source-domain coverage
+## [32542] Source-domain coverage
 
 | Source area | What was searched or inspected | Remaining work |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ The [technical projects](technical-audit.md) and [community sources](community-a
 
 These searches used multiple targeted questions and followed references found in readable source material. They do not establish that every result page, archive snapshot or forum has been exhausted. Each inaccessible destination remains a dated observation, not proof of permanent disappearance.
 
-## [2543] Resource categories
+## [32543] Resource categories
 
 The [directory](../resources/index.md) filters categories represented by actual reviewed records. It does not fill missing categories with empty entries or unverified links.
 
@@ -47,7 +47,7 @@ The [directory](../resources/index.md) filters categories represented by actual 
 | Community discussions and historical resources | Relevant readable posts, interviews, catalogs and release notes are credited. Current maintenance, historical publication and verification confidence are separate concepts. |
 | Archived resources | Historical and read-only leads exist, but a historical date alone does not prove an archived or discontinued project status. Unreadable archive targets remain in the internal ledger. |
 
-## [2544] Release and mechanic boundaries
+## [32544] Release and mechanic boundaries
 
 Each [release record](../releases/index.md) retains the same fields, including explicit unknown values and notes about conflicts. US input revision labels from an existing randomizer are upstream requirements; the audit did not independently reproduce their image hashes. A shared serial does not prove that revisions, offsets or patches are interchangeable.
 
@@ -57,7 +57,7 @@ Fairy Village has source-traced food, upkeep, timing, construction and random-ou
 
 [Encounters and escape](../combat/encounters-and-escape.md) now traces movement pace, retained thresholds, placement retries and the different enemy-speed reads in matching and native builds. Final encounter frequencies, the original memory values used by shifted escape reads and reported formation-based encounter suppression still need reproduction.
 
-## [2545] Next evidence deliverables
+## [32545] Next evidence deliverables
 
 1. Resolve disputed retail dates with original-publisher or market-specific publication records; preserve conflicting evidence.
 2. Extend village source traces where fields, callers, random draws or reported regional behavior remain unresolved.

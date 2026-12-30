@@ -1,33 +1,188 @@
 [
-  {"id":"0000","title":"Introduction","path":"index.md","status":"published"},
-  {"id":"0100","title":"Game Information","path":"game-information/index.md","status":"published"},
-  {"id":"0200","title":"Resource Directory","path":"resources/index.md","status":"published"},
-  {"id":"0300","title":"Game Versions","path":"releases/index.md","status":"published"},
-  {"id":"0400","title":"Native Ports and Recompilations","path":"native-ports/index.md","status":"published"},
-  {"id":"0500","title":"Decompilation","path":"decompilation/index.md","status":"published"},
-  {"id":"0600","title":"Technical Specifications","path":"technical/index.md","status":"published"},
-  {"id":"0700","title":"File Formats","path":"file-formats/index.md","status":"published"},
-  {"id":"0800","title":"Game Engine","path":"engine/index.md","status":"published"},
-  {"id":"0900","title":"Maps and World Data","path":"maps/index.md","status":"published"},
-  {"id":"1000","title":"Graphics and Assets","path":"assets/index.md","status":"published"},
-  {"id":"1100","title":"Characters","path":"characters/index.md","status":"published"},
-  {"id":"1200","title":"Combat","path":"combat/index.md","status":"published"},
-  {"id":"1300","title":"Equipment and Items","path":"items/index.md","status":"published"},
-  {"id":"1400","title":"Enemies and Bosses","path":"enemies/index.md","status":"published"},
-  {"id":"1500","title":"Dragon Transformations","path":"dragons/index.md","status":"published"},
-  {"id":"1600","title":"Masters","path":"masters/index.md","status":"published"},
-  {"id":"1700","title":"Fishing","path":"fishing/index.md","status":"published"},
-  {"id":"1800","title":"Fairy Village","path":"fairy-village/index.md","status":"published"},
-  {"id":"1900","title":"Save Data","path":"save-data/index.md","status":"published"},
-  {"id":"2000","title":"Events and Scripting","path":"scripting/index.md","status":"published"},
-  {"id":"2100","title":"Modding","path":"modding/index.md","status":"published"},
-  {"id":"2200","title":"Development Tools","path":"tools/index.md","status":"published"},
-  {"id":"2300","title":"Existing Applications","path":"applications/index.md","status":"published"},
-  {"id":"2400","title":"Walkthroughs","path":"walkthroughs/index.md","status":"published"},
-  {"id":"2500","title":"Research and Discoveries","path":"research/index.md","status":"published"},
-  {"id":"2600","title":"Known Limitations","path":"limitations/index.md","status":"published"},
-  {"id":"2700","title":"Community Resources","path":"community/index.md","status":"published"},
-  {"id":"2800","title":"Frequently Asked Questions","path":"faq/index.md","status":"published"},
-  {"id":"2900","title":"Credits and References","path":"credits/index.md","status":"published"},
-  {"id":"3000","title":"Revision History","path":"revisions/index.md","status":"published"}
+  {
+    "id": "30000",
+    "title": "Introduction",
+    "path": "index.md",
+    "status": "published"
+  },
+  {
+    "id": "30100",
+    "title": "Game Information",
+    "path": "game-information/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30200",
+    "title": "Resource Directory",
+    "path": "resources/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30300",
+    "title": "Game Versions",
+    "path": "releases/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30400",
+    "title": "Native Ports and Recompilations",
+    "path": "native-ports/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30500",
+    "title": "Decompilation",
+    "path": "decompilation/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30600",
+    "title": "Technical Specifications",
+    "path": "technical/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30700",
+    "title": "File Formats",
+    "path": "file-formats/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30800",
+    "title": "Game Engine",
+    "path": "engine/index.md",
+    "status": "published"
+  },
+  {
+    "id": "30900",
+    "title": "Maps and World Data",
+    "path": "maps/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31000",
+    "title": "Graphics and Assets",
+    "path": "assets/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31100",
+    "title": "Characters",
+    "path": "characters/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31200",
+    "title": "Combat",
+    "path": "combat/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31300",
+    "title": "Equipment and Items",
+    "path": "items/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31400",
+    "title": "Enemies and Bosses",
+    "path": "enemies/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31500",
+    "title": "Dragon Transformations",
+    "path": "dragons/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31600",
+    "title": "Masters",
+    "path": "masters/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31700",
+    "title": "Fishing",
+    "path": "fishing/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31800",
+    "title": "Fairy Village",
+    "path": "fairy-village/index.md",
+    "status": "published"
+  },
+  {
+    "id": "31900",
+    "title": "Save Data",
+    "path": "save-data/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32000",
+    "title": "Events and Scripting",
+    "path": "scripting/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32100",
+    "title": "Modding",
+    "path": "modding/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32200",
+    "title": "Development Tools",
+    "path": "tools/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32300",
+    "title": "Existing Applications",
+    "path": "applications/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32400",
+    "title": "Walkthroughs",
+    "path": "walkthroughs/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32500",
+    "title": "Research and Discoveries",
+    "path": "research/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32600",
+    "title": "Known Limitations",
+    "path": "limitations/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32700",
+    "title": "Community Resources",
+    "path": "community/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32800",
+    "title": "Frequently Asked Questions",
+    "path": "faq/index.md",
+    "status": "published"
+  },
+  {
+    "id": "32900",
+    "title": "Credits and References",
+    "path": "credits/index.md",
+    "status": "published"
+  },
+  {
+    "id": "33000",
+    "title": "Revision History",
+    "path": "revisions/index.md",
+    "status": "published"
+  }
 ]

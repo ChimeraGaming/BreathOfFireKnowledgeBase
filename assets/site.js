@@ -1,7 +1,19 @@
 const script = document.querySelector('script[data-base]');
 const base = script.dataset.base;
 function revealAnchorDetails(){
-  let target;try{target=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return;}
+  let target;
+  try{
+    const id=decodeURIComponent(location.hash.slice(1)),game=document.body.dataset.game?.match(/^bof([1-6])$/)?.[1];
+    target=document.getElementById(id);
+    if(!target&&game&&/^\d{4}$/.test(id)){
+      const updated=String(Number(game)*10000+Number(id));
+      target=document.getElementById(updated);
+      if(target){
+        const url=new URL(location.href);url.hash=updated;history.replaceState(null,'',url);
+        const destination=target;requestAnimationFrame(()=>destination.scrollIntoView());
+      }
+    }
+  }catch{return;}
   if(target?.tagName==='DETAILS')target.open=true;
   const parent=target?.closest('details');if(parent)parent.open=true;
 }
@@ -64,10 +76,57 @@ if(artworkRegion){
   document.addEventListener('error',event=>{if(event.target.tagName==='IMG'&&event.target.closest('[data-game-card]'))artworkFailed(event.target);},true);
   for(const img of document.querySelectorAll('[data-game-card] img'))if(img.complete&&!img.naturalWidth)artworkFailed(img);
 }
+function revealCurrentNavigation(link){
+  if(!link||!navigation?.open||matchMedia('(max-width: 760px)').matches)return;
+  const bounds=navigation.getBoundingClientRect(),row=link.getBoundingClientRect();
+  const heading=navigation.querySelector(':scope > summary').getBoundingClientRect().height;
+  if(row.top<bounds.top+heading+8)navigation.scrollTop+=row.top-(bounds.top+heading+8);
+  else if(row.bottom>bounds.bottom-8)navigation.scrollTop+=row.bottom-(bounds.bottom-8);
+}
 if (navigation) {
+  document.body.classList.add('has-guide-navigation');
   const narrowNavigation = matchMedia('(max-width: 760px)');
   navigation.open = !narrowNavigation.matches;
   narrowNavigation.addEventListener('change', event => {navigation.open = !event.matches;});
+  navigation.addEventListener('click', event => {
+    const link=event.target.closest('nav a');
+    if(!link||!narrowNavigation.matches)return;
+    navigation.open=false;
+    const targetURL=new URL(link.href,location.href);
+    if(targetURL.pathname===location.pathname&&targetURL.hash)setTimeout(()=>{
+      const target=document.getElementById(decodeURIComponent(targetURL.hash.slice(1)));
+      if(target){target.tabIndex=-1;target.focus({preventScroll:true});}
+    },0);
+  });
+  requestAnimationFrame(()=>revealCurrentNavigation(navigation.querySelector('[aria-current]')));
+}
+if(document.body.classList.contains('complete-guide')){
+  const sections=[...document.querySelectorAll('.guide-chapter[data-chapter]')];
+  const links=[...document.querySelectorAll('.sidebar nav[aria-label="Chapters"] a')];
+  let scrollRequest=0;
+  let previousChapter=null;
+  function updateGuidePosition(){
+    scrollRequest=0;
+    let current=null;
+    for(const section of sections){
+      if(section.getBoundingClientRect().top>Math.min(180,innerHeight*.25))break;
+      current=section.dataset.chapter;
+    }
+    for(const link of links){
+      if(new URL(link.href,location.href).hash===`#${current}`)link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+    if(current!==previousChapter){
+      revealCurrentNavigation(links.find(link=>link.hasAttribute('aria-current')));
+      previousChapter=current;
+    }
+  }
+  function scheduleGuidePosition(){if(!scrollRequest)scrollRequest=requestAnimationFrame(updateGuidePosition);}
+  addEventListener('scroll',scheduleGuidePosition,{passive:true});
+  addEventListener('resize',scheduleGuidePosition);
+  addEventListener('hashchange',scheduleGuidePosition);
+  document.addEventListener('toggle',scheduleGuidePosition,true);
+  scheduleGuidePosition();
 }
 let printDetails=[];
 window.addEventListener('beforeprint',()=>{printDetails=[...document.querySelectorAll('details')].map(element=>({element,open:element.open}));printDetails.forEach(({element})=>{element.open=true;});});

@@ -1,8 +1,8 @@
-# [2900] Credits and References
+# [62900] Credits and References
 
 The guide summarizes existing documents in original prose. Original researchers, developers and writers retain credit.
 
-## [2901] Authors and hosts
+## [62901] Authors and hosts
 
 <!-- credits -->
 
@@ -18,7 +18,7 @@ Sal Romano supplies the early Gematsu announcement. The Internet Archive supplie
 
 kuma wrote Inside's February 2016 system summary. 箭本進一 also wrote the February event report; the presentation figures belong to Capcom's speakers, separately from the writer's play observations. [Skill and transformation references](../combat/skills-and-transformation.md).
 
-## [2902] Rights and scope
+## [62902] Rights and scope
 
 Linked articles, game images, dialogue and software retain their owners' rights. No reuse license was established for these articles. Source links do not license copying their full text or game content. The resource records state each inspected scope and access limitation.
 

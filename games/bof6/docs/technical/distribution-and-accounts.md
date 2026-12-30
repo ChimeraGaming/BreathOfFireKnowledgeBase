@@ -1,8 +1,8 @@
-# [0620] Distribution IDs and Account Boundaries
+# [60620] Distribution IDs and Account Boundaries
 
 Contemporary pages preserve store identifiers and account instructions without identifying a particular client executable or build.
 
-## [0621] Store links identify listings, not binary revisions
+## [60621] Store links identify listings, not binary revisions
 
 | Platform | Identifier in the preserved link | Evidence |
 | --- | --- | --- |
@@ -11,21 +11,21 @@ Contemporary pages preserve store identifiers and account instructions without i
 
 The article HTML retains these destination URLs. They do not establish an Android manifest version, iOS bundle identifier, engine, executable name or hash. Both store URLs returned HTTP 404 during the December 30, 2026 header check. No client was retrieved.
 
-## [0622] The earlier test's COG account was not the later DMM requirement
+## [60622] The earlier test's COG account was not the later DMM requirement
 
 ちゅーやん's December 25, 2015 ASCII report reproduces the official account notice: participants in the previous COG test were asked to prepare a DMM account for the forthcoming test. The report separately says the February public-test progress could carry into formal service. That is not a promise to transfer the earlier COG test's character or to migrate between the later production providers. [Contemporary report and reproduced notice][ascii].
 
-The [February interview](index.md#0602) supplies the separate mobile/Windows linkage rules. The [August 2016 COG route](../versions/index.md#0301) is a later event, not the 2015 test account being reopened by this December notice.
+The [February interview](index.md#60602) supplies the separate mobile/Windows linkage rules. The [August 2016 COG route](../versions/index.md#60301) is a later event, not the 2015 test account being reopened by this December notice.
 
-## [0623] Character ID was a separate service-facing identifier
+## [60623] Character ID was a separate service-facing identifier
 
 GAPSIS's July 28, 2017 closure report identifies the displayed friend code as the character ID requested for the historical refund procedure. It locates that code under the home screen's Friends and Add Friend menus. This distinguishes a character-facing code from a DMM/COG login or store product ID; it does not reveal its generation or server-storage format. [GAPSIS editorial report][gapsis].
 
-The reported procedure belongs to the closed service and its [published refund period](../versions/index.md#0301). It is not a current account-recovery route.
+The reported procedure belongs to the closed service and its [published refund period](../versions/index.md#60301). It is not a current account-recovery route.
 
-## [0624] Requirements and compatibility remain incomplete
+## [60624] Requirements and compatibility remain incomplete
 
-The [dated mobile requirements](client-and-requirements.md#0613) remain source-specific. A later directory's Windows labels, size and version field do not replace an original requirement notice or a verified binary revision. Exact Windows CPU/GPU requirements, client filenames, final iOS exclusions and provider-transfer rules still need stronger evidence.
+The [dated mobile requirements](client-and-requirements.md#60613) remain source-specific. A later directory's Windows labels, size and version field do not replace an original requirement notice or a verified binary revision. Exact Windows CPU/GPU requirements, client filenames, final iOS exclusions and provider-transfer rules still need stronger evidence.
 
 [Technical specifications](index.md) | [Update chronology](../versions/updates.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 

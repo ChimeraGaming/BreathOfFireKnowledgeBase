@@ -1,16 +1,16 @@
-# [1300] Equipment and Items
+# [21300] Equipment and Items
 
 Selected original USA SNES consumers from rages4calm's disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe. Offsets are headerless file offsets unless prefixed CPU or WRAM. These notes do not cover every item or the GBA port.
 
-Contents: [inventory](#1301), [records](#1302), [equipment](#1303), [weight](#1304), [prices](#1305), [money](#1306), [community notes](#1307), [gaps](#1308).
+Contents: [inventory](#21301), [records](#21302), [equipment](#21303), [weight](#21304), [prices](#21305), [money](#21306), [community notes](#21307), [gaps](#21308).
 
-## [1301] Bag words and empty entries
+## [21301] Bag words and empty entries
 
 code_03B613 scans 48 two-byte entries at WRAM $7E:5060 through $7E:50BF. It checks the low nibble of each entry's high byte and clears both bytes when that nibble is zero. A stale low-byte item ID alone is therefore insufficient evidence that the party owns an item. [Cleanup loop](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7447).
 
 The equipment-list filter code_039A6C reads the low byte as the item ID and the high byte's upper nibble as a category selector. The price routine separately takes quantity from the high byte's low nibble. These consumers establish distinct index, category and count fields. They do not establish that every four-bit quantity is a valid normal stack size. [List filter](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L3876), [quantity read](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16742).
 
-## [1302] Table fields and category construction
+## [21302] Table fields and category construction
 
 The catalogue identifies 256 sixteen-byte item rows at 0x70000. code_03B606 masks an item index to eight bits and multiplies it by sixteen. code_03F8B1 reads at most eight name bytes and stops earlier at zero. The table fields relevant here are:
 
@@ -20,14 +20,14 @@ The catalogue identifies 256 sixteen-byte item rows at 0x70000. code_03B606 mask
 | +$0A | 2 | Description pointer |
 | +$0C | 1 | Target/use/restriction switches |
 | +$0D | 1 | Equip mask |
-| +$0E | 1 | Catalogue power field; [battle retention input](../combat/action-use.md#1255) for the selected item-use path |
-| +$0F | 1 | Weight/type bits; a separate [battle effect selector](../combat/action-use.md#1257) masks its low five bits |
+| +$0E | 1 | Catalogue power field; [battle retention input](../combat/action-use.md#21255) for the selected item-use path |
+| +$0F | 1 | Weight/type bits; a separate [battle effect selector](../combat/action-use.md#21257) masks its low five bits |
 
 Sources: [structure legend](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/STRUCTS.md), [index helper](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7435), [name reader](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16981).
 
 code_03B83B constructs high-byte category/count values by item ID: below $5C gives $01; $5C through $B2 gives $11; $B3 and above gives $21. This path does not read a standalone item-type byte at +$0A. Painsong's older schema labels +$0A as itemtype and the next byte unknown, while the later catalogue describes a two-byte pointer. Keep that naming difference visible. [Category construction](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7757), [abyssonym's schema](https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/item_table.txt).
 
-## [1303] Equip permission uses a positive mask match
+## [21303] Equip permission uses a positive mask match
 
 After its category and type tests, code_039A6C intersects record +$0D with the selected character mask at direct-page $34. A zero intersection rejects the item; a nonzero intersection returns carry clear. This is a positive permission test. The I reader's exclusion-mask convention must not be carried into II.
 
@@ -35,13 +35,13 @@ For one branch, the filter compares record +$0F's upper two bits against the req
 
 The catalogue's character equipment words occupy +$16 weapon, +$18 shield, +$1A armor, +$1C helmet and +$1E/+$20 accessories. These are character-record-relative offsets, not bag positions or ROM item fields. [Character structure](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/STRUCTS.md).
 
-## [1304] Weight shares a byte with type information
+## [21304] Weight shares a byte with type information
 
 code_03B528 masks record +$0F with $3F before adding weight. Treating the entire byte as weight would include its equipment-type bits. The accumulator saturates at 255 on an eight-bit carry.
 
-code_03B511 feeds this loop the shield, armor and helmet words. The weapon is not an input to that particular loop. code_03B4EE later subtracts the accumulated weight from derived agility and floors underflow to zero. Accessory changes and union bonuses have separate consumers, so this does not replace a complete ACT calculation. [Weight accumulation](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7292), [subtraction](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7270), [union reference](../combat/shaman-union.md#1244).
+code_03B511 feeds this loop the shield, armor and helmet words. The weapon is not an input to that particular loop. code_03B4EE later subtracts the accumulated weight from derived agility and floors underflow to zero. Accessory changes and union bonuses have separate consumers, so this does not replace a complete ACT calculation. [Weight accumulation](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7292), [subtraction](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7270), [union reference](../combat/shaman-union.md#21244).
 
-## [1305] Resale halves each unit before multiplying
+## [21305] Resale halves each unit before multiplying
 
 code_03F6DA selects full price; code_03F6DD selects the halved-price path. Both read the unsigned 16-bit base price at row +8 and multiply it by quantity q from the packed word.
 
@@ -52,19 +52,19 @@ The shift occurs before multiplication. For an illustrative base price 3 and qua
 
 The caller at loc_03EDA2 checks the item's restriction predicate before requesting the half-price display. code_03B664 rejects record +$0C bit 7, consistent with Painsong's cant_be_sold label. A price field by itself does not make an item sellable. [Price entries](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16716), [restricted sale path](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L15315), [predicate](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7494).
 
-## [1306] Party-money addition has an explicit cap
+## [21306] Party-money addition has an explicit cap
 
 code_03F7A4 adds a 24-bit amount to WRAM $7E:504A-$7E:504C. It clamps carry overflow or a result of at least $989680 to $98967F, which is 9,999,999. This is an original addition consumer, whereas the save editor's 999,999 limit is an interface constraint.
 
-code_03F807 subtracts a 24-bit amount in temporary work first. When funds are insufficient it returns before storing the result to party-money RAM. These observations do not establish the bank reserve's cap or prove that every other money-writing path enforces the same limit. [Addition and subtraction](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16833), [save editor limits](../save-data/index.md#1905).
+code_03F807 subtracts a 24-bit amount in temporary work first. When funds are insufficient it returns before storing the result to party-money RAM. These observations do not establish the bank reserve's cap or prove that every other money-writing path enforces the same limit. [Addition and subtraction](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L16833), [save editor limits](../save-data/index.md#21905).
 
-## [1307] Existing community explanation
+## [21307] Existing community explanation
 
 Fionordequester's [forum notes](https://archive.vg-resource.com/thread-38347.html) credit Nitrodon and Ben Siron. Arceor_Koga's [related Reddit post and comments](https://www.reddit.com/r/breathoffire/comments/k46n69/walkthrough_the_fire_flames_with_breath_of_fire/) supply another text version. They cover the retranslation, including abnormal equipment reports. Exact patch identity and numeric glitch explanations remain unverified here. Linked videos were not used.
 
-## [1308] Remaining item questions
+## [21308] Remaining item questions
 
-The [battle item-use reference](../combat/action-use.md#1254) traces selected reservation, retention and cleanup paths. Row +$0E controls the retention decision at that entry, so the catalogue's power label is not a universal meaning for every item consumer. Normal stack limits, all reservation callers, complete item-effect dispatch, bank/storage behavior, invalid equipment paths and regional differences remain open. No complete catalogue or runtime test is implied by a sixteen-byte record definition.
+The [battle item-use reference](../combat/action-use.md#21254) traces selected reservation, retention and cleanup paths. Row +$0E controls the retention decision at that entry, so the catalogue's power label is not a universal meaning for every item consumer. Normal stack limits, all reservation callers, complete item-effect dispatch, bank/storage behavior, invalid equipment paths and regional differences remain open. No complete catalogue or runtime test is implied by a sixteen-byte record definition.
 
 The disassembly is GPL-3.0 and Painsong has no established top-level license in the inspected scope. These original summaries do not redistribute their code or game data.
 

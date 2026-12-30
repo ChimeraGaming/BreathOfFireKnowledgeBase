@@ -1,18 +1,18 @@
-# [1220] Original Escape Calculation
+# [21220] Original Escape Calculation
 
 This traces the USA SNES instructions in rages4calm's disassembly at `4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe`. Work offsets use the battle dispatcher's direct-page base `$0F00`; absolute and long addresses are identified separately. No battle or native port was run. [Dispatcher setup][entry].
 
-Contents: [caller](#1221), [averages](#1222), [base rates](#1223), [condition input](#1224), [HP input](#1225), [final test](#1226), [earlier research](#1227), [limits](#1228).
+Contents: [caller](#21221), [averages](#21222), [base rates](#21223), [condition input](#21224), [HP input](#21225), [final test](#21226), [earlier research](#21227), [limits](#21228).
 
-## [1221] The whole-party command can bypass the roll
+## [21221] The whole-party command can bypass the roll
 
-The [previously traced command path](action-outcomes.md#1214) reaches `code_023B40`. With `$F0` bit 7 set, or `$F0 == 0` and `$2D` bit `$20` set, it selects substate `$0A` without calling the calculation. A nonzero `$F0` with bit 7 clear follows the other continuation. Only the remaining case calls `code_0244AA`: zero takes the ordinary continuation; nonzero selects `$0A`. [Caller][caller].
+The [previously traced command path](action-outcomes.md#21214) reaches `code_023B40`. With `$F0` bit 7 set, or `$F0 == 0` and `$2D` bit `$20` set, it selects substate `$0A` without calling the calculation. A nonzero `$F0` with bit 7 clear follows the other continuation. Only the remaining case calls `code_0244AA`: zero takes the ordinary continuation; nonzero selects `$0A`. [Caller][caller].
 
-Both sequences visit the four [unused-item return handlers](action-outcomes.md#1214). The `$0A` sequence later reaches `code_023BCB`, writes substate `$14`, and gives eligible party actors state `$10`. `code_023BDA` waits for absolute byte `$0095` to become zero, then sets outcome `$F1` bit `$10` and calls the battle continuation. This establishes one producer of that outcome bit, not every writer of `$F1`. [Continuation][success].
+Both sequences visit the four [unused-item return handlers](action-outcomes.md#21214). The `$0A` sequence later reaches `code_023BCB`, writes substate `$14`, and gives eligible party actors state `$10`. `code_023BDA` waits for absolute byte `$0095` to become zero, then sets outcome `$F1` bit `$10` and calls the battle continuation. This establishes one producer of that outcome bit, not every writer of `$F1`. [Continuation][success].
 
 Nintendo's Japanese Virtual Console instructions describe the player command as withdrawal and warn that failure gives the opposition a turn. This official player reference does not establish shared Japanese/USA addresses. [Nintendo instructions][nintendo].
 
-## [1222] Party and enemy averages use different predicates
+## [21222] Party and enemy averages use different predicates
 
 `code_0244AA` computes two word sums and calls the unsigned division helper for each. The helper returns the integer quotient at absolute `$0004`. [Calculation][average], [division][divide].
 
@@ -23,9 +23,9 @@ Nintendo's Japanese Virtual Console instructions describe the player command as 
 
 The sixth-enemy branch really repeats `$1666`, rather than reading `$16E6`. Six occupied slots can therefore count the fifth slot's Agility twice. Not every formation uses six slots or has different values in those two fields. [Sixth-slot read][sixth].
 
-The [live-field reference](index.md#1201) identifies `+$66` as Agility. The exact word predicates above must not be replaced with a universal HP test. Empty-party and zero-divisor reachability remain separate questions.
+The [live-field reference](index.md#21201) identifies `+$66` as Agility. The exact word predicates above must not be replaced with a universal HP test. Empty-party and zero-divisor reachability remain separate questions.
 
-## [1223] A piecewise table selects the base rate
+## [21223] A piecewise table selects the base rate
 
 The routine subtracts enemy average from party average as a sixteen-bit value. These are the resulting thresholds, expressed in signed terms for differences from -32768 through 32767. The instructions use unsigned comparisons on the wrapped word. [Threshold chain][thresholds].
 
@@ -45,15 +45,15 @@ The routine subtracts enemy average from party average as a sixteen-bit value. T
 | 256 through 511 | 30 |
 | 512 through 32767 | 8 |
 
-The negative boundary compares with `$FFF0`, meaning -16, rather than -8. The drop to 30 at 256 is also explicit. These rates precede both modifiers and the final [rate/64 helper](../maps/encounter-steps.md#0943).
+The negative boundary compares with `$FFF0`, meaning -16, rather than -8. The drop to 30 at 256 is also explicit. These rates precede both modifiers and the final [rate/64 helper](../maps/encounter-steps.md#20943).
 
-## [1224] One byte selects the first modifier
+## [21224] One byte selects the first modifier
 
 `code_00C6CD` copies WRAM byte `$7E:5010` to work `$38`. It ORs the `+$45` bytes of party blocks whose start byte is nonzero; if any contributes bit `$08`, `$38` becomes zero. The status meaning and the producer/timing of `$5010` are not established by this consumer. [Preparation][condition].
 
 For nonzero `$38`, its top two bits index the four bytes `0,12,25,76` at CPU `$C1:8E2E`. The result is `floor(base * (256 + coefficient) / 256)`. At zero, a separate path instead computes `base - floor(base * 25 / 256)`, approximately a ten-percent reduction with integer rounding. This is separate from the later HP modifier. [Branches][modifiers], [coefficients][coefficients], [scale helpers][scale].
 
-## [1225] HP thresholds contain two count comparisons
+## [21225] HP thresholds contain two count comparisons
 
 `code_00C607` separately averages current and maximum HP. The first slot is included unconditionally; later slots use nonzero membership words `$109F,$113F,$11DF`. These averages do not use the Agility path's sign-bit exclusions. Let H be the current-HP average, M the maximum-HP average and N the slot count. The ordered tests select work `$39` as follows:
 
@@ -68,19 +68,19 @@ The last two comparisons read direct-page `$10`, still the count, rather than ab
 
 The second modifier is `floor(rate * (256 + selected_coefficient) / 256)`. Each stage truncates separately; combining them into one decimal multiplier can produce a different integer. [Handoff][modifiers], [scale helper][scale].
 
-## [1226] The final sampler receives the low byte
+## [21226] The final sampler receives the low byte
 
-The scaled word moves through X and A to `code_0064A6`, which keeps only the low byte. Either `$C0` bit causes an immediate nonzero return; otherwise the helper selects one of 64 bits in the rate row. Its [existing reference](../maps/encounter-steps.md#0943) documents masks and set-bit counts. The caller treats nonzero as success. [Handoff][modifiers], [sampler][sampler].
+The scaled word moves through X and A to `code_0064A6`, which keeps only the low byte. Either `$C0` bit causes an immediate nonzero return; otherwise the helper selects one of 64 bits in the rate row. Its [existing reference](../maps/encounter-steps.md#20943) documents masks and set-bit counts. The caller treats nonzero as success. [Handoff][modifiers], [sampler][sampler].
 
 There is no general saturation-to-64 instruction here. Ordinary inputs and arbitrary edited words remain separate: high bits can be discarded before the rate test.
 
-## [1227] Earlier Run research retains its credit and version
+## [21227] Earlier Run research retains its credit and version
 
 Fionordequester's [preserved walkthrough](https://archive.vg-resource.com/archive/index.php/thread-38347.html) and Arceor_Koga's [Reddit post](https://www.reddit.com/r/breathoffire/comments/lji48h/walkthrough_the_fire_flames_with_breath_of_fire/) publish Run research credited to Nitrodon, with Ben Siron's Handbook credited for the broader guide. Their retranslation context is not an identified copy of this USA input.
 
 Their positive base thresholds and unusual 256-511 rate agree with these instructions. Their negative boundary is -8, while this source compares with -16. They describe a five-percent zero-input penalty; this source subtracts a separately truncated 25/256. No region, patch or revision is assigned as the cause. A later GameFAQs discussion was indexed, but its actual body remained inaccessible and is not used to settle the differences.
 
-## [1228] Remaining escape questions
+## [21228] Remaining escape questions
 
 Complete `$F0`/`$2D` producers, the status bit clearing `$38`, timer updates and save persistence of `$5010`, abnormal-record reachability, RNG correlations and regional/GBA equivalents remain open. No optional native fix replaces the original instructions. The disassembly, Nitrodon's credited research, original posters and Nintendo documentation retain their separate attributions.
 

@@ -1,8 +1,8 @@
-# [0760] Module Images, Symbols and Registration
+# [50760] Module Images, Symbols and Registration
 
 The Bozos' USA `SLUS-20499 v1.00` preparation code at `d96abd4` converts selected MWo3 entries into host recompiler inputs. The original module image, generated ELF metadata and runtime dispatch identity have different purposes. No original module, executable or generated game code was downloaded or processed here.
 
-## [0761] Header fields and address origins
+## [50761] Header fields and address origins
 
 The selected little-endian header accesses are:
 
@@ -19,7 +19,7 @@ The selected little-endian header accesses are:
 
 `find_modules` checks `end == load + 0x40 + stored_text + data_size`, then takes that header-derived image span. It separately advances EMI payloads using their stored sector counts. An EMI byte length, a padded sector span, a header-relative size and a RAM endpoint must not be treated as one value. [Scanner][prepare]; [wrapper origins][wrap].
 
-## [0762] Generated sections and executable extents
+## [50762] Generated sections and executable extents
 
 `wrap` emits a little-endian ELF32 MIPS file, with entry `load + 0x80`. Its `.modhdr` covers the first `0x80` image bytes, `.text` begins at `+0x80`, and `.bss` is NOBITS storage after the selected file image. The program header distinguishes file size from file size plus BSS. ELF32 here describes the container; it does not rename the R5900 target architecture.
 
@@ -27,7 +27,7 @@ The text endpoint is not taken blindly from the stored size. `header_text_end` s
 
 The normal preparation path copies ELF flags from the checked USA executable at ELF `+0x24`. The wrapper's standalone default is inherited from another target; that default does not establish another Dragon Quarter release's flags or compatibility. [`main` in preparation][prepare]; [standalone flags option][wrap].
 
-## [0763] Constructor handling has an unresolved pipeline boundary
+## [50763] Constructor handling has an unresolved pipeline boundary
 
 The generic wrapper has an optional `ctor_code_range` branch. It reads header `+0x18/+0x1C` as table start/end addresses and can split data into `.init` and `.ctors` when the pointers and bounds fit.
 
@@ -35,13 +35,13 @@ That conditional capability must be distinguished from the V scanner's selected 
 
 This is a source-level disagreement between the generic helper's interpretation and the V scanner's trimming rule. It does not prove that retail Dragon Quarter has no constructors or identify the original meaning of every header word. Actual V constructor coverage and full header semantics remain unverified; `.ctors` support must not be advertised solely because the branch exists. [Scanner span][prepare]; [constructor guard and conditional sections][wrap].
 
-## [0764] Retained symbols are selected metadata
+## [50764] Retained symbols are selected metadata
 
 `elf_symbols` reads sixteen-byte ELF32 symbol records. Preparation selects nonempty `STT_FUNC` entries associated with named `.bin` sections, subtracts the original section address and groups them by module stem. When multiple names share an offset, the larger recorded size is retained.
 
 After wrapping, the tool includes a candidate only when its start lies in an executable output section and its reported tail matches selected return/jump forms. It then writes symbol/string tables for that generated ELF. These checks select named candidates; they do not compare every function body instruction or establish a decompilation matching percentage. The printed kept/available symbol counts measure that filter. [Symbol parsing and retention loop][prepare].
 
-## [0765] Shared slots and active identities
+## [50765] Shared slots and active identities
 
 The registration generator checks prepared load/end pairs against these ranges:
 
@@ -55,7 +55,7 @@ These are generator slot bounds, not a universal MWo3 capacity rule. Preparation
 
 The load address must be below the slot's upper bound; the generated module end may equal that bound. These checks do not cover every malformed image condition. [Generator predicates][generator].
 
-## [0766] Wrapper provenance and remaining work
+## [50766] Wrapper provenance and remaining work
 
 The V wrapper credits Onimusha_Recomp, whose wrapper credits VP2S_Recomp. The inspected Onimusha source explicitly distinguishes its `+0x40` text-size origin from VP2S's module-start origin. Sharing `MWo3` does not establish identical size conventions. Both inspected upstream licenses credit The Bozos and their respective contributors under MIT; linked game content remains outside those terms. [Onimusha wrapper][oni]; [VP2S wrapper][vp]; [Onimusha notice][oni-license]; [VP2S notice][vp-license].
 

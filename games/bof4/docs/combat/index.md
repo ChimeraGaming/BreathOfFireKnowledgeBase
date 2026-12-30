@@ -1,8 +1,8 @@
-# [1200] Combat
+# [41200] Combat
 
 This overview covers existing US PlayStation combo research. Further references cover [Guard and KO recovery](recovery.md), [skill learning](learning.md), [combo state and substitution](combos.md), [healing amounts and dragon state](healing.md), and [battle state and enemy decisions](decisions.md).
 
-## [1201] Combo connection thresholds
+## [41201] Combo connection thresholds
 
 Red Herring's [Success Rate note](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md) includes annotated US battle-overlay instructions. It identifies these threshold constants:
 
@@ -13,7 +13,7 @@ Red Herring's [Success Rate note](https://github.com/glitch-in-the-herring/bof4-
 
 The note locates the constants at RAM 0x801B25E8 and 0x801B25D0, with the modifier at 0x801B2620. These addresses belong to a battle overlay. They are not offsets in every BWORLD file; the same overlay can occur at different offsets in different containers.
 
-## [1202] What the shown test establishes
+## [41202] What the shown test establishes
 
 The annotated instruction sequence reduces the random result modulo 100, subtracts the threshold and extracts the sign bit. Its arithmetic test is therefore:
 
@@ -23,12 +23,12 @@ Equality does not produce a negative result. The original note's displayed failu
 
 The constants are commonly presented as 85% and 75% in the note. Those labels are useful shorthand, but this review did not establish the exact distribution of the generator's remainders, independence between checks, or all conditions for a combo to be attempted. Do not multiply the two nominal rates into a proven three-action success probability without those conditions. Source reading is not a measured combat experiment. [Original research and assembly](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md).
 
-## [1203] Player use and remaining research
+## [41203] Player use and remaining research
 
 Harmonic Ring affects the documented connection threshold. That finding does not mean every selected action can participate in a combo, or that the ring overrides targeting, turn order, elements or skill-specific eligibility.
 
-Red Herring's [notes repository](../resources/index.md#0202) has broader battle, spell and equipment research. Future consolidation should preserve those individual sources and distinguish engine formulas from UI descriptions and port balance changes. Complete damage, turn order, status, enemy AI and regional comparisons remain open in this guide.
+Red Herring's [notes repository](../resources/index.md#40202) has broader battle, spell and equipment research. Future consolidation should preserve those individual sources and distinguish engine formulas from UI descriptions and port balance changes. Complete damage, turn order, status, enemy AI and regional comparisons remain open in this guide.
 
-Related: [random encounter checks](../maps/encounters.md), [rewards, steal and drops](rewards.md), [skill learning](learning.md), [combo state and substitution](combos.md), [poison and regeneration](status.md), [enemy decisions](decisions.md), [save stat widths](../save-data/index.md#1902), [overlay identity](../technical/index.md#0603), [source credits](../credits/index.md).
+Related: [random encounter checks](../maps/encounters.md), [rewards, steal and drops](rewards.md), [skill learning](learning.md), [combo state and substitution](combos.md), [poison and regeneration](status.md), [enemy decisions](decisions.md), [save stat widths](../save-data/index.md#41902), [overlay identity](../technical/index.md#40603), [source credits](../credits/index.md).
 
 [Return to the master index](../master-index.md)

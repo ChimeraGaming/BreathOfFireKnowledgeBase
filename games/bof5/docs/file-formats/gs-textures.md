@@ -1,14 +1,14 @@
-# [0780] GS Transfers and Texture State
+# [50780] GS Transfers and Texture State
 
 The Bozos' USA `SLUS-20499 v1.00` texture reader explains how loaded game images reach PS2 Graphics Synthesizer memory. It is a renderer-side reference, not a complete texture-file or model-container specification. General GS fields are cross-checked against PS2Tek and Lion's PS2SDK header.
 
-## [0781] Three image paths
+## [50781] Three image paths
 
 The source identifies libgraph image-load calls, GIF IMAGE transfers and local-to-local copies as separate paths. Images can arrive in rectangular pieces, share memory or be sampled through a different pixel format. The host keeps a four-megabyte representation of GS-local memory and decodes the state selected by a draw's `TEX0`.
 
 Its opening notice credits `Amplitude_Recomp`'s `amp_gs_state.cpp` for layout tables. The page/block/column lookup is therefore existing upstream work, not a newly discovered archive codec or a single linear image layout. [Source notice and memory readers][texture].
 
-## [0782] Logical dimensions and storage width
+## [50782] Logical dimensions and storage width
 
 Selected `TEX0` fields in the inspected code and PS2SDK declaration are:
 
@@ -26,7 +26,7 @@ Selected `TEX0` fields in the inspected code and PS2SDK declaration are:
 
 Base pointers use 256-byte units and buffer width uses units of 64 pixels. Buffer width describes storage; the logical texture dimensions come from separate exponents. PS2Tek documents a 1024 limit for the dimension values. The host's initial `1 << exponent` expression alone must not be turned into a claim that larger raw exponents are valid original textures. [`decode`][texture]; [PS2SDK `GS_TEX0`][sdk]; [PS2Tek field reference][ps2tek].
 
-## [0783] Transfer rectangles have their own state
+## [50783] Transfer rectangles have their own state
 
 The host's `upload` decodes destination base, width and pixel mode from `BITBLTBUF`, destination x/y from `TRXPOS`, and rectangle width/height from `TRXREG`. The selected fields are separate from the next draw's logical texture dimensions.
 
@@ -34,19 +34,19 @@ The host's `upload` decodes destination base, width and pixel mode from `BITBLTB
 
 `copyLocal` also reads source base/width/mode and source x/y, plus the transfer direction. Its block-copy path can move 256-byte blocks, while other cases preserve pixel-format behavior. A complete texture reconstruction therefore needs both transfers and subsequent draw state; naming one EMI entry or dumping one rectangle does not identify every final sampled image. [`upload`, `copyLocal`, `readPixel` and `writeImage`][texture].
 
-## [0784] Palette loads are conditional
+## [50784] Palette loads are conditional
 
 `loadClut` treats CLD 0 as reuse, 1 as reload, 2/3 as reload while remembering one of two base pointers, and 4/5 as reload only when that remembered pointer differs. A later draw can use a palette cached by an earlier operation.
 
 The reader distinguishes CSM1's arranged entries from CSM2's line selected through `TEXCLUT`. In its CSM2 branch, the origin uses `COU * 16` and `COV`, with buffer width from CBW. Its `max(CBW, 1)` expression is a host guard. The current CLUT bytes, load controls, selected bank and texture format all matter; a palette address alone is insufficient. [`loadClut`, `palette` and cached slot descriptors][texture].
 
-## [0785] Alpha and reader boundaries
+## [50785] Alpha and reader boundaries
 
 The texture reader preserves GS alpha with `0x80` representing opaque; the host renderer performs its `255 / 128` scaling. The TEXA path separately handles 16/24-bit texel alpha and the black-transparent control. Treating every stored byte as ordinary PNG-style RGBA alpha would lose that distinction. [Source alpha comments and `paletteColour`][texture].
 
 The host cache, generation counters, fallback paths and rejection guards are implementation choices. They do not prove every original transfer or malformed command is supported, and this reference does not assign a model, sprite or archive compression format. No game image, palette, transfer dump or rendered output was loaded here.
 
-## [0786] Source credit and scope
+## [50786] Source credit and scope
 
 PS2Tek originates in the PSI-Rockin repository; the inspected reorganized documentation is ISrapps' fork at `295bc613`. Its reuse license remains unverified. Lion's `libgs.h`, inspected at PS2SDK `88b94d2e`, carries an Academic Free License 2.0 notice. These are general hardware/interface references. They do not establish that Capcom's game links the homebrew PS2SDK library. [PS2Tek upstream][upstream]; [inspected fork][fork]; [PS2SDK header and notice][sdk].
 

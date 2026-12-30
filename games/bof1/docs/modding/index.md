@@ -1,10 +1,10 @@
-# [2100] Modding
+# [12100] Modding
 
 A patch's target image, version, header convention and purpose all matter. None of the patches below was downloaded or applied for this survey.
 
-[English changes](#2101) | [Translations](#2102) | [Combining patches](#2103)
+[English changes](#12101) | [Translations](#12102) | [Combining patches](#12103)
 
-## [2101] English-language changes
+## [12101] English-language changes
 
 | Work | Documented purpose and target | Evidence boundary |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ A patch's target image, version, header convention and purpose all matter. None 
 
 Definitive Edition is a separate package. The SNES recompilation documents optional 4.1 support, but this survey did not obtain its original release instructions. Do not infer that it is identical to the older War of the Goddess release.
 
-## [2102] Translation packages and headers
+## [12102] Translation packages and headers
 
 [BR Games](https://www.brgames.org/traducao/314/breath-of-fire) credits ShadowJake, GreenGoblin and Hexagon for the Brazilian Portuguese SNES translation. It hosts a v1.1-named package and recommends the USA image. A [João13 mirror](https://joao13traducoes.com/2018/04/snes-breath-of-fire-v11-hexagon/) provides additional target and pointer-fix notes. These are hosts, not the translators.
 
@@ -24,7 +24,7 @@ The [original Terminus page](https://terminus.romhack.net/projects/bof/) credits
 
 The port guide also credits Vegetal Translations (Spanish) and Clomax (Italian). Their individual original packages were not reviewed. The port keeps translated saves in separate folders because character codes differ. Its German support was removed for specific loader/code and licensing reasons; this is a port limitation, not evidence that German SNES translations cannot work in emulators.
 
-## [2103] Combining modifications
+## [12103] Combining modifications
 
 A port may import only a patch's data while keeping original code, then implement gameplay changes as separate options. That behavior is documented for the SNES port's translation loader; it is not equivalent to applying the entire IPS image to a cartridge dump.
 

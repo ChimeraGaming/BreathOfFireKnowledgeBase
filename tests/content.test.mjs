@@ -19,6 +19,7 @@ const baseline = {
   candidates:(await Promise.all(candidateFiles.map(async file => JSON.parse((await fs.readFile(file, 'utf8')).replace(/^\uFEFF/, ''))))).flat(),
 };
 const clone = () => structuredClone(baseline);
+const sectionNumber=(gameId,local)=>String(Number(gameId.slice(3))*10000+local);
 
 test('artwork validation keeps release identity, usage states and mobile image scope',async()=>{
   const records=await artwork(baseline.games),other=await otherGames();
@@ -152,19 +153,19 @@ test('schema checks real calendar dates in every dated record and requires relea
 });
 
 test('documentation validation catches section collisions, missing sources and reserved scope', () => {
-  const chapters = [{id:'0000',title:'Introduction',status:'published',path:'index.md'}, {id:'0100',title:'Game Information',status:'reserved'}];
-  const pages = [{file:'index.md',source:'# [0000] Introduction\n\n## [0001] Contents\n'}];
+  const chapters = [{id:'30000',title:'Introduction',status:'published',path:'index.md'}, {id:'30100',title:'Game Information',status:'reserved'}];
+  const pages = [{file:'index.md',source:'# [30000] Introduction\n\n## [30001] Contents\n'}];
   assert.deepEqual(validateDocumentation(pages, chapters), []);
-  assert.ok(validateDocumentation([...pages, {file:'other.md',source:'# [0002] Notes\n\n## [0001] Collision\n'}], chapters).some(error => error.includes('duplicate section 0001')));
+  assert.ok(validateDocumentation([...pages, {file:'other.md',source:'# [30002] Notes\n\n## [30001] Collision\n'}], chapters).some(error => error.includes('duplicate section 30001')));
   assert.ok(validateDocumentation([], chapters).some(error => error.includes('missing source')));
-  assert.ok(validateDocumentation([...pages, {file:'game.md',source:'# [0101] Unregistered chapter\n'}], chapters).some(error => error.includes('reserved chapter')));
-  assert.ok(validateDocumentation([{file:'index.md',source:'# [0000] Wrong title\n'}], chapters).some(error => error.includes('title differs')));
-  assert.ok(validateDocumentation([{file:'index.md',source:'# [0000] Introduction\n\ntext \u2014 text\n'}], chapters).some(error => error.includes('em dash')));
+  assert.ok(validateDocumentation([...pages, {file:'game.md',source:'# [30101] Unregistered chapter\n'}], chapters).some(error => error.includes('reserved chapter')));
+  assert.ok(validateDocumentation([{file:'index.md',source:'# [30000] Wrong title\n'}], chapters).some(error => error.includes('title differs')));
+  assert.ok(validateDocumentation([{file:'index.md',source:'# [30000] Introduction\n\ntext \u2014 text\n'}], chapters).some(error => error.includes('em dash')));
 });
 
 test('source links resolve from each Markdown file and ignore code examples and website-only anchors', async () => {
   const files = new Set(['games/bof3/README.md', 'games/bof3/docs/index.md', 'LICENSE']);
-  const sources = [{file:'README.md', source:'[Game](games/bof3/README.md)\n\n[License](LICENSE)\n\n```md\n[example](missing-example.md)\n```'}, {file:'games/bof3/README.md',source:'[Chapter](docs/index.md#0000)\n\n[Section](#local-section)'}];
+  const sources = [{file:'README.md', source:'[Game](games/bof3/README.md)\n\n[License](LICENSE)\n\n```md\n[example](missing-example.md)\n```'}, {file:'games/bof3/README.md',source:'[Chapter](docs/index.md#30000)\n\n[Section](#local-section)'}];
   const check = input => validateSourceLinks(input, async file => files.has(file));
   assert.deepEqual((await check(sources)).errors, []);
   assert.ok((await check([{file:'games/bof3/README.md',source:'[Bad](docs/missing.md)'}])).errors.some(error => error.includes('missing source link')));
@@ -173,6 +174,7 @@ test('source links resolve from each Markdown file and ignore code examples and 
 });
 
 test('plain-guide HTML detection preserves comparisons and plain URL notation', () => {
+  assert.equal(hasHTMLTags('BoFR_<seed>_<flags>.smc; BOF4-<NN>.DAT; geometry/<area>.bin'),false);
   assert.equal(hasHTMLTags('count < limit; value > 0; <https://example.test/>'), false);
   assert.equal(hasHTMLTags('<table><tr><td>raw</td></tr></table>'), true);
   assert.equal(hasHTMLTags('<form action="search.html">'), true);
@@ -181,18 +183,18 @@ test('plain-guide HTML detection preserves comparisons and plain URL notation', 
 test('reference validation checks anchors, media paths, Pages scope and search targets', () => {
   const base = baseline.site.basePath, origin = baseline.site.origin;
   const htmlPages = new Map([
-    ['index.html', `<h1 id="0000">Intro</h1><a href="${base}master-index.html#0700">Reserved</a><img src="${base}assets/test.png" alt="test"><a href="${origin}/">Portfolio</a><code>&lt;a href="/example-code-only"&gt;</code><i data-id="0000"></i>`],
-    ['master-index.html', '<h1 id="index">Index</h1><li id="0000">Intro</li><li id="0700">Reserved</li>'],
+    ['index.html', `<h1 id="30000">Intro</h1><a href="${base}master-index.html#30700">Reserved</a><img src="${base}assets/test.png" alt="test"><a href="${origin}/">Portfolio</a><code>&lt;a href="/example-code-only"&gt;</code><i data-id="30000"></i>`],
+    ['master-index.html', '<h1 id="index">Index</h1><li id="30000">Intro</li><li id="30700">Reserved</li>'],
   ]);
   const files = new Set([...htmlPages.keys(), 'assets/test.png']);
-  const entry = {title:'Intro',context:'Guide',text:'Scope',url:`${base}index.html#0000`};
-  const inspect = (pages = htmlPages, entries = [entry]) => validateReferences({htmlPages:pages, files, entries, base, origin, chapters:[{id:'0000'}, {id:'0700'}]});
+  const entry = {title:'Intro',context:'Guide',text:'Scope',url:`${base}index.html#30000`};
+  const inspect = (pages = htmlPages, entries = [entry]) => validateReferences({htmlPages:pages, files, entries, base, origin, chapters:[{id:'30000'}, {id:'30700'}]});
   assert.deepEqual(inspect().errors, []);
   for (const [link, expected] of [[`${base}index.html#missing`, 'missing anchor'], [`${base}missing.png`, 'missing local target'], ['/outside.html', 'escapes Pages base']]) {
-    const bad = new Map(htmlPages); bad.set('index.html', `<h1 id="0000">Intro</h1><a href="${link}">bad</a>`);
+    const bad = new Map(htmlPages); bad.set('index.html', `<h1 id="30000">Intro</h1><a href="${link}">bad</a>`);
     assert.ok(inspect(bad).errors.some(error => error.includes(expected)), link);
   }
-  const duplicated = new Map(htmlPages); duplicated.set('index.html', '<h1 id="0000">Intro</h1><div id="0000">Duplicate</div>');
+  const duplicated = new Map(htmlPages); duplicated.set('index.html', '<h1 id="30000">Intro</h1><div id="30000">Duplicate</div>');
   assert.ok(inspect(duplicated).errors.some(error => error.includes('duplicate HTML id')));
   assert.ok(inspect(htmlPages, [{...entry,url:'https://example.test/'}]).errors.some(error => error.includes('search target must be local')));
   assert.ok(inspect(htmlPages, [{...entry,url:`${base}index.html#missing`}]).errors.some(error => error.includes('missing anchor')));
@@ -212,19 +214,19 @@ test('generated output has valid chapter navigation, search targets and a fully 
 
 test('search scope is checked after dot segments are normalized',()=>{
   const base='/guide/',origin='https://example.test';
-  const htmlPages=new Map([['bof1/index.html','<h1 id="0000">I</h1>'],['bof3/index.html','<h1 id="0000">III</h1>']]);
+  const htmlPages=new Map([['bof1/index.html','<h1 id="10000">I</h1>'],['bof3/index.html','<h1 id="30000">III</h1>']]);
   const files=new Set(htmlPages.keys());
   const inspect=url=>validateReferences({htmlPages,files,base,origin,searchBase:base+'bof1/',searchPage:'bof1/search.html',checkPageLinks:false,entries:[{title:'Intro',context:'I',text:'Scope',url}]}).errors;
-  assert.deepEqual(inspect('/guide/bof1/index.html#0000'),[]);
-  for(const url of ['/guide/bof1/../bof3/index.html#0000','/guide/bof1/%2e%2e/bof3/index.html#0000'])assert.ok(inspect(url).some(error=>error.includes('escapes game search scope')));
+  assert.deepEqual(inspect('/guide/bof1/index.html#10000'),[]);
+  for(const url of ['/guide/bof1/../bof3/index.html#30000','/guide/bof1/%2e%2e/bof3/index.html#30000'])assert.ok(inspect(url).some(error=>error.includes('escapes game search scope')));
 });
 
 test('published search data covers section numbers, filenames, projects, findings and release IDs', async () => {
   const index = JSON.parse(await fs.readFile(path.join(root, 'dist/bof3/search-index.json'), 'utf8'));
   const search = query => index.filter(entry => query.toLowerCase().split(/\s+/).every(word => `${entry.title} ${entry.text}`.toLowerCase().includes(word)));
-  for (const query of ['1800', 'fairy.h', 'PixelNavigator', 'TECH-001', 'SLUS']) assert.ok(search(query).length > 0, `No indexed result for ${query}`);
-  const village = search('1800').find(entry => entry.title.startsWith('[1800]'));
-  assert.ok(village?.url.endsWith('fairy-village/index.html#1800'));
+  for (const query of ['31800', 'fairy.h', 'PixelNavigator', 'TECH-001', 'SLUS']) assert.ok(search(query).length > 0, `No indexed result for ${query}`);
+  const village = search('31800').find(entry => entry.title.startsWith('[31800]'));
+  assert.ok(village?.url.endsWith('fairy-village/index.html#31800'));
   const finding = search('TECH-001').find(entry => entry.context === 'Research evidence');
   assert.ok(finding?.url.endsWith('research/index.html#TECH-001'));
   for (const entry of index) assert.ok(entry.url.startsWith(`${baseline.site.basePath}bof3/`), entry.url);
@@ -233,11 +235,11 @@ test('published search data covers section numbers, filenames, projects, finding
 function aggregateFixture(){
   const base='/guide/',origin='https://example.test';
   const games=[{id:'bof1',name:'Breath of Fire I',guide:'bof1/index.html'},{id:'bof3',name:'Breath of Fire III',guide:'bof3/index.html'}];
-  const gameIndexes=new Map(games.map(game=>[game.id,[{title:'[0600] Technical Specifications',context:'Technical Specifications',url:`${base}${game.id}/technical/index.html#0600`,text:'Memory and formats',summary:'Version-specific source observations'}]]));
+  const gameIndexes=new Map(games.map(game=>[game.id,[{title:`[${sectionNumber(game.id,600)}] Technical Specifications`,context:'Technical Specifications',url:`${base}${game.id}/technical/index.html#${sectionNumber(game.id,600)}`,text:'Memory and formats',summary:'Version-specific source observations'}]]));
   const entries=games.map(game=>({...gameIndexes.get(game.id)[0],gameId:game.id,gameName:game.name,context:`${game.name} / Technical Specifications`,keywords:game.id}));
   entries.push({title:'Website',context:'Website',url:base+'index.html',text:'The series index'},{title:'MIT license',context:'Licenses',url:base+'licenses/MIT.txt',text:'Complete terms'});
   const manifest={searchEntries:entries.length,games:games.map(game=>({id:game.id,searchEntries:1}))};
-  const htmlPages=new Map([['index.html','<h1>Series</h1>'],['search.html','<h1>Search</h1>'],...games.map(game=>[`${game.id}/technical/index.html`,'<h1 id="0600">Technical specifications</h1>'])]);
+  const htmlPages=new Map([['index.html','<h1>Series</h1>'],['search.html','<h1>Search</h1>'],...games.map(game=>[`${game.id}/technical/index.html`,`<h1 id="${sectionNumber(game.id,600)}">Technical specifications</h1>`])]);
   const files=new Set([...htmlPages.keys(),'licenses/MIT.txt']);
   return {entries,games,base,origin,gameIndexes,manifest,htmlPages,files};
 }
@@ -250,10 +252,10 @@ test('aggregate search validates game identity, labels, aliases and normalized n
     [entry=>{entry.gameName='Breath of Fire III';},/gameName differs/],
     [entry=>{entry.context='Technical Specifications';},/context must identify its game/],
     [entry=>{entry.keywords='';},/missing game search keywords/],
-    [entry=>{entry.url='/guide/bof3/technical/index.html#0600';},/escapes its game namespace/],
-    [entry=>{entry.url='/guide/bof1/../bof3/technical/index.html#0600';},/escapes its game namespace/],
-    [entry=>{entry.url='/guide/bof1/%2e%2e/bof3/technical/index.html#0600';},/escapes its game namespace/],
-    [entry=>{entry.url='https://elsewhere.test/guide/bof1/technical/index.html#0600';},/within the website/],
+    [entry=>{entry.url='/guide/bof3/technical/index.html#30600';},/escapes its game namespace/],
+    [entry=>{entry.url='/guide/bof1/../bof3/technical/index.html#30600';},/escapes its game namespace/],
+    [entry=>{entry.url='/guide/bof1/%2e%2e/bof3/technical/index.html#30600';},/escapes its game namespace/],
+    [entry=>{entry.url='https://elsewhere.test/guide/bof1/technical/index.html#30600';},/within the website/],
   ];
   for(const [mutate,expected] of cases){
     const fixture=aggregateFixture();mutate(fixture.entries[0]);
@@ -301,12 +303,20 @@ test('site search preserves all game indexes, repeated chapter numbers and game 
   const officialEntries=otherGameSearch(officialSource,officialGames,baseline.site.basePath);
   assert.deepEqual(validateAggregateSearch({entries:index,games,base:baseline.site.basePath,origin:baseline.site.origin,gameIndexes,officialGames,officialEntries,manifest}),[]);
   assert.ok(manifest.pages.includes('search.html'));
-  const chapters=index.filter(entry=>entry.title.startsWith('[0600]'));
+  const chapters=index.filter(entry=>/^\[[1-6]0600\]/.test(entry.title));
   assert.equal(chapters.length,games.length);
+  assert.equal(new Set(chapters.map(entry=>entry.title.match(/^\[(\d{5})\]/)[1])).size,games.length);
   assert.deepEqual(chapters.map(entry=>entry.gameId).sort(),games.map(game=>game.id).sort());
   const search=query=>index.filter(entry=>query.toLowerCase().split(/\s+/).every(word=>[entry.title,entry.context,entry.text,entry.keywords??''].join(' ').toLowerCase().includes(word)));
   const aliases={bof1:['BoF1','BoFI','Breath of Fire 1'],bof2:['BoF2','BoFII','Breath of Fire 2'],bof3:['BoF3','BoFIII','Breath of Fire 3'],bof4:['BoF4','BoFIV','Breath of Fire 4'],bof5:['BoF5','BoFV','Breath of Fire 5'],bof6:['BoF6','BoFVI','Breath of Fire 6']};
-  for(const game of games)for(const alias of aliases[game.id])assert.ok(search(alias+' 0600').some(entry=>entry.gameId===game.id&&entry.title.startsWith('[0600]')),'Missing alias '+alias);
+  for(const game of games){
+    const id=sectionNumber(game.id,600);
+    const exact=chapters.filter(entry=>entry.title.startsWith(`[${id}]`));
+    assert.equal(exact.length,1,'Missing unique section '+id);
+    assert.equal(exact[0].gameId,game.id);
+    assert.equal(new URL(exact[0].url,baseline.site.origin).hash,'#'+id);
+    for(const alias of aliases[game.id])assert.ok(search(alias+' '+id).some(entry=>entry.gameId===game.id&&entry.title.startsWith(`[${id}]`)),'Missing alias '+alias);
+  }
 });
 
 test('site search includes complete credits, changelog content and both full license texts',async()=>{
@@ -315,7 +325,7 @@ test('site search includes complete credits, changelog content and both full lic
   const pageText=(gameId,file)=>normalize(index.filter(entry=>entry.gameId===gameId&&new URL(entry.url,baseline.site.origin).pathname===`${baseline.site.basePath}${gameId}/${file}`).map(entry=>entry.text).join(' '));
   for(const game of baseline.games.filter(game=>game.guide)){
     const chapters=await readGameJSON('data/chapters.json',game.id);
-    const credits=chapters.find(chapter=>chapter.id==='2900').path.replace(/\.md$/,'.html');
+    const credits=chapters.find(chapter=>chapter.id===sectionNumber(game.id,2900)).path.replace(/\.md$/,'.html');
     const text=pageText(game.id,credits);
     for(const record of await resources(game.id)){
       assert.ok(text.includes(normalize(record.author)),game.id+' credits omit '+record.author);
@@ -323,7 +333,7 @@ test('site search includes complete credits, changelog content and both full lic
     }
   }
   const chapters=await readGameJSON('data/chapters.json','bof3');
-  const revision=chapters.find(chapter=>chapter.id==='3000').path.replace(/\.md$/,'.html');
+  const revision=chapters.find(chapter=>chapter.id==='33000').path.replace(/\.md$/,'.html');
   const history=pageText('bof3',revision);
   const changes=await fs.readFile(path.join(root,'CHANGELOG.md'),'utf8');
   for(const token of new MarkdownIt().parse(changes,{}).filter(token=>token.type==='inline')){

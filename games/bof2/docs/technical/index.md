@@ -1,8 +1,8 @@
-# [0600] Technical Specifications
+# [20600] Technical Specifications
 
-Contents: [address conventions](#0601), [SNES reference](#0602), [GBA reference](#0603), [research map](#0604).
+Contents: [address conventions](#20601), [SNES reference](#20602), [GBA reference](#20603), [research map](#20604).
 
-## [0601] Address conventions
+## [20601] Address conventions
 
 Unless a table states otherwise, ROM offsets in this guide refer to the identified headerless USA SNES image. Hexadecimal values have a `0x` prefix. A bus address such as `$C5:9000` names the SNES CPU's view, not an offset in a save file.
 
@@ -18,7 +18,7 @@ The bank is `0xC0 + (offset >> 16)`; the within-bank address is `offset & 0xFFFF
 
 If an image has a confirmed 512-byte copier prefix, the corresponding prefixed file location is the headerless offset plus `0x200`. The original image's identity must be established first. A declared `HEADER_SIZE` constant alone does not prove a particular utility strips it: the [patcher's inspected validator](https://github.com/asilverthorn/BoF2_Patcher/blob/d199fb8aa8248daab8e0c18359a3693f484fb11a/valid_rom_file.py) hashes the complete file against the headerless digest.
 
-## [0602] SNES reference points
+## [20602] SNES reference points
 
 | Subject | Source observation |
 | --- | --- |
@@ -32,21 +32,21 @@ If an image has a confirmed 512-byte copier prefix, the corresponding prefixed f
 
 These are existing community findings consolidated from the [ROM map](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md), [structure legend](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/STRUCTS.md) and [provenance](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md). They were not independently measured here. The script span's probable confidence does not become confirmed merely because it appears in this table.
 
-## [0603] GBA platform reference
+## [20603] GBA platform reference
 
 GBATEK describes a 32-bit ARM7TDMI CPU with ARM and THUMB instruction modes. Its general map places on-board WRAM at `0x02000000-0x0203FFFF`, on-chip WRAM at `0x03000000-0x03007FFF`, and Game Pak ROM starting at `0x08000000`. These are hardware ranges, not identified Breath of Fire II variables. [GBATEK, Technical Data and Memory Map](https://problemkaputt.de/gbatek.htm).
 
-GBA-specific references cover [save recognition and fields](../save-data/index.md#1903), a [USA portrait reader](../assets/index.md#1003) and [European field-resource tables](../assets/index.md#1004). These selected readers do not establish a full GBA disassembly, matching build or general address correspondence with SNES.
+GBA-specific references cover [save recognition and fields](../save-data/index.md#21903), a [USA portrait reader](../assets/index.md#21003) and [European field-resource tables](../assets/index.md#21004). These selected readers do not establish a full GBA disassembly, matching build or general address correspondence with SNES.
 
-## [0604] Where to look next
+## [20604] Where to look next
 
 | Question | Chapter |
 | --- | --- |
-| What does complete byte coverage measure? | [Disassembly and Source Research](../decompilation/index.md#0502) |
-| How much native code does the port execute? | [Native Ports and Recompilations](../native-ports/index.md#0402) |
-| Which tables have confirmed record sizes? | [File Formats](../file-formats/index.md#0701) |
-| What do scene pointers point to? | [Maps and World Data](../maps/index.md#0901) |
+| What does complete byte coverage measure? | [Disassembly and Source Research](../decompilation/index.md#20502) |
+| How much native code does the port execute? | [Native Ports and Recompilations](../native-ports/index.md#20402) |
+| Which tables have confirmed record sizes? | [File Formats](../file-formats/index.md#20701) |
+| What do scene pointers point to? | [Maps and World Data](../maps/index.md#20901) |
 | Which offsets belong to save slots? | [Save Data](../save-data/index.md) |
-| Which statements remain uncertain? | [Research gaps](../research/index.md#2503) |
+| Which statements remain uncertain? | [Research gaps](../research/index.md#22503) |
 
 [Return to master index](../master-index.md)

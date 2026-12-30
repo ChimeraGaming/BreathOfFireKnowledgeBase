@@ -1,10 +1,10 @@
-# [1520] Gene Selection and Fusion
+# [31520] Gene Selection and Fusion
 
 These notes follow Raúl Correia (raulcorreia7) and contributors' USA PlayStation `SLUS-00422` source reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. Names, recovered tables and functions belong to that project. This is source review, without a retail, PSP or regional comparison. [Project and license][project].
 
-## [1521] AP costs and maintenance
+## [31521] AP costs and maintenance
 
-The US `g_GeneAPCosts` entries agree with the 18 costs in the [gene reference](index.md#1502). `Battle_SetGeneCount` adds the selected entries; the two following zero bytes are outside the selectable gene IDs. [Cost table][costtable], [summation][costs].
+The US `g_GeneAPCosts` entries agree with the 18 costs in the [gene reference](index.md#31502). `Battle_SetGeneCount` adds the selected entries; the two following zero bytes are outside the selectable gene IDs. [Cost table][costtable], [summation][costs].
 
 At round end, `Battle_StepBattlers` skips maintenance when `BATTLER_ACTION_DRAGON_FORM_NEW` is set and clears that flag. On later eligible steps it charges:
 
@@ -14,7 +14,7 @@ maintenance = (initial_cost + 1) >> 1
 
 For a nonnegative cost this rounds half upward: Flame costs 5 initially and 3 per maintenance step; Fusion costs 16 and 8. The checked branch queues reversion when current AP is **less than** maintenance. An equal balance is paid and becomes zero in this routine. Action locks and later state handling still apply; this is not a claim that every possible zero-AP state persists. [Round-end consumer][upkeep].
 
-## [1522] Recipe order and fallback
+## [31522] Recipe order and fallback
 
 Recipe slots are membership tests: every required gene must occur among the selected genes, while `FF` accepts any remaining slot. Selection order therefore does not change this test. The first matching row wins. For example, Infinity + Failure reaches Failure Kaiser before the broader Infinity row; Infinity + Trance + Radiance reaches True Kaiser first. [Picker and membership helper][picker], [recipe rows][recipes].
 
@@ -22,7 +22,7 @@ Fusion occupies a special point between Failure and Tiamat. Its selector require
 
 Predetermined stat-row indices and displayed form IDs differ. `Battle_EnterDragonForm` applies the returned stat row, then sets the form ID to `row + 4`. Hybrid rows extend beyond the eleven recipe rows. `DragonForm`'s generic Hybrid label alone is not a complete list of these results. [Form entry][entry], [Fusion selector][fusion], [definitions][header].
 
-## [1523] Which party selects each hybrid
+## [31523] Which party selects each hybrid
 
 The selector collects the other occupied, non-KO player slots and tests their character IDs. It tries both orders. These are party combinations, not a comparison of the companions' stats. Character IDs distinguish young/adult Nina, but both take the same branches. [Fusion selector][fusion], [slot eligibility][blocked], [character IDs][characters].
 
@@ -35,7 +35,7 @@ The selector collects the other occupied, non-KO player slots and tests their ch
 
 Numbers are hexadecimal. Garr + Rei and Garr + Momo explicitly return zero, allowing later recipe checks. There is no Garr-shaped hybrid in this selector. The enhanced rows also set the selected palette byte to 1. [Exact branches][fusion]. RRPG independently describes the same party combinations using Japanese form names; its guide is a player reference rather than evidence of byte-identical regional code. [RRPG][rrpg].
 
-## [1524] Ordinary affinity processing
+## [31524] Ordinary affinity processing
 
 When no predetermined result is selected, `Battle_RebuildFormAffinities` uses fourteen signed accumulators: five elements, five stats and four form columns. It first sums all selected rows **except Thorn, Reverse and Mutant**, then applies these operations in separate passes:
 
@@ -49,7 +49,7 @@ This operation order follows the code, regardless of menu order. Mutant is not a
 
 The ordinary base-form decision then checks Behemoth affinity `> 0`, Warrior affinity `> 0`, Dragon affinity `>= 2`, otherwise Whelp, in that order. As a source-derived example, Flame + Thorn doubles Flame's Dragon affinity from 1 to 2 and reaches the ordinary Dragon branch. [Selection and gene rows][affinity], [tables][tables].
 
-## [1525] Multipliers, HP and abilities
+## [31525] Multipliers, HP and abilities
 
 For each stat, affinity is clamped to `-2..2` and selects a bonus of `-5, -2, 0, 3, 6`. These are ten-percentage-point units added to the base-form multiplier. The following ordinary-form bases become percentages by multiplying by 10:
 
@@ -62,9 +62,9 @@ For each stat, affinity is clamped to `-2..2` and selects a bonus of `-5, -2, 0,
 
 For example, Whelp's base Power is 130%; a Power affinity of +1 adds 30 percentage points, giving 160%. HP scaling uses the saved character's base maximum HP and then subtracts `(scaled_HP * fatigue + 5) / 10`. It sets the transformation's current HP to that reduced maximum. Power, Defense, Agility and Intelligence use the battler's base values. The scaling helpers cap the first category at 9999 and the other stats at 999. [Consumers][affinity], [tables][tables], [integer scaling helpers][scaling].
 
-Predetermined forms instead take fixed multiplier/resistance and ability rows through `Battle_ApplyFormStats`; they do not also run the ordinary affinity builder. The ordinary ability builder appends applicable combo rows, removes duplicates and leaves one slot for Restore Form (`D9`). Resistance entries remain table indices, not direct percentages. [Fixed-row application and ability builder][abilities], [combat resistance scope](../combat/index.md#1204).
+Predetermined forms instead take fixed multiplier/resistance and ability rows through `Battle_ApplyFormStats`; they do not also run the ordinary affinity builder. The ordinary ability builder appends applicable combo rows, removes duplicates and leaves one slot for Restore Form (`D9`). Resistance entries remain table indices, not direct percentages. [Fixed-row application and ability builder][abilities], [combat resistance scope](../combat/index.md#31204).
 
-## [1526] Remaining questions
+## [31526] Remaining questions
 
 Selected [restoration and action-state callers](restoration.md) now cover manual return, AP shortage, knockout, battle endings and large-form party restoration. Every scripted exit, hidden or otherwise unreachable table rows, all resistance consumers and regional/PSP equivalence still need further evidence. No game data, compressed assets or transformation was loaded for these notes.
 

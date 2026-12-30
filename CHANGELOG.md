@@ -2,6 +2,14 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.3 - 2026-12-30
+
+- Assigned unique section numbers across the series, with a separate range for each game.
+- Added complete web and plain-text guides for each main-series game, with numbered contents and section links.
+- Grouped navigation by topic and separated section numbers from titles.
+- Kept the current game visible in the guide menu, with chapter highlighting while reading the complete guide.
+- Kept individual chapter pages and support for earlier section bookmarks.
+
 ## 0.3.2 - 2026-12-30
 
 - Applied the new reading layout across the homepage, six guides, search and shared resource pages.

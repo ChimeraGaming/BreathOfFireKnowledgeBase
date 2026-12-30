@@ -1,22 +1,22 @@
-# [1270] Warp's Field Gates and Destination Data
+# [11270] Warp's Field Gates and Destination Data
 
 These USA SNES observations follow rages4calm's original-code annotations and instruction guards at `492eeecab2f93acaf41d04cde1f533c31d5c522a`. The optional Definitive changes are useful evidence of which consumers differ, but remain separate from the original rules. No cast or game image was tested.
 
-Contents: [field gate](#1271), [visit flags](#1272), [names and destinations](#1273), [Prima changes](#1274), [cost boundary](#1275), [limits](#1276).
+Contents: [field gate](#11271), [visit flags](#11272), [names and destinations](#11273), [Prima changes](#11274), [cost boundary](#11275), [limits](#11276).
 
-## [1271] The original Warp entry tests the current map
+## [11271] The original Warp entry tests the current map
 
 The guard at CPU `$87:C9D2` contains `LDX $0C8E` followed by `BNE` to `$87:CA37`. With the configured sixteen-bit index register, it tests the current map word. Map zero falls through to `$87:C9D7`; a nonzero map takes the branch. rages4calm identifies map zero as the world map and this branch as Warp's original location restriction. [Guard][cast-guard], [original entry contract][cast].
 
-The field-menu route reaches this entry by the spell's position in a character's list, as described in [1254](status-and-casting.md#1254). Reaching a displayed spell, reaching its field handler and passing the map test are separate conditions. The optional Ocean Floor exception is not an original permission to cast Warp underwater.
+The field-menu route reaches this entry by the spell's position in a character's list, as described in [11254](status-and-casting.md#11254). Reaching a displayed spell, reaching its field handler and passing the map test are separate conditions. The optional Ocean Floor exception is not an original permission to cast Warp underwater.
 
-## [1272] Visited-town bits are separate from the map ID
+## [11272] Visited-town bits are separate from the map ID
 
 The source identifies `$80:D450` as the visited-town update. It matches the current map against CPU `$81:90B9`; ordinary Warp destinations use event flags `$F0` through `$FE`. List entry 15 is map `$002E`, Romero House Basement, and sets flag `$FF`, which the original menu does not show. [Original list and flag explanation][overview].
 
-The instruction guard at `$80:D474` corroborates a long load from WRAM `$7E:549E`; the separate guard at `$80:D484` is `SEP #$20; RTL`. These guards verify those boundaries, rather than the complete list-match or flag-store body. Under the [documented event-family convention](../scripting/index.md#2002), `$F0` through `$FF` occupy `$7E:549E-$7E:549F`. An event-flag number and a map ID must not be substituted for one another. [Guards][visit-guards], [hook contracts][visits].
+The instruction guard at `$80:D474` corroborates a long load from WRAM `$7E:549E`; the separate guard at `$80:D484` is `SEP #$20; RTL`. These guards verify those boundaries, rather than the complete list-match or flag-store body. Under the [documented event-family convention](../scripting/index.md#12002), `$F0` through `$FF` occupy `$7E:549E-$7E:549F`. An event-flag number and a map ID must not be substituted for one another. [Guards][visit-guards], [hook contracts][visits].
 
-## [1273] Destination names and destination maps have different tables
+## [11273] Destination names and destination maps have different tables
 
 | Consumer | Original source contract | Guarded instruction |
 | --- | --- | --- |
@@ -26,17 +26,17 @@ The instruction guard at `$80:D474` corroborates a long load from WRAM `$7E:549E
 
 The slot-to-name and slot-to-map relationships come from the author's entry contracts. The guards corroborate the table origins and the last comparison. They do not supply every town name, every coordinate pair or a general transition-record format. [Contracts][destinations], [guards][destination-guards].
 
-## [1274] Adding Prima requires more than changing a town name
+## [11274] Adding Prima requires more than changing a town name
 
 The optional field switch changes the visited-map producer so Prima map `$00FD` sets event flag `$FF` and Romero House Basement stops setting it. It also changes the menu's row/selection operands, names slot 15 as place 22, redirects slot 15 to shrine map `$0156`, and supplies position `$0C68,$A76C`. The cast exception separately accepts Ocean Floor map `$011F`. These are coordinated replacements across different readers and writers. [Replacement contracts and functions][overview], [menu operands][operands].
 
 The source warns that an existing save which visited Romero House Basement already has `$FF` set, so the altered Prima entry can appear immediately. This is a compatibility consequence described by rages4calm, not evidence that the original basement is a selectable Warp destination. The new sixth row's extra slots wrap an eight-bit flag counter; the replacement deliberately suppresses their names. [Visited-save warning][overview], [name handling][destinations].
 
-## [1275] This does not resolve the earlier AP affordability branch
+## [11275] This does not resolve the earlier AP affordability branch
 
-The [cost readers and subtraction](status-and-casting.md#1253) and the [remaining affordability boundary](effect-gates.md#1265) still apply. The checked Warp contracts establish location, visit-state and destination consumers. They do not expose the complete original sufficient-AP decision, all failed-cast payment paths or an original saturation rule. No AP-underflow exploit is inferred.
+The [cost readers and subtraction](status-and-casting.md#11253) and the [remaining affordability boundary](effect-gates.md#11265) still apply. The checked Warp contracts establish location, visit-state and destination consumers. They do not expose the complete original sufficient-AP decision, all failed-cast payment paths or an original saturation rule. No AP-underflow exploit is inferred.
 
-## [1276] Version and source limits
+## [11276] Version and source limits
 
 The annotations and guards belong to this USA SNES source target. Japanese names, GBA addresses, regional menu ordering and the complete original visit/cast bodies remain unverified. Optional native field changes are not a substitute for those bodies.
 

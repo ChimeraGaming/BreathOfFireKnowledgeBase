@@ -1,10 +1,10 @@
-# [0400] Native Ports and Recompilations
+# [10400] Native Ports and Recompilations
 
 Two inspected projects target different original machines. Their upstream platform and compatibility claims have not been reproduced in this survey.
 
-[SNES](#0401) | [GBA](#0402) | [Build requirements](#0403)
+[SNES](#10401) | [GBA](#10402) | [Build requirements](#10403)
 
-## [0401] SNES recompilation
+## [10401] SNES recompilation
 
 [rages4calm's BreathOfFireSNESRecomp](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/README.md) uses RetroPortingToolKit's snesrecomp and requires the user's USA SNES image. It advertises Windows, Linux and Android, plus optional widescreen, gameplay changes and user-supplied patches.
 
@@ -14,13 +14,13 @@ The [movement reference](../maps/movement.md) gives one concrete boundary: optio
 
 The root [license](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/LICENSE) is PolyForm Noncommercial 1.0.0. It is not MIT. Translation patches and original game content retain their own rights.
 
-## [0402] GBA recompilation
+## [10402] GBA recompilation
 
 [Adeelshah001's bof1-Recomp](https://github.com/Adeelshah001/bof1-Recomp/blob/1b85f95bb329880818c9d95adc18498568a99262/README.md) documents a Windows x64 release using GBARecomp, SDL2 and local TinyCC compilation. Its stated setup combines a clean USA GBA image with ThegreatBen's Improved 2.2 patch. That is a modified-game target, separate from the SNES project and the USA matching decompilation.
 
 The README describes preserving the input image and keeping generated files and saves beside the launcher. It also records incorrect or stale tiles at widescreen edges. Source inspection does not establish long-play stability. No root project license was found in the inspected tree; the included MIT BIOS component does not settle the whole project's license.
 
-## [0403] Build requirements actually documented
+## [10403] Build requirements actually documented
 
 | Project | Checked build configuration | Limit of this review |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
-# [2530] Community and Release Sources
+# [32530] Community and Release Sources
 
 Verified on 2026-12-30 UTC. This is an initial survey. It establishes useful sources, existing implementations and unresolved questions; it is not a complete player database or a claim that every historical resource has been recovered.
 
-## [2531] Original discussions
+## [32531] Original discussions
 
 The original Reddit posts and relevant visible comments were reviewed. Further replies and linked projects remain useful leads.
 
@@ -13,7 +13,7 @@ The original Reddit posts and relevant visible comments were reviewed. Further r
 
 The first discussion also mentions projects for Breath of Fire IV and Dragon Quarter. Those are discovery leads for related games, not BoF III dependencies. The second links an Everything is Buff community Discord; no Discord content was accessed or adopted as evidence.
 
-## [2532] Player references and Fairy Village
+## [32532] Player references and Fairy Village
 
 [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/) provides a usable player-facing starting point with separate walkthrough, equipment, skills, genes, masters, fishing and village indexes. Its [village page](https://rrpg.jp/breath_of_fire_3/community.html) describes development beginning in the adult portion, progress tied to battles, food management, four colored attributes, up to 20 active fairies and eight rooms with up to three assignments each. These are attributed guide statements for Japanese terminology, not independently measured formulas or proof of regional equivalence. Its [jobs page](https://rrpg.jp/breath_of_fire_3/work.html) separates the available businesses and reward systems.
 
@@ -31,13 +31,13 @@ The [save editor's memory-card checks](https://github.com/glitch-in-the-herring/
 
 The randomizer's latest inspected commit and release are from 2021-04-28. Its [README](https://github.com/abyssonym/vast_violence/blob/f3f56e9775dff3110e74189f4f341cb69b1d27be/README) lists two input MD5s and credits secondadvent's earlier research. It is useful historical work. Its maintenance status must not be inferred from a later third-party comment about the author, and no open-source license was established.
 
-## [2533] Maps and assets
+## [32533] Maps and assets
 
 ChimeraGaming already has substantial relevant work in [PixelNavigator's map pipeline](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md). The guide connects USA v1.1 area resources to Python extraction/export and Java camera-dependent rendering, with a separate collision view. The [extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof3-Maps.py) confirms a version-specific geometry/texture workflow. These existing findings belong in the map documentation and tool comparison. Historical RAM captures and height observations are absent from the source checkout, so not every prior comparison can be reproduced from a fresh clone. Original project material is GPL-3.0-only; game assets retain separate rights. Nothing was copied into this repository.
 
 [VGMaps](https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII) offers rendered navigation maps credited to GoldFly Pudding. They are useful visual references, not substitutes for original map structures. The separate [sprite catalog](https://www.spriters-resource.com/playstation/breathoffire3/) and [texture catalog](https://textures.spriters-resource.com/playstation/breathoffire3/) were inspected as asset-identification references. A game-specific Models Resource candidate was inaccessible. No sprite sheets, textures, game audio or map images were downloaded.
 
-## [2534] Release identity and date disputes
+## [32534] Release identity and date disputes
 
 The release ledger keeps the same fields for every row and leaves unknown technical details null. A serial identifies a product family; it does not establish that executable revisions, addresses, saves, patches or port inputs are interchangeable.
 
@@ -55,7 +55,7 @@ The release ledger keeps the same fields for every row and leaves unknown techni
 
 [PPSSPP's inspected compatibility source](https://github.com/hrydgard/ppsspp/blob/0dfe44b313d0b2c54d5ec82a7502b4b6492f6910/assets/compat.ini#L1409) groups ULES00193, ULJM05029, ULJM05224 and NPJH50214 under the game. This corroborates game identifiers; it does not by itself map every identifier to a retail package, establish revision equivalence or demonstrate game compatibility in this session.
 
-## [2535] Patches, translations and historical tools
+## [32535] Patches, translations and historical tools
 
 [SadNES cITy's project page](https://www.sadnescity.it/traduzioni/bof3/bof3.php) describes text and graphic extraction/reinsertion and PSX/PSP work. The inspected [version 1.0 PSX readme](https://www.sadnescity.it/traduzioni/bof3/doc/Leggimi_BOF3.pdf) names SLES-01304 and SLUS-00422. Its custom patch conditions must not be replaced with this repository's licenses. No patch was downloaded or applied.
 
@@ -65,11 +65,11 @@ The [Definitive Edition author discussion](https://www.reddit.com/r/breathoffire
 
 The NGPlus read-only editor index led to an old GoSu1 GameFAQs modding-tool thread. Search-indexed excerpts mention character/enemy/AI editing, but the full thread and downloads could not be reviewed. A credit to XtraT on the index is not adopted as proof that XtraT authored that tool. Record these as leads, not completed editor functionality.
 
-## [2536] Historical and platform references
+## [32536] Historical and platform references
 
 [shmuplations' translated 1997 developer interviews](https://shmuplations.com/breathoffireiii/) supply historical design and platform-transition context. They should not be interpreted as proof of final engine limits. [psx-spx](https://psx-spx.consoledev.net/) supplies hardware references but explicitly discloses unresolved republication and non-clean-room provenance; link to it and do not copy or relicense its text. [PPSSPP's documentation](https://www.ppsspp.org/docs/) supplies PSP debugging and hardware starting points without establishing BoF III-specific offsets.
 
-## [2537] Coverage and remaining work
+## [32537] Coverage and remaining work
 
 | Research area | Result of this session | Next verification |
 | --- | --- | --- |

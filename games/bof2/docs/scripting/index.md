@@ -1,10 +1,10 @@
-# [2000] Text Commands and Dispatch
+# [22000] Text Commands and Dispatch
 
 USA SNES message decoding is better documented than a complete field-event language. Keep message controls, native dispatch tables and gameplay event logic separate.
 
-Contents: [message pointers](#2001), [dictionary](#2002), [commands](#2003), [glyphs](#2004), [event limits](#2005).
+Contents: [message pointers](#22001), [dictionary](#22002), [commands](#22003), [glyphs](#22004), [event limits](#22005).
 
-## [2001] Four message banks
+## [22001] Four message banks
 
 The disassembly's [format research](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/reference/formats-report.md) identifies 4096 message IDs behind cumulative thresholds at file 0x22DDF2: 977, 1941 and 3440.
 
@@ -19,13 +19,13 @@ Each pointer is a little-endian u16 within the selected text bank. The source as
 
 The later [code-map report](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/CODE_MAP.md) records the author's structural decoding pass. Its message count is not a translation, an event count or an independently repeated extraction here. No dialogue dump is bundled.
 
-## [2002] Dictionary tokens
+## [22002] Dictionary tokens
 
 Message command $03 takes a one-byte dictionary index. The 256 u16 pointers at file 0x22DE00 are relative to 0x22D000. A dictionary entry begins with a glyph-count byte, then that number of glyph bytes.
 
 The source traces DictionaryWordHandler at file 0x767D and lookup helper 0x768B. This length byte is part of the dictionary representation, not an ordinary printed glyph or a zero-terminated string. Dictionary substitution is the established text compression mechanism here; it does not identify a graphics LZ codec. [Original research and consumer traces](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/reference/formats-report.md).
 
-## [2003] Selected command widths
+## [22003] Selected command widths
 
 These selected commands are supported by the author's code map and applied string definitions. Operand widths are bytes after the command itself.
 
@@ -45,13 +45,13 @@ Some additional labels describe low-level actions rather than established story 
 
 KingMike's [preserved dictionary notes](https://wiki.superfamicom.org/breath-of-fire-2/history/1757278094591) provide an earlier reference. Their abbreviated operand notation does not specify every width. The pinned [TextControl0BHandler](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L15082) increments the cursor, reads two operand bytes as a word, and increments it again before the shared continuation.
 
-## [2004] Glyphs and termination
+## [22004] Glyphs and termination
 
 The source identifies a glyph-to-tilemap-word table at file 0x185A1. A glyph can require two tilemap words, so direct byte-to-ASCII assumptions lose display information. The author's readable output retains approximations for unresolved glyphs.
 
 $01 is the applied message terminator. End-of-dictionary handling is different. The source also reports uncommon messages without ordinary termination and boundary continuation handling. A viewer's fallback glyphs or truncated display are not proof of the original renderer's output. [Format evidence](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/reference/formats-report.md); [code map's later integration notes](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/CODE_MAP.md).
 
-## [2005] Native event dispatch remains separate
+## [22005] Native event dispatch remains separate
 
 The code map describes event-facing code in banks 04 and 06 and several indirect dispatch families. One recovered family at file 0x40343 uses four-byte records containing a u16 ID and u16 target. Its research inventory reports five tables and 58 distinct targets.
 

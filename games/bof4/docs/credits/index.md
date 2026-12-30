@@ -1,8 +1,8 @@
-# [2900] Credits and References
+# [42900] Credits and References
 
 The game and its original code, art, text and other assets belong to Capcom and their respective rights holders. This knowledge base links existing work and writes original summaries. It does not redistribute the game.
 
-## [2901] Research attribution
+## [42901] Research attribution
 
 | Contributor | Work used in this guide |
 | --- | --- |
@@ -31,11 +31,11 @@ The game and its original code, art, text and other assets belong to Capcom and 
 
 Addresses and formulas attributed to these sources remain their research. Reading them, comparing them or adding a finding record does not make them this project's original discoveries.
 
-The [historical formula comparison](../combat/rewards.md#1294) retains Alltra's attribution to ForteGSOmega; the linked original remains inaccessible.
+The [historical formula comparison](../combat/rewards.md#41294) retains Alltra's attribution to ForteGSOmega; the linked original remains inaccessible.
 
 Red Herring's [hosted IV editor](https://glitch-in-the-herring.github.io/bof4-save-editor/) explicitly thanks ZC_Liu for the IV Enemy and Information Guide and III Secrets FAQ as hidden-stat sources. That upstream credit is retained here; direct IV guide retrieval was unavailable, so it is not presented as a separately reviewed source.
 
-## [2902] Licenses and reuse boundaries
+## [42902] Licenses and reuse boundaries
 
 | Source | Inspected license or boundary |
 | --- | --- |
@@ -52,15 +52,15 @@ Red Herring's [hosted IV editor](https://glitch-in-the-herring.github.io/bof4-sa
 
 No third-party implementation was copied into this guide. Original factual summaries do not relicense the linked source text, code or data. The knowledge base's licenses apply only within the scope of its [root license](../../../../LICENSE).
 
-## [2903] Source directory
+## [42903] Source directory
 
 The generated list below gives each reviewed resource's author, license, exact evidence links and verification date.
 
 <!-- credits -->
 
-Red Herring's [healing notes](../combat/healing.md) supply the annotated instructions and spell profiles, including unresolved differences between displayed code and abbreviated formulas. The [Yorae editor follow-up](../maps/index.md#0906) credits richenberg's project separately from plaught-armor's inherited field-editor implementation.
+Red Herring's [healing notes](../combat/healing.md) supply the annotated instructions and spell profiles, including unresolved differences between displayed code and abbreviated formulas. The [Yorae editor follow-up](../maps/index.md#40906) credits richenberg's project separately from plaught-armor's inherited field-editor implementation.
 
-## [2904] Verification limits
+## [42904] Verification limits
 
 Attribution and source access are not an endorsement or a successful compatibility test. The [research chapter](../research/index.md) records the checked pins, source disagreements and remaining work. Additional contributors should be credited at the point where their individual research is incorporated.
 

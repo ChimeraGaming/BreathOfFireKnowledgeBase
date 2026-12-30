@@ -1,8 +1,8 @@
-# [0600] Technical Reference
+# [50600] Technical Reference
 
 The current code references concern USA PlayStation 2 `SLUS-20499`. They come from The Bozos' port research and inspected source at `d96abd4ff8143547cbe506618095974a11a27bb6`. No original executable was loaded here.
 
-## [0601] Resident code and overlays
+## [50601] Resident code and overlays
 
 `bofdq_prepare.py` defines resident EE code from `0x00100000` up to `0x0026E700`. Its notes identify retained CodeWarrior symbols, while overlay bodies live in EMI archives rather than their empty executable sections. Original symbols, source-level reconstruction and newly written host functions must be distinguished. [Preparation script][prepare].
 
@@ -14,19 +14,19 @@ The current code references concern USA PlayStation 2 `SLUS-20499`. They come fr
 
 Many modules share a slot. The preparation code keeps a 64-byte identity header and rejects distinct code with an identical identity header. Module identity and current load state matter alongside an address. A reported count of 302 distinct modules is not the count of unique load addresses. [Preparation and identity handling][prepare]; [upstream overview][readme].
 
-## [0602] Execution and file coordinates
+## [50602] Execution and file coordinates
 
 An EE memory address, an ELF file offset, an EMI entry offset and a raw save offset are different coordinates. The preparation script reads ELF section tables and symbols before making its local recompiler inputs. Its generated ELF layout is a tool representation, not an original disc format. [Preparation script][prepare]; [MWo3 wrapper][wrap].
 
 The [archive chapter](../file-formats/index.md) describes stored records. The [save chapter](../save-data/index.md) keeps raw save bytes separate from runtime `Save_work` addresses.
 
-## [0603] Visual design evidence
+## [50603] Visual design evidence
 
 In the translated 2002 PS Style interview, Tatsuya Yoshikawa explains that the team rejected its initial conventional toon-shader approach. He describes ordinary shading with special processing around character outlines to retain an illustrated appearance. Makoto Ikehara describes the move from pixel art to real-time 3D. This is developer testimony about the design, not a complete rendering specification. Credit belongs to those speakers, Sony's original interview and the shmuplations translation. [Developer interview][interview].
 
 Descriptions that simply call the game cel-shaded should therefore be read as visual shorthand. Shader stages, outline passes, lighting and model formats need their own implementation evidence.
 
-## [0604] Timing and comparisons
+## [50604] Timing and comparisons
 
 Rexdawn's route notes describe seed-dependent shop, enemy and item patterns. Jeff 'Cosmos' Vughs separately describes what is established at New Game versus loading a save. These are attributed run observations, not a complete RNG or timing specification. A comparison needs the same release, initial state, inputs and timing. [Rexdawn's run notes][rex]; [Vughs' route comments][sda].
 

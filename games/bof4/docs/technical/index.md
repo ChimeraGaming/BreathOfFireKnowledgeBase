@@ -1,10 +1,10 @@
-# [0600] Technical Specifications
+# [40600] Technical Specifications
 
 US PlayStation source research is the main technical basis for this first survey. Original PC, GOG and Steam executables have not been compared. The details below belong to the named source and version.
 
-Contents: [address conventions](#0601), [disc lookup](#0602), [overlays](#0603), [graphics](#0604), [remaining work](#0605).
+Contents: [address conventions](#40601), [disc lookup](#40602), [overlays](#40603), [graphics](#40604), [remaining work](#40605).
 
-## [0601] Versions and coordinate systems
+## [40601] Versions and coordinate systems
 
 | Value | Meaning and scope |
 | --- | --- |
@@ -19,13 +19,13 @@ The two file-table locations are listed by both [Red Herring](https://github.com
 
 Red Herring's [collection conventions](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Breath%20of%20Fire%20IV.md) describe how hexadecimal values are written in those notes. That display convention must not be confused with byte order in a file. The EMI and save readers discussed here use little-endian multibyte fields.
 
-## [0602] File loading and containers
+## [40602] File loading and containers
 
 The documented US executable stores one u32 starting LBA per file. Code asks for a file index rather than a path string. plaught-armor's generated mapping covers 1009 indices and groups files under BATTLE, BMAGIC, BWORLD, PLAYER, SCENARIO, SYSTEM and WORLD. That count describes the upstream mapping, not an independently measured completeness percentage. [Source: disc files](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md).
 
-EMI files can carry code, textures and other data together. A filename is therefore insufficient to classify an entire file as a map, texture or script. See [container layout](../file-formats/index.md#0702), [map naming](../file-formats/index.md#0704) and finding BOFIV-001.
+EMI files can carry code, textures and other data together. A filename is therefore insufficient to classify an entire file as a map, texture or script. See [container layout](../file-formats/index.md#40702), [map naming](../file-formats/index.md#40704) and finding BOFIV-001.
 
-## [0603] Overlays and function identity
+## [40603] Overlays and function identity
 
 An overlay is code loaded into a reused RAM region when a particular mode or map needs it. A bare address can identify different routines at different times. The Odin port uses a global ID in the overlay's first word, together with a short function signature, to distinguish residents. [Source: overlay research](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/overlays.md).
 
@@ -41,15 +41,15 @@ An overlay is code loaded into a reused RAM region when a particular mode or map
 
 These are selected slot roles from plaught-armor's notes, not a complete memory map. A useful function citation includes the game version, container, overlay identity and RAM address. Counts of discovered functions or unique overlays measure a research inventory; they do not show that every behavior has a correct name or matching C/Odin equivalent.
 
-## [0604] Rendering research
+## [40604] Rendering research
 
 The inspected [graphics notes](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/graphics.md) describe PlayStation packet drawing through a double-buffered ordering table with 1024 buckets, rather than a hardware depth buffer. Field rendering combines 3D map geometry with sprite data. Packet allocation and ordering affect visibility and draw order.
 
 Keep original behavior separate from the ports' rendering changes. High resolution, interpolation, widescreen, altered packet budgets and a free camera can be optional port features. A port's larger working buffer does not establish that the original file format had that size.
 
-For texture storage, the [disc-file notes](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md) identify tiled halfword data and contextual palette selection. See [texture fields](../file-formats/index.md#0703) and [field geometry/drawing](../graphics/index.md). No protected image or palette collection is bundled.
+For texture storage, the [disc-file notes](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md) identify tiled halfword data and contextual palette selection. See [texture fields](../file-formats/index.md#40703) and [field geometry/drawing](../graphics/index.md). No protected image or palette collection is bundled.
 
-## [0605] Open technical questions
+## [40605] Open technical questions
 
 Executable hashes and exact revision identity remain unknown. Other gaps include a verified original-PC archive inventory, regional pointer differences, full RAM/save correspondence, remaining collision/object-contact fields, event dispatch and game-side checksum call sites.
 

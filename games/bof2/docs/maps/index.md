@@ -1,8 +1,8 @@
-# [0900] Maps and World Data
+# [20900] Maps and World Data
 
-Contents: [scene metadata](#0901), [layout and actors](#0902), [encounters](#0903), [remaining questions](#0904).
+Contents: [scene metadata](#20901), [layout and actors](#20902), [encounters](#20903), [remaining questions](#20904).
 
-## [0901] Scene metadata pointers
+## [20901] Scene metadata pointers
 
 The disassembly's scene-table document identifies 768 little-endian 16-bit pointers at file `0x6CF00-0x6D500`. Their base is the **table start, `0x6CF00`**, not the start of bank 06. Its example first pointer, `0x0600`, resolves to file `0x6D500`.
 
@@ -10,7 +10,7 @@ The documented loader is `bank01L.code_01008B`, file `0x1008B`. Its table reads 
 
 Record length depends on flags. The source describes optional bytes, a palette/layout word, variable extra data and tile payload streams. Several destination-derived field names remain working terminology. Treating every record as a fixed struct, or every pointer difference as a unique scene length, would discard that distinction.
 
-## [0902] Different tables use different bases
+## [20902] Different tables use different bases
 
 | Structure | File location | Documented pointer rule |
 | --- | --- | --- |
@@ -26,21 +26,21 @@ The [sprite consumer reference](../assets/sprites.md) traces descriptor bank sel
 
 No map rendering or proprietary asset extraction was performed here. This chapter records an existing researcher's structures and the boundaries of their interpretation.
 
-## [0903] Encounter links
+## [20903] Encounter links
 
 The USA catalogue confirms 64 zone-formation rows at `0x55668-0x55868`, each containing eight one-byte formation IDs. Formations at `0x57DF0-0x584F0` have seven bytes: a mould byte, five enemy IDs and a terminator. The map-to-zone bytes and encounter-rate table retain probable confidence. [ROM map, Enemies, formations, encounters](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
 
-Omquark's `Bof2Util.lua` reads map state near RAM `0x7E0C99`, coordinates at `0x7E0D39/0x7E0D3B`, and ROM formation/enemy data for an encounter overlay. Its overworld formation base is `0xC55660`, differing from the later catalogue's `0xC55668`. The [original lookup instructions](encounters.md#0921) explain the difference: the former base uses the nonzero zone ID directly, while the catalogue starts with zone 1's complete row. This is a source-level reconciliation, not a runtime overlay test. [Lua source](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua).
+Omquark's `Bof2Util.lua` reads map state near RAM `0x7E0C99`, coordinates at `0x7E0D39/0x7E0D3B`, and ROM formation/enemy data for an encounter overlay. Its overworld formation base is `0xC55660`, differing from the later catalogue's `0xC55668`. The [original lookup instructions](encounters.md#20921) explain the difference: the former base uses the nonzero zone ID directly, while the catalogue starts with zone 1's complete row. This is a source-level reconciliation, not a runtime overlay test. [Lua source](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua).
 
 The separate [step-rate consumers](encounter-steps.md) trace eligibility, counted checks, rate profiles, accessory/Smoke priority, overworld level metadata and a staged battle request. A profile byte and a formation slot belong to different parts of the process.
 
 The Lua also includes RNG locking and writes emulator memory. It should not be described as a purely read-only viewer.
 
-## [0904] Remaining map questions
+## [20904] Remaining map questions
 
 A complete map-ID/name catalogue, collision interpretation, object-event links, every portal group and a GBA map format are not established by this review. The ROM map specifically limits its portal claims to a seven-byte record size and first 64-word pointer table; its larger portal-block span remains probable. [ROM map, Warps / map portals](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
 
-## [0905] Existing SNES map resolver
+## [20905] Existing SNES map resolver
 
 rages4calm's [widescreen source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_widescreen.c) follows the original column builder at CPU $C1:0B26. It describes a 256 by 256 metatile coordinate space with 16-pixel metatiles, hence a 4096-pixel coordinate period. Each layer has a 16 by 16 grid of block IDs in WRAM $7E:E000 or $7E:E100.
 
@@ -50,10 +50,10 @@ During a transition, logical map $0C99 can still name the previous scene. MapId 
 
 Its room masking and battle-edge extensions are port display features. They are not native collision records or proof of extra authored terrain beyond a battle picture.
 
-## [0906] GBA field data has a separate reader
+## [20906] GBA field data has a separate reader
 
-ChimeraGaming's Europe AB2P [resource extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof2-Gba.py) identifies area descriptors, sparse block pages and compressed layouts. The [graphics chapter](../assets/index.md#1004) records its actual pointers and decoding boundaries.
+ChimeraGaming's Europe AB2P [resource extractor](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof2-Gba.py) identifies area descriptors, sparse block pages and compressed layouts. The [graphics chapter](../assets/index.md#21004) records its actual pointers and decoding boundaries.
 
 The [live atlas](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiigba/Bof2GbaLiveAtlas.java) records captured background pages with camera-origin correction. Captured coverage is not a complete offline map, and neither these readers nor an ID list establish a map editor.
 
-[Historical viewer reports and editor scope](../tools/index.md#2205) | [File formats](../file-formats/index.md) | [Research gaps](../research/index.md#2503) | [Return to master index](../master-index.md)
+[Historical viewer reports and editor scope](../tools/index.md#22205) | [File formats](../file-formats/index.md) | [Research gaps](../research/index.md#22503) | [Return to master index](../master-index.md)

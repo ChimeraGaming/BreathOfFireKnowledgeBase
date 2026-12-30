@@ -1,8 +1,8 @@
-# [1980] Native-Port Checkpoints
+# [51980] Native-Port Checkpoints
 
 The default USA port build at `d96abd4` declares BozoEngine `0.7.93`; this reference inspects its tag commit `82209c15`. Checkpoints are separate from retail saves, SOL transfers, PS2 cards and PCSX2 states. No snapshot, original game data or upstream runtime was loaded or generated here.
 
-## [1981] Header and host-byte encoding
+## [51981] Header and host-byte encoding
 
 The engine writer emits this header, then archive bytes without added alignment:
 
@@ -16,13 +16,13 @@ The engine writer emits this header, then archive bytes without added alignment:
 
 V supplies tag `SLUS-20499`. The reader checks magic, version and tag. Scalar `io` copies native host bytes without endian conversion: fields are little-endian on a little-endian host, rather than having an independently defined cross-endian encoding. Strings/containers use u64 counts; the helper rejects counts above `2^32`. That guard is not a game-data capacity. [File code][state]; [archive walkers][header]; [V tag][main].
 
-## [1982] Ordered sections and build compatibility
+## [51982] Ordered sections and build compatibility
 
 `Archive::begin` reads a counted name, checks the expected name, then a u64 payload length. It checks that extent against the file, and field reads are bounded by the active section. `Archive::end` requires complete payload consumption. Fields inside a section follow a fixed order rather than individual name/type descriptors.
 
 Sections run in registration order. A missing section is optional only when its entry has an `absent` callback and the next name differs; duplicate registrations are rejected. Format version 1 and a matching game tag therefore do not establish compatibility after section layouts change. [Boundary code][state]; [`serializeSection` and registration][header].
 
-## [1983] Snapshot point and V's additions
+## [51983] Snapshot point and V's additions
 
 The engine design places snapshots at a dispatcher safe point with no guest call left on the host stack. Requests wait for that point. Resumable library actions use typed continuation data; pending components can defer saving. Its other-game test examples are not V results. [Engine design][design].
 
@@ -30,13 +30,13 @@ V registers section `bofdq`, serializing `audioState`, `bofdq::tex::state` and `
 
 The texture hook saves its packet registry, GS memory and generation counters. Loading clears decoded texture/content caches and CLUT slot descriptors. Backing data and derived caches have different restore paths. [Texture serializer][texture].
 
-## [1984] Runtime recovery and disk replacement
+## [51984] Runtime recovery and disk replacement
 
 The engine documentation describes a pre-load runtime snapshot for recovery from failed mid-run loads. Disk writing is separate: write `path.tmp`, close, remove the old target, then rename the temporary file. The code reports failures; no transactional filesystem behavior was tested here.
 
 The design includes in-memory card state among library data. It does not establish that every external card file, recording or host resource is rewound. [Recovery scope][design]; [writer sequence][state].
 
-## [1985] Dependency and license boundary
+## [51985] Dependency and license boundary
 
 V's CMake includes its engine-fetch code and adds the resolved source tree. The default manifest declares `0.7.93` and an expected archive hash; `BOZO_ENGINE_DIR` can override that dependency. The manifest's source archive was not downloaded or verified here. [Build wiring][cmake]; [pin][pin]; [fetch code][fetch].
 

@@ -1,4 +1,4 @@
-# [1300] Equipment and Items
+# [31300] Equipment and Items
 
 Compare weight, element and special effects as well as Power or Defense. A stronger weapon can make a character slower, and resistance can matter more than a small Defense increase.
 
@@ -6,7 +6,7 @@ This is a selected reference for US PlayStation `SLUS-00422`, based on the sourc
 
 Read [stealing and battle drops](steal-and-drops.md) for immediate theft, Pilfer damage, Charm/event state, collected rewards and inventory insertion.
 
-## [1301] Choosing equipment
+## [31301] Choosing equipment
 
 There are six equipment slots: weapon, shield, helmet, body armor and two accessories. Weapons add Power; shield, helmet and body rows add Defense. Each equipped row's weight subtracts from current Agility before its special bonuses apply, including accessory weight. The ordinary stat helper bounds adjusted values to `0..999`. Sources: [weapon/stat helpers][modifiers], [armor][armor], [accessories][accessories].
 
@@ -14,7 +14,7 @@ The inspected Claymore row has Power `43` and weight `10`; Flare Sword has Power
 
 Check the resulting statistics on the comparison screen. [Combat](../combat/index.md) explains Agility and EX turns; [characters](../characters/index.md) distinguishes base and current stats.
 
-## [1302] Inventory and ownership
+## [31302] Inventory and ownership
 
 Items, weapons, armor and accessories each have `128` inventory ID slots and `128` quantity slots. Vital items use a separate `32`-byte ID list. Equipment and fishing equipment are stored separately. These capacities are not counts of obtainable items. Sources: [inventory declarations][inventory], [save fields][save].
 
@@ -22,7 +22,7 @@ Items, weapons, armor and accessories each have `128` inventory ID slots and `12
 
 The named stack limit is `99`. When adding to an existing stack, `Item_Add` clamps overflow to `99` and returns failure even though the quantity changed. A new slot stores the byte-sized requested count directly. ID `0`, a zero byte count and a full category without a reusable slot fail. This routine is not validation for arbitrary edited quantities. [Source: `Item_Add`][add].
 
-## [1303] Selected recovery and growth effects
+## [31303] Selected recovery and growth effects
 
 These menu effects were traced through the item ID, dispatch table and handler. Battle availability and targeting are separate checks.
 
@@ -39,7 +39,7 @@ These menu effects were traced through the item ID, dispatch table and handler. 
 
 Recovery stops at the current maximum. Stat increases use bounded helpers and do not bypass `999`. Sources: [IDs][item], [dispatch rows][dispatch], [effect bodies][effects], [recovery/stat helpers][modifiers].
 
-## [1304] Selected equipment bonuses
+## [31304] Selected equipment bonuses
 
 These adjustments apply in addition to row Power, Defense and weight.
 
@@ -54,9 +54,9 @@ These adjustments apply in addition to row Power, Defense and weight.
 | Speed Boots / Wisdom Ring | Agility +10 / Intelligence +30 |
 | Homing Bomb | Accuracy adjustment +30 percentage points, subject to helper bounds |
 
-Sources: [`Char_ApplyWeapon`][modifiers], [`Char_ApplyArmor`][armor], [`Char_ApplyAccessories`][accessories]. A resistance adjustment changes a tier, not a percentage. `Char_AddResistance` treats zero specially by setting tier `7`. Positive changes stop at `6`; negative changes are ignored once the tier is `6` or `7`. Ring of Fire's zero argument therefore has an effect. [Source: helper][modifiers]. [Enemy resistance fields](../enemies/index.md#1409) describe the separate slots.
+Sources: [`Char_ApplyWeapon`][modifiers], [`Char_ApplyArmor`][armor], [`Char_ApplyAccessories`][accessories]. A resistance adjustment changes a tier, not a percentage. `Char_AddResistance` treats zero specially by setting tier `7`. Positive changes stop at `6`; negative changes are ignored once the tier is `6` or `7`. Ring of Fire's zero argument therefore has an effect. [Source: helper][modifiers]. [Enemy resistance fields](../enemies/index.md#31409) describe the separate slots.
 
-## [1305] Family-specific weapons
+## [31305] Family-specific weapons
 
 The checked normal-attack damage path doubles calculated base damage for these pairs. Later hit, status, element and damage-limit processing still applies.
 
@@ -67,7 +67,7 @@ The checked normal-attack damage path doubles calculated base damage for these p
 
 The test requires a party attacker and enemy target, and uses the stored family rather than the enemy's name or sprite. It does not establish the same bonus for every skill using that weapon. [Source: `Battle_CalcDamage`][damage].
 
-## [1306] Fixed tables and addresses
+## [31306] Fixed tables and addresses
 
 The upstream wiki documents these locations in US `BIN/ETC/GAME.EMI` entry 0. Payload offsets start at the entry payload; archive offsets start at the EMI file. RAM addresses apply while the entry is resident. Counts include `Nothing`.
 
@@ -81,7 +81,7 @@ The upstream wiki documents these locations in US `BIN/ETC/GAME.EMI` entry 0. Pa
 
 Offsets are credited upstream measurements, not independently measured retail-file results here. Source headers also assert counts and strides. Sources: [pinned wiki][wiki], [record constants][records], [EMI format](../file-formats/emi.md).
 
-## [1307] Record fields
+## [31307] Record fields
 
 Names occupy 12 bytes in the game's text encoding. A full-width name need not have a terminator. Offsets below are row-relative. `u16` is a little-endian unsigned halfword; other listed fields are bytes. A description is a text resource ID.
 
@@ -95,13 +95,13 @@ Names occupy 12 bytes in the game's text encoding. A full-width name need not ha
 
 A base price does not establish availability or final shop charges. Sources: [declarations/assertions][item], [upstream text/row notes][wiki].
 
-## [1308] Categories, types and equipment masks
+## [31308] Categories, types and equipment masks
 
 Category selects a table: `0` item, `1` weapon, `2` armor, `3` accessory, `4` vital item. Type selects an icon and equipment role: `1` weapon, `2` shield, `3` helmet, `4` body armor, `5` accessory, `10` lure and `11` rod. Rods and lures are accessory-table rows but fail the ordinary six-slot equipment test. Sources: [types][item], [`Item_CanEquip`][can-equip].
 
 Equipability bits `0..7` are Ryu, Nina, Garr, Teepo, Rei, Momo, Peco and Whelp. `Item_CanEquip` requires the character bit and matching slot. Type `5` fits either accessory slot. A mask check alone does not validate a slot. [Source: masks/slots][character].
 
-## [1309] Follow flag consumers
+## [31309] Follow flag consumers
 
 Some pinned header names are misleading. Use the actual readers of each bit.
 
@@ -117,15 +117,15 @@ Some pinned header names are misleading. Use the actual readers of each bit.
 
 The header calls `0x80` `ITEM_USABLE_MENU`, but battle routing uses it for targeting. The menu predicate checks `0x01`. Symbol names alone are not evidence for semantics. Bit `0x04` is outside the consumer checks summarized here. Sources: [declarations][item], [`Item_PassesTest`][predicate], [`Battle_RouteItemTarget` and target handlers][routing], [upstream interpretation][wiki].
 
-The [Faerie Tiara menu route](../fairy-village/entry-and-story.md#1816) follows its story-item flag through direct handler dispatch and the selected quantity's addition/deduction.
+The [Faerie Tiara menu route](../fairy-village/entry-and-story.md#31816) follows its story-item flag through direct handler dispatch and the selected quantity's addition/deduction.
 
-## [1310] Save fields and references
+## [31310] Save fields and references
 
 US `SaveData` inventory ID rows start at `+0x774`, quantities at `+0x974`, and vital IDs at `+0xB74`. Ordinary category `c`, slot `s`, is `base + c * 128 + s`. These are payload offsets. Sources: [save assertions][save], [save containers](../save-data/index.md).
 
 Reference byte order depends on the structure. Shop slots store category then index. Enemy drop halfwords store index in the low byte and category in the high byte. Chests store memory flag, index, category. Sources: [shop/chest declarations][item], [steal decoding][steal].
 
-## [1311] References and remaining work
+## [31311] References and remaining work
 
 The [shop reference](shops.md) follows discount priority, unit-price rounding, antiques, quantity checks, payment and equipment swaps.
 
@@ -133,7 +133,7 @@ RRPG has Japanese lists of [weapons](https://rrpg.jp/breath_of_fire_3/weapon.htm
 
 Acquisition routes, full shop stock generation, equipment-as-item effects, special attacks, text decoding and release comparisons remain incomplete. This chapter consolidates existing work credited in the [credits](../credits/index.md).
 
-Related: [enemies](../enemies/index.md), [masters](../masters/index.md), [fishing/Manillo trades](../fishing/index.md), [village rewards](../fairy-village/mechanics.md), [maps](../maps/index.md), [findings](../research/index.md#2502). [Return to the master index](../master-index.md).
+Related: [enemies](../enemies/index.md), [masters](../masters/index.md), [fishing/Manillo trades](../fishing/index.md), [village rewards](../fairy-village/mechanics.md), [maps](../maps/index.md), [findings](../research/index.md#32502). [Return to the master index](../master-index.md).
 
 [modifiers]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c
 [armor]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_armor.c

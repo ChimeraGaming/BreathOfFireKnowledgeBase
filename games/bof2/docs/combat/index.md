@@ -1,8 +1,8 @@
-# [1200] Combat
+# [21200] Combat
 
 This chapter records selected USA SNES battle-work fields and original-bug research, plus a separately scoped European GBA mod. It is not a complete damage, AI or status reference.
 
-## [1201] Runtime fighter fields
+## [21201] Runtime fighter fields
 
 rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c) identifies the first runtime enemy block at WRAM $7E:1400. Its selected record-relative fields are:
 
@@ -15,9 +15,9 @@ rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/
 | +$60 | Kuwadora phase byte in the relevant fight |
 | +$66 | Agility field |
 
-These battle-work offsets differ from the [32-byte ROM enemy records](../file-formats/index.md#0702). A field at an enemy's runtime offset is not necessarily shared by every save or initial-character record.
+These battle-work offsets differ from the [32-byte ROM enemy records](../file-formats/index.md#20702). A field at an enemy's runtime offset is not necessarily shared by every save or initial-character record.
 
-## [1202] Reported original behavior and optional fixes
+## [21202] Reported original behavior and optional fixes
 
 The port's source describes these original mistakes and adds separately switchable replacements:
 
@@ -33,13 +33,13 @@ These are the original researcher's source explanations. The replacements are ho
 
 The source's low-AP helper compares current AP with maximum AP shifted right three, using u16 values. Its discussion distinguishes wrong-byte/width behavior in particular enemy consumers. The helper itself does not prove that every enemy uses the same decision rule.
 
-## [1203] Keep hook coordinates explicit
+## [21203] Keep hook coordinates explicit
 
 Selected hook PCs in the same source include CPU $C2:4989 for Agility Up, $C3:B4D1 for shaman luck and $C2:66CF for Kuwadora. These are USA SNES bus addresses. The port's options arm the hooks independently; optional bug fixes must not be silently folded into a base-game combat formula.
 
 The source's enemy-block reader and the [disassembly](../decompilation/index.md) provide different evidence: runtime field commentary and named/structured original code. A source comment about an intended action does not establish every target-selection condition.
 
-## [1204] European GBA Fresh Fire
+## [21204] European GBA Fresh Fire
 
 Jeff Ludwig, also credited as ludmeister, publishes [Fresh Fire](https://www.jeffludwig.com/bof2/download.php) for the European GBA release. His instructions exclude the USA GBA image. Version 1.0 revision 1 is dated December 29, 2011.
 
@@ -47,7 +47,7 @@ His changelog reports changed dragon costs/damage, shaman combinations and chara
 
 No patch or modded image was retrieved. Patch compatibility, exact altered instructions and comparison with a clean European game remain open.
 
-## [1205] Remaining combat questions
+## [21205] Remaining combat questions
 
 The [original escape calculation](escape.md) now follows its command gates, Agility/HP populations, piecewise rates, modifiers and one outcome-bit writer. Complete forced-mode producers and regional/GBA comparisons remain open.
 
@@ -59,6 +59,6 @@ The [recovery consumers](recovery.md) add staged negative HP results, selected s
 
 [Shaman selection and bonus arithmetic](shaman-union.md) now trace the original combination lookup, coefficient origin, full-width multiplication, sign controls and selected application caps. The unused luck step remains separate from calculated bonus data.
 
-The [encounter-step reference](../maps/encounter-steps.md) follows battle eligibility and rate profiles before formation selection. Its community escape/Vigor reports remain credited alongside the [new original-consumer comparison](escape.md#1227).
+The [encounter-step reference](../maps/encounter-steps.md) follows battle eligibility and rate profiles before formation selection. Its community escape/Vigor reports remain credited alongside the [new original-consumer comparison](escape.md#21227).
 
 [Equipment, weight and items](../items/index.md) | [Enemy ROM fields](../file-formats/index.md) | [Graphics and GBA resources](../assets/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

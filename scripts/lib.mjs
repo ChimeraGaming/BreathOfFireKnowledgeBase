@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import MarkdownIt from 'markdown-it';
+import {sectionId} from './sections.mjs';
 
 export const root = path.resolve(import.meta.dirname, '..');
 export const gameRoot = path.join(root,'games','bof3');
@@ -11,7 +12,7 @@ export function gameDirectory(gameId='bof3') {
 export const readJSON = async file => JSON.parse((await fs.readFile(path.join(root, file), 'utf8')).replace(/^\uFEFF/, ''));
 export const readGameJSON = (file,gameId='bof3') => readJSON(`${path.relative(root,gameDirectory(gameId))}/${file}`);
 export const escapeHTML = value => String(value ?? 'Unknown').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-export const slug = text => text.match(/^\[(\d{4})\]/)?.[1] ?? text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const slug = text => sectionId(text) ?? text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const route = file => file.replace(/\.md$/, '.html').replaceAll('\\', '/');
 export function basePath(value) {
   if ((value !== '/' && !/^\/[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\/$/.test(value))) throw new Error('BASE_PATH must be an absolute directory URL with a trailing slash.');

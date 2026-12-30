@@ -1,90 +1,90 @@
 [
   {
-    "id": "0000",
+    "id": "50000",
     "title": "Introduction",
     "path": "index.md",
     "status": "published"
   },
   {
-    "id": "0200",
+    "id": "50200",
     "title": "Resource Directory",
     "path": "resources/index.md",
     "status": "published"
   },
   {
-    "id": "0300",
+    "id": "50300",
     "title": "Game Versions",
     "path": "releases/index.md",
     "status": "published"
   },
   {
-    "id": "0400",
+    "id": "50400",
     "title": "Native Port and Recompilation Research",
     "path": "native-ports/index.md",
     "status": "published"
   },
   {
-    "id": "0600",
+    "id": "50600",
     "title": "Technical Reference",
     "path": "technical/index.md",
     "status": "published"
   },
   {
-    "id": "0700",
+    "id": "50700",
     "title": "Archives, Modules and Text",
     "path": "file-formats/index.md",
     "status": "published"
   },
   {
-    "id": "0900",
+    "id": "50900",
     "title": "Maps and World Data",
     "path": "maps/index.md",
     "status": "published"
   },
   {
-    "id": "1000",
+    "id": "51000",
     "title": "Graphics and Model Drawing",
     "path": "graphics/index.md",
     "status": "published"
   },
   {
-    "id": "1200",
+    "id": "51200",
     "title": "Combat and Progression",
     "path": "combat/index.md",
     "status": "published"
   },
   {
-    "id": "1800",
+    "id": "51800",
     "title": "Ant Colony",
     "path": "fairy-colony/index.md",
     "status": "published"
   },
   {
-    "id": "1900",
+    "id": "51900",
     "title": "Save Data",
     "path": "save-data/index.md",
     "status": "published"
   },
   {
-    "id": "2000",
+    "id": "52000",
     "title": "Events and Runtime State",
     "path": "scripting/index.md",
     "status": "published"
   },
   {
-    "id": "2200",
+    "id": "52200",
     "title": "Existing Tools and Modifications",
     "path": "tools/index.md",
     "status": "published"
   },
   {
-    "id": "2500",
+    "id": "52500",
     "title": "Research and Sources",
     "path": "research/index.md",
     "status": "published"
   },
   {
-    "id": "2900",
+    "id": "52900",
     "title": "Credits and References",
     "path": "credits/index.md",
     "status": "published"

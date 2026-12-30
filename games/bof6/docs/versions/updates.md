@@ -1,8 +1,8 @@
-# [0320] Selected Service Updates
+# [60320] Selected Service Updates
 
 These dated reports document selected changes during the Japanese service. They are not a complete patch catalogue or client fingerprint list.
 
-## [0321] Reported implementation dates
+## [60321] Reported implementation dates
 
 | Service date | Reported addition | Source |
 | --- | --- | --- |
@@ -13,19 +13,19 @@ These dated reports document selected changes during the Japanese service. They 
 
 March, April and May reports concern PC/Android. The October report names PC/iOS/Android. The April article was published a day after its stated implementation date; those dates are not interchangeable.
 
-## [0322] Base level and dragon growth are different systems
+## [60322] Base level and dragon growth are different systems
 
 The May statement raises the **base-level** cap to 60. It separately describes 竜力育成の妖精 items for dragon-level growth: the listed I/II items can raise dragon level from 1 to 9/10, respectively. It compares item II with the dragon EXP from a maximum-level four-star Fellow. These descriptions do not supply an EXP formula or impose level 60 on every progression system. [May update and item descriptions][may].
 
-## [0323] Chapter completion can gate crafting access
+## [60323] Chapter completion can gate crafting access
 
 The October statement says completing chapter 8 adds a weapon family at the smith. Materials from its later missions, episode 5 onward, feed that crafting route. This is a published progression condition, not a decoded story flag, drop table or proof of every recipe. [October implementation notice][october].
 
-## [0324] Update names do not identify client builds
+## [60324] Update names do not identify client builds
 
 `Ver.1.1` is the update label used in the April announcement. No inspected source connects it to an Android version code, iOS bundle version or Windows executable revision. Later content notices need not imply a new installer for every platform. The [distribution reference](../technical/distribution-and-accounts.md) records listing IDs separately.
 
-The original publisher supplied the reproduced release statements. The named 4Gamer writers supplied their reporting and publication context. Plans in the [2015 test feedback](../technical/client-and-requirements.md#0614) remain distinct from the changes reported as implemented here.
+The original publisher supplied the reproduced release statements. The named 4Gamer writers supplied their reporting and publication context. Plans in the [2015 test feedback](../technical/client-and-requirements.md#60614) remain distinct from the changes reported as implemented here.
 
 [Service history](index.md) | [Combat and missions](../combat/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 

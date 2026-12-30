@@ -1,12 +1,12 @@
-# [2500] Research and Discoveries
+# [42500] Research and Discoveries
 
 [Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
 
 This survey consolidates original community work. Findings describe the evidence inspected for this guide; they do not claim its authors' discoveries as new research by this project.
 
-Contents: [method](#2501), [findings](#2502), [access log](#2503), [open work](#2504).
+Contents: [method](#42501), [findings](#42502), [access log](#42503), [open work](#42504).
 
-## [2501] Scope and method
+## [42501] Scope and method
 
 Checked December 30, 2026, against public documents, project metadata and pinned source files. No original game files, port build or gameplay test was used.
 
@@ -24,9 +24,9 @@ Checked December 30, 2026, against public documents, project metadata and pinned
 
 Source review records a documented structure, a parser's behavior or a project's declared platform support. Independent reproduction would require a specified input, controlled test and observed result. No source-review entry here is labeled a retail runtime test.
 
-When original research and later tools agree, both are credited. When they differ, the disagreement stays visible: see the [EMI count width](../file-formats/index.md#0702), [party save-base wording](../save-data/index.md#1906) and [regional release dates](../releases/index.md#0302).
+When original research and later tools agree, both are credited. When they differ, the disagreement stays visible: see the [EMI count width](../file-formats/index.md#40702), [party save-base wording](../save-data/index.md#41906) and [regional release dates](../releases/index.md#40302).
 
-## [2502] Findings
+## [42502] Findings
 
 Additional references now cover [save-builder origins](../save-data/origins.md), [map blocks and editing scope](../maps/index.md), [field events](../scripting/index.md) and [enemy decisions](../combat/decisions.md). The older save-note discrepancy remains visible; identifying the game builder does not prove an arbitrary export's origin.
 
@@ -46,7 +46,7 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 <!-- findings -->
 
-[Healing amounts and dragon state](../combat/healing.md) add original field/battle readers, separate spell profiles, signed rounding and bit-mask changes. Omitted full-heal and special resistance branches remain explicit. The [Yorae follow-up](../maps/index.md#0906) confirms inherited field editing and patch saving, without treating that derivative as an independent editor implementation.
+[Healing amounts and dragon state](../combat/healing.md) add original field/battle readers, separate spell profiles, signed rounding and bit-mask changes. Omitted full-heal and special resistance branches remain explicit. The [Yorae follow-up](../maps/index.md#40906) confirms inherited field editing and patch saving, without treating that derivative as an independent editor implementation.
 
 [Guard and KO recovery](../combat/recovery.md) distinguish mark/rebuild consumers from optional camp and Guard AP behavior. [Fairy Village](../fairy-village/index.md) adds a limited crop-state/recipe reference and separately attributed inn-counter observations; complete timers, group branches and village jobs remain open.
 
@@ -54,13 +54,13 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Field steps and collision](../maps/movement.md) add paired-edge, height and diagonal-layer checks. [Encounters](../maps/encounters.md) identify leader-step budget consumers and separate port rate controls. [Pixel Navigator's Android readers](../maps/tracking.md) supply a separate USA map/actor consumer, with prepared packs kept distinct from retail formats.
 
-## [2503] Access results and candidates
+## [42503] Access results and candidates
 
 The [candidate ledger](../../data/research/candidates-survey.json) preserves attempted URLs and the reason a source could not be used. Dragnier's release/About pages were readable, while its version-differences page returned a verification challenge. The RRPG and Capcom product attempts returned access errors without a reliable HTTP status.
 
 Those failures do not establish dead links. Search snippets were treated as leads, not reviewed technical evidence. Branch/path mistakes were also kept separate from project absence: the Red Herring save editor stores its application on main, despite a different default branch.
 
-## [2504] Open work
+## [42504] Open work
 
 - Identify hashes and revisions for each regional PS1 executable and original PC distribution.
 - Compare current GOG/Steam files and archive revisions without assuming their DRM or patch compatibility is identical.

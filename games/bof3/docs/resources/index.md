@@ -1,14 +1,14 @@
-# [0200] Resource Directory
+# [30200] Resource Directory
 
 Reviewed resources are organized by purpose. Use the comparison table for a quick overview, then open an entry's scope, license, limitations, and evidence. Availability and source review do not establish runtime correctness. No linked download is bundled with this site.
 
-## [0201] Reviewed resources
+## [30201] Reviewed resources
 
 <noscript><p>Filtering requires JavaScript. All reviewed entries and evidence remain visible below.</p></noscript>
 
 <!-- resources -->
 
-## [0202] Verification policy
+## [30202] Verification policy
 
 Each entry retains its original and canonical URLs, author, category, version/platform scope, status, meaningful-update observation, license, downloads, source/documentation availability, limitations, related resources, and review date. Unknown scope is recorded as unknown rather than inferred from a name.
 

@@ -1,16 +1,16 @@
-# [1290] Rewards, Steal and Drops
+# [41290] Rewards, Steal and Drops
 
 Red Herring's annotated steal note and plaught-armor's US `SLUS_013.24` research describe different stages: enemy definitions, an item roll, reward totals, allocation and level growth. A successful numerical roll does not by itself establish that an eligible item exists or all acquisition checks passed.
 
 Red Herring's note does not separately identify a revision; its locators and claims retain that limitation.
 
-## [1291] Enemy definitions and reward totals
+## [41291] Enemy definitions and reward totals
 
-plaught-armor describes the battle-file entry loaded at `0x801F5800` as `0xA0` bytes of formations followed by `0x108`-byte enemy definitions. Selected definition fields are u16 Zenny at `+0x10`, u16 EXP at `+0x12` and u32 HP at `+0x28`. This definition stride differs from the [live enemy combatant](decisions.md#1221).
+plaught-armor describes the battle-file entry loaded at `0x801F5800` as `0xA0` bytes of formations followed by `0x108`-byte enemy definitions. Selected definition fields are u16 Zenny at `+0x10`, u16 EXP at `+0x12` and u32 HP at `+0x28`. This definition stride differs from the [live enemy combatant](decisions.md#41221).
 
 A won battle leaves u32 EXP at `0x8011DF48` and u32 Zenny at `0x8011DF4C`. Those are totals, rather than the amount already credited to each character or the saved party balance. [Battle rewards and formation loading][battle].
 
-## [1292] Shared probability table
+## [41292] Shared probability table
 
 Red Herring locates the shared steal/drop table at RAM `0x801E526C`, `BTLMOVE.EMI +0x1D26C`. Its entries are u16; a value of 256 therefore must not be truncated to a byte.
 
@@ -27,7 +27,7 @@ Red Herring locates the shared steal/drop table at RAM `0x801E526C`, `BTLMOVE.EM
 
 The jump from 4 to 16 is part of the documented table. An index is not itself a percentage, and a shared P value does not give the same steal and drop chance. [Original table and annotated u16 access][loot].
 
-## [1293] Steal arithmetic and boundary corrections
+## [41293] Steal arithmetic and boundary corrections
 
 For attacker minus defender agility `D`, the annotated instructions give:
 
@@ -47,7 +47,7 @@ The note's printed piecewise inequalities omit equality at -30 and 41, but the s
 
 This is instruction analysis supplied by the original researcher, not a locally observed success rate. The generator's distribution, all eligibility checks and behavior outside the documented combo indices remain open.
 
-## [1294] Drop formula and conflicting historical report
+## [41294] Drop formula and conflicting historical report
 
 Red Herring documents the drop test as a 0..255 roll compared with P, succeeding below P. That section provides a formula and percentage table rather than an annotated drop-consumer trace. Under the stated roll range, P=256 covers every possible remainder; it does not remove item-eligibility conditions. [Drop section][loot].
 
@@ -55,7 +55,7 @@ Alltra's historical reply, credited to ForteGSOmega, instead gives a 0..4095 ste
 
 No regional explanation, Charm implementation or complete relationship between an enemy's steal item and drop item is inferred from these sources.
 
-## [1295] Payout and the port multiplier
+## [41295] Payout and the port multiplier
 
 The US notes identify `BTLEND_INIT` at `0x801CCA50` in overlay `0x35`, loaded at `0x801CC800`. It waits for screen state `0x8011C99E == 4`, then performs its reward work. The notes describe rounded-up halving under flag `0x08` at `0x8011DEE6`, followed by level-dependent distribution among standing members through `0x801CDDB0` into pending u32 amounts at `0x801C8390`.
 
@@ -63,7 +63,7 @@ Later states count pending EXP into character `+0x0C` and Zenny into `0x8011AD80
 
 The optional `rewards.odin` hook scales both totals immediately before that screen-idle call to the original initializer. It rounds with `+0.5` and applies its shared `9,999,999` ceiling. The source identifies that ceiling as the character EXP cap; applying it to both scaled totals does not independently establish the native currency cap. [Hook and `scale_reward`][hook].
 
-## [1296] Growth rows and level-up consumers
+## [41296] Growth rows and level-up consumers
 
 The US notes place growth data at `0x8019BBF8` in the GAME overlay: 800 bytes per character, 100 eight-byte rows.
 

@@ -1,8 +1,8 @@
-# [1240] AP, Movement Preview and Turn State
+# [51240] AP, Movement Preview and Turn State
 
 The Bozos' USA `SLUS-20499 v1.00` source identifies the live AP records and the battle work used while moving and acting. Xythar Darkmoon's preserved review supplies a separate player account of movement preview. The cited fragments do not supply a complete integer distance-to-AP formula.
 
-## [1241] Current AP is not the only AP value
+## [51241] Current AP is not the only AP value
 
 The source distinguishes these EE locations:
 
@@ -16,13 +16,13 @@ The source distinguishes these EE locations:
 
 The source comments identify `game00`'s `btl_move_000_20` as rewriting the member's current AP during movement from turn AP minus the pending walk cost. An action's cost is then removed through `ap_set`. Refilling or observing only the character record misses the other value that the movement path can write back. [Field comments, constants and AP branch][cheats]; [runtime notes, Cheats][notes].
 
-These are runtime values. The [raw-save field offsets](../save-data/index.md#1903) choose another byte origin. A symbol's EE address is not a file offset or an interchangeable offset in a memory-card image.
+These are runtime values. The [raw-save field offsets](../save-data/index.md#51903) choose another byte origin. A symbol's EE address is not a file offset or an interchangeable offset in a memory-card image.
 
-## [1242] Party battle units have their own stride
+## [51242] Party battle units have their own stride
 
-The same source names a party battle-unit pool at EE `0x005508E0` with three `0x1C0`-byte units. A unit's `+0x16C` points to its `Save_work` record. This differs from the enemy name reader's `0x220`-byte `Bem_w` pool and the `0x118`-byte live status records described in [2041](../scripting/actors.md#2041). Matching field offsets in different record kinds do not make their strides interchangeable. [Party constants and dragon detection][cheats]; [enemy identity reader][text].
+The same source names a party battle-unit pool at EE `0x005508E0` with three `0x1C0`-byte units. A unit's `+0x16C` points to its `Save_work` record. This differs from the enemy name reader's `0x220`-byte `Bem_w` pool and the `0x118`-byte live status records described in [52041](../scripting/actors.md#52041). Matching field offsets in different record kinds do not make their strides interchangeable. [Party constants and dragon detection][cheats]; [enemy identity reader][text].
 
-## [1243] Dragon form changes the AP path
+## [51243] Dragon form changes the AP path
 
 The comments associate battle flag `0x4000` at EE `0x00550EEC` and party-unit form value 4 with `specal_dragon_dive` and `Battle021_init`, and clearing with `specal_cool_down`. They mention form fields at `+0x114` and `+0x176`.
 
@@ -30,7 +30,7 @@ The actual `dragonRecord` helper requires battle mode 3 and the battle flag, the
 
 The reported dragon action consumes all of Ryu's AP and can act again if AP remains. The port therefore excludes a simultaneously marked dragon from its ordinary infinite-AP refill. That exclusion is a port safeguard around the reported original flow. It is not a retail AP recovery feature or evidence that form markers alone define every transformation condition. [Original-flow commentary and host exclusion][cheats]; [upstream runtime explanation][notes].
 
-## [1244] Battle work exposes menu phases
+## [51244] Battle work exposes menu phases
 
 The source's battle work begins at EE `0x00550EE0`. Its first three bytes describe phase, command/substate and step. The documented trace gives useful checkpoints:
 
@@ -48,7 +48,7 @@ The trace also distinguishes level-list commands 0 through 2, item command 3, Tu
 
 The port's scripted policy ends turns under its chosen attack threshold or timeout and applies its own approach distances. Those limits describe that policy, not original movement-radius, AP or action-count caps. [Policy comments and decisions][bot].
 
-## [1245] Player account and remaining formula
+## [51245] Player account and remaining formula
 
 Xythar Darkmoon's review describes movement AP as a preview based on displacement, with commitment when an action is taken and an option to reset position. That account agrees with the distinction between current previewed AP and the turn's pending movement value. The review does not identify its regional executable or an integer calculation. [Preserved Video Gamer X review][review].
 

@@ -1,8 +1,8 @@
-# [0960] Leader Steps and Random Encounters
+# [40960] Leader Steps and Random Encounters
 
 These are plaught-armor's USA PlayStation findings and source-defined replacements at `8906ac0`. They identify FLD_MAIN overlay `0x0F`; they do not establish other localizations or the distribution used to roll a fresh budget.
 
-## [0961] Budget and pending battle are separate
+## [40961] Budget and pending battle are separate
 
 | USA location | Use in the inspected path |
 | --- | --- |
@@ -14,13 +14,13 @@ These are plaught-armor's USA PlayStation findings and source-defined replacemen
 
 For a nonzero budget other than `0xFF`, the check consumes the walking/running amount. Reaching zero sets the pending bit and returns 1. An already-zero budget takes that pending-battle path without another subtraction. At `0xFF`, the inspected replacement calls the roll routine and returns without starting a battle in that check. [Random-encounter notes][battle], [`encounter_step`][encounter].
 
-## [0962] Gates run before subtraction
+## [40962] Gates run before subtraction
 
 The replacement returns without a battle when field flags `0x801172AA & 0x2000` disable encounters, the u8 game request at `0x80114870` is nonzero, the object's ID byte `+1` differs from the leader byte at `0x801172AF`, or the area has no encounters.
 
 `area_has_encounters` calls `AREA_KIND` (`0x801D91F0`) with the current field map. A low-byte result of 1 uses map-table rows at `0x800FA8A8`: stride 12, row index from u8 `0x8011B724`, u16 `+4` nonzero. Other areas use `0x801D6EF0(obj)` and require a non-null table whose byte `+4` is not `0xFF`. [`encounter_step`, `area_has_encounters`][encounter], [`AREA_KIND`][game].
 
-## [0963] Rate options interact
+## [40963] Rate options interact
 
 The port's `config.encounter_rate` scales consumed steps using a floating fractional carry. A separate loadable mod wraps the previous check and recounts steps in units of 1/256: rate 256 means the game's rate, 0 means no consumption, and 512 doubles consumption. The declared mod setting defaults to 128.
 
@@ -30,7 +30,7 @@ For a source-derived example, assume walking is eligible, both carries start at 
 
 Neither fractional accumulator is a demonstrated retail field. A modded step count cannot establish the original budget distribution.
 
-## [0964] What this does not resolve
+## [40964] What this does not resolve
 
 The source locates the roll routine but does not expose its full formula here. The initial budget range, RNG mapping, reset rules across every transition and effects of all items/skills remain unverified. Formation selection is a later stage, distinct from reaching the step budget. No expected battles-per-minute value follows from these records alone.
 

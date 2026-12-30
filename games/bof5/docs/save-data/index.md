@@ -1,14 +1,14 @@
-# [1900] Save Data
+# [51900] Save Data
 
 Lucasifium's Universal Save Editor contains a Dragon Quarter layout table. These notes describe that table at `adba73b20203911d325c744ca78f91a74d6ffca8`. They do not certify a PS2 memory-card round trip, all regions or a native port's save states.
 
-## [1901] Raw payload recognition
+## [51901] Raw payload recognition
 
 The table recognizes a file size of `0x7F20`, text markers for Nina, Lin and Bosch, and an upper-bound check on a numeric field. The shared table reader defines the recognition syntax and defaults to little-endian numbers unless a table requests otherwise. There is no region discriminator in this game table. These checks are recognition heuristics, not a complete validity proof. [Game table][table]; [table-reader grammar][reader].
 
 A raw game payload is different from an entire PS2 card, an exported save container, a directory of card files or an emulator save state. The editor advertises memory-card support, but the offsets below are relative to the byte buffer consumed by this specific table. They must not be applied directly to a whole card. [Game configuration][config]; [project README][readme].
 
-## [1902] General fields
+## [51902] General fields
 
 | Raw file offset | Stored type | Table label |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ A raw game payload is different from an entire PS2 card, an exported save contai
 
 The final `38` on the Zenny row declares an additional location, which the shared reader handles through its mirror mechanism. This source-defined relationship is not an independent comparison of original save copies. The table's editable limits are tool restrictions, not independently established game maxima. It declares no checksum rule; that omission does not prove that every retail save/container is checksum-free. [Layout and limits][table]; [mirror handling][reader].
 
-## [1903] Character fields
+## [51903] Character fields
 
 The table starts its character-value group at raw offset `0x68`, with `0x118`-byte spacing. It names four records: Ryu, Nina, Lin and Bosch. Four stored records do not establish a four-member active party.
 
@@ -37,15 +37,15 @@ The table starts its character-value group at raw offset `0x68`, with `0x118`-by
 
 The shared parser and game table supply these widths and origins. No private save was used to verify values or omitted fields. [Character layout][table]; [parser][reader].
 
-## [1904] Runtime coordinates
+## [51904] Runtime coordinates
 
 The Bozos' USA runtime notes locate `Save_work` at EE address `0x00765340`, with `0x118`-byte party records. There, HP is at record `+0x18`, maximum HP at `+0x64`, and AP at `+0x1C`. The raw table instead chooses HP as its group origin. The differing relative numbers therefore need not describe different underlying stats. They are still different coordinate systems and have not been connected by an original-file comparison here. [Runtime field notes][cheats].
 
 The runtime counter address `0x007657AC` is not raw save offset `0x04BC`. Whole-card offsets, save serialization, header contents, current-slot selection and native-port state formats need separate documentation.
 
-The [inventory reference](inventory.md) adds live bag/key representations and name-reader behavior. Its [selected-field comparison](inventory.md#1965) finds a consistent arithmetic difference while keeping the copy origin and raw regional scope unverified.
+The [inventory reference](inventory.md) adds live bag/key representations and name-reader behavior. Its [selected-field comparison](inventory.md#51965) finds a consistent arithmetic difference while keeping the copy origin and raw regional scope unverified.
 
-## [1905] Remaining checks
+## [51905] Remaining checks
 
 The [memory-card reference](containers.md) separates physical pages/ECC, directory allocation and extracted payloads. Page-level ECC is not evidence that any game-specific payload check is absent or understood.
 

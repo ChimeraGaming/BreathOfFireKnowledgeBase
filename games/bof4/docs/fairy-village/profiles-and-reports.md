@@ -1,8 +1,8 @@
-# [1820] New Faerie Profiles and Crop Evidence
+# [41820] New Faerie Profiles and Crop Evidence
 
 Red Herring's USA notes at `f668731` identify a birth-stat table. Alltra's archived crop experiments supply a separate player report that disagrees with part of the later USA crop summary. Neither source supplies a complete village simulation.
 
-## [1821] Birth profiles have four-byte entries
+## [41821] Birth profiles have four-byte entries
 
 The initialization note places the table at RAM `0x800FF024`. It describes each four-byte entry as probability, base Endurance, base Knowledge and base Style. Its listed profiles are:
 
@@ -19,7 +19,7 @@ The initialization note places the table at RAM `0x800FF024`. It describes each 
 
 These are the note's base values and probability labels. The byte encoding of the probability, selection arithmetic, later stat changes and birth delay are not specified. Its opening battle-delay description is unfinished. [Red Herring, Initialization][init].
 
-## [1822] File offsets are overlay-specific
+## [41822] File offsets are overlay-specific
 
 | File named by the note | Hexadecimal file offset |
 | --- | --- |
@@ -33,13 +33,13 @@ These are the note's base values and probability labels. The byte encoding of th
 
 The shared RAM address does not make these whole-file offsets equal. The note's [conventions][conventions] scope the collection to the USA release unless stated otherwise. No other region or archive revision is established by this table. [Original locations][init].
 
-## [1823] Crop observations disagree with the stated spoil cutoff
+## [41823] Crop observations disagree with the stated spoil cutoff
 
-In posts 2 and 8 of [Growing Crops][thread], Alltra reports Acheron plus Bird Drop and an empty slot producing eight Target Seeds or one Dark Draught. The [USA crop summary](index.md#1803) assigns Acheron value 64 but says a score of at least 16 clears spoil. Those statements do not explain that reported drink result together.
+In posts 2 and 8 of [Growing Crops][thread], Alltra reports Acheron plus Bird Drop and an empty slot producing eight Target Seeds or one Dark Draught. The [USA crop summary](index.md#41803) assigns Acheron value 64 but says a score of at least 16 clears spoil. Those statements do not explain that reported drink result together.
 
 Alltra describes two crop workers, both with 255 stats, working Hard, with different temperaments/hearts. The executable region/revision is unstated. second_advent offers and revises hypotheses in the thread; those proposed point values are not confirmed formulas. The report therefore remains a concrete disagreement, not a correction proved against the native routine. [Original posts 1-9][thread].
 
-## [1824] Timing and group selection remain unresolved
+## [41824] Timing and group selection remain unresolved
 
 The [second page][thread2] was only partially accessible; its later ratio/timing posts are not used here. Exact battle accumulation, job/stat scaling, the group-0/group-2 quirk and collection/reset order still need their original consumers.
 

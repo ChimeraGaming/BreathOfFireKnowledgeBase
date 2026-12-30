@@ -1,8 +1,8 @@
-# [2204] Map and Asset Tool Comparison
+# [32204] Map and Asset Tool Comparison
 
 Existing tools already cover much of the requested map workflow. This comparison records inspected documentation and source at pinned revisions. It does not claim that these tools were built or run during this research session.
 
-## [2205] Which implementation to inspect
+## [32205] Which implementation to inspect
 
 | Resource | Main role | Input and version evidence | Output or interaction |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Existing tools already cover much of the requested map workflow. This comparison
 
 Sources: [Tools editor guide](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md), [standalone Studio README](https://github.com/raulcorreia7/bof3-studio/blob/515f5bff4f31bcda04938ce767831df8ede1a0fe/README.md), [PixelNavigator pipeline](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md), [Porymap](https://github.com/huderlem/porymap).
 
-## [2206] Studio workflow and preservation
+## [32206] Studio workflow and preservation
 
 The inspected Studio documentation describes a default local HTTP/Canvas2D interface and an optional native GPUI interface. These are upstream application modes, not components embedded in this knowledge base. Feature coverage must be checked for the particular mode and build.
 
@@ -22,7 +22,7 @@ In its documented project workflow, Studio reads the extracted disc, writes chan
 
 The source tree also includes a synthetic map fixture and tests for byte-local edits, bounds, camera views and retail round trips. Retail coverage returns early when its disc input is absent. Merely running a suite without the original files would not reproduce the reported retail assertions. [Source: Studio area tests](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/gui/bof3-studio/src/view/area/tests.rs).
 
-## [2207] Editing and rendering boundaries
+## [32207] Editing and rendering boundaries
 
 | Capability | Source/documentation observation | Boundary |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ The source tree also includes a synthetic map fixture and tests for byte-local e
 
 These are implementation-specific boundaries. They do not prove that another tool or modified runtime cannot overcome a restriction. [Source: map-bundle and related rows in the editor guide](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md).
 
-## [2208] PixelNavigator's two useful paths
+## [32208] PixelNavigator's two useful paths
 
 The direct extraction script reads a supplied EMI, reconstructs texture memory from graphics and palette entries, and produces a projected picture with placement metadata. That script's projection is a fixed preview path. It is useful for investigating the stored terrain but must not be confused with the companion's live camera path. [Source: extractor input and rendering functions](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof3-Maps.py).
 
@@ -46,13 +46,13 @@ The geometry exporter instead builds a `B3G1` application package. Its input set
 
 These sources establish a substantial existing viewer and extraction pipeline. They do not establish a general-purpose original-file map editor, arbitrary event editing, or a completed numerical comparison with the original game in this session. Do not substitute an app export's coordinates for raw map coordinates without documenting the transform.
 
-## [2209] License checks before reuse
+## [32209] License checks before reuse
 
 PixelNavigator's original project code is identified as GPL-3.0-only by its inspected project documentation. Its GPL license does not relicense proprietary game assets. A separate code integration would need the applicable copyright notices and terms. This comparison imports no implementation code.
 
 The Tools tree needs particular care: its root and crate license files use custom `LicenseRef-MITNC-1.0` terms, while some README/SPDX markers say CC0 or MIT. Read the actual applicable files at the chosen commit and resolve the conflict before reuse. The standalone Studio's license is a separate file; do not transfer it to the complete Tools workspace by association. [Sources: Tools crate license](https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/crates/emi/LICENSE), [PixelNavigator license](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/LICENSE), [directory metadata](../resources/index.md).
 
-## [2210] Comparison still requiring original files
+## [32210] Comparison still requiring original files
 
 An independent runtime comparison would identify the same original AREA archive, release, tool commit, palette/upload inputs, camera, layer switches and output for each inspection path. Structure, terrain, textures, height queries, actors and behavior are distinct results.
 

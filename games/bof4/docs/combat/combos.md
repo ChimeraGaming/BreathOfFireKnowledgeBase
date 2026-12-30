@@ -1,8 +1,8 @@
-# [1280] Combo State and Spell Substitution
+# [41280] Combo State and Spell Substitution
 
-This reference extends the [connection-roll overview](index.md#1201) with Red Herring's tables and plaught-armor's US `SLUS_013.24` research. Connecting actions, changing the next spell and increasing same-type power are separate operations.
+This reference extends the [connection-roll overview](index.md#41201) with Red Herring's tables and plaught-armor's US `SLUS_013.24` research. Connecting actions, changing the next spell and increasing same-type power are separate operations.
 
-## [1281] Counters and power
+## [41281] Counters and power
 
 plaught-armor locates round combo state at RAM `0x8011DF30`: hit count is u8 at `+0x08`, damage is u32 at `+0x0C`, and sixteen u8 counters begin at `+0x54`. The counter array therefore begins at `0x8011DF84`, agreeing with Red Herring's in-a-row note.
 
@@ -10,7 +10,7 @@ The documented `0x801CE208` routine increments counters for the bits set in the 
 
 When the chain breaks, `0x801CE2B0` resets combo state. Round end at `0x801D11C8` clears counters and updates the master records for most hits at `0x8011B694` and most damage at `0x8011B734`. Those records use different widths, u8 and u32 respectively. [Original routine locators in the US notes][battle].
 
-## [1282] Ordered elemental substitution
+## [41282] Ordered elemental substitution
 
 The substitution cycle is fire, wind, water, earth, then fire again. Both spells need a recognized combo level and the second must be the next element in that cycle. Reversing two elements is not the same recipe.
 
@@ -25,7 +25,7 @@ The result table is at RAM `0x801E4E50`, also recorded by Red Herring at `BTLMOV
 
 The level list at RAM `0x801E4E70` uses two-byte skill/level pairs and a terminating `0xFF` in plaught-armor's description. Red Herring counts 41 pairs in its listed area. In the documented original Fou-Lu chapter condition, four dragon spells receive level 3, enabling the fourth result in each group. Those fourth-tier results are not ordinary learned menu spells. [Pair-list note][elements]; [original chapter-dependent checks][battle].
 
-## [1283] Character-specific follow-ups
+## [41283] Character-specific follow-ups
 
 The original path also checks special follow-ups after selected elemental combos. plaught-armor describes a prerequisite pair list at `0x801E4EC4` and a result/character table at `0x801E4EE0`:
 
@@ -38,13 +38,13 @@ The original path also checks special follow-ups after selected elemental combos
 
 The documented check requires the current skill's type flag `0x20` and the matching character ID; the prerequisite list includes the first three results of each family. This table does not mean every action by that character produces the follow-up. Red Herring starts its melee-result listing at `0x801E4EE2` with Nina, while plaught-armor describes the larger table from `0x801E4EE0` using index 1 for Nina. These agree for that entry: base `0x801E4EE0 + 1 * 2` is `0x801E4EE2`. The table base and its first listed result are different locators. [Special-case routine analysis][battle]; [melee table note][elements].
 
-## [1284] Eligibility and order are additional checks
+## [41284] Eligibility and order are additional checks
 
-plaught-armor identifies the connection decision at `0x801B222C` in overlay `0x32`, called by the round overlay. Beyond the base thresholds already described in [1201](index.md#1201), its notes report a bonus per qualifying ring holder, a shared-mask bonus and an agility comparison against standing enemies. The round-order builder at `0x801B0504` applies action-dependent speed and additional random behavior. Choosing two casters does not guarantee they remain consecutive.
+plaught-armor identifies the connection decision at `0x801B222C` in overlay `0x32`, called by the round overlay. Beyond the base thresholds already described in [41201](index.md#41201), its notes report a bonus per qualifying ring holder, a shared-mask bonus and an agility comparison against standing enemies. The round-order builder at `0x801B0504` applies action-dependent speed and additional random behavior. Choosing two casters does not guarantee they remain consecutive.
 
 The counter, connection and substitution routines therefore need their own conditions. A source table of result IDs is not by itself a complete recipe for an arbitrary action sequence. [Starting a combo and Round order][battle].
 
-## [1285] Added port menus and mastery
+## [41285] Added port menus and mastery
 
 `combos.odin` records seen results for the port's reference panel. `combo_menu.odin` adds planning menus, optional shared costs and mastery bonuses; its mastery counters and guarantees are port features. The original game's counters and table entries above do not establish those features in retail IV. [Seen-result tracker][tracker]; [optional menu/mastery source][menu].
 

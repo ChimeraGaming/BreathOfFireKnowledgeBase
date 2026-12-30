@@ -1,6 +1,6 @@
 # Master Index
 
-Published Breath of Fire II chapters. Section numbers belong to this game; `bof2:0600` is separate from `bof3:0600`.
+Published Breath of Fire II chapters. Section numbers are unique across the series: `20600` belongs to II and `30600` belongs to III.
 
 <!-- chapters -->
 
@@ -8,4 +8,4 @@ Published Breath of Fire II chapters. Section numbers belong to this game; `bof2
 
 Major chapters use multiples of 100. Subsections keep unused numbers inside their chapter block. Search accepts the number with or without brackets. Topics without enough evidence do not receive empty chapter pages.
 
-[Guide introduction](index.md) | [Research gaps](research/index.md#2503)
+[Guide introduction](index.md) | [Research gaps](research/index.md#22503)

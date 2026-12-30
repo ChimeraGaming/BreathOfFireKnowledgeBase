@@ -7,6 +7,8 @@ import {otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
 import {gameCards,otherGameCards,resourceNavigation,resourceOverview} from './homepage.mjs';
 import {themeToggle} from './theme-toggle.mjs';
+import {chapterIndexHTML,sidebarChaptersHTML,compileGuide,renderPlainGuide,plainRecord,guidePages,currentChapterId} from './guide.mjs';
+import {sectionId,localSectionNumber,gameSectionBase} from './sections.mjs';
 
 const site = await readJSON('data/site.json');
 const seriesBase = basePath(process.env.BASE_PATH ?? site.basePath);
@@ -28,7 +30,7 @@ async function buildGame(game) {
 const base = `${seriesBase}${game.id}/`;
 const gameRoot = gameDirectory(game.id);
 const chapters = await readGameJSON('data/chapters.json',game.id);
-const releasePath = chapters.find(chapter=>chapter.id==='0300'&&chapter.path)?.path ?? 'releases/index.md';
+const releasePath = chapters.find(chapter=>localSectionNumber(chapter.id)===300&&chapter.path)?.path ?? 'releases/index.md';
 const records = await resources(game.id);
 seriesResources.push(...records.map(record=>({...record,gameId:game.id,gameName:game.name})));
 const releases = await readGameJSON('data/releases/releases.json',game.id);
@@ -41,20 +43,12 @@ const pages = await Promise.all(files.map(async file => {
   const source = (await fs.readFile(file,'utf8')).replace(/^\uFEFF/,'');
   return {file:path.relative(path.join(gameRoot,'docs'),file).replaceAll('\\','/'),source,title:source.match(/^# (.+)$/m)?.[1] ?? path.basename(file,'.md')};
 }));
-const pageOrder = page => page.file==='master-index.md' ? -1 : Number(page.title.match(/^\[(\d{4})\]/)?.[1] ?? (page.file==='licensing.md'?2999:9999));
+const pageOrder = page => page.file==='master-index.md' ? -1 : Number(sectionId(page.title) ?? (gameSectionBase(game.id)+(page.file==='licensing.md'?2999:9999)));
 pages.sort((a,b)=>pageOrder(a)-pageOrder(b)||a.file.localeCompare(b.file));
-function guideText(source) {
-  let fence=null;
-  return source.split('\n').map(line=>{
-    const marker=line.match(/^\s*(`{3,}|~{3,})/);
-    if(marker) {if(!fence)fence=marker[1][0];else if(marker[1][0]===fence)fence=null;return line;}
-    return fence ? line : line.replace(/<!--.*?-->/g,'').replace(/<\/?[a-z][^>]*>/gi,'');
-  }).join('\n');
-}
 const link = (file, text, hash='') => `<a href="${base}${route(file)}${hash?'#'+hash:''}">${e(text)}</a>`;
 const show = value => Array.isArray(value) ? value.length ? value.map(show).join('; ') : 'Not established' : value === null || value === undefined || value === '' ? 'Unknown' : /^https?:\/\/\S+$/.test(String(value)) ? `<a href="${e(value)}">${e(value)}</a>` : records.some(r=>r.id===value) ? `<a href="${base}resources/index.html#resource-${e(value)}">${e(records.find(r=>r.id===value).name)}</a>` : e(value);
 function chapterIndex() {
-  return `<p class="key">Choose a chapter below. Section numbers stay the same as the guide grows.</p><ol class="master-index">${chapters.map(c=>`<li id="${c.id}"><span class="section-id">[${c.id}]</span> ${c.path?link(c.path,c.title,c.id):`<span>${e(c.title)}</span>`}<span class="index-status">${c.status==='published'?'Chapter available':'Reserved - see research priorities'}</span></li>`).join('')}</ol>`;
+  return chapterIndexHTML({chapters,gameName:game.name,base});
 }
 function resourceDirectory() {
   const categories = [...new Set(records.map(r=>r.category))].sort();
@@ -71,9 +65,21 @@ function findingDirectory() {
 const changes = await fs.readFile(path.join(root,'CHANGELOG.md'),'utf8');
 const license = await fs.readFile(path.join(root,'LICENSE'),'utf8');
 const licenseLinks = `<ul><li><a href="${seriesBase}licenses/MIT.txt">MIT license - complete text</a></li><li><a href="${seriesBase}licenses/CC-BY-4.0.txt">CC BY 4.0 - complete legal text</a></li></ul>`;
-let guide = `${'='.repeat(68)}\n${game.name.toUpperCase()} KNOWLEDGE BASE\nVersion ${site.version} | ${site.updated} UTC | ${site.maintainer}\n${'='.repeat(68)}\n\n`;
+const expandHTML=page=>page.source.replace('<!-- chapters -->',chapterIndex()).replace('<!-- resources -->',resourceDirectory()).replace('<!-- releases -->',releaseDirectory()).replace('<!-- findings -->',findingDirectory()).replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',`\n\`\`\`text\n${license}\n\`\`\`\n`).replace('<!-- license-links -->',licenseLinks);
+const completeGuide=compileGuide({pages,chapters,base,origin:site.origin,renderPage:page=>md.render(expandHTML(page),{file:page.file})});
+function gamePage({title,file,body,breadcrumb,currentFile=file,currentChapter='',complete=false,pageNavigation=''}) {
+  const pageLink=(source,text,hash='')=>complete?`<a href="${completeGuide.hrefFor(source,hash)}">${e(text)}</a>`:link(source,text,hash);
+  return `<!doctype html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><meta name="description" content="Numbered, source-linked ${e(game.name)} documentation."><title>${e(title)} | ${e(game.name)}</title><link rel="canonical" href="${site.origin}${base}${route(file)}"><link rel="stylesheet" href="${seriesBase}assets/style.css?v=${site.version}"><script src="${seriesBase}assets/theme.js?v=${site.version}"></script><script src="${seriesBase}assets/site.js?v=${site.version}" defer data-base="${base}"></script></head>
+<body class="${complete?'complete-guide':'guide-document'}" data-game="${game.id}"><a class="skip-link" href="#main">Skip to content</a><header class="masthead"><div class="masthead-title">${pageLink('index.md',game.name.toUpperCase())}<span>KNOWLEDGE BASE</span></div><div class="masthead-meta">v${site.version} / ${site.maintainer}<br>Updated ${site.updated} UTC</div>${themeToggle}</header>
+<div class="utility-bar"><a href="${seriesBase}index.html">Series index</a><span>/</span>${pageLink('master-index.md',complete?'Contents':'Chapter index')}<span>/</span><a href="${base}guide.html#contents"${complete?' aria-current="page"':''}>Complete guide</a><span>/</span>${pageLink('resources/index.md','Resources')}<span>/</span>${pageLink('research/index.md','Research log')}<span>/</span><a href="${seriesBase}search.html">Search all games</a><span>/</span><a href="${base}guide.txt">Plain-text guide</a><span class="utility-end"><a href="${site.repository}">Repository</a></span></div>
+<div class="layout"><aside class="sidebar"><details id="navigation" data-game="${game.id}" open><summary><strong class="nav-game">${e(game.name)}</strong><span class="nav-heading">Guide navigation</span></summary><form action="${base}search.html" method="get" role="search" aria-label="Site search"><label for="nav-search">Search the guide</label><div class="search-row"><input id="nav-search" name="q" type="search" placeholder="Section number, file or subject"><button type="submit">Go</button></div></form>${sidebarChaptersHTML({chapters,base,currentFile,currentChapterId:currentChapter,complete})}<p class="sidebar-note">Search by section number or filename.<br>Press / to focus search.</p></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb">${pageLink('master-index.md',game.name)} / ${e(breadcrumb)}</div>${body}${pageNavigation}</main></div>
+<footer>Original code: MIT. Original documentation: CC BY 4.0. Third-party work retains its own terms. ${pageLink('credits/index.md','Credits and license boundaries')}.</footer></body></html>`;
+}
 const indexedPages = pages.map(page=>({...page,source:page.source.replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',license).replace('<!-- license-links -->','Complete MIT and CC BY 4.0 license terms.')}));
 const search = searchIndex(indexedPages,records,chapters,base);
+search.push({title:`${game.name} Complete Guide`,context:'Complete guide',url:`${base}guide.html#contents`,gameId:game.id,gameName:game.name,text:`Complete numbered guide. Contents, all chapters and detailed pages in one document. ${guidePages(pages).map(page=>page.title).join(' ')}`,summary:'Read every chapter in one page, with numbered contents and links to individual pages.'});
 // Include all structured release fields and finding identifiers in site search.
 for (const r of releases) search.push({title:r.name,context:'Game version',url:`${base}${route(releasePath)}#release-${r.id}`,text:JSON.stringify(r),summary:`${r.platform} / ${r.region} / ${r.serial??'Serial unknown'}. ${r.notes??''}`});
 for (const f of findings) search.push({title:`${f.id}: ${f.subject}`,context:'Research evidence',url:`${base}research/index.html#${f.id}`,text:JSON.stringify(f),summary:f.observation});
@@ -84,24 +90,22 @@ for (const page of pages) {
   const chapter = chapters.find(c=>c.path===page.file);
   const published = chapters.filter(c=>c.path);
   const chapterPosition = published.indexOf(chapter);
-  let content = page.source.replace('<!-- chapters -->',chapterIndex()).replace('<!-- resources -->',resourceDirectory()).replace('<!-- releases -->',releaseDirectory()).replace('<!-- findings -->',findingDirectory()).replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',`\n\`\`\`text\n${license}\n\`\`\`\n`).replace('<!-- license-links -->',licenseLinks);
+  const content = expandHTML(page);
   const localIndex = headings.length ? `<nav class="chapter-contents" aria-label="Chapter contents"><strong>In this chapter</strong><ul>${headings.map(h=>`<li><a href="#${e(h.id)}">${e(h.title)}</a></li>`).join('')}</ul></nav>` : '';
-  const html = `<!doctype html>
-<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><meta name="description" content="Numbered, source-linked ${e(game.name)} technical documentation."><title>${e(page.title)} | ${e(game.name)}</title><link rel="canonical" href="${site.origin}${base}${route(page.file)}"><link rel="stylesheet" href="${seriesBase}assets/style.css"><script src="${seriesBase}assets/theme.js"></script><script src="${seriesBase}assets/site.js" defer data-base="${base}"></script></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="masthead"><div class="masthead-title">${link('index.md',game.name.toUpperCase())}<span>KNOWLEDGE BASE</span></div><div class="masthead-meta">v${site.version} / ${site.maintainer}<br>Updated ${site.updated} UTC</div>${themeToggle}</header>
-<div class="utility-bar"><a href="${seriesBase}index.html">Series index</a><span>/</span>${link('master-index.md','Master index')}<span>/</span>${link('resources/index.md','Resources')}<span>/</span>${link('research/index.md','Research log')}<span>/</span><a href="${seriesBase}search.html">Search all games</a><span>/</span><a href="${base}guide.txt">Plain-text guide</a><span class="utility-end"><a href="${site.repository}">Repository</a></span></div>
-<div class="layout"><aside class="sidebar"><details id="navigation" open><summary>Guide navigation</summary><form action="${base}search.html" method="get" role="search" aria-label="Site search"><label for="nav-search">Search the guide</label><div class="search-row"><input id="nav-search" name="q" type="search" placeholder="Section number, file or subject"><button type="submit">Go</button></div></form><nav aria-label="Chapters"><ul>${published.map(c=>`<li>${`<a${c.path===page.file?' aria-current="page"':''} href="${base}${route(c.path)}#${c.id}"><span>[${c.id}]</span> ${e(c.title)}</a>`}</li>`).join('')}</ul></nav></details><p class="sidebar-note">Search by section number or filename.<br>Press / to focus search.</p></aside>
-<main id="main" tabindex="-1"><div class="breadcrumb">${link('master-index.md','Index')} / ${e(chapter?`[${chapter.id}] ${chapter.title}`:page.title)}</div>${md.render(content,{file:page.file}).replace(/(<\/h1>)/,`$1${localIndex}`)}<nav class="page-navigation" aria-label="Page navigation">${chapterPosition>0?link(published[chapterPosition-1].path,'< Previous chapter'):''}${link('master-index.md','Back to master index')}${chapterPosition>=0&&chapterPosition<published.length-1?link(published[chapterPosition+1].path,'Next chapter >'):''}<a href="#main">Back to top</a></nav></main></div>
-<footer>Original code: MIT. Original documentation: CC BY 4.0. Third-party work retains its own terms. ${link('credits/index.md','Credits and license boundaries')}.</footer></body></html>`;
+  const pageNavigation=`<nav class="page-navigation" aria-label="Page navigation">${chapterPosition>0?link(published[chapterPosition-1].path,'< Previous chapter'):''}${link('master-index.md','Back to master index')}<a href="${base}guide.html#contents">Complete guide</a>${chapterPosition>=0&&chapterPosition<published.length-1?link(published[chapterPosition+1].path,'Next chapter >'):''}<a href="#main">Back to top</a></nav>`;
+  const html=gamePage({title:page.title,file:page.file,currentChapter:currentChapterId(chapters,page),breadcrumb:chapter?`[${chapter.id}] ${chapter.title}`:page.title,body:md.render(content,{file:page.file}).replace(/(<\/h1>)/,`$1${localIndex}`),pageNavigation});
   const target = path.join(gameOut,route(page.file));
   await fs.mkdir(path.dirname(target),{recursive:true});
   await fs.writeFile(target,html);
-  if(page.file!=='search.md') guide += guideText(page.source.replace('<!-- chapters -->',chapters.map(c=>`[${c.id}] ${c.title} (${c.status})`).join('\n')).replace('<!-- resources -->',records.map(r=>Object.entries(r).map(([key,val])=>`${key}: ${Array.isArray(val)?val.join('; '):val??'Unknown'}`).join('\n')).join('\n\n')).replace('<!-- releases -->',releases.map(r=>JSON.stringify(r,null,2)).join('\n\n')).replace('<!-- findings -->',findings.map(f=>JSON.stringify(f,null,2)).join('\n\n')).replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes).replace('<!-- license-scope -->',license).replace('<!-- license-links -->','Full texts: ../licenses/MIT.txt; ../licenses/CC-BY-4.0.txt'))+'\n\n'+'='.repeat(68)+'\n\n';
 }
+const recordsText=rows=>rows.map(record=>`\n\`\`\`text\n${plainRecord(record)}\n\`\`\`\n`).join('\n');
+const guide=renderPlainGuide({game,site,pages,chapters,base,expandPage:page=>page.source.replace('<!-- chapters -->','').replace('<!-- resources -->',recordsText(records)).replace('<!-- releases -->',recordsText(releases)).replace('<!-- findings -->',recordsText(findings)).replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes).replace('<!-- license-scope -->',`\n\`\`\`text\n${license}\n\`\`\`\n`).replace('<!-- license-links -->',`Full license texts: ${site.origin}${seriesBase}licenses/MIT.txt; ${site.origin}${seriesBase}licenses/CC-BY-4.0.txt`)});
+const fullBody=`<header class="guide-header"><h1 id="guide-title">${e(game.name)} Complete Guide</h1><p class="guide-meta">Version ${site.version} / Updated ${site.updated} UTC / ${e(site.maintainer)}</p><p class="guide-options">All chapters and detailed pages in one document. Use the contents or your browser's Find command to jump to a section number. <a href="${base}guide.txt">Plain-text guide</a></p></header>${completeGuide.contents}<aside class="guide-scope" aria-label="Guide scope and numbering">${completeGuide.context}</aside>${completeGuide.sections}`;
+await fs.writeFile(path.join(gameOut,'guide.html'),gamePage({title:'Complete Guide',file:'guide.html',body:fullBody,breadcrumb:'Complete guide',complete:true,pageNavigation:'<nav class="page-navigation" aria-label="Page navigation"><a href="#contents">Back to contents</a><a href="#guide-title">Back to top</a></nav>'}));
 await fs.writeFile(path.join(gameOut,'search-index.json'),JSON.stringify(search));
 await fs.writeFile(path.join(gameOut,'guide.txt'),guide);
-const summary={id:game.id,base,pages:pages.map(page=>`${game.id}/${route(page.file)}`),resources:records.length,releases:releases.length,findings:findings.length,searchEntries:search.length};
-console.log(`Built ${game.name}: ${pages.length} pages, ${records.length} resources, ${findings.length} findings.`);
+const summary={id:game.id,base,pages:[...pages.map(page=>`${game.id}/${route(page.file)}`),`${game.id}/guide.html`],resources:records.length,releases:releases.length,findings:findings.length,searchEntries:search.length};
+console.log(`Built ${game.name}: ${pages.length+1} pages, ${records.length} resources, ${findings.length} findings.`);
 return summary;
 }
 const summaries=[];
@@ -109,12 +113,12 @@ for(const game of games.filter(game=>game.guide)) summaries.push(await buildGame
 await fs.cp(path.join(root,'assets'),path.join(out,'assets'),{recursive:true});
 await fs.cp(path.join(root,'LICENSES'),path.join(out,'licenses'),{recursive:true});
 await fs.writeFile(path.join(out,'.nojekyll'),'');
-await fs.writeFile(path.join(out,'404.html'),`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Page not found</title><link rel="stylesheet" href="${seriesBase}assets/style.css"><main><h1>Page not found</h1><p>Open the <a href="${seriesBase}index.html">series index</a> to find a guide.</p></main></html>`);
+await fs.writeFile(path.join(out,'404.html'),`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Page not found</title><link rel="stylesheet" href="${seriesBase}assets/style.css?v=${site.version}"><main><h1>Page not found</h1><p>Open the <a href="${seriesBase}index.html">series index</a> to find a guide.</p></main></html>`);
 function searchForm(){
   return `<section class="home-search" aria-label="Search all games"><form id="search-form" action="${seriesBase}search.html" method="get" role="search" aria-label="Search all games"><label for="search-query">Search the whole site</label><input id="search-query" name="q" type="search" placeholder="A game, topic, file, item or section number" autocomplete="off"><button type="submit">Search</button><label for="search-game">Game</label><select id="search-game" name="game"><option value="">All games</option><optgroup label="Main series">${games.filter(game=>game.guide).map(game=>`<option value="${game.id}">${e(game.name)}</option>`).join('')}</optgroup><hr><optgroup label="Official Spinoffs">${other.map(game=>`<option value="${e(game.id)}">${e(game.name)}</option>`).join('')}</optgroup></select></form><p id="search-status" role="status" aria-live="polite">Enter a section number, name, file or technical term.</p><ol id="search-results"></ol><noscript><p>Search needs JavaScript. Browse the game guides from the <a href="${seriesBase}index.html#games">game index</a>.</p></noscript></section>`;
 }
 function seriesPage(title,content,file='index.html'){
-  return `<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><title>${e(title)} | ${e(site.name)}</title><link rel="canonical" href="${e(site.origin+seriesBase+file)}"><link rel="stylesheet" href="${seriesBase}assets/style.css"><script src="${seriesBase}assets/theme.js"></script><script src="${seriesBase}assets/site.js" data-base="${seriesBase}" defer></script></head><body class="series-page${file==='index.html'?' homepage':''}"><a class="skip-link" href="#main">Skip to content</a><header class="masthead"><div class="masthead-title"><a href="${seriesBase}index.html">BREATH OF FIRE<span>KNOWLEDGE BASE</span></a></div><div class="masthead-meta">v${site.version} / ${site.maintainer}<br>Updated ${site.updated} UTC</div>${themeToggle}</header><nav class="utility-bar" aria-label="Website"><a href="${seriesBase}index.html#games">All games</a><a href="${seriesBase}search.html">Search all games</a><a href="${site.repository}">GitHub and credits</a></nav><main id="main" tabindex="-1">${content}</main><footer>Original site code: MIT. Original documentation: CC BY 4.0. <a href="${site.repository}">Source records and credits</a>.</footer></body></html>`;
+  return `<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><title>${e(title)} | ${e(site.name)}</title><link rel="canonical" href="${e(site.origin+seriesBase+file)}"><link rel="stylesheet" href="${seriesBase}assets/style.css?v=${site.version}"><script src="${seriesBase}assets/theme.js?v=${site.version}"></script><script src="${seriesBase}assets/site.js?v=${site.version}" data-base="${seriesBase}" defer></script></head><body class="series-page${file==='index.html'?' homepage':''}"><a class="skip-link" href="#main">Skip to content</a><header class="masthead"><div class="masthead-title"><a href="${seriesBase}index.html">BREATH OF FIRE<span>KNOWLEDGE BASE</span></a></div><div class="masthead-meta">v${site.version} / ${site.maintainer}<br>Updated ${site.updated} UTC</div>${themeToggle}</header><nav class="utility-bar" aria-label="Website"><a href="${seriesBase}index.html#games">All games</a><a href="${seriesBase}search.html">Search all games</a><a href="${site.repository}">GitHub and credits</a></nav><main id="main" tabindex="-1">${content}</main><footer>Original site code: MIT. Original documentation: CC BY 4.0. <a href="${site.repository}">Source records and credits</a>.</footer></body></html>`;
 }
 const gameList=gameCards(games,cards,covers,seriesBase);
 const otherList=`<hr><section aria-labelledby="other-games"><h2 id="other-games">Other official Breath of Fire games</h2>${otherGameCards(other,otherCards,covers,seriesBase)}<p><a href="${seriesBase}other-games.html">Release notes and sources</a></p></section>`;

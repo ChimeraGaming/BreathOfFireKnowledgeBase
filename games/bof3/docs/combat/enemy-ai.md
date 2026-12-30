@@ -1,10 +1,10 @@
-# [1220] Enemy Battle AI
+# [31220] Enemy Battle AI
 
 Enemy decisions combine packed action choices, eight skill slots, target rules, four conditional event packets and, for scripted encounters, compiled callbacks. These are different parts of the battle system. An animation script is not the enemy's decision program.
 
 Scope: US PlayStation `SLUS-00422`, source reconstruction by Raul Correia and contributors at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`, inspected on 2026-12-30. This page consolidates existing source and research. No original enemy data, game executable or battle trace was loaded, and no retail behavior was reproduced.
 
-## [1221] Where a decision happens
+## [31221] Where a decision happens
 
 | Stage | Inspected path |
 | --- | --- |
@@ -18,7 +18,7 @@ Scope: US PlayStation `SLUS-00422`, source reconstruction by Raul Correia and co
 
 Sources: [command and turn setup][commands], [enemy selection and damage path][ai], [ability eligibility][commands]. Selection happens when that enemy's turn is reached; it is not a complete plan fixed when the player first opens the command menu.
 
-## [1222] Relevant fields
+## [31222] Relevant fields
 
 The area record and live battler record have different layouts. These offsets are relative to their respective structures, not disc offsets.
 
@@ -31,9 +31,9 @@ The area record and live battler record have different layouts. These offsets ar
 | Area-local enemy row | Determined by encounter | `type` | `0xE0` |
 | Compiled callback | Installed by encounter code | `script_handler` | `0xE4` |
 
-The `0x88`-byte area row contains the event packets. The `0x118`-byte live row keeps current choices and trigger bits; it does not contain a second embedded copy of all four packets. `BATTLE_ENEMY_EVENTS` reads the area's packets using the live `type` index. Sources: [enemy record][enemy], [live record][records], [packet view][event-header], [loader][setup]. See [enemy identities](../enemies/index.md#1402).
+The `0x88`-byte area row contains the event packets. The `0x118`-byte live row keeps current choices and trigger bits; it does not contain a second embedded copy of all four packets. `BATTLE_ENEMY_EVENTS` reads the area's packets using the live `type` index. Sources: [enemy record][enemy], [live record][records], [packet view][event-header], [loader][setup]. See [enemy identities](../enemies/index.md#31402).
 
-## [1223] Packed action choices
+## [31223] Packed action choices
 
 `choice_ai` indexes a 36-byte table. One byte holds four two-bit choices. The selector is equivalent to:
 
@@ -46,7 +46,7 @@ The two-bit namespace is `0` attack, `1` defend, `2` escape and `3` ability. It 
 
 Defend, escape and ability choices each require their corresponding `event_flags` permission. A disabled choice becomes Attack rather than being rerolled. Defend also sets the defending damage flag. Consequently a listed choice mixture is not the final action distribution if permissions or overrides intervene.
 
-## [1224] Skill slots and execution checks
+## [31224] Skill slots and execution checks
 
 An allowed ability choice selects `skills[rand() & 7]`. Repeated IDs in the eight slots give a move more selectable positions. This is slot sampling, not a search for the most effective or affordable move. [Source: selector][ai].
 
@@ -54,7 +54,7 @@ Execution has later checks. `Battle_SelectAbility` can cancel an invalid target,
 
 The initial action-table draw still occurs before Influence or confused/charging overrides. A faithful account of the source's random-call order must retain that distinction, even when a later branch discards the rolled kind.
 
-## [1225] Formation-weighted targets
+## [31225] Formation-weighted targets
 
 Ordinary targeting can call `Battle_PickFormationTarget`. With three party members its source weights are:
 
@@ -71,19 +71,19 @@ The routine sums only unblocked slots, draws modulo that sum, and selects by cum
 
 The separate two-member table contains only three rows: `9:7`, `12:4`, `8:8`. Do not extrapolate six two-member formation rows from the three-member table. The native-port guard handles invalid/empty cases separately; it is not proof of the retail branch's safety.
 
-## [1226] Other target rules
+## [31226] Other target rules
 
 For an ordinary attack, raw enemy flag `0x10` selects the unblocked party member with the lowest current HP. It compares absolute HP, not the percentage remaining. Ties keep the first slot encountered. Raw flag `0x01` instead uses another-enemy selection when more than one enemy remains, falling back to formation targeting when alone. These flags remain unnamed in the general enemy enum; the observed branches are more useful than an invented label. [Source: `Battle_PickEnemyTarget`][ai].
 
 `Battle_PickRandomTarget`, despite its general name, collects eligible slots `3..10` excluding the supplied slot. It samples other enemies, not every battler on both sides. The lowest-HP helper used for enemy-support selection also scans enemy slots. Ability target flags determine self, side masks and party/enemy selection through additional branches. Sources: [random-target helper][random-target], [ability target routing][ai].
 
-## [1227] Influence, confusion and charging
+## [31227] Influence, confusion and charging
 
 With Influence active and Intelligence below `2`, the action selector forces Attack. Confused enemies and enemies with the charging action flag also become attackers. Their ordinary confused-target helper chooses formation targeting when the three-bit roll is below `3` or the enemy is alone; otherwise it chooses another enemy. [Source: selection and confused targeting][ai].
 
 `Battle_CheckInfluenceTarget` first rejects an absent Influence state, a blocked target or self-targeting. For an eligible enemy, Intelligence below `2`, confusion or charging can redirect the selector to the Influence target. Its return value tells the caller whether normal targeting should continue. Ability self/side branches require separate handling, so Influence must not be summarized as universal control of every enemy and move. [Source: Influence helper][influence].
 
-## [1228] Conditional event packet
+## [31228] Conditional event packet
 
 Each enemy has four fixed `0x10`-byte packets. This is a battle-record structure, not an opcode list for the [actor/setup interpreters](../scripting/index.md).
 
@@ -100,7 +100,7 @@ Each enemy has four fixed `0x10`-byte packets. This is a battle-record structure
 
 `99` marks an unused condition. Applying any recognized effect also copies the packet's action-choice index and all eight skills, rescales stats and optionally queues its panel. Even the AI-only effect therefore changes behavior without changing HP or rewards. Sources: [layout/assertions][event-header], [application][event-effects].
 
-## [1229] State-based conditions
+## [31229] State-based conditions
 
 `Battle_RunEnemyEvents` scans unblocked enemy slots and the four packets in ascending order. Selected directly inspected conditions are:
 
@@ -119,19 +119,19 @@ Each enemy has four fixed `0x10`-byte packets. This is a battle-record structure
 
 The round counter is initialized to `1`; it is not an individual monster's number of actions. The outlevel test uses the first party battler, not an average or necessarily a character named Ryu. Sources: [conditions][events], [round initialization][flow], [round advancement][round-end].
 
-## [1230] Hit-based conditions
+## [31230] Hit-based conditions
 
 `Battle_TriggerEnemyEvents` runs from the enemy damage path after its hit processing and pending-status merge. Conditions include an ability or normal attack with nonzero `hp_change`, particular element masks, blind/poison status, and first-row steal rate equal to zero. The ordinary element helper tests `hp_change != 0`, not `hp_change > 0`; its code does not simply mean positive damage. Normal-attack element detection accepts party weapon elements and excludes the Death mask. Sources: [hit conditions and element helper][events], [damage caller][ai].
 
 Fire, Frost, Electric and normal-attack conditions have separate repeatable variants. The ordinary once-only variants consult the packet's trigger bit before applying. The source condition named `LETHAL_HIT` directly compares current `hp <= hp_change`; preserve that actual expression and its caller timing rather than assuming the enum name explains every threshold case.
 
-## [1231] Priority, rearming and cumulative changes
+## [31231] Priority, rearming and cumulative changes
 
 State-based packets apply when a condition is true and its bit is clear. When the condition becomes false, its bit is cleared, allowing a later false-to-true transition to reapply it. Clearing the bit does not restore the previous action table, skills, rewards or stats. [Source: update macro and bit helpers][events].
 
 Several packets can apply in one scan. Every applied packet performs its own side effects; later applied packets overwrite the current action-choice index and eight skills written by earlier ones. Thus this is not a single "choose the highest condition" switch. Packet ordering and accumulated changes both matter. The same four-bit storage also records once-only hit packets, while repeatable hit packets bypass that once-only check. Sources: [scan order][events], [application order][event-effects].
 
-## [1232] Event effects and numeric limits
+## [31232] Event effects and numeric limits
 
 | Effect kind | Additional work before replacing choices/skills |
 | --- | --- |
@@ -148,7 +148,7 @@ For HP/AP the ordinary scale is integer `current * value / 10`, capped at the ba
 
 The level branch contains an extra multiplication by `value`: do not apply the ordinary stat equation to it. The resistance selector has eight positions and skips the Status slot, reaching Death in its final position. That differs from the nine-byte resistance array. Sources: [scaling branch][event-effects], [resistance selector/consumer][event-resistance].
 
-## [1233] Rounds and failed escape
+## [31233] Rounds and failed escape
 
 The round-end routine can return into an EX-turn path before incrementing the full-round counter. On the ordinary advance it increments `g_BattleRound` and updates countdowns. A condition such as round `2` must be related to that counter and its actual caller, not to each attack animation. [Source: `Battle_RoundEndStartRound`][round-end].
 
@@ -156,7 +156,7 @@ Normal turn setup calls the state-event scan. `Battle_FailEscape` instead builds
 
 second_advent's Enemy Database and escape-glitch thread are prior research leads on this subject. Direct requests encountered access barriers in this pass; their full text was not reviewed or copied. The candidate ledger records that distinction. [Database listing](https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/57525), [original discussion](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/50909810).
 
-## [1234] Scripted callbacks and presentation
+## [31234] Scripted callbacks and presentation
 
 `BATTLE_IS_SCRIPTED` means the encounter index is not the random-encounter value. It does not mean every actor has a unique decision algorithm. The enemy callback receives three distinct hook modes:
 
@@ -168,21 +168,21 @@ second_advent's Enemy Database and escape-glitch thread are prior research leads
 
 The battle-wide `boss_event_hook` has another event namespace for action start, turn end and other encounter phases. It must not be decoded using these three enemy hook values. Sources: [hook declarations][hooks], [per-frame and choose/hit callers][ai], [battle update][flow].
 
-The enemy task's twelve modes cover initialization, entrance, stance, idle, starting action, strike, hit, cast, action, escape, no-op and reaction. `Battle_RequestEnemyScript` chooses a facing-dependent animation record and uses its high bit for mirroring. Those animation indices are not action-choice-table indices or event-condition bytes. Sources: [mode declarations][records], [script request and dispatch][ai], [animation formats](../scripting/index.md#2003).
+The enemy task's twelve modes cover initialization, entrance, stance, idle, starting action, strike, hit, cast, action, escape, no-op and reaction. `Battle_RequestEnemyScript` chooses a facing-dependent animation record and uses its high bit for mirroring. Those animation indices are not action-choice-table indices or event-condition bytes. Sources: [mode declarations][records], [script request and dispatch][ai], [animation formats](../scripting/index.md#32003).
 
-## [1235] Nue: a compiled retreat rule
+## [31235] Nue: a compiled retreat rule
 
 The Mount Glaus Nue handler installs `Boss_CheckRetreatHP` for the hit callback. It calculates `remaining = hp - hp_change` at that callback, compares it with `max_hp >> 2`, and on reaching the threshold sets boss flag bit 0 and stores HP `65535`. The choose callback later sees that sentinel and forces action type `3`, Escape. A custom escape-mode handler performs the retreat and victory transition. Sources: [Nue functions and dispatch tables][nue], [generic hook timing][ai].
 
 This example intentionally retains the callback's calculation rather than substituting a general "boss flees at 25%" formula. The cave Nue has a different mode/ending setup and empty choose/hit/tick callbacks in the inspected table. Its shared name does not imply the same retreat rule.
 
-## [1236] Empty callbacks still belong to an encounter
+## [31236] Empty callbacks still belong to an encounter
 
 The inspected Scylla/Charybdis choose, hit and tick callback bodies are empty, and its mode table mostly uses generic battle handlers. Other code still installs the encounter ending and scenario transition. An empty callback does not mean the enemy has no table-driven AI or no encounter logic. [Source: boss030 handlers][scylla].
 
 Ammonite's initialization can reload the area row for `ENEMY_ID_AMMONITE_ALT` when a scene flag is set. Its three installed callback bodies are empty in this source. The starting row selection and surrounding encounter logic still need to be considered before interpreting a bestiary entry. [Source: Ammonite initialization and tables][ammonite].
 
-## [1237] Other research and version boundaries
+## [31237] Other research and version boundaries
 
 The pinned technical wiki supplies live-record and dispatcher research. Its older `choice_ai` row says no reader was found; the inspected decompilation now has a direct consumer in `Battle_ChooseEnemyAction`. A dated documentation snapshot and a later source observation can therefore differ without establishing a game-version change. Sources: [wiki snapshot][wiki-battle], [consumer][ai].
 
@@ -190,11 +190,11 @@ kerokline's [BE5 research notes][port-notes] document native-port enemy-conditio
 
 Native-only guards in the decompilation handle cases such as empty target candidate lists. They must remain separate from statements about retail bounds, termination or supported expansions. The contributor code license does not license original game data or other projects' code. [Credits and license boundaries](../credits/index.md).
 
-## [1238] Open questions
+## [31238] Open questions
 
 The following still need release-scoped evidence: complete monster packet values and their area variants, target-flag edge cases, actual RNG sequences, callback behavior across every boss, event timing for each ability and item path, modified/reloaded battler trigger bits, and PSP/PAL/Japanese comparisons. No general battle-AI opcode interpreter or new tool is supplied here.
 
-The formulas and layouts are static source observations. Findings `AI-001` onward identify exact files/functions and limits in the [research register](../research/index.md#2502).
+The formulas and layouts are static source observations. Findings `AI-001` onward identify exact files/functions and limits in the [research register](../research/index.md#32502).
 
 [Combat](index.md) | [Enemies](../enemies/index.md) | [Scripting](../scripting/index.md) | [Engine](../engine/index.md) | [Master index](../master-index.md)
 

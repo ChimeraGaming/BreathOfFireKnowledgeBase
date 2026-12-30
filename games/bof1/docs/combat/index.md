@@ -1,8 +1,8 @@
-# [1200] Combat
+# [11200] Combat
 
 Selected USA SNES table consumers and GBA comparison points. These source notes explain how existing projects read enemy data; they do not replace a complete combat or damage guide.
 
-## [1201] SNES enemy records
+## [11201] SNES enemy records
 
 rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) reads 31-byte records from CPU $8B:A000. These selected offsets are relative to one record:
 
@@ -19,7 +19,7 @@ rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecom
 
 This is a source-defined record interpretation for the inspected image. A name-decoding fallback or a stat field's width is not a complete encoding or gameplay-limit specification.
 
-## [1202] Effective HP and rewards
+## [11202] Effective HP and rewards
 
 The bestiary reader cites the original loader at CPU $84:821D. It treats adjustment byte $FF as no HP adjustment. Otherwise it computes:
 
@@ -29,21 +29,21 @@ The shift occurs before multiplication; replacing it with an algebraically simpl
 
 Rewards use a five-byte row at CPU $8B:9C00 + reward_class*5. The source multiplies the row's u16 EXP and gold values by the record's high-nibble multiplier. The row's final byte selects a common/rare item pair at $8B:BEA0. [Existing calculations](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c).
 
-The reader's drop threshold is the selected byte at $81:F38F plus one. The [drop-path notes](growth-and-drops.md#1224) now identify the inclusive comparison, last-enemy condition and separate common/rare choice. A field alone is still not a measured RNG distribution.
+The reader's drop threshold is the selected byte at $81:F38F plus one. The [drop-path notes](growth-and-drops.md#11224) now identify the inclusive comparison, last-enemy condition and separate common/rare choice. A field alone is still not a measured RNG distribution.
 
-## [1203] Formation membership
+## [11203] Formation membership
 
 The same source follows formation pointers at CPU $8B:B900. A formation member record has enemy ID, count and flags in three bytes; flag bit 0 terminates the list. The port's parser uses a safety cap of eight records.
 
 Indoor map groups come from $8B:B100, and four formation IDs per group from $8B:B300. World groups additionally depend on live chunk-sheet bytes and $8B:B000. Thus an enemy record alone does not establish where it can appear. Parser caps and the viewer's map-list storage are not proven encounter-engine maxima. [build_enemies, add_formation and world_groups](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c).
 
-## [1204] Battle work is separate from enemy ROM data
+## [11204] Battle work is separate from enemy ROM data
 
 The [battle observer](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_stats.c) uses runtime enemy records at WRAM $1580 with $80-byte spacing. It observes enemy IDs through loader hook $84:8188 and defeat hook $84:C16D. These runtime work records are different from the 31-byte ROM definitions.
 
 The observer reads bit 7 of $0088 as a battle boundary, and distinguishes outcomes using remaining enemies and party KO flags. These are that observer's documented tests, not a complete battle-state enum. Its counters and sidecar save files are host additions.
 
-## [1205] GBA USA comparison
+## [11205] GBA USA comparison
 
 The separate [Warp reference](warp.md) follows original field-use, visit-flag and destination consumers, with optional Prima changes kept distinct.
 

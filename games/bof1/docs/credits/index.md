@@ -1,10 +1,10 @@
-# [2900] Credits and References
+# [12900] Credits and References
 
 The knowledge base summarizes existing work in original prose. Discoveries remain credited to the researchers and projects that supplied them.
 
-[Creators](#2901) | [Rights](#2902)
+[Creators](#12901) | [Rights](#12902)
 
-## [2901] Creators and hosts
+## [12901] Creators and hosts
 
 <!-- credits -->
 
@@ -12,9 +12,9 @@ Additional translation credits in the inspected SNES port documentation: Vegetal
 
 The [resource directory](../resources/index.md) preserves the Terminus team's individual credits and TRAF's separate catalogue role.
 
-The historical combat references credit Meeplelard's compilation, Elfboy's tests, Twil's RAM/code research and linked enemy-stat notes, and Novalia Spirit's original Magic Guide. Those authors' terminology and qualifications remain distinct from later port-source interpretations. [Combat references](../combat/growth-and-drops.md#1226).
+The historical combat references credit Meeplelard's compilation, Elfboy's tests, Twil's RAM/code research and linked enemy-stat notes, and Novalia Spirit's original Magic Guide. Those authors' terminology and qualifications remain distinct from later port-source interpretations. [Combat references](../combat/growth-and-drops.md#11226).
 
-攻略大作戦 identifies 和尚油/しゃけ as site maintainer. Its [Japanese SFC combat reference](../combat/magic.md#1236) is credited separately from rages4calm's USA source analysis.
+攻略大作戦 identifies 和尚油/しゃけ as site maintainer. Its [Japanese SFC combat reference](../combat/magic.md#11236) is credited separately from rages4calm's USA source analysis.
 
 The [attack-effect notes](../combat/attack-effects.md) attribute original-loop, weapon AP, type-bonus and field-dispatch observations to rages4calm. Diagnostic hook source and guarded instructions have their own narrower evidential scope.
 
@@ -26,7 +26,7 @@ The [status and casting notes](../combat/status-and-casting.md) credit rages4cal
 
 Fuindin supplies the [state-editor research](../save-data/states.md); its MIT license names Jack Reed. Snes9x's contributors supply the separately licensed snapshot format. The_Fake_God created the older editor, while groat and Zophar's Domain provide its preserved announcement and hosting.
 
-## [2902] Rights and evidence
+## [12902] Rights and evidence
 
 The knowledge base's original prose and structured descriptions are CC BY 4.0. That license does not cover linked code, game data, patch text or guides.
 

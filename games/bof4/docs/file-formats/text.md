@@ -1,10 +1,10 @@
-# [0740] Text Banks and Control Bytes
+# [40740] Text Banks and Control Bytes
 
 Red Herring's text editor and plaught-armor's US PlayStation research describe different parts of IV's text path: stored pointer tables, encoded messages and the original drawing routines. The details below are source observations, not an independent extraction or edit test.
 
-Contents: [lookup](#0741), [controls](#0742), [writer](#0743), [limits](#0744).
+Contents: [lookup](#40741), [controls](#40742), [writer](#40743), [limits](#40744).
 
-## [0741] Message IDs and pointer origins
+## [40741] Message IDs and pointer origins
 
 plaught-armor identifies `MESSAGE_TEXT` at US RAM `0x8014C0DC`. The documented lookup splits an ID into `bank = id >> 13` and `entry = id & 0xFFF`. These expressions leave bit 12 unexplained; it should not be assigned a meaning by assuming a conventional contiguous bitfield.
 
@@ -19,7 +19,7 @@ The same notes distinguish `TEXT_DRAW` at `0x80140B2C`, whose control dispatch t
 
 Red Herring's `extractor` selects an EMI text entry by its destination bytes for `0x80010000`, or an explicit directory index. Its IV path walks little-endian u16 pointer intervals. Repeated pointers become aliases in the editor's intermediate notation. The separate double-pointer parser constructs an outer u16 table and inner u16 tables with local origins. A bank therefore cannot always be treated as one flat table of absolute file pointers. [Extractor][extractor]; [nested-table writer][double].
 
-## [0742] Selected encoded controls
+## [40742] Selected encoded controls
 
 These are IV mappings in Red Herring's extractor and parser. Operand lengths exclude the control byte. The bracketed macro names used by that editor are a text representation, not bytes from the original game.
 
@@ -42,13 +42,13 @@ These are IV mappings in Red Herring's extractor and parser. Operand lengths exc
 
 The selection branch recognizes the four-byte pattern `14 operand 0C packed-position/count`. This is a particular recognized form, not proof that every byte `14` starts the same structure. Ordinary printable bytes, special symbols and control operands also need separate handling. III's space and control mappings must not be substituted for IV's. [IV extraction branches][extractor]; [IV macro writer][parser].
 
-## [0743] Pointer tables and sector padding in the editor
+## [40743] Pointer tables and sector padding in the editor
 
 The ordinary IV `Processor` defaults to a 512-byte pointer-table area and writes little-endian u16 offsets relative to that text block. Its configurable pointer-table size is masked to sixteen bits. It returns the unrounded text length separately from a buffer padded with byte `0x5F` to a 2048-byte sector boundary.
 
-Those are editor output rules. They do not establish that every original bank has a 512-byte table, that arbitrary growth is safe, or that sixteen-bit truncation is a valid overflow policy for a new writer. The [EMI directory](index.md#0702), available space, nested origins and consumers still matter. [Ordinary writer][parser]; [double-pointer writer][double].
+Those are editor output rules. They do not establish that every original bank has a 512-byte table, that arbitrary growth is safe, or that sixteen-bit truncation is a valid overflow policy for a new writer. The [EMI directory](index.md#40702), available space, nested origins and consumers still matter. [Ordinary writer][parser]; [double-pointer writer][double].
 
-## [0744] Source-visible round-trip gaps
+## [40744] Source-visible round-trip gaps
 
 Two concrete implementation details prevent a blanket lossless-round-trip claim at the inspected editor pin:
 

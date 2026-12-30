@@ -1,12 +1,12 @@
-# [0921] Collision, Height and Camera
+# [30921] Collision, Height and Camera
 
 USA PlayStation `SLUS-00422`, reconstruction commit `b88c9bbf`. Names and recovered behavior are credited to raulcorreia7 and contributors. These are source observations, not retail movement tests.
 
-## [0922] Contents
+## [30922] Contents
 
-[Layers](#0923) | [Cell classes](#0924) | [Height](#0925) | [Step tests](#0926) | [Hooks](#0927) | [Reach](#0928) | [Camera](#0929) | [Projection](#0930) | [Controls](#0931) | [Gaps](#0932)
+[Layers](#30923) | [Cell classes](#30924) | [Height](#30925) | [Step tests](#30926) | [Hooks](#30927) | [Reach](#30928) | [Camera](#30929) | [Projection](#30930) | [Controls](#30931) | [Gaps](#30932)
 
-## [0923] Separate map readers
+## [30923] Separate map readers
 
 | Reader | Input and result |
 | --- | --- |
@@ -17,7 +17,7 @@ USA PlayStation `SLUS-00422`, reconstruction commit `b88c9bbf`. Names and recove
 
 The packed-grid reader explicitly returns zero outside its dimensions. The byte-grid reader uses `GridReadU8`, which is direct indexing in matching builds and gains bounds checks in portable builds. Their edge behavior differs. [Byte reader](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_cell_get_code.c), [packed reader](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_width.c), [bounds configuration](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h).
 
-## [0924] Cell classes are one movement test
+## [30924] Cell classes are one movement test
 
 `Area_CellIsBlocked` masks the byte with `0xF0`:
 
@@ -31,7 +31,7 @@ Zero does not establish unrestricted movement. Height, reach, occupancy and scri
 
 `Party_GetWalkType` selects single- or wide-footprint logic from the actor's scene flag. It probes several cells and can change facing. Coloring one byte grid cannot reproduce that decision. [Party classifier](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/party/party_script_walk.c).
 
-## [0925] Half-cell height sampling
+## [30925] Half-cell height sampling
 
 Inputs are 16.16 x/y positions. The sampler clears the low 15 fractional bits, retaining integer and half-cell positions. Corner and offset bytes are signed.
 
@@ -45,7 +45,7 @@ This is not bilinear interpolation. Initial out-of-map checks return zero. Neigh
 
 `Area_HeightEnableOffset` latches bit 0 of the active mode's state, or the indicator parameter. `Area_HeightRead` and `Area_HeightReadStep` enable that offset for a read and clear it afterward. Identical corners can therefore produce different samples according to state; this does not name a universal floor for each value.
 
-## [0926] Step difference versus absolute height
+## [30926] Step difference versus absolute height
 
 At a discontinuity, `Area_HeightGet` sets scratch byte 0 and returns a direction-dependent absolute difference. Otherwise it clears the byte and returns ground height.
 
@@ -53,25 +53,25 @@ At a discontinuity, `Area_HeightGet` sets scratch byte 0 and returns a direction
 
 The exit-related actor case separately tests a non-discontinuity sample against current z, branching at absolute difference `>= 0x81`. These are different tests in internal units. [Actor step](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_walk_step.c).
 
-## [0927] Scenario and area hooks
+## [30927] Scenario and area hooks
 
 `Actor_StepWalk` calls `Area_IsStepBlocked`, which calls scenario `step_test`. Zero falls back to `Area_RunCellHook`, including return-point logic and selected area-specific functions. The actor caller bypasses that test during `GAME_REQUEST_SCENE_CAMERA`. [Caller](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/actor/motion/actor_walk_step.c), [wrapper](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_step_blocked.c), [area switch](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_run_cell_hook.c).
 
-`Area_TestStepHooks` is separate: scenario `cell_test`, then `Scene_RunReturnPointHook` when zero. [Callback comparison](../scripting/opcodes.md#2037).
+`Area_TestStepHooks` is separate: scenario `cell_test`, then `Scene_RunReturnPointHook` when zero. [Callback comparison](../scripting/opcodes.md#32037).
 
-## [0928] Reach and connection tests
+## [30928] Reach and connection tests
 
 `Area_IsWithinReach` returns **0 inside**, **1 outside** its axis-aligned box. Each absolute axis difference must be strictly less than `(reach + other_reach + 2) * 0x8000`; equality is outside.
 
 `Area_CanStepBetween` instead returns 1 for an accepted connection and reads the packed grid. Horizontal, vertical and diagonal cases have different class tests. `Area_CanWalkBetween` tries a greedy axis walk in both endpoint directions; it is not a general shortest-path solver. [Reach readers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/collision/area_reach.c).
 
-## [0929] Camera and terrain-cache updates
+## [30929] Camera and terrain-cache updates
 
 The field frame runs scroll control, party/actor interactions, `Camera_Update`, projected actors and drawing in that order. Scenario frames add scenario work; loading frames omit the full party/interactions sequence. [Frame callers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/area/map/area_frame.c).
 
 `Camera_Update` adjusts tile remainders and refills edges at signed remainder `>= 0x200` or `< -0x1FF`, then reindexes cells. Angle changes request three refreshes; movement usually requests two. These are update counters, not a frame-rate declaration. Desert of Death's map has a separate camera path. [Camera update](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_update.c).
 
-## [0930] Live projection
+## [30930] Live projection
 
 `Camera_SetMatrix` rotates the halved camera position, adds x/y/z offsets, then adds `0x1194` to translated z. `Camera_ProjectPoint` converts x/y with `(position >> 9) - 0x4000`, converts integer z with sign reversal and division by two, then calls `RotTransPers`. [Projection](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_matrix.c), [origin constant](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/area.h).
 
@@ -79,13 +79,13 @@ The [GTE reference](https://psx-spx.consoledev.net/geometrytransformationengineg
 
 `Camera_SetEncounter` separately averages active enemy and party-placement ground samples, quantizes the average to a multiple of 32, and combines encounter offsets with rotation. [Encounter camera](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_set_encounter.c).
 
-## [0931] Manual look and scripted pans
+## [30931] Manual look and scripted pans
 
 Manual look reads logical `FIELD_INPUT_VIEW`. Direction inputs change x/z angles by 22 subject to pre-step comparisons. Releasing view begins a return to rest; completion requires x `-682` and z `ANGLE_45`. This is bounded look-around. [Input/easing](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_clock.c), [look mode](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c), [step constant](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/sys/scene.h).
 
 Scripted pans use an actor target, timer and fixed-point increments. Start sets scenario flag `0x20`; end snaps to the target, clears the flag and frees the actor. The zoom variant also changes camera z offset. No wall-clock duration or zero-timer guarantee is established. [Angle pan](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_pan_angle.c), [pan/zoom](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/camera/camera_pan_zoom.c).
 
-## [0932] Evidence and gaps
+## [30932] Evidence and gaps
 
 Findings `MAPRT-001` through `MAPRT-008` preserve these relationships. No original maps, grids, saves or recordings were retrieved.
 

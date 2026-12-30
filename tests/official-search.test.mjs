@@ -6,10 +6,11 @@ import {validateAggregateSearch} from '../scripts/validate.mjs';
 
 const mainGames=(await readJSON('data/games.json')).filter(game=>game.guide);
 const spinoffs=await otherGames();
+const sectionNumber=(gameId,local)=>String(Number(gameId.slice(3))*10000+local);
 
 function fixture(base='/guide/'){
   const origin='https://example.test',games=structuredClone(mainGames),officialGames=structuredClone(spinoffs);
-  const gameIndexes=new Map(games.map(game=>[game.id,[{title:'[0600] Technical Specifications',context:'Technical Specifications',url:`${base}${game.id}/technical/index.html#0600`,text:`${game.name} memory and formats`,summary:'A separate main-game reference'}]]));
+  const gameIndexes=new Map(games.map(game=>[game.id,[{title:`[${sectionNumber(game.id,600)}] Technical Specifications`,context:'Technical Specifications',url:`${base}${game.id}/technical/index.html#${sectionNumber(game.id,600)}`,text:`${game.name} memory and formats`,summary:'A separate main-game reference'}]]));
   const source=['# Other official Breath of Fire games','Series introduction.',...officialGames.flatMap(game=>[`## ${game.name}`,game.description,'### Controls and systems',`${game.id} has its own documented systems.`]),'## Source boundaries','Announcements and gameplay tests are different evidence.'].join('\n\n');
   const officialEntries=otherGameSearch(source,officialGames,base);
   const entries=games.flatMap(game=>gameIndexes.get(game.id).map(entry=>({...entry,gameId:game.id,gameName:game.name,context:`${game.name} / ${entry.context}`,keywords:game.id}))).concat(structuredClone(officialEntries),{title:'Website',context:'Website',url:base+'index.html',text:'Series index'});
@@ -25,7 +26,9 @@ test('aggregate search keeps all six main guides and five official spinoffs unde
   for(const base of ['/guide/','/']){
     const data=fixture(base);
     assert.deepEqual(validateAggregateSearch(data),[]);
-    assert.equal(data.entries.filter(entry=>entry.title.startsWith('[0600]')).length,6);
+    const chapters=data.entries.filter(entry=>/^\[[1-6]0600\]/.test(entry.title));
+    assert.equal(chapters.length,6);
+    assert.equal(new Set(chapters.map(entry=>entry.title.match(/^\[(\d{5})\]/)[1])).size,6);
     for(const game of data.officialGames){
       const entries=data.entries.filter(entry=>entry.gameId===game.id);
       assert.equal(entries.length,3);
@@ -60,7 +63,7 @@ test('official results reject wrong identity, type, context and cross-game targe
     [data=>{officialEntry(data).gameId='unknown-official-game';},/unknown or unpublished gameId/],
     [data=>{officialEntry(data).url=`${data.base}index.html#official-${data.officialGames[1].id}`;},/outside this official game's source entries/],
     [data=>{officialEntry(data).url=data.officialEntries.find(entry=>entry.gameId===data.officialGames[1].id&&entry.url.includes('other-games.html')).url;},/outside this official game's source entries/],
-    [data=>{officialEntry(data).url=`${data.base}bof3/technical/index.html#0600`;},/outside this official game's source entries/],
+    [data=>{officialEntry(data).url=`${data.base}bof3/technical/index.html#30600`;},/outside this official game's source entries/],
     [data=>{officialEntry(data).url=`${data.base}bof3/../other-games.html#unknown`;},/outside this official game's source entries/],
     [data=>{officialEntry(data).url='https://elsewhere.test/guide/other-games.html';},/within the website/],
   ];

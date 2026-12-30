@@ -1,8 +1,8 @@
-# [2600] Known Limitations
+# [32600] Known Limitations
 
 A limitation needs an owner: hardware, original executable, format, current tool, documentation, or native runtime. Missing evidence is not proof of impossibility.
 
-## [2601] Evidence classes
+## [32601] Evidence classes
 
 | Class | Meaning | Evidence required |
 | --- | --- | --- |
@@ -15,13 +15,13 @@ A limitation needs an owner: hardware, original executable, format, current tool
 | Unverified assumption | A plausible claim lacks sufficient evidence | Kept separate from established limits |
 | Already overcome | An old restriction no longer applies in a demonstrated context | New source and reproduction, with scope |
 
-## [2602] Current knowledge-base limitations
+## [32602] Current knowledge-base limitations
 
 The audits inspected sources and documentation. They did not run original game files, independently rebuild matching output, test port gameplay, validate game save edits, or compare map rendering with an original scene. Upstream capabilities and progress are attributed source observations.
 
-Release/revision coverage is incomplete. Some sites block automated access. A successful HTTP response proves availability only. The [research queue](../research/index.md#2503) records the missing work, and resource records preserve limitations per project.
+Release/revision coverage is incomplete. Some sites block automated access. A successful HTTP response proves availability only. The [research queue](../research/index.md#32503) records the missing work, and resource records preserve limitations per project.
 
-## [2603] Expansion questions
+## [32603] Expansion questions
 
 Adding table rows, items, enemies, characters, maps, events, animations, and mechanics may involve multiple code/data constraints. A fixed array or an editor UI does not establish a universal limit. Documentation of existing expansion work should name the game version, relevant structures and observed results, and distinguish proposals from tested changes.
 

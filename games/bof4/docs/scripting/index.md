@@ -1,8 +1,8 @@
-# [2000] Events and Scripting
+# [42000] Events and Scripting
 
 Field story state, NPC spawn streams, object scripts and native map functions use distinct structures. This chapter follows plaught-armor's USA PlayStation research at `8906ac0`; it does not transfer III script opcodes to IV. The [talk and merchant reference](talk.md) follows live slot fields through message/event and shop dispatch.
 
-## [2001] Saved story state
+## [42001] Saved story state
 
 The tracker source identifies a region from RAM `0x8011B5C0` to `0x8011B898`, end exclusive, containing event arrays, per-area progress and global state. Its constants explicitly exclude resume-position bytes `0x8011B7C0..0x8011B7C7` from flag interpretation.
 
@@ -15,9 +15,9 @@ Per-area progress words are u32 values at `0x8011B7D0 + area*4`. The port's obje
 | Test a bit | `0x80191828` |
 | Local-area set / clear / test | `0x80191848` / `0x80191884` / `0x801918C4` |
 
-These code addresses require the appropriate game-mode overlay. The [save-origin reference](../save-data/origins.md#1922) explains the independently named buffer coordinates. A region that contains flags can also contain ordinary structured fields.
+These code addresses require the appropriate game-mode overlay. The [save-origin reference](../save-data/origins.md#41922) explains the independently named buffer coordinates. A region that contains flags can also contain ordinary structured fields.
 
-## [2002] Spawn streams
+## [42002] Spawn streams
 
 The map-overlay header points to per-section exits at byte `0x00`, a spawn stream at `0x10`, an object-script table at `0x20` and a native-function table at `0x24`. The documented spawn-list runner is FLD_MAIN `0x801DFDE8`.
 
@@ -35,7 +35,7 @@ Its byte classes distinguish ordinary records, conditional controls, a nested-bl
 
 The parser's record-length table is not a universal NPC structure: other spawn types have different lengths. Initializers copy selected values into live NPC records, which have a different stride. [Spawn-list research](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md).
 
-## [2003] Object bytecode and native calls
+## [42003] Object bytecode and native calls
 
 A live object's script pointer is at object `+0xB0`. FLD_MAIN's interpreter at `0x801DC798` dispatches the script. The documented examples include:
 
@@ -50,4 +50,4 @@ For `0x5B`, the map is u16 at `+1`, section at `+3`, signed x/z at `+4/+6`, and 
 
 This is a selected opcode reference. The source's scans can mistake data for an opcode, so their counts do not constitute a verified complete script database. The boundary between bytecode and native map functions matters when interpreting an apparent event.
 
-[Map exits](../maps/index.md#0904) | [Save origins](../save-data/origins.md) | [Master index](../master-index.md)
+[Map exits](../maps/index.md#40904) | [Save origins](../save-data/origins.md) | [Master index](../master-index.md)

@@ -1,14 +1,14 @@
-# [0000] Introduction
+# [10000] Introduction
 
 Breath of Fire I has separate Super Nintendo and Game Boy Advance implementations. This guide brings together existing technical research, tools, patches and player references. Initial source review: 30 December 2026.
 
-[Scope](#0001) | [Contents](#0002)
+[Scope](#10001) | [Contents](#10002)
 
-## [0001] What is covered
+## [10001] What is covered
 
 The first survey inspected project source, build files, save-layout tables and patch documentation. It establishes several useful version-specific structures. No retail game, save, patch or native port was run for this survey. Map rendering, complete event opcodes and a full ROM/RAM map remain open research.
 
-## [0002] Guide contents
+## [10002] Guide contents
 
 | Start here | Contents |
 | --- | --- |

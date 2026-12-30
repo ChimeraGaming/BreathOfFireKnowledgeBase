@@ -1,10 +1,10 @@
-# [1273] Action order and EX-turn state
+# [31273] Action order and EX-turn state
 
 Entering commands, executing actions and qualifying for an EX turn use different checks. These notes follow Raúl Correia and contributors' USA PlayStation `SLUS-00422` reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. Red Herring's earlier disassembly notes supply a separate reference and credit N.o.G for reporting the Chain-formation EX bug. No retail run or Japanese, PAL or PSP equivalence is established here.
 
-[Party priorities](#1274) | [Enemy rolls and ties](#1275) | [Queue execution](#1276) | [EX scheduling](#1277) | [Third-position flag bug](#1278) | [Boundaries and sources](#1279)
+[Party priorities](#31274) | [Enemy rolls and ties](#31275) | [Queue execution](#31276) | [EX scheduling](#31277) | [Third-position flag bug](#31278) | [Boundaries and sources](#31279)
 
-## [1274] Command entry and party action priorities
+## [31274] Command entry and party action priorities
 
 `Battle_BuildCommandOrder` sorts commandable party members by current Agility alone. `Battle_StartCommands` uses that list for entering commands. Later, `Battle_TurnSetupBegin` calls `Battle_BuildTurnOrder`, which ranks actions using the selected command as well as Agility. The first person asked for a command therefore need not be the first to execute it. [Command list][command-order], [start and setup callers][command-start], [setup][setup].
 
@@ -33,7 +33,7 @@ The switch reads the entire byte, not just the category's low two bits. Learning
 
 These are integer bonuses, not percentages added to Agility. Level 99 needs the separate boundary note below. Red Herring's [Turns note][notes] explains the priority formula but omits the item case from its summary. As a player reference, みるきぃ's PlayStation route recommends the Heal spell over an Herb for Teepo because of action correction values. That route does not establish a US executable mapping. [Thresholds and multipliers][tables], [original route, McNeil Manor/Trust encounter][rta].
 
-## [1275] Enemy rolls and equal scores
+## [31275] Enemy rolls and equal scores
 
 An eligible enemy's score is its current Agility plus one signed byte from a level-dependent 16-entry row. The index is `RANDOM_MASK(0xF)`. There is no corresponding random addition in the checked party-ranking branch. [Enemy scoring][rank], [roll rows][tables].
 
@@ -48,7 +48,7 @@ The counts describe table entries, not independently measured random frequencies
 
 The builder inserts eligible party slots `0..2`, then enemy slots `3..10`, and sorts signed scores from high to low. A direct comparison swaps only when the later score is greater. This does **not** make the overall sort stable: a later larger score can move an earlier tied entry behind another tied entry. For example, input `A:10, B:10, C:20` becomes `C:20, B:10, A:10`. This is an arithmetic illustration of the loop, not a reproduced encounter. There is no random tie-break call in this sort, and tied party members are not guaranteed to retain formation order. [Complete sort][rank], [signed rank fields][rank-record].
 
-## [1276] Building and consuming the queue
+## [31276] Building and consuming the queue
 
 | US source field | Representation and role |
 | --- | --- |
@@ -59,29 +59,29 @@ The builder inserts eligible party slots `0..2`, then enemy slots `3..10`, and s
 
 The builder copies only the sorted IDs into `turn_order` and resets the cursor to zero. These are RAM/structure locators, not disc offsets. [Rank declaration][rank-record], [state fields][state], [queue construction][rank].
 
-`Battle_TurnNextPick` consumes the saved order. It commits the party command or chooses the enemy action at that point, then copies the active battler's current stats into the calculation work record and advances the cursor. The queue stores an ordering decision, not a frozen copy of every action's stats. This consumer does not rerank the queue whenever Agility changes. Rebuilding at setup, [failed escape](encounters-and-escape.md#1271), cancelling a battler and immediate [reprisals](reprisals.md#1294) are distinct paths. [Consumer][pick], [cancellation and insertion][cancel], [failed-escape caller][failed-escape].
+`Battle_TurnNextPick` consumes the saved order. It commits the party command or chooses the enemy action at that point, then copies the active battler's current stats into the calculation work record and advances the cursor. The queue stores an ordering decision, not a frozen copy of every action's stats. This consumer does not rerank the queue whenever Agility changes. Rebuilding at setup, [failed escape](encounters-and-escape.md#31271), cancelling a battler and immediate [reprisals](reprisals.md#31294) are distinct paths. [Consumer][pick], [cancellation and insertion][cancel], [failed-escape caller][failed-escape].
 
 In the matching branch, the explicit queue-entry skip checks `0xFF`. The nonmatching branch rejects any ID outside the eleven-slot range, and its cursor guard is also enabled through `BreakIfOob`. That broader validation is native/nonmatching behavior; `BreakIfOob` is a no-op with `MATCHING=1`. [Conditional consumer][pick], [bounds definitions][bounds], [branch definitions][port].
 
-## [1277] EX qualification and the round transition
+## [31277] EX qualification and the round transition
 
-The [basic EX threshold](index.md#1201) uses the eligible opposing side's integer average and maximum Agility. `Battle_IsBattlerAble` builds that opposing population from occupied/active records without Paralysis, Sleep, Petrification or KO; the party mask additionally excludes Egg. The recipient also has to pass `Battle_CanBattlerAct`, which separately checks the action lock/exemption and surprise state, with the same side-specific status masks. The population check itself has no action-lock or surprise test. Confusion is not among these particular exclusion masks. [Threshold population and recipients][ex], [ability-to-act check][able].
+The [basic EX threshold](index.md#31201) uses the eligible opposing side's integer average and maximum Agility. `Battle_IsBattlerAble` builds that opposing population from occupied/active records without Paralysis, Sleep, Petrification or KO; the party mask additionally excludes Egg. The recipient also has to pass `Battle_CanBattlerAct`, which separately checks the action lock/exemption and surprise state, with the same side-specific status masks. The population check itself has no action-lock or surprise test. Confusion is not among these particular exclusion masks. [Threshold population and recipients][ex], [ability-to-act check][able].
 
 EX qualification sets action flag `0x8000`. While `preemptive_turn_active` is nonzero, both command-list and action-list builders require that bit as an additional filter. The flag is eligibility state for the extra pass, not an extra entry inserted immediately after that battler's ordinary action. [Flag declaration][flags], [command filtering][command-order], [action filtering][rank].
 
-`Battle_RoundEndStartRound` checks for another pass only when the preemptive-state byte and action lock are zero. In its ordinary non-surprise party-EX branch it sets the state to `1`, advances the substep and returns before incrementing `g_BattleRound` or ticking the countdowns. On a later visit with the state already nonzero, it skips qualification, clears flags, resets the state and advances the full-round counter/countdowns. Poison, recovery and dragon AP maintenance have their own subsequent round-end steps. [Transition][round], [end-of-round effects](index.md#1206).
+`Battle_RoundEndStartRound` checks for another pass only when the preemptive-state byte and action lock are zero. In its ordinary non-surprise party-EX branch it sets the state to `1`, advances the substep and returns before incrementing `g_BattleRound` or ticking the countdowns. On a later visit with the state already nonzero, it skips qualification, clears flags, resets the state and advances the full-round counter/countdowns. Poison, recovery and dragon AP maintenance have their own subsequent round-end steps. [Transition][round], [end-of-round effects](index.md#31206).
 
 RRPG likewise places the extra pass before poison, automatic recovery and dragon upkeep. や's preserved route notes distinguish EX qualification from ordinary action precedence, while leaving multiple-enemy rounding unresolved. Those player references do not replace the versioned source checks. [RRPG basic rules][rrpg], [や's EX-turn section][yakkyun].
 
-## [1278] Third-position EX flag bug
+## [31278] Third-position EX flag bug
 
 Red Herring documents that the third party position's EX flag can survive after its Agility falls below the threshold. The pinned clearing loop corroborates the cause: it visits party indices `0` and `1`, stopping before `2`. Its enemy loop visits battler IDs `3..9`, leaving ID `10` outside this loop as well. The enemy omission is a source boundary, not evidence of a reproduced enemy exploit. [Original bug note][bug], [clearing loops][round].
 
 The stale third-position bit alone does not start an extra pass. Another party member must still qualify legitimately so that EX mode becomes active; the action-list filter can then admit the third position's retained bit, subject to its other action checks. Red Herring distinguishes this gameplay effect from the flag merely remaining visible in RAM and credits **N.o.G** for the Chain-formation report. [Reported cases and cause][bug], [qualification][ex], [queue filter][rank].
 
-In that reported Chain case, changing equipment lowers the leader's base-derived Agility shared with the other positions, then Speed raises the leader's current Agility above the threshold without copying that buff to the others. The leader qualifies, the second position does not, and the third position keeps the stale flag. This is the original author's report and the inspected source relationship; the steps have not been repeated here. [Red Herring's report][bug], [formation and stat rebuilding](index.md#1202).
+In that reported Chain case, changing equipment lowers the leader's base-derived Agility shared with the other positions, then Speed raises the leader's current Agility above the threshold without copying that buff to the others. The leader qualifies, the second position does not, and the third position keeps the stale flag. This is the original author's report and the inspected source relationship; the steps have not been repeated here. [Red Herring's report][bug], [formation and stat rebuilding](index.md#31202).
 
-## [1279] Boundaries and remaining questions
+## [31279] Boundaries and remaining questions
 
 The threshold search returns the first index whose table byte is **strictly greater** than the level. Both six-byte side rows end with repeated `99` entries. At level 99 or above, none qualifies: `Battle_FindLevelThreshold` returns `6` in the matching branch and `5` in the nonmatching branch through `PORT(-1u)`. The declared party multiplier array has six elements, with element `5` equal to zero; its matching index `6` is outside that array. Do not extend the ordinary `250` multiplier band through level 99 or treat the native zero as a verified original load. Original adjacent-memory behavior needs a separate check. The enemy roll array has only four rows, so neither fallback establishes a normal enemy roll at that boundary. [Search][threshold], [array declarations][tables], [PORT expansion][match].
 

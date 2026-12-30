@@ -48,11 +48,13 @@ The main-series map editor table comes from `data/map-editors.json`. Link eviden
 
 Generate tables and indexes from their authoritative records instead of maintaining copied versions manually. Do not edit `dist/`. Avoid creating empty chapter files or presenting research plans as implemented tools.
 
-Retain published four-digit section IDs and anchors within each game namespace. Identify a section by both game and number when discussing cross-game changes; repeated numeric IDs in different games must not produce ambiguous links or search results. Add subsections inside the appropriate chapter block. Reserve an unused ID before creating a new section and check for duplicate IDs. Maintain chapter contents, related links, and a path back to the master index.
+Use globally unique five-digit section IDs. The first digit identifies the game: I uses 10000-19999, II 20000-29999, III 30000-39999, IV 40000-49999, V 50000-59999 and VI 60000-69999. Game Information is therefore 10100 for I and 20100 for II. Retain assigned IDs as each guide grows. Add subsections inside the appropriate chapter block and check for collisions across the whole series. Maintain contents, related links and a path back to the chapter index.
 
 Use concise headings, compact tables, plain English, checked commands, and precise technical terms. Keep the GitHub guides compact and numbered. The website presents the same content with more comfortable text and spacing. Use normal hyphens. Avoid decorative arrows, em dashes, promotional filler, oversized layouts, and repetitive introductions. Sources should support adjacent claims, with attribution to the original researcher.
 
 Keep the shared website layout consistent across the homepage, guides, search and reference pages. The README stays a compact text index, with credits at the bottom.
+
+Each main game has a complete web guide and a plain-text guide. Keep their contents, globally unique chapter numbers and source credits in sync with the individual pages.
 
 ## Validate changes
 

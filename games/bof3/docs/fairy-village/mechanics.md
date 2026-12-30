@@ -1,16 +1,16 @@
-# [1821] Mechanics from Source
+# [31821] Mechanics from Source
 
 These notes describe the US PlayStation implementation reconstructed by Raul Correia and contributors at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. They are source observations, not measurements from an original-game run. The formulas preserve the source's battle counters, comparisons and integer widths. The [state layout](state.md) explains the saved fields used below.
 
-## [1822] When the village advances
+## [31822] When the village advances
 
 `Fairy_InitVillage` performs its entry update when the current area differs from the previous area. It counts active job records, rolls fortune labels, and clears the transient report counts. If the population is zero, it adds three initial fairies, sets the field used as food to 10, sets job progress to 1 and culture to 0, and stamps timers 1 through 5 with the current battle count. Otherwise it runs food, culture/job research, population upkeep, exploration, copy jobs, merchant/music progression, and clear/build totals. Actor setup runs afterward even when the entry-update condition is false. [Source: initialization and update order](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L62).
 
 The population passed to food and upkeep is captured before those systems run. It is not automatically recounted after a birth or exploration loss. This update order affects the calculations on that visit; the inspected code uses battle counters rather than elapsed wall-clock time.
 
-There is also a separate post-battle path. It advances construction and moves selected research/room anchors when no workers are present. The entry formulas below therefore depend on the state produced by those earlier updates; evaluating only the visit routine would miss part of the system. See [construction](#1832) and [paused progress](#1833).
+There is also a separate post-battle path. It advances construction and moves selected research/room anchors when no workers are present. The entry formulas below therefore depend on the state produced by those earlier updates; evaluating only the visit routine would miss part of the system. See [construction](#31832) and [paused progress](#31833).
 
-## [1823] Food production and consumption
+## [31823] Food production and consumption
 
 The saved byte named `fairy_count` is used as food stock by `Fairy_UpdateFoodStock`; the management screen formats the same byte with `g_FairyFoodCountFormat`. Actual population comes from active job records. The contrary population comment in `save_data.h` must not override those code paths. [Source: food update](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L163-L204), [management screen](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c).
 
@@ -28,7 +28,7 @@ The division is integer division. Resetting the anchor to `B` discards a partial
 
 Example derived from the formula, not a game capture: six active fairies and two hunters with first-stat values 3 and 5 give `H = 14`, consumption 12, and a net gain of 2 per processed interval. With 11 elapsed battles, two intervals are applied and the anchor becomes the current battle count.
 
-## [1824] Population and losses
+## [31824] Population and losses
 
 `Fairy_RunVillageUpkeep` uses food after the food update and the earlier captured population `N`. [Source: upkeep](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L96-L160).
 
@@ -46,13 +46,13 @@ The starvation-loss helper uses a similar cyclic scan but skips hunters on its f
 
 The 20-fairy upkeep cap, 60 possible roster/job records, and three assignments per room describe different limits. They are not interchangeable.
 
-## [1825] Culture and job research
+## [31825] Culture and job research
 
 Scholar rooms have type 4. Nonzero subtype contributes to culture; zero subtype contributes to job research. Both routines sum roster byte 8 for active fairies assigned to the relevant rooms. With at least one contributor, culture uses `max(1, cultureThreshold[culture] - statSum)` battles. Job research uses `max(1, 20 - statSum)` and also requires the current culture to meet the cap-table entry for job progress. Culture stops at 7 and job progress at 10. Each routine advances at most once per entry update, adding the wait to its anchor rather than resetting that anchor to the current battle count. [Source: scholar progression](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L207-L302).
 
 The culture threshold table is `15, 18, 21, 24, 27, 30, 40`. Job progress exposes successive room-type choices in the management menu. The cap table requires culture 0 for the first three progress indices, then 1 through 7 for indices 3 through 9. [Source: progression tables](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L676), [room-type menu](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1093-L1115).
 
-## [1826] Merchant and music-room progression
+## [31826] Merchant and music-room progression
 
 Merchant rooms are type 5. A level of zero initializes to 1 and stamps the room timer. For an already initialized room with workers, the interval is `max(5, 6*style + 12 - sum(rosterByte7))`. Whole intervals since its timer increase the level, subject to culture plus 4, and the timer resets to `B`. The source stores the intermediate level as a byte before its final comparison. [Source: merchant routine](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L305-L385).
 
@@ -60,7 +60,7 @@ The [merchant stock reference](merchants.md) connects this level to the displaye
 
 Music rooms are type 11. A level of zero initializes to 5. With workers, later progress uses integer `(B - roomTimer)/(6 - workerCount)`, then clamps to the culture-dependent cap. Ordinary room assignment permits at most three workers. The culture-indexed caps are `8, 13, 17, 21, 25, 29, 33, 39`. This describes selection/progression metadata only; no music is supplied or reproduced here. [Source: room progression](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L549-L629), [cap table](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L676).
 
-## [1827] Exploration states and random draws
+## [31827] Exploration states and random draws
 
 Explorer rooms are type 9. Their subtype makes the trip take 6, 12, or 18 battles from the worker's anchor. Before the deadline, record state is 1. Once it is reached, a record below state 2 is resolved. The first roll tests loss using `tripFactor = 2*subtype + 1` and `chance = tripFactor * (10 - rosterByte5)`, stored as a byte. A threatened last fairy is retained and given the empty-result state instead. [Source: trip resolution](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L388-L445).
 
@@ -70,7 +70,7 @@ Both trip rolls take a masked seven-bit value and subtract 100 only when it is a
 
 The item branch uses a different transformation: values above 100 are clamped to 100, then a subtype-specific weighted group is selected and a four-bit draw chooses one of sixteen entries in that group. Inventory failure leaves the pending state and anchor intact; an accepted item clears the state and stamps the anchor. Finding nothing also clears the state and stamps the anchor. A runtime trace is still needed to validate the original RNG sequence and item-add side effects.
 
-## [1828] Copy-shop resolution
+## [31828] Copy-shop resolution
 
 Copy rooms are type 13. A high nibble of 1 in `copy_slot_state` identifies a pending request; the low nibble is the item category, `record_state` is its item index, and `progress_anchor` is its start. Price selects the first inclusive maximum-price class. The source's eight classes wait 10, 12, 14, 16, 18, 20, 22, or 24 battles. [Source: copy routine](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L448-L546), [class table](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L659-L676).
 
@@ -78,27 +78,27 @@ For a sellable input, its class multiplier `M` and roster byte 8 determine `valu
 
 The result table grants two items for nibble 2 and one for nibbles 3 and 4. The result handler clears its stored item/state only after `Item_Add` succeeds. The request UI and original item flags remain part of the behavior; this formula alone is not a full copy-shop implementation. [Source: granting outcomes](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L537-L586), [outcome counts](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L786-L792).
 
-## [1829] Gift collection
+## [31829] Gift collection
 
 The [gift-worker reference](gifts.md) adds the full item windows, counted-battle writer and scene/inventory continuations.
 
 The gift handler scans the 20 threshold rows against battles since the selected worker's anchor, then chooses the last unlocked row. No elapsed battle means no unlocked row. Only successful item insertion resets that worker's anchor. Inventory failure follows the full-inventory message path instead. This differs from independently adding a reward on every elapsed threshold. [Source: gift handler](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L357-L389), [threshold records](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L284-L305).
 
-## [1830] Assignment, room changes, and construction
+## [31830] Assignment, room changes, and construction
 
 The management screen refuses a room assignment when that room already has three active workers or its slot exceeds the current area's room allowance. Committing a move resets the worker's record/copy states and battle anchor. Changing a room's type, subtype, or style resets related worker states and the room's level/timer. Moving a worker away and back can therefore change its timing; assignments are not just cosmetic labels. [Source: assignment](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1250-L1285), [room confirmation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L503-L550).
 
 `Fairy_SumClearBuildPower` sums roster byte 6 for active clear and build assignments into separate byte totals. Leaving the management scene refreshes these totals and merchant progression. [Source: work totals](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L11-L40), [management exit](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L339-L346).
 
-## [1831] Source review and comparison cases
+## [31831] Source review and comparison cases
 
 Keep source interpretation separate from retail validation. Useful comparison cases include exact threshold boundaries, repeated visits without battles, intervals with remainders, assignment resets, minimum population, population 19 to 20, no hunters, all hunters, full inventory and counter wrap. Exploration and copying also depend on the original sequence of random draws.
 
 The `FAIRY_DRAW` macro also adds a native-port fallback for stalled rejection draws. That branch is selected through `PORT_EXPR`; it must not silently become a claim about original PlayStation RNG behavior. [Source: port-aware draw helper](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L8-L10).
 
-See the [state layout and unresolved fields](state.md), [finding register](../research/index.md#2502) and [coverage notes](index.md#1820). No original-game runtime or save was used to verify these source observations.
+See the [state layout and unresolved fields](state.md), [finding register](../research/index.md#32502) and [coverage notes](index.md#31820). No original-game runtime or save was used to verify these source observations.
 
-## [1832] Clearing land and construction
+## [31832] Clearing land and construction
 
 `Game_UpdatePostBattleProgress` scans event flags 246 through 255 for the first unfinished construction stage. The block requires the adult scenario range and nonzero village job progress. Clear assignments advance stages 246, 249, and 252; build assignments advance the other stages. At least one active worker in the required assignment is necessary before the shared construction counter increments. [Source: post-battle progression](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c).
 
@@ -121,19 +121,19 @@ For the selected stage, its required count is `max(5, signed8(baseThreshold) - w
 
 The inspected caller is `Game_ReturnFromBattle`, which invokes the routine when field restoration is ready. Exact coverage of victories, escapes, scripted encounters, and battle-count changes still needs the broader outcome path and runtime cases. Do not silently replace this callback count with elapsed seconds or an assumed list of qualifying fights. [Source: return caller](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_camera_look.c#L21-L64).
 
-## [1833] Progress without workers
+## [31833] Progress without workers
 
 The same post-battle routine checks active assignments, not merely whether a building exists. With no workers in culture-research scholar rooms, it increments the culture anchor while culture is below 7. With no job-research scholars, it increments the job-research anchor while job progress is below 10. Initialized merchant and music rooms without assigned workers have their room timers incremented as well. This moves their anchors with the battle sequence instead of accumulating the same backlog as a staffed room. [Source: empty-room helpers and callers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c).
 
 The code also sets event bit 245 when culture reaches at least 4. Its downstream gameplay meaning is not assigned here without tracing the consumers. These anchor adjustments happen separately from the later village-visit formulas.
 
-## [1834] Return-region arming
+## [31834] Return-region arming
 
 The shared village area initializer calls `Fairy_InitVillage` only in the adult scenario range and clears the return-armed byte. The exit-cell code arms that byte after leaving the integer-coordinate region `x = 65..68`, `y = 20..23`. Entering that region while armed clears the byte and requests the saved return area/position. This prevents an immediate return when the party first arrives in the entry region. [Source: initialization gate](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_FairyVillageDisarmReturn.inc.c), [cell behavior](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/shared/Area_FairyVillageCells.inc.c).
 
 The same cell handler opens the management-event mode at integer cell `(63, 14)` while facing up in the adult scenario range, and a message mode earlier in the story. This is an inspected interaction condition, not a complete walkthrough of every prerequisite.
 
-## [1835] Village report queues
+## [31835] Village report queues
 
 The report groups deaths in pages of seven, joins in pages of twenty, and other updates in pages of eight. A high bit on a death-list index selects the expedition-failure explanation; an unmarked index selects food shortage. These flags explain the source's `index | 0x80` write on exploration loss. [Source: report handlers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c).
 

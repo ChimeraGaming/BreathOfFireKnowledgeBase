@@ -1,8 +1,8 @@
-# [1220] D-Ratio and SOL Evidence
+# [51220] D-Ratio and SOL Evidence
 
 The original guides below add useful player research, but not a recovered scoring or save-transfer routine. Source disagreements remain explicit. Do not apply US-specific advice automatically to PAL saves.
 
-## [1221] D-Ratio categories
+## [51221] D-Ratio categories
 
 Kouli's Final FAQ, read through a named mirror, gives these top-band reference values:
 
@@ -18,19 +18,19 @@ Kouli's Final FAQ, read through a named mirror, gives these top-band reference v
 
 The categories total 110 possible points. This is a guide-derived planning reference, not a complete transcription of every scoring band. [Kouli, Final FAQ, mirrored by CheatCodes.com](https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/).
 
-## [1222] Boundaries still needing code
+## [51222] Boundaries still needing code
 
 Kouli's printed bands overlap at several endpoints. Its treasure and save wording also leaves ambiguous boundaries. Brian Watters' US guide instead names 42 blue chests for the top treasure band. These texts do not settle an original instruction's `<`, `<=`, rounding or counted-event rules. [Kouli](https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/), [Watters, X0002](https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt).
 
 A guide disagreement should not be repaired by choosing the tidier table. The scoring function, counters, denominator rules and timer exclusions still need identified game-side code. No 1/4 scoring calculator or independently reproduced score is supplied here.
 
-## [1223] SOL Restore is selective persistence
+## [51223] SOL Restore is selective persistence
 
 Brian Watters' US guide says Restore returns to a token save while retaining Party XP, equipment/skills, storage, money, time and colony progress. Character state, story progress and D-Counter changes revert; backpack contents are replaced. It distinguishes voluntary Give Up from death penalties. His Restart section expressly says it was not personally confirmed. [Watters, X0009-X0012](https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt).
 
-These are attributed player observations, not an offset-level transfer specification. They narrow the [earlier SOL discussion](index.md#1203), but do not justify marking every restored field confirmed. Equipped items, backpack items and stored items must remain separate categories.
+These are attributed player observations, not an offset-level transfer specification. They narrow the [earlier SOL discussion](index.md#51203), but do not justify marking every restored field confirmed. Equipped items, backpack items and stored items must remain separate categories.
 
-## [1224] What evidence is still missing?
+## [51224] What evidence is still missing?
 
 | Question | Needed evidence |
 | --- | --- |

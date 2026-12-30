@@ -1,8 +1,8 @@
-# [0000] Introduction
+# [50000] Introduction
 
 Technical documentation and source references for Breath of Fire V: Dragon Quarter. Current notes cover the PlayStation 2 game, existing native-port research, archives, text, saved state and community tools.
 
-## [0001] Guide index
+## [50001] Guide index
 
 | Subject | Start here |
 | --- | --- |
@@ -20,7 +20,7 @@ Technical documentation and source references for Breath of Fire V: Dragon Quart
 | Editors and translations | [Tools and modifications](tools/index.md) |
 | Evidence and missing work | [Research](research/index.md) |
 
-## [0002] Scope
+## [50002] Scope
 
 The strongest inspected code references target North American PlayStation 2 `SLUS-20499`. European text and Japanese packaging have separate sources. A source reader, an author's runtime report and a locally reproduced result are different evidence.
 

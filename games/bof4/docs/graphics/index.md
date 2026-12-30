@@ -1,14 +1,14 @@
-# [1000] Field Geometry and Drawing
+# [41000] Field Geometry and Drawing
 
 plaught-armor's US `SLUS_013.24` map reader at `8906ac0` documents loaded tile layers, free polygons and placed models. These are different record types, with offsets relative to different parents. This reference summarizes the source; no original map or rendered frame was processed.
 
-Contents: [layer header](#1001), [rows and tiles](#1002), [polygon references](#1003), [polygons and models](#1004), [drawing](#1005), [remaining work](#1006).
+Contents: [layer header](#41001), [rows and tiles](#41002), [polygon references](#41003), [polygons and models](#41004), [drawing](#41005), [remaining work](#41006).
 
-Related reference: [1020 Field actors and sprite banks](sprites.md) connects live record families, sprite IDs, animation indices and palette slots.
+Related reference: [41020 Field actors and sprite banks](sprites.md) connects live record families, sprite IDs, animation indices and palette slots.
 
-## [1001] Tile-layer header and offset origins
+## [41001] Tile-layer header and offset origins
 
-The [map-block header](../maps/index.md#0902) contains offsets relative to the whole block. An individual tile layer instead begins with this `0x14`-byte little-endian header:
+The [map-block header](../maps/index.md#40902) contains offsets relative to the whole block. An individual tile layer instead begins with this `0x14`-byte little-endian header:
 
 | Layer-relative offset | Field in `Layer_Header` |
 | --- | --- |
@@ -21,7 +21,7 @@ The [map-block header](../maps/index.md#0902) contains offsets relative to the w
 
 Those four offsets are relative to the layer slice in `map_layer_decode`, rather than the whole block. The decoder requires ordered, contiguous arrays with sizes divisible by their record strides. It derives the final polygon count from the supplied layer extent; the selected header has no separate polygon-count field. `map_layer_spans` chooses the next greater object offset among the block's tables to bound that extent. These are the existing reader's assumptions and checks, not a complete malformed-file validator. [Packed headers, decoder and span reader][geometry].
 
-## [1002] Rows and ground tiles
+## [41002] Rows and ground tiles
 
 Each four-byte row contains u8 starting column, u8 tile count and a little-endian u16 first-tile index. A stored row can therefore describe a run within the grid; width times row count is not automatically the number of stored tile records.
 
@@ -36,15 +36,15 @@ Ground tiles are sixteen bytes:
 | `+0x04` | Four signed-byte corner heights, in units of 16 |
 | `+0x08` | Four little-endian u16 corner colors; three five-bit channels, red highest in this stored representation |
 
-The layer grid uses 256 world units per tile. Its geometry heights are separate from the [floor attributes and collision-height consumers](../maps/index.md#0903). A visible quad and a walkable surface need not be described by the same record. [`Map_Row`, `Map_Tile` and tile drawing][geometry].
+The layer grid uses 256 world units per tile. Its geometry heights are separate from the [floor attributes and collision-height consumers](../maps/index.md#40903). A visible quad and a walkable surface need not be described by the same record. [`Map_Row`, `Map_Tile` and tile drawing][geometry].
 
-## [1003] Ground and polygon-only reference forms
+## [41003] Ground and polygon-only reference forms
 
 For a ground tile, the reference index is `tile.ref | ((tile.page & 0xC0) << 2)`. Value 1023 is the no-polygons sentinel in this reader. A four-byte `Poly_Ref` holds u16 count followed by u16 first polygon.
 
 When the ground bit is clear, the first four tile bytes are interpreted differently: u16 at `+0` stores polygon count shifted left one, and u16 at `+2` stores the first polygon index. Reading those bytes as ordinary ground flags, texture slot and reference fields would give the wrong result. [`tile_polys` and its two branches][geometry].
 
-## [1004] Free polygons and placed models
+## [41004] Free polygons and placed models
 
 | Record | Stride | Selected fields and origin |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ The model-group header starts with a u16 polygon count, another u16 not explaine
 
 The native model reader selects a descriptor through the map block's `+0xC4` table, then reads its u8 placement count at descriptor `+2` and placements from `+4`. This descriptor is distinct from the `0x14` tile-layer header. Placement low flag bits encode quarter turns; bit `04` enables the camera-octant hiding mask, and `20` is the loaded drawn flag used by this consumer. [`Placed_Model`, `Model_Poly`, `models_draw_native` and `model_place`][geometry].
 
-## [1005] Original ordering and host drawing
+## [41005] Original ordering and host drawing
 
 The US graphics notes describe GPU packets linked into a double-buffered ordering table of 1024 buckets. Bucket zero is drawn last for the HUD. Packet allocation uses scratchpad pointer `0x1F80006C`; depth ordering here is not a PS2-style depth buffer.
 
@@ -66,7 +66,7 @@ The documented field consumers include `SCENE_DRAW` at `0x801420A4`, `MAP_DRAW` 
 
 The port adds its own geometry drawing, third-person camera, culling changes and depth-buffer handling. Those implementations help expose the records but do not establish a retail third-person mode, hardware depth buffer or an independently tested renderer here. [Port and original paths][graphics].
 
-## [1006] Remaining asset questions
+## [41006] Remaining asset questions
 
 Bone and animation formats, complete sprite-frame records, material flags, all color-set layouts and regional differences remain incomplete. The field structures above also do not define every battle model or every EMI payload.
 

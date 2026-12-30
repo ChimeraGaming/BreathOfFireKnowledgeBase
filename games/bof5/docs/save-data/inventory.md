@@ -1,8 +1,8 @@
-# [1960] Inventory Records and Item Names
+# [51960] Inventory Records and Item Names
 
 The Bozos' USA `SLUS-20499 v1.00` inventory reader at `d96abd4` exposes live bag records, key IDs and name lookup. Its giving command writes those records directly. That command does not specify the original treasure/drop acquisition routine or every valid item state.
 
-## [1961] Live bag slots and key IDs
+## [51961] Live bag slots and key IDs
 
 | USA EE location | Meaning in the inspected reader |
 | --- | --- |
@@ -14,7 +14,7 @@ For a bag slot, byte 0 is kind/state, byte 1 item ID and byte 2 quantity. The gi
 
 These are `Save_work` runtime coordinates. They are not offsets in the [raw payload](index.md) or [physical card](containers.md). The reader's 256-slot bound and 48-key loop are inspected source limits, not independently established engine capacities. [Constants, `applyItems` and inventory enumeration][items].
 
-## [1962] Kind includes state
+## [51962] Kind includes state
 
 `itemName` masks kind with `0x0F` before selecting one of five name lists. The source associates higher bits with item state, citing `Mikantei_check` and unidentified items without assigning every flag value.
 
@@ -28,7 +28,7 @@ These are `Save_work` runtime coordinates. They are not offsets in the [raw payl
 
 Name classification is therefore different from the complete stored byte. The host's stack search compares the complete kind byte and ID, while its name reader uses the masked class. The source does not establish every original identification, equipment or stacking rule from that distinction alone. [`itemName` and stack comparison][items]; [common-bank roles][text].
 
-## [1963] Giving policy and key insertion
+## [51963] Giving policy and key insertion
 
 The host command rejects ID zero and nonpositive requested counts. For ordinary items it fills matching stacks first, up to its chosen quantity ten, then takes free-ID slots, writing kind, ID, quantity and a zero fourth byte. Leftovers are reported when those slots run out.
 
@@ -36,13 +36,13 @@ Kind 4 follows another path: it searches the key array, inserts an absent ID onc
 
 The ten-per-stack policy and direct insertion bypass original acquisition conditions. This source does not prove that every numerical ID is valid, that the fourth byte is unused, or that a drop and a direct write perform equivalent game work. [`giveItem` and `applyItems`][items].
 
-## [1964] The name reader has a narrow scope
+## [51964] The name reader has a narrow scope
 
 `readNames` accepts its common-message block only when three u16 values at `0x01150000 +0/+4/+8` equal `0x000A/0x0030/0x0800`. It derives the five table addresses from the low sixteen bits of entries at `+8 +4*k`, clearing bit zero. The general text reader instead describes u32 common-bank offsets; this selected shortcut is not proof that their upper halves are irrelevant in every release.
 
 Its table count is first-offset divided by two, bounded to 256. It reads at most 32 printable ASCII bytes per name, trims trailing spaces and caches the lists. These are host-label lookup choices, not the full [game text encoding](../file-formats/text.md). [`readNames`][items]; [general message banks][text].
 
-## [1965] A limited raw/runtime correspondence
+## [51965] A limited raw/runtime correspondence
 
 Two selected fields give the same arithmetic difference when compared with Lucasifium's region-unspecified table:
 

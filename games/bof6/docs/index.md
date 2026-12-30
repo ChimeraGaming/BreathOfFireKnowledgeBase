@@ -1,8 +1,8 @@
-# [0000] Introduction
+# [60000] Introduction
 
 Breath of Fire VI is the series' online entry, released as **ブレス オブ ファイア 6 白竜の守護者たち**. This guide brings together its service history, documented systems and surviving references. Capcom's online service ended in September 2017. [Service history](versions/index.md).
 
-## [0001] Guide contents
+## [60001] Guide contents
 
 | Subject | Reference |
 | --- | --- |
@@ -18,7 +18,7 @@ Breath of Fire VI is the series' online entry, released as **ブレス オブ �
 | Evidence and open questions | [Research](research/index.md) |
 | Authorship and rights | [Credits](credits/index.md) |
 
-## [0002] Scope
+## [60002] Scope
 
 The sources cover the Japanese Windows, Android and iOS service at different dates. Test reports, launch announcements and later updates are identified separately. The technical notes do not establish a complete client, server or asset specification.
 

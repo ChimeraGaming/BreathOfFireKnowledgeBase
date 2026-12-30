@@ -1,28 +1,28 @@
-# [1540] Form Restoration and Action State
+# [31540] Form Restoration and Action State
 
 Ryu's dragon HP, human HP, remaining AP and action flags follow different paths. Ending a form is a staged restoration, not a percentage conversion of its remaining HP.
 
 This page follows raulcorreia7 and contributors' US PlayStation `SLUS-00422` source reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It credits glitch-in-the-herring's earlier [snapshot research][notes] and the original player accounts linked below. No original game files or runtime were used.
 
-## [1541] The saved human record
+## [31541] The saved human record
 
 Both the ordinary-affinity and fixed-row stat builders copy the party's current `PartyMember` rows into `s_BattleBattlerTemplates` before replacing the form's HP and statistics. The source locates this three-row mirror at RAM `0x801EBF20`. Some action flags have already changed in `Battle_EnterDragonForm`, so it is not a byte-for-byte snapshot from before every transformation operation. Sources: [entry][entry], [ordinary backup][snapshot], [fixed-row backup][fixed], [mirror declaration][data].
 
 The return path copies a template row back. It separately carries Ryu's current AP and status across that copy, removing KO and selected action/damage flags. There is no calculation that converts remaining dragon HP into a fraction of human HP: human HP comes from the template. SLTE's [Accession guide][slte] describes the separate HP bars and return to the previous human HP; the source explains that behavior's record path. [Restoration consumer][restore].
 
-## [1542] Restore Form's caller chain
+## [31542] Restore Form's caller chain
 
 Restore Form is ability `D9`, with zero AP cost in the US table. Its action-selection entry is `6C`, whose handler is `Battle_UpdateMemberActEffect`; its archive ID is `FFFF`, so this entry requires no separate effect-archive load. Sources: [ability row][ability], [selection table and loader][selection].
 
 The handler places the active member in mode 6, step 4, sub-step 4, with the phase selector cleared. The party phase then calls `Battle_PartyKnockoutFormEnd`, which waits for existing form effects and queues effect 12 for Ryu. The effect dispatch table maps 12 to `Battle_UpdateFormChange`. Thus a routine named “knockout” also serves voluntary restoration. Sources: [activation][manual], [phase and effect allocation][ko], [dispatch table][dispatch].
 
-## [1543] AP shortage and dragon knockout
+## [31543] AP shortage and dragon knockout
 
-The [maintenance reference](selection.md#1521) records rounding and the strict less-than check. When AP is insufficient, the maintenance routine selects the same mode/step/sub-step `6/4/4` route. It does not set AP to zero in that branch. An AP balance of 2 against maintenance 3 therefore remains 2 before restoration carries it forward. This is source arithmetic, not a retail test. [Caller][upkeep], [AP preservation][restore].
+The [maintenance reference](selection.md#31521) records rounding and the strict less-than check. When AP is insufficient, the maintenance routine selects the same mode/step/sub-step `6/4/4` route. It does not set AP to zero in that branch. An AP balance of 2 against maintenance 3 therefore remains 2 before restoration carries it forward. This is source arithmetic, not a retail test. [Caller][upkeep], [AP preservation][restore].
 
 Knockout has its own priority. `Battle_PartyKnockoutStart` first considers the willpower-survival flag. A dragon-form branch follows before Soul Gem, Manly Clothes and the ordinary living-party-count decrement. It selects the form-ending phase and clears Influence when this member is the recorded caster. The restoration code removes `STATUS_KO` before reinstating the human record. These branches distinguish losing the dragon's HP from an ordinary human knockout. Sources: [knockout branches][party], [restoration mask][restore].
 
-## [1544] What restoration keeps and clears
+## [31544] What restoration keeps and clears
 
 | State | Inspected Ryu return path |
 | --- | --- |
@@ -37,25 +37,25 @@ Knockout has its own priority. `Battle_PartyKnockoutStart` first considers the w
 
 The Ryu-specific capture/reapply branch tests young/adult character IDs `0` and `7`. Its separate return variables are `g_BattleSavedFormAP` at `0x801EB4C8`, status at `0x801EB4CC`, damage flags at `0x801EB4D0` and action flags at `0x801EB4D4`. These are US overlay RAM addresses. Poison and other status bits are not all cured by the KO-only status mask. The exact action-flag mask matters; “all buffs disappear” is too broad a description. Sources: [saved fields][data], [capture, copy and restoration][restore], [stat rebuild][party].
 
-## [1545] Large forms restore the other party members
+## [31545] Large forms restore the other party members
 
 The presentation's merge path is selected for Behemoth (`03`), Tiamat (`0B`) and Mammoth (`0D`). It is separate from the party-dependent Fusion hybrid selector. The merge routine moves the active transformed record into battle slot 0, hides slots 1 and 2, saves the original party count and temporarily sets both party and living counts to 1. It also cancels queued party actions. Sources: [form test][merge], [merge operation][collapse].
 
 On return, `BATTLE_STATE_RELOAD_PARTY` restores the saved party count, recounts living members from the templates and queues effect `11` hexadecimal (17 decimal) for the remaining slots. That effect runs `Battle_UpdateFormRestore` and reinstates each template row. This is different from battler effect 11 decimal, used by Rei. Sources: [party rebuild and child effects][restore], [effect table][dispatch].
 
-## [1546] Battle-ending restoration
+## [31546] Battle-ending restoration
 
 The result setup scans unblocked party slots for either the active dragon flag or the flag used by Weretiger. Rei gets effect 11 decimal; another transformed member gets effect 12. In that latter branch it also clears the Weretiger flag from all three templates before restoring the party. The next result step waits while a form-effect flag remains set. [Result setup and wait][result].
 
-This makes battle-end cleanup a separate caller from manual restoration, AP shortage and knockout. The checked source is not a complete account of every scripted encounter's ending callback. [Battle rewards](../combat/rewards.md#1249) documents examples of such callback exceptions.
+This makes battle-end cleanup a separate caller from manual restoration, AP shortage and knockout. The checked source is not a complete account of every scripted encounter's ending callback. [Battle rewards](../combat/rewards.md#31249) documents examples of such callback exceptions.
 
-## [1547] Kaiser control and available commands
+## [31547] Kaiser control and available commands
 
 Berserk Kaiser sets `BATTLER_ACTION_DRAGON_FORM_BERSERK`. True Kaiser and Failure Kaiser instead set `BATTLER_ACTION_DRAGON_FORM_CONTROLLED`. The normal command-selection pass skips the berserk state. [Entry flags][entry], [command selection][commands].
 
 For an active dragon without the controlled flag, the ability panel is forced to Attack type and category switching is disabled. The controlled flag bypasses those restrictions. The fixed-form builder replaces the Attack list while leaving the other ability categories in the battler record, explaining the importance of this flag beyond the form's displayed name. Sources: [ability-panel consumers][abilitymenu], [fixed-row writer][fixed]. Item and Examine command restrictions are separate checks, not consequences of the ability-list count.
 
-## [1548] Weretiger is a different flag path
+## [31548] Weretiger is a different flag path
 
 The upstream name `BATTLER_ACTION_DRAGON_FORM_QUEUED` is misleading if read as “Ryu is about to transform.” Weretiger's completed effect sets this bit (`0x0001`) and clears its charge counter. Ryu's active dragon bit is `0x0002`. They share some presentation and ending routines but do not have the same control state. Sources: [Weretiger completion][weretiger], [flag definitions][flags].
 
@@ -63,7 +63,7 @@ Weretiger's stat consumer triples Power. Its forced-attack target helper tests `
 
 Rei's return effect reloads his character graphics, clears that flag and rebuilds party stats. It does not use the Ryu template/AP/status capture branch. [Rei restoration][ghost].
 
-## [1549] Influence can replace forced targeting
+## [31549] Influence can replace forced targeting
 
 `Battle_CheckInfluenceTarget` accepts the stored Influence target only while Influence is active, the target is unblocked and the target differs from the acting member. For a party actor it copies that target and returns false. The forced-command caller then uses the selected target and skips the Weretiger risk helper. [Target predicate][influence], [command caller][actions].
 
@@ -71,7 +71,7 @@ When no usable Influence target exists, Weretiger reaches the charge-based helpe
 
 Transformation can also end Influence: the solo Accession display clears it if Ryu was the recorded caster, the large-form merge clears it, and the relevant knockout branches clear it when the caster falls. talsian10's [original Influence discussion][thread] reports sustained targeting of a Vulcan with Weretiger and berserk Kaiser; the replies discuss caster knockout and transformation. Those player experiments remain attributed reports, while the named source predicates provide the implementation scope. Sources: [solo entry][caster], [merge][collapse], [knockout][party].
 
-## [1550] Native checks and remaining cases
+## [31550] Native checks and remaining cases
 
 The form-panel refresh has native-only zero-maximum checks before dividing HP/AP to size the gauges. The matching expression performs the divisions directly. The random-party helper also has a native-only empty-choice fallback. These guards must not be described as original console validation. Sources: [gauge code][restore], [random-party helper][target].
 

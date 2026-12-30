@@ -1,8 +1,8 @@
-# [0200] Resource Directory
+# [40200] Resource Directory
 
 Existing IV projects and references, checked individually for the scope described below. Downloads are linked to their authors; game files are not hosted here.
 
-## [0201] Choosing a source
+## [40201] Choosing a source
 
 - For a supported Windows purchase, start with the official GOG or Steam listing.
 - For US PlayStation architecture and file formats, use plaught-armor's port documentation and Red Herring's research.
@@ -11,12 +11,12 @@ Existing IV projects and references, checked individually for the scope describe
 
 Verified means the stated page or source scope was inspected. Partial means an important part, such as a download, exact input revision or runtime behavior, remains unchecked. Neither label is a recommendation that an edited game will work.
 
-## [0202] Reviewed resources
+## [40202] Reviewed resources
 
 <!-- resources -->
 
-## [0203] Further checks
+## [40203] Further checks
 
-The [research ledger](../research/index.md#2503) records access barriers and unresolved leads. The Dragnier version-comparison page returned a verification challenge; its release catalog was accessible. An unavailable response is not evidence that a project never existed.
+The [research ledger](../research/index.md#42503) records access barriers and unresolved leads. The Dragnier version-comparison page returned a verification challenge; its release catalog was accessible. An unavailable response is not evidence that a project never existed.
 
 [Return to the master index](../master-index.md)

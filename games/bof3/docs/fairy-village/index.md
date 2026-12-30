@@ -1,8 +1,8 @@
-# [1800] Fairy Village
+# [31800] Fairy Village
 
 This chapter brings together existing Fairy Village research, source code, save layouts and player references. It explains how the system works in Breath of Fire III and credits the projects that documented it.
 
-## [1801] Existing implementation
+## [31801] Existing implementation
 
 The decompilation exposes `include/game/fairy.h` and `src/overlays/commu/commu00/00/` files named `fairy_village.c`, `fairy_jobs.c`, and `fairy_events.c`. Review those sources alongside the upstream wiki. Exact pinned references and scope are in the [technical audit](../research/technical-audit.md).
 
@@ -20,11 +20,11 @@ The [casino reference](casino.md) follows the saved payout selector, both multip
 
 [Fortune and record messages](fortune-and-records.md) connect worker battle anchors and room order to shared hint choices, and separate the inn's saved counters from village report queues.
 
-[Gift workers and battle counts](gifts.md) give the complete reward windows, the interaction dispatch, per-worker progress, collection failure steps and [rest/save distinctions](gifts.md#1812).
+[Gift workers and battle counts](gifts.md) give the complete reward windows, the interaction dispatch, per-worker progress, collection failure steps and [rest/save distinctions](gifts.md#31812).
 
-[Entry and story state](entry-and-story.md) follows the flower-ring prompt, Tiara item use, village-area selection and childhood scenario flags. [Nickname answer paths](jobs-and-names.md#1868) distinguish service cancellation, target selection and confirmation.
+[Entry and story state](entry-and-story.md) follows the flower-ring prompt, Tiara item use, village-area selection and childhood scenario flags. [Nickname answer paths](jobs-and-names.md#31868) distinguish service cancellation, target selection and confirmation.
 
-## [1802] Mechanics research queue
+## [31802] Mechanics research queue
 
 | Research group | Questions to trace |
 | --- | --- |
@@ -36,9 +36,9 @@ The [casino reference](casino.md) follows the saved payout selector, both multip
 | Saving | State structures, nested offsets, packing, unknown fields, version differences |
 | Presentation | Relationships among maps, actors, animation, menus and dialogue |
 
-Each conclusion needs a function/table locator, a scoped version, an explanation of observed versus inferred behavior, and a reproducible comparison when practical. See the [finding register](../research/index.md#2502). The linked mechanics notes now describe source-defined calculations; their original-game behavior has not been independently reproduced.
+Each conclusion needs a function/table locator, a scoped version, an explanation of observed versus inferred behavior, and a reproducible comparison when practical. See the [finding register](../research/index.md#32502). The linked mechanics notes now describe source-defined calculations; their original-game behavior has not been independently reproduced.
 
-## [1818] Technical research
+## [31818] Technical research
 
 Read the [mechanics](mechanics.md) and [saved state layout](state.md) for the details documented so far. The [community audit](../research/community-audit.md) identifies existing save-editor and randomizer research.
 
@@ -46,11 +46,11 @@ Source inspection is useful before running experiments, but function names alone
 
 The initial audits did not run the original game, load a user save, or rebuild the decompilation. The [limitations chapter](../limitations/index.md) records these missing tests.
 
-## [1819] Existing implementations
+## [31819] Existing implementations
 
 Use the resource directory to compare the decompilation, technical wiki, save editor, randomizer, map tooling, and player guides. Code availability and reuse permission are different questions. Do not copy code from a repository without a verified applicable license.
 
-## [1820] Coverage and open questions
+## [31820] Coverage and open questions
 
 Documented source paths cover village entry, food, joining and loss, research, construction, room progression, exploration, copying, gifts and saved state. Complete story prerequisites, localized terminology, nickname encoding, original RNG traces and cross-release behavior still need evidence. The existing projects provide useful starting points for those questions.
 

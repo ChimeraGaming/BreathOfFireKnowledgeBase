@@ -1,10 +1,10 @@
-# [1000] Graphics and Assets
+# [11000] Graphics and Assets
 
 The references below cover selected USA SNES sprite and tile-patch consumers, plus a separate USA GBA portrait reader. Addresses describe the cited input and source pin. Source inspection is not a reproduced game test.
 
-Contents: [sprite ownership](#1001), [visibility](#1002), [tile-patch records](#1003), [moving patches](#1004), [GBA portraits](#1005), [boundaries](#1006).
+Contents: [sprite ownership](#11001), [visibility](#11002), [tile-patch records](#11003), [moving patches](#11004), [GBA portraits](#11005), [boundaries](#11006).
 
-## [1001] Objects and sprite pieces
+## [11001] Objects and sprite pieces
 
 rages4calm's motion source identifies the original sprite builder at CPU $84:EFBA, object-list routine $84:F05A and per-object emitter $84:F23E. At that emitter, X identifies an object and Y names the start of its pieces in WRAM staging at `$0180 + 4 * slot`. An object can therefore own several four-byte display pieces. Changing a walk-cycle tile or facing direction does not by itself identify a different object. [Original entry contracts described in bof_motion.c](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_motion.c#L14).
 
@@ -12,7 +12,7 @@ The observer reads object coordinates at +$06 and +$09, subtracting camera words
 
 That matching history and the optional interpolation belong to the native port. They are not an original animation-file format, an original eight-frame buffer or proof of a fixed number of NPCs.
 
-## [1002] Original visibility checks
+## [11002] Original visibility checks
 
 The same author's widescreen research identifies a native test at CPU $80:C6DA/$80:C6EE. For both axes, the ordinary path accepts:
 
@@ -24,7 +24,7 @@ The mask gives this test an 8192-pixel period. Around an ordinary camera origin,
 
 The port optionally widens the horizontal window for its extra display area and retains the vertical test. That modified window must remain separate from the original constants.
 
-## [1003] Dynamic tile-patch work records
+## [11003] Dynamic tile-patch work records
 
 Doors, bridges and some changing scenery can overlay the base map. The existing reader identifies four live work slots at WRAM $1500, $1520, $1540 and $1560. Each slot occupies 0x20 bytes; byte +$00 marks it live. Original routine $8B:F357 creates slots from bank-$A9 descriptors, and $8B:F438 updates their on-screen graphics. [Tile-patch research and Patch](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c#L633).
 
@@ -43,15 +43,15 @@ Doors, bridges and some changing scenery can overlay the base map. The existing 
 
 The u16 values above follow the reader's little-endian W/Rd16 accesses. This is a runtime work layout, not a claim that the original ROM descriptor has the same field offsets. Fields omitted here remain undescribed.
 
-## [1004] Why patch destinations and triggers matter
+## [11004] Why patch destinations and triggers matter
 
 The original drawing paths are identified as $8B:F5BF for columns and $8B:F6B2 for rows. The reader uses slot +$12 to locate the actual tilemap destination. The clipping coordinates alone are insufficient: handler $F4B8 grows a bridge leftward by decrementing +$12 and increasing its width, while $F4A0 reverses those changes. The X clipping word can remain unchanged. [Destination handling](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c#L659).
 
 Handlers $F56C and $F5A7 wait for a bit in WRAM $0CB0 or $0DE6. PatchShown obtains the mask through CPU `$81:9ACE + slot_word_0E`; a live waiting slot must not automatically replace the underlying map. In the periodic column path, +$0D's low seven bits specify a repeat width. Columns beyond that width restart from the frame list's first frame, rather than reading indefinitely past the current frame. [PatchShown and periodic columns](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_widescreen.c#L646).
 
-These are useful distinctions when comparing a static [map sheet](../maps/index.md#0901) with a live room. They do not establish every trigger's story meaning or every animated tile format.
+These are useful distinctions when comparing a static [map sheet](../maps/index.md#10901) with a live room. They do not establish every trigger's story meaning or every animated tile format.
 
-## [1005] USA GBA portrait and panel graphics
+## [11005] USA GBA portrait and panel graphics
 
 The optional GBA-art reader targets a 4 MiB USA ABFE image, checked by size, game code, declared digest and literal-pool values. Its author credits Normmatt's GBA disassembly as a research reference. Normmatt's own target is European En/Fr/De; the USA offsets below belong to this separate reader. [Input checks and attribution](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gbaui.c#L5).
 
@@ -74,7 +74,7 @@ An even pixel uses the low nibble; an odd pixel uses the high nibble. Each palet
 
 These are source-defined read relationships. No image was decoded here. The port's optional import and color correction do not describe original SNES art or an original palette-correction formula.
 
-## [1006] Remaining graphics questions
+## [11006] Remaining graphics questions
 
 Complete sprite asset banks, every animation selector and timing consumer, graphics compression variants, palette ownership and regional relocation still need their own evidence. A map viewer, an OAM viewer and an asset replacement option answer different questions. None establishes map editing.
 

@@ -1,14 +1,14 @@
-# [1400] Items and Crafting
+# [41400] Items and Crafting
 
 plaught-armor's USA PlayStation notes at `8906ac0` trace the junk smith's input, recipe and delivery routines. Red Herring's separate USA notes locate two armor-trigger consumers. These are source references, not a tested recipe or regional compatibility list.
 
-Contents: [smith state](#1401), [ingredients](#1402), [rule order](#1403), [examples](#1404), [armor consumers](#1405), [limits](#1406).
+Contents: [smith state](#41401), [ingredients](#41402), [rule order](#41403), [examples](#41404), [armor consumers](#41405), [limits](#41406).
 
-## [1401] The smith keeps selection and delivery state
+## [41401] The smith keeps selection and delivery state
 
 The notes identify `AREAS013`, overlay `ov_801f0800_444`, with state at `0x801F4388`. Selected item IDs occupy `+0x08`, `+0x0A` and `+0x0C`. Routine `0x801F1D80` takes the three items through GIVE kind 0 with quantity -1. Recipe routine `0x801F16F4` sets the result at `+0x02` and the matched rule at `+0x01`; `0x801F1F28` gives the armor. Result `0xFF` is delivered as armor 48, Stout Mail. These RAM addresses depend on the loaded overlay. [Native smith notes][smith].
 
-## [1402] Seven junk IDs feed one recipe table
+## [41402] Seven junk IDs feed one recipe table
 
 Table `0x801F421C` has four-byte records described as `{item, element, opposite element, 0}`. The note's element numbers belong to this recipe table.
 
@@ -24,7 +24,7 @@ Table `0x801F421C` has four-byte records described as `{item, element, opposite 
 
 Wind opposes earth; fire opposes water. Ingredient order does not matter in the reported recipe. [Recipe table][smith].
 
-## [1403] The first matching rule wins
+## [41403] The first matching rule wins
 
 | Priority | Ingredient condition | Armor result |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Wind opposes earth; fire opposes water. Ingredient order does not matter in the 
 
 The notes report checking all 84 unordered three-ingredient multisets. That is the original researcher's check, not an independent result here. The failure test precedes the otherwise useful two-element rule. [Ordered rules][smith].
 
-## [1404] Examples derived from those rules
+## [41404] Examples derived from those rules
 
 | Three ingredients | Reported rule implies |
 | --- | --- |
@@ -50,13 +50,13 @@ The notes report checking all 84 unordered three-ingredient multisets. That is t
 
 These examples distinguish rule priority from a simple elemental majority. They do not establish junk acquisition rates or every invalid-input response. [Recipe outcomes][smith].
 
-## [1405] Stat rebuilds and automatic spells use different consumers
+## [41405] Stat rebuilds and automatic spells use different consumers
 
 The notes place armor stat effects in rebuild `0x80193950`, jump table `0x8018D978` and helper `0x801946E8`. Examples include Orihalcyon's critical bonus, Psychometer's Wisdom bonus and Lightning's Agility/Dodge bonuses. Recipe selection alone does not describe those effects. [Armor-effect switch][smith].
 
 Red Herring separately locates Defender's Barrier trigger at `BTLMOVE.EMI` file offset `0x5B5C`, RAM `0x801CDB5C`, and Quicksilver's Speed trigger at file offset `0x5B6C`, RAM `0x801CDB6C`. That note describes the start of the player's turn; plaught-armor's summary calls them battle-start effects. Their exact trigger ordering remains unresolved, so neither wording is generalized to every armor. [Red Herring's original armor note][armor].
 
-## [1406] Related systems and remaining gaps
+## [41406] Related systems and remaining gaps
 
 [Inventory records](../save-data/inventory.md) describe stored goods, [battle rewards](../combat/rewards.md) describe a separate acquisition path, [Master rewards](../masters/index.md) include variable item IDs, and [Fairy Village crops](../fairy-village/index.md) have their own recipe and timing state.
 

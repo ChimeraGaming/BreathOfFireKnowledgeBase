@@ -1,10 +1,10 @@
-# [1280] Enemy Skills and Skill Notes
+# [31280] Enemy Skills and Skill Notes
 
 Examine's eligibility check, its random roll, the selected learner and the later skill write are separate steps. Skill Notes then stores unequipped skills separately from the party's learned flags.
 
 These notes credit Raúl Correia (raulcorreia7) and contributors' USA PlayStation `SLUS-00422` source at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. They describe inspected code, without a retail, regional or PSP test. [Source project][project].
 
-## [1281] Eligibility and record fields
+## [31281] Eligibility and record fields
 
 Confirming Examine sets `BATTLER_DAMAGE_EXAMINING` on the chosen party member. `Battle_RollLearn` then requires an occupied, non-KO learner, that flag, an Examine target equal to the active ability user, an unset party learned bit and a zero entry among the learner's ten Skill slots. [Examine confirmation][examine], [eligibility and capacity checks][roll].
 
@@ -19,7 +19,7 @@ Each ability has a separate learnability flag and difficulty:
 
 The battle trait view begins at the ordinary ability row's element byte. Its `0x200` test does not identify another independent table of learnability flags. Difficulty zero is also not an unlearnable marker: Unmotivate and Magic Ball have difficulty zero **and** the examinable flag. [Record definition][ability], [trait alias][aliases], [ability rows][rows].
 
-## [1282] Standard and Peco divisors
+## [31282] Standard and Peco divisors
 
 The source stores sixteen bytes beginning at overlay RAM `0x800B50DC`. The Peco view begins eight bytes later at `0x800B50E4`.
 
@@ -38,7 +38,7 @@ The roll passes when `rand() % divisor == 0`. With uniform remainders this is on
 
 The 228 source ability rows use difficulty values 0, 1, 3, 5 and 7. Defined divisor entries 2, 4 and 6 should not be presented as proof that a retail ability uses them. Example rows give Mind Sword difficulty 3 and Air Raid/Influence difficulty 5. Native builds use `Port_SafeMod` where the matching branch uses ordinary modulo; that safeguard does not establish original behavior for an edited zero divisor. [Ability table][rows], [roll branch][roll]. No RNG frequencies were measured.
 
-## [1283] Picking one learner can involve more than one roll
+## [31283] Picking one learner can involve more than one roll
 
 `Battle_PickLearner` uses the current target selector:
 
@@ -52,13 +52,13 @@ A failed direct slot is included again in the fallback scan. Its first failed ro
 
 For an ability without the examinable trait, the picker instead uses `Battle_RollCantLearn`: an eligible examiner with space can pass a modulo-2 roll for the failed-learning presentation. Seeing that presentation does not establish a learnable ability with low odds. [Cannot-learn path][roll], [message selection][messages].
 
-## [1284] The skill write happens later
+## [31284] The skill write happens later
 
 `Battle_SelectAbility` checks ability targeting, Silence and available AP before calling the learner picker. The later turn handler waits for effects and pending slots, then calls `Battle_LearnSkill`. That routine rechecks whether the marked member is blocked and whether the party already knows the ability. For an examinable ability it adds to the live battle record, adds to the saved character record and sets the shared learned bit. [Action caller][caller], [write step][write], [turn/message handlers][messages].
 
 The write routine does not test either `Char_AbilityAdd` return value before setting the bit. The earlier capacity check and the later writes are distinct. This observation does not establish a reachable retail skill-loss case or prove arbitrary edited records safe. The helper itself writes to the first zero entry and returns failure if no entry exists; it does not remove duplicates or set the party learned flag. [Insertion helper][add].
 
-## [1285] Learned flags, ten slots and 128 stock entries
+## [31285] Learned flags, ten slots and 128 stock entries
 
 | Location | Purpose |
 | --- | --- |
@@ -70,25 +70,25 @@ These are payload-relative offsets and list capacities, not complete memory-card
 
 `Char_GetAbilities` chooses a character's list through the ability row's low two type bits. Similar spell names do not imply the same ability ID or storage list: the header separately identifies Skill variants of ordinary spells. [List resolver][lists], [ability IDs][ability].
 
-## [1286] One Ink opens a change session
+## [31286] One Ink opens a change session
 
 The Change command first checks for the Fountain Pen vital item. Without it, inventory must contain Skill Ink; the confirmation step removes one Ink before opening the exchange panels. With the Fountain Pen it bypasses both that item check and the removal-confirmation route. [Entry and confirmation][ink].
 
-See [fishing rewards](../fishing/trades-and-rewards.md#1744) for the pen's acquisition branch and its separate unlock questions.
+See [fishing rewards](../fishing/trades-and-rewards.md#31744) for the pen's acquisition branch and its separate unlock questions.
 
 The exchange handler swaps one character Skill byte with one stock byte. It accepts a move when either side is nonzero; two empty entries are rejected. It does not remove another Ink per swap. Characters available in this menu are built from their joined-party flags. The normal return-to-Notes command also calls the stock insertion helper and clears the selected character slot without removing Ink. It leaves the helper's failure result unchecked. [Swap][swap], [member list][members], [return command][note].
 
 Cameron Hamm's PlayStation review, dated January 4, 1999, independently describes a single Ink allowing multiple transfers in one session. That player account supplies context, not evidence of byte-identical regional code. [RPGFan review][review].
 
-## [1287] Master lessons check insertion success
+## [31287] Master lessons check insertion success
 
-The normal `Master_LessonGrant` branch checks the current member's master and levels gained, skips already learned lessons, and attempts insertion into that saved character. It sets the shared bit only after `Char_AbilityAdd` succeeds. A full applicable list therefore leaves that lesson's bit unset in this branch, unlike the unchecked battle writer described above. It grants at most one normal lesson per invocation; `Master_LessonNext` then advances to another party member. Bais, Lang, Lee and Wynn use separate reward branches. [Lesson and next-member consumers][master], [master reference](../masters/index.md#1603).
+The normal `Master_LessonGrant` branch checks the current member's master and levels gained, skips already learned lessons, and attempts insertion into that saved character. It sets the shared bit only after `Char_AbilityAdd` succeeds. A full applicable list therefore leaves that lesson's bit unset in this branch, unlike the unchecked battle writer described above. It grants at most one normal lesson per invocation; `Master_LessonNext` then advances to another party member. Bais, Lang, Lee and Wynn use separate reward branches. [Lesson and next-member consumers][master], [master reference](../masters/index.md#31603).
 
-## [1288] Remaining checks
+## [31288] Remaining checks
 
 Complete original-game traces are still needed for candidate selection across every action/target type, interruption between selection and write, malformed/full stock, all master-menu cycles and PSP or regional differences. RRPG's [learning list][rrpg-learn] remains useful for enemy users and special conditions; localized names need separate ID matching. No game files, saves or skill acquisition were run here.
 
-[Combat](index.md) | [Character skills](../characters/index.md#1104) | [Masters](../masters/index.md) | [Save data](../save-data/index.md) | [Master index](../master-index.md)
+[Combat](index.md) | [Character skills](../characters/index.md#31104) | [Masters](../masters/index.md) | [Save data](../save-data/index.md) | [Master index](../master-index.md)
 
 [project]: https://github.com/raulcorreia7/bof3-decomp/tree/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b
 [examine]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L636-L652

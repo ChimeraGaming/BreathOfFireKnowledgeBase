@@ -1,10 +1,10 @@
-# [2020] Native Event Selection and Flags
+# [22020] Native Event Selection and Flags
 
 Selected USA SNES instructions from rages4calm's disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe. These native dispatchers are separate from the [message command stream](index.md).
 
-Contents: [scene dispatch](#2021), [flag operations](#2022), [other groups](#2023), [example caller](#2024), [limits](#2025).
+Contents: [scene dispatch](#22021), [flag operations](#22022), [other groups](#22023), [example caller](#22024), [limits](#22025).
 
-## [2021] Four-byte records select native scene handlers
+## [22021] Four-byte records select native scene handlers
 
 code_040343 starts at CPU $C4:0343, file 0x40343. X supplies a table offset within bank $C4. The matcher reads a 16-bit ID, compares it with $0C99, and advances X by four bytes after a mismatch. A set high bit terminates the search and returns carry clear.
 
@@ -14,7 +14,7 @@ The wrapper code_04045C selects table $0462. That table's first record maps ID 0
 
 The earlier research inventory reports five tables and 58 distinct targets. That is the scope of this recovered family, not every event handler in the game. [Code-map inventory](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/CODE_MAP.md).
 
-## [2022] A shared bit-index helper
+## [22022] A shared bit-index helper
 
 code_005E9B takes an eight-bit flag number b. It obtains the bit position from b AND 7, shifts b right three times for the byte index, then reads the mask table. Its first eight masks are the one-bit sequence, so:
 
@@ -23,7 +23,7 @@ code_005E9B takes an eight-bit flag number b. It obtains the bit position from b
 
 The helper is shared by several distinct RAM groups. Despite its current data_shaman_menu_list label, the same mask table is also used outside shaman selection. A label's name is not an exclusive ownership rule. [Index helper](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10818), [mask table](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L14).
 
-## [2023] Test, set and clear have different return contracts
+## [22023] Test, set and clear have different return contracts
 
 These are CPU addresses; the group base is WRAM. A dash means no clear helper is established by the selected instructions.
 
@@ -40,7 +40,7 @@ Test returns carry set when the selected bit is present and carry clear otherwis
 
 The wrappers preserve the caller's X, Y and status before changing width for the operation, then restore them before establishing the carry result. The distinct bases must stay attached to flag numbers. No plot meaning or persistent-save coverage is assigned to every group here. [Original helper families](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10832).
 
-## [2024] One concrete event caller
+## [22024] One concrete event caller
 
 The ID-0 target code_0404B4 tests flag $0C through $C0:5F16. Thus this test addresses $7E:55E1 bit 4. When set, the handler takes an actor-work path and later clears the same flag through $C0:5F3A.
 
@@ -48,7 +48,7 @@ The following branch tests other flag IDs and scene-state values. Those conditio
 
 A flag accessor is not a bytecode decoder. The input byte here is loaded by a native instruction, rather than fetched as an operand by a general event interpreter.
 
-## [2025] Remaining event questions
+## [22025] Remaining event questions
 
 Needed evidence includes every dispatch caller, table lifecycle, per-scene state labels, event/NPC links, flag persistence and other regional/GBA equivalents. Eight-bit input to a helper does not establish that all 256 bits in every group are valid: these routines do not check a separate group length.
 

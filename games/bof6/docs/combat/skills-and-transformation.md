@@ -1,8 +1,8 @@
-# [1210] Skills, Classes and Transformation
+# [61210] Skills, Classes and Transformation
 
 These notes keep the February 2016 test, publisher summary and presentation separate from later service changes.
 
-## [1211] Solo skill slots
+## [61211] Solo skill slots
 
 箭本進一's test report gives this solo skill allocation:
 
@@ -15,15 +15,15 @@ These notes keep the February 2016 test, publisher summary and presentation sepa
 
 The active party remains the leader and up to three Fellows. The friend entry supplies another skill, not a fifth active party member. [First-hand report, February 29][play].
 
-## [1212] Skill Connect and Buddy Change
+## [61212] Skill Connect and Buddy Change
 
 Capcom's February summary gives special-effect thresholds of **5, 10, 15...** chained skills. Its **eight-character** wording concerns multiplayer Buddy Change, not eight solo skill buttons. kuma's launch summary repeats both descriptions. Neither supplies exact effect tables or timing windows. [Publisher summary][test], [kuma, Inside][inside].
 
-## [1213] Transformation duration and parameters
+## [61213] Transformation duration and parameters
 
 The publisher summary describes transformation lasting **up to 20 seconds**. 箭本進一's February event report separately records the presentation's **300%アップ** parameter claim. That wording is retained without choosing a threefold or fourfold implementation formula. Neither source supplies parameter rounding, DP tick rates or every later balance change. [Capcom summary][test], [presentation report][event].
 
-## [1214] Class and weapon examples
+## [61214] Class and weapon examples
 
 | February example | Weapon |
 | --- | --- |

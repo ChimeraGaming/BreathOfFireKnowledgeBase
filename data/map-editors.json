@@ -1,7 +1,7 @@
 [
   {"gameId":"bof1","name":null,"url":null,"description":"No map editor documented yet."},
   {"gameId":"bof2","name":null,"url":null,"description":"No map editor documented yet."},
-  {"gameId":"bof3","name":"BOF3 Tools / Studio","url":"https://github.com/raulcorreia7/bof3-tools","description":"By Raúl Correia and contributors, for USA PlayStation SLUS-00422. Edits terrain heights, cell codes, tiles and actor placements through project and output files.","guide":"bof3/maps/index.html#0901","evidence":"https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md"},
+  {"gameId":"bof3","name":"BOF3 Tools / Studio","url":"https://github.com/raulcorreia7/bof3-tools","description":"By Raúl Correia and contributors, for USA PlayStation SLUS-00422. Edits terrain heights, cell codes, tiles and actor placements through project and output files.","guide":"bof3/maps/index.html#30901","evidence":"https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md"},
   {"gameId":"bof4","name":"bof4-recomp field editor","url":"https://github.com/plaught-armor/bof4-recomp","description":"By plaught-armor, using USA SLUS-01324 data. Edits existing cells, heights, tiles, textures and exits inside the native port; saves changes as .edit files.","guide":"bof4/maps/index.html","evidence":"https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin"},
   {"gameId":"bof5","name":null,"url":null,"description":"No map editor documented yet."},
   {"gameId":"bof6","name":null,"url":null,"description":"No map editor documented yet."}

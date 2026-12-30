@@ -1,6 +1,6 @@
-# [2900] Credits and References
+# [22900] Credits and References
 
-## [2901] Original creators and researchers
+## [22901] Original creators and researchers
 
 | Creator | Work used in this guide |
 | --- | --- |
@@ -25,21 +25,21 @@
 | KWhazit | Spell and battle-command research, translation comparisons and explicit uncertainties, with Ben Siron's technical background credited separately |
 | KingMike; Super Famicom Development Wiki | Preserved dictionary/text-control research and its host |
 | Barack Obama (VG Resource account); Random Talking Bush | [Archived sprite research](https://archive.vg-resource.com/printthread.php?tid=43428) and credited bsnes-rawpalettes viewer; viewer source and linked assets not inspected |
-| The_Fake_God; outsider and Zophar's Domain | Historical [state-editor announcements](../save-data/native-saves.md#1927); creator, announcement writer and host retain separate roles |
-| zanto / zanto1 | [Monster-editor C# source](../tools/index.md#2206); distinct from themi2696's utilities and Tony Hedstrom's editor |
-| Clyde Mandelin (Mato / Tomato) | [Wanderbar's II text-comparison plugin](../modding/index.md#2106) and original overview |
-| Dindo; denim; Taihen; SatY; Venom Snake | [Portuguese VWF project](../modding/index.md#2105), with roles and Ryusui/d4s foundation preserved |
-| Mystica; creaothceann; ximwix | Historical [background-viewer discussion](../tools/index.md#2205); participants and preservation host credited separately |
+| The_Fake_God; outsider and Zophar's Domain | Historical [state-editor announcements](../save-data/native-saves.md#21927); creator, announcement writer and host retain separate roles |
+| zanto / zanto1 | [Monster-editor C# source](../tools/index.md#22206); distinct from themi2696's utilities and Tony Hedstrom's editor |
+| Clyde Mandelin (Mato / Tomato) | [Wanderbar's II text-comparison plugin](../modding/index.md#22106) and original overview |
+| Dindo; denim; Taihen; SatY; Venom Snake | [Portuguese VWF project](../modding/index.md#22105), with roles and Ryusui/d4s foundation preserved |
+| Mystica; creaothceann; ximwix | Historical [background-viewer discussion](../tools/index.md#22205); participants and preservation host credited separately |
 
-The [recovery reference](../combat/recovery.md) credits rages4calm's original instruction consumers and HP-application commentary. KWhazit's player summaries and FionordeQuester's healer reports retain separate scopes, with Ben Siron's technical background credited. The [later action-outcome reference](../combat/action-outcomes.md#1216) separately uses selected recovered Handbook sections.
+The [recovery reference](../combat/recovery.md) credits rages4calm's original instruction consumers and HP-application commentary. KWhazit's player summaries and FionordeQuester's healer reports retain separate scopes, with Ben Siron's technical background credited. The [later action-outcome reference](../combat/action-outcomes.md#21216) separately uses selected recovered Handbook sections.
 
-The [step-rate reference](../maps/encounter-steps.md) distinguishes rages4calm's USA instruction consumers from Fionordequester/Arceor_Koga's player reports and their Nitrodon/Ben Siron credit. Taihen's own [dated translation announcement](../modding/index.md#2105) supplies contributor evidence separate from the forum host and patch-package verification.
+The [step-rate reference](../maps/encounter-steps.md) distinguishes rages4calm's USA instruction consumers from Fionordequester/Arceor_Koga's player reports and their Nitrodon/Ben Siron credit. Taihen's own [dated translation announcement](../modding/index.md#22105) supplies contributor evidence separate from the forum host and patch-package verification.
 
 The [battle action-use reference](../combat/action-use.md) credits rages4calm and contributors' original spell-cost and item-reservation consumers. KWhazit's separately ordered spell list identifies the insufficient-AP effect and retains Ben Siron's background credit.
 
 The linked translation readme and upstream project credits name additional testers, contributors and patch authors. Listing a host does not replace credit to the creator. [Disassembly provenance](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md), [native credits](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md), [translation credits](https://watercrown.info/media/readme_bof2.txt), [save editor notices](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md).
 
-## [2902] License boundaries
+## [22902] License boundaries
 
 Original prose and structured summaries in this knowledge base follow the repository's own license. Third-party material keeps its own terms:
 
@@ -57,7 +57,7 @@ Original prose and structured summaries in this knowledge base follow the reposi
 
 This guide links to original work and writes original summaries. It does not redistribute game images, proprietary assets, patch payloads, protected audio, full third-party guides or third-party source implementations.
 
-## [2903] Reviewed reference records
+## [22903] Reviewed reference records
 
 <!-- credits -->
 

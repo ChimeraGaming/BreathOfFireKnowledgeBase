@@ -1,8 +1,8 @@
-# [0000] Introduction
+# [30000] Introduction
 
 Technical documentation and references for Breath of Fire III, maintained by ChimeraGaming. Browse existing research, compare community tools, or look up game formats and mechanics. Technical notes name their sources and game versions.
 
-## [0001] Guide index
+## [30001] Guide index
 
 | Start here | What you will find |
 | --- | --- |
@@ -15,15 +15,15 @@ Technical documentation and references for Breath of Fire III, maintained by Chi
 | [Existing applications](applications/index.md) | Community applications and their documented features |
 | [Recent updates](revisions/index.md) | Changes to this knowledge base |
 
-Use the search field to find a section number such as `1800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
+Use the search field to find a section number such as `31800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
 
-## [0002] Reading evidence
+## [30002] Reading evidence
 
 **Verified** means that the stated source and scope were inspected. **Partially verified** means that part of the resource remains unchecked. Neither label promises a successful build, game compatibility, or independent reproduction of upstream results.
 
-Research dates use UTC. Development status, verification confidence, and game-version support are separate fields. Unknown values remain explicit. See the [research method](research/index.md#2501) and [credits](credits/index.md).
+Research dates use UTC. Development status, verification confidence, and game-version support are separate fields. Unknown values remain explicit. See the [research method](research/index.md#32501) and [credits](credits/index.md).
 
-## [0003] Current coverage
+## [30003] Current coverage
 
 The guide brings together resource records, release information and technical findings. Coverage varies by chapter, and gaps are listed alongside the research.
 

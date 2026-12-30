@@ -1,10 +1,10 @@
-# [2500] Research and Discoveries
+# [32500] Research and Discoveries
 
 [Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
 
 This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. This guide covers III; the other five main games have separate guides. Research is still in progress.
 
-## [2501] Sources and open questions
+## [32501] Sources and open questions
 
 | Reference | Scope |
 | --- | --- |
@@ -14,11 +14,11 @@ This project consolidates existing technical knowledge and references. Source ob
 
 An accessible resource can be useful even when its runtime behavior has not been independently tested. Invalid and inaccessible candidates stay in the internal ledgers. They do not become confirmed projects because a search result or plausible name exists.
 
-## [2502] Finding register
+## [32502] Finding register
 
 Recent notes cover [event flags](../scripting/flags.md), [enemy AI](../combat/enemy-ai.md), [fishing mechanics](../fishing/mechanics.md) and [PlayStation/PSP differences](../technical/psp.md).
 
-Further references follow [shop prices and transactions](../items/shops.md), [Manillo trades and fishing gifts](../fishing/trades-and-rewards.md), [learning and Skill Notes](../combat/learning.md), [gene selection and Fusion](../dragons/selection.md), [encounters and escape](../combat/encounters-and-escape.md), [message banks](../file-formats/text.md), [compression](../file-formats/compression.md), [EXP and rewards](../combat/rewards.md) and [master payment/growth callers](../masters/index.md#1605).
+Further references follow [shop prices and transactions](../items/shops.md), [Manillo trades and fishing gifts](../fishing/trades-and-rewards.md), [learning and Skill Notes](../combat/learning.md), [gene selection and Fusion](../dragons/selection.md), [encounters and escape](../combat/encounters-and-escape.md), [message banks](../file-formats/text.md), [compression](../file-formats/compression.md), [EXP and rewards](../combat/rewards.md) and [master payment/growth callers](../masters/index.md#31605).
 
 [Reprisals and Counter](../combat/reprisals.md) follow party/enemy eligibility, reply scheduling, temporary flags and selected story overrides. [Status and hit checks](../combat/status-application.md) cover the separate resistance and physical-accuracy paths.
 
@@ -36,13 +36,13 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Fortune and record messages](../fairy-village/fortune-and-records.md) explain worker battle anchors, shared message choices, refresh callers and saved record counters.
 
-[Gift workers and battle counts](../fairy-village/gifts.md) add all reward windows, counted-entry timing, setup-chain dispatch, inventory continuation steps and rest/save distinctions. Conflicting original player counts remain separately attributed. [Inn record callbacks](../fairy-village/fortune-and-records.md#1877), shop-return fortune rebuilding and the [nickname-service entry](../fairy-village/jobs-and-names.md#1867) distinguish their selectors and remaining dialogue questions.
+[Gift workers and battle counts](../fairy-village/gifts.md) add all reward windows, counted-entry timing, setup-chain dispatch, inventory continuation steps and rest/save distinctions. Conflicting original player counts remain separately attributed. [Inn record callbacks](../fairy-village/fortune-and-records.md#31877), shop-return fortune rebuilding and the [nickname-service entry](../fairy-village/jobs-and-names.md#31867) distinguish their selectors and remaining dialogue questions.
 
-[Village entry and story state](../fairy-village/entry-and-story.md) connects flower-ring requests and Tiara item use to flag-selected destinations and separate childhood story flags. [Nickname answer continuations](../fairy-village/jobs-and-names.md#1868) follow the selected target, raw choice bytes and generated/entered-name confirmation paths.
+[Village entry and story state](../fairy-village/entry-and-story.md) connects flower-ring requests and Tiara item use to flag-selected destinations and separate childhood story flags. [Nickname answer continuations](../fairy-village/jobs-and-names.md#31868) follow the selected target, raw choice bytes and generated/entered-name confirmation paths.
 
 <!-- findings -->
 
-## [2503] Next research tasks
+## [32503] Next research tasks
 
 | Priority | Documentation deliverable | Evidence |
 | --- | --- | --- |

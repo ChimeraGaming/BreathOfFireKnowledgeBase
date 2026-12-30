@@ -1,22 +1,22 @@
-# [0300] Game Versions
+# [50300] Game Versions
 
 [Official release history](history.md) adds attributed publisher dates and the Japanese PS3 Game Archives release without changing executable identities.
 
 Dragon Quarter's Japanese, North American and European releases need separate identifiers and compatibility evidence. The same game title does not establish equal executables, text blocks or save behavior.
 
-## [0301] Release records
+## [50301] Release records
 
 <!-- releases -->
 
-## [0302] Practical boundaries
+## [50302] Practical boundaries
 
 The Bozos' native port checks a particular USA executable. Its European text importer uses `SLES-51496` as a donor, while the port still runs the USA game. DHverso likewise separates a European PS2 patch from a USA-based native-port translation. Those are different supported-input claims. [Port README][port]; [European importer][importer]; [translation README][translation].
 
-The Japanese catalog identifies `SLPM-65196` and 2002-11-14. Its package evidence does not supply a matching executable hash. North American catalogues disagree; the [release history](history.md#0321) now attributes February 16, 2003 to Capcom's retrospective without treating it as a revision-specific identity. [RCGS physical package][catalog]; [North American catalog][usa].
+The Japanese catalog identifies `SLPM-65196` and 2002-11-14. Its package evidence does not supply a matching executable hash. North American catalogues disagree; the [release history](history.md#50321) now attributes February 16, 2003 to Capcom's retrospective without treating it as a revision-specific identity. [RCGS physical package][catalog]; [North American catalog][usa].
 
-## [0303] Remaining edition work
+## [50303] Remaining edition work
 
-Budget reissues, Korean packaging, other digital distribution and their binary relationships need further source checks. The [Japanese PS3 announcement](history.md#0322) documents one later package. The save editor's raw-file recognition is not certification of all regional saves. Keep each [save layout](../save-data/index.md) and [tool requirement](../tools/index.md) attached to its actual source.
+Budget reissues, Korean packaging, other digital distribution and their binary relationships need further source checks. The [Japanese PS3 announcement](history.md#50322) documents one later package. The save editor's raw-file recognition is not certification of all regional saves. Keep each [save layout](../save-data/index.md) and [tool requirement](../tools/index.md) attached to its actual source.
 
 [port]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/README.md
 [importer]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_import.py

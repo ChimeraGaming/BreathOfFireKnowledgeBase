@@ -1,10 +1,10 @@
-# [0900] Maps and World Data
+# [40900] Maps and World Data
 
 This reference consolidates plaught-armor's USA PlayStation map research and existing readers at `8906ac0`. Addresses belong to `SLUS_013.24` and the named overlay. No map or original asset was loaded here.
 
-## [0901] Containers, blocks and live state
+## [40901] Containers, blocks and live state
 
-[Map IDs](../file-formats/index.md#0704) select WORLD/AREA containers. The source identifies their map-data payload as entry 4, loaded at `0x80069800`. Map-specific code occupies a separate slot at `0x801F0800`; FLD_MAIN field logic uses `0x801CC800`. A container, map-data block and map overlay are different objects. [Field research](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md), [map-block reader](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/map_block.odin).
+[Map IDs](../file-formats/index.md#40704) select WORLD/AREA containers. The source identifies their map-data payload as entry 4, loaded at `0x80069800`. Map-specific code occupies a separate slot at `0x801F0800`; FLD_MAIN field logic uses `0x801CC800`. A container, map-data block and map overlay are different objects. [Field research](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md), [map-block reader](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/tools/map_block.odin).
 
 | Live field | USA RAM location |
 | --- | --- |
@@ -15,7 +15,7 @@ This reference consolidates plaught-armor's USA PlayStation map research and exi
 
 A requested map and the currently loaded map can differ during a transition. These values are not disc offsets or a complete map-name database. [Map state](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md).
 
-## [0902] Map-block header
+## [40902] Map-block header
 
 The inspected `map_block.odin` uses a `0x134`-byte header. Multibyte offsets are little-endian and relative to the block.
 
@@ -36,7 +36,7 @@ The same field document's earlier collision overview uses broader grid/layer ter
 
 The [field-geometry reference](../graphics/index.md) adds layer-relative headers, row runs, tile/polygon forms and placed-model strides. Its visual records remain separate from the floor/collision data below.
 
-## [0903] Floors, cells and height
+## [40903] Floors, cells and height
 
 A floor descriptor has a tile-layer index at byte `0x00`, attribute-grid index at `0x01`, placed-model count at `0x02` and flags at `0x03`. Its placed models begin at `0x04`, with twelve bytes per record. A section owns a run of floors; floors can share an attribute grid, or have separate grids connected by stairs.
 
@@ -44,7 +44,7 @@ Attribute cells describe walls, exits and transitions. They do not alone provide
 
 The [movement reference](movement.md) follows native passability, paired edges, height checks and diagonal stairs. [Encounter checks](encounters.md) distinguish step budgets from battle-pending flags and port rate settings.
 
-## [0904] Exit records
+## [40904] Exit records
 
 The current section selects a list through the map-overlay header. Lists contain twelve-byte entries and end with destination `0xFFFF`.
 
@@ -62,15 +62,15 @@ Arrival coordinates use 256 units per cell in this record, unlike the live objec
 
 Script-requested transitions are another path. See [Events and Scripting](../scripting/index.md). No complete world graph, collision catalogue, new map editor or retail map comparison is supplied here.
 
-## [0905] Existing map editor
+## [40905] Existing map editor
 
 plaught-armor's Odin port includes an in-game field editor. Its source defines five tools: Cell, Vertex, Tile, Texture and Exit. They change existing collision attributes, corner heights, texture fields and section exits. Start saves a text `.edit` file for later map loads. [Editor source](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin), [field documentation](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md).
 
-This is editing support, distinct from a viewer or extractor. It belongs to that native port, not a standalone retail ISO editor. The documented tools do not add new tiles or models, and cached neighboring rooms may show an older copy until reloaded. No editor session or output was tested here. See [tool scope](../tools/index.md#2206).
+This is editing support, distinct from a viewer or extractor. It belongs to that native port, not a standalone retail ISO editor. The documented tools do not add new tiles or models, and cached neighboring rooms may show an older copy until reloaded. No editor session or output was tested here. See [tool scope](../tools/index.md#42206).
 
 [Pixel Navigator](tracking.md) is a separate existing Android viewer/tracker with inspected USA IV Java readers. Its source does not establish map editing.
 
-## [0906] Yorae retains the upstream field editor
+## [40906] Yorae retains the upstream field editor
 
 richenberg's Windows Yorae project identifies plaught-armor's port as its base. At pin `29f69709d26aded086490e8cd7bb897784107df8`, its editor requires player control on a field map with the editable loaded block, excluding the world map. Start calls `map_mods_save`, whose implementation writes `<map-id>.edit` text patches for block and overlay bytes. This is inspected editing support, rather than a map preview. [Project scope and credits][yorae], [entry and save command][yoraeEditor], [patch writer][yoraePatches].
 

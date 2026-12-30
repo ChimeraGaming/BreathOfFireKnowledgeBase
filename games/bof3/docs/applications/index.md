@@ -1,8 +1,8 @@
-# [2300] Existing Applications
+# [32300] Existing Applications
 
 This chapter points to existing applications and records what the inspected work actually supports. The knowledge base documents the games, their formats and community projects. It does not create replacement games, editors, viewers or simulators.
 
-## [2301] Inspection and editing applications
+## [32301] Inspection and editing applications
 
 | Existing application | Documented use | Scope to check |
 | --- | --- | --- |
@@ -13,12 +13,12 @@ This chapter points to existing applications and records what the inspected work
 
 The [tool comparison](../tools/comparison.md), [archive references](../tools/archive-inspector.md), [community audit](../research/community-audit.md) and [Fairy Village source research](../fairy-village/index.md) supply the inspected evidence. No game files were edited with these applications during this audit.
 
-## [2302] Existing runtimes and related projects
+## [32302] Existing runtimes and related projects
 
 Classic, Enhanced, OpenBOF, bof3x and the recompilation projects take different approaches to running or extending the game. Their original-file requirements, architecture, version support, build dependencies and coverage are documented in [native ports and recompilations](../native-ports/index.md), [decompilation](../decompilation/index.md), and the [technical audit](../research/technical-audit.md).
 
 Those are external projects, not components being recreated in this knowledge base. A matching code-image count, successful compilation, smoke test and complete playthrough establish different things. Preserve each project's actual claim and evidence boundary.
 
-## [2303] Files and attribution
+## [32303] Files and attribution
 
 Follow each upstream application's version and file requirements using the user's own copies. Game images, executables, proprietary archives, extracted assets and protected music are not distributed by this site. The repository's licenses cover its original documentation/code as stated; they do not relicense linked applications or game material. [Credits and references](../credits/index.md).

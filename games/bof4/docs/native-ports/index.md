@@ -1,8 +1,8 @@
-# [0400] Native Ports and Recompilations
+# [40400] Native Ports and Recompilations
 
 Two inspected community projects translate the US PlayStation game's MIPS instructions ahead of time. Both retain recreated PlayStation hardware around the translated code. They are distinct from Capcom's [official Windows releases](../releases/index.md).
 
-## [0401] Project comparison
+## [40401] Project comparison
 
 | Project | Inspected version | Language and framework | Platform evidence | Source license |
 | --- | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ Two inspected community projects translate the US PlayStation game's MIPS instru
 
 The framework names differ. Do not treat psxrecomp and ps-recomp as interchangeable dependencies. Neither project's function inventory is a binary-matching percentage or evidence that every game system has been rewritten as ordinary source.
 
-## [0402] rages4calm's project
+## [40402] rages4calm's project
 
 The [pinned README](https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/README.md) requires an owned US SLUS-01324 disc in CUE/BIN or CHD form. Its launcher accepts the user's game data. Windows launch instructions name .NET 8 Desktop Runtime x64 and OpenGL 3.3. Source builds use CMake and Python; follow the checked upstream instructions rather than substituting the Odin project's commands.
 
@@ -19,7 +19,7 @@ The [pinned README](https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1
 
 The source uses [PolyForm Noncommercial 1.0.0](https://github.com/rages4calm/BreathOfFire4PSXRecomp/blob/d1cf021ba2660f5773b63bdbea9aaaf586b41a80/LICENSE). It is source-available under a noncommercial restriction; it should not be described as unrestricted open-source software. Framework and other dependency notices still apply.
 
-## [0403] plaught-armor's project
+## [40403] plaught-armor's project
 
 The [build guide](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/README.md) generates translated game code locally from the owner's US disc. It names Odin dev-2026-10, SDL2 on Linux, the ps-recomp submodule and about 10 GB of build RAM. Vulkan rendering requires Vulkan 1.3 and specified features, including dynamic rendering local read and 64-bit shader operations; a software renderer is available.
 
@@ -27,7 +27,7 @@ Its [architecture notes](https://github.com/plaught-armor/bof4-recomp/blob/8906a
 
 The [overlay research](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/overlays.md) and [disc-file documentation](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md) are useful sources even without building the port. Features in its quality-of-life layer can change loading, graphics, maps or battle behavior. Attribute those to the port, rather than to the original game. Upstream declares [GPL-3.0](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/LICENSE).
 
-## [0404] Research and compatibility limits
+## [40404] Research and compatibility limits
 
 The [save-operation reference](../save-data/operations.md) follows the Odin port's limited camp-menu hooks, autosave timing and failed-write bookkeeping. Its [card converter](../save-data/cards.md) has a separate raw-file and allocation boundary.
 

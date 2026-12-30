@@ -1,8 +1,8 @@
-# [0200] Resource Directory
+# [20200] Resource Directory
 
 Existing Breath of Fire II research, tools and references. Authors are credited separately from their hosting sites. Each record states what was inspected and what remains unchecked.
 
-## [0201] Choosing a source
+## [20201] Choosing a source
 
 | Need | Useful starting point |
 | --- | --- |
@@ -16,8 +16,8 @@ Existing Breath of Fire II research, tools and references. Authors are credited 
 
 `Verified` applies to the stated inspected scope. `Partial` keeps unchecked downloads, runtime behavior, versions or original data visible. Neither label is a compatibility guarantee. Inaccessible candidates stay in the research ledger.
 
-## [0202] Reviewed resources
+## [20202] Reviewed resources
 
 <!-- resources -->
 
-[Technical overview](../technical/index.md) | [Research gaps](../research/index.md#2503) | [Return to master index](../master-index.md)
+[Technical overview](../technical/index.md) | [Research gaps](../research/index.md#22503) | [Return to master index](../master-index.md)

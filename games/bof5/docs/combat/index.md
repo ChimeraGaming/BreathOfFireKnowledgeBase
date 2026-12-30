@@ -1,14 +1,14 @@
-# [1200] Combat and Progression
+# [51200] Combat and Progression
 
 The D-Counter, D-Ratio, Party XP and individual character levels describe different systems. Their labels must not be merged in a save map or gameplay reference.
 
-## [1201] D-Counter units
+## [51201] D-Counter units
 
 Lucasifium's raw save table labels the stored counter in hundredths of one percent. The Bozos' runtime notes use the same units and describe a clamp ending at `10000`. Thus raw value `1` represents `0.01%`, and `10000` represents `100%`. The editor's permitted range stops at `9999`; that editing limit is not a different game-over threshold. [Save table][table]; [runtime field notes][cheats].
 
 Director Makoto Ikehara describes ordinary walking as a small contribution and says the counter keeps rising during normal play. A native port's freeze/reset cheat is an added feature, not an original resource-recovery mechanic. [Developer interview][interview]; [port options][port].
 
-## [1202] AP and initiative
+## [51202] AP and initiative
 
 Patrick Kulikowski's guide distinguishes ordinary turns from the opening EX Turn: unused EX-turn AP does not carry into the following turn, while waiting in ordinary combat can build AP. His guide also describes field bait/traps and initiating combat before enemy contact. These are player-reference rules, not a complete damage or AI model. [Kulikowski's guide][tips].
 
@@ -16,13 +16,13 @@ The [AP and turn-state reference](ap-and-turns.md) identifies separate live AP, 
 
 [HP consumers and damage reports](hp-and-damage.md) distinguish original field annotations from host refill/death safeguards, counter-delta filtering and separately credited historical damage revisions.
 
-## [1203] SOL and saved progress
+## [51203] SOL and saved progress
 
 SOL Restore, SOL Restart and a normal load are different operations. Kulikowski's guide describes separate treatment of stored equipment/items, Party XP, character levels, story progress and the counter. Its Restore summary and later level-reset explanation are not worded consistently, so the exact transfer rules need original-code or controlled-save confirmation before a complete table is published here. [SOL explanation][tips].
 
 Jeff 'Cosmos' Vughs describes a PAL run with nine initial save tokens, while North American descriptions include a temporary save consumed on load. This is regional evidence, not permission to assume the same save options in all releases. [PAL run comments][sda]; [North American catalog][usa].
 
-## [1204] D-Ratio and open questions
+## [51204] D-Ratio and open questions
 
 The [ranking and SOL source comparison](ranking-and-sol.md) now records selected guide benchmarks, ambiguous boundaries and limited Restart testimony. [Ant Colony](../fairy-colony/index.md) separates original guide claims from the USA entrance/flag research.
 

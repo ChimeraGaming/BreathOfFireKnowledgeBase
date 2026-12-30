@@ -1,10 +1,10 @@
-# [1100] Characters
+# [31100] Characters
 
 Ryu, Nina, Rei, Momo, Garr and Peco form the main party. Up to three travel and fight together. Their equipment, natural growth, learned skills and masters give each character several useful roles.
 
 The numerical tables below describe the US PlayStation reconstruction at `b88c9bb`. Field actions come from the attributed Japanese player guide. These sources have not been compared with a retail run or PSP release.
 
-## [1101] Party roles and field actions
+## [31101] Party roles and field actions
 
 | Character | Useful strengths | Personal field action |
 | --- | --- | --- |
@@ -17,9 +17,9 @@ The numerical tables below describe the US PlayStation reconstruction at `b88c9b
 
 The field actions are summarized from [RRPG's character guide](https://rrpg.jp/breath_of_fire_3/character.html). Combat roles follow the [initial character records](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c), rather than a fixed ranking of the party. Story events can require a particular character. Teepo is also playable during the childhood opening.
 
-A low-level character can gain more future levels under a chosen [master](../masters/index.md), but that does not make one build mandatory. Equipment weight and [combat formation](../combat/index.md#1202) affect the value of an Agility advantage. Ryu's [gene combinations](../dragons/index.md) add a separate transformation system.
+A low-level character can gain more future levels under a chosen [master](../masters/index.md), but that does not make one build mandatory. Equipment weight and [combat formation](../combat/index.md#31202) affect the value of an Agility advantage. Ryu's [gene combinations](../dragons/index.md) add a separate transformation system.
 
-## [1102] Initial base records
+## [31102] Initial base records
 
 These are the source's new-game character templates, before adding equipment and other derived effects. They are useful comparison inputs, not guaranteed status-screen values whenever a character rejoins.
 
@@ -49,23 +49,23 @@ The same records begin with these abilities:
 
 Later level or story rewards are separate from these templates. For a localized level-by-level spell list, see [RRPG's magic reference](https://rrpg.jp/breath_of_fire_3/magic.html).
 
-## [1103] Growth and equipment
+## [31103] Growth and equipment
 
 The US level-up routine supports levels through 99. It reads a separate growth row for each gained level, applies all six master modifiers, and attempts both ability rewards in that row. Natural Power/Defense gains share a byte; Agility/Intelligence gains share another. The high and low nibbles hold separate gains, rather than a single combined statistic. [Source: `LevelGrowth`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h), [`Char_ApplyLevelUps`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c).
 
-Each level's adjusted gain bottoms out at zero, and each resulting base statistic caps at 999. The [master table](../masters/index.md#1602) gives the modifiers. Joining a master does not retroactively change levels already gained.
+Each level's adjusted gain bottoms out at zero, and each resulting base statistic caps at 999. The [master table](../masters/index.md#31602) gives the modifiers. Joining a master does not retroactively change levels already gained.
 
-The current stat block is rebuilt from the permanent base, then weapon, armor, accessories and active master effects are applied. Weapon weight subtracts from Agility before weapon-specific bonuses. An equipment change can therefore alter [turn order and EX eligibility](../combat/index.md#1201) as well as attack power. See [1300 Equipment and Items](../master-index.md#1300). Sources: [`Char_RebuildStats`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c), [`Char_ApplyWeapon`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c).
+The current stat block is rebuilt from the permanent base, then weapon, armor, accessories and active master effects are applied. Weapon weight subtracts from Agility before weapon-specific bonuses. An equipment change can therefore alter [turn order and EX eligibility](../combat/index.md#31201) as well as attack power. See [31300 Equipment and Items](../master-index.md#31300). Sources: [`Char_RebuildStats`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c), [`Char_ApplyWeapon`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c).
 
-## [1104] Magic, skills and Examine
+## [31104] Magic, skills and Examine
 
 Level and story abilities occupy the Healing, Assist and Attack lists. Transferable learned skills occupy the Skill list. The US record has ten slots in each of those four lists. A full Skill list matters when trying to learn from an enemy; it is not a limit of ten abilities across the character's entire record. [`AbilitySet` and record counts](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h), [`Char_AbilityAdd`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c).
 
 To learn an enemy skill, use Examine on the enemy that will perform it. The checked routine requires an eligible, unblocked learner who is examining the active user, an ability the party has not already learned, and a free Skill slot. The ability's traits must permit learning. Passing those checks still leaves a difficulty-dependent random roll. The [learning and Skill Notes reference](../combat/learning.md) gives the standard/Peco divisors, candidate selection, saved flags and transfer paths. [Source: `Battle_RollLearn` and `Battle_LearnSkill`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c).
 
-Once learned, a shared party flag records the skill. Skill Ink lets the player rearrange skills through the Skill Notes menu. [RRPG's skill reference](https://rrpg.jp/breath_of_fire_3/skill.html) explains the menu, while its [learning list](https://rrpg.jp/breath_of_fire_3/learn.html) identifies enemy users and special conditions. A monster possessing a move does not mean it uses that move on every turn. [1400 Enemies and Bosses](../master-index.md#1400) provides the chapter entry for enemy research.
+Once learned, a shared party flag records the skill. Skill Ink lets the player rearrange skills through the Skill Notes menu. [RRPG's skill reference](https://rrpg.jp/breath_of_fire_3/skill.html) explains the menu, while its [learning list](https://rrpg.jp/breath_of_fire_3/learn.html) identifies enemy users and special conditions. A monster possessing a move does not mean it uses that move on every turn. [31400 Enemies and Bosses](../master-index.md#31400) provides the chapter entry for enemy research.
 
-## [1105] Recovery and fatigue
+## [31105] Recovery and fatigue
 
 [Healing, revival and HP changes](../combat/healing-and-hp.md) separates ordinary spells, fixed recovery, knockout handlers and current willpower.
 
@@ -75,11 +75,11 @@ Peco's automatic recovery is `floor((maximum HP + 10) / 20)` in the checked roun
 
 Finishing a battle knocked out can leave a character at one HP with reduced maximum HP. The source represents the reduction with a fatigue byte: rebuilding subtracts `floor((base maximum HP * fatigue + 5) / 10)` from the derived maximum, then clamps current HP down to that maximum. [Rebuild calculation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c), [battle write-back](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).
 
-The player guide distinguishes an inn rest, which removes the reduced-HP condition, from camping, which restores HP/AP without removing it. [RRPG's basic reference](https://rrpg.jp/breath_of_fire_3/basic.html). [Experience and battle rewards](../combat/rewards.md#1242) traces the source's participant checks, upward rounding, Monopolize and cumulative level thresholds.
+The player guide distinguishes an inn rest, which removes the reduced-HP condition, from camping, which restores HP/AP without removing it. [RRPG's basic reference](https://rrpg.jp/breath_of_fire_3/basic.html). [Experience and battle rewards](../combat/rewards.md#31242) traces the source's participant checks, upward rounding, Monopolize and cumulative level thresholds.
 
 Fatigue has different entry paths. The checked battle write-back increments it only while below 5. The desert's separate `Char_AddFatigue` visits all seven ordinary character records, increments values below 9, and rebuilds their stats. Its caller reaches this path after water reserves are exhausted and the drain counter has advanced. A limit from the battle-result path must not be applied to the desert path. [Desert routines](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area189/13/area189_13.c), [fatigue maximum definition](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h).
 
-## [1106] Record slots and character IDs
+## [31106] Record slots and character IDs
 
 Modding tools must distinguish a record slot from the character ID stored in party-order data.
 

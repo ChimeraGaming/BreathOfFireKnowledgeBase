@@ -1,14 +1,14 @@
-# [2400] Walkthroughs
+# [32400] Walkthroughs
 
 Use the local reference chapters for specific systems and the reviewed external guides for story progression. A complete walkthrough and character/item/enemy databases are still in progress.
 
-## [2401] Finding a guide
+## [32401] Finding a guide
 
 Use the [resource directory](../resources/index.md) to find reviewed player guides and community references. The [community audit](../research/community-audit.md) distinguishes accessible pages from guides that could only be identified through search or blocked endpoints. The latter are retained as research candidates rather than presented as fully inspected sources.
 
 Guide scope matters: confirm platform, localization, optional-content coverage, and the author's revision notes. Spoiler handling differs by source. Do not assume a PlayStation walkthrough documents PSP-specific changes.
 
-## [2402] Player reference chapters
+## [32402] Player reference chapters
 
 | Subject | Available reference |
 | --- | --- |

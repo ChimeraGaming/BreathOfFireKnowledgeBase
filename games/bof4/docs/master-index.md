@@ -1,14 +1,14 @@
 # Breath of Fire IV Master Index
 
-Section numbers belong to the IV guide. A number such as 1900 does not point to another game's save-data chapter.
+Breath of Fire IV uses section numbers 40000-49999. For example, 41900 covers save data.
 
 <!-- chapters -->
 
-Further references: [0740 Text banks](file-formats/text.md), [0940 Steps and collision](maps/movement.md), [0960 Random encounters](maps/encounters.md), [0980 Android map readers](maps/tracking.md), [1020 Field actors and sprite banks](graphics/sprites.md), [1210 Guard and KO recovery](combat/recovery.md), [1240 Poison and regeneration](combat/status.md), [1260 Skill learning](combat/learning.md), [1280 Combo state](combat/combos.md), [1290 Rewards, steal and drops](combat/rewards.md), [1600 Master state and counters](masters/index.md), [1920 Save origins](save-data/origins.md), [1940 Active/inactive inventory](save-data/inventory.md), [1960 Save command and autosave](save-data/operations.md), [1980 Raw saves and PS1 cards](save-data/cards.md), [2020 NPC talk and shops](scripting/talk.md).
+Further references: [40740 Text banks](file-formats/text.md), [40940 Steps and collision](maps/movement.md), [40960 Random encounters](maps/encounters.md), [40980 Android map readers](maps/tracking.md), [41020 Field actors and sprite banks](graphics/sprites.md), [41210 Guard and KO recovery](combat/recovery.md), [41240 Poison and regeneration](combat/status.md), [41260 Skill learning](combat/learning.md), [41280 Combo state](combat/combos.md), [41290 Rewards, steal and drops](combat/rewards.md), [41600 Master state and counters](masters/index.md), [41920 Save origins](save-data/origins.md), [41940 Active/inactive inventory](save-data/inventory.md), [41960 Save command and autosave](save-data/operations.md), [41980 Raw saves and PS1 cards](save-data/cards.md), [42020 NPC talk and shops](scripting/talk.md).
 
-[1820 New faerie profiles and crop evidence](fairy-village/profiles-and-reports.md) adds birth-table origins and a crop-report disagreement. [1400 Items and crafting](items/index.md) covers the junk smith and selected original armor consumers.
+[41820 New faerie profiles and crop evidence](fairy-village/profiles-and-reports.md) adds birth-table origins and a crop-report disagreement. [41400 Items and crafting](items/index.md) covers the junk smith and selected original armor consumers.
 
-[1230 Healing amounts and dragon state](combat/healing.md) separates field and battle readers, profile widths, signed sequela rounding and provisional state masks.
+[41230 Healing amounts and dragon state](combat/healing.md) separates field and battle readers, profile widths, signed sequela rounding and provisional state masks.
 
 ## Not yet covered
 

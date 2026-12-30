@@ -1,4 +1,4 @@
-# [0300] Game Versions
+# [30300] Game Versions
 
 [Official release history](history.md) collects Japanese original/PSP dates and the North American PSP digital release separately from technical target identities.
 
@@ -6,17 +6,17 @@ Release identity is part of every technical claim. A platform name or regional l
 
 Read the [release evidence notes](evidence.md) for Japanese packaging and contemporary mainland Chinese PC launch reports.
 
-## [0301] Release register
+## [30301] Release register
 
 <!-- releases -->
 
-## [0302] Compatibility policy
+## [30302] Compatibility policy
 
 The matching decompilation documents the US PlayStation `SLUS-00422` release. That does not prove support for every revision bearing that serial. Other resources may target a specific dump, source layout, or PSP executable. Their individual version claims belong in the [resource records](../resources/index.md).
 
 Compatibility records should identify required filenames, sizes and verification hashes with sources and exact release scope. A filename alone is insufficient. No game-image manifest has been independently reproduced here; no game files are required to build this documentation.
 
-## [0303] Unresolved coverage
+## [30303] Unresolved coverage
 
 Read the [PlayStation/PSP technical comparison](../technical/psp.md) for attributed archive, display and battle differences reported for particular UMD inputs. These findings do not establish budget or digital edition equivalence.
 

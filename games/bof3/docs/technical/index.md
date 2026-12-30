@@ -1,4 +1,4 @@
-# [0600] Technical Specifications
+# [30600] Technical Specifications
 
 Technical documentation starts with a version and a source. Existing community repositories already expose source reconstructions, format descriptions, inspection tools, and native runtimes. This index points to those materials while the knowledge base establishes reproducible findings.
 
@@ -6,7 +6,7 @@ Read the [PlayStation platform and executable reference](platforms.md) for addre
 
 The [PlayStation/PSP comparison](psp.md) collects existing regional archive, presentation and battle-code research, with separate limits for each reported measurement.
 
-## [0601] Research index
+## [30601] Research index
 
 | Area | Start with | Evidence still required here |
 | --- | --- | --- |
@@ -17,13 +17,13 @@ The [PlayStation/PSP comparison](psp.md) collects existing regional archive, pre
 | Village logic and save state | [Fairy Village](../fairy-village/index.md) | Function-level formulas and runtime observations |
 | Extensibility limits | [Limitations](../limitations/index.md) | Versioned experiments and demonstrated outcomes |
 
-## [0602] Architecture vocabulary
+## [30602] Architecture vocabulary
 
 **Disassembly** represents machine instructions as assembly. **Decompilation** reconstructs a higher-level representation. **Binary matching** compares built output with a declared original target. **Static recompilation** translates code ahead of execution; **dynamic recompilation** translates at runtime. A **native port** runs adapted or translated game code on a host platform. An **engine reimplementation** recreates behavior through a new implementation. **Emulation** reproduces a target machine's behavior. These approaches may overlap inside a project; inspect its actual pipeline.
 
 The US PlayStation decompilation targets original MIPS code; supported host architectures vary by port. Platform specifications provide hardware context but do not establish game-specific structures. See the source and architecture links in the [technical audit](../research/technical-audit.md).
 
-## [0603] Format documentation rules
+## [30603] Format documentation rules
 
 Record file offsets, memory addresses, disc sectors, and nested-buffer offsets as different quantities. Every structure needs version scope, field types, endianness, alignment, pointer interpretation, and evidence where known. Undocumented fields stay undocumented. A parser's field label is an upstream interpretation until independently checked.
 

@@ -2,7 +2,7 @@
 
 Search published Breath of Fire I sections, resources, versions and findings.
 
-<form id="search-form" role="search" aria-label="Search documentation"><label for="search-query">Section number, name, file or technical term</label><input id="search-query" name="q" type="search" placeholder="0701, ABFX, SRAM_V111, Pelador..." autocomplete="off"><button type="submit">Search</button></form>
+<form id="search-form" role="search" aria-label="Search documentation"><label for="search-query">Section number, name, file or technical term</label><input id="search-query" name="q" type="search" placeholder="10701, ABFX, SRAM_V111, Pelador..." autocomplete="off"><button type="submit">Search</button></form>
 
 <p id="search-status" role="status" aria-live="polite">Enter a section number, name, file or technical term.</p>
 <ol id="search-results"></ol>
@@ -11,6 +11,6 @@ Search published Breath of Fire I sections, resources, versions and findings.
 
 ## Search tips
 
-Search for a section number such as `1902`, a project name, `LoROM`, `ABFE`, `charmap.txt` or `ReadSram`. Results belong to Breath of Fire I. Version names matter when comparing offsets.
+Search for a section number such as `11902`, a project name, `LoROM`, `ABFE`, `charmap.txt` or `ReadSram`. Results belong to Breath of Fire I. Version names matter when comparing offsets.
 
 [Master index](master-index.md) | [Introduction](index.md)

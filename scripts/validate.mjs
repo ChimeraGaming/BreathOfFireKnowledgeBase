@@ -8,6 +8,7 @@ import {syncReadmeCredits} from './credits.mjs';
 import {syncMapEditors} from './maps.mjs';
 import {syncOtherGames,otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
+import {SECTION_ID_PATTERN,sectionId,sectionBase,chapterId,gameSectionBase} from './sections.mjs';
 
 export function isCalendarDate(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
@@ -34,6 +35,10 @@ const validators = Object.fromEntries(await Promise.all(schemaNames.map(async na
 export function validateData(data) {
   const errors = [];
   if (!data || typeof data !== 'object') return ['Structured content must be an object'];
+  let expectedGameBase;
+  if(data.gameId!==undefined){
+    try{expectedGameBase=gameSectionBase(data.gameId);}catch{errors.push('gameId: unknown section namespace');}
+  }
   const rows = name => Array.isArray(data[name]) ? data[name].filter(row => row && typeof row === 'object' && !Array.isArray(row)) : [];
   for (const name of schemaNames) {
     if (!validators[name](data[name])) {
@@ -62,7 +67,9 @@ export function validateData(data) {
   }
   for (const chapter of rows('chapters')) {
     if (Number(chapter.id) % 100 !== 0) errors.push(`chapters/${chapter.id}: major chapters must use a hundred boundary`);
+    if (expectedGameBase!==undefined && SECTION_ID_PATTERN.test(chapter.id) && sectionBase(chapter.id)!==expectedGameBase) errors.push(`chapters/${chapter.id}: identifier is outside ${data.gameId}'s section range`);
   }
+  if(new Set(rows('chapters').filter(chapter=>SECTION_ID_PATTERN.test(chapter.id)).map(chapter=>sectionBase(chapter.id))).size>1)errors.push('chapters: identifiers mix game section ranges');
   for (const game of rows('games')) {
     if (game.directory !== `games/${game.id}`) errors.push(`games/${game.id}: directory differs from its namespace`);
     if (game.guide !== null && game.guide !== `${game.id}/index.html`) errors.push(`games/${game.id}: guide differs from its namespace`);
@@ -70,8 +77,12 @@ export function validateData(data) {
   return errors;
 }
 
-export function validateDocumentation(pages, chapters) {
+export function validateDocumentation(pages, chapters, gameId) {
   const errors = [], numbered = new Map(), parser = new MarkdownIt();
+  let expectedBase=sectionBase(chapters.find(chapter=>SECTION_ID_PATTERN.test(chapter.id))?.id);
+  if(gameId!==undefined){
+    try{expectedBase=gameSectionBase(gameId);}catch{errors.push('gameId: unknown section namespace');}
+  }
   const registered = new Map(chapters.map(chapter => [chapter.id, chapter]));
   const byPath = new Map(pages.map(page => [page.file, page]));
   for (const page of pages) {
@@ -79,13 +90,15 @@ export function validateDocumentation(pages, chapters) {
     const tokens = parser.parse(page.source, {});
     const headings = tokens.flatMap((token, index) => token.type === 'heading_open' ? [{level:Number(token.tag.slice(1)), text:tokens[index + 1].content}] : []);
     if (headings.filter(heading => heading.level === 1).length !== 1) errors.push(`${page.file}: exactly one primary heading is required`);
-    const firstNumber = headings.find(heading => heading.level === 1)?.text.match(/^\[(\d{4})\]/)?.[1];
+    const firstNumber = sectionId(headings.find(heading => heading.level === 1)?.text);
     for (const heading of headings) {
-      const id = heading.text.match(/^\[(\d{4})\]/)?.[1];
+      const id = sectionId(heading.text);
+      if(/^\[\d+\]/.test(heading.text)&&!id)errors.push(`${page.file}: numbered headings require a five-digit section identifier from 10000 through 69999`);
       if (!id) continue;
+      if(Number.isFinite(expectedBase)&&sectionBase(id)!==expectedBase)errors.push(`${page.file}: section ${id} is outside this game's section range`);
       if (numbered.has(id)) errors.push(`${page.file}: duplicate section ${id} also in ${numbered.get(id)}`);
       else numbered.set(id, page.file);
-      const majorId = String(Math.floor(Number(id) / 100) * 100).padStart(4, '0');
+      const majorId = chapterId(id);
       if (!registered.has(majorId)) errors.push(`${page.file}: section ${id} has no registered chapter ${majorId}`);
       else if (registered.get(majorId).status !== 'published') errors.push(`${page.file}: section ${id} belongs to reserved chapter ${majorId}`);
       if (firstNumber && Math.floor(Number(firstNumber) / 100) !== Math.floor(Number(id) / 100)) errors.push(`${page.file}: section ${id} leaves its chapter block`);
@@ -138,7 +151,7 @@ export async function validateSourceLinks(sources, exists = async file => {
   return {errors, checked};
 }
 
-export const hasHTMLTags = value => /<\/?[a-z][a-z0-9]*(?:\s+[^<>]*|\/?)>/i.test(value);
+export const hasHTMLTags = value => /<\/?[a-z][a-z0-9]*(?:\s+[^<>]*|\/?)>/i.test(value.replace(/(?<=[/._-])<[a-z][a-z0-9_-]*>(?=[/._-])/gi,''));
 
 const decodeAttribute = value => value.replace(/&(?:amp|quot|apos|lt|gt|#39|#x[0-9a-f]+|#\d+);/gi, entity => {
   const named = {'&amp;':'&', '&quot;':'"', '&apos;':"'", '&lt;':'<', '&gt;':'>', '&#39;':"'"};
@@ -304,10 +317,10 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
     try{
       const researchFiles=await walk(path.join(directory,'data/research'),'.json');
       const candidates=(await Promise.all(researchFiles.filter(file=>path.basename(file).startsWith('candidates-')).map(async file=>JSON.parse((await fs.readFile(file,'utf8')).replace(/^\uFEFF/,''))))).flat();
-      const data={site,games,chapters:await readGameJSON('data/chapters.json',game.id),resources:await loadResources(game.id),releases:await readGameJSON('data/releases/releases.json',game.id),findings:await loadFindings(game.id),candidates};
+      const data={site,games,gameId:game.id,chapters:await readGameJSON('data/chapters.json',game.id),resources:await loadResources(game.id),releases:await readGameJSON('data/releases/releases.json',game.id),findings:await loadFindings(game.id),candidates};
       errors.push(...validateData(data).map(error=>`${game.id}: ${error}`));
       const pages=await Promise.all((await walk(path.join(directory,'docs'),'.md')).map(async file=>({file:path.relative(path.join(directory,'docs'),file).replaceAll('\\','/'),source:(await fs.readFile(file,'utf8')).replace(/^\uFEFF/,'')})));
-      errors.push(...validateDocumentation(pages,data.chapters).map(error=>`${game.id}: ${error}`));
+      errors.push(...validateDocumentation(pages,data.chapters,game.id).map(error=>`${game.id}: ${error}`));
       sources.push(...pages.map(page=>({...page,file:`${game.directory}/docs/${page.file}`})));
       datasets.push({game,data,pages});
     }catch(error){errors.push(`${game.id}: cannot read published guide data: ${error.message}`);}
@@ -331,7 +344,7 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   if(manifest.version!==site.version)errors.push('build-manifest: version differs from source');
   const totals=Object.fromEntries(['resources','releases','findings','candidates'].map(field=>[field,datasets.reduce((count,{data})=>count+data[field].length,0)]));
   for(const field of ['resources','releases','findings'])if(manifest[field]!==totals[field])errors.push(`build-manifest: stale ${field} count`);
-  const sourceRoutes=new Set(['index.html','search.html','other-games.html','resources.html','artwork.html',...datasets.flatMap(({game,pages})=>pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`))]);
+  const sourceRoutes=new Set(['index.html','search.html','other-games.html','resources.html','artwork.html',...datasets.flatMap(({game,pages})=>[`${game.id}/guide.html`,...pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`)])]);
   for(const route of manifest.pages??[])if(!sourceRoutes.has(route))errors.push(`build-manifest: page without source ${route}`);
   for(const route of sourceRoutes)if(!manifest.pages?.includes(route))errors.push(`build-manifest: missing source page ${route}`);
   const expectedIds=datasets.map(({game})=>game.id).sort(),actualIds=(manifest.games??[]).map(game=>game.id).sort();
@@ -348,7 +361,7 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
     const gameBase=`${base}${game.id}/`,summary=manifest.games?.find(row=>row.id===game.id);
     if(summary?.base!==gameBase)errors.push(`${game.id}: manifest game base differs from source`);
     for(const field of ['resources','releases','findings'])if(summary?.[field]!==data[field].length)errors.push(`${game.id}: stale manifest ${field} count`);
-    const expectedPages=pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`).sort();
+    const expectedPages=[`${game.id}/guide.html`,...pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`)].sort();
     if(JSON.stringify([...(summary?.pages??[])].sort())!==JSON.stringify(expectedPages))errors.push(`${game.id}: manifest page list differs from source`);
     try{
       const entries=JSON.parse(await fs.readFile(path.join(outputDirectory,game.id,'search-index.json'),'utf8'));

@@ -1,8 +1,8 @@
-# [0320] Release History
+# [50320] Release History
 
 Original PS2 editions and later digital packages need separate platform and regional labels.
 
-## [0321] Original PS2 releases
+## [50321] Original PS2 releases
 
 | Market | Publisher-history date |
 | --- | --- |
@@ -11,17 +11,17 @@ Original PS2 editions and later digital packages need separate platform and regi
 
 The Japanese date is in [Capcom's retrospective published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). Patrick Kulikowski's [2018 Capcom retrospective](https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years) supplies February 16 for North America. That attributed publisher date augments the older catalogue disagreement; it does not identify a specific executable revision.
 
-## [0322] Japanese Game Archives rerelease
+## [50322] Japanese Game Archives rerelease
 
 [PlayStation.Blog Japan's launch article](https://blog.ja.playstation.com/2016/02/17/20160217-bof/) states that Capcom released the game through Game Archives on February 17, 2016 for PlayStation 3. The writer is identified as PS Blog staff. Its later page timestamp is not a second release date.
 
 The article documents a Japanese PS3 package of the PS2 game. Current purchase availability and compatibility with other PlayStation generations were not established here.
 
-## [0323] Regional and technical boundaries
+## [50323] Regional and technical boundaries
 
-The [version register](index.md#0302) distinguishes the USA executable used by the native port, its European text donor and separately targeted translations. Neither the English Dragon Quarter name nor a digital rerelease makes those files or save layouts identical.
+The [version register](index.md#50302) distinguishes the USA executable used by the native port, its European text donor and separately targeted translations. Neither the English Dragon Quarter name nor a digital rerelease makes those files or save layouts identical.
 
-## [0324] Coverage
+## [50324] Coverage
 
 Japanese/US chronology and one Japanese digital package are covered. PAL, Korean and budget-edition chronology, package contents and binary relationships remain incomplete. Original PS2 patch or save compatibility must not be inferred for the PS3 package.
 

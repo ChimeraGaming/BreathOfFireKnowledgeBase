@@ -1,20 +1,20 @@
-# [1000] Graphics and Model Drawing
+# [51000] Graphics and Model Drawing
 
-The Bozos' USA port notes provide an implementation-level account of PS2 drawing beyond the [developer interview](../technical/index.md#0603). These are reviewed upstream observations and host-renderer decisions, not a locally reproduced frame comparison.
+The Bozos' USA port notes provide an implementation-level account of PS2 drawing beyond the [developer interview](../technical/index.md#50603). These are reviewed upstream observations and host-renderer decisions, not a locally reproduced frame comparison.
 
-## [1001] VU1 and model packets
+## [51001] VU1 and model packets
 
 The notes describe VIF1 uploads and commands feeding VU1 programs, which emit GIF packets through XGKICK. They report 29 MPG uploads corresponding to 27 programs, with some uploads belonging to one program. Those are different measured units, not a count of model types.
 
 The host translates these programs to C++ and follows VIF state such as UNPACK, TOPS/ITOP buffering and MSCAL/MSCNT. A native implementation of that path is distinct from a documented model-file container, bone layout or animation format. [RECOMP_NOTES, VU1](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md).
 
-## [1002] Outlines and destination alpha
+## [51002] Outlines and destination alpha
 
 The source describes character outlines as an inflated dark mesh, gated by the GS destination-alpha test. In that account, ordinary character drawing and outline drawing use different destination-alpha conditions. This supplies a concrete rendering-path observation alongside Yoshikawa's design testimony; it does not identify every outline vertex or material in the original assets. [VU1 and drawing notes](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/docs/RECOMP_NOTES.md).
 
 Host fixes for destination alpha, framebuffer alpha and renderer materials are port implementation work. They must not be described as original PS2 source recovered by this knowledge base.
 
-## [1003] Texture memory and palettes
+## [51003] Texture memory and palettes
 
 The drawing notes describe a four-megabyte GS-local-memory representation and block layouts dependent on texture format. Their transfer examples include T4 blocks of 32 by 16 texels and T8 blocks of 16 by 16. A displayed texture is not necessarily stored as one contiguous ordinary image.
 
@@ -24,7 +24,7 @@ The author credits Amplitude_Recomp for the GS layout tables used by the host. S
 
 The [GS transfer and texture-state reference](../file-formats/gs-textures.md) gives concrete field units, transfer/sampling distinctions, palette reload controls and alpha handling, with separate general-hardware sources.
 
-## [1004] Remaining format work
+## [51004] Remaining format work
 
 [Motion changes and pose blending](motion.md) identify original live-pose consumers, scratch spans and the port's interrupted-transition cache. Those fields do not define a complete disk skeleton/animation format.
 

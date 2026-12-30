@@ -1,24 +1,24 @@
-# [1200] Combat and Missions
+# [61200] Combat and Missions
 
 These descriptions concern the dated Japanese service reports. They are player-system references, not recovered combat formulas.
 
 [Skill counts and transformation reports](skills-and-transformation.md) distinguish solo skill slots, multiplayer character counts, chain thresholds and dated presentation figures.
 
-## [1201] Movement and mission structure
+## [61201] Movement and mission structure
 
 The February test report describes clicking or tapping destinations and enemies, automatic ordinary attacks, and manually timed skills with cooldowns. Story missions consumed stamina; multiplayer missions did not. The writer, 箭本進一, explicitly played the prelaunch test. [First-hand report, published 29 February 2016](https://www.4gamer.net/games/227/G022777/20160224048/).
 
-## [1202] Fellows, classes and multiplayer
+## [61202] Fellows, classes and multiplayer
 
 Capcom's February summary allows the player character, the **ムラオサ** or village leader, to take up to three **Fellows** into story missions. It describes multiplayer Buddy Change between the leader and a Fellow, class-dependent weapons and skills, and cross-platform cooperative missions. These are the announced systems for that period. [Capcom summary hosted by 4Gamer](https://www.4gamer.net/games/227/G022777/20160219117/).
 
-## [1203] DP and dragon transformation
+## [61203] DP and dragon transformation
 
 The first-hand February report describes **DP** gained by attacks, a Skill Connect bonus from chained skills, DP draining during transformation, and reset on mission end or the leader's defeat. It also reports weapon-dependent transformed forms. This establishes the reported flow, not exact gain or damage equations. [箭本進一's report](https://www.4gamer.net/games/227/G022777/20160224048/).
 
 Capcom separately describes D-Trans boosting allies and multiplayer ancient-dragon summoning after ancient symbols align. Treat the announcement's timing and probability wording as dated descriptions; complete trigger tables are not known. [Published system summary](https://www.4gamer.net/games/227/G022777/20160219117/).
 
-## [1204] Progression changed during service
+## [61204] Progression changed during service
 
 清川一郎's July interview describes reworking the first three story chapters to make dragon transformation easier. It discusses beginner equipment and mission changes around the iOS launch. A February strategy or test observation therefore needs its date. [Interview by 笹本勇人](https://games.app-liv.jp/archives/153084/).
 

@@ -1,8 +1,8 @@
-# [0000] Introduction
+# [40000] Introduction
 
 Breath of Fire IV technical references, community projects and player research. This guide brings existing work together and credits the people who produced it.
 
-## [0001] Guide index
+## [40001] Guide index
 
 | Topic | Start here |
 | --- | --- |
@@ -21,7 +21,7 @@ Breath of Fire IV technical references, community projects and player research. 
 | Existing extraction and editing tools | [Development tools](tools/index.md) |
 | Evidence and open questions | [Research](research/index.md) |
 
-## [0002] Coverage
+## [40002] Coverage
 
 In progress. The initial survey covers inspected community source, technical notes, release catalogs and official Windows storefronts, checked on December 30, 2026. Most addresses concern the US PlayStation release, SLUS-01324. No original disc, executable, private save or game asset was used.
 

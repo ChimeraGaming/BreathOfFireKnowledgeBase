@@ -1,12 +1,12 @@
-# [0300] Game Versions
+# [10300] Game Versions
 
 [Official release history](history.md) separates commercial dates and later rereleases from the input identities below.
 
 These are targets identified by inspected community projects. They are not a complete retail release catalogue. Dates and serials without checked release evidence remain unknown in the structured records.
 
-[Input identities](#0301) | [Headers and revisions](#0302) | [Release records](#0303)
+[Input identities](#10301) | [Headers and revisions](#10302) | [Release records](#10303)
 
-## [0301] Identified input images
+## [10301] Identified input images
 
 | Target | Identification supplied by source | Source |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ These are targets identified by inspected community projects. They are not a com
 
 Fingerprints are transcribed reference values, not measurements of a local game file. `ABFX` and `ABFE` are GBA header game codes, not interchangeable cartridge serials.
 
-## [0302] Header and revision cautions
+## [10302] Header and revision cautions
 
 SNES tools may expect a bare image or a file with a 512-byte copier header. This external prefix is separate from the cartridge's internal header. vinheim3's browser randomizer checks the bare USA CRC32; other patch packages have different header requirements. [Randomizer input check](https://github.com/vinheim3/randomizers/blob/4871072c754783ed3a14d824408b9d626bf12005/bof.html), [translation loader documentation](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/LANGUAGES.md).
 
@@ -24,7 +24,7 @@ Some GBA patch listings identify a modified Mode7 image. Its fingerprint is not 
 
 Japanese SNES/GBA releases, other regional revisions and digital rereleases still need individual identity and compatibility records.
 
-## [0303] Release records
+## [10303] Release records
 
 Unknown catalogue fields are retained explicitly. These records identify checked project targets; they do not assign patch dates to retail releases.
 
