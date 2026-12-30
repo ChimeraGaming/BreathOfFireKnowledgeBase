@@ -1,5 +1,7 @@
 # [2500] Research and Discoveries
 
+[Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
+
 This project consolidates existing technical knowledge and references. Source observations, author reports and independently reproduced results are recorded separately. This guide covers III; the other four games have separate guides. Research is still in progress.
 
 ## [2501] Sources and open questions
@@ -28,7 +30,11 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Healing, revival and HP changes](../combat/healing-and-hp.md) follow Holy-based healing, fixed recovery, separate revival/count handling and the credited Guts margin formula.
 
+[Resting and field recovery](../characters/field-recovery.md) separates camp, inn and scripted recovery, current/base willpower, field spells and their party-index readers.
+
 [Casino rules and prize selection](../fairy-village/casino.md) cover the shared saved selector, both payout rows, early reveals, guess scoring and inventory-full behavior.
+
+[Fortune and record messages](../fairy-village/fortune-and-records.md) explain worker battle anchors, shared message choices, refresh callers and saved record counters.
 
 <!-- findings -->
 

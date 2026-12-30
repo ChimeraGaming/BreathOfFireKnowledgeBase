@@ -57,7 +57,7 @@ The full-slot behavior remains a more substantial disagreement: Red Herring says
 
 With `sure_learn` disabled, the hook calls the original routine. When enabled, it chooses a standing member, prefers the first guarding one, still consumes a random draw, and calls `SKILL_ADD` in mode 0 regardless of whether the calculated roll passed. This is an explicit port feature. It does not show that retail learning ignores Guard, is guaranteed, or always stores a full-slot skill for camp. [`learn_check`][hook].
 
-[Combat](index.md) | [Combo mechanics](combos.md) | [Character/save coordinates](../save-data/index.md#1902) | [Master index](../master-index.md)
+[Combat](index.md) | [Guard and KO recovery](recovery.md) | [Combo mechanics](combos.md) | [Character/save coordinates](../save-data/index.md#1902) | [Master index](../master-index.md)
 
 [learning]: https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Learning.md
 [skills]: https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Spells/General%20Table.md

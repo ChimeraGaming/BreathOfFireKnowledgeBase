@@ -2,6 +2,23 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.0 - 2026-12-30
+
+### Added
+
+- Breath of Fire VI as the sixth main guide, with service history, platform releases, account notes and documented systems.
+- A separate section for other official Breath of Fire games after the main series, with mobile release references and credits.
+- VI and the other official titles in the website search, with the main-series map editor table extended to VI.
+- A responsive six-game grid with official artwork, Japanese covers by default, regional switching and an automatic Japanese fallback.
+- Shared research/resource navigation, a source directory by subject and a sitemap.
+- I movement/follower notes, II counted encounters, III rest/willpower and Fairy fortune/record messages, IV recovery and village crops, and Dragon Quarter motion transitions.
+
+### Changed
+
+- Updated the README and site index to list all six main games, followed by a divider and the other official titles.
+- Preserved distinctions between original mobile games, later carrier releases and ports of the numbered games.
+- Kept GitHub READMEs as compact text indexes while improving website browsing.
+
 ## 0.2.1 - 2026-12-30
 
 ### Added

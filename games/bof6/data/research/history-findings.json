@@ -1,0 +1,50 @@
+[
+  {
+    "id": "BOFVI-012",
+    "subject": "Development targets are distinct from service opening",
+    "version": "2013-2015 announcements for the Japanese service",
+    "source": [
+      "https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone",
+      "https://www.4gamer.net/games/227/G022777/20140730005/",
+      "https://www.4gamer.net/games/227/G022777/20150320016/",
+      "https://www.4gamer.net/games/227/G022777/20151225080/"
+    ],
+    "observation": "Successive targets were summer 2014, spring 2015, during 2015 and February 2016, with March initially planned for iOS. These are dated plans, not binary versions.",
+    "method": "Read credited announcement bodies and compare the separate actual-service records.",
+    "confidence": "Documentary chronology",
+    "limitations": [
+      "No complete delay or client-version history established."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-013",
+    "subject": "Nina descriptions differ between development announcements",
+    "version": "July 2014 and March 2015 published character descriptions",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20140730005/",
+      "https://www.4gamer.net/games/227/G022777/20150320016/"
+    ],
+    "observation": "The 2014 profile mentions a missing sister; the 2015 profile emphasizes amnesia. Their relationship to the final scenario remains unresolved.",
+    "method": "Compare the two original Capcom descriptions preserved in credited contemporary reports.",
+    "confidence": "Direct documentary comparison",
+    "limitations": [
+      "No dialogue bank or final scenario inspected."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-014",
+    "subject": "Official-domain archive indexing has a limited preservation scope",
+    "version": "Internet Archive catalogue checked 30 December 2026",
+    "source": "https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4",
+    "observation": "The catalogue lists dated HTML captures of bof6.jp. A selected 2017 replay returned 503, so complete page or client preservation is not established.",
+    "method": "Read CDX JSON metadata through an HTTP request and attempt one selected HTML replay.",
+    "confidence": "Observed catalogue response and temporary access barrier",
+    "limitations": [
+      "Index status metadata does not establish replay completeness or preserved dependencies.",
+      "No original media or client retrieved."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

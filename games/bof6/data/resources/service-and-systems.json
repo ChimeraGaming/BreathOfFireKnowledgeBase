@@ -1,0 +1,401 @@
+[
+  {
+    "id": "bof6-dmm",
+    "name": "DMM PC partnership announcement",
+    "author": "DMM.com",
+    "originalUrl": "https://prtimes.jp/main/html/rd/p/000000606.000002581.html",
+    "canonicalUrl": "https://prtimes.jp/main/html/rd/p/000000606.000002581.html",
+    "category": "Official announcement",
+    "versions": [
+      "2015 preregistration announcement"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Primary company release hosted by PR TIMES. Publication date is lastUpdate.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2015-12-25",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://prtimes.jp/main/html/rd/p/000000606.000002581.html",
+    "limitations": [
+      "Planned launch date is separate from actual opening.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [
+      "bof6-launch"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://prtimes.jp/main/html/rd/p/000000606.000002581.html"
+    ]
+  },
+  {
+    "id": "bof6-launch",
+    "name": "PC and Android service launch",
+    "author": "MMO-Android; Capcom announcement",
+    "originalUrl": "https://mmo-android.com/press/11460/",
+    "canonicalUrl": "https://mmo-android.com/press/11460/",
+    "category": "Service history",
+    "versions": [
+      "24 February 2016 Japanese service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Dated launch report. lastUpdate is page publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-24",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://mmo-android.com/press/11460/",
+    "limitations": [
+      "No individual byline or exact client revision established.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [
+      "bof6-ios",
+      "bof6-ono"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://mmo-android.com/press/11460/"
+    ]
+  },
+  {
+    "id": "bof6-ios",
+    "name": "iOS service launch report",
+    "author": "Chihiro (report); Capcom (announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "category": "Service history",
+    "versions": [
+      "12 July 2016 Japanese service"
+    ],
+    "platforms": [
+      "iOS"
+    ],
+    "description": "Actual launch report and publisher text. lastUpdate is article publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-07-12",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "limitations": [
+      "Readable HTML body and byline inspected after web-text retrieval failed; no app retrieved.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160712059/"
+    ]
+  },
+  {
+    "id": "bof6-test",
+    "name": "Public-test announcement and system summary",
+    "author": "Gueed (report); Capcom (announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "category": "Official announcement",
+    "versions": [
+      "February 2016 public test"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Dated test and system summary with publisher text. lastUpdate is publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-19",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "limitations": [
+      "Development-period features require separate later evidence.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [
+      "bof6-play",
+      "bof6-july"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160219117/"
+    ]
+  },
+  {
+    "id": "bof6-play",
+    "name": "February public-test play report",
+    "author": "箭本進一",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "category": "Player systems",
+    "versions": [
+      "February 2016 public test"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "First-hand control, DP and fishing observations. Published 29 February despite a different URL date.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-29",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "limitations": [
+      "Test played by original writer, not every later service version.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160224048/"
+    ]
+  },
+  {
+    "id": "bof6-interview",
+    "name": "Launch-period developer interview",
+    "author": "箭本進一 (writer); 杉浦一徳 and 清川一郎 (interviewees)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160215042/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160215042/",
+    "category": "Developer interview",
+    "versions": [
+      "February 2016 DMM-era account model"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Selected account and platform explanations. lastUpdate is interview publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-19",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160215042/",
+    "limitations": [
+      "Selected sections inspected; predates later COG launch.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [
+      "bof6-kultur",
+      "bof6-cog"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160215042/"
+    ]
+  },
+  {
+    "id": "bof6-kultur",
+    "name": "Windows client delivery clarification",
+    "author": "Kultur",
+    "originalUrl": "https://kultur2.blog.fc2.com/blog-entry-3413.html",
+    "canonicalUrl": "https://kultur2.blog.fc2.com/blog-entry-3413.html",
+    "category": "Technical reference",
+    "versions": [
+      "February 2016 public test"
+    ],
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "description": "Distinguishes member-site initiation from browser execution. lastUpdate is article publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-19",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kultur2.blog.fc2.com/blog-entry-3413.html",
+    "limitations": [
+      "Original member site inaccessible; no launcher or engine inspection.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://kultur2.blog.fc2.com/blog-entry-3413.html"
+    ]
+  },
+  {
+    "id": "bof6-cog",
+    "name": "Capcom Online Games launch announcement",
+    "author": "Capcom",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "category": "Official announcement",
+    "versions": [
+      "9 August 2016 COG route"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Manufacturer release hosted by 4Gamer. lastUpdate is publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-08-09",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "limitations": [
+      "Campaign excludes DMM accounts; cross-provider migration not established.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160809064/"
+    ]
+  },
+  {
+    "id": "bof6-ono",
+    "name": "Service closure schedule report",
+    "author": "ONO",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20170727130/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20170727130/",
+    "category": "Service history",
+    "versions": [
+      "Japanese service closure announcement"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Contemporary closure and refund schedule. lastUpdate is publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2017-07-27",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20170727130/",
+    "limitations": [
+      "Original Capcom notice inaccessible; no refund outcome audit.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [
+      "bof6-inside"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20170727130/"
+    ]
+  },
+  {
+    "id": "bof6-inside",
+    "name": "Preserved closure notice and save-data Q&A",
+    "author": "ねんね太郎 (report); Capcom (notice and Q&A)",
+    "originalUrl": "https://www.inside-games.jp/article/2017/07/27/108809.html",
+    "canonicalUrl": "https://www.inside-games.jp/article/2017/07/27/108809.html",
+    "category": "Service history",
+    "versions": [
+      "Japanese service closure announcement"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Inside preserves Capcom schedule and Q&A. lastUpdate is publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2017-07-27",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.inside-games.jp/article/2017/07/27/108809.html",
+    "limitations": [
+      "Reproduction readable; original notice inaccessible. No server storage inspection.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.inside-games.jp/article/2017/07/27/108809.html"
+    ]
+  },
+  {
+    "id": "bof6-early",
+    "name": "September 2015 test report",
+    "author": "泊 裕一郎",
+    "originalUrl": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "category": "Player systems",
+    "versions": [
+      "8-15 September 2015 test"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "description": "Village and town observations. lastUpdate is publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2015-09-25",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "limitations": [
+      "Test features and release expectations differ from final service milestones.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://game.watch.impress.co.jp/docs/news/721319.html"
+    ]
+  },
+  {
+    "id": "bof6-july",
+    "name": "July developer interview",
+    "author": "笹本勇人 (writer); 清川一郎 (interviewee)",
+    "originalUrl": "https://games.app-liv.jp/archives/153084/",
+    "canonicalUrl": "https://games.app-liv.jp/archives/153084/",
+    "category": "Developer interview",
+    "versions": [
+      "July 2016 service update"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Selected balance and fishing explanations. lastUpdate is interview publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-07-12",
+    "license": "No reuse license established for the inspected article. Game content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://games.app-liv.jp/archives/153084/",
+    "limitations": [
+      "Developer statements not benchmarked; future changes not treated as implemented.",
+      "No game client, assets or external game tool downloaded or run."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://games.app-liv.jp/archives/153084/"
+    ]
+  }
+]

@@ -3,8 +3,10 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import MarkdownIt from 'markdown-it';
-import {root, gameRoot, readJSON, readGameJSON, walk, resources, findings, markdown} from '../scripts/lib.mjs';
+import {root, gameRoot, readJSON, readGameJSON, walk, resources, findings, markdown,allResources} from '../scripts/lib.mjs';
 import {isCalendarDate, isHTTPURL, validateData, validateDocumentation, validateReferences, validateSourceLinks, validateAggregateSearch, hasHTMLTags, validateRepository} from '../scripts/validate.mjs';
+import {otherGames,validateOtherGames,syncOtherGames} from '../scripts/other-games.mjs';
+import {artwork,validateArtwork,imageSource} from '../scripts/artwork.mjs';
 
 const candidateFiles = (await walk(path.join(gameRoot, 'data/research'), '.json')).filter(file => path.basename(file).startsWith('candidates-'));
 const baseline = {
@@ -17,6 +19,59 @@ const baseline = {
   candidates:(await Promise.all(candidateFiles.map(async file => JSON.parse((await fs.readFile(file, 'utf8')).replace(/^\uFEFF/, ''))))).flat(),
 };
 const clone = () => structuredClone(baseline);
+
+test('artwork validation keeps release identity, display permission and VI promotional scope',async()=>{
+  const records=await artwork(baseline.games);
+  assert.deepEqual(validateArtwork(records,baseline.games),[]);
+  for(const mutate of [rows=>rows.push(structuredClone(rows[0])),rows=>{rows[0].sourcePage='https://user:secret@example.test/';},rows=>{rows[0].localPath='assets/images/boxart/bof1/japanese.webp';rows[0].usage='link-only';},rows=>{rows.find(row=>row.gameId==='bof6').kind='box-front';}]){
+    const rows=structuredClone(records);mutate(rows);assert.ok(validateArtwork(rows,baseline.games).length>0);
+  }
+  const reference={usage:'link-only',imageUrl:'https://example.test/cover.jpg',localPath:null};
+  assert.equal(imageSource(reference,'/guide/'),null);
+  assert.equal(imageSource({...reference,usage:'source-permitted'},'/guide/'),reference.imageUrl);
+  assert.equal(imageSource({...reference,usage:'remote-reference'},'/guide/'),reference.imageUrl);
+  assert.equal(imageSource({...reference,usage:'source-permitted',localPath:'assets/images/boxart/bof1/japanese.webp'},'/guide/'),'/guide/assets/images/boxart/bof1/japanese.webp');
+});
+
+test('sitemap and resource shortcuts cover generated pages and keep the README text-based',async()=>{
+  const groups=await readJSON('data/resource-groups.json');
+  const directory=await fs.readFile(path.join(root,'dist/resources.html'),'utf8');
+  for(const record of await allResources()){
+    assert.ok(groups.some(group=>new RegExp(group.categories,'i').test(record.category)),'No resource group for '+record.id);
+    assert.ok(directory.includes('#resource-'+record.id),'Grouped directory omitted '+record.id);
+  }
+  const manifest=await readJSON('dist/build-manifest.json');
+  const sitemap=await fs.readFile(path.join(root,'dist/sitemap.xml'),'utf8');
+  for(const page of manifest.pages)assert.ok(sitemap.includes(`<loc>${baseline.site.origin}${baseline.site.basePath}${page}</loc>`),page);
+  assert.equal((sitemap.match(/<loc>/g)??[]).length,manifest.pages.length);
+  for(const file of ['index.html','search.html','other-games.html','resources.html','artwork.html'])assert.ok((await fs.readFile(path.join(root,'dist',file),'utf8')).includes(`<link rel="canonical" href="${baseline.site.origin}${baseline.site.basePath}${file}">`));
+  const readme=await fs.readFile(path.join(root,'README.md'),'utf8');assert.doesNotMatch(readme,/<img|!\[|artwork-region|game-grid/);
+});
+
+test('other official game records require attributed sources and distinct identifiers',async()=>{
+  const records=await otherGames();
+  assert.deepEqual(validateOtherGames(records),[]);
+  for(const mutate of [rows=>delete rows[0].sources[0].credit,rows=>{rows[0].sources[0].credit='   ';},rows=>{rows[0].sources[0].title='\t';},rows=>{rows[0].sources=[];},rows=>{rows[0].sources[0].url='javascript:alert(1)';},rows=>rows.push(structuredClone(rows[0]))]){
+    const rows=structuredClone(records);mutate(rows);assert.ok(validateOtherGames(rows).length>0);
+  }
+  assert.equal(await syncOtherGames({check:true}),true);
+});
+
+test('VI follows V and other official titles are searchable with their source credits',async()=>{
+  assert.deepEqual(baseline.games.map(game=>game.id),['bof1','bof2','bof3','bof4','bof5','bof6']);
+  const index=await readJSON('dist/search-index.json');
+  const home=await fs.readFile(path.join(root,'dist/index.html'),'utf8');
+  const details=await fs.readFile(path.join(root,'dist/other-games.html'),'utf8');
+  const readme=await fs.readFile(path.join(root,'README.md'),'utf8');
+  assert.ok(home.indexOf('bof6/index.html')<home.indexOf('<hr><section aria-labelledby="other-games">'));
+  for(const game of await otherGames()){
+    assert.ok(home.includes(`id="official-${game.id}"`));
+    const entry=index.find(entry=>entry.url.endsWith(`#official-${game.id}`));
+    assert.equal(entry?.title,game.name);
+    for(const source of game.sources){assert.ok(entry.text.includes(source.credit));assert.ok(readme.includes(source.url));assert.ok(details.includes(source.url.replaceAll('&','&amp;')));}
+  }
+  assert.match(readme,/Breath of Fire VI[^\n]+\n\n---\n\n## Other official Breath of Fire games/);
+});
 
 test('wide code examples provide keyboard focus and distinct accessible names',()=>{
   const html=markdown('/guide/','https://github.com/example/guide').render('```text\ncommand <input>\n```\n\n    another command\n',{});
@@ -245,10 +300,10 @@ test('site search preserves all game indexes, repeated chapter numbers and game 
   assert.deepEqual(validateAggregateSearch({entries:index,games,base:baseline.site.basePath,origin:baseline.site.origin,gameIndexes,manifest}),[]);
   assert.ok(manifest.pages.includes('search.html'));
   const chapters=index.filter(entry=>entry.title.startsWith('[0600]'));
-  assert.equal(chapters.length,5);
+  assert.equal(chapters.length,games.length);
   assert.deepEqual(chapters.map(entry=>entry.gameId).sort(),games.map(game=>game.id).sort());
   const search=query=>index.filter(entry=>query.toLowerCase().split(/\s+/).every(word=>[entry.title,entry.context,entry.text,entry.keywords??''].join(' ').toLowerCase().includes(word)));
-  const aliases={bof1:['BoF1','BoFI','Breath of Fire 1'],bof2:['BoF2','BoFII','Breath of Fire 2'],bof3:['BoF3','BoFIII','Breath of Fire 3'],bof4:['BoF4','BoFIV','Breath of Fire 4'],bof5:['BoF5','BoFV','Breath of Fire 5']};
+  const aliases={bof1:['BoF1','BoFI','Breath of Fire 1'],bof2:['BoF2','BoFII','Breath of Fire 2'],bof3:['BoF3','BoFIII','Breath of Fire 3'],bof4:['BoF4','BoFIV','Breath of Fire 4'],bof5:['BoF5','BoFV','Breath of Fire 5'],bof6:['BoF6','BoFVI','Breath of Fire 6']};
   for(const game of games)for(const alias of aliases[game.id])assert.ok(search(alias+' 0600').some(entry=>entry.gameId===game.id&&entry.title.startsWith('[0600]')),'Missing alias '+alias);
 });
 

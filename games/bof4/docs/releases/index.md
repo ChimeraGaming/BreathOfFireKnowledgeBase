@@ -1,5 +1,7 @@
 # [0300] Game Versions
 
+[Official release history](history.md) distinguishes Japanese original dates from the GOG and Steam edition launches.
+
 PlayStation and Windows releases need separate records. A shared game title or save filename does not establish identical executables, assets or patch compatibility.
 
 ## [0301] Inspected release families

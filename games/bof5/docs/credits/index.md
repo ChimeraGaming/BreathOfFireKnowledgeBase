@@ -20,6 +20,8 @@ The [navigation reference](../maps/index.md) credits The Bozos' warp and runtime
 
 The [save-picture reference](../save-data/pictures.md) also credits The Bozos' named original producers, save/checksum consumer observations and host rendering bridge. It does not claim those observations as new discoveries by this knowledge base.
 
+The [motion reference](../graphics/motion.md) credits The Bozos' source and separates spekkio-kun's original issue/confirmation from boubou666's technical explanation. No linked recording was reproduced or redistributed.
+
 The [PS2 memory-card helper](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py) credits `TLOTR_TTA_Recomp`'s `build/scratch` as its origin and describes The Bozos' timestamp adaptation. It is a generic container helper, separate from Dragon Quarter payload-layout research.
 
 ## [2902] Licensing

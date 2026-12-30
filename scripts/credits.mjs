@@ -1,7 +1,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {root,allResources} from './lib.mjs';
+import {root,allResources,readJSON} from './lib.mjs';
+import {otherGames} from './other-games.mjs';
+import {artwork} from './artwork.mjs';
 
 export const CREDIT_START='<!-- credits:start -->';
 export const CREDIT_END='<!-- credits:end -->';
@@ -26,7 +28,10 @@ export function replaceCredits(readme,records){
   return readme.slice(0,start+CREDIT_START.length)+'\n'+creditsMarkdown(records)+'\n'+readme.slice(end);
 }
 export async function syncReadmeCredits({check=false}={}){
-  const filename=path.join(root,'README.md'),current=await fs.readFile(filename,'utf8'),expected=replaceCredits(current,await allResources());
+  const extra=(await otherGames()).flatMap(game=>game.sources.map((source,index)=>({id:`other-${game.id}-${index}`,name:source.title,author:source.credit,canonicalUrl:source.url})));
+  const games=await readJSON('data/games.json'),regions={japanese:'Japanese','north-american':'North American',european:'European'};
+  extra.push(...(await artwork(games)).map(record=>({id:`art-${record.gameId}-${record.region}`,name:`${games.find(game=>game.id===record.gameId).name}: ${regions[record.region]} artwork reference`,author:record.credit,canonicalUrl:record.sourcePage})));
+  const filename=path.join(root,'README.md'),current=await fs.readFile(filename,'utf8'),expected=replaceCredits(current,[...await allResources(),...extra]);
   if(current===expected)return true;
   if(check)return false;
   await fs.writeFile(filename,expected);return true;

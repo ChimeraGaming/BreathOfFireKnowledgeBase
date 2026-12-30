@@ -1,0 +1,49 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3576",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3576",
+    "resourceId": "bof2-disassembly",
+    "result": "Original encounter-rate and trigger consumers inspected",
+    "statusCode": null,
+    "reason": "Followed eligible-map branches, incremented-count profiles, accessory/Smoke priority, conditional rate state, overworld metadata, coordinate snapshot and staged battle request. Counted set bits in the original helper's 64 numeric rows. Full step distributions, conditional-state scheduling and escape instructions remain open.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/78812056?page=1",
+    "canonicalUrl": null,
+    "result": "Original updated-handbook discussion inaccessible; parent-thread alternative also failed",
+    "statusCode": null,
+    "reason": "Fresh Run/Vigor searches found this discussion. The original Part 3 Reddit post and preserved Fionordequester walkthrough were readable, supplying attributed alternative escape leads with Nitrodon/Ben Siron credit. No escape formula was reconstructed from unread discussion snippets.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/bof2/tips.html",
+    "canonicalUrl": null,
+    "result": "Original Japanese monster-research notes inaccessible over both requested schemes",
+    "statusCode": null,
+    "reason": "The HTTPS request and HTTP alternative both failed. Reward/drop and SNES/GBA claims were not adopted from search excerpts; creator and exact method remain unchecked.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  },
+  {
+    "originalUrl": "https://github.com/taihendarou/tilebravo",
+    "canonicalUrl": "https://github.com/taihendarou/tilebravo",
+    "result": "Fresh tilemap-editor search recovered a generic tile editor, not confirmed II map support",
+    "statusCode": null,
+    "reason": "Taihen's original site led to TileBravo at 384291eaae7ef7f0ab54c6e352a720f3461ec04a. README/package version 1.1.0, author credit and MIT license were inspected. The announcement describes tile/palette/hex editing; game-specific II map/scene round trips and the earlier planned tilemap feature were not demonstrated. No app, game file, linked image or download was run or retrieved.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  },
+  {
+    "originalUrl": "https://www.romhacking.net.br/index.php?topic=2978.0",
+    "canonicalUrl": "https://www.romhacking.net.br/index.php?topic=2978.0",
+    "resourceId": "bof2-dindo-vwf",
+    "result": "Actual contributor-linked release topic found; title readable but body retries blocked",
+    "statusCode": null,
+    "reason": "Taihen's original 5 March 2025 announcement credits Dindo's available VWF translation. Its actual project link resolves to topic 2978.0 titled V1.01. Direct, no-www, topic-without-suffix and wap2 requests did not yield a reliable readable body; current package/instructions and the revision's own date remain unverified.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  }
+]

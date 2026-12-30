@@ -13,6 +13,8 @@ The game and its original code, art, text and other assets belong to Capcom and 
 | ChimeraGaming | Pixel Navigator's USA IV Android map/actor readers and supported-game documentation; separate from the native-port editor |
 | Martin Korth and PSX-SPX contributors | General PS1 card-frame/block reference and original-source credits; stable source pin retained |
 | John, John's Save Editors | Original web-editor page, stated PC/card scope and server-processing terms; full name unstated |
+| Mario Petillo; GameSource as host | Bylined 2008 Fairy Village guide, selected overview and inn context |
+| えくるあ, note account eklua; note as host | Signed 2024 counter experiments and explicit unchecked cases; PS Vita report with package/revision unstated |
 | lionheartuk and puggsoy | Original February 2015 model/texture discussion, preserved from ZenHAX by ResHax |
 | rages4calm | C++ recompilation, release/support documentation and later technical consolidation |
 | Lucasifium | Universal Save Editor and its IV parser; upstream explicitly credits Red Herring's layout and names |

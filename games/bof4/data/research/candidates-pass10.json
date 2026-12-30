@@ -1,0 +1,130 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "USA KO/Guard fields, optional recovery consumers or Fairy Village crop-state notes; no upstream execution or game payload.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/ko_loss.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/ko_loss.odin",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "USA KO/Guard fields, optional recovery consumers or Fairy Village crop-state notes; no upstream execution or game payload.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/guard.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/guard.odin",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "USA KO/Guard fields, optional recovery consumers or Fairy Village crop-state notes; no upstream execution or game payload.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "USA KO/Guard fields, optional recovery consumers or Fairy Village crop-state notes; no upstream execution or game payload.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/game.odin",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "USA KO/Guard fields, optional recovery consumers or Fairy Village crop-state notes; no upstream execution or game payload.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Field%20Party%20Data.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Field%20Party%20Data.md",
+    "result": "Pinned note inspected",
+    "statusCode": null,
+    "reason": "Original party/recovery context followed. Paths containing spaces were successfully retried with URL encoding; this was an argument-format issue rather than a source access block.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Party%20Ordering.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Party%20Ordering.md",
+    "result": "Pinned note inspected",
+    "statusCode": null,
+    "reason": "Original party/recovery context followed. Paths containing spaces were successfully retried with URL encoding; this was an argument-format issue rather than a source access block.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md",
+    "result": "Pinned note inspected",
+    "statusCode": null,
+    "reason": "Original party/recovery context followed. Paths containing spaces were successfully retried with URL encoding; this was an argument-format issue rather than a source access block.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://note.com/eklua/n/necc323bc235d",
+    "canonicalUrl": "https://note.com/eklua/n/necc323bc235d",
+    "result": "Original signed report inspected",
+    "statusCode": null,
+    "reason": "Counter observations, explicit unchecked cases and author's PS Vita context read; no package/revision equivalence inferred.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-eklua-counters"
+  },
+  {
+    "originalUrl": "https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/",
+    "canonicalUrl": "https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/",
+    "result": "Original bylined guide sections inspected",
+    "statusCode": null,
+    "reason": "Mario Petillo byline, original publication date, village overview and inn context read; host is separate from credited author.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-gamesource-village"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196818-breath-of-fire-iv/faqs/12971",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196818-breath-of-fire-iv/faqs/12971",
+    "result": "Access barrier on retry",
+    "statusCode": null,
+    "reason": "Original Enemy and Information Guide body unavailable. No formula or author-alias equivalence adopted from its search result.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire4/faqs/39291-breath-of-fire-iv-misc.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire4/faqs/39291-breath-of-fire-iv-misc.html",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Alternative guide body unavailable; no unseen mechanics or author-alias mapping adopted.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Known editor source reread",
+    "statusCode": null,
+    "reason": "Fresh map/editor queries included Roman/numeric titles, GitHub/GitLab and Japanese terms. The existing native-port field tools remain confirmed; no additional editing-capable project was confirmed among checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bof4-odin-recomp"
+  }
+]

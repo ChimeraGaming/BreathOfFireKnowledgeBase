@@ -1,0 +1,30 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_run.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_run.c",
+    "resourceId": "bof1-snes-recomp",
+    "result": "Movement contracts and guarded optional-running boundaries inspected",
+    "statusCode": null,
+    "reason": "Read the original step/follower commentary and exact bank07 call/debug guards. Optional caller markers and velocity-component tests remain distinct from original collision behavior. Full collision and special movement callers remain open.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/79710",
+    "canonicalUrl": null,
+    "result": "Original physical/escape guide route still inaccessible",
+    "statusCode": null,
+    "reason": "Fresh escape/Act searches reidentified 3vrB257A5gq3fg's guide. The original request failed, and its first-member escape statement was not adopted from search excerpts. Pinned movement source supplies different, explicitly scoped new coverage.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  },
+  {
+    "originalUrl": "https://velocityra.github.io/awesome-game-file-format-reversing/full/",
+    "canonicalUrl": "https://velocityra.github.io/awesome-game-file-format-reversing/full/",
+    "result": "Fresh collision/tilemap/editor searches reidentified a checked catalogue section",
+    "statusCode": null,
+    "reason": "The actual Breath of Fire section lists Fuindin's save-state editor and Normmatt's multilingual GBA disassembly. Neither entry establishes game-map editing. Numeric/Roman, GBA/collision/tilemap and Japanese editor searches did not confirm an additional I map editor among checked results.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned original-source review, original-site follow-ups and fresh English/Japanese map-editor searches; no game payload or upstream tool execution."
+  }
+]

@@ -128,10 +128,10 @@
     "platforms": [
       "SNES"
     ],
-    "description": "Original project post describes Portuguese text, a variable-width font, revised windows and contributor roles. It credits Ryusui/d4s as its foundation.",
+    "description": "Original project post describes Portuguese VWF text, revised windows, contributor roles and the Ryusui/d4s foundation. Taihen separately announced an available release on 5 March 2025.",
     "verification": "partial",
-    "status": "Original project thread accessible intermittently; packages unchecked",
-    "lastUpdate": null,
+    "status": "Release announced by a contributor; current package unchecked",
+    "lastUpdate": "2025-03-05",
     "license": "No package license established from the inspected original post.",
     "downloads": null,
     "sourceCode": null,
@@ -140,14 +140,19 @@
       "First post started December 30, 2023 and was edited February 12, 2025; those are post dates, not assumed release dates.",
       "Second page failed on retry; current package version and full instructions remain unchecked.",
       "Font/tilemap credit does not establish a game-map editor.",
-      "No patch, translated game text or linked media downloaded."
+      "No patch, translated game text or linked media downloaded.",
+      "lastUpdate is the date of the contributor release announcement, not a verified package-update or V1.01 release date.",
+      "The actual later project link reaches topic 2978.0 with V1.01 in its retrieved title; body retries and alternative routes failed, so updated input identity and full instructions remain unchecked."
     ],
     "related": [
       "bof2-ryusui"
     ],
     "verifiedOn": "2026-12-30",
     "evidence": [
-      "https://www.romhacking.net.br/index.php?topic=2636.0"
+      "https://www.romhacking.net.br/index.php?topic=2636.0",
+      "https://hextinkers.org/",
+      "https://hextinkers.org/sobre",
+      "https://www.romhacking.net.br/index.php?topic=2978.0"
     ]
   }
 ]

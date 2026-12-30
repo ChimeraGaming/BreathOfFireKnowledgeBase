@@ -1,5 +1,7 @@
 # [2500] Research and Sources
 
+[Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
+
 This survey consolidates inspected public documentation and source readers. It does not claim complete Dragon Quarter coverage or independent reproduction of upstream runtime results.
 
 ## [2501] Evidence collected
@@ -35,6 +37,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 [Save pictures](../save-data/pictures.md) connect named original capture functions to later save/checksum consumers and distinguish the port's deferred renderer bridge. The native checksum body, full span and picture file offset remain unresolved.
 
 <!-- findings -->
+
+[Motion changes](../graphics/motion.md) add named original pose functions, object/scratch fields and host cache guards. The original issue credits spekkio-kun's report and follow-up separately from boubou666's explanation; its 0.2.7 confirmation remains an upstream report.
 
 [Map and warp consumers](../maps/index.md) add direct-table fields, symbol-relative origins, destination filtering and the attributed native warp contract. [Pixel Navigator's Android snapshot reader](../maps/tracking.md) supplies separate field/battle records and scene-selection guards. Neither host routing nor companion display establishes native collision behavior or editing.
 

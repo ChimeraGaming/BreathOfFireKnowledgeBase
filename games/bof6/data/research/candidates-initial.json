@@ -1,0 +1,246 @@
+[
+  {
+    "originalUrl": "https://prtimes.jp/main/html/rd/p/000000606.000002581.html",
+    "canonicalUrl": "https://prtimes.jp/main/html/rd/p/000000606.000002581.html",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "DMM PC partnership announcement: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-dmm",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://mmo-android.com/press/11460/",
+    "canonicalUrl": "https://mmo-android.com/press/11460/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "PC and Android service launch: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-launch",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "iOS service launch report: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-ios",
+    "method": "HTTP HTML body and byline after web-text retrieval failed"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160219117/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Public-test announcement and system summary: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-test",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "February public-test play report: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-play",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160215042/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160215042/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Launch-period developer interview: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-interview",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://kultur2.blog.fc2.com/blog-entry-3413.html",
+    "canonicalUrl": "https://kultur2.blog.fc2.com/blog-entry-3413.html",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Windows client delivery clarification: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-kultur",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Capcom Online Games launch announcement: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-cog",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20170727130/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20170727130/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Service closure schedule report: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-ono",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://www.inside-games.jp/article/2017/07/27/108809.html",
+    "canonicalUrl": "https://www.inside-games.jp/article/2017/07/27/108809.html",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Preserved closure notice and save-data Q&A: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-inside",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "September 2015 test report: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-early",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://games.app-liv.jp/archives/153084/",
+    "canonicalUrl": "https://games.app-liv.jp/archives/153084/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "July developer interview: inspected only the scope recorded in its resource entry.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-july",
+    "method": "Readable article or primary company release"
+  },
+  {
+    "originalUrl": "https://cog-members.bof6.jp/sp/news/a_529.html",
+    "canonicalUrl": "https://cog-members.bof6.jp/sp/news/a_529.html",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Original closure notice inaccessible; use attributed contemporary reproductions.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "http://cog-members.bof6.jp/sp/news/a_328.html",
+    "canonicalUrl": "http://cog-members.bof6.jp/sp/news/a_328.html",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Original COG notice inaccessible; publisher release preserved by 4Gamer inspected separately.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://dmm-members.bof6.jp/",
+    "canonicalUrl": "https://dmm-members.bof6.jp/",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Historical member site inaccessible; no installer or client retrieved.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.capcom.co.jp/ir/english/news/html/e130802.html",
+    "canonicalUrl": "https://www.capcom.co.jp/ir/english/news/html/e130802.html",
+    "result": "Access barrier",
+    "statusCode": 202,
+    "reason": "Direct HTTP request returned202 with an empty body. Search lead not promoted as inspected primary content.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://games.app-liv.jp/archives/154842",
+    "canonicalUrl": "https://games.app-liv.jp/archives/154842",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "iOS launch lead inaccessible; a readable actual-launch report found separately.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://twitter.com/bof6_JP/status/680259450989449216",
+    "canonicalUrl": "https://twitter.com/bof6_JP/status/680259450989449216",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Original account-transition tweet inaccessible; no original-post review or automatic migration claim.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/NTDtrytofullstack/bof6",
+    "canonicalUrl": "https://github.com/NTDtrytofullstack/bof6",
+    "result": "Rejected unrelated name match",
+    "statusCode": null,
+    "reason": "README describes a buffer-overflow exercise, unrelated to Breath of Fire VI. Not a game resource; no code or media executed.",
+    "checkedOn": "2026-12-30",
+    "method": "GitHub metadata, root contents and README inspection",
+    "repositoryId": 634819216
+  },
+  {
+    "originalUrl": "https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone",
+    "canonicalUrl": "https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Early plan, superseded by actual service dates.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-announcement",
+    "method": "Article body, dated headline and author inspection"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20140730005/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20140730005/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Pre-release descriptions may differ from subsequent material.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-development-2014",
+    "method": "Article body, dated headline and author inspection"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20150320016/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20150320016/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "Public names do not establish map IDs or final scenario state.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-development-2015",
+    "method": "Article body, dated headline and author inspection"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20151225080/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20151225080/",
+    "result": "Readable documentary source",
+    "statusCode": null,
+    "reason": "March iOS plan was superseded; no artwork display or redistribution license established.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-launch-plan",
+    "method": "Article body, dated headline and author inspection"
+  },
+  {
+    "originalUrl": "https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4",
+    "canonicalUrl": "https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4",
+    "result": "Readable capture metadata",
+    "statusCode": 200,
+    "reason": "Selected 2017 replay returned 503; indexing does not prove complete pages, dependencies or clients are preserved.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-archive-index",
+    "method": "HTTP CDX JSON catalogue"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20170317114703id_/http://www.bof6.jp/",
+    "canonicalUrl": "https://web.archive.org/web/20170317114703id_/http://www.bof6.jp/",
+    "result": "Temporary replay access barrier",
+    "statusCode": 503,
+    "reason": "Selected archived HTML replay returned Service Unavailable. No full capture content reviewed.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.eurogamer.net/breath-of-fire-6-announced-for-pc-tablet-and-smartphones",
+    "canonicalUrl": "https://www.eurogamer.net/breath-of-fire-6-announced-for-pc-tablet-and-smartphones",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Original Western-release discussion inaccessible; snippets and secondary quotes not adopted as a new regional-release finding.",
+    "checkedOn": "2026-12-30"
+  }
+]

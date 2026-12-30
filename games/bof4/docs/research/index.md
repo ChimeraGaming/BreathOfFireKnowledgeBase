@@ -1,5 +1,7 @@
 # [2500] Research and Discoveries
 
+[Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
+
 This survey consolidates original community work. Findings describe the evidence inspected for this guide; they do not claim its authors' discoveries as new research by this project.
 
 Contents: [method](#2501), [findings](#2502), [access log](#2503), [open work](#2504).
@@ -43,6 +45,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 [Save-operation boundaries](../save-data/operations.md) add call-site filtering, control/vblank gates and failed-write bookkeeping. [Raw saves and PS1 cards](../save-data/cards.md) separate allocation, filenames and frame integrity from the IV payload, with original platform-reference credits and a separately scoped web-editor listing.
 
 <!-- findings -->
+
+[Guard and KO recovery](../combat/recovery.md) distinguish mark/rebuild consumers from optional camp and Guard AP behavior. [Fairy Village](../fairy-village/index.md) adds a limited crop-state/recipe reference and separately attributed inn-counter observations; complete timers, group branches and village jobs remain open.
 
 [Field steps and collision](../maps/movement.md) add paired-edge, height and diagonal-layer checks. [Encounters](../maps/encounters.md) identify leader-step budget consumers and separate port rate controls. [Pixel Navigator's Android readers](../maps/tracking.md) supply a separate USA map/actor consumer, with prepared packs kept distinct from retail formats.
 

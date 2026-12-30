@@ -25,7 +25,7 @@ After obtaining a one-byte formation ID, code_00DF20 looks up a separate formati
 
 ## [0923] What remains open
 
-The zone-table address relationship is now explained by original instructions. Map-to-zone contents, encounter rate progression, exact slot weights, random-generator correlations and every special scene path have not been reproduced in gameplay. No address here applies to the GBA release or an unidentified translation/revision.
+The zone-table address relationship is explained by original instructions. The [step-rate reference](encounter-steps.md) separately adds counted-check profiles, ordered item effects and selected rate-state consumers. Map-to-zone contents, exact formation-slot weights, random-generator correlations and every special scene path have not been reproduced in gameplay. No address here applies to the GBA release or an unidentified translation/revision.
 
 Omquark's overlay includes memory writes and RNG controls. This trace documents its source; it does not turn it into a read-only map editor.
 

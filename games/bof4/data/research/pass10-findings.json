@@ -1,0 +1,150 @@
+[
+  {
+    "id": "BOFIV-089",
+    "subject": "KO marks are a maximum-HP penalty term, not the whole stat formula",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/ko_loss.odin"
+    ],
+    "observation": "The notes identify u8 marks at character +0x83, capped at five, base maximum HP +0x5C and effective maximum +0x38. The deduction is base/10 multiplied by marks after integer division, with current HP clamped during rebuild.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "Full equipment effects and every mark/reset caller were not independently checked."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Character base 0x8011A94C; stride 0x98"
+  },
+  {
+    "id": "BOFIV-090",
+    "subject": "Several original paths add marks, including a maximum-HP cost",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "observation": "The notes locate BTLEND 0x801CDCA0, battle-end 0x801ABD48, revival 0x801B3058 and round sub-operation 0x801DC658 as mark sites. The last is a maximum-HP cost, with combatant counts at +0x11F or enemy +0x155. Inn clearing is located at 0x80195210.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "These are attributed source locators, not reviewed original callback bodies; the field must not be treated as a lifetime death count."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-091",
+    "subject": "Camp and off KO-loss modes apply different host updates",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/ko_loss.odin",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/camp_menu.odin"
+    ],
+    "observation": "Camp mode clears marks from occupied six-slot party records and adds back base/10*marks to effective maximum HP without writing current HP. Off mode clears marks before the original stat recompute rather than making that immediate add-back.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "These are optional port paths, not evidence of retail camp behavior or a full heal."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "recompute; clear_marks; camp_tick"
+  },
+  {
+    "id": "BOFIV-092",
+    "subject": "Guard command selection and active Guard flag are different consumers",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/guard.odin"
+    ],
+    "observation": "Guard command 2 is described as setting combatant u16 +0x134 mask 1 at round start; ROUND_END 0x801D24E0 clears it. Damage uses the active flag while the learning path tests command selection.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "No complete physical-damage calculation or all overwritten flag states were independently tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Round overlay 0x34; combatant +0x134"
+  },
+  {
+    "id": "BOFIV-093",
+    "subject": "Optional Guard AP requires a flag transition around original round end",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/guard.odin",
+    "observation": "The helper snapshots Guard on the first three combatants, calls original round end and requires prior Guard, cleared current Guard and nonzero HP. It adds ceil(max AP/5), caps at max AP and writes at least the prior AP, so already-over-maximum AP is not reduced for ordinary representable arithmetic.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "This is a port feature. Edited u32 overflow cases and runtime timing were not tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "round_end",
+    "address": "AP +0xB4; maximum AP +0xD8"
+  },
+  {
+    "id": "BOFIV-094",
+    "subject": "Village crop production has an output-waiting gate and separate worker timing inputs",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-faerie-village-crop",
+    "observation": "The note locates update 0x800FB738, producer 0x800F97E0, recipe 0x800F8CC8 and collection 0x800FDEE8. Village level must be at least 3 and output quantity zero. Ingredient starts are block +0x1C/+0x1E/+0x20, output ID/quantity +0x22/+0x23; ripening uses battle counter 0x8011B67C and job-3 workers.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "Exact worker/timer arithmetic and all reset/collection ordering remain unspecified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "Village block 0x8011B9BC; level 0x8011B9C0; workers 0x8011B9FC stride 0x28"
+  },
+  {
+    "id": "BOFIV-095",
+    "subject": "Crop score, spoil and group slot counts are distinct",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-faerie-village-crop",
+    "observation": "The note assigns fish IDs 45-74 value/group pairs at 0x800FEE68: value times quantity affects score, while each slot adds one group vote. IDs 112/113/34 add quantity to spoil instead; other non-fish add ordinary score, both counting in group 2.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "The note flags an unresolved group-0/group-2 selection quirk; empty/invalid slots and a complete chooser are not specified."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-096",
+    "subject": "Crop outcome order includes spoil clearing and a nonuniform quantity threshold",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-faerie-village-crop",
+    "observation": "The note gives Berries quantity 1 below score 8; spoil capped at 3 and cleared at score 16; otherwise seed IDs are group bases 100/96/88 plus score modulo 5/4/8. Seed quantity counts reached thresholds 8,16,24,32,40,48,57,64.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "This is the attributed recipe after group selection, not an independently tested complete calculator."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-097",
+    "subject": "Earlier spoil clearing constrains the apparent plus-drink branch",
+    "version": "IV USA PS1 SLUS_013.24; plaught-armor source 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-faerie-village-crop",
+    "observation": "The note describes a plus-drink condition at score 96 for nonzero groups, but score 16 already clears spoil and prevents reaching the drink branch. It consequently identifies Wassail+ and Draught+ as unavailable from that crop path.",
+    "method": "Read pinned native-path notes and host implementations; compare fields and control flow. No runtime or original data used.",
+    "confidence": "Source observation within stated native/host limits",
+    "limitations": [
+      "This is a source-note control-flow conclusion and does not establish all item-acquisition paths."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-098",
+    "subject": "Original player reports distinguish inn statistics and unchecked cases",
+    "version": "IV player guides; GameSource region unstated, note report identifies PS Vita but not package/revision",
+    "source": [
+      "https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/",
+      "https://note.com/eklua/n/necc323bc235d"
+    ],
+    "observation": "Mario Petillo's guide describes additional inn workers showing statistics. えくるあ reports fishing-location entry counting without a catch, empty/rechecked cabinets not adding acquisitions and distinctions between resting, saving and entering camp. Several boss, Fou-Lu and scripted cases are explicitly unchecked.",
+    "method": "Read original bylined guide and signed player report; no reproduction or region equivalence inferred.",
+    "confidence": "Attributed player observations with explicit limits",
+    "limitations": [
+      "These counters are not equated with the USA crop battle counter. Original underlying PS Vita release and complete event semantics remain unknown."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

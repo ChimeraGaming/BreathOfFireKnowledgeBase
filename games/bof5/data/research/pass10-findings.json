@@ -1,0 +1,105 @@
+[
+  {
+    "id": "DQ-074",
+    "subject": "Original sequence-change consumers have distinct state fields",
+    "version": "V USA PS2 SLUS-20499 v1.00; motion source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "observation": "The source identifies Obj_seq_set 0x187770, obj_motion_matrix 0x189460 and Obj_blend_matrix 0x188EF0. Its comments locate current/old sequence +0xA8/+0xAA, frame +0xAC/+0xAE, transition count +0xA6 and flag mask 0x10 at +0xA3.",
+    "method": "Inspect pinned motion wrappers and attributed original-function notes. No model, recording or runtime used.",
+    "confidence": "Source-defined host behavior with attributed native context",
+    "limitations": [
+      "Native details are attributed notes; complete frame/channel consumers and regional layouts remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "address": "EE function addresses; object-relative fields"
+  },
+  {
+    "id": "DQ-075",
+    "subject": "Pose scratch spans do not define the disk animation format",
+    "version": "V USA PS2 SLUS-20499 v1.00; motion source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "observation": "The note describes current/old scratch poses at 0x70000180/0x70000A80 with 0x24 bytes per bone and up to 64 in this path. The host retains 0x900 bytes per pose. The original count begins at 15 with weight table 0x29D080.",
+    "method": "Inspect pinned motion wrappers and attributed original-function notes. No model, recording or runtime used.",
+    "confidence": "Source-defined host behavior with attributed native context",
+    "limitations": [
+      "The span is not a universal model-file bone limit, channel encoding or compressed-keyframe stride. Full weights and original assets were not obtained."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-076",
+    "subject": "Interrupted-transition cache selection checks prior state, model and freshness",
+    "version": "V USA PS2 SLUS-20499 v1.00; motion source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "observation": "objSeqSet snapshots an active transition from flag 0x10 and nonzero u16 count before the original call. It then holds a pose only when the prior transition was active, cached model equals object +0xB0 and age is no more than eight vblanks.",
+    "method": "Inspect pinned motion wrappers and attributed original-function notes. No model, recording or runtime used.",
+    "confidence": "Source-defined host behavior with attributed native context",
+    "limitations": [
+      "These are host acceptance rules, not original transition timing or a complete stale-object proof."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "objSeqSet"
+  },
+  {
+    "id": "DQ-077",
+    "subject": "The host substitutes a held old pose and captures the original blend result",
+    "version": "V USA PS2 SLUS-20499 v1.00; motion source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "observation": "objBlendMatrix replaces old scratch bytes with the held pose only when its model still matches, calls the generated original blend, then saves the resulting current-pose bytes and vblank time. The original functions remain in the path.",
+    "method": "Inspect pinned motion wrappers and attributed original-function notes. No model, recording or runtime used.",
+    "confidence": "Source-defined host behavior with attributed native context",
+    "limitations": [
+      "This is a rendering-input modification, not an independently implemented animation decoder or movement simulation."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "objBlendMatrix"
+  },
+  {
+    "id": "DQ-078",
+    "subject": "Motion cache invalidation thresholds belong to the host",
+    "version": "V USA PS2 SLUS-20499 v1.00; motion source d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "observation": "The cache is keyed by masked object address. objMotionMatrix clears it when vblank time moves backward or entries exceed 4096; the freshness threshold is eight vblanks.",
+    "method": "Inspect pinned motion wrappers and attributed original-function notes. No model, recording or runtime used.",
+    "confidence": "Source-defined host behavior with attributed native context",
+    "limitations": [
+      "These values do not establish original object-count limits, animation length or complete checkpoint compatibility."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "objMotionMatrix"
+  },
+  {
+    "id": "DQ-079",
+    "subject": "Issue 13 preserves reporter and implementer roles",
+    "version": "Dragon Quarter native-port issue; PCSX2 comparison and version 0.2.7 confirmation are community reports",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13#issuecomment-7603588724",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13#issuecomment-7633236149"
+    ],
+    "observation": "spekkio-kun reported rapid-stick motion glitches in the port and PCSX2. boubou666 explained interrupted keyed-pose fading and the retained-display-pose change. The reporter later stated version 0.2.7 fixed it.",
+    "method": "Read original issue and both comments; no linked recording opened and no reproduction.",
+    "confidence": "Attributed original discussion and follow-up",
+    "limitations": [
+      "No hardware comparison, media verification or independent release test was performed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-080",
+    "subject": "Raw-motion environment selection is cached at first use",
+    "version": "V USA PS2 SLUS-20499 v1.00; motion source d96abd4",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp"
+    ],
+    "observation": "enabled caches whether BOFDQ_RAW_MOTION begins with the character 1. With the extra work disabled, wrappers call the original functions. install registers the three overrides, and the port registry calls motion::install.",
+    "method": "Inspect pinned motion wrappers and attributed original-function notes. No model, recording or runtime used.",
+    "confidence": "Source-defined host behavior with attributed native context",
+    "limitations": [
+      "The source does not provide a live toggle by changing the environment later. No build or runtime comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "enabled; install; port registry"
+  }
+]

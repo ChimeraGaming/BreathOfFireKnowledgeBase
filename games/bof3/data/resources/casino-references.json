@@ -12,7 +12,7 @@
     "platforms": [
       "Web preservation of a PlayStation player guide"
     ],
-    "description": "Preserved guide with casino explanations and payout/prize lists. The listing and body retain different displayed author names; Scribd uploader Likander is separate from the writers.",
+    "description": "Preserved guide with village-job explanations and casino payout/prize lists. The listing and body retain different displayed author names; Scribd uploader Likander is separate from the writers.",
     "verification": "partial",
     "status": "Readable preservation; original endpoint inaccessible in this check",
     "lastUpdate": "2004-09-02",
@@ -21,9 +21,10 @@
     "sourceCode": null,
     "documentation": "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
     "limitations": [
-      "Read the header, casino section and original credits, not every section or complete guide history.",
+      "Read the header, Inn, Fortune, Casino and original credits, not every section or complete guide history.",
       "lastUpdate is the printed original-guide revision date, not the mirror upload date.",
-      "The payout list corresponds to source set1; its complete selector conditions and claim of up to five visible cards are not established by the pinned USA path.",
+      "The payout list corresponds to source set 1; its complete selector conditions and claim of up to five visible cards are not established by the pinned USA path.",
+      "Fortune guidance attributes results to Intelligence; the inspected USA builder/label reader instead use fixed pools, worker anchors and room order. Full dialogue callers and regional behavior remain open.",
       "No retail playthrough, download, protected audio or linked artwork was used."
     ],
     "related": [

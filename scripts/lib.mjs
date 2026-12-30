@@ -5,7 +5,7 @@ import MarkdownIt from 'markdown-it';
 export const root = path.resolve(import.meta.dirname, '..');
 export const gameRoot = path.join(root,'games','bof3');
 export function gameDirectory(gameId='bof3') {
-  if(!/^bof[1-5]$/.test(gameId))throw new Error('Unknown game namespace.');
+  if(!/^bof[1-6]$/.test(gameId))throw new Error('Unknown game namespace.');
   return path.join(root,'games',gameId);
 }
 export const readJSON = async file => JSON.parse((await fs.readFile(path.join(root, file), 'utf8')).replace(/^\uFEFF/, ''));

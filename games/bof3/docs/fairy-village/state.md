@@ -93,6 +93,8 @@ Default names in the inspected table use `0xFF` padding for short names. The [ni
 
 The source declares separate death and joined lists of twenty bytes, plus 24 two-byte update records. Each update holds a type and a fairy index. These are runtime report queues, not fields within the persistent `SaveData` payload. `Fairy_InitVillage` clears the queue counters during its entry update. [Source: transient declarations](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L91-L107).
 
+The inn's [play-record messages](fortune-and-records.md#1875) instead read saved clock, battle, earned-Zenny, chest/search and fishing counters. They do not count these transient report entries.
+
 Actor spawning maps roster indices to twenty task slots and uses source-index modulo six to choose a resource ID. Job/room assignment, on-screen actor slot and nine-byte roster index therefore represent different identities. They must be distinguished when tracing state and presentation code. [Source: actor setup](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L89-L279).
 
 ## [1847] Entry flags and village areas

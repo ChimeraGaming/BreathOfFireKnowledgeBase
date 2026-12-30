@@ -1,0 +1,169 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/overlay_header.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/overlay_header.c",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "result": "Relevant pinned fortune, record or caller source read",
+    "statusCode": null,
+    "reason": "Followed the original builder, fixed cap table, elapsed-anchor/ordinal consumer, menu/entry refreshes and saved record fields. No game data or upstream runtime used.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp",
+    "method": "Pinned original-source retrieval or reading and caller/declaration comparison"
+  },
+  {
+    "originalUrl": "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
+    "canonicalUrl": "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
+    "result": "Selected Inn and Fortune sections read",
+    "statusCode": null,
+    "reason": "Extended the existing guide review to the original Inn/Fortune sections. Intelligence guidance and distinct-fortune wording remain attributed reports alongside the scoped USA source readers. Original author, correction contributor and uploader retain their separate roles.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "thundercleese-fairy-guide",
+    "method": "Original-credit preservation reading and exact source comparison"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/work.html",
+    "result": "Original Japanese Inn/Fortune reference read",
+    "statusCode": null,
+    "reason": "The page describes record messages and an expanding fortune selection after battles. It does not identify the inspected USA executable or prove a stat modifier.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3",
+    "method": "Direct original-page reading and bounded comparison"
+  },
+  {
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "result": "Direct reference retrieval unavailable",
+    "statusCode": null,
+    "reason": "A fresh fortune/stat query identified the page, but direct retrieval failed. No indexed quality claim or creator identification was adopted from the unread body.",
+    "checkedOn": "2026-12-30",
+    "method": "Fresh English/Japanese fortune and alternative-reference search followed by direct retrieval"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3740",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3740",
+    "result": "Direct reference retrieval unavailable",
+    "statusCode": null,
+    "reason": "Retried Solar_God's original route while checking fortune references. The body remained inaccessible; existing source and readable guide preservation supplied the facts.",
+    "checkedOn": "2026-12-30",
+    "method": "Fresh English/Japanese fortune and alternative-reference search followed by direct retrieval"
+  },
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Faeries",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Faeries",
+    "result": "Direct reference retrieval unavailable",
+    "statusCode": null,
+    "reason": "Retried the fan-maintained guide as another source family. Direct retrieval failed, so indexed guide statements were not promoted to technical evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Fresh English/Japanese fortune and alternative-reference search followed by direct retrieval"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/70d10097540ef9e2f5a0c73d39c157a740abf496/docs/editor.md",
+    "result": "Existing editor documentation rechecked after fresh map searches",
+    "statusCode": null,
+    "reason": "The original pinned editor document remains an editing-capable III source. Fresh terrain/map/Studio and Japanese queries did not establish another map editor; no game project, assets or upstream tool was loaded.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-tools",
+    "method": "Fresh map/editor queries and original-document retrieval"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/rages4calm/BreathOfFire3PSXRecomp/releases/latest",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.2.2",
+    "result": "Existing native-project identity and release metadata reidentified",
+    "statusCode": null,
+    "reason": "Repository, latest commit 9d28c73 and release metadata still identify v1.2.2 dated 2026-12-29, already in the resource directory. Package names/sizes were metadata only; nothing was downloaded or tested. This supplied no new map-editing evidence or duplicate resource.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rages-bof3-recomp",
+    "method": "Fresh map/source-family search followed to original GitHub metadata"
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp",
+    "result": "Pinned field and recovery consumers inspected",
+    "statusCode": null,
+    "reason": "Read shop/camp/scene recovery, price and event gates, Moxa/accessory/current-stat writers, field HP/AP helpers, selected ability dispatch and player callers at b88c9bb. Moving code searches only located references. ReadU8 matching/native behavior remains separate. No upstream runtime or game files were used.",
+    "method": "GitHub caller/table searches and complete pinned routines",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof3-decomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Technical/Bugs/World%20Map%20Heal.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Technical/Bugs/World%20Map%20Heal.md",
+    "result": "Original report and relevant consumer differences inspected",
+    "statusCode": null,
+    "reason": "Read Red Herring's report, steps and cause at 7091821. Compared group target indices, direct single-target mapping and the Ryu-seeded spawn branch. Full intervening copy history and original reproduction remain open; discovery credit stays with the original researcher.",
+    "method": "Pinned note plus source caller comparison",
+    "checkedOn": "2026-12-30",
+    "resourceId": "glitch-bof3-notes"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/basic.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/basic.html",
+    "result": "Original Japanese camp/recovery sections reviewed",
+    "statusCode": null,
+    "reason": "Read the camp-rest and reduced-maximum-HP descriptions. This supplies player wording without asserting exact executable or universal scripted-rest behavior.",
+    "method": "Fresh Japanese rest searches and original-page retrieval",
+    "checkedOn": "2026-12-30",
+    "resourceId": "rrpg-bof3"
+  },
+  {
+    "originalUrl": "https://www.geocities.ws/gillou.geo/Bof3Walk.html",
+    "canonicalUrl": "https://www.geocities.ws/gillou.geo/Bof3Walk.html",
+    "result": "Preserved header and selected Camp paragraph reviewed",
+    "statusCode": null,
+    "reason": "Read Henry LaPierre's byline/revision, Gilles Guerrini's format credit and Camp guidance. Preservation and original authorship remain separate.",
+    "method": "Original-guide search, preserved-page retrieval and targeted section lookup",
+    "checkedOn": "2026-12-30",
+    "resourceId": "hlapierre-preserved-formatted-guide"
+  },
+  {
+    "originalUrl": "https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/",
+    "canonicalUrl": "https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/",
+    "result": "Writer, posting byline and selected camp instructions reviewed",
+    "statusCode": null,
+    "reason": "Read the writer credit, posting date/byline and camp paragraph. No translator identity or complete-guide accuracy was inferred.",
+    "method": "Fresh English camp queries and actual page retrieval",
+    "checkedOn": "2026-12-30",
+    "resourceId": "ash-riot-bof3-english-walkthrough"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
+    "result": "Previously readable discussion inaccessible on this retry",
+    "statusCode": null,
+    "reason": "Direct access failed. The earlier scoped record remains valid; selected Moxa, accessory and refill consumers now corroborate its current/base relationships without inventing new unseen discussion content.",
+    "method": "Rest/willpower source retry",
+    "checkedOn": "2026-12-30",
+    "resourceId": "willpower-margin-discussion"
+  },
+  {
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
+    "result": "Original walkthrough page inaccessible",
+    "statusCode": null,
+    "reason": "Searches surfaced camp recovery advice, but direct retrieval failed. No creator attribution or unseen wording was adopted.",
+    "method": "Fresh English camp query and direct source request",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/53357-f.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/53357-f.html",
+    "result": "Preserved walkthrough retry inaccessible",
+    "statusCode": null,
+    "reason": "Searches supplied camp-versus-inn guidance. Direct retrieval failed, so this pass did not extend its author/version or formula scope.",
+    "method": "Fresh rest query and actual preserved-page request",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/70283",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/70283",
+    "result": "Original Peco guide body inaccessible",
+    "statusCode": null,
+    "reason": "Searches surfaced Proudnerd's claim about Cure fully healing without Intelligence. Direct access failed; the separate pinned field and battle consumers supply the published distinction, without promoting the unseen claim to a universal rule.",
+    "method": "Field-healing query and direct original FAQ request",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3732",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3732",
+    "result": "Original guide endpoint inaccessible",
+    "statusCode": null,
+    "reason": "The HLaPierre endpoint failed. The separately readable formatted preservation supplies its explicitly credited header and selected camp paragraph; unchanged edition identity was not assumed.",
+    "method": "Original endpoint request alongside the attributed preservation",
+    "checkedOn": "2026-12-30"
+  }
+]
+

@@ -1,0 +1,175 @@
+[
+  {
+    "id": "BOFII-071",
+    "subject": "Encounter eligibility and rate-byte selection precede counting",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; native-source comparisons at f4035f3",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3576",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_battles.c#L1",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/recomp/bankc3.cfg#L784"
+    ],
+    "observation": "code_032701 rejects 7E:FFF8 bit 02 and mode 0C9D values other than 0 or 3. The zero-mode/zero-map path requires code_032849 success. Other accepted map paths normalize word 0C99 by subtracting 0110 when bits 0F00 are set, then subtract 0020 and double for a two-byte rate row. Zero rate rejects; positive rate stores u8 8*(rate-1) as profile offset; negative rate calls code_0327FE. Rejection occurs before the step counter.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "All movement-mode callers and arbitrary altered map/rate values remain unvalidated.",
+      "Step-end walking/swimming and scripted-battle separation are attributed native-source observations.",
+      "No encounter was triggered."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03L.asm; src/bof2_battles.c; recomp/bankc3.cfg",
+    "function": "code_032701; code_032849; code_0327FE",
+    "address": "CPU 0xC32701"
+  },
+  {
+    "id": "BOFII-072",
+    "subject": "Incremented encounter count selects four eight-byte rate profiles",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; native-source comparisons at f4035f3",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3624",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L470",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_battles.c#L1"
+    ],
+    "observation": "loc_03274A increments direct-page byte +1C, identified as WRAM 12DC upstream. Ordinary counts 1-4 force zero; floor(count/8) indexes the selected profile until count 64 enters the trigger before accessories or Smoke. Four eight-byte profiles at C1:9DE6 contain rows [1,1,1,2,8,10,24,32], [1,2,4,8,16,24,32,48], [2,8,16,24,32,48,56,64], [8,16,24,32,48,56,64,64].",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Counts measure accepted checks, not all physical tile moves.",
+      "Ordinary reset/count behavior is separate from arbitrary wrapped state.",
+      "Rate bytes are not independently measured probabilities or expected walking distances."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03L.asm; bank01H.asm",
+    "function": "loc_03274A; loc_032766; data_019DE6",
+    "address": "CPU 0xC3274A; table 0xC19DE6; work byte 0x12DC"
+  },
+  {
+    "id": "BOFII-073",
+    "subject": "Encounter chance helper tests a 64-bit row with the rate's set-bit count",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; native-source comparisons at f4035f3",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L11875",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L9824",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L11"
+    ],
+    "observation": "code_0064A6 masks input to one byte and returns nonzero immediately when mask C0 is nonzero. Otherwise it uses Random()&3F to select one of 64 bits in an eight-byte row of data_005572. Counting the first 64 table rows gives exactly N set bits in row N for N=0..63. Under a uniform six-bit draw this is rate/64, while a zero row has no accepted bit. The eight selected masks at C1:832B are distinct single-bit values, corroborating the bit-position lookup.",
+    "method": "Pinned instruction review, static population counts of 64 eight-byte numeric rows and a check of eight selected single-bit masks; no original input or runtime.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Bit counting does not prove random-draw uniformity or independence.",
+      "Only the first 512 bytes addressed by these 64 rows were counted.",
+      "No expected-distance or RNG-cycle claim is made."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm; bank01H.asm",
+    "function": "code_0064A6; data_005572",
+    "address": "CPU 0xC064A6; table 0xC05572"
+  },
+  {
+    "id": "BOFII-074",
+    "subject": "Original encounter accessories have first-slot priority and do not stack with Smoke",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; native-source comparisons at f4035f3",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3652",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_battles.c#L14"
+    ],
+    "observation": "The original checks first-member accessory bytes 105E then 1060. ID 44 doubles the saved rate; ID 45 halves it. A match in the first slot skips the second, and either slot's match skips Smoke at 12F2. Only when neither matches does nonzero Smoke halve the rate. Thus 44/45 doubles while 45/44 halves; two scarves or scarf plus Smoke do not apply two halvings. Count 64 bypasses this block.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Collar/HolySF names come from the native-source item enumeration.",
+      "Only the selected first-member bytes are read, not all four party members.",
+      "Rate scaling does not directly equal scaling of average encounter distance.",
+      "Native alternate-accessory cancellation is not an original rule."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03L.asm; src/bof2_battles.c",
+    "function": "loc_032773; loc_03278F; loc_032794; loc_032797",
+    "address": "CPU 0xC32774; WRAM 0x105E/0x1060; 0x12F2"
+  },
+  {
+    "id": "BOFII-075",
+    "subject": "Conditional encounter-rate state selects profiles and has a separate decrement entry",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; native-source comparisons at f4035f3",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3739",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3848"
+    ],
+    "observation": "A negative rate byte's low nibble selects WRAM 7E:5620+i. code_0327FE initializes a nonnegative stored byte as u8(((rate&70)-1)|80), masks the working value with 7F and rejects zero. Values 1..15,16..31,32..47,48..127 select profile offsets 00,08,10,18. code_0328A7 separately checks mode 3 and a corresponding negative rate row and decrements the selected state only when its bit 7 is set.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "The decrement caller schedule and full control-row contents remain open.",
+      "No timer duration or encounter-expiry count is inferred.",
+      "Stored-byte initialization wraps to eight bits."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03L.asm",
+    "function": "code_0327FE; code_0328A7",
+    "address": "CPU 0xC327FE; 0xC328A7; WRAM 0x7E5620"
+  },
+  {
+    "id": "BOFII-076",
+    "subject": "Overworld level metadata chooses a profile separately from formation rows",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; native-source comparisons at f4035f3",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3792",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3993",
+      "https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_2.txt"
+    ],
+    "observation": "code_032849 reads 7E5007,X after calling code_0365F8 with A=0. Zone metadata at file 55560+2*zone selects profile 00 when its low seven bits are <= that selected character-level byte, otherwise 08 or 18 according to metadata bit 7. Profile 10 is not selected here. Separately, code_03296C shifts words 12C6/12C9 right four and leaves their low-byte results at 12CB/12CC before the zone lookup.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Character offset +7 is corroborated by the existing save-layout reference; exact code_0365F8 selection is not traced here.",
+      "Formula describes valid source zone values, not arbitrary overflowing IDs.",
+      "The table is distinct from formation rows at file 55668 and from overlay coordinates."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03L.asm",
+    "function": "code_032849; code_03296C",
+    "address": "CPU 0xC32849; 0xC3296C; file base 0x55560"
+  },
+  {
+    "id": "BOFII-077",
+    "subject": "Encounter success stages a request and saturating counter, while optional rules replace earlier stages",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a9; native-source comparisons at f4035f3",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03L.asm#L3685",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_battles.c",
+      "https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_definitive.c#L44"
+    ],
+    "observation": "loc_0327A0 writes 0C86=4, clears 0CA7 and the step count, stores 0200 OR the selected low byte at word 0CA8, and increments u16 7E:56AD unless already FFFF before returning carry set. Native encounter/accessory options instead skip or repeat checks or change step worth; optional Bof2DeSmoke may zero chance and count at its hook. Those replacements are separate from original rate-byte item/Smoke handling.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "A staged request is not a completed battle.",
+      "Not every story battle or counter writer is traced.",
+      "Optional Smoke code is reached at its hook, which the original count-64 branch bypasses."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03L.asm; src/bof2_battles.c; src/bof2_definitive.c",
+    "function": "loc_0327A0; Bof2BattlesCount; Bof2BattlesAgain; Bof2DeSmoke",
+    "address": "CPU 0xC327A0; work word 0x0CA8; WRAM 0x7E56AD"
+  },
+  {
+    "id": "BOFII-078",
+    "subject": "A contributor's dated announcement confirms a later Portuguese VWF release",
+    "version": "Breath of Fire II, SNES Portuguese translation; exact package revision unchecked",
+    "source": [
+      "https://hextinkers.org/",
+      "https://hextinkers.org/sobre",
+      "https://www.romhacking.net.br/index.php?topic=2978.0"
+    ],
+    "observation": "Taihen's original site has a 5 March 2025 announcement that Dindo's Portuguese VWF translation is available and identifies Taihen as a contributor. Its actual project link leads to topic 2978.0, whose retrieved title labels V1.01. Repeated body requests then failed; no package, release-date association for V1.01 or updated input identity was verified.",
+    "method": "Original contributor site and About page inspected; actual project link followed, then canonical/alternate-route retries recorded.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "The dated announcement is not a checked package-update date.",
+      "Topic title does not establish payload contents or full instructions.",
+      "Original project contributor roles and Ryusui/d4s foundation remain separately credited.",
+      "No patch, artwork or game text was downloaded."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

@@ -1,0 +1,54 @@
+# Artwork references
+
+[Artwork records](../data/artwork.json) identify 15 regional box fronts for I-V and one official Japanese promotional visual for VI. Checked December 30, 2026. The site displays small reference images from their original hosts, with source links and credits. No artwork files are included in the repository.
+
+## Editions
+
+The box fronts below are listed as `Box - Front` by LaunchBox Games Database. The visible titles, platform labels and regional packaging were checked. Reconstructed fronts and fan-made covers were excluded. The original scan contributors are not identified by these records. [LaunchBox image categories](https://feedback.launchbox-app.com/en/help/articles/3748363-image-standards-and-requirements).
+
+Years refer to the regional game edition, rather than the upload date of a scan. Regional year references: [I](https://www.rpgfan.com/game/breath-of-fire/), [I GBA](https://www.rpgfan.com/game/breath-of-fire-gba/), [II](https://www.rpgfan.com/game/breath-of-fire-ii/), [III](https://www.rpgfan.com/game/breath-of-fire-iii/), [IV](https://www.rpgfan.com/game/breath-of-fire-iv/) and [V](https://www.rpgfan.com/game/breath-of-fire-dragon-quarter/), RPGFan.
+
+| Game | Region | Platform | Year | Image dimensions | Preview dimensions | Packaging source |
+| --- | --- | --- | --- | --- | --- | --- |
+| I | Japan | Super Famicom | 1993 | 1238 x 2242 | 155 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/845-breath-of-fire) |
+| I | North America | SNES | 1994 | 2100 x 1534 | 384 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/845-breath-of-fire) |
+| I | Europe | Game Boy Advance | 2001 | 640 x 640 | 281 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/3174-breath-of-fire) |
+| II | Japan | Super Famicom | 1994 | 1218 x 2220 | 154 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/846-breath-of-fire-ii) |
+| II | North America | SNES | 1995 | 2100 x 1534 | 384 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/846-breath-of-fire-ii) |
+| II | Europe | SNES | 1996 | 2105 x 1477 | 400 x 280 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/846-breath-of-fire-ii) |
+| III | Japan | PlayStation | 1997 | 1445 x 1461 | 277 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/484-breath-of-fire-iii) |
+| III | North America | PlayStation | 1998 | 1000 x 976 | 200 x 195 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/484-breath-of-fire-iii) |
+| III | Europe | PlayStation | 1998 | 1452 x 1482 | 275 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/484-breath-of-fire-iii) |
+| IV | Japan | PlayStation | 2000 | 781 x 800 | 274 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/485-breath-of-fire-iv) |
+| IV | North America | PlayStation | 2000 | 1730 x 1716 | 283 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/485-breath-of-fire-iv) |
+| IV | Europe | PlayStation | 2001 | 1446 x 1467 | 276 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/485-breath-of-fire-iv) |
+| V | Japan | PlayStation 2 | 2002 | 700 x 1000 | 196 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/9265-breath-of-fire-dragon-quarter) |
+| V | North America | PlayStation 2 | 2003 | 1507 x 2129 | 200 x 282 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/9265-breath-of-fire-dragon-quarter) |
+| V | Europe | PlayStation 2 | 2003 | 700 x 1000 | 196 x 281 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/9265-breath-of-fire-dragon-quarter) |
+
+I's European choice is the Game Boy Advance edition. The European SNES images on the inspected LaunchBox page are classified as fan art, so they are not substituted for a retail front. SquareSoft appears on the North American I front, Ubi Soft on the European GBA I front, and Laguna on the European II front. These packaging credits are preserved separately from the hosting database. [I SNES](https://gamesdb.launchbox-app.com/games/details/845-breath-of-fire), [I GBA](https://gamesdb.launchbox-app.com/games/details/3174-breath-of-fire), [II SNES](https://gamesdb.launchbox-app.com/games/details/846-breath-of-fire-ii).
+
+## VI promotional visual
+
+VI uses the image visual credited to illustrator **Mel Kishida (岸田メル)** in Capcom's December 25, 2015 announcement, preserved by 4Gamer. The article is credited to editor **Gueed**. Gallery image 003 is 1280 x 985 pixels, with a 512 x 394 preview, and is explicitly captioned as Kishida's visual. It is promotional artwork, not a physical box front. [Announcement and gallery](https://www.4gamer.net/games/227/G022777/20151225080/).
+
+The record's `year: 2015` is the artwork publication year. The announcement concerns the Japanese Windows, Android and iOS versions of the game, with service planned for 2016. It does not establish a North American or European edition, so neither is supplied. [December 2015 announcement](https://www.4gamer.net/games/227/G022777/20151225080/).
+
+## Credits and use
+
+Every current record is `remote-reference`, with `localPath: null`. Japanese artwork is the default. If an English regional image is missing or fails to load, the site falls back to the Japanese reference. The images remain on their original hosts.
+
+Copyright remains with the respective owners. No publisher license or ownership is claimed. Public access and attribution are not a reuse grant; the records do not assert that the publishers have approved this display.
+
+LaunchBox's image standards explain categories and upload requirements, but do not grant this project a reuse license for commercial packaging. A June 5, 2025 forum question by **ogmatycha** about personal and commercial reuse received a referral to contact the company from moderator **JoeViking245**, rather than a published grant. [Image standards](https://feedback.launchbox-app.com/en/help/articles/3748363-image-standards-and-requirements), [original discussion](https://forums.launchbox-app.com/topic/90596-downloading-images/).
+
+RPGFan supplies the edition-year references above. Its legal page reserves the underlying companies' rights and requires written publisher permission for republication of works on its site. Its ability to publish media does not transfer permission to another site. [RPGFan legal policy](https://www.rpgfan.com/legal/).
+
+The [Capcom fan-content guidelines](https://www.capcom-games.com/ja-jp/fan-content-guidelines/) and [Capcom site-information page](https://www.capcom.co.jp/siteinfo/index.html) returned HTTP 403 during this check. Their contents were not verified, and no permission is inferred from those unavailable pages. Capcom's [Video Policy](https://www.capcomusa.com/video-policy/) concerns video use; it is not recorded here as permission for a box-art gallery.
+
+## Record details
+
+The JSON keeps the game, region, platform, year, image kind, source page, original image URL, preview URL, pixel dimensions, credits, rights note, use state, local path and verification date. Japanese artwork is listed first for each game. The permitted region values are `japanese`, `north-american` and `european`. The `width` and `height` fields describe the original `imageUrl`; `previewUrl` is the smaller image exposed by the source page.
+
+LaunchBox serves small previews with filenames different from the original images. The full-size URLs use its original-image metadata; the preview URLs are taken from the page's image elements. VI's preview is the thumbnail supplied alongside gallery image 003. All 15 original packaging URLs and the VI original returned HTTP 200 at their stated dimensions. All 16 previews also returned HTTP 200, with dimensions matching the source metadata. Image dimensions and visible packaging do not authenticate an individual scan's complete editing history.
+

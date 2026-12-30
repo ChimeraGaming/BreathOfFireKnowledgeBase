@@ -1,12 +1,14 @@
 # [0300] Game Versions
 
+[Official release history](history.md) adds publisher chronology and later rereleases while preserving the target-specific records below.
+
 Contents: [release evidence](#0301), [USA SNES identity](#0302), [SNES/GBA differences](#0303), [compatibility](#0304).
 
 ## [0301] Release evidence
 
 | Edition | Date supported by this review | Evidence |
 | --- | --- | --- |
-| SNES USA | Not established here | Source projects identify a USA cartridge image, not its commercial release date |
+| SNES USA | 1995-12-10, publisher retrospective | [Patrick Kulikowski / Capcom](https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years); this does not identify a particular cartridge revision |
 | GBA Japan: Shimei no Ko | 2001-12-21 | [Nintendo's official 2001 catalogue](https://www.nintendo.co.jp/n08/before/01_1012.html) |
 | GBA North America | 2002-04-16, secondary listing | [Nintendo World Report preview and game metadata](https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance) |
 

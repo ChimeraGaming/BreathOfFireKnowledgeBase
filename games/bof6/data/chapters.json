@@ -1,0 +1,74 @@
+[
+  {
+    "id": "0000",
+    "title": "Introduction",
+    "status": "published",
+    "path": "index.md"
+  },
+  {
+    "id": "0100",
+    "title": "Game Information",
+    "status": "published",
+    "path": "information/index.md"
+  },
+  {
+    "id": "0200",
+    "title": "Resource Directory",
+    "status": "published",
+    "path": "resources/index.md"
+  },
+  {
+    "id": "0300",
+    "title": "Game Versions and Service History",
+    "status": "published",
+    "path": "versions/index.md"
+  },
+  {
+    "id": "0600",
+    "title": "Technical Specifications",
+    "status": "published",
+    "path": "technical/index.md"
+  },
+  {
+    "id": "1200",
+    "title": "Combat and Missions",
+    "status": "published",
+    "path": "combat/index.md"
+  },
+  {
+    "id": "1700",
+    "title": "Fishing",
+    "status": "published",
+    "path": "fishing/index.md"
+  },
+  {
+    "id": "1800",
+    "title": "Village Rebuilding",
+    "status": "published",
+    "path": "village/index.md"
+  },
+  {
+    "id": "2200",
+    "title": "Existing Tools and Technical References",
+    "status": "published",
+    "path": "tools/index.md"
+  },
+  {
+    "id": "2500",
+    "title": "Research and Sources",
+    "status": "published",
+    "path": "research/index.md"
+  },
+  {
+    "id": "2900",
+    "title": "Credits and References",
+    "status": "published",
+    "path": "credits/index.md"
+  },
+  {
+    "id": "3000",
+    "title": "Revision History",
+    "status": "published",
+    "path": "changelog.md"
+  }
+]

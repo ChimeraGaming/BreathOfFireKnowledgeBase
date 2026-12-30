@@ -22,7 +22,7 @@
     "documentation": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
     "limitations": [
       "Posts 1 and 3 and visible reply context were inspected; exact region, revision and post dates remain unknown.",
-      "The rest/equipment explanations were not all traced or independently reproduced."
+      "Selected Moxa, Lion's Belt, stat-rebuild and current-willpower refill consumers were compared in the USA source; every bed/reset caller and original gameplay remain untested."
     ],
     "related": [
       "bof3-decomp",
@@ -34,7 +34,10 @@
       "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708",
       "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L1714-L1768",
       "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L892-L929",
-      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2388-L2403"
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L2388-L2403",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_item_use.c#L174-L190",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_accessories.c#L5-L38",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L18-L48"
     ]
   }
 ]

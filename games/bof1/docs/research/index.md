@@ -1,5 +1,7 @@
 # [2500] Research and Discoveries
 
+[Official release history](../versions/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
+
 Initial Breath of Fire I technical survey, checked 30 December 2026. Findings credit existing researchers and preserve the platform/version boundaries of their work.
 
 [Coverage](#2501) | [Findings](#2502) | [Gaps](#2503)
@@ -21,6 +23,7 @@ Initial Breath of Fire I technical survey, checked 30 December 2026. Findings cr
 | Magic and battle commands | Spell-row/list readers, original operand annotations, command hooks and Japanese player guidance | Metadata and learning exceptions, original status constants, defend gating and explicit optional-balance boundaries |
 | Physical inputs and weapon effects | Guarded hit/result entries and upstream original-code notes | Live ATK/DEF/target fields, boomerang iteration, AP-recovery paths, type bonuses and position-based field healing |
 | USA GBA state consumers | Named decompilation targets, their direct helpers and repository file placement | Gated IWRAM state, adjusted position query, callback initialization/countdown, live RAM setter and an unresolved duplicate-helper discrepancy |
+| USA SNES movement | Original step/follower commentary, guarded call/debug instructions and optional host predicates | Tile targets, distinct instruction widths, previous-step follower destinations and separate hold-B/follower redirections |
 
 No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
 
@@ -47,6 +50,8 @@ The [magic reference](../combat/magic.md) separates spell rows, counted learning
 The [attack-effect reference](../combat/attack-effects.md) distinguishes guarded live fields from upstream annotations about original weapon behavior. Final HP application, complete hit/counter tests and AP-recovery edge cases remain open. Original physical-formula/Q&A routes, Novalia Spirit's monster-stat discussion and alternative Data Crystal host routes were inaccessible. An Elemental Resurgence mirror returned metadata but not a reliable readme retry. Fresh English/Japanese map-editor searches reached Kyrios's preserved directory, whose named Breath of Fire entry concerns III; no additional I map editor was established.
 
 The [GBA state reference](../engine/gba-state.md) adds named consumers beyond the dispatch candidates. A helper bundled beside a src target has its own named file under best, and two copies of another helper use different indices. Those differences prevent treating every bundled definition as a matching program. The query reader, coordinate units, scheduler timing and persistent serializer remain open. Fresh ABFE/map-editing and Japanese map/tool searches reidentified Go-Iowa's requested editor and a general reversing catalogue; no additional I map editor was confirmed among those results.
+
+The [SNES movement reference](../maps/movement.md) distinguishes original step/follower contracts from the native hold-B option. Full collision responses, special forms, event operands and escape consumers remain open. Fresh collision/tilemap/map-editor and Japanese editor searches reached the reversing catalogue's actual Breath of Fire section; its save editor and GBA disassembly entries did not establish an additional map editor. An original Act/escape guide retry remained inaccessible.
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 

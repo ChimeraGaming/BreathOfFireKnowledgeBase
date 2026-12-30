@@ -60,6 +60,12 @@
     "status": "published"
   },
   {
+    "id": "1800",
+    "title": "Fairy Village",
+    "path": "fairy-village/index.md",
+    "status": "published"
+  },
+  {
     "id": "1900",
     "title": "Save Data",
     "path": "save-data/index.md",

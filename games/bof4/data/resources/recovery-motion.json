@@ -1,0 +1,71 @@
+[
+  {
+    "id": "bof4-gamesource-village",
+    "name": "GameSource Fairy Village guide",
+    "author": "Mario Petillo (credited author); GameSource (host)",
+    "originalUrl": "https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/",
+    "canonicalUrl": "https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/",
+    "category": "Player guides",
+    "versions": [
+      "IV PlayStation guide; localization and executable revision unstated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Bylined Italian guide published November 1, 2008. Selected village overview and inn-statistics sections were inspected, separately from the USA source-code crop notes.",
+    "verification": "partial",
+    "status": "Published guide",
+    "lastUpdate": null,
+    "license": "Reuse license not established; the author's text and host material retain their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/",
+    "limitations": [
+      "Only the cited overview and inn context is used; full job tables are not certified.",
+      "Publication date is stated on the page; a later revision history was not established.",
+      "Region, version and numerical job mechanics were not independently reproduced."
+    ],
+    "related": [
+      "bof4-odin-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/"
+    ]
+  },
+  {
+    "id": "bof4-eklua-counters",
+    "name": "Original IV challenge-play counter observations",
+    "author": "えくるあ (note account eklua); note (host)",
+    "originalUrl": "https://note.com/eklua/n/necc323bc235d",
+    "canonicalUrl": "https://note.com/eklua/n/necc323bc235d",
+    "category": "Player research",
+    "versions": [
+      "IV play on PS Vita reported by the author; package, region and revision unstated"
+    ],
+    "platforms": [
+      "PS Vita, as reported"
+    ],
+    "description": "Signed Japanese report published October 8, 2024, describing Fairy Village inn counters and challenge-play observations. The author identifies several unchecked cases.",
+    "verification": "partial",
+    "status": "Published report",
+    "lastUpdate": null,
+    "license": "Reuse license not established; original report text and linked images retain their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/eklua/n/necc323bc235d",
+    "limitations": [
+      "Player observations were read, not reproduced.",
+      "The device does not identify a particular PS1/PSP package or executable revision.",
+      "Boss, Fou-Lu, scripted-event and camp cases are incomplete according to the author.",
+      "No screenshots were fetched and no linked game material is redistributed."
+    ],
+    "related": [
+      "bof4-gamesource-village"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://note.com/eklua/n/necc323bc235d"
+    ]
+  }
+]

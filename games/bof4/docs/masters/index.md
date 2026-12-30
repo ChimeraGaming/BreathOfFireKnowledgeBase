@@ -20,6 +20,8 @@ The source comments identify a visit dispatcher at `0x800F8A30` and a first-talk
 
 ## [1603] Requirement counters have different shapes
 
+The [Fairy Village reference](../fairy-village/index.md) follows crop workers at the same documented faerie-record base while keeping those production rules separate from this population-count reader.
+
 These are the tracker mappings and read widths, not a declaration that every field has the same native update path:
 
 | Master IDs / names in the notes | Counter used by the tracker | USA reader origin |

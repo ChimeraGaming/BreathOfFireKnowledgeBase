@@ -1,6 +1,6 @@
 {
   "name": "breath-of-fire-knowledge-base",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -13,7 +13,8 @@
     "test:browser": "playwright test",
     "check-links": "node scripts/check-external.mjs",
     "credits": "node scripts/credits.mjs",
-    "maps": "node scripts/maps.mjs"
+    "maps": "node scripts/maps.mjs",
+    "other-games": "node scripts/other-games.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",

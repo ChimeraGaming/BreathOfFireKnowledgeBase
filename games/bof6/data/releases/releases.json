@@ -1,0 +1,83 @@
+[
+  {
+    "id": "bof6-jp-windows",
+    "name": "Breath of Fire 6: Guardians of the White Dragon (Windows, Japanese service)",
+    "platform": "Windows",
+    "region": "Japan",
+    "releaseDate": "2016-02-24",
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "serial": null,
+    "revision": null,
+    "language": "Japanese",
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": null,
+    "technicalDifferences": "Member-site initiated Windows client reported; DMM and later COG routes have separate account scope.",
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "notes": "Gameplay service ended 27 September 2017 at 13:59 Japan Standard Time. Release date is service opening, not a binary timestamp.",
+    "sources": [
+      "https://mmo-android.com/press/11460/",
+      "https://www.inside-games.jp/article/2017/07/27/108809.html",
+      "https://kultur2.blog.fc2.com/blog-entry-3413.html",
+      "https://www.4gamer.net/games/227/G022777/20160215042/",
+      "https://www.4gamer.net/games/227/G022777/20160809064/"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "bof6-jp-android",
+    "name": "Breath of Fire 6: Guardians of the White Dragon (Android, Japanese service)",
+    "platform": "Android",
+    "region": "Japan",
+    "releaseDate": "2016-02-24",
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "serial": null,
+    "revision": null,
+    "language": "Japanese",
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": null,
+    "technicalDifferences": "Store-distributed application; exact executable revision and format not established.",
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "notes": "Gameplay service ended 27 September 2017 at 13:59 Japan Standard Time. Release date is service opening, not a binary timestamp.",
+    "sources": [
+      "https://mmo-android.com/press/11460/",
+      "https://www.inside-games.jp/article/2017/07/27/108809.html"
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "bof6-jp-ios",
+    "name": "Breath of Fire 6: Guardians of the White Dragon (iOS, Japanese service)",
+    "platform": "iOS",
+    "region": "Japan",
+    "releaseDate": "2016-07-12",
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "serial": null,
+    "revision": null,
+    "language": "Japanese",
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": null,
+    "technicalDifferences": "Store-distributed application; exact executable revision and format not established.",
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "notes": "Gameplay service ended 27 September 2017 at 13:59 Japan Standard Time. Release date is service opening, not a binary timestamp.",
+    "sources": [
+      "https://www.4gamer.net/games/227/G022777/20160712059/",
+      "https://www.inside-games.jp/article/2017/07/27/108809.html"
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

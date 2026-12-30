@@ -1,0 +1,61 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Original motion-function context, host pose cache guards and override registration inspected.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_port.cpp",
+    "result": "Pinned registration caller inspected",
+    "statusCode": null,
+    "reason": "motion::install is called by the port registry; no build or runtime claim.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/CMakeLists.txt",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/CMakeLists.txt",
+    "result": "Pinned source-list declaration inspected",
+    "statusCode": null,
+    "reason": "The runtime/bofdq_*.cpp source glob includes the motion source by naming pattern; no build executed.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13",
+    "result": "Original issue and both comments inspected",
+    "statusCode": null,
+    "reason": "spekkio-kun report and 0.2.7 follow-up separated from boubou666's explanation. Linked Vimeo/MediaFire material was not fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bofdq-motion-report"
+  },
+  {
+    "originalUrl": "https://api.github.com/repos/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13/comments",
+    "canonicalUrl": "https://api.github.com/repos/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13/comments",
+    "result": "Original comment metadata inspected",
+    "statusCode": null,
+    "reason": "Two dated comments read through the repository API; this does not reproduce the reported PCSX2/native-port comparison.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up",
+    "resourceId": "bofdq-motion-report"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original tool listing reread",
+    "statusCode": null,
+    "reason": "ISO editor 1.8 and randomizer 0.8a listed. Fresh map/level/model/editor source queries supplied no additional confirmed editing-capable project; generic ISO labels are not map-editing evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source, original report or targeted source-family follow-up"
+  }
+]

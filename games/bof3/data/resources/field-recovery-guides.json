@@ -1,0 +1,73 @@
+[
+  {
+    "id": "hlapierre-preserved-formatted-guide",
+    "name": "Henry LaPierre's Breath of Fire III guide, preserved formatted edition",
+    "author": "Henry LaPierre (guide); Gilles Guerrini (Word-format adaptation)",
+    "originalUrl": "https://www.geocities.ws/gillou.geo/Bof3Walk.html",
+    "canonicalUrl": "https://www.geocities.ws/gillou.geo/Bof3Walk.html",
+    "category": "Player guides",
+    "versions": [
+      "North American release (guide's stated scope); exact executable revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation guide; formatted web preservation"
+    ],
+    "description": "Preserved guide credited to Henry LaPierre, with Word-format adaptation credited to Gilles Guerrini. Header states version 2, June 4, 1998; lastUpdate records that guide revision, not the host or adaptation date. Selected Camp text distinguishes inn recovery from camping.",
+    "verification": "partial",
+    "status": "preserved historical guide; host maintenance unknown",
+    "lastUpdate": "1998-06-04",
+    "license": "Copyright notices credit Henry LaPierre and Gilles Guerrini; no general republication license established.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this player guide.",
+    "documentation": "https://www.geocities.ws/gillou.geo/Bof3Walk.html",
+    "limitations": [
+      "Read the header, format credit and Camp paragraph; the complete guide was not verified.",
+      "The adaptation's copyright year is not treated as a release date.",
+      "No platform revision or runtime behavior was reproduced."
+    ],
+    "related": [
+      "bof3-decomp",
+      "rrpg-bof3"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.geocities.ws/gillou.geo/Bof3Walk.html"
+    ]
+  },
+  {
+    "id": "ash-riot-bof3-english-walkthrough",
+    "name": "Ash_Riot's Breath of Fire III walkthrough on Revolution Arena",
+    "author": "José Ricardo Fortes da Silva (Ash_Riot)",
+    "originalUrl": "https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/",
+    "canonicalUrl": "https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/",
+    "category": "Player guides",
+    "versions": [
+      "Breath of Fire III; exact platform, region and revision unspecified"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "description": "The page credits José Ricardo Fortes da Silva (Ash_Riot) as writer and shows Markus Norat's posting byline. Selected camp instructions distinguish HP/AP recovery from fatigue recovery. lastUpdate is the displayed March 20, 2024 page date, not an inferred original-guide date.",
+    "verification": "partial",
+    "status": "published walkthrough; continuing maintenance unknown",
+    "lastUpdate": "2024-03-20",
+    "license": "No reuse license established; link and credit the original writer. Revolution Arena is the host.",
+    "downloads": null,
+    "sourceCode": "Not applicable to this player guide.",
+    "documentation": "https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/",
+    "limitations": [
+      "Only authorship/date and selected menu/camp instructions were inspected.",
+      "Individual translation roles and the complete guide's numerical accuracy were not established.",
+      "No binary revision or gameplay test was performed."
+    ],
+    "related": [
+      "hlapierre-preserved-formatted-guide",
+      "rrpg-bof3"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/"
+    ]
+  }
+]
+

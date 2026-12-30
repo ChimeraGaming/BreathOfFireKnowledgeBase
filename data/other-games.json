@@ -1,0 +1,104 @@
+[
+  {
+    "id": "breath-of-daifugo",
+    "name": "Breath of Daifugō",
+    "platforms": [
+      "NTT DoCoMo i-mode",
+      "J-Phone J-Sky / Vodafone live!",
+      "au EZweb"
+    ],
+    "description": "A daifugō card game featuring the IV cast, released by Capcom for three Japanese mobile services in 2003.",
+    "sources": [
+      {
+        "title": "Three-carrier launch report, August 4, 2003",
+        "url": "https://game.watch.impress.co.jp/docs/20030804/cap.htm",
+        "credit": "GAME Watch / Impress, 北村孝和; contemporary report of Capcom's release."
+      },
+      {
+        "title": "Official mobile demo distribution, June 1, 2004",
+        "url": "https://game.watch.impress.co.jp/docs/20040601/capcom.htm",
+        "credit": "GAME Watch / Impress, 石田賀津男; confirms the Vodafone live! service name and the official trial."
+      }
+    ]
+  },
+  {
+    "id": "ryu-no-tsurishi",
+    "name": "Breath of Fire: Ryū no Tsurishi",
+    "platforms": [
+      "NTT DoCoMo i-mode",
+      "Vodafone mobile phones",
+      "au EZweb (BREW)"
+    ],
+    "description": "A standalone fishing game with 34 fish species, Manillo trading and collection records.",
+    "sources": [
+      {
+        "title": "Capcom's Dragon Fisherman product catalogue, archived March 25, 2010",
+        "url": "https://web.archive.org/web/20100325172524id_/http://www.capcom.co.jp/keitai/sport/sport08.html",
+        "credit": "Capcom, original publisher catalogue; preserved by Internet Archive. Capture date is not a release date."
+      },
+      {
+        "title": "Vodafone release listing, December 1, 2004",
+        "url": "https://game.watch.impress.co.jp/docs/digest/200412.htm",
+        "credit": "GAME Watch / Impress editorial staff; contemporary daily digest."
+      },
+      {
+        "title": "BREW release report, October 14, 2005",
+        "url": "https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html",
+        "credit": "ITmedia Mobile; reports Capcom's October 13, 2005 EZweb/BREW release."
+      }
+    ]
+  },
+  {
+    "id": "bof4-hono-no-ken",
+    "name": "Breath of Fire IV: Honō no Ken to Kaze no Mahō",
+    "platforms": [
+      "NTT DoCoMo i-mode",
+      "au mobile phones",
+      "SoftBank mobile phones"
+    ],
+    "description": "A mobile action RPG with a new episode starring Ryu and Nina across five dungeons.",
+    "sources": [
+      {
+        "title": "Capcom's action RPG product catalogue, archived March 25, 2010",
+        "url": "https://web.archive.org/web/20100325165049id_/http://www.capcom.co.jp/keitai/action/action37.html",
+        "credit": "Capcom, original publisher catalogue; preserved by Internet Archive. Lists DoCoMo, au and SoftBank versions."
+      },
+      {
+        "title": "i-mode release listing, November 1, 2007",
+        "url": "https://game.watch.impress.co.jp/docs/digest/200711.htm",
+        "credit": "GAME Watch / Impress editorial staff; contemporary daily digest."
+      },
+      {
+        "title": "Contemporary mobile release coverage, November 1, 2007",
+        "url": "https://www.inside-games.jp/article/2007/11/01/24711.html",
+        "credit": "Inside; contemporary Capcom release coverage describing a new action RPG episode."
+      }
+    ]
+  },
+  {
+    "id": "bof4-yosei-to-hikari-no-kagi",
+    "name": "Breath of Fire IV: Yōsei-tachi to Hikari no Kagi",
+    "platforms": [
+      "NTT DoCoMo i-mode (FOMA)",
+      "au EZweb"
+    ],
+    "description": "A sequel to the mobile action RPG, combining dungeon exploration with fairy-town development.",
+    "sources": [
+      {
+        "title": "i-mode launch report, November 4, 2008",
+        "url": "https://game.watch.impress.co.jp/docs/20081104/bof.htm",
+        "credit": "GAME Watch / Impress, 滝沢修; contemporary report of Capcom's release."
+      },
+      {
+        "title": "Contemporary review, December 4, 2008",
+        "url": "https://game.watch.impress.co.jp/docs/20081204/bof.htm",
+        "credit": "GAME Watch / Impress, 日高文典; identifies Capcom as developer/distributor and explains the mobile sequel."
+      },
+      {
+        "title": "EZweb release listing, May 21, 2009",
+        "url": "https://game.watch.impress.co.jp/docs/digests/169814.html",
+        "credit": "GAME Watch / Impress editorial staff; contemporary daily digest."
+      }
+    ]
+  }
+]

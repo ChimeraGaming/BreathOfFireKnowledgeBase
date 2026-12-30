@@ -6,6 +6,8 @@ import MarkdownIt from 'markdown-it';
 import {root, gameDirectory, readJSON, readGameJSON, walk, resources as loadResources, findings as loadFindings, basePath} from './lib.mjs';
 import {syncReadmeCredits} from './credits.mjs';
 import {syncMapEditors} from './maps.mjs';
+import {syncOtherGames} from './other-games.mjs';
+import {artwork} from './artwork.mjs';
 
 export function isCalendarDate(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
@@ -247,8 +249,11 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   const site=await readJSON('data/site.json'),games=await readJSON('data/games.json');
   const errors=validateData({site,games,chapters:[],resources:[],releases:[],findings:[],candidates:[]});
   const datasets=[],sources=[];
+  try{await artwork(games);}catch(error){errors.push(`Artwork: ${error.message}`);}
   try{if(!await syncMapEditors({check:true}))errors.push('README map editors are out of date. Run npm run maps.');}
   catch(error){errors.push(`Map editor index: ${error.message}`);}
+  try{if(!await syncOtherGames({check:true}))errors.push('README other official games are out of date. Run npm run other-games.');}
+  catch(error){errors.push(`Other official games: ${error.message}`);}
   try{if(!await syncReadmeCredits({check:true}))errors.push('README credits are out of date. Run npm run credits.');}
   catch(error){errors.push(`README credits: ${error.message}`);}
   for(const game of games){
@@ -271,7 +276,7 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
       datasets.push({game,data,pages});
     }catch(error){errors.push(`${game.id}: cannot read published guide data: ${error.message}`);}
   }
-  for(const file of ['README.md','RESEARCH.md','CONTRIBUTING.md','SECURITY.md']){
+  for(const file of ['README.md','RESEARCH.md','CONTRIBUTING.md','SECURITY.md','docs/other-games.md','docs/artwork.md']){
     try{sources.push({file,source:await fs.readFile(path.join(root,file),'utf8')});}
     catch{errors.push(`${file}: required repository documentation is missing`);}
   }
@@ -287,13 +292,13 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   if(manifest.version!==site.version)errors.push('build-manifest: version differs from source');
   const totals=Object.fromEntries(['resources','releases','findings','candidates'].map(field=>[field,datasets.reduce((count,{data})=>count+data[field].length,0)]));
   for(const field of ['resources','releases','findings'])if(manifest[field]!==totals[field])errors.push(`build-manifest: stale ${field} count`);
-  const sourceRoutes=new Set(['index.html','search.html',...datasets.flatMap(({game,pages})=>pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`))]);
+  const sourceRoutes=new Set(['index.html','search.html','other-games.html','resources.html','artwork.html',...datasets.flatMap(({game,pages})=>pages.map(page=>`${game.id}/${page.file.replace(/\.md$/,'.html')}`))]);
   for(const route of manifest.pages??[])if(!sourceRoutes.has(route))errors.push(`build-manifest: page without source ${route}`);
   for(const route of sourceRoutes)if(!manifest.pages?.includes(route))errors.push(`build-manifest: missing source page ${route}`);
   const expectedIds=datasets.map(({game})=>game.id).sort(),actualIds=(manifest.games??[]).map(game=>game.id).sort();
   if(JSON.stringify(expectedIds)!==JSON.stringify(actualIds))errors.push('build-manifest: published game list differs from source');
   const files=new Set(allOutput.map(file=>path.relative(outputDirectory,file).replaceAll('\\','/')));
-  for(const file of ['index.html','search.html'])if(!files.has(file))errors.push(`Website is missing ${file}`);
+  for(const file of ['index.html','search.html','other-games.html','resources.html','artwork.html','sitemap.xml'])if(!files.has(file))errors.push(`Website is missing ${file}`);
   for(const game of games)if(game.guide&&!files.has(game.guide))errors.push(`games/${game.id}: registered guide has no generated output`);
   const htmlPages=new Map(await Promise.all(allOutput.filter(file=>file.endsWith('.html')).map(async file=>[path.relative(outputDirectory,file).replaceAll('\\','/'),await fs.readFile(file,'utf8')])));
   const references=validateReferences({htmlPages,files,base,origin:site.origin});

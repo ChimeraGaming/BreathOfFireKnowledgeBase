@@ -80,4 +80,6 @@ These reader conditions are not a complete engine-state specification or proof o
 
 The original-source [GBA position-query chain](../engine/gba-state.md#0822) reads object words +2/+6, adds a selected offset pair and queries another reader. Its coordinate units and collision interpretation remain unassigned; the live reader above is separate evidence.
 
+The separate [SNES movement reference](movement.md) documents step targets, guarded debug-speed tests, follower destinations and the native port's optional hold-B behavior. These contracts do not establish a complete collision format.
+
 [Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

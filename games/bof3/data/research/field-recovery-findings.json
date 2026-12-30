@@ -1,0 +1,202 @@
+[
+  {
+    "id": "REST-001",
+    "subject": "Camp and paid inn select different modes of the same recovery helper",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L18-L48",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_inn_rest.c#L194-L203",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_inn_save.c#L279-L299",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c#L77-L146"
+    ],
+    "observation": "Shop_CampRestWaitFade calls Shop_RestoreParty(0); Menu_InnRestAskSave calls mode 1 before its save question. Both helper modes visit eight persistent slots without a joined filter, clear inoculations, rebuild stats, fill HP/AP and clear LOW_HP. Mode 1 additionally clears fatigue and Confusion/Poison and assigns current willpower from derived stats before rebuilding. Mode 0 preserves fatigue and current willpower, so HP fills only to the fatigue-reduced maximum.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "The status masks are exact selected writes, not a universal cure of all possible edited conditions.",
+      "The mode is tested through its low byte.",
+      "Complete rest entry conditions and individual beds remain open.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Shop_RestoreParty; Shop_CampRestWaitFade; Menu_InnRestAskSave"
+  },
+  {
+    "id": "REST-002",
+    "subject": "Scripted full recovery filters joined records and assigns willpower after rebuilding",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_rebuild_stats.c#L7-L45",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_run_inn.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/platform/bounds.h#L16-L35",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L267-L282"
+    ],
+    "observation": "Scene_RunInn calls Char_RebuildPartyStats in both sleep sequences. That helper scans eight character slots, processing only party_flags bit 0: fatigue becomes zero, derived stats rebuild, status becomes zero and current willpower/HP/AP copy the rebuilt values. It does not explicitly clear inoculations. It then refreshes active character copies through field order and g_CharSlot. ReadU8 in that copy is a direct table read with MATCHING=1; native fallback behavior is separate.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "A helper's absence of a price or inoculation clear is not proof about every preceding caller.",
+      "Other recovery paths need not use the joined-record filter or same ordering.",
+      "No malformed mapped ID or original rest was executed.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Char_RebuildPartyStats; Scene_RunInn; ReadU8"
+  },
+  {
+    "id": "REST-003",
+    "subject": "Paid-rest price and the camp entry flag are separate caller gates",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_inn_save.c#L105-L163",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_inn_rest.c#L86-L119",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/scene/scene_run_inn.c"
+    ],
+    "observation": "The paid inn choice checks wallet >=10*g_ShopStockParam and deducts that amount directly for confirmed choice 0. Scene_RunInn has no local price deduction. Shop_CampRestPauseMusic checks scene event flag 119 decimal (77 hex) and diverts to a message state if already set before reaching recovery; its flag-set operation has a Desert of Death scenario/scene-flag exception.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Scene-local absence of payment does not establish that every rest is free.",
+      "Complete desert/dialogue exceptions and other flag writers remain open.",
+      "No arbitrary rest state or wallet condition was tested.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Menu_InnMenuChooseStay; Scene_RunInn; Shop_CampRestPauseMusic"
+  },
+  {
+    "id": "REST-004",
+    "subject": "Moxa and Lion's Belt change derived/base willpower without filling the current byte",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_item_use.c#L174-L190",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_item_use.c#L332-L337",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c#L826-L866",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h#L334-L342",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_accessories.c#L5-L38",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L130-L145",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c#L77-L146",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L18-L48",
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708"
+    ],
+    "observation": "Moxa item 31 maps to Item_AddWillpower, adding one through the ordinary 99-cap helper to base and derived willpower, without assigning current willpower. Lion's Belt adds ten to derived willpower per accessory processed. Char_RebuildStats recalculates derived stats but does not assign current willpower; camp recovery preserves that byte too. Inn/scene recovery has explicit refill assignments. This corroborates selected current/base distinctions reported by second_advent to Clankgun72, while preserving their authorship.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Char_AddWillpower's ordinary 0..99 behavior is not a universal saturating model for arbitrary corrupted bytes.",
+      "The full equipment-menu/removal and every bed/reset route were not reproduced.",
+      "The original discussion was readable earlier but its latest retry failed; no new post content was inferred.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Item_AddWillpower; Char_AddWillpower; Char_ApplyAccessories; Char_RebuildStats; Shop_RestoreParty"
+  },
+  {
+    "id": "REST-005",
+    "subject": "Field HP/AP helpers use zero amount as a full-recovery request",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L35-L59",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L62-L107",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L267-L282"
+    ],
+    "observation": "Char_HPRestore selects persistent data for mode low byte zero or an active character copy otherwise. Equality with maximum HP returns false immediately. Otherwise it writes a 16-bit sum and caps using the wrapped halfword; an amount with low16 zero fills to maximum. It clears LOW_HP when resulting HP is at least max_hp>>2, but does not clear fatigue or KO. Char_APRestore uses the analogous zero/full convention.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "These helpers do not provide general safety for arbitrary indices or overflowing edited amounts.",
+      "The LOW_HP bit differs from fatigue's reduced maximum.",
+      "No field-menu, KO or wrapped-value case was executed.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Char_HPRestore; Char_APRestore"
+  },
+  {
+    "id": "REST-006",
+    "subject": "Selected field healing spells use different consumers from battle",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_camp_screen.c#L190-L288",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_camp_screen.c#L322-L336",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c#L815-L824",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_camp_screen.c#L341-L379"
+    ],
+    "observation": "The field handler table and dispatcher map Heal to (persistent derived Int+100)/5, Rejuvenate/Vitalize to (Int+100)*40/100, Restore to the zero/full-HP helper, Vigor to (Int+100)*120/100 and Cure to full HP plus clearing Confusion/Poison. These selected handlers do not consult recipient Holy or damage variance. Their full-HP Restore/Cure and field status mask are distinct from the battle formula and ailment-mask consumers.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Integer expressions describe ordinary nonnegative source inputs and pass through 16-bit helper arguments.",
+      "This is selected field dispatch, not a statement about every healing ability or arbitrary modified ID.",
+      "No regional cause or retail comparison was established.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "g_MenuAbilityUseHandlers; Menu_Ability_Use; Menu_Ability_RestoreHPFull; Menu_Ability_RestoreHPFullCureConfusionPoison"
+  },
+  {
+    "id": "REST-007",
+    "subject": "Field spell AP deduction follows handler result codes",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_camp_screen.c#L341-L379",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_camp_screen.c#L190-L288",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_skills.c#L276-L288",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_skills.c#L382-L395"
+    ],
+    "observation": "Menu_Ability_Use checks caster AP with Char_AbilityGetCost(...,0), dispatches a handler, then deducts AP only for result 1 or 5. Selected HP handlers report 4 for no change and 1 for a changed target, with party variants combining target results. Both inspected player-menu callers pass record mode 0. The single-target caller maps field-order IDs through g_CharSlot, while group helpers choose their own targets.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Only the inspected menu callers and selected result codes are covered.",
+      "AP affordability is a preceding check even when a later target would have no effect.",
+      "No complete script-caller or menu-message specification is inferred.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Menu_Ability_Use; Menu_SkillsChooseAbility; Menu_SkillsChooseTarget; g_MenuAbilityUseHandlers"
+  },
+  {
+    "id": "REST-008",
+    "subject": "World-map group healing report has a target-namespace source relationship",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Technical/Bugs/World%20Map%20Heal.md",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_camp_screen.c#L190-L288",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_skills.c#L382-L395",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/battle/game_battle_start.c#L563-L603"
+    ],
+    "observation": "Red Herring reports that all-party field healing can miss a non-Ryu leader and represent Ryu twice on the world map. The pinned group helpers choose targets from g_Game.members[index].character_index, while single-target menu selection maps field order directly. The checked single-actor spawn branch seeds slot 0 with Ryu's character and index. These different target origins corroborate a namespace mismatch relevant to the credited report.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "All intervening copy, transition and reorder paths were not traced.",
+      "This is not a fresh reproduction or proof that every world-map order fails.",
+      "The original researcher retains discovery credit; native retention and fixes remain unverified.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Menu_Ability_RestoreHPByInt40Party; Menu_Ability_RestoreHPByInt120Party; Game_SpawnParty"
+  },
+  {
+    "id": "REST-009",
+    "subject": "Both shop recovery modes can reset an unfinished Fahl streak",
+    "version": "Breath of Fire III PlayStation USA SLUS-00422; source snapshot b88c9bb",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L18-L48",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h#L166-L184"
+    ],
+    "observation": "After either Shop_RestoreParty mode, a met master bit 4 with its apprenticeship bit clear and master_battle_streak below 30 causes that streak to become zero. The master enum identifies bit/index 4 as Fahl. The same branch does not reset a value already at 30. Char_RebuildPartyStats is a separate helper and this record does not assign its callers the same counter behavior.",
+    "method": "Read pinned complete recovery, menu, stat and mapping consumers from Raúl Correia and contributors; compared separately credited original notes and selected player references.",
+    "confidence": "high for inspected source; original-game behavior not independently reproduced",
+    "limitations": [
+      "Complete Fahl greeting/story conditions and all streak producers were not traced.",
+      "This does not classify every scripted rest or prove the effect of arbitrary edited counters.",
+      "No recruitment or resting interaction was executed.",
+      "Other regional releases, PSP and native host behavior were not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Shop_RestoreParty; MasterId"
+  }
+]
+

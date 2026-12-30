@@ -18,6 +18,8 @@ The [merchant reference](merchants.md) maps room settings to six fixed catalogue
 
 The [casino reference](casino.md) follows the saved payout selector, both multiplier rows, card reveals, Numbers scoring and prize delivery.
 
+[Fortune and record messages](fortune-and-records.md) connect worker battle anchors and room order to shared hint choices, and separate the inn's saved counters from village report queues.
+
 ## [1802] Mechanics research queue
 
 | Research group | Questions to trace |

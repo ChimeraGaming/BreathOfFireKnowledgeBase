@@ -117,7 +117,7 @@ Soul Gem and Manly Clothes use a different phase: consume the equipment, clear K
 
 Red Herring's [healing formula][formula], [resistance notes][resistance], [HP/AP fields][hpNote], [Rest][restNote] and [Snooze][snoozeNote] predate this guide. The Snooze note's spell-ID header is inconsistent: the US table identifies Snooze as 152 (`0x98`), while Rest is 117 (`0x75`). [US IDs][ids].
 
-These are pinned USA source observations. Complete targeting, unusual combined effects, edited values, callback overrides, field-menu recovery, every willpower-restoration caller, native host layouts and regional/PSP behavior remain open. No retail frequency or complete healing database is claimed.
+These are pinned USA source observations. [Resting and field recovery](../characters/field-recovery.md) follows selected camp/inn, menu-healing and current-willpower consumers. Complete targeting, unusual combined effects, edited values, callback overrides, every willpower-restoration caller, native host layouts and regional/PSP behavior remain open. No retail frequency or complete healing database is claimed.
 
 [Combat](index.md) | [Character recovery](../characters/index.md#1105) | [Status checks](status-application.md) | [Form restoration](../dragons/restoration.md) | [Master index](../master-index.md)
 

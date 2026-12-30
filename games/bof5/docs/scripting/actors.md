@@ -27,6 +27,6 @@ The source identifies `Get_iname_str` at EE `0x001682B0` for name lookup, `Str_n
 
 This is useful evidence for identity and copy lifetime, not a full definition of AI, position, target state, collision, inventory or serialization. A `0x118` live status stride also does not by itself connect this enemy pool to the raw-save character records that happen to use that stride. No such equivalence is inferred. [Consumer comments and name reader][text]; [separate save coordinates](../save-data/index.md#1904).
 
-[Events and runtime state](index.md) | [Android snapshot reader](../maps/tracking.md) | [Message banks](../file-formats/text.md) | [Master index](../master-index.md)
+[Events and runtime state](index.md) | [Motion consumers](../graphics/motion.md) | [Android snapshot reader](../maps/tracking.md) | [Message banks](../file-formats/text.md) | [Master index](../master-index.md)
 
 [text]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_text.cpp

@@ -69,6 +69,8 @@ Once learned, a shared party flag records the skill. Skill Ink lets the player r
 
 [Healing, revival and HP changes](../combat/healing-and-hp.md) separates ordinary spells, fixed recovery, knockout handlers and current willpower.
 
+[Resting and field recovery](field-recovery.md) traces camp/inn modes, willpower refills, Moxa, field spell dispatch and the reported world-map group-heal issue.
+
 Peco's automatic recovery is `floor((maximum HP + 10) / 20)` in the checked round-end routine. This is approximately five percent of maximum HP, rounded by that integer expression. It is separate from the one HP supplied by Refuge formation or particular equipment. [Round-end recovery](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c).
 
 Finishing a battle knocked out can leave a character at one HP with reduced maximum HP. The source represents the reduction with a fatigue byte: rebuilding subtracts `floor((base maximum HP * fatigue + 5) / 10)` from the derived maximum, then clamps current HP down to that maximum. [Rebuild calculation](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c), [battle write-back](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c).

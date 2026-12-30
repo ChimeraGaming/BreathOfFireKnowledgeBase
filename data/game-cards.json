@@ -1,0 +1,8 @@
+[
+  {"gameId":"bof1","year":1993,"platforms":["SNES","GBA"],"description":"ROM formats, save structures and source research."},
+  {"gameId":"bof2","year":1994,"platforms":["SNES","GBA"],"description":"Maps, game data, saves and translations."},
+  {"gameId":"bof3","year":1997,"platforms":["PS1","PSP"],"description":"Game mechanics, Fairy Village, maps and source research."},
+  {"gameId":"bof4","year":2000,"platforms":["PS1","PC"],"description":"Game formats, recompilation, maps and community tools."},
+  {"gameId":"bof5","year":2002,"platforms":["PS2"],"description":"PS2 archives, code modules, saves and game systems."},
+  {"gameId":"bof6","year":2016,"platforms":["Windows","Android","iOS"],"description":"Service history, archived references and documented game systems."}
+]

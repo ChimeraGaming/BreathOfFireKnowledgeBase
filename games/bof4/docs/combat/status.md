@@ -34,7 +34,7 @@ plaught-armor identifies original `RESIST_CHECK(kind, grade)` at US RAM `0x801D3
 
 At the default configured multiplier of one, the hook calls the original routine instead of running that replacement calculation. Its replacement formula is therefore evidence of the port author's implementation, not a demonstrated instruction-for-instruction specification of the retail routine. The port's optional status-proof cheat is likewise a host feature. [Status hook and source commentary][status].
 
-[Combat](index.md) | [Enemy decision data](decisions.md) | [Save character records](../save-data/index.md#1902) | [Master index](../master-index.md)
+[Combat](index.md) | [Guard and KO recovery](recovery.md) | [Enemy decision data](decisions.md) | [Save character records](../save-data/index.md#1902) | [Master index](../master-index.md)
 
 [poison]: https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Status%20Effects/Poison.md
 [regen]: https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/End-of-Turn%20Regeneration.md

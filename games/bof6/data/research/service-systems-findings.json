@@ -1,0 +1,181 @@
+[
+  {
+    "id": "BOFVI-001",
+    "subject": "Separate platform service launches",
+    "version": "Japanese service, February-July 2016",
+    "source": [
+      "https://mmo-android.com/press/11460/",
+      "https://www.4gamer.net/games/227/G022777/20160712059/"
+    ],
+    "observation": "PC/Android opened 24 February 2016 at 15:00; iOS opened 12 July. Service dates do not identify client build dates.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-002",
+    "subject": "Closure policy distinguishes play from application screens",
+    "version": "Japanese closure announcement, July-September 2017",
+    "source": [
+      "https://www.inside-games.jp/article/2017/07/27/108809.html",
+      "https://www.4gamer.net/games/227/G022777/20170727130/"
+    ],
+    "observation": "The notice ends play at 27 September 2017 13:59 and says saves disappear, while the application could show refund instructions afterward.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-003",
+    "subject": "Member-site initiation does not establish browser execution",
+    "version": "Windows public test, February 2016",
+    "source": [
+      "https://kultur2.blog.fc2.com/blog-entry-3413.html"
+    ],
+    "observation": "Kultur describes a Windows client started through the member site. Exact launcher and engine remain unresolved.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-004",
+    "subject": "DMM account linkage has a dated scope",
+    "version": "DMM-era explanation, February 2016",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160215042/"
+    ],
+    "observation": "清川一郎 distinguishes mobile-only use from Windows DMM ID requirements and linked progress. This does not imply identity-free server storage.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-005",
+    "subject": "COG route and campaign eligibility differ",
+    "version": "Japanese COG route, August 2016",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160809064/"
+    ],
+    "observation": "Capcom announces COG service on 9 August 2016 and excludes DMM accounts from its COG campaign; migration is not established.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-006",
+    "subject": "Mission categories have different stamina requirements",
+    "version": "February 2016 public test reported 29 February",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160224048/"
+    ],
+    "observation": "The test report describes automatic ordinary attacks, manual cooldown skills and story stamina costs absent from multiplayer.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-007",
+    "subject": "DP connects attacks and transformation",
+    "version": "February 2016 public test reported 29 February",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160224048/"
+    ],
+    "observation": "Reported DP rises through attacks and skill-chain bonuses, drains during transformation and resets on mission end or leader defeat.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-008",
+    "subject": "Fellows and multiplayer switching have dated descriptions",
+    "version": "February 2016 publisher summary",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160219117/"
+    ],
+    "observation": "Capcom describes three story Fellows, multiplayer Buddy Change and ancient-dragon summoning; exact trigger tables remain unresolved.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-009",
+    "subject": "Fishing controls and equipment are separately described",
+    "version": "February 2016 public-test period",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160219117/",
+      "https://www.4gamer.net/games/227/G022777/20160224048/"
+    ],
+    "observation": "The sources describe rod/lure-dependent selection, material exchange and tension/HP controls; probabilities remain unresolved.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-010",
+    "subject": "Village and lobby have distinct roles",
+    "version": "Android test of 8-15 September 2015",
+    "source": [
+      "https://game.watch.impress.co.jp/docs/news/721319.html"
+    ],
+    "observation": "The report distinguishes village crafting, decoration and Fellow limit breaking from town recruitment; village invitations were absent in that test.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-011",
+    "subject": "July changes limit earlier test conclusions",
+    "version": "July 2016 service update interview",
+    "source": [
+      "https://games.app-liv.jp/archives/153084/"
+    ],
+    "observation": "The producer describes easier transformation and chapter 1-3 rebalancing for July, plus fishing-performance improvements since launch.",
+    "method": "Read credited announcement, contemporary report or developer interview; no game or upstream runtime test.",
+    "confidence": "Documentary evidence for the stated scope",
+    "limitations": [
+      "No client, assets, save or server implementation inspected.",
+      "Dated descriptions do not establish every later update or undocumented numerical rule."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

@@ -32,6 +32,8 @@
 
 The [recovery reference](../combat/recovery.md) credits rages4calm's original instruction consumers and HP-application commentary. KWhazit's player summaries and FionordeQuester's healer reports retain separate scopes, with Ben Siron's technical background credited without claiming that his inaccessible original Handbook was read.
 
+The [step-rate reference](../maps/encounter-steps.md) distinguishes rages4calm's USA instruction consumers from Fionordequester/Arceor_Koga's player reports and their Nitrodon/Ben Siron credit. Taihen's own [dated translation announcement](../modding/index.md#2105) supplies contributor evidence separate from the forum host and patch-package verification.
+
 The linked translation readme and upstream project credits name additional testers, contributors and patch authors. Listing a host does not replace credit to the creator. [Disassembly provenance](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md), [native credits](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md), [translation credits](https://watercrown.info/media/readme_bof2.txt), [save editor notices](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md).
 
 ## [2902] License boundaries

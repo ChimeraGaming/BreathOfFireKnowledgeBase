@@ -1,10 +1,10 @@
 # Research log
 
-Research is in progress for all five games. III remains the priority.
+Research is in progress for all six main games and the other official titles. III remains the priority.
 
 Consecutive full passes without a useful addition: **0 of 5**.
 
-A pass counts as finding nothing new only after checking all five guides, trying fresh search angles and following reasonable alternatives to inaccessible sources. An access block is an unresolved lead. Any useful sourced addition or correction resets the count. Five consecutive full passes with no useful addition are required before ending the continuation.
+A pass counts as finding nothing new only after checking all six guides and the other official titles, trying fresh search angles and following reasonable alternatives to inaccessible sources. An access block is an unresolved lead. Any useful sourced addition or correction resets the count. Five consecutive full passes with no useful addition are required before ending the continuation.
 
 ## Pass 1 - 2026-12-30 UTC
 

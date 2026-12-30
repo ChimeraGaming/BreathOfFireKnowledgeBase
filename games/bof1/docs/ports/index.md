@@ -10,6 +10,8 @@ Two inspected projects target different original machines. Their upstream platfo
 
 Its generated code is not a complete replacement for the console execution model. In the [recompiler contract](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/README.md), `emit=false` retains an interpreted boundary; `emit=true` requests analysis, and only proven-safe instruction variants become native code. The [generation configuration](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/generate.toml) enables instruction blocks, region-paced execution and AOT resume. Do not describe this as every instruction running natively.
 
+The [movement reference](../maps/movement.md) gives one concrete boundary: optional hold-B running redirects an original doubled-speed path, while a separate host hook keeps followers aligned. That option is not an original SNES controller feature.
+
 The root [license](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/LICENSE) is PolyForm Noncommercial 1.0.0. It is not MIT. Translation patches and original game content retain their own rights.
 
 ## [0402] GBA recompilation

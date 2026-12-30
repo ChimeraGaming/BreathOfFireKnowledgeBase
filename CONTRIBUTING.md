@@ -4,7 +4,7 @@ Contributions should make the guide more accurate and useful. Start with the [re
 
 ## Choose the game scope
 
-The series index covers Breath of Fire I, II, III, IV, and V: Dragon Quarter. All five guides are in progress, with different amounts of verified source coverage. Identify the game before proposing a correction or resource. Never transfer III offsets, mechanics, matching counters, or tool compatibility to another game.
+The series index covers Breath of Fire I, II, III, IV, V: Dragon Quarter and VI. All six guides are in progress, with different amounts of verified source coverage. Other official games are listed after the six main entries. Keep original mobile titles separate from ports and verify their Capcom connection before adding them. Identify the game before proposing a correction or resource. Never transfer III offsets, mechanics, matching counters, or tool compatibility to another game.
 
 Per-game prose, data and chapter numbering belong under `games/<game-id>/`. Shared site configuration and the game registry belong under root `data/`. Collect and check sources before publishing a guide for another game.
 
@@ -24,9 +24,13 @@ Use a date for the actual check, not a promised future review. Explain what was 
 
 Respect the data schemas and vocabulary already in use. Extend a schema deliberately when a new fact cannot be represented, then update validation and all affected consumers.
 
-README credits come from the resource records. After adding or correcting an author, run `npm run credits`. Check the author's role in the source project; sharing or hosting a project does not make someone its creator. Keep the collapsible credits section at the bottom of the README.
+README credits come from the resource records, the sources in `data/other-games.json` and `data/artwork.json`. After adding or correcting an author, run `npm run credits`. Check the author's role in the source project; sharing or hosting a project does not make someone its creator. Keep the collapsible credits section at the bottom of the README.
 
-The five-game map editor table comes from `data/map-editors.json`. Link evidence of actual editing support and describe the supported game or port. After changing it, run `npm run maps` to update the README table. Viewers and extractors need their own descriptions; a preview alone does not establish editing support.
+Other official games use `data/other-games.json` for their names, short descriptions and credited sources, with further notes in `docs/other-games.md`. Run `npm run other-games` after editing the list to update the README. The website search includes both files.
+
+Artwork references use `data/artwork.json` and `docs/artwork.md`. Confirm the game, platform, region and source before adding an image. Keep its native proportions and credit the original rights holder separately from the scan host. The website displays small remote images for identification, with Japanese artwork by default and as the fallback. These images retain their owners' rights and are outside this project's licenses. Store a local copy only when its reuse terms allow it. VI uses promotional art rather than invented packaging. Card metadata lives in `data/game-cards.json`; resource shortcuts use `data/resource-groups.json`.
+
+The main-series map editor table comes from `data/map-editors.json`. Link evidence of actual editing support and describe the supported game or port. After changing it, run `npm run maps` to update the README table. Viewers and extractors need their own descriptions; a preview alone does not establish editing support.
 
 ## Edit canonical content
 
@@ -59,7 +63,7 @@ npm run test:browser
 npm run check-links
 ```
 
-Build before checking generated links. Review the browser results at desktop and narrow widths, with keyboard navigation and visible focus. Confirm table overflow, section links, homepage search across all five games, game filters, additional results, resource filtering, themes, each game's separate navigation and search, and the Pages project base path. Read the plain-text guide when changing headings or generation.
+Build before checking generated links. Review the browser results at desktop and narrow widths, with keyboard navigation and visible focus. Confirm table overflow, section links, homepage search across all games and the other official titles, game filters, additional results, resource filtering, themes, each game's separate navigation and search, and the Pages project base path. Read the plain-text guide when changing headings or generation.
 
 Network checks need interpretation. Report missing pages separately from access blocks, timeouts, or rate limits; keep dated results and do not remove a resource just because one request failed. Source verification remains a human research task in addition to automated checks.
 

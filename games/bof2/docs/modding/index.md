@@ -32,7 +32,9 @@ The Code Hut editor's support note names **Definitive Edition v1.3**; the native
 
 ## [2105] Dindo's Portuguese VWF project
 
-Dindo's [original project post](https://www.romhacking.net.br/index.php?topic=2636.0) describes Portuguese text, a variable-width font and revised windows, based on Ryusui/d4s. Credits distinguish Dindo's translation/hacking, denim's dump, Taihen's menus/highlight, SatY's tilemap/font work and Venom Snake's revision. The post identifies USA input; its edit date is not a release date. Current package version and later instructions remain unchecked because the next page was inaccessible. Font/tilemap credit alone does not establish map editing.
+Dindo's [original project post](https://www.romhacking.net.br/index.php?topic=2636.0) describes Portuguese text, a variable-width font and revised windows, based on Ryusui/d4s. Credits distinguish Dindo's translation/hacking, denim's dump, Taihen's menus/highlight, SatY's tilemap/font work and Venom Snake's revision. The post identifies USA input; its edit date is not a release date.
+
+Taihen's [original site](https://hextinkers.org/) supplies a later **5 March 2025 release announcement**, explicitly naming Dindo's available VWF translation and Taihen's contribution. Its actual link leads to a [new project topic](https://www.romhacking.net.br/index.php?topic=2978.0) titled V1.01. That title was retrieved, but repeated body requests failed, so the package, revision's own date, updated input identity and full instructions remain unchecked. Font/tilemap credit alone does not establish map editing.
 
 ## [2106] Existing text-comparison support
 

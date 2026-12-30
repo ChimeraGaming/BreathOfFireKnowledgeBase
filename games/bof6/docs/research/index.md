@@ -1,0 +1,35 @@
+# [2500] Research and Sources
+
+This initial reference covers the Japanese service through surviving documents. It does not claim complete VI coverage.
+
+## [2501] Evidence collected
+
+| Source family | Useful scope |
+| --- | --- |
+| DMM's own announcement | PC partnership, preregistration and planned launch |
+| Early announcement coverage | Changing targets, character descriptions and official visual credit |
+| Capcom announcements preserved by 4Gamer | Test systems, iOS launch and later COG route |
+| Developer interviews | Account linkage, design explanations and dated balance changes |
+| First-hand test reports | Controls, mission flow, village facilities and fishing |
+| Contemporary closure reporting | Schedule, paid-currency refund period and published save policy |
+| Internet Archive catalogue | Official-domain capture metadata, with replay completeness unresolved |
+
+These records credit original authors separately from hosts. Documentary verification is not a client or server runtime test.
+
+## [2502] Findings
+
+<!-- findings -->
+
+## [2503] Research gaps
+
+- Preserve readable official notices with clear provenance; several original member-site pages are inaccessible.
+- Establish exact client revisions, executable names, platform requirements and account-transfer rules for each provider.
+- Locate verified archive, text, map, collision, graphics, animation and script specifications.
+- Trace combat arithmetic, DP, drops, fishing tables and village progression beyond dated descriptions.
+- Document the full update chronology and separate plans from features actually reported in service.
+
+No VI-specific technical tool or implementation was confirmed. Public project searches included English/Japanese names, map editors, extractors and source repositories; a similarly named GitHub result was unrelated. Access failures and rejected leads remain in the candidate records.
+
+No game client, original asset, save, protected music or external game executable was downloaded or run. Nothing here supplies an offline service implementation.
+
+[Technical specifications](../technical/index.md) | [Resources](../resources/index.md) | [Master index](../master-index.md)

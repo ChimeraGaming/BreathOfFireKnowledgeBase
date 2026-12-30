@@ -34,7 +34,7 @@ Names remain unknown in these fragments. No dialogue-opcode meaning, NPC identit
 
 ## [0805] Remaining engine work
 
-The [GBA state and object consumers](gba-state.md) add a gated IWRAM byte increment, adjusted position query, callback initialization, two-stage countdown and three-word RAM setter. A duplicate helper's differing index expression remains explicit rather than combined into a verified program.
+The [GBA state and object consumers](gba-state.md) add a gated IWRAM byte increment, adjusted position query, callback initialization, two-stage countdown and three-word RAM setter. A duplicate helper's differing index expression remains explicit rather than combined into a verified program. The [SNES step/follower reference](../maps/movement.md) separately follows original movement contracts and optional host speed changes.
 
 Needed evidence includes original callers for each GBA dispatch, complete task-stack formats, event operands, object lifetimes and version-specific collision handlers. The [event chapter](../scripting/index.md) identifies one bank-$90 flag operand and several native entry contracts, with full-command meanings still open.
 

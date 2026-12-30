@@ -8,6 +8,8 @@ These notes follow Raul Correia and contributors' US PlayStation source reconstr
 
 Room assignments are values 1 through 8. Their zero-based room index is `assignment - 1`; it is not the Scholar, Merchant or other room-type value. The room's worker counter selects one of three spawn records, then advances for the next worker. These are separate indexes: saved job row, room slot, worker within a room and actor slot.
 
+The [fortune reader](fortune-and-records.md#1873) also uses that room order as a column in a shared message table. Its elapsed-battle row comes from each worker's saved anchor.
+
 `Fairy_SetupJobActor` and `Fairy_SpawnWorker` retain the original job row in actor `vars[2]`. They choose one of six village resource IDs using that row modulo 6, set fixed-point X/Y coordinates, and sample the area's height for Z. This connects visible workers to their saved records without treating the actor array as the population list. [Source: actor setup and room spawning][jobs].
 
 ## [1862] Selecting a fairy by position

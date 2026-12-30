@@ -1,0 +1,11 @@
+[
+  {"id":"decompilation","title":"Decompilation and Recompilation","categories":"decompilation|disassembly|recompilation|native port"},
+  {"id":"file-formats","title":"Game Data and File Formats","categories":"technical|graphics|text|archive|save data|map"},
+  {"id":"rom-hacking","title":"ROM Hacking","categories":"patch|translation|randomizer|ROM editor|game-data editor"},
+  {"id":"modding-tools","title":"Modding Tools","categories":"editor|tool|extraction|patch|gameplay mods"},
+  {"id":"save-editors","title":"Save Editors","categories":"save.*edit|edit.*save"},
+  {"id":"community-tools","title":"Community Tools","categories":"editor|tool|randomizer|emulator"},
+  {"id":"preservation","title":"Game Preservation","categories":"histor|preserv|release|official|game versions|contemporary"},
+  {"id":"technical-documentation","title":"Technical Documentation","categories":"technical|disassembly|platform|graphics|text|research|developer interview|game-system"},
+  {"id":"community-resources","title":"Community Resources","categories":"guide|community|player|mechanics|speedrun"}
+]

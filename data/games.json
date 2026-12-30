@@ -33,5 +33,12 @@
     "directory": "games/bof5",
     "status": "active-research",
     "guide": "bof5/index.html"
+  },
+  {
+    "id": "bof6",
+    "name": "Breath of Fire VI",
+    "directory": "games/bof6",
+    "status": "active-research",
+    "guide": "bof6/index.html"
   }
 ]

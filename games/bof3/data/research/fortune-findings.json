@@ -1,0 +1,96 @@
+[
+  {
+    "id": "FORTUNE-001",
+    "subject": "Worker battle counts select a fortune row",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L70-L86",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/overlay_header.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1250-L1285"
+    ],
+    "observation": "Fairy_SetLabelRoomType8 subtracts the saved job anchor from battle_count as unsigned elapsed time. Values below 20 use row 0, below 40 row 1, otherwise row 2. The overlay caps are 15/20/25. Assignment changes reset the anchor, so these are not fairy lifespan or culture brackets.",
+    "method": "Read pinned original-source builders, label consumers, record readers, declarations and callers from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime was used.",
+      "All relabel callers, exact localized message meanings, original draw frequencies, complete counter producers and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FORTUNE-002",
+    "subject": "Fortune rows use reduction, exclusions and unique choices",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L43-L86",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L869-L874",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L8-L10",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/commu00_00.h"
+    ],
+    "observation": "The builder clears a 3x3 u16 table. A five-bit draw is repeatedly reduced by four-bit draws until within the cap; candidate is value+0x9B. IDs 0x9F/0xA0 and same-row duplicates are rejected. Pools contain 14/19/24 eligible IDs. This is not a direct uniform selection over final IDs; nonmatching FAIRY_DRAW fallback is separate from the matching loop.",
+    "method": "Read pinned original-source builders, label consumers, record readers, declarations and callers from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime was used.",
+      "All relabel callers, exact localized message meanings, original draw frequencies, complete counter producers and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FORTUNE-003",
+    "subject": "Room ordinal reuses a shared fortune table",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L89-L279",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L70-L86",
+      "https://www.scribd.com/document/793648536/BoF-III-Faerie-Vil-Guide",
+      "https://rrpg.jp/breath_of_fire_3/work.html"
+    ],
+    "observation": "Eight room counters are cleared before the active saved-job scan. Workers use their room ordinal as table column, incremented after spawning. Workers in different rooms using the same row and position can share an ID; different elapsed rows need not be distinct. Neither builder nor label reader reads roster Intelligence. The preserved guide attributes fortunes to Intelligence; its report remains separate from these checked functions.",
+    "method": "Read pinned original-source builders, label consumers, record readers, declarations and callers from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime was used.",
+      "All relabel callers, exact localized message meanings, original draw frequencies, complete counter producers and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FORTUNE-004",
+    "subject": "Table refresh does not by itself relabel an actor",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_village.c#L21-L62",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_update.c#L284-L316",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L70-L86"
+    ],
+    "observation": "Fairy_InitVillage rolls shared choices only when current and previous area differ, then calls Fairy_StartJobs outside that condition. Game_MenuReturn also rerolls after loading COMMU00 when the Fairy Village flag is present. The label reader copies the table ID into an actor, so a table reroll alone does not establish when an already-copied actor message changes.",
+    "method": "Read pinned original-source builders, label consumers, record readers, declarations and callers from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime was used.",
+      "All relabel callers, exact localized message meanings, original draw frequencies, complete counter producers and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "FORTUNE-005",
+    "subject": "Inn record readers use saved counters",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L51-L61",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L165-L192",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L135-L153",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h"
+    ],
+    "observation": "The named readers format clock hours/minutes, battle_count, total_zenny_earned, chests_opened, search_spots_found and fishing_sessions into 0x20-spaced text variables. The clock is at payload 0x6E8; the five u32 counters are at 0x754, 0x758, 0x75C, 0x760 and 0x764. These readers do not increment counters or reset job anchors. Inn worker labels use 0xC000|ordinal; full dialogue dispatch and each counter producer need separate scope.",
+    "method": "Read pinned original-source builders, label consumers, record readers, declarations and callers from Raúl Correia and contributors; compared selected credited player-reference sections.",
+    "confidence": "Source observation and stated arithmetic; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original game, save, dialogue bank or upstream runtime was used.",
+      "All relabel callers, exact localized message meanings, original draw frequencies, complete counter producers and regional/PSP equivalents remain open."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

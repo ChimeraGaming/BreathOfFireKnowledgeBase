@@ -1,5 +1,7 @@
 # [2500] Research and Discoveries
 
+[Official release history](../releases/history.md) keeps publisher chronology, regional editions and rereleases separate from source-project targets.
+
 A bounded technical survey of Breath of Fire II. Existing findings belong to their original researchers. This register distinguishes source observations, upstream test reports and missing evidence.
 
 ## [2501] What was reviewed
@@ -20,6 +22,7 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 | Magic-effect consumers | Per-target rolls, strict Wisdom breakpoints, enemy-class coefficients, equipment/trait priority and truncated dragon AP arithmetic |
 | Physical consumers and additional community work | Live power/tier calculations, modifier widths, a preserved formula disagreement, zanto1's editor source, text-comparison/VWF projects and historical background-viewer guidance |
 | Recovery consumers | Negative HP results, guarded subtraction sites, party/enemy healing branches, group loops, revival resets, integer absorption and AP-restoration result differences |
+| Encounter-step consumers | Eligibility, incremented-count rate profiles, bit-row probability helper, first-member accessory priority, conditional state, level comparison and staged battle request |
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
@@ -35,7 +38,7 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 | Full GBA structure coverage | Extend the [identified European field and USA portrait readers](../assets/index.md) to other systems and revisions |
 | Save correctness | Authorized, version-identified fixtures and existing researcher tests for slots, sums, quick save and flags |
 | Scene semantics | Loader/caller evidence for uncertain fields, collision, events and shared layout relationships |
-| Encounter probabilities | [Original lookup indexing](../maps/encounters.md) explains `0xC55660` versus `0xC55668`; exact slot weights, rate progression and RNG behavior remain open |
+| Encounter probabilities | [Original lookup indexing](../maps/encounters.md) explains `0xC55660` versus `0xC55668`; [step profiles](../maps/encounter-steps.md) are now traced, while exact formation weights, conditional-state scheduling and RNG distributions remain open |
 | Shaman row semantics | [Original union consumers](../combat/shaman-union.md) establish index origins and selected arithmetic; all control-byte rows, negative cases and version comparisons remain open |
 | Full native-port fidelity | Broader upstream playthrough and interpreter/native comparisons with exclusions stated |
 | Patch combinations | Authors' compatibility documentation and versioned evidence for the exact order and input |
@@ -59,5 +62,9 @@ The [physical-effect reference](../combat/physical-damage.md) adds derived-stat 
 Following original provenance recovered [zanto1's editor source](../tools/index.md#2206), whose README links utility 1180. Fixed offsets, unsaved names, the old drop-rate label and overwrite behavior constrain its inspected scope. Wanderbar's download/source endpoint, vSNES's homepage and Dindo's later project page remained inaccessible after alternatives. Their readable original descriptions and credited historical discussion retain narrower directory records. Fresh map/tilemap searches did not turn a monster editor, a background capture viewer or a font/UI credit into a confirmed map editor.
 
 The [recovery reference](../combat/recovery.md) narrows selected HP-application and status questions. The revival gate's accepted-byte count remains distinct from KWhazit's published Renew percentage; exact action dispatch and regional/field comparisons are still needed. Ben Siron's original Handbook retry remained inaccessible, while selected original FionordeQuester posts were readable before a later request failed. Fresh English terrain/level-editor and Japanese map-editor searches recovered a YY-CHR graphics tutorial, not an editing-capable II map tool. Its unspecified revision, offsets and creator identity remain candidate limitations.
+
+The [encounter-step reference](../maps/encounter-steps.md) adds original rate progression and keeps native encounter/Smoke replacements separate. First-member accessory slot priority differs from the native all-party cancellation option. Fresh Run/Vigor searches supplied readable original Reddit and preserved forum reports, but the updated original GameFAQs discussion and Japanese monster-note routes remained inaccessible. Escape instructions, complete probability distributions and regional/GBA equivalents remain open.
+
+Fresh map/tilemap/editor searches also reached [Taihen's dated release announcement](../modding/index.md#2105) and TileBravo's actual README/package/license. A generic tile/hex editor does not establish II map-format support. The newly linked VWF topic's title was readable before body retries failed. No additional editing-capable II map tool was confirmed among the checked results.
 
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

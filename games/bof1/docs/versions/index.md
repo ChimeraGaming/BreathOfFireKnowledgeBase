@@ -1,5 +1,7 @@
 # [0300] Game Versions
 
+[Official release history](history.md) separates commercial dates and later rereleases from the input identities below.
+
 These are targets identified by inspected community projects. They are not a complete retail release catalogue. Dates and serials without checked release evidence remain unknown in the structured records.
 
 [Input identities](#0301) | [Headers and revisions](#0302) | [Release records](#0303)

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "BOFI-063",
+    "subject": "Original step-target contract and D-pad caller",
+    "version": "Breath of Fire I, USA SNES; native source at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_run.c#L1",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank07.cfg#L454"
+    ],
+    "observation": "rages4calm identifies step start CPU 87:9F4B, next-tile displacement table 81:FB2B, velocity table 81:FB3B and mover 87:A04B. The source describes a 16-pixel ordinary step at one pixel per frame with target clamping. The D-pad caller at 87:9E1B is guarded by bytes 20 4B 9F, a JSR to 9F4B.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "Tile distance, speed and clamp are the author's original-code observations, not measured here.",
+      "The call guard alone does not establish collision responses or every special movement form.",
+      "GBA speed comparison does not establish shared code or addresses."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_run.c; recomp/bank07.cfg",
+    "function": "Original 87:9F4B step start; 87:A04B mover; BofRunPadStep",
+    "address": "CPU 0x879E1B; 0x879F4B; 0x87A04B; tables 0x81FB2B/0x81FB3B"
+  },
+  {
+    "id": "BOFI-064",
+    "subject": "Hero and follower debug-speed guards use different immediate widths",
+    "version": "Breath of Fire I, USA SNES; native source at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank07.cfg#L454",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_run.c#L1"
+    ],
+    "observation": "The guarded original sequence at CPU 87:9FE4 loads WRAM 7E:FFFA and uses 16-bit AND/CMP immediates 0082. At 87:B009 the corresponding AND/CMP immediates are 8-bit 82. The source identifies the existing doubled-speed branches at 87:9FF4 and 87:B018.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "The guarded span does not include every surrounding object or caller condition.",
+      "The original hero-only annotation is separate from the optional host hook's object predicate.",
+      "No byte was modified and no debug mode was run."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank07.cfg; src/bof_run.c",
+    "function": "Original debug-speed checks at 87:9FE4 and 87:B009",
+    "address": "CPU 0x879FE4; 0x87B009; WRAM 0x7EFFFA"
+  },
+  {
+    "id": "BOFI-065",
+    "subject": "Followers aim at the leader's previous step start",
+    "version": "Breath of Fire I, USA SNES; native source at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_run.c#L9",
+    "observation": "rages4calm identifies follower step start 87:AFD0 and describes speed copied from the leader, with 1081 bit 7 or the debug check choosing the doubled path. Followers target the leader's previous step start at 107C/107E. The source reports stale-target wall crossing and delayed talk/open handling when a modified hero outruns unadjusted followers.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "The wall-crossing report concerns a modification failure, not a universal retail collision rule.",
+      "Follower queue structure and exact scheduler timing remain open.",
+      "No path or timing result was reproduced."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_run.c",
+    "function": "Original follower 87:AFD0; source commentary",
+    "address": "CPU 0x87AFD0; WRAM 0x107C/0x107E; 0x1081"
+  },
+  {
+    "id": "BOFI-066",
+    "subject": "Optional hold-B running uses a consumed caller marker",
+    "version": "Breath of Fire I, USA SNES; native source at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_run.c#L65",
+    "observation": "BofRunPadStep sets a host marker. BofRunSpeed consumes and clears it, requires the hold-B option and object byte D+83 equal to zero, checks held B at 0CAB bit 80 unless the host test override is present, and redirects to 9FF4. The marker keeps event-started steps outside this deliberate acceleration path.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "This is the native option, not original SNES B-button behavior.",
+      "No claim that all scripts or collision cases were tested.",
+      "The host test override is not an original controller feature."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_run.c",
+    "function": "BofRunPadStep; BofRunSpeed"
+  },
+  {
+    "id": "BOFI-067",
+    "subject": "Optional follower correction checks signed 8.8 component patterns",
+    "version": "Breath of Fire I, USA SNES; native source at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_run.c#L87",
+    "observation": "BofRunFollower reads little-endian u16 leader velocity words at 1024 and 1029. With the option enabled, either component matching 0200 or FE00 redirects the B009 site to B018. The patterns represent +2/-2 in the source's 8.8 fixed-point interpretation. Entry context is described as the branch where the leader has no ordinary speed bits set.",
+    "method": "Pinned source, selected original instruction guards and attributed original-code notes inspected; no game or upstream tool execution.",
+    "confidence": "High for cited source behavior; complete gameplay not independently reproduced",
+    "limitations": [
+      "The predicate tests components, not vector length.",
+      "No diagonal movement support or universal object layout is inferred.",
+      "Optional follower redirection does not establish the original collision algorithm."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_run.c",
+    "function": "BofRunFollower",
+    "address": "WRAM 0x1024; 0x1029; CPU 0x87B009/0x87B018"
+  }
+]

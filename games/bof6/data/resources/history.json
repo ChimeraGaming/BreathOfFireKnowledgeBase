@@ -1,0 +1,169 @@
+[
+  {
+    "id": "bof6-announcement",
+    "name": "Initial announcement report",
+    "author": "Sal Romano",
+    "originalUrl": "https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone",
+    "canonicalUrl": "https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone",
+    "category": "Development history",
+    "versions": [
+      "2013 Japanese announcement"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Announced platforms and target. lastUpdate is report publication, not game release.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2013-08-01",
+    "license": "No general reuse license established. Original game and article content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone",
+    "limitations": [
+      "Early plan, superseded by actual service dates.",
+      "Documentary inspection only; no game client or original media retrieved."
+    ],
+    "related": [
+      "bof6-launch"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone"
+    ]
+  },
+  {
+    "id": "bof6-development-2014",
+    "name": "Spring 2015 target and early character descriptions",
+    "author": "Gueed (report); Capcom (announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20140730005/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20140730005/",
+    "category": "Development history",
+    "versions": [
+      "July 2014 development announcement"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Selected target and character descriptions. lastUpdate is article publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2014-07-30",
+    "license": "No general reuse license established. Original game and article content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20140730005/",
+    "limitations": [
+      "Pre-release descriptions may differ from subsequent material.",
+      "Documentary inspection only; no game client or original media retrieved."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20140730005/"
+    ]
+  },
+  {
+    "id": "bof6-development-2015",
+    "name": "2015 target and setting descriptions",
+    "author": "Chihiro (report); Capcom (announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20150320016/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20150320016/",
+    "category": "Development history",
+    "versions": [
+      "March 2015 development announcement"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Selected setting and character descriptions. lastUpdate is article publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2015-03-20",
+    "license": "No general reuse license established. Original game and article content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20150320016/",
+    "limitations": [
+      "Public names do not establish map IDs or final scenario state.",
+      "Documentary inspection only; no game client or original media retrieved."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20150320016/"
+    ]
+  },
+  {
+    "id": "bof6-launch-plan",
+    "name": "December launch plan and promotional-art credit",
+    "author": "Gueed (report); Capcom (announcement); 岸田メル (visual)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20151225080/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20151225080/",
+    "category": "Development history",
+    "versions": [
+      "December 2015 planned service schedule"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Dated target and visual attribution. lastUpdate is article publication.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2015-12-25",
+    "license": "No general reuse license established. Original game and article content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20151225080/",
+    "limitations": [
+      "March iOS plan was superseded; no artwork display or redistribution license established.",
+      "Documentary inspection only; no game client or original media retrieved."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20151225080/"
+    ]
+  },
+  {
+    "id": "bof6-archive-index",
+    "name": "Official-domain capture catalogue",
+    "author": "Internet Archive (catalogue); Capcom (original site)",
+    "originalUrl": "https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4",
+    "canonicalUrl": "https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4",
+    "category": "Preservation reference",
+    "versions": [
+      "Historical official-domain HTML capture metadata"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Capture-index metadata only. No last meaningful content update established.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": null,
+    "license": "No general reuse license established. Original game and article content retains its owners rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4",
+    "limitations": [
+      "Selected 2017 replay returned 503; indexing does not prove complete pages, dependencies or clients are preserved.",
+      "Documentary inspection only; no game client or original media retrieved."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4"
+    ]
+  }
+]

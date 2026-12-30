@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bofdq-motion-report",
+    "name": "Original interrupted-motion report and follow-up",
+    "author": "spekkio-kun (report and follow-up); boubou666 (technical explanation)",
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13",
+    "category": "Technical discussions",
+    "versions": [
+      "Dragon Quarter native port; reporter confirms version 0.2.7",
+      "PCSX2 behavior reported; exact core/build and original-game revision unstated"
+    ],
+    "platforms": [
+      "Native port and PCSX2, as reported"
+    ],
+    "description": "Original issue about rapid-stick animation transitions, an implementer's keyed/displayed-pose explanation, and the reporter's confirmation after the change. The corresponding pinned motion source was inspected.",
+    "verification": "partial",
+    "status": "Closed; reporter confirmed version 0.2.7",
+    "lastUpdate": "2026-12-11",
+    "license": "Discussion reuse terms not established. Corresponding project-owned motion source is MIT; that does not relicense linked recordings or game assets.",
+    "downloads": null,
+    "sourceCode": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp",
+    "documentation": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13",
+    "limitations": [
+      "No linked video or archive fetched; no runtime reproduction.",
+      "lastUpdate is the dated reporter confirmation, not a package release date.",
+      "Original-hardware equivalence and all animation cases were not independently checked."
+    ],
+    "related": [
+      "bofdq-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13#issuecomment-7603588724",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13#issuecomment-7633236149",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_motion.cpp"
+    ]
+  }
+]

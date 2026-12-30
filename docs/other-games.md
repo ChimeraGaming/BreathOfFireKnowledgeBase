@@ -1,0 +1,47 @@
+# Other official Breath of Fire games
+
+Four standalone Japanese mobile games are confirmed below. These are historical releases; current download availability is not established. Japanese titles are retained, while romanized names and English glosses are reference forms rather than official localized titles. The list covers the inspected releases and services, not a complete inventory of every edition.
+
+## Breath of Daifugō
+
+**Japanese title:** ブレス オブ 大富豪
+
+A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003 through DoCoMo's i-mode, J-Phone's J-Sky and au's EZweb services. The contemporary report names endless and elimination modes. [Launch report by 北村孝和, GAME Watch](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
+
+A June 2004 official trial report uses the later Vodafone live! branding alongside i-mode and EZweb. That carrier-name change does not create another game entry. [Trial report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
+
+## Breath of Fire: Ryū no Tsurishi
+
+**Japanese title:** ブレス オブ ファイア 竜の釣り師
+
+**English gloss:** Dragon Fisherman
+
+A standalone fishing game. Capcom's preserved product page describes 34 fish species, Manillo trading and collection records, and lists a DoCoMo version. The March 25, 2010 archive capture and the page's copyright year do not establish its original launch date. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325172524id_/http://www.capcom.co.jp/keitai/sport/sport08.html).
+
+The December 1, 2004 GAME Watch digest records a Vodafone release. ITmedia separately reports an au EZweb/BREW release on October 13, 2005. The 2005 date therefore belongs to that carrier version, not the first confirmed appearance of the game. An initial i-mode launch day is not established by these sources. [2004 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200412.htm), [BREW launch report, ITmedia Mobile](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
+
+## Breath of Fire IV: Honō no Ken to Kaze no Mahō
+
+**Japanese title:** ブレス オブ ファイアIV アクションRPG ～炎の剣と風の魔法～
+
+**English gloss:** The Sword of Fire and the Magic of Wind
+
+A new action RPG episode in which Ryu and Nina explore five dungeons. The November 1, 2007 GAME Watch digest records its i-mode release; Inside's same-day coverage describes the new story and switching between the two characters. [2007 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200711.htm), [contemporary release coverage, Inside](https://www.inside-games.jp/article/2007/11/01/24711.html).
+
+Capcom's March 25, 2010 archived catalogue separately lists DoCoMo, au and SoftBank versions. It distinguishes monthly DoCoMo access from per-download au/SoftBank pricing. Exact initial au and SoftBank release days remain unchecked; their copyright years are not used as release dates. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325165049id_/http://www.capcom.co.jp/keitai/action/action37.html).
+
+## Breath of Fire IV: Yōsei-tachi to Hikari no Kagi
+
+**Japanese title:** ブレスオブファイアIV 妖精たちと光のカギ
+
+**English gloss:** The Fairies and the Key of Light
+
+A sequel to the mobile action RPG, adding fairy-town development alongside dungeon exploration. Capcom released it for i-mode on November 4, 2008, with FOMA 703i/903i-series and later compatibility subject to exclusions. GAME Watch's review identifies Capcom as developer and distributor. [Launch report by 滝沢修](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review by 日高文典](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
+
+The May 21, 2009 GAME Watch digest separately records its EZweb release. This later carrier edition is kept under the same title. [2009 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digests/169814.html).
+
+## Coverage and credits
+
+Capcom is the publisher behind these official releases. The cited contemporary writers and editorial teams supplied release reporting; Internet Archive preserves the two inspected Capcom catalogue pages. No game files, artwork or downloads are included.
+
+Mobile ports and rereleases of numbered Breath of Fire games belong with their parent guides. Character cameos in other franchises are outside this list. A separate Dragon Quarter-branded mobile spin-off was not confirmed in the sources checked. Some original Capcom/Famitsu pages and two further archive captures were unavailable, so additional carrier details remain open.
