@@ -1,0 +1,47 @@
+[
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Accuracy%20and%20Dodge.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Accuracy%20and%20Dodge.md",
+    "result": "Pinned original readers and comparison branches inspected",
+    "statusCode": null,
+    "reason": "Accuracy equality and enemy blind-state scope are supported by the displayed instructions. Omitted branches and an empty player-dodge listing prevent a complete hit formula.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Critical%20Hit.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Critical%20Hit.md",
+    "result": "Critical roll and increment compared",
+    "statusCode": null,
+    "reason": "Byte threshold and strict comparison are visible. The dedicated increment equation agrees with the right shift; later timing, omitted paths and one incomplete register spelling remain unresolved.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Formulae/Melee%20Formula.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Formulae/Melee%20Formula.md",
+    "result": "Summary, comments and surrounding critical guards compared",
+    "statusCode": null,
+    "reason": "The opening critical equation omits /4, while comments mislabel srl as multiplication. The displayed positive player branch divides by four and stores a pending change; a complete physical-damage formula was not inferred.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_editor.odin",
+    "result": "Existing editing support rechecked after fresh map/level searches",
+    "statusCode": null,
+    "reason": "The source exposes actual tile/exit edits and save controls. English/Japanese map, collision, level and editor queries did not confirm an additional editing-capable project among the checked results; viewers and extraction claims stayed separate.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_mods.odin",
+    "canonicalUrl": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/port/src/qol/map_mods.odin",
+    "result": "Inherited patch saving rechecked",
+    "statusCode": null,
+    "reason": "The derived source writes text .edit patches using map_mods_save. This corroborates the already documented inherited implementation, not an independent new editor.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof4-yorae"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "DQ-098",
+    "subject": "Frame and texture pointers use distinct units",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4ff8143547cbe506618095974a11a27bb6",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L168-L175",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L715-L738"
+    ],
+    "observation": "The reader recognizes displayed FRAME.FBP values 0x00, 0x38 and 0x70 and their texture-block values 0x0000, 0x0700 and 0x0E00. The auxiliary target uses FBP 0xC8 and texture block 0x1900, with a factor of 32 between the compared units.",
+    "method": "Read The Bozos' pinned renderer branches and original-path commentary. No game files or rendering experiment.",
+    "confidence": "High for inspected source behavior; native completeness and output unverified",
+    "limitations": [
+      "GS memory coordinates and host image IDs are not EE addresses, file offsets or native object IDs.",
+      "Original-path observations and port replacements remain distinct; no independent frame or regional comparison."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-099",
+    "subject": "Drawn target size and texture size are tracked separately",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4ff8143547cbe506618095974a11a27bb6",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L835-L885",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L977-L984"
+    ],
+    "observation": "The renderer takes target dimensions from SCISSOR and retains shadowW/shadowH for later sampling. Its comments distinguish a 512-by-256 shadow texture from selected 512-by-224 draws that use scene depth.",
+    "method": "Read The Bozos' pinned renderer branches and original-path commentary. No game files or rendering experiment.",
+    "confidence": "High for inspected source behavior; native completeness and output unverified",
+    "limitations": [
+      "GS memory coordinates and host image IDs are not EE addresses, file offsets or native object IDs.",
+      "Original-path observations and port replacements remain distinct; no independent frame or regional comparison."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-100",
+    "subject": "The same GS block changes between drawn and uploaded content",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4ff8143547cbe506618095974a11a27bb6",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L647-L660",
+    "observation": "keepImage clears shadowDrawn after an image upload targets block 0x1900; target drawing sets it. Texture selection therefore distinguishes uploaded pixels from the renderer image rather than classifying every use of that block as a shadow.",
+    "method": "Read The Bozos' pinned renderer branches and original-path commentary. No game files or rendering experiment.",
+    "confidence": "High for inspected source behavior; native completeness and output unverified",
+    "limitations": [
+      "GS memory coordinates and host image IDs are not EE addresses, file offsets or native object IDs.",
+      "Original-path observations and port replacements remain distinct; no independent frame or regional comparison."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-101",
+    "subject": "Shadow parity uses wraparound rather than saturation",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4ff8143547cbe506618095974a11a27bb6",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L781-L800",
+    "observation": "The comments associate context-2 shadow and movement-range passes with modulo-byte addition of 0x80 and odd/even closed-volume surfaces. The host substitutes a specific blend tuple only under the stated binary-value assumptions.",
+    "method": "Read The Bozos' pinned renderer branches and original-path commentary. No game files or rendering experiment.",
+    "confidence": "High for inspected source behavior; native completeness and output unverified",
+    "limitations": [
+      "GS memory coordinates and host image IDs are not EE addresses, file offsets or native object IDs.",
+      "Original-path observations and port replacements remain distinct; no independent frame or regional comparison."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-102",
+    "subject": "Using scene depth for an auxiliary target has explicit guards",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4ff8143547cbe506618095974a11a27bb6",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L879-L887",
+    "observation": "The host selects frameDepth only for a depth-tested target whose Z-buffer pointer matches the scene and whose drawn size is 512 by 224. It then uses frame-sized depth for occlusion, rather than the auxiliary image's otherwise empty depth.",
+    "method": "Read The Bozos' pinned renderer branches and original-path commentary. No game files or rendering experiment.",
+    "confidence": "High for inspected source behavior; native completeness and output unverified",
+    "limitations": [
+      "GS memory coordinates and host image IDs are not EE addresses, file offsets or native object IDs.",
+      "Original-path observations and port replacements remain distinct; no independent frame or regional comparison."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-103",
+    "subject": "Battle entry recognizes previous-frame reads and selected copies",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4ff8143547cbe506618095974a11a27bb6",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L715-L732",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_gs.cpp#L1349-L1373"
+    ],
+    "observation": "The reader recognizes sampling a different displayed frame and preserves its last image. A separate local-copy branch requires source block 0x0000, 0x0700 or 0x0E00, destination 0x1900, CT32, zero offsets and a 512-by-224 rectangle. Current-versus-previous source selection and auxiliary image IDs are host operations.",
+    "method": "Read The Bozos' pinned renderer branches and original-path commentary. No game files or rendering experiment.",
+    "confidence": "High for inspected source behavior; native completeness and output unverified",
+    "limitations": [
+      "GS memory coordinates and host image IDs are not EE addresses, file offsets or native object IDs.",
+      "Original-path observations and port replacements remain distinct; no independent frame or regional comparison."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

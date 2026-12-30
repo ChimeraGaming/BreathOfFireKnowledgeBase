@@ -62,4 +62,6 @@ The source pins and their dates are documentary checkpoints. No local port build
 
 The [Warp reference](../combat/warp.md) adds the original map-zero cast gate, visited-town flags and separate name/map consumers. Prima's coordinated changes remain optional replacements; original AP affordability stays open. Tropicon's original mapping discussion supplies historical capture context. Fresh I map-editor checks did not confirm another editor.
 
+The [Karn fusion reference](../combat/fusions.md) adds separate form/name, battle/field and script-mask consumers, the guarded Shin woods comparison and field member dispatcher. AP affordability, complete stat assembly and restoration remain open. tankMage's selected original walkthrough passages provide separate player context; two GameFAQs guide routes were inaccessible. Fresh English/Japanese editor checks reidentified stat editors and mapping requests, without confirming another I map editor.
+
 [Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

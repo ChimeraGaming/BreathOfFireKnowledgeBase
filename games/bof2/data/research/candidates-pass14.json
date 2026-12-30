@@ -1,0 +1,44 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm",
+    "result": "accessible-source",
+    "statusCode": 200,
+    "reason": "Read random/scripted dispatch, code_00DF20 and code_00E279; inspect only the relevant eight slot-weight and six candidate-threshold scalar bytes in bank01H.binary_018FEE and the normal data-bank setup in bank00L. Complete Random correlations and scripted population remain open.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-disassembly"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/lsogcz/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/lsogcz/walkthrough_the_fire_flames_with_breath_of_fire/",
+    "result": "partial-discussion-read",
+    "statusCode": null,
+    "reason": "Read Arceor_Koga's original post and relevant visible comments. Party formation, Condition and initiative reports retain retranslation scope and do not resolve encounter-slot weights or Japanese/GBA equality.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-fire-flames-notes"
+  },
+  {
+    "originalUrl": "https://github.com/Omquark/RandomStuff",
+    "canonicalUrl": "https://github.com/Omquark/RandomStuff",
+    "result": "map-editor-lead-rechecked",
+    "statusCode": null,
+    "reason": "Read the actual README's personal research and map-pointer proof-of-concept description. Existing Bof2Util.lua has memory writes and RNG controls. No map editing/export support was established; the emulator script was not run.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "result": "map-editor-lead-rechecked",
+    "statusCode": null,
+    "reason": "Read Tony Hedstrom's II 1.7 listing and its stated experience/name/Definitive support changes. No map editing was established. Fresh English/Japanese map, tile, level and editor searches did not confirm another editing-capable II map tool. No package was downloaded or run.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/bof2/tips.html",
+    "canonicalUrl": null,
+    "result": "uninspected-lead",
+    "statusCode": null,
+    "reason": "Fresh Japanese monster/appearance probability search reidentified the original monster-note route. Its search description concerns other mechanics; no body claim or encounter-slot comparison was promoted in this pass.",
+    "checkedOn": "2026-12-30"
+  }
+]

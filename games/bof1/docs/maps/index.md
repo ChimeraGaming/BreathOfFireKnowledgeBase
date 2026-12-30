@@ -31,6 +31,8 @@ Do not reduce that nibble to one universal blocked/open bit. The port's classifi
 
 This is a source-defined lookup relationship. A complete collision/height specification, every terrain label and runtime behavior at edges remain unverified here.
 
+One narrower original form gate is now identified: the [Karn woods comparison](../combat/fusions.md#11283) accepts original Shin $10. The optional field rule accepting additional fusions belongs to the native option.
+
 ## [10903] SNES doors, chests and flags
 
 BofFgDoors reads a u16 pointer from CPU $A7:AA00 + map*2, uses bank $A7, skips an initial byte-counted list, then reads a count followed by 11-byte transition records. It decodes source x/y, destination x/y and a destination map word masked with $7FFF. The source cites the original reader at $87:ABE2. The final byte and all coordinate flags are not explained by this summary. [Existing reader](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c).

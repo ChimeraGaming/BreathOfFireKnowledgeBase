@@ -1,6 +1,6 @@
 # [41200] Combat
 
-This overview covers existing US PlayStation combo research. Further references cover [Guard and KO recovery](recovery.md), [skill learning](learning.md), [combo state and substitution](combos.md), [healing amounts and dragon state](healing.md), and [battle state and enemy decisions](decisions.md).
+This overview covers existing US PlayStation combo research. Further references cover [Guard and KO recovery](recovery.md), [skill learning](learning.md), [combo state and substitution](combos.md), [healing amounts and dragon state](healing.md), [accuracy, dodge and critical hits](hits-and-criticals.md), and [battle state and enemy decisions](decisions.md).
 
 ## [41201] Combo connection thresholds
 

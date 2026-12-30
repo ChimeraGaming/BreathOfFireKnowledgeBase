@@ -105,6 +105,8 @@ Actor spawning maps roster indices to twenty task slots and uses source-index mo
 
 The [entry and story reference](entry-and-story.md) adds the menu warp consumer, the exact highest-flag formula, Tiara quantity handling and the childhood scenario's separate flag writers.
 
+The [room-capacity table and its consumers](mechanics.md#31836) map areas 175 through 185 to usable room counts. The eight saved room rows remain distinct from the smaller count available at an earlier construction stage.
+
 The earlier dolphin scenario includes a distinct scripted transition and sets bit 2 in its scenario flag row after the stream completes. A full unlock account must connect that scenario, later story progression, world-map availability and the management overlay rather than treating one bit as the complete condition. [Source: dolphin sequence](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/scenario/scena07/00/fairy_village_dolphin.c).
 
 ## [31848] Outstanding checks

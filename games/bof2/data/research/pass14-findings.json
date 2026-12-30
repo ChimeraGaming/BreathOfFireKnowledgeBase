@@ -1,0 +1,110 @@
+[
+  {
+    "id": "BOFII-097",
+    "subject": "Random formation-slot selection uses inclusive cumulative thresholds",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8037",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8494",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L155",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L813"
+    ],
+    "observation": "code_00DF20 calls code_00E279 with X=$928F. In the eight-bit path, the helper masks Random to 0..63 and returns the first Y whose cumulative table value is at least that input. bank01H.binary_018FEE+$2A1 contains 16,16,12,8,5,4,2,1. The accepted masked-input counts are therefore 17,16,12,8,5,4,2,0; slot 6 already accepts 63, so slot 7 is unreachable through this exact call/table.",
+    "method": "Follow the pinned caller, original comparison and named table; count the finite masked input intervals without executing game code.",
+    "confidence": "High for source-defined input intervals; no measured RNG distribution",
+    "limitations": [
+      "Fractions over 64 become probabilities only under an equiprobable masked-output assumption.",
+      "The helper has no explicit length bound; other input tables and callers need separate traces.",
+      "Regional, GBA and edited-data behavior are not established."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm; bank01H.asm; bank00L.asm",
+    "function": "code_00DF20; code_00E279",
+    "address": "CPU 0xC0DF20; 0xC0E279; table 0xC1928F, normal DBR alias 0x81928F"
+  },
+  {
+    "id": "BOFII-098",
+    "subject": "Non-overworld random formation rows use scene arithmetic and a local dispatch gate",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8037",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8082"
+    ],
+    "observation": "code_00DF20 selects loc_00DF73 for scene word $0C99=$0058 or low byte $0C9D=3; zero low byte takes the overworld branch and other values self-loop. The scene branch subtracts $0110 from $0C99 only when its $0F00 bits are nonzero, then subtracts $0020, multiplies by eight and adds selected Y before the read at bank05L.binary_055B96+$12A. The arithmetic is sixteen-bit and is not an input-validation routine.",
+    "method": "Read the pinned local predicates and original arithmetic; preserve direct-page, absolute and table origins separately.",
+    "confidence": "High for the cited branch and arithmetic; all scene producers untraced",
+    "limitations": [
+      "All scene meanings, exceptional entries and valid edited-data ranges remain open.",
+      "No gameplay, native-port or regional comparison was performed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm",
+    "function": "code_00DF20; loc_00DF73",
+    "address": "CPU 0xC0DF20; 0xC0DF73; WRAM 0x7E0C99; 0x7E0C9D"
+  },
+  {
+    "id": "BOFII-099",
+    "subject": "The seven-byte random formation row has six tested candidate cells",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8101",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8131",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md"
+    ],
+    "observation": "After the separate graphics-pointer lookup, code_00DF20 multiplies formation ID by seven, copies row byte zero to direct-page work $98 and scans six following cells. Each position rolls before reading its enemy byte. An accepted $FF cell skips that position but scanning continues until candidate index six. The original consumer therefore supports six candidates rather than the catalogue wording of five IDs plus a terminator.",
+    "method": "Follow the pinned table-stride calculation, byte reads, skip target and loop bound; compare the catalogue's narrower terminology.",
+    "confidence": "High for the inspected consumer; complete formation contents and reachability not tested",
+    "limitations": [
+      "The first row byte's full meaning is not established solely from its work-field store.",
+      "This is one random formation loader, not proof that every battle entry has the same population limit.",
+      "No original formation payload or gameplay fixture was retrieved."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm; docs/reference/rom-map.md",
+    "function": "code_00DF20; loc_00DFCB; loc_00E00E",
+    "address": "CPU 0xC0DF90; 0xC0DFCB; 0xC0E00E"
+  },
+  {
+    "id": "BOFII-100",
+    "subject": "Candidate population thresholds accept equality and pack accepted enemies",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8131",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L155"
+    ],
+    "observation": "Six candidate-indexed thresholds at bank01H.binary_018FEE+$2A9 are 31,29,29,27,24,27. Random is masked to 0..31 and CMP/BCC rejects only values above the threshold, yielding accepted-input counts 32,30,30,28,25,28. Accepted non-$FF cells load into $1400-based records with $80 spacing; the destination advances only after acceptance. Candidate position and live enemy slot therefore differ.",
+    "method": "Read the original comparison, six scalar threshold bytes and loader/pointer advancement; derive accepted masked-input counts without a runtime.",
+    "confidence": "High for the cited source boundaries; no measured RNG distribution",
+    "limitations": [
+      "Fresh Random calls do not themselves prove statistical independence.",
+      "Empty cells still consume the roll; complete correlations and every resulting population remain untested.",
+      "These thresholds are not established for other releases or modified tables."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm; bank01H.asm",
+    "function": "loc_00DFCB",
+    "address": "CPU 0xC0DFCB; threshold table 0xC19297; WRAM 0x7E1400"
+  },
+  {
+    "id": "BOFII-101",
+    "subject": "Random loader work stores a doubled accepted count and has a distinct entry gate",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L7915",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8037",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00H.asm#L8121"
+    ],
+    "observation": "code_00DE43 and code_00DE68 choose random loader code_00DF20 only for zero $0CA7; the alternative is code_00DE9A. The random loader sets direct page $0F00, initializes work $24 to zero, increments it twice per accepted enemy and copies its final byte to work $25. At that point WRAM $0F24/$0F25 each contain twice the accepted count, distinct from absolute candidate index $0006.",
+    "method": "Follow pinned dispatch, direct-page setup, initialization, successful increments and final byte copy.",
+    "confidence": "High for these specific original instruction paths",
+    "limitations": [
+      "All producers of $0CA7 and subsequent doubled-count consumers remain untraced.",
+      "The alternative scripted loader and all battle entry paths are not assigned these same rules.",
+      "Retail execution and regional/GBA equivalence were not tested."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00H.asm",
+    "function": "code_00DE43; code_00DE68; code_00DF20",
+    "address": "CPU 0xC0DE43; 0xC0DE68; 0xC0DF20; WRAM 0x7E0F24; 0x7E0F25"
+  }
+]

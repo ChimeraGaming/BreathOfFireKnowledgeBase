@@ -1,0 +1,84 @@
+[
+  {
+    "id": "BOFI-082",
+    "subject": "Karn's stored form number is separate from its name and optional order",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L27",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L243"
+    ],
+    "observation": "rages4calm identifies form values 1 through 4 in the high nibble of $7E:5030, with original Shin $10 and Debo $20. The optional order exchange preserves the stored slot numbers and swaps eight name bytes at $8B:97BD/$8B:97CC, while AP costs and learning levels stay with their original slot order. The source describes Shin as Karn/Bo/Gobi and Debo as Karn/Ox/Gobi.",
+    "method": "Read pinned original-code annotations, selected guarded instructions and optional replacement consumers. No game image or runtime was used.",
+    "confidence": "High for the cited source descriptions; retail and regional behavior not reproduced",
+    "limitations": [
+      "The complete original fusion records and AP affordability/restoration callers were not inspected.",
+      "These CPU and WRAM locations are not established for Japanese SNES or GBA releases."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_definitive.c",
+    "address": "WRAM 0x7E5030; CPU 0x8B97BD; 0x8B97CC"
+  },
+  {
+    "id": "BOFI-083",
+    "subject": "Fusion battle data, field graphics and event masks have separate consumers",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L27",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L247"
+    ],
+    "observation": "The source identifies battle member rows at $81:EFF6+3*n, word multipliers at $81:F3B6 read by $84:DDF8, battle sprites at $81:F063, field palettes at $81:F40E, field sprite sets at $81:F43F and event masks at $81:F821. It labels original Shin/Debo multiplier words $01B4/$0200. The optional exchange uses separate byte widths for these tables and includes adjacent event-mask bytes.",
+    "method": "Read pinned original-code annotations and the optional exchange table; summarize only the identified scalar fields and origins.",
+    "confidence": "High for the cited source mapping; complete consumers and retail values not independently reproduced",
+    "limitations": [
+      "A complete damage formula and multiplier denominator are not established by these words.",
+      "The external order patch's omitted event-mask exchange is an upstream comparison, not an independently applied patch test.",
+      "Complete table lengths and every script-mask caller remain open."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_definitive.c",
+    "function": "kFusionData",
+    "address": "CPU 0x81EFF6; 0x81F3B6; 0x84DDF8; 0x81F821"
+  },
+  {
+    "id": "BOFI-084",
+    "subject": "Original Karn woods entry compares specifically with Shin form $10",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank0f.cfg#L172",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L202",
+      "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/"
+    ],
+    "observation": "The original guard at $8F:EB2D is C9 10 D0 AD, an eight-bit CMP #$10 followed by BNE $EADE. The entry annotation says Karn leads and A is $5030 masked by $F0. The optional field switch's broader nonzero/non-Debo rule is separate. tankMage's walkthrough gives Bo or Shin at the front as player guidance for the forest west of Romero.",
+    "method": "Read the pinned instruction guard and entry annotation; inspect tankMage's introduction and selected fusion/forest passages as separate player context.",
+    "confidence": "High for the guarded comparison; player guidance and retail reproduction have separate scope",
+    "limitations": [
+      "This entry does not establish every terrain handler or all preceding party checks.",
+      "The walkthrough uses SNES names and warns of GBA differences; it does not establish identical regional instructions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank0f.cfg; src/bof_definitive.c",
+    "function": "BofDeWoods",
+    "address": "CPU 0x8FEB2D; 0x8FEADE"
+  },
+  {
+    "id": "BOFI-085",
+    "subject": "Fusion field-member dispatch and follower operands remain distinct",
+    "version": "Breath of Fire I, USA SNES target in rages4calm source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank0a.cfg#L402",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L374",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c#L272"
+    ],
+    "observation": "The guarded $8A:E2B0 instruction is JMP ($E2B4,X), annotated with X equal to twice the fusion slot for the field member check. The optional order hook exchanges X=0 and X=2. Follower-hide operands at $8A:E262/$8A:E272 are separate consumers. The optional image-exchange function operates on an edit copy with host length guards; those guards are not original SNES checks.",
+    "method": "Read pinned original instruction guard, entry contract and optional implementation boundaries without executing them.",
+    "confidence": "High for the guarded dispatch and optional implementation; full member predicates not inspected",
+    "limitations": [
+      "The jump target bodies, every follower condition and original failure messages remain untraced.",
+      "No native option, original image or external patch was run."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "recomp/bank0a.cfg; src/bof_definitive.c",
+    "function": "BofDeFusionNeeds; BofDefinitiveFillFusion",
+    "address": "CPU 0x8AE2B0; 0x8AE2B4; 0x8AE262; 0x8AE272"
+  }
+]

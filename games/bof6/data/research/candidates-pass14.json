@@ -1,0 +1,47 @@
+[
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "result": "Original mission and equipment captions inspected",
+    "statusCode": null,
+    "reason": "Costume positions, multiplayer experience restrictions and visible additional rewards were read with their test-period scope. No reward table or final-service policy inferred.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-play"
+  },
+  {
+    "originalUrl": "https://games.app-liv.jp/archives/153084/",
+    "canonicalUrl": "https://games.app-liv.jp/archives/153084/",
+    "result": "Later costume discussion distinguished from February test",
+    "statusCode": null,
+    "reason": "The producer's testimony and writer's costume-parameter explanation concern the iOS-launch period. They do not identify item fields or an exact installer revision.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-july"
+  },
+  {
+    "originalUrl": "https://www.character-making.com/article/bof6/",
+    "canonicalUrl": "https://www.character-making.com/article/bof6/",
+    "result": "Readable HTTP body after web-text retrieval failed",
+    "statusCode": 200,
+    "reason": "The complete article supplies dated creation-option descriptions. Its unsupported PC-browser label is not adopted; page dates and reported counts are not client identifiers or recovered structures.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof6-character-setup",
+    "method": "Web-text retrieval returned an accessibility error; direct HTML GET succeeded. No linked images or game payload requested."
+  },
+  {
+    "originalUrl": "https://onlinegame-pla.net/breath-of-fire/",
+    "canonicalUrl": "https://onlinegame-pla.net/breath-of-fire/",
+    "result": "Secondary requirements lead rechecked without primary corroboration",
+    "statusCode": null,
+    "reason": "Fresh CPU, memory and Windows queries led back to this already logged review. Its requirements table still lacks an inspected original notice, and its browser label conflicts with developer testimony. No official requirement or compatibility finding added.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://github.com/search?type=repositories&q=Breath%20of%20Fire%20VI%20map%20editor",
+    "canonicalUrl": "https://github.com/search?type=repositories&q=Breath%20of%20Fire%20VI%20map%20editor",
+    "result": "No repository candidate returned for the checked editor query",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map/editor searches and connected repository queries for Breath of Fire VI map editor, bof6 editor and the Japanese title did not confirm an editing-capable VI project among checked results. A world-map asset listing is not editing evidence and no asset was fetched.",
+    "checkedOn": "2026-12-30",
+    "method": "Web title/map/editor queries and connected GitHub repository search; no exhaustive absence claim."
+  }
+]

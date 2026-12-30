@@ -1,0 +1,44 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_definitive.c",
+    "result": "accessible-source",
+    "statusCode": 200,
+    "reason": "Read fusion original-code annotations, selected exchange widths and field hook contracts; compared bank0f/bank0a instruction guards and bank04/bank07 operand comments. Host options and safety checks remain separate from original behavior.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "canonicalUrl": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "result": "partial-guide-read",
+    "statusCode": null,
+    "reason": "Read tankMage's author/date and version note, selected fusion acquisition and Romero forest passages. Player route context does not establish all fusion stats or every terrain handler.",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-tankmage-walkthrough"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/gba/472722-breath-of-fire/faqs/44803",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Flamefury guide lead returned an access error through the checked route; no fusion facts were taken from its search snippet.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/50360",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Alternative original SNES guide route returned an access error; no guide-body or compatibility claim was made.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "canonicalUrl": "https://codehut.gshi.org/NES-SNESdownload.html",
+    "result": "map-editor-lead-rechecked",
+    "statusCode": null,
+    "reason": "Original Tony Hedstrom listing describes I SNES 2.6 enemy/soldier edits and separate SNES/GBA 1.1a. No map editing was established from that inspected page. Fresh English and Japanese map/room/level editor searches supplied no additional confirmed editor. No package was downloaded or run.",
+    "checkedOn": "2026-12-30"
+  }
+]

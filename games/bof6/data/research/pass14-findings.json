@@ -1,0 +1,53 @@
+[
+  {
+    "id": "BOFVI-030",
+    "subject": "Costume observations distinguish slots from later summons",
+    "version": "February 2016 test and July 2016 interview",
+    "source": [
+      "https://www.4gamer.net/games/227/G022777/20160224048/",
+      "https://games.app-liv.jp/archives/153084/"
+    ],
+    "observation": "The test describes eight costume positions. July coverage describes friend-point costume pulls with randomized parameters.",
+    "method": "Read 箭本進一's test report and 笹本勇人's interview with 清川一郎, separating captions and testimony.",
+    "confidence": "Documentary evidence; no client runtime",
+    "limitations": ["No equipment layout, roll table or complete revision history."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-031",
+    "subject": "The test's multiplayer caption excludes experience rewards",
+    "version": "February 2016 public test, reported February 29",
+    "source": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "observation": "The mission caption reports no stamina cost and no experience, while the prose identifies weapon crafting/evolution materials.",
+    "method": "Read 箭本進一's original mission section and associated caption, published by 4Gamer.",
+    "confidence": "First-hand documentary report; no client runtime",
+    "limitations": ["Not established as every later mission's reward policy."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-032",
+    "subject": "The test identifies visible additional-reward purchases",
+    "version": "February 2016 public test, reported February 29",
+    "source": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "observation": "The report names visible additional reward slots 1/2 exchanged for 竜結晶.",
+    "method": "Read 箭本進一's original reward caption, published by 4Gamer.",
+    "confidence": "First-hand documentary report; no client runtime",
+    "limitations": ["No prices, probabilities or independent-purchase guarantee established."],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFVI-033",
+    "subject": "Character-creation counts are reported without a client revision",
+    "version": "Article dated March 2, 2016, updated December 6, 2020; client revision unidentified",
+    "source": "https://www.character-making.com/article/bof6/",
+    "observation": "The スターメイカー / character-making.com article lists five faces, eight hairstyles and five voices per gender, with face/style-bound colors and an extra color for hairstyle 1; names are described as at most twelve characters without duplicates.",
+    "method": "Read the original article body and visible dates over HTTP after web-text retrieval failed; no linked images or client downloaded.",
+    "confidence": "Attributed secondary description; not independently reproduced",
+    "limitations": [
+      "No exact revision, platform equivalence, encoding or storage width established.",
+      "The article's PC-browser label conflicts with a developer's EXE explanation and is not adopted.",
+      "No individual article byline established."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

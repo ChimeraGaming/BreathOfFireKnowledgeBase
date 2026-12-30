@@ -40,6 +40,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Village entry and story state](../fairy-village/entry-and-story.md) connects flower-ring requests and Tiara item use to flag-selected destinations and separate childhood story flags. [Nickname answer continuations](../fairy-village/jobs-and-names.md#31868) follow the selected target, raw choice bytes and generated/entered-name confirmation paths.
 
+[Room capacity and construction labels](../fairy-village/mechanics.md#31836) connect area selection to management-menu limits, the two/two/three groups of new rooms and separate clear/build worker message choices.
+
 <!-- findings -->
 
 ## [32503] Next research tasks

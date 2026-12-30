@@ -10,6 +10,8 @@ A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003
 
 A June 2004 official trial report uses the later Vodafone live! branding alongside i-mode and EZweb. That carrier-name change does not create another game entry. [Trial report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
 
+AppGet's i-appli entry `No.029338` gives April 17, 2006 for both its distribution and last-update fields. That later catalogue date is separate from the August 2003 launch reported by GAME Watch. The catalogue number does not identify a client revision. AppGet lists Capcom as the maker. [AppGet catalogue](https://appget.com/garake/apps/29338/), [contemporary launch](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
+
 ### Java edition and rules
 
 滝沢修's October 13, 2004 report identifies a new EZアプリ **Java phase3** edition, with phase2 already available. It describes card exchange based on the previous result and an elimination mode ending when the player falls to second-last place or below. This is a documented runtime-family distinction, not a verified Java version string or a new game title. [GAME Watch's phase3 report](https://game.watch.impress.co.jp/docs/20041013/capk.htm).

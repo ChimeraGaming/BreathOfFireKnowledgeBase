@@ -1,0 +1,71 @@
+[
+  {
+    "id": "BOFIV-117",
+    "subject": "The displayed accuracy predicate excludes equality",
+    "version": "USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Accuracy%20and%20Dodge.md",
+    "observation": "Red Herring's fragment reads u8 accuracy at selected record +0x37. The final complemented sign test and zero-branch caller accept a remainder below the effective threshold; equality fails. Intervening character/status branch bodies are omitted.",
+    "method": "Read the original pinned annotated instructions and caller, including branch delay slots; no game runtime.",
+    "confidence": "High for the visible local comparison",
+    "limitations": [
+      "The initial byte is not proven unchanged across omitted branches.",
+      "No exact random distribution, complete action eligibility or non-USA equivalence established."
+    ],
+    "address": "RAM 0x801DEF60; 0x801DF044-0x801DF068; caller 0x801D9440",
+    "file": "BIN/BATTLE/BTLMOVE.EMI",
+    "offset": "0x16F60",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-118",
+    "subject": "Frequent dodge halves its threshold for the selected enemy's blind state",
+    "version": "USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Accuracy%20and%20Dodge.md",
+    "observation": "Enemy behavior u16 +0xAC mask 0x2000 chooses 70; selected enemy status u16 +0xAE mask 0x0004 shifts it to 35. The visible remainder comparison dodges below the threshold, not at equality. This reads target blind status rather than attacker blind status.",
+    "method": "Read Red Herring's pinned enemy fields, shifts and comparison; no game runtime.",
+    "confidence": "High for the displayed enemy branch",
+    "limitations": [
+      "Other action/status branch bodies are omitted.",
+      "The player-dodge section has no instructions; no equivalent party rule or universal miss probability inferred."
+    ],
+    "address": "RAM 0x801DED60-0x801DEE4C",
+    "file": "BIN/BATTLE/BTLMOVE.EMI",
+    "offset": "0x16D60",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-119",
+    "subject": "The critical roll reads a byte and uses a strict threshold",
+    "version": "USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "source": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Critical%20Hit.md",
+    "observation": "The roll fragment reads selected-work +0x34 with lbu, subtracts it from the modulo-100 remainder and uses bgez for failure. Equality is noncritical. The note's rate/100 wording does not by itself establish generator distribution or independent rolls.",
+    "method": "Read Red Herring's pinned byte load and branch; no game runtime or frame timing test.",
+    "confidence": "High for the local threshold; complete scheduling unverified",
+    "limitations": [
+      "One subsequent register spelling is incomplete in the source; no precise flag-register reconstruction attempted.",
+      "No complete set of critical-eligible actions or regional comparison established."
+    ],
+    "address": "RAM 0x801DF638-0x801DF684",
+    "file": "BIN/BATTLE/BTLMOVE.EMI",
+    "offset": "0x17638",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-120",
+    "subject": "Critical increment instructions disagree with a separate summary and comments",
+    "version": "USA PlayStation notes at f66873128e54f778d429f16bf950e93d4c0e6964",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Critical%20Hit.md",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Formulae/Melee%20Formula.md"
+    ],
+    "observation": "The displayed positive-pending-damage player branch reads u16 attack +0x1E and level +0xA6, then adds 10*(floor(attack/4)+level) to pending +0x0C. The dedicated critical equation agrees; the separate melee equation omits /4 and its comments misdescribe srl as multiplication.",
+    "method": "Compared Red Herring's two pinned equations, annotations, instructions and surrounding branch guards; no game runtime.",
+    "confidence": "High for the visible arithmetic and source disagreement",
+    "limitations": [
+      "Zero/negative pending damage and nonparty attacker paths are incomplete.",
+      "The pending-change store is not a final HP application; overflow and regional/PC equivalence unverified."
+    ],
+    "address": "RAM 0x801D96B4-0x801D9750",
+    "verifiedOn": "2026-12-30"
+  }
+]

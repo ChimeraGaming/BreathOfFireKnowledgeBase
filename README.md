@@ -57,6 +57,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Alltra; quoted mechanics credited to ForteGSOmega; question by bookwormbabe29 | [Historical steal/drop formula discussion](https://gamefaqs.gamespot.com/boards/196818-breath-of-fire-iv/56040099) |
 | Almagest | [Spell Name Update v1.1 release notes](https://almagest712.blogspot.com/2016/12/psx-breath-of-fire-iii-spell-name.html) |
 | Almar's Guides | [Rebuilding the Faerie Village Side Quest](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/faerievillage/), [Breath of Fire Guides and Walkthroughs](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/) |
+| AppGet (catalogue preservation, no individual byline identified); Capcom (credited maker). Its later listing date and catalogue number are not the original launch or a verified client revision. | [Preserved i-appli catalogue No.029338, labeled April 17, 2006](https://appget.com/garake/apps/29338/) |
 | Barack Obama (VG Resource account); Random Talking Bush credited for bsnes-rawpalettes | [Breath of Fire 2 sprite research discussion](https://archive.vg-resource.com/printthread.php?tid=43428) |
 | Ben Siron (writer); James Greene (maintainer); lizardon (preservation uploader); Scribd (host) | [Breath of Fire 2 Handbook, preserved third edition](https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron) |
 | Beto-b4 Dicas de Games (site); individual entry authors not identified | [Beto-b4 master and skill list](https://beto-b4.webnode.com.br/dicas-breath-of-fire-iv/localiza%C3%A7%C3%A3o%20dos%20mestres%20e%20suas%20skills/) |
@@ -216,6 +217,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | second_advent | [gideon's garb: stealing, Charm and changing enemy state](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435), [I'm coming back!: Intelligence and status success formula](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2) |
 | second_advent (research reply); Clankgun72 (question and credit) | [Several questions on the usefulness of the Willpower stat](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708) |
 | spekkio-kun (report and follow-up); boubou666 (technical explanation) | [Original interrupted-motion report and follow-up](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13) |
+| tankMage (writer); RetroMaggedon Gaming (host) | [tankMage's Breath of Fire walkthrough](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/) |
 | u/Creepy_Daikon_3344 (original creator post) | [Breath of Fire III min-max stat spreadsheet](https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing) |
 | u/Ok_Potential359 and discussion participants | [Custom dungeon preview discussion](https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/) |
 | u/Scroutines and discussion participants | [Decompilation and port discussion](https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/) |
@@ -229,6 +231,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ねんね太郎 (report); Capcom (notice and Q&A) | [Preserved closure notice and save-data Q&A](https://www.inside-games.jp/article/2017/07/27/108809.html) |
 | みるきぃ | [Breath of Fire 3 PlayStation any% route](https://gmokiba.amebaownd.com/pages/1974236/page_201806022106) |
 | や | [Preserved Breath of Fire 3 route and battle notes](https://note.com/yakkyun893/n/ncb28701f5928) |
+| スターメイカー / character-making.com (site); individual article byline not established; Capcom (game publisher) | [Character-creation option report](https://www.character-making.com/article/bof6/) |
 | 原孝則 (interview/structure); 御簾納直彦 (writer); 杉浦一徳 and 清川一郎 (interviewees); Social Game Info/gamebiz (publisher) | [EXE client and Android image-selection interview](https://gamebiz.jp/news/157095) |
 | 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html) |
 | 坂本ビス太 (report); Famitsu.com (publication); Capcom (event) | [February event report and prerelease mobile requirements](https://www.famitsu.com/news/201602/04098795.html) |

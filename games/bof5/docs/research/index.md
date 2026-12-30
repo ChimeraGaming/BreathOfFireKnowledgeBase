@@ -48,6 +48,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Interaction triggers](../maps/interactions.md) separate lifts, ladders and teleporter triangles. The [European importer follow-up](../file-formats/text.md#50745) records filename recognition, extra-bank pointer handling and first-copy scene selection. [Laboratory reports](../fairy-colony/index.md#51804) add original poster credits and distinguish separate research progress from an established timing formula.
 
+[Drawing targets and shadows](../graphics/drawing-targets.md) add pointer-unit comparisons, changing storage roles, parity and depth guards, and selected battle-entry copies. Complete native drawing packets and original-frame comparisons remain open.
+
 ## [52503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.

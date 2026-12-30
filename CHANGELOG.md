@@ -2,6 +2,14 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.5 - 2026-12-30
+
+- Expanded III's Fairy Village room limits, clearing stages and worker labels.
+- Added I's Karn fusion consumers and II's encounter selection and population checks.
+- Documented IV's accuracy, dodge and critical-hit branches, including a conflicting source explanation.
+- Added Dragon Quarter's shadow targets, scene-depth guards and battle-entry copies.
+- Expanded VI's equipment, mission rewards and character options, and clarified a later Daifugō catalogue date.
+
 ## 0.3.4 - 2026-12-30
 
 - Search requests a fresh index when the page loads, so older cached data does not keep the previous section numbers.

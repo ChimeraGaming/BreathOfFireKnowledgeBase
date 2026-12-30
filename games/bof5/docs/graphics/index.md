@@ -26,6 +26,8 @@ The [GS transfer and texture-state reference](../file-formats/gs-textures.md) gi
 
 ## [51004] Remaining format work
 
+[Drawing targets and shadows](drawing-targets.md) distinguish framebuffer and texture-pointer units, reused image storage, shadow parity, scene-depth guards and battle-entry copies.
+
 [Motion changes and pose blending](motion.md) identify original live-pose consumers, scratch spans and the port's interrupted-transition cache. Those fields do not define a complete disk skeleton/animation format.
 
 The [save-picture reference](../save-data/pictures.md) follows a concrete framebuffer consumer, its crop/storage units and the port's deferred readback. It keeps native capture comments separate from host resampling and empty-picture fallback.

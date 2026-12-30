@@ -24,6 +24,8 @@ These records credit original authors separately from hosts. Documentary verific
 
 [Skill and transformation references](../combat/skills-and-transformation.md) separate six solo skills from eight multiplayer characters, published chain thresholds and a dated transformation-duration claim.
 
+[Equipment and mission rewards](../combat/equipment-and-rewards.md) add dated costume, multiplayer progression and additional-reward observations without inferring item structures or final-service rules.
+
 <!-- findings -->
 
 ## [62503] Research gaps

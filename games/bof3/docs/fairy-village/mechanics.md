@@ -138,3 +138,45 @@ The same cell handler opens the management-event mode at integer cell `(63, 14)`
 The report groups deaths in pages of seven, joins in pages of twenty, and other updates in pages of eight. A high bit on a death-list index selects the expedition-failure explanation; an unmarked index selects food shortage. These flags explain the source's `index | 0x80` write on exploration loss. [Source: report handlers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c).
 
 Report rendering, input handling and graphics are separate source relationships from the state calculations documented here.
+
+## [31836] Room capacity follows the village area
+
+The management menu reads `g_FairyAreaRoomLimits[area_id - 175]`. Its first eleven bytes give the usable room count for areas 175 through 185. Combining that table with the [entry selector](entry-and-story.md#31815) gives the following sequence. The flag column assumes ordinary construction progression; a count of set flags is not the entry formula. [Room-limit table][room-limits], [area identifiers][village-areas], [entry scan][village-entry].
+
+| Village area | Highest construction flag | Completed step | Usable rooms |
+| ---: | ---: | --- | ---: |
+| 175 | None | Initial state | 1 |
+| 176 | 246 | Clear | 1 |
+| 177 | 247 | Build | 2 |
+| 178 | 248 | Build | 3 |
+| 179 | 249 | Clear | 3 |
+| 180 | 250 | Build | 4 |
+| 181 | 251 | Build | 5 |
+| 182 | 252 | Clear | 5 |
+| 183 | 253 | Build | 6 |
+| 184 | 254 | Build | 7 |
+| 185 | 255 | Build | 8 |
+
+Each clearing stage leaves the room count unchanged. The following build stages add rooms in groups of two, two and three. The initial room plus seven additions gives eight usable rooms. These counts come from the selected area, rather than a direct culture-level calculation. [Construction-stage consumer][construction-stages], [room-limit table][room-limits].
+
+`Fairy_DrawOverview` darkens zero-based cells at or beyond this limit. `Fairy_Commu01PickCell` refuses room selection above it, and `Fairy_MoveJob` applies the same limit to its one-based assignment target. The move helper separately refuses a room with exactly three assigned active workers. Rendering a room, opening its settings and moving a fairy therefore share the area limit. These inspected checks do not establish how malformed edited states behave. [Room rendering][room-drawing], [selection gate][room-selection], [assignment gate][room-assignment].
+
+The declaration has a twelfth byte, zero, but the checked entry scan selects only areas 175 through 185. The next numeric area, 186, is named `AREA_ID_LOOP_ELEVATOR`; that trailing byte is not evidence of an eleventh construction stage or an additional village room. [Table][room-limits], [area identifiers][village-areas].
+
+RRPG's Japanese [community guide][rrpg-community] also describes eight rooms and at most three workers per room. That player reference supports the broad limits; it does not verify the US table against a Japanese or PSP executable.
+
+## [31837] Clear and build labels use area state
+
+`Fairy_StartJobs` selects the clear workers' fixed message ID `0xCD` from area 182 onward. Before that, it chooses among IDs `0xB6..0xBB`. Build workers use fixed ID `0xCE` in areas 175, 178, 181 and 185; other village stages use IDs `0xBC..0xC1`. Those four fixed-label stages match the initial state, the two completed intermediate building groups and the final eight-room state. [Worker label selection][construction-labels], [area identifiers][village-areas].
+
+This is a dialogue selector, not a work-counter update or an assignment ban. The separate [post-battle routine](#31832) decides whether clear or build workers advance the current unfinished stage. The original message text was not inspected, so the IDs above are not presented as translated promises about completed work. These source observations remain scoped to the pinned USA PlayStation reconstruction; regional and PSP behavior is unresolved.
+
+[room-limits]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L863-L864
+[village-areas]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h#L190-L201
+[village-entry]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c#L32-L50
+[construction-stages]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c#L105-L148
+[room-drawing]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L800-L823
+[room-selection]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L74-L85
+[room-assignment]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1250-L1285
+[construction-labels]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L121-L150
+[rrpg-community]: https://rrpg.jp/breath_of_fire_3/community.html

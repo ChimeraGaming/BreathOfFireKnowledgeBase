@@ -1,0 +1,119 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Room-count bytes for the eleven named village areas, plus the final zero byte; unrelated roster rows were not reproduced.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read actual room-cell selection, dark-cell rendering and assignment-commit consumers of the area limit.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read clear/build actor message selectors and the separate saved-job scan.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Resolved the actual area identifiers and the next numeric area 186; this is an area ID enum, not a disc-offset list.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked the existing highest-flag entry scan to connect room counts to selected areas; no duplicate entry finding added.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked first-unfinished construction flags and clear/build stage choices to connect the room table to completed actions.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific source by Raúl Correia and contributors; static reading only"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/community.html",
+    "result": "Accessible original guide inspected",
+    "statusCode": null,
+    "reason": "RRPG gives eight rooms, three workers per room and a menu-to-building room-layout table. Only the broad limits are compared; no Japanese executable equivalence or complete roster was inferred.",
+    "checkedOn": "2026-12-30",
+    "method": "Read original page, overview and room-layout explanation"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/3057648-fairy-village.html",
+    "result": "Original guide access blocked",
+    "statusCode": 403,
+    "reason": "VegasDave guide listing appeared in search results; direct web open failed and an independent HTTP request returned 403. Search excerpts about room order were not treated as a reviewed guide or new finding. RRPG and pinned original source were readable alternatives.",
+    "checkedOn": "2026-12-30",
+    "method": "Search discovery, direct web open and independent HTTP retry"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3740",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3740",
+    "result": "Direct page inaccessible",
+    "statusCode": null,
+    "reason": "Solar_God guide was indexed in results but direct access failed. Indexed text was not treated as a full original-guide review; source and RRPG alternatives were read.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web open after search discovery"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/75414",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/75414",
+    "result": "Direct page inaccessible",
+    "statusCode": null,
+    "reason": "Direct access to the previously identified guide failed in this check; no new player claim was promoted from search excerpts.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web open; readable RRPG alternative"
+  },
+  {
+    "originalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "result": "Preserved catalogue rechecked",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese room, tile and map-editor searches reidentified Kyrios's list, whose III entry credits XtraT beside a Modding Tool link. The catalogue does not demonstrate map editing, identify XtraT as the tool creator or establish another editor. NGPlus is the preservation host.",
+    "checkedOn": "2026-12-30",
+    "method": "Read original preserved post and follow its III link"
+  },
+  {
+    "originalUrl": "https://www.gamefaqs.com/boards/196817-breath-of-fire-iii/73895724",
+    "canonicalUrl": null,
+    "result": "Linked original discussion inaccessible",
+    "statusCode": null,
+    "reason": "Following the preserved NGPlus link failed; a resolved modern canonical destination and actual map-editing support were not established in this attempt.",
+    "checkedOn": "2026-12-30",
+    "method": "Followed catalogue link; no downloads or tool execution"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/area.h",
+    "canonicalUrl": null,
+    "result": "Incorrect source-path guess returned 404",
+    "statusCode": 404,
+    "reason": "This guessed header path was absent at the pin. Repository tree and include tracing resolved include/area/map.h, which contains the actual village area IDs. This is not evidence that the area definitions or project disappeared.",
+    "checkedOn": "2026-12-30",
+    "method": "Commit-specific file request followed by repository-tree lookup"
+  }
+]

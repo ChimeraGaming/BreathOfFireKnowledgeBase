@@ -1,0 +1,30 @@
+[
+  {
+    "id": "bof6-character-setup",
+    "name": "Character-creation option report",
+    "author": "スターメイカー / character-making.com (site); individual article byline not established; Capcom (game publisher)",
+    "originalUrl": "https://www.character-making.com/article/bof6/",
+    "canonicalUrl": "https://www.character-making.com/article/bof6/",
+    "category": "Game-system and contemporary references",
+    "versions": [
+      "Article dated March 2, 2016; updated December 6, 2020; client revision unidentified"
+    ],
+    "platforms": ["Windows", "Android"],
+    "description": "Reports character-creation options and name restrictions; its browser-delivery label is kept separate from the developer's EXE explanation.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2020-12-06",
+    "license": "Article and linked images retain their respective rights; no reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.character-making.com/article/bof6/",
+    "limitations": [
+      "Page dates are not client version identifiers, and option counts are not a recovered data layout.",
+      "No independent test, complete platform comparison or original requirement notice.",
+      "PC-browser wording conflicts with a developer's EXE statement and is not adopted."
+    ],
+    "related": ["bof6-client-interview", "bof6-play"],
+    "evidence": ["https://www.character-making.com/article/bof6/"],
+    "verifiedOn": "2026-12-30"
+  }
+]

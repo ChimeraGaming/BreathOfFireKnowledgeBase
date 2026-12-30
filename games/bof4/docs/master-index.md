@@ -10,6 +10,8 @@ Further references: [40740 Text banks](file-formats/text.md), [40940 Steps and c
 
 [41230 Healing amounts and dragon state](combat/healing.md) separates field and battle readers, profile widths, signed sequela rounding and provisional state masks.
 
+[41250 Accuracy, dodge and critical hits](combat/hits-and-criticals.md) separates strict roll comparisons, target blind status and pending critical damage, preserving a disagreement between the original notes' equation, comments and instructions.
+
 ## Not yet covered
 
 A full walkthrough, equipment/enemy catalogs, complete master rewards/prerequisites, fishing, dragon forms, complete Fairy Village jobs and event/AI documentation are not yet consolidated here. Existing technical foundations and their gaps are listed in [research](research/index.md).

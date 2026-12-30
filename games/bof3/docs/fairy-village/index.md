@@ -24,6 +24,8 @@ The [casino reference](casino.md) follows the saved payout selector, both multip
 
 [Entry and story state](entry-and-story.md) follows the flower-ring prompt, Tiara item use, village-area selection and childhood scenario flags. [Nickname answer paths](jobs-and-names.md#31868) distinguish service cancellation, target selection and confirmation.
 
+[Room availability](mechanics.md#31836) connects all eleven village areas to the eight usable rooms and separates clearing from room construction. [Worker message selectors](mechanics.md#31837) use area state separately from the construction counter.
+
 ## [31802] Mechanics research queue
 
 | Research group | Questions to trace |

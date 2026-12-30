@@ -35,6 +35,8 @@ The optional balance generator separately locates the Bo/Ox comparisons in field
 
 The source identifies a separate battle ability-slot table at CPU $83:CB8B: Ryu uses dragons, Gobi fish forms, Karn fusions and Mogu Dig; the other entries use magic. The optional BofDeMoguMagic hook replaces Mogu's command route. An added spell list therefore does not by itself describe Mogu's retail battle command. [Command-table explanation and hook](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L449).
 
+The [Karn fusion reference](fusions.md) separates stored form numbers, battle/field data, member dispatch and the original Shin woods gate from the optional order change.
+
 The level-up message is another separate consumer. The source identifies original CPU $83:D4A1 as naming new spells only for Nina and Deis through tables at $8B:BDEC. Its optional replacement searches altered character lists instead. A message announcing a spell and the menu deciding whether it is learned are distinct paths. [BofDeLearnMsg](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_debalance.c#L462).
 
 ## [11234] Original status thresholds versus rebalance values

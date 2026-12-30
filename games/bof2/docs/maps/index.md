@@ -28,11 +28,13 @@ No map rendering or proprietary asset extraction was performed here. This chapte
 
 ## [20903] Encounter links
 
-The USA catalogue confirms 64 zone-formation rows at `0x55668-0x55868`, each containing eight one-byte formation IDs. Formations at `0x57DF0-0x584F0` have seven bytes: a mould byte, five enemy IDs and a terminator. The map-to-zone bytes and encounter-rate table retain probable confidence. [ROM map, Enemies, formations, encounters](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
+The USA catalogue confirms 64 zone-formation rows at `0x55668-0x55868`, each containing eight one-byte formation IDs, and seven-byte formations at `0x57DF0-0x584F0`. Its description of a mould byte, five IDs and a terminator is narrower than the [original random loader](formation-selection.md#20954), which tests six candidate cells after the first byte and skips $FF without terminating. The map-to-zone bytes and encounter-rate table retain the catalogue's probable confidence. [ROM map, Enemies, formations, encounters](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/docs/reference/rom-map.md).
 
 Omquark's `Bof2Util.lua` reads map state near RAM `0x7E0C99`, coordinates at `0x7E0D39/0x7E0D3B`, and ROM formation/enemy data for an encounter overlay. Its overworld formation base is `0xC55660`, differing from the later catalogue's `0xC55668`. The [original lookup instructions](encounters.md#20921) explain the difference: the former base uses the nonzero zone ID directly, while the catalogue starts with zone 1's complete row. This is a source-level reconciliation, not a runtime overlay test. [Lua source](https://github.com/Omquark/RandomStuff/blob/7e56cae5d5d83224a6fedf64895cb0e6cbbd4d8b/Bof2Util.lua).
 
 The separate [step-rate consumers](encounter-steps.md) trace eligibility, counted checks, rate profiles, accessory/Smoke priority, overworld level metadata and a staged battle request. A profile byte and a formation slot belong to different parts of the process.
+
+The [formation-selection reference](formation-selection.md) follows inclusive slot weights, scene-row arithmetic and candidate thresholds. Accepted enemies are packed into live work records, so a candidate-table position is not necessarily a live enemy slot.
 
 The Lua also includes RNG locking and writes emulator memory. It should not be described as a purely read-only viewer.
 

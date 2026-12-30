@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bof1-tankmage-walkthrough",
+    "name": "tankMage's Breath of Fire walkthrough",
+    "author": "tankMage (writer); RetroMaggedon Gaming (host)",
+    "originalUrl": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "canonicalUrl": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "category": "Player guide",
+    "versions": ["SNES version used by the author; GBA guidance with explicit differences; exact regional input unstated"],
+    "platforms": ["SNES", "Game Boy Advance"],
+    "description": "August 2022 walkthrough with selected Karn-fusion acquisition and forest-route guidance. The introduction uses SNES names and warns of GBA name and reward differences.",
+    "verification": "partial",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "No reuse license established for the guide, images or linked references.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "limitations": [
+      "Introduction and selected Karn-fusion/forest passages inspected; the full walkthrough was not verified.",
+      "August 2022 is the displayed author date, not an established exact last-update date.",
+      "The author expresses uncertainty about fusion stat inputs; those statements are not a verified formula.",
+      "No screenshots, gameplay or regional/GBA equivalence were tested."
+    ],
+    "related": ["bof1-snes-recomp"],
+    "verifiedOn": "2026-12-30",
+    "evidence": ["https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/"]
+  }
+]

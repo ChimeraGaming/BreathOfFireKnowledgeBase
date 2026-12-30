@@ -1,0 +1,34 @@
+# [61220] Equipment and Mission Rewards
+
+These are dated Japanese test and interview observations, without recovered item records or reward formulas.
+
+## [61221] Costumes affect appearance and parameters
+
+箭本進一's February 2016 test report describes eight costume positions and parameter changes from equipment. 清川一郎's July interview discusses a newer costume summon; 笹本勇人's accompanying explanation identifies friend-point pulls and randomized costume parameters. Neither provides slot IDs or a roll table. [February report][play], [July interview][july].
+
+## [61222] Multiplayer has a different progression trade-off
+
+The February report describes automatic party formation from the town mission board. Its multiplayer caption says missions cost no stamina but award no experience, while supplying weapon crafting/evolution materials. This is the reported test behavior, not every later mission's reward policy. [Mission section and caption][play].
+
+## [61223] Additional rewards are visible purchases
+
+The same report distinguishes additional reward slots 1/2, exchanged for 竜結晶 after viewing their contents, from ordinary rewards. That does not establish price, drop odds or a guarantee that either slot can be purchased independently. [Reward caption][play].
+
+## [61224] Character setup is a separate report
+
+The character-making.com article, hosted by スターメイカー, is dated March 2, 2016 and updated December 6, 2020. It lists these creation options:
+
+| Option | Reported choice |
+| --- | --- |
+| Face/expression | 5 per gender; eye color follows the face |
+| Hairstyle | 8 per gender; color follows the style, with one extra color for style 1 |
+| Voice | 5 per gender |
+| Name | At most 12 characters; duplicates disallowed |
+
+These are the site's descriptions, without an identified client revision or individual article byline. They do not establish a 12-byte storage field or options in every platform/build. The article's PC-browser label conflicts with the [developer's EXE explanation](../technical/client-and-requirements.md#60611); it is not adopted here. [Character-creation article][creation].
+
+[Combat and missions](index.md) | [Selected updates](../versions/updates.md) | [Village](../village/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
+
+[play]: https://www.4gamer.net/games/227/G022777/20160224048/
+[july]: https://games.app-liv.jp/archives/153084/
+[creation]: https://www.character-making.com/article/bof6/

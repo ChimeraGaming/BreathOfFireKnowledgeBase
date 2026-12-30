@@ -1,0 +1,51 @@
+[
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read commit-specific source and callers reconstructed by Raúl Correia and contributors; compare tables, identifiers, comparisons and stage selectors. Source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-034",
+    "subject": "Village area selects room capacity consistently across rendering and management gates",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L863-L864",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h#L190-L201",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/worldmap/world_map_run_fairy_entry.c#L32-L50",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c#L105-L148",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L74-L85",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L800-L823",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu01/07/fairy_scene.c#L1250-L1285",
+      "https://rrpg.jp/breath_of_fire_3/community.html"
+    ],
+    "observation": "g_FairyAreaRoomLimits is indexed by area_id minus 175. Areas 175 through 185 allow 1,1,2,3,3,4,5,5,6,7,8 rooms. Combined with the highest-set construction-flag entry scan, clearing flags 246, 249 and 252 change area without adding a room; the seven build stages add rooms in groups of 2, 2 and 3. Fairy_DrawOverview darkens zero-based cells at or beyond the limit, Fairy_Commu01PickCell refuses one-based room selections above it, and Fairy_MoveJob applies that limit plus a separate equality-to-three occupancy check. The table has a final zero byte, but the next numeric area 186 is named LOOP_ELEVATOR and is outside the checked village entry range. RRPG separately describes eight rooms and three workers per room without establishing regional binary equivalence.",
+    "file": "src/overlays/commu/commu01/07/fairy_scene.c",
+    "function": "Fairy_DrawOverview; Fairy_Commu01PickCell; Fairy_MoveJob; WorldMap_RunFairyEntry",
+    "limitations": [
+      "No original game, save, map or message bank was loaded.",
+      "The flag-to-stage sequence assumes ordinary construction progression; the entry scan uses the highest set flag, not a set-bit count.",
+      "The equality-to-three occupancy guard is not evidence of complete validation of edited states.",
+      "RRPG is a Japanese player reference, not inspection of a Japanese executable; other regions and PSP remain unverified."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read commit-specific source and callers reconstructed by Raúl Correia and contributors; compare tables, identifiers, comparisons and stage selectors. Source interpretation only.",
+    "confidence": "High for inspected source; no independent retail reproduction",
+    "verifiedOn": "2026-12-30",
+    "id": "FAIRY-035",
+    "subject": "Clear and build worker messages use area selectors separately from construction progress",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_jobs.c#L121-L150",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/map.h#L190-L201",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L863-L864",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/state/mode/game_scenario_dispatch.c#L105-L148"
+    ],
+    "observation": "Fairy_StartJobs gives clear workers message 0xCD from area 182 onward, otherwise a folded three-bit draw selects 0xB6 through 0xBB. Build workers get 0xCE in areas 175, 178, 181 and 185, otherwise the draw selects 0xBC through 0xC1. These fixed build-label areas coincide with the initial state and the completed two-room, two-room and three-room construction groups. This routine chooses actor messages; Game_UpdatePostBattleProgress separately scans the first unfinished flag and advances its counter only with workers in the required assignment.",
+    "file": "src/overlays/commu/commu00/00/fairy_jobs.c",
+    "function": "Fairy_StartJobs; Game_UpdatePostBattleProgress",
+    "limitations": [
+      "No original message bank was read, so the numeric message selectors are not translated dialogue claims.",
+      "The label branches do not themselves prohibit clear/build assignments or increment the construction counter.",
+      "No original-game timing or outcome was reproduced; regional PlayStation and PSP behavior remains unverified."
+    ]
+  }
+]
