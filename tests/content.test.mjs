@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import {root, gameRoot, readJSON, readGameJSON, walk, resources, findings} from '../scripts/lib.mjs';
+import {root, gameRoot, readJSON, readGameJSON, walk, resources, findings, markdown} from '../scripts/lib.mjs';
 import {isCalendarDate, isHTTPURL, validateData, validateDocumentation, validateReferences, validateSourceLinks, hasHTMLTags, validateRepository} from '../scripts/validate.mjs';
 
 const candidateFiles = (await walk(path.join(gameRoot, 'data/research'), '.json')).filter(file => path.basename(file).startsWith('candidates-'));
@@ -16,6 +16,15 @@ const baseline = {
   candidates:(await Promise.all(candidateFiles.map(async file => JSON.parse((await fs.readFile(file, 'utf8')).replace(/^\uFEFF/, ''))))).flat(),
 };
 const clone = () => structuredClone(baseline);
+
+test('wide code examples provide keyboard focus and distinct accessible names',()=>{
+  const html=markdown('/guide/','https://github.com/example/guide').render('```text\ncommand <input>\n```\n\n    another command\n',{});
+  const blocks=[...html.matchAll(/<pre([^>]*)>/g)].map(match=>match[1]);
+  assert.equal(blocks.length,2);
+  for(const block of blocks){assert.match(block,/tabindex="0"/);assert.match(block,/role="region"/);}
+  assert.match(blocks[0],/aria-label="Code example 1"/);assert.match(blocks[1],/aria-label="Code example 2"/);
+  assert.match(html,/command &lt;input&gt;/);
+});
 
 test('calendar and URL validation rejects impossible dates and unsafe source URLs', () => {
   for (const value of ['2024-02-29', '2000-02-29', '2026-12-30']) assert.equal(isCalendarDate(value), true, value);

@@ -1,6 +1,6 @@
 # [0000] Introduction
 
-A source-linked reference for Breath of Fire III, maintained by ChimeraGaming. Find existing research, compare tools, and follow version-specific evidence. This foundation covers inspected resources and research entry points. The long-term goal includes player databases, map inspection, and a faithful Fairy Village reconstruction.
+Guides, tools and technical notes for Breath of Fire III, maintained by ChimeraGaming. Browse player references, compare existing projects, or look up game formats and mechanics. Technical notes name their sources and game versions. Map inspection and a faithful Fairy Village reconstruction are longer-term goals.
 
 ## [0001] Guide index
 

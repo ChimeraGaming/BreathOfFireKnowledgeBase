@@ -12,18 +12,6 @@ Guides, technical research, tools, and community resources for the Breath of Fir
 
 The III guide covers existing projects, game versions, modding tools, maps, and Fairy Village research. It includes numbered chapters, search, and source references.
 
-## Run locally
-
-Install Node.js 24, then run:
-
-```text
-npm ci
-npm run build
-npm run serve
-```
-
-Run `npm test` to check the build, data, and links. See [CONTRIBUTING.md](CONTRIBUTING.md) for browser tests and research guidelines.
-
 [GitHub Pages address](https://chimeragaming.github.io/BreathOfFireKnowledgeBase/) - not published yet.
 
 ## Credits and license
@@ -31,3 +19,5 @@ Run `npm test` to check the build, data, and links. See [CONTRIBUTING.md](CONTRI
 Maintained by ChimeraGaming. Original researchers and developers are credited in the [resource directory](games/bof3/docs/resources/index.md).
 
 Original code is MIT; documentation is CC BY 4.0. See [LICENSE](LICENSE). This is an unofficial project. Breath of Fire belongs to Capcom. No game files are included.
+
+[Contributing](CONTRIBUTING.md)

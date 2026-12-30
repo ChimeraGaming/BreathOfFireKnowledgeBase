@@ -1,6 +1,6 @@
 # [2560] Research and Inspector Validation
 
-This continuation expands the initial guide with source-traced village mechanics, map and engine formats, player chapters, and read-only inspectors. Sources retain their game/version scope. Synthetic tests do not establish original-game compatibility.
+This update adds village mechanics from the recovered code, map and engine formats, player chapters, and read-only inspectors. Each technical note identifies its game version and source. Tests with constructed files do not establish compatibility with original game files.
 
 ## [2561] Research delivered
 
@@ -14,7 +14,7 @@ The repository checks build the site and validate schemas, identifiers, chapter 
 
 The EMI suite covers directory and payload bounds, endian reads, alignment, unsupported versions, short and zero-size entries, typed-array slices, deterministic mutation, every truncated fixture prefix and CLI preservation. The village suites cover exact formats, frame headers, checksum vectors, raw field interpretation, unusual states, explicit releases and preservation. Browser file wrappers reject invalid sizes before reading data.
 
-The final local `npm test` run passed **50 tests, with zero failures or skips**. It built the five-game index and 43 III pages, validated 47 resources, 14 releases, 55 findings and 102 candidate checks, and checked 263 source links plus 3,440 output references across 45 HTML files. The earlier [foundation report](validation.md) preserves its original 45-browser-test snapshot; it does not stand in for tests of these new interfaces.
+The local `npm test` run passed **51 tests, with zero failures or skips**. It built the five-game index and 43 III pages, validated 47 resources, 14 releases, 55 findings and 102 candidate checks, and checked 263 source links plus 3,440 output references across 45 HTML files. The earlier [foundation report](validation.md) preserves its original 45-browser-test snapshot.
 
 ## [2563] External availability
 
@@ -24,9 +24,11 @@ The checker never deletes documentation or retrieves audio payload URLs. Its raw
 
 ## [2564] Publication and browser checks
 
-GitHub Pages was configured through its API for workflow deployment. Publication follows the checked source commit and the workflow result. No desktop or computer-use control is needed for this process. New browser tests use synthetic in-memory files and test the inspectors without uploading them. They are run by GitHub Actions rather than controlling the user's browser.
+GitHub Pages is configured for workflow deployment. The [first CI run](https://github.com/ChimeraGaming/BreathOfFireKnowledgeBase/actions/runs/52683555610) passed 51 browser cases and failed four mobile accessibility checks because wide command examples could not receive keyboard focus. Deployment was correctly skipped.
 
-Deployment and browser results are recorded after the remote workflow completes. A configuration response alone does not prove that a site has deployed successfully.
+Code examples now have keyboard focus and named scroll regions. A regression test checks the generated markup. The full local headless browser suite then passed **55 tests, with zero failures, skips or flaky cases**, on 2026-12-30 at 05:09 UTC. It covered Chromium, Firefox, WebKit and two mobile configurations, including both inspectors and their no-upload checks. No personal Chrome profile was used.
+
+The next authorized push runs these checks again before deployment. Original-game compatibility still requires original-file tests.
 
 ## [2565] Remaining validation gates
 

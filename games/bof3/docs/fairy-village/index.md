@@ -28,7 +28,7 @@ Each conclusion needs a function/table locator, a scoped version, an explanation
 
 ## [1818] Technical research
 
-Read the [mechanics trace](mechanics.md), [saved state layout](state.md), and [read-only state inspector](../tools/village-inspector.md) for the source-backed work completed so far.
+Read the [mechanics](mechanics.md), [saved state layout](state.md), and [read-only state inspector](../tools/village-inspector.md) for the details documented so far.
 
 Source inspection is useful before running experiments, but function names alone do not prove semantics. For each candidate function: identify callers, state fields, constants, random inputs, and save serialization; then compare the predicted result against the same release in a controlled test. Preserve uncertain field names and units as uncertain.
 

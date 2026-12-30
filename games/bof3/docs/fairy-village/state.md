@@ -134,7 +134,7 @@ const report = inspectVillageState(userSuppliedBytes, {
 
 The report includes food separately from active population, counters, raw job/room records, and five-byte name arrays without text decoding. Its checksum result compares the stored halfword with the source-defined byte sum. A mismatch becomes a warning so corrupted state can be inspected without changing it. [Source: checksum construction](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_save_slots.c#L52-L113), [load comparison](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_load_game.c).
 
-The inspector preserves unusual values and warns about normal gameplay limits. For example, 21 active records are reported as 21, with a warning about the normal 20-fairy upkeep limit; it does not discard validly bounded rows from the 60-record representation. Raw bytes are evidence, and semantic warnings are a separate layer.
+The inspector keeps unusual values and warns about normal gameplay limits. For example, it reports 21 active records as 21, with a warning about the normal 20-fairy upkeep limit. All 60 records remain in the report.
 
 ## [1851] Inspector validation
 

@@ -142,7 +142,7 @@ Subsections use unused IDs inside the chapter block, such as `1801` through `182
 
 ## Writing and interface standards
 
-Keep README files short and human. Use simple status text such as "Not yet started" or "In progress". Avoid phrases such as "unaudited coordination scope" in reader-facing summaries. The root README is a game index; game READMEs are brief entry points with useful links. Keep detailed research methods, evidence classes and limitations in the relevant technical documentation.
+Keep README files short and human. Use simple status text such as "Not yet started" or "In progress". Avoid phrases such as "unaudited coordination scope" in reader-facing summaries. The root README is a game index; game READMEs are brief entry points with useful links. Keep setup and testing commands in CONTRIBUTING.md, not a "Run locally" section in the root README. Keep detailed research methods, evidence classes and limitations in the relevant technical documentation. Use ordinary words and short, direct sentences. Remove slogans, canned transitions and promotional wording. Explain technical terms when needed. Preserve original wording inside quotations and original link URLs.
 
 Use plain English, precise technical vocabulary, concise headings, useful tables, and complete explanations when complexity requires them. Define unfamiliar terminology. Supply actual dependency names and checked commands instead of vague setup instructions. Keep README practical and avoid duplicating the whole website.
 
@@ -206,7 +206,7 @@ Report tests actually executed, pass/fail counts, skipped checks with reasons, a
 
 Use semantic versioning for meaningful milestones; the initial foundation is `0.1.0`. Do not bump the public version for every minor correction. Maintain a readable changelog under Added, Changed, Fixed, Removed, Research, and Documentation where applicable. Record significant discoveries with real dates, not invented milestones.
 
-Use focused commits with imperative, specific messages. Keep generated output out of source commits unless an established workflow explicitly requires it. Do not commit or push when the session has not authorized it. Preserve attribution in adapted work and describe validation in proposed changes.
+Use focused commits with imperative, specific messages. Keep generated output out of source commits unless an established workflow explicitly requires it. Commits use the user's ChimeraGaming identity. Do not change the author identity or add co-authors. Push or publish only when the user has explicitly authorized it for the current work. A request to continue or finish work is not, by itself, permission to push. Complete the checks before an authorized push. Preserve attribution in adapted work and describe validation in proposed changes.
 
 A task is done when the requested scope exists, relevant research and verification are complete, claims are sourced, tests ran, documentation is current, existing functionality is preserved, limitations are disclosed, no invented data or unnecessary placeholders remain, and the result follows this design and remains maintainable. A bounded initial audit must disclose outstanding research rather than claim the long-term vision is complete.
 

@@ -28,6 +28,13 @@ export async function findings() {
 }
 export function markdown(base, repository) {
   const md = new MarkdownIt({html:true, linkify:false, typographer:false});
+  for(const rule of ['fence','code_block']){
+    const render=md.renderer.rules[rule];
+    md.renderer.rules[rule]=(tokens,index,options,env,self)=>{
+      env.codeExample=(env.codeExample??0)+1;
+      return render(tokens,index,options,env,self).replace('<pre>',`<pre tabindex="0" role="region" aria-label="Code example ${env.codeExample}">`);
+    };
+  }
   md.renderer.rules.table_open = () => '<div class="table-scroll" tabindex="0" role="region" aria-label="Reference table"><table>\n';
   md.renderer.rules.table_close = () => '</table></div>\n';
   const defaultLink = md.renderer.rules.link_open ?? ((tokens, idx, options, env, self) => self.renderToken(tokens, idx, options));
