@@ -131,6 +131,8 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 游民部落 (credited byline); Sina Games (host) | [Chinese PC launch reports](https://games.sina.com.cn/newgames/0105/05295149.shtml) |
 <!-- credits:end -->
 
+Red Herring's [IV editor credits](https://glitch-in-the-herring.github.io/bof4-save-editor/) name ZC_Liu's III Secrets FAQ and IV Enemy and Information Guide as hidden-stat references.
+
 A I e x (Alex Eagleson) wrote the printed guide used as a [layout reference](https://i.redd.it/ft55zfzw5x341.jpg). Its image and text are not included in this project.
 
 Full source and license records: [I](games/bof1/docs/resources/index.md), [II](games/bof2/docs/resources/index.md), [III](games/bof3/docs/resources/index.md), [IV](games/bof4/docs/resources/index.md), [Dragon Quarter](games/bof5/docs/resources/index.md).
