@@ -1,6 +1,8 @@
 # Breath of Fire Knowledge Base
 
-Technical documentation and references for the five Breath of Fire games. Research is in progress.
+Technical documentation and references for the Breath of Fire series. Research is in progress.
+
+[Website](https://chimeragaming.github.io/BreathOfFireKnowledgeBase/)
 
 | Game | Status | Documentation |
 | --- | --- | --- |
@@ -9,10 +11,18 @@ Technical documentation and references for the five Breath of Fire games. Resear
 | Breath of Fire III | In progress | [Open guide](games/bof3/README.md) |
 | Breath of Fire IV | In progress | [Open guide](games/bof4/README.md) |
 | Breath of Fire V: Dragon Quarter | In progress | [Open guide](games/bof5/README.md) |
+| Breath of Fire VI | In progress | [Open guide](games/bof6/README.md) |
 
-Each guide brings together technical notes, game versions, existing projects and source references.
+---
 
-[Website](https://chimeragaming.github.io/BreathOfFireKnowledgeBase/)
+## Other official Breath of Fire games
+
+<!-- other-games:start -->
+- [Breath of Daifugō](docs/other-games.md) - A daifugō card game featuring the IV cast, released by Capcom for three Japanese mobile services in 2003.
+- [Breath of Fire: Ryū no Tsurishi](docs/other-games.md) - A standalone fishing game with 34 fish species, Manillo trading and collection records.
+- [Breath of Fire IV: Honō no Ken to Kaze no Mahō](docs/other-games.md) - A mobile action RPG with a new episode starring Ryu and Nina across five dungeons.
+- [Breath of Fire IV: Yōsei-tachi to Hikari no Kagi](docs/other-games.md) - A sequel to the mobile action RPG, combining dungeon exploration with fairy-town development.
+<!-- other-games:end -->
 
 ## Map editors
 
@@ -24,6 +34,7 @@ Each guide brings together technical notes, game versions, existing projects and
 | Breath of Fire III | [BOF3 Tools / Studio](https://github.com/raulcorreia7/bof3-tools) | By Raúl Correia and contributors, for USA PlayStation SLUS-00422. Edits terrain heights, cell codes, tiles and actor placements through project and output files. |
 | Breath of Fire IV | [bof4-recomp field editor](https://github.com/plaught-armor/bof4-recomp) | By plaught-armor, using USA SLUS-01324 data. Edits existing cells, heights, tiles, textures and exits inside the native port; saves changes as .edit files. |
 | Breath of Fire V: Dragon Quarter | Still looking | No map editor documented yet. |
+| Breath of Fire VI | Still looking | No map editor documented yet. |
 <!-- map-editors:end -->
 
 Tool support depends on the game version. Follow each guide for source details and limitations.
@@ -52,16 +63,20 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Brisma (Manuel Valentino) | [Brisma's Breath of Fire III translation tool](https://github.com/brisma/bof3-translation-tool) |
 | CRHack; hacking/tools by kipy; full team on patch page | [CRHack French translation](https://traf.romhack.org/?aff=coms&p=patchs&pid=602) |
 | Cameron Hamm; RPGFan (publisher) | [Breath of Fire III review and Skill Ink account](https://www.rpgfan.com/review/breath-of-fire-iii/) |
-| Capcom | [Capcom Japanese Breath of Fire III product page](https://www.capcom-games.com/product/ja-jp/breathoffire3/) |
+| Capcom | [Capcom Online Games launch announcement](https://www.4gamer.net/games/227/G022777/20160809064/), [Capcom Japanese Breath of Fire III product page](https://www.capcom-games.com/product/ja-jp/breathoffire3/) |
 | Capcom (series history); Famitsu.com (publication) | [Capcom series history carried by Famitsu](https://www.famitsu.com/news/201508/13085819.html) |
 | Capcom and GOG | [Breath of Fire IV on GOG](https://www.gog.com/en/game/breath_of_fire_iv), [Breath of Fire IV on Steam](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/) |
+| Capcom, original publisher catalogue; preserved by Internet Archive. Capture date is not a release date. | [Capcom's Dragon Fisherman product catalogue, archived March 25, 2010](https://web.archive.org/web/20100325172524id_/http://www.capcom.co.jp/keitai/sport/sport08.html) |
+| Capcom, original publisher catalogue; preserved by Internet Archive. Lists DoCoMo, au and SoftBank versions. | [Capcom's action RPG product catalogue, archived March 25, 2010](https://web.archive.org/web/20100325165049id_/http://www.capcom.co.jp/keitai/action/action37.html) |
 | Capcom; Capkel | [North American PSP digital-release announcement](https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn) |
+| Chihiro (report); Capcom (announcement) | [2015 target and setting descriptions](https://www.4gamer.net/games/227/G022777/20150320016/), [iOS service launch report](https://www.4gamer.net/games/227/G022777/20160712059/) |
 | ChimeraGaming | [Pixel Navigator Android maps and live tracking](https://github.com/ChimeraGaming/PixelNavigator), [Pixel Navigator: Breath of Fire GBA research](https://github.com/ChimeraGaming/PixelNavigator), [Pixel Navigator: Breath of Fire II GBA research](https://github.com/ChimeraGaming/PixelNavigator) |
 | ChimeraGaming and contributors | [PixelNavigator: existing BoF III map research](https://github.com/ChimeraGaming/PixelNavigator) |
 | ChrisTurk | [Elemental shots: Paralyzer bypasses Status resistance](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/59578915) |
 | Clyde Mandelin (Mato / Tomato) | [Wanderbar: Breath of Fire II text comparison](https://legendsoflocalization.com/research/wanderbar/) |
 | Creator not confirmed; shared by u/DeathVoid | [BoF3Toolkit stat and leveling planner](https://boemworscht.de/bof3toolkit/) |
 | DHverso | [Dragon Quarter Brazilian Portuguese translation](https://github.com/dhverso/breath-of-fire-5-ps2-ptbr) |
+| DMM.com | [DMM PC partnership announcement](https://prtimes.jp/main/html/rd/p/000000606.000002581.html) |
 | Delldongo, Malikuss and Tennee / RPG Soluce | [RPG Soluce Breath of Fire III guide](https://www.rpgsoluce.com/soluces/ps1/bof3/) |
 | Dindo; denim; Taihen; SatY; Venom Snake; Ryusui/d4s foundation | [Breath of Fire II VWF Portuguese retranslation project](https://www.romhacking.net.br/index.php?topic=2636.0) |
 | ElectroSpecter; credited contributors include Terence, Youko, Ragnarok500, Gohanfan01, DavidK5 and ZC Liu | [Breath of Fire III Fishing FAQ](https://www.supercheats.com/playstation/walkthroughs/breathoffire3-walkthrough03.txt) |
@@ -70,23 +85,39 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | FlamePurge; mziab credited for terminology work | [Breath of Fire Text Cleanup](https://retrohackers.net/hack-details.php?id=1710/) |
 | FlashPV, Readiosys, Copernic, ManZ, Bahamut and Ryusui; TRAF additionally credits Ryusan | [Terminus Traduction French translation](https://terminus.romhack.net/projects/bof/) |
 | Fuindin; LICENSE copyright Jack Reed | [Breath of Fire Save State Editor](https://github.com/Fuindin/BreathOfFireSaveEditor) |
+| GAME Watch / Impress editorial staff; contemporary daily digest. | [i-mode release listing, November 1, 2007](https://game.watch.impress.co.jp/docs/digest/200711.htm), [EZweb release listing, May 21, 2009](https://game.watch.impress.co.jp/docs/digests/169814.html), [Vodafone release listing, December 1, 2004](https://game.watch.impress.co.jp/docs/digest/200412.htm) |
+| GAME Watch / Impress, 北村孝和; contemporary report of Capcom's release. | [Three-carrier launch report, August 4, 2003](https://game.watch.impress.co.jp/docs/20030804/cap.htm) |
+| GAME Watch / Impress, 日高文典; identifies Capcom as developer/distributor and explains the mobile sequel. | [Contemporary review, December 4, 2008](https://game.watch.impress.co.jp/docs/20081204/bof.htm) |
+| GAME Watch / Impress, 滝沢修; contemporary report of Capcom's release. | [i-mode launch report, November 4, 2008](https://game.watch.impress.co.jp/docs/20081104/bof.htm) |
+| GAME Watch / Impress, 石田賀津男; confirms the Vodafone live! service name and the official trial. | [Official mobile demo distribution, June 1, 2004](https://game.watch.impress.co.jp/docs/20040601/capcom.htm) |
 | GlitchedDragon-dev | [BoF3 Data Documentation](https://glitcheddragon-dev.github.io/BoF3-Data-Doc/) |
+| Gueed (report); Capcom (announcement) | [Spring 2015 target and early character descriptions](https://www.4gamer.net/games/227/G022777/20140730005/), [Public-test announcement and system summary](https://www.4gamer.net/games/227/G022777/20160219117/) |
+| Gueed (report); Capcom (announcement); 岸田メル (visual) | [December launch plan and promotional-art credit](https://www.4gamer.net/games/227/G022777/20151225080/) |
+| Henry LaPierre (guide); Gilles Guerrini (Word-format adaptation) | [Henry LaPierre's Breath of Fire III guide, preserved formatted edition](https://www.geocities.ws/gillou.geo/Bof3Walk.html) |
+| ITmedia Mobile; reports Capcom's October 13, 2005 EZweb/BREW release. | [BREW release report, October 14, 2005](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html) |
+| Illustration: Mel Kishida (岸田メル), credited by Capcom's announcement. Published by 4Gamer, editor Gueed, on 2015-12-25. | [Breath of Fire VI: Japanese artwork reference](https://www.4gamer.net/games/227/G022777/20151225080/) |
 | Impress GAME Watch; Osamu Takizawa | [PSP release and bonus announcement reporting](https://game.watch.impress.co.jp/docs/20050629/capcom.htm) |
+| Inside; contemporary Capcom release coverage describing a new action RPG episode. | [Contemporary mobile release coverage, November 1, 2007](https://www.inside-games.jp/article/2007/11/01/24711.html) |
+| Internet Archive (catalogue); Capcom (original site) | [Official-domain capture catalogue](https://web.archive.org/cdx/search/cdx?url=bof6.jp%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A4) |
 | Jeff 'Cosmos' Vughs; comments thank Gorash, Enhasa and the SDA community | [Dragon Quarter segmented-route technical comments](https://speeddemosarchive.com/BreathOfFire5.html) |
 | Jeff Ludwig (ludmeister) | [Breath of Fresh Fire](https://www.jeffludwig.com/bof2/download.php) |
 | Jim Bierbrauer; GameFAQs lists the guide under Arc_Baltic | [Ant Colony FAQ v2](https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003) |
 | John (John's Save Editors; full name not stated) | [John's Save Editors: Breath of Fire IV](https://johnssaveeditors.com/games/breath-of-fire-iv/) |
 | Jonathan Metts / Nintendo World Report | [Breath of Fire II GBA hands-on preview](https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance) |
+| José Ricardo Fortes da Silva (Ash_Riot) | [Ash_Riot's Breath of Fire III walkthrough on Revolution Arena](https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/) |
 | KWhazit; site credits Ben Siron's technical background | [KWhazit's Breath of Fire II battle commands](https://kwhazit.ucoz.net/trans/BoF2/skills.html) |
 | KWhazit; technical background credits Ben Siron | [KWhazit's Breath of Fire II spell research](https://kwhazit.ucoz.net/trans/BoF2/magic.html) |
 | Kevin Kline (kerokline) and contributors | [Breath of Fire III PC Port (bof3x)](https://github.com/kerokline/BreathOfFire3PCPort), [Breath of Fire III Recompiled (kerokline)](https://github.com/kerokline/BreathOfFire3Recomp) |
 | KingMike (credited research); Super Famicom Development Wiki (host) | [Breath of Fire 2 dictionary and text-control notes](https://wiki.superfamicom.org/breath-of-fire-2) |
 | Kouli (Ken); CheatCodes.com hosts this copy | [Kouli's D-Ratio FAQ (inspected mirror)](https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/) |
+| Kultur | [Windows client delivery clarification](https://kultur2.blog.fc2.com/blog-entry-3413.html) |
 | Lion, credited in libgs.h; ps2dev and PS2SDK contributors | [PS2SDK libgs register declarations](https://ps2dev.github.io/ps2sdk/libgs_8h.html) |
 | Lucasifium and contributors | [Universal Save Editor: Breath of Fire Tables](https://github.com/Lucasifium/universal-save-editor), [Universal Save Editor: Dragon Quarter layout](https://github.com/Lucasifium/universal-save-editor) |
 | Lucasifium; Almar's Guides credited for Action Replay address facts | [Universal Save Editor: Breath of Fire II layouts](https://github.com/Lucasifium/universal-save-editor) |
 | Lucasifium; IV layout and names credited to Red Herring | [Universal Save Editor: Breath of Fire IV](https://universalsaveeditor.com/breath-of-fire-iv-save-editor/) |
+| MMO-Android; Capcom announcement | [PC and Android service launch](https://mmo-android.com/press/11460/) |
 | Makoto Ikehara and Tatsuya Yoshikawa; original Sony PS Style interview, translation hosted by shmuplations | [2002 Dragon Quarter developer interview](https://shmuplations.com/dragonquarter/) |
+| Mario Petillo (credited author); GameSource (host) | [GameSource Fairy Village guide](https://www.gamesource.it/trucchi/breath-of-fire-iv-guida-al-villaggio-delle-fate/) |
 | Martin "nocash" Korth; psx-spx contributors | [psx-spx PlayStation specifications](https://psx-spx.consoledev.net/) |
 | Martin Korth (original PSX-SPX) and PSX-SPX contributors; earlier sources retained in its credits | [PSX-SPX memory-card data format](https://psx-spx.consoledev.net/controllersandmemorycards/) |
 | Martin Korth / no$gba | [GBATEK: GBA technical data and memory map](https://problemkaputt.de/gbatek.htm) |
@@ -97,9 +128,14 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Nintendo | [Nintendo Japan GBA release catalogue, October-December 2001](https://www.nintendo.co.jp/n08/before/01_1012.html) |
 | Normmatt and contributors | [Breath of Fire GBA Disassembly](https://github.com/Normmatt/bof) |
 | Novalia Spirit / Novalia_Spirit | [Breath of Fire Magic Guide](https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630) |
+| ONO | [Service closure schedule report](https://www.4gamer.net/games/227/G022777/20170727130/) |
 | Odjn Ryu and credited contributors | [Dragnier: Breath of Fire IV references](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-release-info/) |
 | Omquark | [Breath of Fire 2 Useful Stuff](https://github.com/Omquark/RandomStuff) |
 | Original Capcom developers; translation hosted by shmuplations | [1997 Breath of Fire III developer interviews](https://shmuplations.com/breathoffireiii/) |
+| Original packaging: Capcom / Laguna. Image hosted by LaunchBox Games Database; individual scan contributor not identified. | [Breath of Fire II: European artwork reference](https://gamesdb.launchbox-app.com/games/details/846-breath-of-fire-ii) |
+| Original packaging: Capcom / SquareSoft. Image hosted by LaunchBox Games Database; individual scan contributor not identified. | [Breath of Fire I: North American artwork reference](https://gamesdb.launchbox-app.com/games/details/845-breath-of-fire) |
+| Original packaging: Capcom / Ubi Soft. Image hosted by LaunchBox Games Database; individual scan contributor not identified. | [Breath of Fire I: European artwork reference](https://gamesdb.launchbox-app.com/games/details/3174-breath-of-fire) |
+| Original packaging: Capcom. Image hosted by LaunchBox Games Database; individual scan contributor not identified. | [Breath of Fire I: Japanese artwork reference](https://gamesdb.launchbox-app.com/games/details/845-breath-of-fire), [Breath of Fire II: Japanese artwork reference](https://gamesdb.launchbox-app.com/games/details/846-breath-of-fire-ii), [Breath of Fire II: North American artwork reference](https://gamesdb.launchbox-app.com/games/details/846-breath-of-fire-ii), [Breath of Fire III: European artwork reference](https://gamesdb.launchbox-app.com/games/details/484-breath-of-fire-iii), [Breath of Fire III: Japanese artwork reference](https://gamesdb.launchbox-app.com/games/details/484-breath-of-fire-iii), [Breath of Fire III: North American artwork reference](https://gamesdb.launchbox-app.com/games/details/484-breath-of-fire-iii), [Breath of Fire IV: European artwork reference](https://gamesdb.launchbox-app.com/games/details/485-breath-of-fire-iv), [Breath of Fire IV: Japanese artwork reference](https://gamesdb.launchbox-app.com/games/details/485-breath-of-fire-iv), [Breath of Fire IV: North American artwork reference](https://gamesdb.launchbox-app.com/games/details/485-breath-of-fire-iv), [Breath of Fire V: Dragon Quarter: European artwork reference](https://gamesdb.launchbox-app.com/games/details/9265-breath-of-fire-dragon-quarter), [Breath of Fire V: Dragon Quarter: Japanese artwork reference](https://gamesdb.launchbox-app.com/games/details/9265-breath-of-fire-dragon-quarter), [Breath of Fire V: Dragon Quarter: North American artwork reference](https://gamesdb.launchbox-app.com/games/details/9265-breath-of-fire-dragon-quarter) |
 | P-SPatchator authors | [P-SPatchator Breath of Fire III save-editor notes](https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html) |
 | PPSSPP developers and contributors | [PPSSPP documentation and PSP internals](https://www.ppsspp.org/docs/) |
 | PSI-Rockin / PS2Tek contributors; ISrapps maintains the inspected fork | [PS2Tek GS texture reference](https://israpps.github.io/ps2tek/PS2/GS/Textures.html) |
@@ -117,6 +153,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Ritsumeikan Center for Game Studies | [RCGS physical-package catalog: PlayStation the Best](https://collection.rcgs.jp/page/PACKAGE0004231), [RCGS Japanese physical-package catalog](https://collection.rcgs.jp/page/PACKAGE0005400) |
 | Ryusui / Watercrown Productions; d4s and Team BOF2 | [Breath of Fire II English Retranslation v1.2b](https://watercrown.info/translations/) |
 | SadNES cITy Translations, Brisma and Locke / LockeWorld | [Breath of Fire III Italian translation](https://www.sadnescity.it/traduzioni/bof3/bof3.php) |
+| Sal Romano | [Initial announcement report](https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone) |
 | ShadowJake, GreenGoblin and Hexagon | [Breath of Fire Brazilian Portuguese Translation](https://www.brgames.org/traducao/314/breath-of-fire) |
 | StanHash and contributors | [Breath of Fire GBA Decompilation (archived)](https://github.com/StanHash/bof_old) |
 | The Bozos (boubou666 and Arzaroth) | [BozoEngine 0.7.93 save-state source](https://github.com/TheBozos/BozoEngine/tree/82209c15ccd9918ee78c4f4fa2fada8d455ea611) |
@@ -150,6 +187,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | rages4calm; RetroPortingToolKit/snesrecomp contributors | [Breath of Fire SNES Recompilation](https://github.com/rages4calm/BreathOfFireSNESRecomp) |
 | second_advent | [gideon's garb: stealing, Charm and changing enemy state](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435), [I'm coming back!: Intelligence and status success formula](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2) |
 | second_advent (research reply); Clankgun72 (question and credit) | [Several questions on the usefulness of the Willpower stat](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708) |
+| spekkio-kun (report and follow-up); boubou666 (technical explanation) | [Original interrupted-motion report and follow-up](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13) |
 | u/Creepy_Daikon_3344 (original creator post) | [Breath of Fire III min-max stat spreadsheet](https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing) |
 | u/Ok_Potential359 and discussion participants | [Custom dungeon preview discussion](https://www.reddit.com/r/breathoffire/comments/1xbwzky/the_question_has_been_asked_for_years_can_we_make/) |
 | u/Scroutines and discussion participants | [Decompilation and port discussion](https://www.reddit.com/r/breathoffire/comments/1ys4qgc/praise_for_the_people_who_decompiled_bof3_ai/) |
@@ -157,16 +195,22 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | watto studios | [Game Extractor: Breath of Fire 4 PC DAT plugin](https://www.watto.org/game_extractor.html) |
 | wgolling | [BreathOfFire3Notes route and run tracker](https://github.com/wgolling/BreathOfFire3Notes) |
 | zanto / zanto1 | [Breath of Fire 2 Monster Editor](https://github.com/zanto1/Breath-of-Fire-2-Monster-Editor) |
+| えくるあ (note account eklua); note (host) | [Original IV challenge-play counter observations](https://note.com/eklua/n/necc323bc235d) |
+| ねんね太郎 (report); Capcom (notice and Q&A) | [Preserved closure notice and save-data Q&A](https://www.inside-games.jp/article/2017/07/27/108809.html) |
 | みるきぃ | [Breath of Fire 3 PlayStation any% route](https://gmokiba.amebaownd.com/pages/1974236/page_201806022106) |
 | や | [Preserved Breath of Fire 3 route and battle notes](https://note.com/yakkyun893/n/ncb28701f5928) |
 | 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html) |
+| 泊 裕一郎 | [September 2015 test report](https://game.watch.impress.co.jp/docs/news/721319.html) |
 | 游民部落 (credited byline); Sina Games (host) | [Chinese PC launch reports](https://games.sina.com.cn/newgames/0105/05295149.shtml) |
+| 笹本勇人 (writer); 清川一郎 (interviewee) | [July developer interview](https://games.app-liv.jp/archives/153084/) |
+| 箭本進一 | [February public-test play report](https://www.4gamer.net/games/227/G022777/20160224048/) |
+| 箭本進一 (writer); 杉浦一徳 and 清川一郎 (interviewees) | [Launch-period developer interview](https://www.4gamer.net/games/227/G022777/20160215042/) |
 <!-- credits:end -->
 
 Red Herring's [IV editor credits](https://glitch-in-the-herring.github.io/bof4-save-editor/) name ZC_Liu's III Secrets FAQ and IV Enemy and Information Guide as hidden-stat references.
 
 A I e x (Alex Eagleson) wrote the printed guide used as a [layout reference](https://i.redd.it/ft55zfzw5x341.jpg). Its image and text are not included in this project.
 
-Full source and license records: [I](games/bof1/docs/resources/index.md), [II](games/bof2/docs/resources/index.md), [III](games/bof3/docs/resources/index.md), [IV](games/bof4/docs/resources/index.md), [Dragon Quarter](games/bof5/docs/resources/index.md).
+Full source and license records: [I](games/bof1/docs/resources/index.md), [II](games/bof2/docs/resources/index.md), [III](games/bof3/docs/resources/index.md), [IV](games/bof4/docs/resources/index.md), [Dragon Quarter](games/bof5/docs/resources/index.md), [VI](games/bof6/docs/resources/index.md), [other official games](docs/other-games.md) and [artwork](docs/artwork.md).
 
 </details>
