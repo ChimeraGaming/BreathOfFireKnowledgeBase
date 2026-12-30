@@ -12,6 +12,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - A responsive six-game grid with official artwork, Japanese covers by default, regional switching and an automatic Japanese fallback.
 - Shared research/resource navigation, a source directory by subject and a sitemap.
 - I movement/follower notes, II counted encounters, III rest/willpower and Fairy fortune/record messages, IV recovery and village crops, and Dragon Quarter motion transitions.
+- Release-history pages for I-V, with official port and digital-release references kept separate from technical input records.
 
 ### Changed
 

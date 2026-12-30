@@ -20,7 +20,7 @@ const baseline = {
 };
 const clone = () => structuredClone(baseline);
 
-test('artwork validation keeps release identity, display permission and VI promotional scope',async()=>{
+test('artwork validation keeps release identity, usage states and VI promotional scope',async()=>{
   const records=await artwork(baseline.games);
   assert.deepEqual(validateArtwork(records,baseline.games),[]);
   for(const mutate of [rows=>rows.push(structuredClone(rows[0])),rows=>{rows[0].sourcePage='https://user:secret@example.test/';},rows=>{rows[0].localPath='assets/images/boxart/bof1/japanese.webp';rows[0].usage='link-only';},rows=>{rows.find(row=>row.gameId==='bof6').kind='box-front';}]){
