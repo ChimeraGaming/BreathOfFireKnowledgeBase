@@ -32,6 +32,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Skill learning](../combat/learning.md) compares integer roll arithmetic, shared ownership, slot modes and an unresolved full-slot disagreement. [Combo state](../combat/combos.md) separates connection, ordered spell substitution, counters and optional port mastery.
 
+[Field geometry and drawing](../graphics/index.md) adds packed tile layers, row runs, polygon-reference forms, model strides and the original ordering-table path. A preserved 2015 investigation is credited separately from its later archive host.
+
 <!-- findings -->
 
 ## [2503] Access results and candidates

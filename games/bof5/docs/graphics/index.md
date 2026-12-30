@@ -22,6 +22,8 @@ Palette loads also have state. The notes distinguish CSM1 palette order, CSM2 li
 
 The author credits Amplitude_Recomp for the GS layout tables used by the host. Source availability does not license Capcom's textures, model data or another project's implementation.
 
+The [GS transfer and texture-state reference](../file-formats/gs-textures.md) gives concrete field units, transfer/sampling distinctions, palette reload controls and alpha handling, with separate general-hardware sources.
+
 ## [1004] Remaining format work
 
 Still missing here: a versioned model/container specification, mesh and skeleton records, animation compression, complete material/lighting data, original-file examples and independently checked rendering traces. The reported display frame and host presentation settings must also be kept separate from model-space coordinates.

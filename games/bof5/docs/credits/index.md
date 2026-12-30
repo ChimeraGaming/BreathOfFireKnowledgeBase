@@ -8,6 +8,8 @@ Capcom created Breath of Fire: Dragon Quarter. Makoto Ikehara and Tatsuya Yoshik
 
 Xythar Darkmoon is the named author of the [AP-preview review](https://geocities.ws/wik25/~max/vgxbofdq.htm); Video Gamer X is its site and GeoCities.ws its present host.
 
+The GS field reference credits [PSI-Rockin's PS2Tek upstream](https://github.com/PSI-Rockin/ps2tek), its inspected ISrapps fork, and Lion's [PS2SDK libgs header](https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/ee/libgs/include/libgs.h). The header carries an AFL 2.0 notice; PS2Tek reuse terms remain unverified. These references describe general PS2 interfaces rather than a claimed retail library dependency.
+
 The Bozos' [module-wrapper source](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py) also credits its Onimusha_Recomp and VP2S_Recomp origins. Their technical work, Lucasifium's table readers and the other linked projects retain their own terms. Reading them does not make their discoveries original work by this knowledge base.
 
 The [PS2 memory-card helper](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/pcsx2/ps2mc.py) credits `TLOTR_TTA_Recomp`'s `build/scratch` as its origin and describes The Bozos' timestamp adaptation. It is a generic container helper, separate from Dragon Quarter payload-layout research.

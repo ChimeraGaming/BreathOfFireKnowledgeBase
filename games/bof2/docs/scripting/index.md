@@ -43,6 +43,8 @@ The main command dispatcher is named TextCommandDispatch at file 0x7575; its wor
 
 Some additional labels describe low-level actions rather than established story semantics. This selected table is not a global event-opcode list, a statement about GBA text or a replacement for checking each consumer.
 
+KingMike's [preserved dictionary notes](https://wiki.superfamicom.org/breath-of-fire-2/history/1757278094591) provide an earlier reference. Their abbreviated operand notation does not specify every width. The pinned [TextControl0BHandler](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L15082) increments the cursor, reads two operand bytes as a word, and increments it again before the shared continuation.
+
 ## [2004] Glyphs and termination
 
 The source identifies a glyph-to-tilemap-word table at file 0x185A1. A glyph can require two tilemap words, so direct byte-to-ASCII assumptions lose display information. The author's readable output retains approximations for unresolved glyphs.
@@ -54,5 +56,7 @@ $01 is the applied message terminator. End-of-dictionary handling is different. 
 The code map describes event-facing code in banks 04 and 06 and several indirect dispatch families. One recovered family at file 0x40343 uses four-byte records containing a u16 ID and u16 target. Its research inventory reports five tables and 58 distinct targets.
 
 That establishes a dispatch representation, not the meaning of all commands or a complete event VM. Many names remain address-derived. Scene metadata, actor records, text pointers and actual event handlers should be connected through their callers before assigning narrative meanings. [Dispatch recovery discussion](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/CODE_MAP.md).
+
+The [native event reference](native-events.md) now traces this matcher, selected table wrappers and separate test/set/clear flag helpers. Those native call contracts do not form a universal bytecode operand table.
 
 [Maps](../maps/index.md) | [Graphics formats](../assets/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

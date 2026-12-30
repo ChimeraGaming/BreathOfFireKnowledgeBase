@@ -1,0 +1,200 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_actor_effects.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_actor_effects.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_abilities.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_abilities.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_can_use_ability.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_can_use_ability.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_skill_ink.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_skill_ink.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_skills.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_skills.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/ability.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/ability.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi%2Bbattle%2Bbattle%2B15.toml",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi%2Bbattle%2Bbattle%2B15.toml",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read the pinned learning, skill-list, alias, menu or caller source; separated matching behavior and host safeguards.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted connected repository search followed by pinned source retrieval."
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/skill.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/skill.html",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read Japanese skill/learning reference as a localized player guide, not proof of regional code equivalence.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval after targeted skill/Examine searches."
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/learn.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/learn.html",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read Japanese skill/learning reference as a localized player guide, not proof of regional code equivalence.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval after targeted skill/Examine searches."
+  },
+  {
+    "originalUrl": "https://www.rpgfan.com/review/breath-of-fire-iii/",
+    "canonicalUrl": "https://www.rpgfan.com/review/breath-of-fire-iii/",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read Cameron Hamm's January 4, 1999 PlayStation review and its Skill Ink account.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct web retrieval after targeted skill/Examine searches."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/63257508",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Search identified a relevant original discussion, but direct retrieval failed. Formula and attribution were not adopted from excerpts; source code and readable player references supplied alternatives.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted learning/Skill Ink search followed by direct original-discussion retrieval."
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/50973715",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Search identified a relevant original discussion, but direct retrieval failed. Formula and attribution were not adopted from excerpts; source code and readable player references supplied alternatives.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted learning/Skill Ink search followed by direct original-discussion retrieval."
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/forums/25359/t84331-skills/",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Search identified a relevant original discussion, but direct retrieval failed. Formula and attribution were not adopted from excerpts; source code and readable player references supplied alternatives.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted learning/Skill Ink search followed by direct original-discussion retrieval."
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c",
+    "result": "inspected",
+    "statusCode": 200,
+    "reason": "Read normal lesson insertion, shared-bit update and next-member flow; kept four special master reward branches separate.",
+    "checkedOn": "2026-12-30",
+    "method": "Pinned source caller/consumer review."
+  }
+]

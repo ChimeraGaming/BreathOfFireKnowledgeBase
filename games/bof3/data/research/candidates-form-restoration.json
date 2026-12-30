@@ -1,0 +1,29 @@
+[
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/81626-hidden.html",
+    "canonicalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/81626-hidden.html",
+    "result": "Access failed on follow-up",
+    "statusCode": null,
+    "reason": "SLTE credits the Secrets FAQ for dragon research; search excerpts mention retained status effects. Direct mirror access failed. Its full formulas, identity and text were not adopted from excerpts; pinned restoration masks and the original SLTE page were read directly.",
+    "checkedOn": "2026-12-30",
+    "method": "Source-credit follow-up and direct guide request"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/8357",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/8357",
+    "result": "Access failed",
+    "statusCode": null,
+    "reason": "Raiu's Dragon Guide appeared in searches, but original-guide access failed. Search-only equipment/status and scaling claims were not used as verified guide evidence.",
+    "checkedOn": "2026-12-30",
+    "method": "Targeted transformation/restoration search followed by direct request"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/52676347",
+    "canonicalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/52676347",
+    "result": "Original discussion partially reviewed",
+    "statusCode": null,
+    "reason": "Read talsian10's opening Vulcan experiments and relevant replies by deadjohndoe, StarryKnights, second_advent and others on pages one/two. They discuss Weretiger/Kaiser target persistence and caster knockout/transformation. Page three was not reviewed; exact game revision is unstated and reported frequencies were not reproduced.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct original-thread access and next-page link"
+  }
+]

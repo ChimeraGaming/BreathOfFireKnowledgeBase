@@ -1,0 +1,122 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "USA upload, sampling, palette, alpha and host-boundary behavior.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/wrap_elf.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Module-format follow-up checked; this pass did not claim a new relocation or archive compression format.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_prepare.py",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Module-format follow-up checked; this pass did not claim a new relocation or archive compression format.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://israpps.github.io/ps2tek/PS2/GS/Textures.html",
+    "canonicalUrl": "https://israpps.github.io/ps2tek/PS2/GS/Textures.html",
+    "result": "Reference inspected",
+    "statusCode": null,
+    "reason": "Selected GS field units/dimensions cross-checked against pinned source; general hardware scope.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2tek-gs-ref"
+  },
+  {
+    "originalUrl": "https://israpps.github.io/ps2tek/",
+    "canonicalUrl": "https://israpps.github.io/ps2tek/",
+    "result": "Reference inspected",
+    "statusCode": null,
+    "reason": "Reference states its incomplete scope; source/fork provenance checked separately.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2tek-gs-ref"
+  },
+  {
+    "originalUrl": "https://github.com/israpps/ps2tek/blob/295bc61391fa841b97b7000f17463eb41b45d50e/PS2/GS/Textures.md",
+    "canonicalUrl": "https://github.com/israpps/ps2tek/blob/295bc61391fa841b97b7000f17463eb41b45d50e/PS2/GS/Textures.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Inspected reorganized GS reference at 295bc613.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2tek-gs-ref"
+  },
+  {
+    "originalUrl": "https://github.com/PSI-Rockin/ps2tek",
+    "canonicalUrl": "https://github.com/PSI-Rockin/ps2tek",
+    "result": "Upstream metadata and README inspected",
+    "statusCode": null,
+    "reason": "Original project repository distinguished from inspected ISrapps fork.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2tek-gs-ref"
+  },
+  {
+    "originalUrl": "https://github.com/israpps/ps2tek",
+    "canonicalUrl": "https://github.com/israpps/ps2tek",
+    "result": "Fork metadata and tree inspected",
+    "statusCode": null,
+    "reason": "Metadata identifies PSI-Rockin upstream; tree and pinned texture chapter inspected, no reuse license verified.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2tek-gs-ref"
+  },
+  {
+    "originalUrl": "https://ps2dev.github.io/ps2sdk/libgs_8h.html",
+    "canonicalUrl": "https://ps2dev.github.io/ps2sdk/libgs_8h.html",
+    "result": "Generated reference inspected",
+    "statusCode": null,
+    "reason": "Register declarations followed to pinned original header.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2sdk-libgs-ref"
+  },
+  {
+    "originalUrl": "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/ee/libgs/include/libgs.h",
+    "canonicalUrl": "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/ee/libgs/include/libgs.h",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Lion header notice, GS_TEX0 declaration and component/license scope checked at 88b94d2e.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2sdk-libgs-ref"
+  },
+  {
+    "originalUrl": "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/LICENSE",
+    "canonicalUrl": "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/LICENSE",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Lion header notice, GS_TEX0 declaration and component/license scope checked at 88b94d2e.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2sdk-libgs-ref"
+  },
+  {
+    "originalUrl": "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/README.md",
+    "canonicalUrl": "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/README.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Lion header notice, GS_TEX0 declaration and component/license scope checked at 88b94d2e.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "ps2sdk-libgs-ref"
+  }
+]

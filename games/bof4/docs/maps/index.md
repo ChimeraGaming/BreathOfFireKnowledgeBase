@@ -34,6 +34,8 @@ Zero entries identify empty slots in these reader tables. The existing tool pres
 
 The same field document's earlier collision overview uses broader grid/layer terminology. The explicit block-layout table and decoder are used here to keep tile layers and floor descriptors separate.
 
+The [field-geometry reference](../graphics/index.md) adds layer-relative headers, row runs, tile/polygon forms and placed-model strides. Its visual records remain separate from the floor/collision data below.
+
 ## [0903] Floors, cells and height
 
 A floor descriptor has a tile-layer index at byte `0x00`, attribute-grid index at `0x01`, placed-model count at `0x02` and flags at `0x03`. Its placed models begin at `0x04`, with twelve bytes per record. A section owns a run of floors; floors can share an attribute grid, or have separate grids connected by stairs.

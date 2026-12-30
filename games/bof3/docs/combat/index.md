@@ -116,6 +116,8 @@ Dragon AP maintenance is a later round-end step. [Accession](../dragons/index.md
 
 ## [1207] Learning from enemies
 
+The [learning reference](learning.md) follows the standard/Peco divisors, the single selected learner, later writes and Skill Ink exchanges.
+
 Use Examine deliberately on the enemy that performs the wanted move, leave a free Skill slot, and allow for the learning roll. Examining a different enemy does not satisfy the checked user's condition. The [character skill section](../characters/index.md#1104) explains shared learning flags and list capacity. [Masters](../masters/index.md) offer another route to many skills.
 
 RRPG's [learning reference](https://rrpg.jp/breath_of_fire_3/learn.html) records move-specific enemy conditions and identifies some opportunities restricted to bosses. Its Japanese names need to be matched to the chosen localization before treating a guide row as an exact US enemy identifier.

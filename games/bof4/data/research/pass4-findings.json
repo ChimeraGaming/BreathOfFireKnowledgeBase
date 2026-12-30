@@ -1,0 +1,95 @@
+[
+  {
+    "id": "BOFIV-043",
+    "subject": "Tile-layer offsets have a local origin and an inferred extent",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin",
+    "observation": "The packed 0x14-byte Layer_Header stores width/rows and row/tile/reference/polygon offsets. map_layer_decode applies them to the layer slice. map_layer_spans bounds each layer using the next greater block-object offset; the selected header has no polygon-count field.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "These are inspected reader assumptions, not a complete original malformed-file specification.",
+      "Whole-block and layer-relative offsets must remain separate."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Layer_Header; map_layer_decode; map_layer_spans"
+  },
+  {
+    "id": "BOFIV-044",
+    "subject": "Tile rows are runs and ground tiles have a sixteen-byte layout",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin",
+    "observation": "Map_Row is four bytes: start column, count and first-tile index. Ground Map_Tile records are sixteen bytes with flags, split polygon reference, texture/UV selection, four signed-byte heights and four u16 colors. Width times row count need not equal the stored tile count.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "Geometry heights are not a complete collision-height specification.",
+      "No map or texture was decoded here."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Map_Row; Map_Tile"
+  },
+  {
+    "id": "BOFIV-045",
+    "subject": "Ground and polygon-only tiles use different reference forms",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin",
+    "observation": "tile_polys combines ref with (page & 0xC0)<<2 for ground tiles, with sentinel 1023. Otherwise it reads polygon count shifted left one from the first u16 and first polygon from the second. Poly_Ref records contain count then first index.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "The branch depends on the ground flag; applying one form universally is incorrect.",
+      "The source shape was reviewed without original input files."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "tile_polys"
+  },
+  {
+    "id": "BOFIV-046",
+    "subject": "Free polygons and model polygons have different strides",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin",
+    "observation": "The packed declarations assert 32-byte Map_Poly, 24-byte Model_Poly and 12-byte Placed_Model. Free polygons carry their own u16 corner colors; models use separate color data. models_draw_native reaches a descriptor through block +0xC4 and reads count +2 and placements +4.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "The descriptor is not the 0x14 tile-layer header.",
+      "Battle models, animation and all material flags remain unverified."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "Map_Poly; Model_Poly; Placed_Model; models_draw_native"
+  },
+  {
+    "id": "BOFIV-047",
+    "subject": "Original field drawing uses packet ordering and separate passes",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor 8906ac0",
+    "source": [
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/graphics.md",
+      "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin"
+    ],
+    "observation": "The source describes a double-buffered 1024-bucket ordering table, HUD bucket zero drawn last and packet pointer 0x1F80006C. The field path separates ground-quads, free polygons, placed models and sprites.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "The port renderer, depth buffer and third-person changes are added behavior.",
+      "No packet trace or rendered frame was independently compared."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "BOFIV-048",
+    "subject": "Camera-octant hiding is conditional on loaded model flags",
+    "version": "IV PS1 US SLUS_013.24; plaught-armor original-path reader",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin",
+    "observation": "model_unhidden checks placement flag 0x04 and the octant mask. It derives octant from ((signed_yaw+256)&4095)>>9 and hides a selected octant. The host models_all_shown path bypasses this check.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "The host bypass does not establish a retail free-camera mode.",
+      "All original visibility and model-sight conditions are not reconstructed here."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "model_unhidden",
+    "address": "0x80149EE0"
+  }
+]

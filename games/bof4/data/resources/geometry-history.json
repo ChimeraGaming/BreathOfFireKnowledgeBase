@@ -1,0 +1,36 @@
+[
+  {
+    "id": "bof4-zenhax-models",
+    "name": "Preserved IV model/texture investigation",
+    "author": "lionheartuk and puggsoy; ZenHAX posts preserved by ResHax",
+    "originalUrl": "https://www.zenhax.com/viewtopic.php?t=622",
+    "canonicalUrl": "https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/",
+    "category": "Historical research",
+    "versions": [
+      "IV extracted EMI samples; regional revision not identified"
+    ],
+    "platforms": [
+      "Game platform not identified in preserved posts"
+    ],
+    "description": "Four original 2015 posts discuss possible model/texture content and headerless graphics. The preserved discussion supplies no verified decoder.",
+    "verification": "partial",
+    "status": "Archived discussion; original access unavailable",
+    "lastUpdate": "2015-02-12",
+    "license": "No reuse license verified for original posts; linked at the inspected mirror.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/",
+    "limitations": [
+      "Last-update date is the last preserved original reply, not the April 2025 ResHax import.",
+      "Original ZenHAX endpoint returned HTTP 404 on 2026-12-30; the canonical ResHax preservation was readable. The linked Wayback route was inaccessible.",
+      "Attached samples were not downloaded; compression and sample identity remain unverified."
+    ],
+    "related": [
+      "bof4-odin-recomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/"
+    ]
+  }
+]

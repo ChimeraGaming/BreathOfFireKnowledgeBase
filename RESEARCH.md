@@ -11,7 +11,7 @@ A pass counts as finding nothing new only after checking all five guides, trying
 Useful additions found for every game. Started from commit `1fed48d`; the consecutive no-new count remains zero.
 
 | Game | Added coverage | Further work |
-| --- | --- |
+| --- | --- | --- |
 | I | [SNES maps, engine tasks and combat; USA GBA map readers](games/bof1/docs/research/pass-2026-12-30.md). Nine additional finding records. | Complete collision/event meanings, GBA callback identities and every-area behavior |
 | II | [Portraits, message commands, combat and European GBA layouts](games/bof2/docs/research/pass-2026-12-30.md). Ten additional finding records. | Regional mappings, complete event semantics and original-game comparisons |
 | III | [Map movement/camera](games/bof3/docs/maps/runtime.md), [script operands](games/bof3/docs/scripting/opcodes.md), [village jobs/names](games/bof3/docs/fairy-village/jobs-and-names.md), [release evidence](games/bof3/docs/releases/evidence.md). Twenty-three additional finding records. | Callback meanings, moving-prop collision, regional behavior, original name encodings and remaining dates |
@@ -65,3 +65,25 @@ The I menu source references a report absent at its pinned path; the implementat
 No further map editor was confirmed among these sources. The five-game table continues to distinguish III and IV editing support from viewers, extractors and unresolved leads. No original game files, saves or gameplay tests were used.
 
 Validation passed: 27 content tests and 80 browser cases, with no skipped or flaky cases. The build contains 149 HTML pages, 120 resources, 314 findings and 1,271 search entries. Schemas, numbered sections, 997 source links and 13,433 local/output references passed. The incremental external check requested 27 destinations and reused 650 previous results: 662 available, 14 access-blocked, one timeout and none missing. The new forum, preserved review and Speedrun.com blocks differ from successful content retrieval during research; they are not proof of dead pages.
+
+## Pass 4 - 2026-12-30, 10:39 UTC
+
+Useful additions found for every game. Started from commit `169cc01`; the consecutive no-new count remains zero.
+
+| Game | Added coverage | Further work |
+| --- | --- | --- |
+| I | [Script flag operand, separate flag stores and native entry contracts](games/bof1/docs/scripting/index.md); rechecked the existing En/Fr/De GBA disassembly record | Complete event language, persistent flag mapping and regional/GBA equivalents |
+| II | [Native scene dispatch and flag helpers](games/bof2/docs/scripting/native-events.md), [spell metadata/use gates](games/bof2/docs/combat/spell-records.md), and credited KWhazit/KingMike references | Complete script commands, actual spell costs, description conventions and regional comparisons |
+| III | [Learning, Skill Notes and master insertion](games/bof3/docs/combat/learning.md); [form restoration, Weretiger and Influence](games/bof3/docs/dragons/restoration.md) | Retail learner/exit traces, full stock, exceptional status cases and regional/PSP behavior |
+| IV | [Field geometry, tile variants, model records and packet ordering](games/bof4/docs/graphics/index.md), plus a preserved original model/texture discussion | Animation/skeleton data, complete asset formats and full-slot learning caller flow |
+| V: Dragon Quarter | [GS image transfers, sampling, CLUT state and alpha](games/bof5/docs/file-formats/gs-textures.md), with hardware-reference provenance | Archive compression, full asset containers, drop routines and original transfer traces |
+
+III's learning table now has checked standard/Peco divisors, separate trait/difficulty fields and the direct-target retry branch. Battle learning, normal master lessons and return-to-Notes handle insertion results differently. Form restoration follows separate human HP, AP and status values; large-form merging is distinct from Fusion. The IV/V graphics notes separate stored records, runtime state and host safeguards instead of treating them as one texture or model format.
+
+Fresh searches covered script cursors, flag helpers and carry results, spell description/target fields, Examine odds, Skill Ink, transformation exits, Influence, field geometry, GS transfers, texture dimensions, palettes and map-editor leads. Sources included pinned code and symbols from rages4calm, Raúl Correia, Red Herring, plaught-armor and The Bozos; KWhazit's original pages; preserved KingMike and ZenHAX research; Cameron Hamm's dated RPGFan review; SLTE/RRPG; original discussion posts; PS2Tek and Lion's PS2SDK header. Researchers, publishers, mirror hosts and fork maintainers remain credited in their own roles.
+
+Alternative routes recovered wiki history and the preserved lionheartuk/puggsoy discussion. The original KingMike and ZenHAX sites, linked Wayback route, some GameFAQs/Neoseeker discussions, Data Crystal raw route and a source-referenced `design-rando.md` remained inaccessible or absent. KWhazit's English spell offset differs by `0x200`; its image-header convention remains unresolved rather than silently normalized. Normmatt's existing disassembly target was rechecked without inventing a relationship to the separate USA project or adding a duplicate resource.
+
+Map/level-editor searches covered all five games, including Japanese terms. I's old Vizzed result is a request for programmers, II's level-editor lead concerns stat growth, and V's generic ISO-editor listing supplies no map-editing evidence. III and IV's existing editing projects were reidentified. The five-game map editor table remains unchanged; these results do not establish that no other editor exists. No game files, attached game samples or gameplay tests were used.
+
+Validation passed for 27 content tests and 80 browser cases, with none skipped or flaky. The build contains 156 HTML pages, 126 resources, 352 findings and 1,368 search entries. Schemas, numbered sections, 1,065 source links and 14,353 local/output references passed. The incremental external check requested 39 destinations and reused 676 results: 698 available, 15 access-blocked, one timeout and one missing original endpoint. The checker exited with failure for ZenHAX's repeated HTTP 404; its readable canonical ResHax preservation is the cited source. The original URL remains as dated provenance, with its status recorded.

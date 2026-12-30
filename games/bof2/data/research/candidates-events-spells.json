@@ -1,0 +1,41 @@
+[
+  {
+    "originalUrl": "https://kingmike.emuxhaven.net/",
+    "canonicalUrl": null,
+    "result": "Original author site linked by wiki could not be retrieved",
+    "statusCode": null,
+    "reason": "Accessible wiki and dated revision were read; original dumper not inspected.",
+    "method": "Original-source request and stated follow-up",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-kingmike-text-notes"
+  },
+  {
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+    "result": "English coordinate convention remains unresolved",
+    "statusCode": null,
+    "reason": "Accessible page gives a base 0x200 above the headerless USA catalogue. No prefix/revision inference adopted.",
+    "method": "Original-source request and stated follow-up",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-kwhazit-spells"
+  },
+  {
+    "originalUrl": "https://wiki.superfamicom.org/breath-of-fire-2/history",
+    "canonicalUrl": "https://wiki.superfamicom.org/breath-of-fire-2/history",
+    "result": "Initial retrieval failed; linked retry succeeded",
+    "statusCode": null,
+    "reason": "The actual history link and revision 1757278094591 subsequently returned content. Initial failure was not permanent removal.",
+    "method": "Original-source request and stated follow-up",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof2-kingmike-text-notes"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/563530-breath-of-fire-ii/76353201",
+    "canonicalUrl": null,
+    "result": "Unreviewed monster/growth-editor discussion lead",
+    "statusCode": null,
+    "reason": "The search lead concerns themi2696 monster/growth tools. The original discussion remains pending; level-editor wording does not establish map editing.",
+    "method": "Search lead only; original thread not inspected",
+    "checkedOn": "2026-12-30"
+  }
+]

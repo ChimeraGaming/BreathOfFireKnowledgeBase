@@ -1,0 +1,170 @@
+[
+  {
+    "id": "LEARN-001",
+    "subject": "Examinable flag and difficulty are distinct ability fields",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/ability.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/match/bss_aliases.h#L206",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L1733-L2884"
+    ],
+    "observation": "Difficulty is the high nibble of ability-row +0D; low two bits select the list. The examinable flag is byte +11 bit02, also trait-halfword +10 bit0200. Unmotivate and Magic Ball have difficulty zero but remain examinable. The pinned 228 source rows use difficulty values 0,1,3,5,7.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-002",
+    "subject": "Peco uses the second half of the learning-divisor table",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_actor_effects.c#L296-L300",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/config/symbols/emi%2Bbattle%2Bbattle%2B15.toml#L578-L579",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L608-L631"
+    ],
+    "observation": "At RAM800B50DC the standard eight divisors are 1,2,4,8,12,16,24,48. Peco starts at +8 (800B50E4) with 1,2,3,6,8,12,18,36. Eligible rolls pass modulo divisor==0. The roll does not read Intelligence or level; the native safe-modulo branch is separate from matching behavior.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-003",
+    "subject": "Examine eligibility includes the active user and a free Skill slot",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L636-L652",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L608-L678"
+    ],
+    "observation": "Confirmation sets the examining flag. Learning rejects blocked slots, absent flag, a command target other than the active user, an already learned party bit and a full ten-entry Skill list. The nonlearnable presentation has its own modulo-2 path.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-004",
+    "subject": "A failed direct learner can be rolled again in fallback",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L532-L605"
+    ],
+    "observation": "A selector identifying one party slot tests it first and accepts it immediately on success. Otherwise the fallback scans all three party slots, including that failed direct slot, with new calls. A list of passing candidates produces one random selected learner, not one skill award per passing roll.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-005",
+    "subject": "Learning writes follow action checks and effect completion",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L578-L639",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L686-L717",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L62-L129"
+    ],
+    "observation": "Targeting, Silence and available-AP checks precede the picker. The later turn handler waits for effects and pending slots. The writer rechecks a marked slot and the party flag, inserts into battle and saved records, then sets the shared bit without checking either insertion result. This is not a reproduced skill-loss case.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-006",
+    "subject": "Shared learned bits and unequipped stock use different payload fields",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/menu/save_data.h#L136-L159",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L663-L678",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_abilities.c"
+    ],
+    "observation": "The learned bitset is 32 bytes at SaveData+6A8, indexed by ability ID. Unequipped stock is 128 bytes at +B94, separate from each ten-byte character Skill list. The low two type bits select the character ability list; similar spell names need not identify the same record ID or list.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-007",
+    "subject": "Note return calls an unchecked stock insertion",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/menu_start_skills.c#L413-L454",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L5-L32",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_skill_ink.c#L339-L344"
+    ],
+    "observation": "The ordinary Note confirmation and change-panel return call Char_AbilityAdd in stock mode, then clear the source slot. No Ink is removed by those return branches, and no insertion-result test protects a full stock. The helper writes the first zero and does not clear the party learned bit or deduplicate. Retail overflow reachability remains untested.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-008",
+    "subject": "Skill Ink pays for entry rather than each exchange",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_skill_ink.c#L53-L211",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_skill_ink.c#L431-L454",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/shop/00/menu_skill_ink.c#L603-L611",
+      "https://www.rpgfan.com/review/breath-of-fire-iii/"
+    ],
+    "observation": "Without Fountain Pen, Change checks inventory and its confirmation removes one Skill Ink before opening panels. Fountain Pen takes a bypass route. Swaps exchange one character byte and one stock byte without a second removal; two zero entries are rejected. The member list uses joined flags. Cameron Hamm's dated PlayStation review describes multiple transfers per Ink, independently as a player account.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "LEARN-009",
+    "subject": "Normal master lessons set the shared bit after successful insertion",
+    "version": "USA PlayStation SLUS-00422 source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c#L413-L511",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c#L5-L32"
+    ],
+    "observation": "Master_LessonGrant checks the current member's master and gained levels, skips learned lessons and continues when Char_AbilityAdd fails. It sets the shared bit only after success, granting at most one normal lesson per invocation. Master_LessonNext advances the party cursor. Bais/Lang/Lee/Wynn have separate branches.",
+    "method": "Inspected credited source, call order, aliases, table rows and menu consumers; compared an original dated player account without running game files.",
+    "confidence": "Source observation; original-game behavior not independently reproduced",
+    "limitations": [
+      "No original executable, save, game assets or skill acquisition used.",
+      "Regional and PSP equivalence remains unverified.",
+      "Per-call modulo conditions are not measured outcome frequencies."
+    ],
+    "verifiedOn": "2026-12-30"
+  }
+]

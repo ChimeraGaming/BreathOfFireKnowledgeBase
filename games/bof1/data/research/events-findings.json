@@ -1,0 +1,69 @@
+[
+  {
+    "id": "BOFI-032",
+    "subject": "Flag operation reads bank-90 cursor plus two",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L414",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank05.cfg#L1160"
+    ],
+    "observation": "The guarded instructions at CPU 85:9647 transfer Y to X and load 90:0002,X. BofProgScriptFlag identifies this as a story-flag operation and records a byte at cursor plus two.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "No global opcode number, preceding-byte meanings, total command length or cursor advance established.",
+      "Observer conversion is not an arbitrary-pointer validator."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_progress.c; recomp/bank05.cfg",
+    "function": "BofProgScriptFlag",
+    "address": "CPU 0x859647; script bank 0x90"
+  },
+  {
+    "id": "BOFI-033",
+    "subject": "Flag families and source labels retain their boundaries",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L108",
+    "observation": "Family separates C at 5400, unnamed X at 5440, E at 5480, unnamed F2 at 54C0, H at 54D0 and B at 54E0. Bit numbers are relative to each family; temporary 0C84..0C87 are separate. Built-in join labels cite an absent design-rando.md report.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "Observed ranges do not prove every bit is used or serialized.",
+      "Join labels are upstream attributions, not independently traced setters.",
+      "Cited report request returned 404."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_progress.c",
+    "function": "Family; DiffBits; LabelsBuiltIn",
+    "addresses": [
+      "WRAM 0x7E5400-0x7E54FF",
+      "WRAM 0x0C84-0x0C87"
+    ]
+  },
+  {
+    "id": "BOFI-034",
+    "subject": "Native event-facing entries use distinct contracts",
+    "version": "Breath of Fire I, SNES USA at 492eeec",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L333",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L347",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank04.cfg#L855"
+    ],
+    "observation": "Existing observers distinguish party-operation input in A at 84:EB3A, field-message ID in X at 80:B4D0 and selected formation at 94:F2FC. CallSite distinguishes JSR and JSL return-frame widths.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "Native addresses are not field-script opcodes.",
+      "Call attribution assumes the expected return frame remains on top of the stack.",
+      "No complete operation table or message adjustment algorithm recovered."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "src/bof_progress.c; recomp/bank04.cfg",
+    "function": "BofProgPartyOp; BofProgMessage; CallSite",
+    "addresses": [
+      "CPU 0x84EB3A",
+      "CPU 0x80B4D0",
+      "CPU 0x94F2FC"
+    ]
+  }
+]

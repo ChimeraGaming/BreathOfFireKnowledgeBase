@@ -13,6 +13,7 @@ Versions track meaningful documentation milestones. Dates use UTC.
 - A series research log recording checked sources, additions and remaining questions.
 - Further references for I's growth/drops, II's encounter and shaman indexing, III's text/compression and reward callers, IV's text/inventory/status, and Dragon Quarter's message/card/actor structures.
 - Equipment and item chapters for I and II, III gene/Fusion and encounter/escape references, IV learning/combo notes and Dragon Quarter AP/turn-state notes.
+- I/II event and spell references, III learning and form restoration, IV field geometry and Dragon Quarter GS texture-transfer notes.
 
 ### Changed
 

@@ -66,7 +66,7 @@ Predetermined forms instead take fixed multiplier/resistance and ability rows th
 
 ## [1526] Remaining questions
 
-The original call sequence for every transformation exit, hidden or otherwise unreachable table rows, all resistance consumers and regional/PSP equivalence still need further evidence. No game data, compressed assets or transformation was loaded for these notes.
+Selected [restoration and action-state callers](restoration.md) now cover manual return, AP shortage, knockout, battle endings and large-form party restoration. Every scripted exit, hidden or otherwise unreachable table rows, all resistance consumers and regional/PSP equivalence still need further evidence. No game data, compressed assets or transformation was loaded for these notes.
 
 [Dragon reference](index.md) | [Combat](../combat/index.md) | [Characters](../characters/index.md) | [Master index](../master-index.md)
 

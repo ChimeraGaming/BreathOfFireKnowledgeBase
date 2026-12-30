@@ -1,0 +1,199 @@
+[
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-001",
+    "subject": "Human HP comes from a template while AP and status use separate restoration fields",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L997-L1060",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1137-L1160",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1521-L1589",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_data.c#L813-L883",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_screen_effects.c#L601-L805",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L728-L851",
+      "https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Battle/Dragons/Accession/Transformation.md"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_gene_menu.c; src/overlays/battle/battle/03/battle_screen_effects.c",
+    "function": "Battle_RebuildFormAffinities; Battle_ApplyFormStats; Battle_RebuildFormBattler; Battle_StartFormRestore",
+    "observation": "Ordinary and fixed form builders snapshot PartyMember rows before stat replacement. Returning copies a saved row, so human HP is restored from the template rather than scaled from dragon HP. Ryu's current AP/status/action/damage state is captured separately; KO and selected flags are masked away, persistent fatigue is refreshed and eight stat multiplier bytes are zeroed. Equipment/stat rebuilding does not copy dragon HP into the human row.",
+    "addresses": [
+      "Template rows 0x801EBF20",
+      "Saved AP 0x801EB4C8; status 0x801EB4CC; damage flags 0x801EB4D0; action flags 0x801EB4D4"
+    ],
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "Entry flags already change before the snapshot; it is not pristine state from before every entry operation.",
+      "The Ryu-specific capture/reapply branch tests young/adult character IDs zero and seven.",
+      "Native gauge zero-maximum checks are separate from the matching path.",
+      "Unusual concurrent fatigue/status changes were not reproduced."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-002",
+    "subject": "Restore Form reaches the common form-ending phase through action selection 0x6C",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/game/00/data.c#L2161-L2162",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_action_effect.c",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_actor_effects.c#L31-L58",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L987-L1047",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_damage_numbers.c#L242-L250"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_action_effect.c; src/overlays/battle/battle/15/battle_actor_effects.c; src/overlays/battle/battle/03/battle_party.c",
+    "function": "g_BattleActionSelection; g_BattleSelections; Battle_UpdateMemberActEffect; Battle_PartyKnockoutFormEnd",
+    "observation": "Restore Form D9 has AP cost zero and maps to selection 0x6C, archive FFFF and callback Battle_UpdateMemberActEffect. Activation sets mode/step/sub-step 6/4/4 and clears the phase selector. The party phase queues battler effect 12 for Ryu, dispatched to Battle_UpdateFormChange. The knockout-named phase therefore also serves voluntary restoration.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "Static dispatch was followed; no UI timing or execution was measured."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-003",
+    "subject": "AP shortage retains its balance and dragon KO precedes normal gear/count handling",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L874-L925",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L728-L851",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L987-L1047",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_screen_effects.c#L601-L805"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_round_end.c; src/overlays/battle/battle/03/battle_party.c",
+    "function": "Battle_StepBattlers; Battle_PartyKnockoutStart; Battle_RebuildFormBattler",
+    "observation": "Insufficient maintenance AP selects state 6/4/4 without zeroing AP; restoration carries the remaining balance. Knockout considers willpower survival first, then active dragon form before Soul Gem, Manly Clothes and ordinary living-party-count decrement. The dragon branch queues form ending and Ryu's restoration capture clears KO. Losing dragon HP is therefore distinct from ordinary human knockout.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "GENE-002 already records maintenance rounding; this finding adds shortage/KO consumers.",
+      "Simultaneous KO, willpower, gear and AP-zero cases were not run."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-004",
+    "subject": "Behemoth, Tiamat and Mammoth use a one-member state and restore saved companions",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic151/03/accession.c#L21-L35",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic151/03/accession.c#L188-L255",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_screen_effects.c#L601-L805",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_damage_numbers.c#L242-L250"
+    ],
+    "file": "src/overlays/bmagic/magic151/03/accession.c; src/overlays/battle/battle/03/battle_screen_effects.c",
+    "function": "BMagic_AccessionInit; BMagic_AccessionMerge; Battle_RebuildFormBattler; Battle_UpdateFormRestore",
+    "observation": "The merge presentation branch tests form IDs 03,0B,0D rather than the Fusion gene. It copies the transformed record to slot zero, deactivates slots one/two, saves party count, sets party/living counts to one and cancels queued party actions. BATTLE_STATE_RELOAD_PARTY later restores the count, recounts living template rows and queues effect 0x11/17 for the remaining members to restore their templates.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "Large-form presentation merge is distinct from party-dependent hybrid selection.",
+      "No runtime member-position or companion-state comparison was made."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-005",
+    "subject": "Battle-end cleanup dispatches different Rei/Ryu return effects and waits for them",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_result.c#L30-L90",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_damage_numbers.c#L242-L250",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_screen_effects.c#L434-L475",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_screen_effects.c#L601-L805"
+    ],
+    "file": "src/overlays/battle/battle/03/battle_result.c; src/overlays/battle/battle/03/battle_damage_numbers.c",
+    "function": "Battle_ResultFormEndSpawn; Battle_LoadEndOverlay",
+    "observation": "Result setup scans unblocked party rows for the Weretiger/queued or active dragon flag. Rei receives battler effect 11 decimal; another transformed member receives effect 12, after clearing the Weretiger flag in all three templates. The next result loader waits while form-effect flags remain. This is another restoration caller, separate from voluntary action, shortage and knockout.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "Every scripted ending hook and exceptional blocked-slot case was not catalogued."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-006",
+    "subject": "Kaiser action flags control command selection and ability-category switching",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L997-L1060",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_commands.c#L43-L70",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_attack_command.c#L155-L224",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c#L1521-L1589"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_gene_menu.c; src/overlays/battle/battle/03/battle_commands.c; src/overlays/battle/battle/15/battle_attack_command.c",
+    "function": "Battle_EnterDragonForm; Battle_NextCommandMember; Battle_SetCommandType; Battle_ChooseAbility",
+    "observation": "Berserk Kaiser sets the berserk action flag; True/Failure Kaiser set controlled. The command pass skips berserk members. A dragon without controlled forces Attack ability type and blocks category switching, while controlled allows the normal category path. The fixed-form writer replaces only the Attack list; retained other categories explain the controlled flag's further role.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "Not every special-form action or ability effect was traced."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-007",
+    "subject": "Weretiger's flag and capped round-based ally-risk helper differ from Ryu forms",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic064/03/weretiger.c#L258-L277",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/battle/records.h",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L488-L512",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_actions.c#L276-L318",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c#L339-L370",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_screen_effects.c#L434-L475"
+    ],
+    "file": "src/overlays/bmagic/magic064/03/weretiger.c; src/overlays/battle/battle/15/battle_actions.c; src/overlays/battle/battle/03/battle_round_end.c",
+    "function": "BMagic_WeretigerEnd; Battle_RescalePanel; Battle_PickBerserkTarget; Battle_TickCountdowns; Battle_GhostApply",
+    "observation": "Weretiger completion sets upstream DRAGON_FORM_QUEUED bit zero and resets charge. That flag triples Power and routes forced targeting through rand()%20 < charge, using effective charge five once the stored count reaches six. Success selects another living party member when not alone; otherwise an enemy is selected. Eligible round-end countdowns increment charge to six. Rei's return clears this flag/rebuilds stats without Ryu's template/AP/status capture.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "The QUEUED source name is not exclusively a pending Ryu transformation.",
+      "No RNG distribution or retail attack frequency was measured.",
+      "The random-party helper's empty-choice fallback is native-only."
+    ]
+  },
+  {
+    "version": "PlayStation USA SLUS-00422; source reconstruction at b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b",
+    "method": "Read pinned form-entry, actor-phase, effect-dispatch, knockout, round-end, restoration and action consumers. Expanded matching/native checks and compared original research/player accounts within the stated scope; no original game files or runtime used.",
+    "confidence": "High for inspected source; gameplay and probability consequences are not independently reproduced",
+    "verifiedOn": "2026-12-30",
+    "id": "FORM-008",
+    "subject": "Influence can bypass forced-target randomness until its target or caster state changes",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c#L100-L151",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_actions.c#L108-L143",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic151/03/accession.c#L120-L139",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/bmagic/magic151/03/accession.c#L188-L255",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c#L728-L851",
+      "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/52676347"
+    ],
+    "file": "src/overlays/battle/battle/15/battle_hit_results.c; src/overlays/battle/battle/15/battle_actions.c; src/overlays/bmagic/magic151/03/accession.c",
+    "function": "Battle_CheckInfluenceTarget; Battle_CommitCommand; BMagic_AccessionSoloShow; BMagic_AccessionMerge",
+    "observation": "A usable Influence target must be unblocked and differ from the acting member. For a party actor the predicate copies it and returns false, letting forced command handling bypass Weretiger's charge helper. Without usable Influence, Weretiger uses its charge path while Berserk Kaiser uses the caller's separate random branch. Solo Accession clears Influence when Ryu cast it, large-form merge clears it, and caster KO branches clear it. talsian10's original discussion reports sustained targeting; replies mention these clearing conditions.",
+    "limitations": [
+      "PAL, Japanese and PSP equivalence was not established.",
+      "No original executable, save, map, transformation or game runtime was loaded.",
+      "Player experiments remain credited reports, not reproduction here.",
+      "Pages one/two of the three-page discussion were read; the final page was not reviewed.",
+      "All clearing/replacement paths and enemy-specific overrides remain outside this finding."
+    ]
+  }
+]

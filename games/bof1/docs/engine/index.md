@@ -34,6 +34,6 @@ Names remain unknown in these fragments. No dialogue-opcode meaning, NPC identit
 
 ## [0805] Remaining engine work
 
-Needed evidence includes original callers for each GBA dispatch, complete task-stack formats, event operands, object lifetimes and version-specific collision handlers. The [research ledger](../research/index.md) records what was actually read. This chapter documents existing research and introduces no replacement engine.
+Needed evidence includes original callers for each GBA dispatch, complete task-stack formats, event operands, object lifetimes and version-specific collision handlers. The [event chapter](../scripting/index.md) now identifies one bank-$90 flag operand and several native entry contracts, with full-command meanings still open. This chapter documents existing research and introduces no replacement engine.
 
 [Maps](../maps/index.md) | [Technical addresses](../technical/index.md) | [Master index](../master-index.md)

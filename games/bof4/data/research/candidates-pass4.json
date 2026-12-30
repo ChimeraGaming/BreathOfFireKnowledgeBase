@@ -1,0 +1,52 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/graphics.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/graphics.md",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "US ordering-table and field-consumer locators; original path kept separate from port rendering.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/map_geometry.odin",
+    "result": "Source inspected",
+    "statusCode": null,
+    "reason": "Packed tile, polygon and model declarations plus decoder and consumer branches.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/",
+    "canonicalUrl": "https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/",
+    "result": "Preserved discussion inspected",
+    "statusCode": null,
+    "reason": "All four embedded 2015 posts read; the ResHax importer is distinct from original authors. No attached samples downloaded.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "bof4-zenhax-models"
+  },
+  {
+    "originalUrl": "https://www.zenhax.com/viewtopic.php?t=622",
+    "canonicalUrl": "https://www.zenhax.com/viewtopic.php?t=622",
+    "result": "Original endpoint returned404; preserved discussion used",
+    "statusCode": 404,
+    "reason": "Original topic identity retained from the mirror; the external checker received404 twice. The canonical ResHax preservation was readable and retains the original author credits.",
+    "checkedOn": "2026-12-30",
+    "method": "Original-topic retrieval plus dated external availability check with retry.",
+    "resourceId": "bof4-zenhax-models"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20230000000000fw_/https://www.zenhax.com/viewtopic.php?t=622",
+    "canonicalUrl": "https://web.archive.org/web/20230000000000fw_/https://www.zenhax.com/viewtopic.php?t=622",
+    "result": "Access barrier",
+    "statusCode": null,
+    "reason": "Followed the mirror archive link; this route was inaccessible. No claim that the archived thread was directly reviewed.",
+    "checkedOn": "2026-12-30",
+    "method": "Direct source, reference or original/mirrored discussion inspection",
+    "resourceId": "bof4-zenhax-models"
+  }
+]

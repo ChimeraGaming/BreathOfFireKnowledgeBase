@@ -47,6 +47,7 @@ Source: [structure field order](https://github.com/rages4calm/BreathOfFire2-Disa
 | Character agility | Painsong divides the two bytes into `agility` and `zero3`; the later structure legend uses `u16le` | Preserve the two-byte layout and identify the differing labels |
 | Enemy byte `0x13` | Earlier source interpretation guessed a drop rate; Painsong calls it `ms` | Keep `ms`/unknown separate from `0x1A` |
 | Item bytes `0x0A-0x0B` | Painsong calls them `itemtype` and `unknown`; the later catalogue uses a two-byte description pointer | [Original category construction](../items/index.md#1302) uses item-ID ranges rather than reading those bytes as a type |
+| Spell word `0x0A` | Catalogue calls the word `descPointer`; consumers mask it with `0x0FFF` and separately use byte `0x0B` bit 7 | Keep the [twelve-bit message reference](../combat/spell-records.md#1261) separate from the upper control bits |
 | Fusion bonuses | Omquark's script uses `0xC58B09 + index*8`; the catalogue gives the table's first complete record at file `0x58B10` | The [original coefficient reader](../combat/shaman-union.md#1242) confirms the former origin; form 1 coefficients begin at first-row offset +1 |
 | Growth table count | Painsong lists nine `LevelUpObject` objects; the later map distinguishes eight regular tables and an overlapping Bleu interpretation | Retain the catalogue's confidence boundary |
 

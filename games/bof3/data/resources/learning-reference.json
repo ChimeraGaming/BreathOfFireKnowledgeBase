@@ -1,0 +1,36 @@
+[
+  {
+    "id": "cameron-hamm-bof3-review",
+    "name": "Breath of Fire III review and Skill Ink account",
+    "author": "Cameron Hamm; RPGFan (publisher)",
+    "originalUrl": "https://www.rpgfan.com/review/breath-of-fire-iii/",
+    "canonicalUrl": "https://www.rpgfan.com/review/breath-of-fire-iii/",
+    "category": "Player mechanics references",
+    "versions": [
+      "PlayStation; regional revision unspecified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Review dated January 4, 1999, with an independent player account of Examine, shared skills and multiple transfers in one Skill Ink session.",
+    "verification": "partial",
+    "status": "Available historical review",
+    "lastUpdate": null,
+    "license": "No general reuse license established; linked rather than copied.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/review/breath-of-fire-iii/",
+    "limitations": [
+      "The displayed review date is not an established later revision date.",
+      "The article does not identify an executable revision or provide integer formulas.",
+      "No linked media or gameplay was used."
+    ],
+    "related": [
+      "bof3-decomp"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://www.rpgfan.com/review/breath-of-fire-iii/"
+    ]
+  }
+]

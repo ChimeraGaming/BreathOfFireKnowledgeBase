@@ -48,6 +48,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Brian Watters; SuperCheats hosts this copy | [D-Ratio Guide v2.0 (inspected mirror)](https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt) |
 | Brisma (Manuel Valentino) | [Brisma's Breath of Fire III translation tool](https://github.com/brisma/bof3-translation-tool) |
 | CRHack; hacking/tools by kipy; full team on patch page | [CRHack French translation](https://traf.romhack.org/?aff=coms&p=patchs&pid=602) |
+| Cameron Hamm; RPGFan (publisher) | [Breath of Fire III review and Skill Ink account](https://www.rpgfan.com/review/breath-of-fire-iii/) |
 | Capcom | [Capcom Japanese Breath of Fire III product page](https://www.capcom-games.com/product/ja-jp/breathoffire3/) |
 | Capcom (series history); Famitsu.com (publication) | [Capcom series history carried by Famitsu](https://www.famitsu.com/news/201508/13085819.html) |
 | Capcom and GOG | [Breath of Fire IV on GOG](https://www.gog.com/en/game/breath_of_fire_iv), [Breath of Fire IV on Steam](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/) |
@@ -66,8 +67,11 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Jeff Ludwig (ludmeister) | [Breath of Fresh Fire](https://www.jeffludwig.com/bof2/download.php) |
 | Jim Bierbrauer; GameFAQs lists the guide under Arc_Baltic | [Ant Colony FAQ v2](https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003) |
 | Jonathan Metts / Nintendo World Report | [Breath of Fire II GBA hands-on preview](https://www.nintendoworldreport.com/hands-on-preview/2827/breath-of-fire-ii-game-boy-advance) |
+| KWhazit; technical background credits Ben Siron | [KWhazit's Breath of Fire II spell research](https://kwhazit.ucoz.net/trans/BoF2/magic.html) |
 | Kevin Kline (kerokline) and contributors | [Breath of Fire III PC Port (bof3x)](https://github.com/kerokline/BreathOfFire3PCPort), [Breath of Fire III Recompiled (kerokline)](https://github.com/kerokline/BreathOfFire3Recomp) |
+| KingMike (credited research); Super Famicom Development Wiki (host) | [Breath of Fire 2 dictionary and text-control notes](https://wiki.superfamicom.org/breath-of-fire-2) |
 | Kouli (Ken); CheatCodes.com hosts this copy | [Kouli's D-Ratio FAQ (inspected mirror)](https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/) |
+| Lion, credited in libgs.h; ps2dev and PS2SDK contributors | [PS2SDK libgs register declarations](https://ps2dev.github.io/ps2sdk/libgs_8h.html) |
 | Lucasifium and contributors | [Universal Save Editor: Breath of Fire Tables](https://github.com/Lucasifium/universal-save-editor), [Universal Save Editor: Dragon Quarter layout](https://github.com/Lucasifium/universal-save-editor) |
 | Lucasifium; Almar's Guides credited for Action Replay address facts | [Universal Save Editor: Breath of Fire II layouts](https://github.com/Lucasifium/universal-save-editor) |
 | Lucasifium; IV layout and names credited to Red Herring | [Universal Save Editor: Breath of Fire IV](https://universalsaveeditor.com/breath-of-fire-iv-save-editor/) |
@@ -85,6 +89,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Original Capcom developers; translation hosted by shmuplations | [1997 Breath of Fire III developer interviews](https://shmuplations.com/breathoffireiii/) |
 | P-SPatchator authors | [P-SPatchator Breath of Fire III save-editor notes](https://pspatchator.blogspot.com/2009/03/patch-release-breath-of-fire-3.html) |
 | PPSSPP developers and contributors | [PPSSPP documentation and PSP internals](https://www.ppsspp.org/docs/) |
+| PSI-Rockin / PS2Tek contributors; ISrapps maintains the inspected fork | [PS2Tek GS texture reference](https://israpps.github.io/ps2tek/PS2/GS/Textures.html) |
 | PSX Data Center | [PSX Data Center regional entries](https://psxdatacenter.com/games/J/B/SLPS-02728.html) |
 | PSX Data Center contributors | [PSX Data Center release records](https://www.psxdatacenter.com/games/U/B/SLUS-00422.html), [PSX Data Center: Dragon Quarter release records](https://psxdatacenter.com/psx2/games2/SLUS-20499.html) |
 | Patrick Kulikowski | [Dragon Quarter player-system notes](https://patrick-kulikowski.squarespace.com/blog/2022/1/17/tips-for-playing-breath-of-fire-dragon-quarter-playstation-2) |
@@ -113,6 +118,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | asilverthorn; based on the FF6 Worlds Collide framework; patch authors retain their work | [BoF2 Patcher](https://github.com/asilverthorn/BoF2_Patcher) |
 | gbadev.net documentation contributors | [gbadoc: Memory Layout](https://gbadev.net/gbadoc/memory.html) |
 | glitch-in-the-herring | [Breath of Fire III Save Editor](https://github.com/glitch-in-the-herring/bof3-save-editor), [Breath of Fire III reverse-engineering notes](https://github.com/glitch-in-the-herring/bof3-notes) |
+| lionheartuk and puggsoy; ZenHAX posts preserved by ResHax | [Preserved IV model/texture investigation](https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/) |
 | loopyd and repository contributors | [Breath of Fire III Reconstruction Project (loopyd)](https://github.com/loopyd/bof3-decompilation) |
 | masentow | [bof3-decomp-port](https://github.com/masentow/bof3-decomp-port) |
 | plaught-armor | [Breath of Fire IV recomp (Odin)](https://github.com/plaught-armor/bof4-recomp) |

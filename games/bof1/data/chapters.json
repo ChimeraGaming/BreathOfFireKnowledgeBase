@@ -72,6 +72,12 @@
     "path": "save-data/index.md"
   },
   {
+    "id": "2000",
+    "title": "Events and Scripting",
+    "path": "scripting/index.md",
+    "status": "published"
+  },
+  {
     "id": "2100",
     "title": "Modding",
     "status": "published",

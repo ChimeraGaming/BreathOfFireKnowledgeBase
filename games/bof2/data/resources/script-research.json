@@ -1,0 +1,75 @@
+[
+  {
+    "id": "bof2-kwhazit-spells",
+    "name": "KWhazit's Breath of Fire II spell research",
+    "author": "KWhazit; technical background credits Ben Siron",
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+    "category": "Mechanics research",
+    "versions": [
+      "Japanese/English SNES comparison; additional GBA remarks; exact images unspecified"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance comparison notes"
+    ],
+    "description": "Original spell research and translation comparison, with technical fields and explicit uncertainties. Not a patch or executable tool.",
+    "verification": "partial",
+    "status": "Accessible reference",
+    "lastUpdate": null,
+    "license": "No general reuse permission established; linked translations and game text remain separate.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+    "limitations": [
+      "Magic-page revision date unknown; site updates do not date every technical claim.",
+      "Listed English base differs by 0x200 from the headerless USA source; prefix/revision not identified.",
+      "Broad effects and GBA comments not independently reproduced."
+    ],
+    "related": [
+      "bof2-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://kwhazit.ucoz.net/trans/BoF2/magic.html",
+      "https://kwhazit.ucoz.net/trans/BoF2/index.html",
+      "https://kwhazit.ucoz.net/trans/index.html"
+    ]
+  },
+  {
+    "id": "bof2-kingmike-text-notes",
+    "name": "Breath of Fire 2 dictionary and text-control notes",
+    "author": "KingMike (credited research); Super Famicom Development Wiki (host)",
+    "originalUrl": "https://wiki.superfamicom.org/breath-of-fire-2",
+    "canonicalUrl": "https://wiki.superfamicom.org/breath-of-fire-2",
+    "category": "Text research",
+    "versions": [
+      "English USA final and USA prototype, author's stated scope"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Preserved notes from KingMike's text dumper, including dictionary origins and qualified command meanings.",
+    "verification": "partial",
+    "status": "Accessible historical notes and revision history",
+    "lastUpdate": null,
+    "license": "No general reuse license established for the inspected note.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://wiki.superfamicom.org/breath-of-fire-2",
+    "limitations": [
+      "Original dumper and linked author site not retrieved.",
+      "Brief operand notation does not specify every width; several meanings remain uncertain.",
+      "PAL applicability is speculative in the note; no revision tested."
+    ],
+    "related": [
+      "bof2-disassembly"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://wiki.superfamicom.org/breath-of-fire-2",
+      "https://wiki.superfamicom.org/breath-of-fire-2/history",
+      "https://wiki.superfamicom.org/breath-of-fire-2/history/1757278094591"
+    ]
+  }
+]

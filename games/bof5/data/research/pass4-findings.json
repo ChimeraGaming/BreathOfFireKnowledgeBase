@@ -1,0 +1,95 @@
+[
+  {
+    "id": "DQ-035",
+    "subject": "GS images arrive through multiple transfer paths",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "observation": "The source identifies libgraph uploads, GIF IMAGE transfers and local-to-local copies. It keeps a GS-layout memory store and decodes the draw TEX0 rather than treating each upload as a final image. The notice credits Amplitude_Recomp layout tables.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "Host reconstruction is not an archive or model-file specification.",
+      "No game image or transfer dump was processed."
+    ],
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "DQ-036",
+    "subject": "TEX0 storage width and logical dimensions are different fields",
+    "version": "Dragon Quarter USA reader plus general PS2 GS references",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+      "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/ee/libgs/include/libgs.h",
+      "https://github.com/israpps/ps2tek/blob/295bc61391fa841b97b7000f17463eb41b45d50e/PS2/GS/Textures.md"
+    ],
+    "observation": "The reader and GS_TEX0 declaration separate base pointer, buffer width, pixel mode, dimension exponents and palette controls. Base pointers use 256-byte units and buffer width 64-pixel units; PS2Tek documents a 1024 dimension limit.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "General hardware fields do not establish every Dragon Quarter asset layout.",
+      "A raw 1<<exponent host expression does not certify larger values as valid original dimensions."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "decode; GS_TEX0"
+  },
+  {
+    "id": "DQ-037",
+    "subject": "Transfer rectangles and later texture sampling have separate state",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "observation": "upload reads destination fields from BITBLTBUF, destination coordinates from TRXPOS and rectangle dimensions from TRXREG. copyLocal also reads source fields and direction. These are separate from a subsequent draw TEX0 logical width/height.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "One rectangle or EMI entry does not establish a complete final sampled image.",
+      "Source reader behavior was not tested against original files."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "upload; copyLocal"
+  },
+  {
+    "id": "DQ-038",
+    "subject": "Palette reload controls retain two remembered base pointers",
+    "version": "Dragon Quarter USA reader; GS cache semantics in cited source",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "observation": "loadClut reuses on CLD 0, reloads on 1, reloads and remembers a base on 2/3, and conditionally reloads against that remembered base on 4/5. CSM2 obtains its origin through TEXCLUT COU*16 and COV; CSM1 uses arranged entries.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "The host max(CBW,1) expression is a guard, not an original valid-zero-width rule.",
+      "Palette address alone does not identify all draw colors."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "loadClut; palette"
+  },
+  {
+    "id": "DQ-039",
+    "subject": "GS alpha is retained before host display scaling",
+    "version": "Dragon Quarter USA SLUS-20499 v1.00; The Bozos d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "observation": "The source retains 0x80 as opaque GS alpha and leaves 255/128 scaling to the renderer. TEXA paths separately derive alpha for 16/24-bit texels and black-transparent behavior.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "This is the inspected texture/renderer contract, not a complete blending specification.",
+      "No palette or rendered-alpha output was compared."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "paletteColour; source alpha commentary"
+  },
+  {
+    "id": "DQ-040",
+    "subject": "Upload handling bounds processed pixels by source bytes",
+    "version": "Dragon Quarter USA native-port reader d96abd4",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_tex.cpp",
+    "observation": "writeImage processes min(rectangle width*height, source_bytes*8/bitsPerPixel) pixels and uses max(destination buffer width,1). The upload entry point separately returns for unsupported format or zero dimensions/bytes.",
+    "method": "Read the cited pinned source and reference; compare packed declarations, consumer branches and documented locators. No original game data or runtime test.",
+    "confidence": "Source-defined record and reader behavior; version boundaries retained",
+    "limitations": [
+      "These are host handling rules, not proof that malformed original commands are valid or fully rejected.",
+      "No arbitrary input, game payload or buffer was executed."
+    ],
+    "verifiedOn": "2026-12-30",
+    "function": "writeImage; upload"
+  }
+]

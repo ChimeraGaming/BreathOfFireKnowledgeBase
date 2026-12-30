@@ -47,7 +47,7 @@ The inspected [graphics notes](https://github.com/plaught-armor/bof4-recomp/blob
 
 Keep original behavior separate from the ports' rendering changes. High resolution, interpolation, widescreen, altered packet budgets and a free camera can be optional port features. A port's larger working buffer does not establish that the original file format had that size.
 
-For texture storage, the [disc-file notes](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md) identify tiled halfword data and contextual palette selection. See [graphics fields](../file-formats/index.md#0703). No protected image or palette collection is bundled.
+For texture storage, the [disc-file notes](https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/disc-files.md) identify tiled halfword data and contextual palette selection. See [texture fields](../file-formats/index.md#0703) and [field geometry/drawing](../graphics/index.md). No protected image or palette collection is bundled.
 
 ## [0605] Open technical questions
 

@@ -21,6 +21,8 @@
 | StarryKnights; Ben Siron | Earlier GameFAQs research credited by the disassembly's provenance; original pages inaccessible in this review |
 | Fionordequester; Arceor_Koga | Forum walkthrough and related Reddit text, credited as separate accounts |
 | Nitrodon | Mechanics research credited by those walkthrough notes; no blanket attribution of every displayed value |
+| KWhazit | Spell research and translation comparisons, with Ben Siron's technical background credited separately |
+| KingMike; Super Famicom Development Wiki | Preserved dictionary/text-control research and its host |
 
 The linked translation readme and upstream project credits name additional testers, contributors and patch authors. Listing a host does not replace credit to the creator. [Disassembly provenance](https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/docs/PROVENANCE.md), [native credits](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md), [translation credits](https://watercrown.info/media/readme_bof2.txt), [save editor notices](https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/THIRD_PARTY_NOTICES.md).
 

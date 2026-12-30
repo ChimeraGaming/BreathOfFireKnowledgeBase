@@ -1,0 +1,126 @@
+[
+  {
+    "id": "BOFII-034",
+    "subject": "Scene matcher consumes ID-target word pairs",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank04L.asm#L802",
+    "observation": "code_040343 compares a u16 ID with 0C99, advances by four bytes, stops on a high-bit-set ID and jumps through record +2 on a match. Wrapper 04045C selects table 0462; its first ID-0 record selects target 04B4.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "No complete narrative scene-name mapping.",
+      "Different wrappers select different tables.",
+      "Not a bytecode opcode definition."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank04L.asm",
+    "function": "code_040343; code_04045C; code_0404B4",
+    "offsets": [
+      "0x40343 (matcher)",
+      "0x40462 (selected table)"
+    ]
+  },
+  {
+    "id": "BOFII-035",
+    "subject": "Flag helper uses shared one-bit masks",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10818",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L14"
+    ],
+    "observation": "code_005E9B separates an eight-bit input into byte index b>>3 and bit index b&7. The first eight masks under data_shaman_menu_list are one-bit masks. This helper also supports non-shaman flag groups.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "The source label does not establish exclusive shaman use.",
+      "No group-length check is present.",
+      "Not every possible input is established as valid."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm; bank01H.asm",
+    "function": "code_005E9B",
+    "address": "CPU 0xC05E9B"
+  },
+  {
+    "id": "BOFII-036",
+    "subject": "Flag tests and mutators have different carry results",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank00L.asm#L10832",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank04L.asm#L986"
+    ],
+    "observation": "Selected groups use bases 7E:5660,55C0,55E0,5650,5630,5674. Tests return carry set for a present bit; selected set/clear wrappers finish carry clear. The ID-0 native target tests flag 0C through 5F16 and clears it through 5F3A, addressing 7E:55E1 bit 4.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "No plot meaning or save coverage assigned to every group.",
+      "No clear helper established for 5650 in the selected source."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank00L.asm; bank04L.asm",
+    "function": "code_005F16; code_005F27; code_005F3A; code_0404B4",
+    "address": "WRAM 0x7E55E1 bit 4"
+  },
+  {
+    "id": "BOFII-037",
+    "subject": "Spell description word also participates in a control path",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L6493",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8156",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L1612"
+    ],
+    "observation": "code_03ACBB and the battle menu mask spell row +0A's word with 0FFF before the message path. Another consumer reads +0B bit 7 and sets work 2D bit 4. The full word is not an unrestricted description address.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "Selected twelve-bit reference and separate control use only.",
+      "Work flag's visual effect not reproduced.",
+      "No global spell-effect or GBA claim."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank03H.asm; bank02L.asm",
+    "function": "code_03ACBB; loc_023754; code_020A7F",
+    "offset": "Spell row +0x0A/+0x0B at table 0x584F0"
+  },
+  {
+    "id": "BOFII-038",
+    "subject": "Multiple-target metadata changes action-selection flow",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8207",
+    "observation": "code_0237C2 uses spell +0D bit 20 for multiple-target handling and bit 40 for side selection. Multiple commands store selector 80/C0 and action fields directly; single-target commands enter a selection state.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "Values are hexadecimal masks/selectors.",
+      "Enemy overrides and execution effects remain open.",
+      "No UI or battle run."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_0237C2",
+    "address": "CPU 0xC237C2"
+  },
+  {
+    "id": "BOFII-039",
+    "subject": "Spell gate interpretation depends on load width",
+    "version": "Breath of Fire II, SNES USA at 4fec3a9",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8389",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank03H.asm#L7638",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L8156"
+    ],
+    "observation": "A word load at spell +0D makes the sign test examine +0E bit 7 and the 2000 test examine +0E bit 5. Selected gates check requirement, AP and battle/field flags. Cost displays separately substitute current AP when +0E bit 20 is set.",
+    "method": "Pinned source and original instruction consumers inspected; no original game input or event execution.",
+    "confidence": "High for cited source contracts; runtime behavior not independently reproduced",
+    "limitations": [
+      "Menu eligibility/display is not a complete cost or dragon-damage algorithm.",
+      "Work records are not initial character/save entries.",
+      "KWhazit's Mood terminology is separately credited."
+    ],
+    "verifiedOn": "2026-12-30",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank03H.asm",
+    "function": "code_023909; code_03B758; loc_023754; code_0399B8",
+    "offset": "Spell row +0x0D/+0x0E/+0x0F"
+  }
+]

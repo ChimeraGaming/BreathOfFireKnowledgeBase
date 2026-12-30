@@ -8,6 +8,7 @@ The game and its original code, art, text and other assets belong to Capcom and 
 | --- | --- |
 | Red Herring, glitch-in-the-herring | IV mechanics and data notes; save layout/name research; EMI text editor and save-editor source |
 | plaught-armor | Odin recompilation, disc-file and overlay research, graphics and architecture documentation |
+| lionheartuk and puggsoy | Original February 2015 model/texture discussion, preserved from ZenHAX by ResHax |
 | rages4calm | C++ recompilation, release/support documentation and later technical consolidation |
 | Lucasifium | Universal Save Editor and its IV parser; upstream explicitly credits Red Herring's layout and names |
 | Brandon Casey and rom-weaver contributors | IV card profiles; source credits Red Herring's layout/checksum research |

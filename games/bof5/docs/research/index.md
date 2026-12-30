@@ -24,6 +24,8 @@ Additional references cover [message operands and compressed-entry staging](../f
 
 The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending movement cost, party-unit stride, dragon exclusions and selected menu phases. Its numerical distance formula and original drop path remain open.
 
+[GS transfers and texture state](../file-formats/gs-textures.md) add register units, rectangular transfers, conditional palette loads and alpha handling. PS2Tek and PS2SDK remain general hardware/interface references, with game-specific observations attributed to The Bozos' USA reader.
+
 <!-- findings -->
 
 ## [2503] Research gaps

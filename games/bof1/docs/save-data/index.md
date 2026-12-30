@@ -39,6 +39,6 @@ These are byte sums. The parser writes the result at the declared width. Its `!c
 
 ## [1904] Remaining save questions
 
-The editor tables leave inventory, quest bits, map state and most record fields undescribed. The [live inventory readers](../items/index.md#1301) use separate RAM locations; no direct save-file mapping is inferred from them. Regional compatibility, blank-save variants, inconsistent-copy behavior and emulator wrappers remain untested. StanHash's European GBA [`SRAM_V111` routines](https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/src/agbsram.c) establish a bytewise storage interface, but do not independently verify this editor's layout.
+The editor tables leave inventory, quest bits, map state and most record fields undescribed. The [live inventory readers](../items/index.md#1301) and [event-flag groups](../scripting/index.md#2002) use separate RAM locations; no direct save-file mapping is inferred from them. Regional compatibility, blank-save variants, inconsistent-copy behavior and emulator wrappers remain untested. StanHash's European GBA [`SRAM_V111` routines](https://github.com/StanHash/bof_old/blob/600557b156ab34ecdd998de96742546a632a70e8/src/agbsram.c) establish a bytewise storage interface, but do not independently verify this editor's layout.
 
 [Version cautions](../versions/index.md) | [Technical specifications](../technical/index.md) | [Tools](../tools/index.md) | [Master index](../master-index.md)

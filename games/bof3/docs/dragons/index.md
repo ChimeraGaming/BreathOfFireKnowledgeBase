@@ -65,6 +65,8 @@ The same header describes five elemental affinity columns, five stat columns and
 
 The [selection and Fusion notes](selection.md) follow recipe precedence, party eligibility, hybrid row IDs, affinity operations and integer stat scaling.
 
+The [form restoration and action-state reference](restoration.md) traces saved human HP, AP/KO exits, party return, Kaiser control and Weretiger targeting.
+
 Use [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/dragon.html) or the [PAL gene guide](https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/) for localized acquisition directions. They place optional genes across locations such as the gorge, lighthouse, crash site, colony and container yard. A release-specific, internally identified treasure/map database has not yet been established here.
 
 All 18 genes are relevant to [Ladon's recruitment](../masters/index.md#1604). For character development, keep master growth separate from transformation multipliers. The chapter has not been checked against original game files, save states or PSP behavior. See [versions](../releases/index.md), [maps](../maps/index.md) and [technical limitations](../limitations/index.md).

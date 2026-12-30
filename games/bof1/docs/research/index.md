@@ -15,6 +15,7 @@ Initial Breath of Fire I technical survey, checked 30 December 2026. Findings cr
 | Patches/translations | Accessible listings, mirrors and port documentation | Rewrite/rebalance/translation distinctions; no applied patches |
 | Player/platform references | RRPG, Almar's Guides and gbadoc | External walkthrough and memory references; no copied guides |
 | Inventory and acquisition consumers | Pinned menu comparison, bag handling and location readers | Separate item categories, equipment masks, shop bytes, chest and hidden-item flags |
+| Event-facing consumers | Flag-operand guard, flag observation groups and native entry contracts | One established operand location; no global bytecode table inferred |
 
 No original image, executable, proprietary asset, save, patch package or protected audio was retrieved. Source review does not establish gameplay correctness.
 
@@ -29,6 +30,8 @@ Data Crystal's game/ROM/RAM pages and the SNESdev LoROM page could not be read t
 A dedicated SNES disassembly, complete ROM/RAM maps, release catalogues, full collision/animation semantics, event operands and quest flags still need direct source evidence. Selected map, task and combat readers are documented in the [map and engine notes](pass-2026-12-30.md). The [growth and drop reference](../combat/growth-and-drops.md) adds experience-load sites, integer overflow, drop comparisons and existing spell research. Several translations are known only through another project's integration notes. Definitive Edition's original instructions were not inspected. These are open questions, not claims that the work does not exist.
 
 The [item reference](../items/index.md) distinguishes live bag words, ROM records, shop stock and acquisition records. It also records a missing upstream report and a version-scope problem in a repository table list. These do not establish a complete save inventory or item-effect map.
+
+The [event reference](../scripting/index.md) adds a bank-$90 flag operand, separate flag families and party/message entry contracts. Complete command dispatch and cursor rules remain open. A second report cited by built-in flag labels is also absent at its pinned path.
 
 The source pins and their dates are documentary checkpoints. No local port build, patch application, emulator run or physical-hardware test was performed.
 

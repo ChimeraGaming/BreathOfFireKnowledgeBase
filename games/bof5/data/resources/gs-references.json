@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ps2tek-gs-ref",
+    "name": "PS2Tek GS texture reference",
+    "author": "PSI-Rockin / PS2Tek contributors; ISrapps maintains the inspected fork",
+    "originalUrl": "https://israpps.github.io/ps2tek/PS2/GS/Textures.html",
+    "canonicalUrl": "https://israpps.github.io/ps2tek/PS2/GS/Textures.html",
+    "category": "Platform references",
+    "versions": [
+      "General PS2 GS hardware; game-specific use checked separately in the USA Dragon Quarter reader"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Register reference cross-checked for texture addressing and dimensions. GitHub metadata identifies the inspected documentation as a fork of PSI-Rockin/ps2tek.",
+    "verification": "partial",
+    "status": "Published reference; incomplete scope stated upstream",
+    "lastUpdate": null,
+    "license": "No reuse license verified for the upstream or inspected fork.",
+    "downloads": null,
+    "sourceCode": "https://github.com/israpps/ps2tek",
+    "documentation": "https://israpps.github.io/ps2tek/PS2/GS/Textures.html",
+    "limitations": [
+      "Inspected source pin 295bc61391fa841b97b7000f17463eb41b45d50e; last meaningful GS update date not established.",
+      "General register descriptions do not prove a Dragon Quarter file layout or every renderer behavior.",
+      "Contributors of individual fields are not separately established."
+    ],
+    "related": [
+      "bofdq-recomp",
+      "ps2sdk-libgs-ref"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/israpps/ps2tek/blob/295bc61391fa841b97b7000f17463eb41b45d50e/PS2/GS/Textures.md",
+      "https://github.com/PSI-Rockin/ps2tek",
+      "https://github.com/israpps/ps2tek",
+      "https://israpps.github.io/ps2tek/"
+    ]
+  },
+  {
+    "id": "ps2sdk-libgs-ref",
+    "name": "PS2SDK libgs register declarations",
+    "author": "Lion, credited in libgs.h; ps2dev and PS2SDK contributors",
+    "originalUrl": "https://ps2dev.github.io/ps2sdk/libgs_8h.html",
+    "canonicalUrl": "https://ps2dev.github.io/ps2sdk/libgs_8h.html",
+    "category": "Platform references",
+    "versions": [
+      "General PS2 homebrew GS interface; no retail Dragon Quarter dependency inferred"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Open-source header and generated documentation for GS fields, including GS_TEX0. Used as a separate register-layout reference.",
+    "verification": "partial",
+    "status": "Source and generated documentation available; not built",
+    "lastUpdate": null,
+    "license": "Academic Free License 2.0 notice in the inspected libgs.h; component scope remains defined by upstream notices.",
+    "downloads": null,
+    "sourceCode": "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/ee/libgs/include/libgs.h",
+    "documentation": "https://ps2dev.github.io/ps2sdk/libgs_8h.html",
+    "limitations": [
+      "Inspected PS2SDK pin 88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c; last meaningful libgs update date not established.",
+      "Library calls were not built or tested.",
+      "The homebrew interface does not establish that Capcom linked PS2SDK."
+    ],
+    "related": [
+      "bofdq-recomp",
+      "ps2tek-gs-ref"
+    ],
+    "verifiedOn": "2026-12-30",
+    "evidence": [
+      "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/ee/libgs/include/libgs.h",
+      "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/LICENSE",
+      "https://github.com/ps2dev/ps2sdk/blob/88b94d2e9f33ac94eaa78cff827dcd7b7502bb8c/README.md",
+      "https://ps2dev.github.io/ps2sdk/libgs_8h.html"
+    ]
+  }
+]

@@ -42,6 +42,12 @@
     "status": "published"
   },
   {
+    "id": "1000",
+    "title": "Field Geometry and Drawing",
+    "path": "graphics/index.md",
+    "status": "published"
+  },
+  {
     "id": "1200",
     "title": "Combat",
     "path": "combat/index.md",

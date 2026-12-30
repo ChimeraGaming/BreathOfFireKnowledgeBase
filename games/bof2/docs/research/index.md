@@ -14,6 +14,7 @@ A bounded technical survey of Breath of Fire II. Existing findings belong to the
 | Platform/release references | Nintendo Japan catalogue, Jonathan Metts' contemporary GBA preview and Martin Korth's GBATEK |
 | Native project | Pinned host/build source, license, declared input, coverage report and release metadata |
 | Inventory and commerce | Original bag, equipment filter, weight, price and money routines; distinct packed fields, unit-price rounding and an addition cap |
+| Event and spell consumers | Native scene matcher, flag helper families, packed spell descriptions, target setup and use gates |
 
 Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No new game tools were created. A source link is evidence of what that source states; unresolved interpretation remains visible.
 
@@ -38,5 +39,7 @@ Review date: **2026-12-30 UTC**. No retail input or game runtime was used. No ne
 The original Data Crystal game page, GameFAQs thread/handbook, ROMhacking.net editor page, Neoseeker guide and SNESdev pages were not readable through the available retrieval route. Their URLs and access observations remain in the internal candidate ledger. A retrieval failure does not establish that a resource is permanently dead. Useful leads named by inspected upstream provenance are credited as indirect sources, not published as independently verified guides.
 
 The [item and commerce reference](../items/index.md) adds original instruction consumers and an accessible community credit trail. Exact patched-game comparisons remain open.
+
+[Native event selection](../scripting/native-events.md) and [spell metadata](../combat/spell-records.md) add original consumer traces. KWhazit's source coordinates retain an unresolved English-image convention; KingMike's preserved notes retain their original credit and stated version limits.
 
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

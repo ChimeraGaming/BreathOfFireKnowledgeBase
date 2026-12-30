@@ -1,0 +1,39 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/research/design-rando.md",
+    "canonicalUrl": null,
+    "result": "Pinned report cited by flag labels returned 404",
+    "statusCode": 404,
+    "reason": "Source labels were inspected; the separate setter-verification report cannot be checked at this path.",
+    "method": "Original-source request and stated follow-up",
+    "checkedOn": "2026-12-30",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://datacrystal.tcrf.net/w/index.php?title=Breath_of_Fire:ROM_map&action=raw",
+    "canonicalUrl": null,
+    "result": "Alternative raw-wiki route failed",
+    "statusCode": null,
+    "reason": "No usable HTTP status. An alternative to earlier routes, not evidence of absent research.",
+    "method": "Original-source request and stated follow-up",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://wiki.superfamicom.org/breath-of-fire",
+    "canonicalUrl": null,
+    "result": "Alternative technical-wiki page route failed",
+    "statusCode": null,
+    "reason": "No usable HTTP status or confirmed page contents.",
+    "method": "Original-source request and stated follow-up",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/82224",
+    "canonicalUrl": null,
+    "result": "Original transcript page could not be retrieved",
+    "statusCode": null,
+    "reason": "Search surfaced Skylark007's transcript, but direct access failed. Dialogue transcript metadata does not establish event bytecode.",
+    "method": "Original-source request and stated follow-up",
+    "checkedOn": "2026-12-30"
+  }
+]

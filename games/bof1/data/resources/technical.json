@@ -12,17 +12,18 @@
     "platforms": [
       "Game Boy Advance"
     ],
-    "description": "European multilingual disassembly with baseline-image requirements, build rules and a target hash. Latest meaningful release date is unknown.",
+    "description": "En/Fr/De GBA disassembly requiring a user baserom, devkitARM and individually built tools. README target SHA-1: FDC7E7B6AB680229DCD159EB4DD7D1967B9E88EE.",
     "verification": "partial",
     "status": "Available; runtime not tested",
     "lastUpdate": null,
-    "license": "No license established for the inspected scope.",
+    "license": "No root license established; individual tool licenses have separate scopes.",
     "downloads": null,
     "sourceCode": "https://github.com/Normmatt/bof",
     "documentation": "https://github.com/Normmatt/bof",
     "limitations": [
-      "User baserom.gba required; no rebuild or binary comparison performed.",
-      "No root license found in the inspected tree; source visibility does not authorize reuse."
+      "Original image required; no rebuild or binary comparison performed.",
+      "No root license found at the pin. Per-tool license files do not establish a whole-project source or game-asset license.",
+      "European target kept separate from the USA Adeelshah001 project."
     ],
     "related": [
       "bof1-stanhash-decomp",
