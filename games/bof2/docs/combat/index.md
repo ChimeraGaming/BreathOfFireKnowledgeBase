@@ -38,6 +38,8 @@ The [status-progression reference](status-progression.md) follows one party/enem
 
 The source's low-AP helper compares current AP with maximum AP shifted right three, using u16 values. Its discussion distinguishes wrong-byte/width behavior in particular enemy consumers. The helper itself does not prove that every enemy uses the same decision rule.
 
+The [common enemy-action reference](enemy-actions.md) follows the original pointer-table byte offset, inclusive spell threshold, four-cell spell row, target routing and queued-command writes. It separates selection from later AP handling and leaves special behavior rows and complete enemy assignments open.
+
 ## [21203] Keep hook coordinates explicit
 
 Selected hook PCs in the same source include CPU $C2:4989 for Agility Up, $C3:B4D1 for shaman luck and $C2:66CF for Kuwadora. These are USA SNES bus addresses. The port's options arm the hooks independently; optional bug fixes must not be silently folded into a base-game combat formula.

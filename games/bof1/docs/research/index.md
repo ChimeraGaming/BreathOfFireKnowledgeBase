@@ -68,4 +68,6 @@ The [equipment-derived stat reference](../items/derived-stats.md) adds credited 
 
 The [text-scheduling reference](../engine/text-scheduling.md) adds guarded wait/state writes, selected controls and the source-described victory-pointer handshake. Complete original handler bodies and AP affordability remain open. A separate Japanese GBA menu page preserves its platform scope. Fresh editor alternatives included an inaccessible catalogue and a readable original USA capture discussion; capturing maps did not establish editing support.
 
+The [EXP-distribution reference](../combat/reward-distribution.md) adds original total/recipient guards, a bit-controlled loop exit, the author's level-up account and distinct native EXP options. Complete original counting/division and AP affordability remain open. A Japanese SFC reference separately reports reserve/fusion shares. Fresh English/Japanese editor checks recovered an original GBA remix request, not an additional demonstrated map editor; an English EXP guide route remained inaccessible.
+
 [Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

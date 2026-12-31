@@ -2,6 +2,8 @@
 
 [Official release history](history.md) adds attributed publisher dates and the Japanese PS3 Game Archives release without changing executable identities.
 
+A [prototype catalogue record](history.md#50325) keeps its reported build timestamp, disc label and later archive publication separate from retail releases.
+
 Dragon Quarter's Japanese, North American and European releases need separate identifiers and compatibility evidence. The same game title does not establish equal executables, text blocks or save behavior.
 
 ## [50301] Release records

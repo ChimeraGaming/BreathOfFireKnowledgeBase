@@ -18,6 +18,8 @@ Sal Romano supplies the early Gematsu announcement. The Internet Archive supplie
 
 kuma wrote Inside's February 2016 system summary. 箭本進一 also wrote the February event report; the presentation figures belong to Capcom's speakers, separately from the writer's play observations. [Skill and transformation references](../combat/skills-and-transformation.md).
 
+大陸新秩序 wrote the 2013 conference report and 2015 COG interview with 小野義徳 and 杉浦一徳. Their dated plans and organization statements remain separate from final client specifications. [Development evidence](../technical/development-credits.md).
+
 ## [62902] Rights and scope
 
 Linked articles, game images, dialogue and software retain their owners' rights. No reuse license was established for these articles. Source links do not license copying their full text or game content. The resource records state each inspected scope and access limitation.

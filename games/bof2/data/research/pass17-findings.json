@@ -1,0 +1,80 @@
+[
+  {
+    "id": "BOFII-112",
+    "subject": "The common enemy selector consumes a byte offset rather than a pointer-row number",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L10019",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L14149"
+    ],
+    "observation": "The $C2:448B caller visits six enemy positions $1400..$1680 at $80 spacing, requiring a nonzero first byte and +$55 bit 7 clear. loc_02610F clears A's hidden high byte, loads actor byte +$52 into X and jumps through $6119,X without doubling it or checking its range. The 52 pointer rows are commented $00..$33; those ordinal labels are distinct from the byte offsets consumed by the dispatcher. Rows $00,$0A,$0C,$0D share code_026181.",
+    "method": "Trace the original caller's accumulator width, actor bounds, occupied/status predicates, direct indexed jump and pointer rows.",
+    "confidence": "High for the selected original instructions",
+    "limitations": [
+      "The complete ROM loader and all named-enemy behavior assignments remain open.",
+      "The unguarded local dispatch is not a safe-edited-data or universal actor-limit claim.",
+      "No GBA/regional equivalence or runtime test was established."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "loc_02448B; loc_02610F; binary_026119",
+    "address": "CPU 0xC2448B; 0xC2610F; 0xC26119"
+  },
+  {
+    "id": "BOFII-113",
+    "subject": "One common enemy spell choice accepts equality and treats threshold zero separately",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L14214",
+    "observation": "With eight-bit A, code_026181 first sends Random values $00..$03 to action $08/target $02. Otherwise +$50 zero selects the ordinary attack path without a second call. For a nonzero +$50, a new returned byte below or equal to that threshold reaches the spell path; BEQ precedes BCS. Threshold 1 therefore accepts second bytes 0 and 1, while threshold zero bypasses the comparison. This common chooser does not test current AP locally.",
+    "method": "Read original branch order and derive small accepted-byte examples; compare with the separately traced execution-time AP gate.",
+    "confidence": "High for the common-path predicates",
+    "limitations": [
+      "Accepted-byte counts are not independently measured uniform or independent probabilities.",
+      "Other behavior rows can use different predicates and AP decisions.",
+      "The chooser is distinct from later spell execution or final effect success."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_026181; loc_02618C; code_02619F",
+    "address": "CPU 0xC26181; 0xC2618C; 0xC2619F"
+  },
+  {
+    "id": "BOFII-114",
+    "subject": "The common enemy spell path chooses a four-cell row before routing target metadata",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L14229",
+    "observation": "code_02619F sets action $04, masks a new Random result with $03 and reads bank05L.binary_0548F5+10B at four times actor byte +$54 plus that cell. It stores the selected byte in work +$43, indexes the spell record and examines metadata byte +$0D. Mask $60 values $00/$40 call code_02692E/code_0268DF respectively; $20/$60 choose literal target tokens $80/$C0. This path performs no spell-cell deduplication or local AP affordability check.",
+    "method": "Trace original mask, sixteen-bit row arithmetic, spell-index helper call and two-bit target routing.",
+    "confidence": "High for the inspected original lookup and dispatch",
+    "limitations": [
+      "Complete row contents, named-enemy assignments and target-helper meanings remain unverified here.",
+      "A four-cell row does not imply four distinct spells or measured equal spell probabilities.",
+      "No native optional fix is folded into this original route."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_02619F; loc_0261C3; loc_0261DE",
+    "address": "CPU 0xC2619F; 0xC261C3; spell metadata +0x0D"
+  },
+  {
+    "id": "BOFII-115",
+    "subject": "The enemy decision tail writes actor commands and appends an actor token",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L14272",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L14542"
+    ],
+    "observation": "The ordinary attack entry sets work +$42=$02, clears +$43 and calls code_0268DF. The action-$08 entry sets +$42 and target $02 without clearing +$43 locally. The shared $C2:61F3 tail reloads actor Y from work +$26, stores target/action/argument at actor +$6D/+$6E/+$6F, appends actor +$74 at work +$72 indexed by the sixteen-bit word at +$70 and increments that index. A is eight-bit and X remains sixteen-bit. It does not apply HP or enforce a queue-capacity check locally.",
+    "method": "Follow both selected entries into the original shared writer, retaining accumulator/index widths and scratch-state differences.",
+    "confidence": "High for the inspected original writes",
+    "limitations": [
+      "A stale argument byte at one entry does not establish that the later action consumes it.",
+      "The normal six-position caller does not prove a universal queue capacity or bounds for edited data.",
+      "Complete queue consumers, special multi-action behavior and regional counterparts remain open."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_0261EA; loc_0261F3; loc_0263B1",
+    "address": "CPU 0xC261EA; 0xC261F3; 0xC263B1"
+  }
+]

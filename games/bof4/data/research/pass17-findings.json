@@ -1,0 +1,46 @@
+[
+  {
+    "id": "BOFIV-128",
+    "subject": "PAL fishing points describe species records rather than repeated catch income",
+    "version": "RPG Soluce guide explicitly marked PAL; exact retail revision unstated",
+    "source": ["https://www.rpgsoluce.com/soluces/ps1/bof4/", "https://www.rpgsoluce.com/soluces/ps1/bof4/peche/pecher.htm", "https://www.rpgsoluce.com/soluces/ps1/bof4/peche/poissons.htm"],
+    "observation": "Delldongo and Tennee's guide ties points to a new species or size record, marks maximum size with a crown and distinguishes fishing points from Game Points.",
+    "method": "Compared the guide's scope/credit page with its record rules and fish list.",
+    "confidence": "Attributed player-guide evidence; original scoring consumer unresolved",
+    "limitations": ["No scoring equation, crown comparison or regional equivalence established.", "Existing USA tracker evidence is recorded separately in the master chapter."],
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "BOFIV-129",
+    "subject": "PAL lure descriptions distinguish surface and moving-depth behavior",
+    "version": "RPG Soluce PAL guide; individual revision unstated",
+    "source": "https://www.rpgsoluce.com/soluces/ps1/bof4/peche/pecher.htm",
+    "observation": "Topper and Frogger remain at the surface; Spinner sinks while moving and rises while stationary. The guide also requires replacing a lost equipped lure before recasting.",
+    "method": "Read the equipment and casting sections of the credited guide.",
+    "confidence": "Attributed control descriptions, not measured physics",
+    "limitations": ["No frame rates, line-tension equation, bite probabilities or original code established."],
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "BOFIV-130",
+    "subject": "Sigre separates average size, king size and highest points in a 30-fish table",
+    "version": "Japanese-language Personal heaveN guide; exact game revision unstated",
+    "source": "https://www.ne.jp/asahi/personal/heaven/games/bof4/fishing.html",
+    "observation": "The table has 30 fish rows, six lure-family columns and eleven locations. For example, グミフィッシュ has 22 cm average, 30 cm king size and 80 highest points; いさな has 187 cm, 250 cm and 999 points.",
+    "method": "Read the original Shift-JIS HTML table and its Sigre / Personal heaveN footer.",
+    "confidence": "High for the published table's contents; game-side derivation unknown",
+    "limitations": ["Names are guide labels, not verified native IDs.", "The index's February 2001 ranking update does not date this table."],
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "BOFIV-131",
+    "subject": "Manillo stamp cards use a separate unit from fish-record points",
+    "version": "RPG Soluce PAL guide with an undated GOG comparison caveat",
+    "source": "https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm",
+    "observation": "The guide describes stamps awarded for fish barter, twenty stamps per card and card rewards costing up to 99 cards. Its suggestion of reduced GOG stamp awards has no named build or comparison method.",
+    "method": "Read the barter/card introduction and selected reward rows.",
+    "confidence": "Attributed guide rules; Windows version difference unresolved",
+    "limitations": ["No native award consumer or build-specific change verified.", "Barter-table points must not be treated as a single fish's record score."],
+    "verifiedOn": "2026-12-31"
+  }
+]

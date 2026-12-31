@@ -16,6 +16,7 @@ Breath of Fire IV technical references, community projects and player research. 
 | Story flags, spawn streams and native event calls | [Events and scripting](scripting/index.md) |
 | Combos and enemy decisions | [Combat](combat/index.md) |
 | Junk smith, ingredient rules and armor consumers | [Items and crafting](items/index.md) |
+| Fish records, lure behavior and Manillo cards | [Fishing](fishing/index.md) |
 | Crops, faerie profiles and source disagreements | [Fairy Village](fairy-village/index.md) |
 | Character records and save containers | [Save data](save-data/index.md) |
 | Existing extraction and editing tools | [Development tools](tools/index.md) |

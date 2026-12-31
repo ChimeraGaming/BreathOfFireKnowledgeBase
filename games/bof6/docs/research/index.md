@@ -32,6 +32,8 @@ These records credit original authors separately from hosts. Documentary verific
 
 ## [62503] Research gaps
 
+[Development evidence](../technical/development-credits.md) adds a dated COG organization statement and the 2013 single/multiplayer design target. Neither supplies the missing engine or client formats.
+
 [DMM manual publication](../technical/distribution-and-accounts.md#60625) now has a February 18 report, while the manual bodies and original requirements remain unrecovered.
 
 - Preserve readable official notices with clear provenance; several original member-site pages are inaccessible.

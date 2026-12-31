@@ -31,6 +31,8 @@ Rewards use a five-byte row at CPU $8B:9C00 + reward_class*5. The source multipl
 
 The reader's drop threshold is the selected byte at $81:F38F plus one. The [drop-path notes](growth-and-drops.md#11224) now identify the inclusive comparison, last-enemy condition and separate common/rare choice. A field alone is still not a measured RNG distribution.
 
+The [EXP-distribution reference](reward-distribution.md) separates guarded reward/recipient sites, the author's original level-up account and optional whole-amount/pool behavior. Ordinary reserves and the bit-controlled story-away boundary must remain distinct.
+
 ## [11203] Formation membership
 
 The same source follows formation pointers at CPU $8B:B900. A formation member record has enemy ID, count and flags in three bytes; flag bit 0 terminates the list. The port's parser uses a safety cap of eight records.

@@ -64,7 +64,7 @@ The US battle notes list a MASTER caller at `0x801ACDFC` reaching `SKILL_ADD` at
 
 Complete enrollment, giver callbacks, milestone widths, exceptional reward skips and regional equivalents remain open. No master, reward, counter or save was changed or loaded here. [Skill-source call sites][battle].
 
-[Skill learning](../combat/learning.md) | [Growth and rewards](../combat/rewards.md) | [Inventory](../save-data/inventory.md) | [Master index](../master-index.md)
+[Skill learning](../combat/learning.md) | [Growth and rewards](../combat/rewards.md) | [Fishing](../fishing/index.md) | [Inventory](../save-data/inventory.md) | [Master index](../master-index.md)
 
 [notes]: https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Masters.md
 [tracker]: https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/port/src/qol/masters.odin

@@ -14,6 +14,8 @@ Each row has 98 entries; entry 0 is the total EXP needed for level 2. Thus the t
 
 Seven original load sites are identified: $83:998C, $83:D1E1, $83:D1EE, $83:D1FC, $83:D20A, $84:DEFA and $84:DF02. Four load the third byte separately. A two-byte table viewer would truncate high thresholds. The size check in build_row covers nine row-sized spans, but that guard does not establish nine supported playable-character curves.
 
+The [EXP-distribution and level-up reference](reward-distribution.md) separately covers recipient-boundary guards and the author's original queue account. Threshold storage alone does not establish the payment population or notification order.
+
 ## [11222] Nina's original curve and the optional replacement
 
 The source identifies Nina as row 2 and reports a 513,000 EXP jump from level 46 to 47. The port's smooth option replaces intermediate thresholds for levels 22 through 46, retaining the original values through level 21 and from level 47. It derives an average progression shape from six other characters and rounds the replacement thresholds to hundreds. The source explicitly calls this a design choice.

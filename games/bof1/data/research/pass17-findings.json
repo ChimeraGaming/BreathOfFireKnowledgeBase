@@ -1,0 +1,55 @@
+[
+  {
+    "id": "BOFI-094",
+    "subject": "Original EXP reward guards separate total, recipient work and a bit-controlled loop exit",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank03.cfg#L804",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_defx.c#L3"
+    ],
+    "observation": "The original guards load total $0FB0 into Y at $83:D0EB, initialize X=$1000 at $D105, and at $D113 read actor +$48, test $40 and branch from $D11A by +$67 to $D181. The $D124 guard stores sixteen-bit Y at actor +$3E. rages4calm separately describes living-member division rounded upward at $94:E902, ordinary reserves included, and no payment for absent or +$49 bit-7 members. The longer annotation calls +$48 bit $40 story absence, while shorter comments call it a reserve boundary.",
+    "method": "Read pinned original-byte guards and distinguish their instruction evidence from the author's original-path annotations; calculate the relative branch target.",
+    "confidence": "High for guarded instructions; full division and eligibility remain an attributed source account",
+    "limitations": [
+      "The complete original counting/division bodies and zero-recipient case were not recovered here.",
+      "A loop-exit bit must not be assigned to every ordinary reserve from the shorter comment alone.",
+      "No game runtime, regional or GBA comparison was performed."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "recomp/bank03.cfg; src/bof_defx.c",
+    "address": "CPU 0x83D0EB; 0x83D105; 0x83D113; 0x83D124; 0x83D181"
+  },
+  {
+    "id": "BOFI-095",
+    "subject": "Original reward commentary separates a member list from repeated level-up tests",
+    "version": "Breath of Fire I, USA SNES source at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_defx.c#L5",
+    "observation": "rages4calm identifies slot indices at battle-direct-page +$30, terminated by $80, for members whose EXP crosses a threshold. The account identifies $83:9957-$83:99A3 as retesting after each level, allowing repeated level-ups from one reward and stopping at level 99. The list is therefore described as members to process rather than one entry per gained level.",
+    "method": "Read the original researcher's pinned reward and victory-sequence explanation alongside the separately documented threshold-table reader.",
+    "confidence": "Attributed source observation; not an independent original-instruction or runtime proof",
+    "limitations": [
+      "The full original list builder and victory loop were not independently traced.",
+      "No complete queue-capacity, original overflow or platform-equivalence claim follows."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "src/bof_defx.c",
+    "address": "CPU 0x839957-0x8399A3; battle direct page +0x30"
+  },
+  {
+    "id": "BOFI-096",
+    "subject": "Native whole-amount and pooled EXP modes alter different reward stages",
+    "version": "Breath of Fire I USA SNES native host options at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_defx.c#L94",
+    "observation": "WHOLE AMOUNT forces the divisor byte to 1; both active EXP options expand the walk using up to eight roster bytes at $5038 before $FF and bypass the bit-$40 exit. DEFINITIVE POOL reads three-byte little-endian EXP at actor +$54..+$56, chooses the highest occupied regular-character total, substitutes it before the original award and copies highest plus share, capped at 9,999,999, to occupied regular-character blocks at the end. Both modes filter story-away members from the native level-up list; this does not describe an original shared EXP pool.",
+    "method": "Read BofDefxExpCount, BofDefxExpLoop, BofDefxExpReserve, BofDefxExpPool and BofDefxExpPoolEnd at the pin; no upstream execution.",
+    "confidence": "High for the inspected native option code",
+    "limitations": [
+      "Option effects and eight-entry host bounds are not original engine limits.",
+      "Source comments about delayed level-up recovery were not independently reproduced.",
+      "The code does not settle the original AP-affordability gap."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "src/bof_defx.c",
+    "function": "BofDefxExpCount; BofDefxExpLoop; BofDefxExpReserve; BofDefxExpPool; BofDefxExpPoolEnd"
+  }
+]

@@ -92,6 +92,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | D (byline); Inside (publication); Capcom release coverage. | [Contemporary announcement of Kioku no Daiju, April 29, 2011](https://www.inside-games.jp/article/2011/04/29/48837.html) |
 | DHverso | [Dragon Quarter Brazilian Portuguese translation](https://github.com/dhverso/breath-of-fire-5-ps2-ptbr) |
 | DMM.com | [DMM PC partnership announcement](https://prtimes.jp/main/html/rd/p/000000606.000002581.html) |
+| Delldongo and Tennee (credited guide creators); RPG Soluce (publisher); Ikoula (site hosting credit) | [RPG Soluce PAL fishing and Manillo guide](https://www.rpgsoluce.com/soluces/ps1/bof4/) |
 | Delldongo, Malikuss and Tennee / RPG Soluce | [RPG Soluce Breath of Fire III guide](https://www.rpgsoluce.com/soluces/ps1/bof3/) |
 | Dhyerwolf (writer); RPG Duelling League (forum host) | [Dhyerwolf's Breath of Fire 2 stat and status discussion](https://www.rpgdl.com/forums/index.php?topic=6466.0) |
 | Dindo; denim; Taihen; SatY; Venom Snake; Ryusui/d4s foundation | [Breath of Fire II VWF Portuguese retranslation project](https://www.romhacking.net.br/index.php?topic=2636.0) |
@@ -147,6 +148,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Mystica and creaothceann; ximwix preserves the RHDN forum | [Historical Breath of Fire II background-inspection discussion](https://ximwix.net/mirrors/rhdn/index.php@topic=5248.0.html) |
 | NTT DoCoMo (original carrier announcement and campaign); Capcom (listed content provider). The title's September 20 promotional start footnote is separate from its November full-release reporting. | [DoCoMo autumn/winter announcement and promotional schedule, September 18, 2007](https://www.docomo.ne.jp/info/news_release/page/070918_01.html) |
 | Navarchos; Lazarus_DS and FlamePurge in the readme; mirror translation metadata separately names DarknessSavior | [Breath of Fire IV Uncensored](https://retro-replay.com/romhacking/hacks/breath-of-fire-iv-uncensored/) |
+| Nex (initial prototype research); Hidden Palace and Reaper man (catalogue page); anonymous donor (disc provenance) | [October 24, 2002 prototype catalogue](https://hiddenpalace.org/w/index.php?oldid=53498&title=Breath_of_Fire_V%3A_Dragon_Quarter_%28Oct_24%2C_2002_prototype%29) |
 | Nintendo | [Breath of Fire: Nintendo GBA and Classics catalogues](https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/), [Breath of Fire II: Nintendo Classics catalogue](https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/), [Nintendo Japan GBA release catalogue, October-December 2001](https://www.nintendo.co.jp/n08/before/01_1012.html) |
 | Normmatt and contributors | [Breath of Fire GBA Disassembly](https://github.com/Normmatt/bof) |
 | Novalia Spirit / Novalia_Spirit | [Breath of Fire Magic Guide](https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/51630) |
@@ -182,6 +184,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | SadNES cITy Translations, Brisma and Locke / LockeWorld | [Breath of Fire III Italian translation](https://www.sadnescity.it/traduzioni/bof3/bof3.php) |
 | Sal Romano | [Initial announcement report](https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone) |
 | ShadowJake, GreenGoblin and Hexagon | [Breath of Fire Brazilian Portuguese Translation](https://www.brgames.org/traducao/314/breath-of-fire) |
+| Sigre (original table); Personal heaveN (site); ne.jp (web host) | [Personal heaveN fishing data](https://www.ne.jp/asahi/personal/heaven/games/bof4/fishing.html) |
 | StanHash and contributors | [Breath of Fire GBA Decompilation (archived)](https://github.com/StanHash/bof_old) |
 | The Bozos (boubou666 and Arzaroth) | [BozoEngine 0.7.93 save-state source](https://github.com/TheBozos/BozoEngine/tree/82209c15ccd9918ee78c4f4fa2fada8d455ea611) |
 | The Bozos (boubou666, Arzaroth) and contributors | [Dragon Quarter native recompilation and technical research](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp) |
@@ -243,6 +246,8 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 原孝則 (interview/structure); 御簾納直彦 (writer); 杉浦一徳 and 清川一郎 (interviewees); Social Game Info/gamebiz (publisher) | [EXE client and Android image-selection interview](https://gamebiz.jp/news/157095) |
 | 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html), [攻略大作戦: Breath of Fire GBA controls and menus](https://way78.com/gba/2001/bof1/start.html) |
 | 坂本ビス太 (report); Famitsu.com (publication); Capcom (event) | [February event report and prerelease mobile requirements](https://www.famitsu.com/news/201602/04098795.html) |
+| 大陸新秩序 (writer); 小野義徳 and 杉浦一徳 (Capcom interviewees); 4Gamer (publisher) | [COG development-organization interview](https://www.4gamer.net/games/289/G028968/20150203066/) |
+| 大陸新秩序 (writer); 杉浦一徳 (Capcom presenter); 4Gamer (publisher) | [2013 conference report and early mode design](https://www.4gamer.net/games/227/G022774/20130802065/) |
 | 拓 (たく, Taku); ゲームの里 (author's site) | [ゲームの里: Breath of Fire II research notes](https://gesato.com/sfc/bof2/koneta.html) |
 | 早苗月 ハンバーグ食べ男 (report); 4Gamer (publication); Capcom (reproduced announcement) | [May 2016 base-level and dragon-growth report](https://www.4gamer.net/games/227/G022777/20160517030/) |
 | 泊 裕一郎 | [September 2015 test report](https://game.watch.impress.co.jp/docs/news/721319.html) |

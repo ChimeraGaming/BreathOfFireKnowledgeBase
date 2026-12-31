@@ -113,3 +113,5 @@ The source snapshots differ in naming and completeness. The recovered area heade
 In particular, scroll-related ranges disagree within the upstream documentation; record operands and some draw conditions need further tracing; Studio's documented exit destinations remain unresolved; and actor markers do not establish decoded sprite rendering. See the [tool comparison](../tools/comparison.md) for implementation-specific limits.
 
 Retail scene comparisons still need the exact release, AREA archive, palette/upload state and camera. The [tool comparison](../tools/comparison.md) records the editing and export support documented by each project's authors.
+
+[Live map changes](live-changes.md) follow conditional patches and moving gates that rewrite separate descriptor, corner, code and height-offset data after loading.

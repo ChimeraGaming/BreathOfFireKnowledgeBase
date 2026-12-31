@@ -56,4 +56,6 @@ The Tools tree needs particular care: its root and crate license files use custo
 
 An independent runtime comparison would identify the same original AREA archive, release, tool commit, palette/upload inputs, camera, layer switches and output for each inspection path. Structure, terrain, textures, height queries, actors and behavior are distinct results.
 
+[Conditional patches and moving gates](../maps/live-changes.md) also change the live map's descriptors, corner records, code bytes and height offsets. Match the relevant state before treating a difference from a stored-bundle view as a rendering error.
+
 No disc, extraction, editor export or rendering comparison was executed for the research behind this page. Source-level capability descriptions do not establish that a whole original scene is accurate. The [existing applications chapter](../applications/index.md) summarizes the upstream projects.

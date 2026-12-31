@@ -62,6 +62,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 ## [42503] Access results and candidates
 
+[Fishing](../fishing/index.md) adds Sigre's original Japanese table and Delldongo/Tennee's explicitly PAL guide. Fish records, lure descriptions and Manillo stamps remain separate from original program consumers and the guide's unverified GOG comparison.
+
 The [candidate ledger](../../data/research/candidates-survey.json) preserves attempted URLs and the reason a source could not be used. Dragnier's release/About pages were readable, while its version-differences page returned a verification challenge. The RRPG and Capcom product attempts returned access errors without a reliable HTTP status.
 
 Those failures do not establish dead links. Search snippets were treated as leads, not reviewed technical evidence. Branch/path mistakes were also kept separate from project absence: the Red Herring save editor stores its application on main, despite a different default branch.

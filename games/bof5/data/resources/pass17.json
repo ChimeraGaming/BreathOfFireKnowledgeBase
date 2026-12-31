@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dq-hidden-palace-prototype",
+    "name": "October 24, 2002 prototype catalogue",
+    "author": "Nex (initial prototype research); Hidden Palace and Reaper man (catalogue page); anonymous donor (disc provenance)",
+    "originalUrl": "https://hiddenpalace.org/Breath_of_Fire_V:_Dragon_Quarter_(Oct_24,_2002_prototype)",
+    "canonicalUrl": "https://hiddenpalace.org/w/index.php?oldid=53498&title=Breath_of_Fire_V%3A_Dragon_Quarter_%28Oct_24%2C_2002_prototype%29",
+    "category": "Preservation and version references",
+    "versions": [
+      "Catalogue identifies build timestamp 2002-10-24 10:33:54; exact regional executable unverified",
+      "Catalogue revision 53498; archive release 2021-03-20 is separate"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Preservation metadata and attributed debug-display observations for a separately catalogued prototype.",
+    "verification": "partial",
+    "status": "Historical catalogue",
+    "lastUpdate": null,
+    "license": "Catalogue states public-domain content unless otherwise noted. Original game builds and artwork retain separate rights; metadata only was inspected.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://hiddenpalace.org/w/index.php?oldid=53498&title=Breath_of_Fire_V%3A_Dragon_Quarter_%28Oct_24%2C_2002_prototype%29",
+    "limitations": [
+      "The catalogue requests a redump; no file, executable, screenshot or game behavior was independently checked.",
+      "Archive publication and catalogue dates do not establish a retail version or compatibility.",
+      "No download destination was requested."
+    ],
+    "related": [
+      "bofdq-recomp"
+    ],
+    "evidence": [
+      "https://hiddenpalace.org/w/index.php?oldid=53498&title=Breath_of_Fire_V%3A_Dragon_Quarter_%28Oct_24%2C_2002_prototype%29",
+      "https://hiddenpalace.org/Breath_of_Fire_V:_Dragon_Quarter_(Oct_24,_2002_prototype)"
+    ],
+    "verifiedOn": "2026-12-31"
+  }
+]

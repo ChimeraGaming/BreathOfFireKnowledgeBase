@@ -1,0 +1,46 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "result": "selected-source-read",
+    "statusCode": null,
+    "reason": "Read original six-position enemy caller, direct byte-offset dispatch, common threshold branches, four-cell spell lookup, target routes and command writer. Also checked Random's caller-flag preservation and selected special-row/native-fix alternatives without claiming complete behavior coverage.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof2-disassembly"
+  },
+  {
+    "originalUrl": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "canonicalUrl": "https://www.scribd.com/document/294410776/GameFAQs-Breath-of-Fire-II-SNES-FAQ-by-BSiron",
+    "result": "selected-preserved-reference-read",
+    "statusCode": null,
+    "reason": "Read Know Your Enemy's AP paragraph reporting attempted unaffordable enemy spells. It supports a limited comparison with the common chooser, not every behavior row. Preserve Ben Siron, James Greene, lizardon and Scribd's distinct roles and the unspecified input revision.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof2-siron-handbook"
+  },
+  {
+    "originalUrl": "https://andaplus.com/games/index.php?catid=429&id=4876%3Abreath-of-fire-2-by-ben-siron&view=article",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Fresh alternative Handbook mirror appeared in search results but its body returned an access error. The readable Scribd preservation supplied the selected paragraph instead.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.reddit.com/r/breathoffire/comments/k46n69/",
+    "canonicalUrl": "https://www.reddit.com/r/breathoffire/comments/k46n69/walkthrough_the_fire_flames_with_breath_of_fire/",
+    "result": "selected-original-discussion-read",
+    "statusCode": null,
+    "reason": "Read Arceor_Koga's original introduction and separate equipment discussion, crediting Nitrodon and Ben Siron as the post does. The requested enemy-AI text was absent from this readable route; no new enemy formula was attributed to the inspected post.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof2-fire-flames-notes"
+  },
+  {
+    "originalUrl": "https://universalsaveeditor.com/",
+    "canonicalUrl": "https://universalsaveeditor.com/",
+    "result": "selected-original-tool-listing-read",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map-editor searches reached the existing Universal Save Editor project. Its actual I/II SNES and GBA listings describe save-field editing, not map-layout editing. Connected GitHub repository search for the quoted II title plus editor returned no repositories. No binary or save was retrieved or run, and no additional II map editor was established in checked results.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof2-universal-save"
+  }
+]

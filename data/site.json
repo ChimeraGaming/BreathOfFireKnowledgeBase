@@ -1,9 +1,9 @@
 {
   "name": "Breath of Fire Knowledge Base",
   "shortName": "Breath of Fire Knowledge Base",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "maintainer": "ChimeraGaming",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "dateConvention": "UTC",
   "basePath": "/BreathOfFireKnowledgeBase/",
   "origin": "https://chimeragaming.github.io",

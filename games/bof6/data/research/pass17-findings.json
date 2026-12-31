@@ -1,0 +1,24 @@
+[
+  {
+    "id": "BOFVI-039",
+    "subject": "A February 2015 interview explicitly names VI as an internally developed COG title",
+    "version": "February 19, 2015 prerelease management interview",
+    "source": "https://www.4gamer.net/games/289/G028968/20150203066/",
+    "observation": "杉浦一徳 says COG's current titles had moved to internal development and explicitly includes VI. 大陸新秩序 wrote the interview with 杉浦 and 小野義徳; 4Gamer is the publisher.",
+    "method": "Read the displayed date, byline and development-organization exchange.",
+    "confidence": "Direct attributed testimony about the organization at that date",
+    "limitations": ["Not a full staff list or proof that every asset was produced exclusively in-house.", "Early browser positioning does not override later EXE-client evidence or identify an engine."],
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "BOFVI-040",
+    "subject": "The 2013 presentation gives an early single-player volume target rather than a final content ratio",
+    "version": "August 2, 2013 conference report, before the eventual 2016 service",
+    "source": "https://www.4gamer.net/games/227/G022774/20130802065/",
+    "observation": "大陸新秩序 reports a single-player portion of roughly one tenth of game volume and online multiplayer as the core. The same presentation targets summer 2014 service and a PC/Android beta around spring 2014.",
+    "method": "Read the original report's VI section and byline, separately from later service records.",
+    "confidence": "Contemporary account of an announced design target",
+    "limitations": ["Volume is not defined as playtime or mission count.", "No final-service content ratio or offline compatibility follows from the early plan.", "Planned beta and launch dates are not evidence those events occurred on schedule."],
+    "verifiedOn": "2026-12-31"
+  }
+]

@@ -91,6 +91,8 @@ Findings `MAPRT-001` through `MAPRT-008` preserve these relationships. No origin
 
 The imported [EU geometry notes](https://github.com/loopyd/bof3-decompilation/blob/cbb5611f2f95a3c7535cbe24763b7530f89e2704/docs/specs/bof3-eu/04-map-geometry.md) target `SLES_013.04`. Their addresses and experiments have not been transferred into these USA claims; the original bof3js provenance still needs checking.
 
-Open work: every clearance value, all footprint modes, area overrides, moving-prop collision, the Desert camera, projection-screen initialization and comparisons across retail revisions.
+[Initialization and live map changes](live-changes.md) add the geometry-screen setup, separate startup coordinate spaces and selected Freighter/Relay gate writes. They do not cover every moving prop.
+
+Open work: every clearance value, all footprint modes, area overrides, remaining moving-prop collision, the Desert camera and comparisons across retail revisions.
 
 [Map index](index.md) | [Area format](representation.md) | [Action callers](../scripting/opcodes.md) | [Master index](../master-index.md)

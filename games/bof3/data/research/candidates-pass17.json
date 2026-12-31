@@ -1,0 +1,164 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell.c#L450-L522",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell.c#L450-L522",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read renderer initialization, target-derived camera/cell origins, projection setup, scroll selection, code pointer and initial call order.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell_tiles.c#L1053-L1140",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell_tiles.c#L1053-L1140",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read patch header and complete conditional write loop; distinguish tile fallthrough, current-buffer primitive writes, corner replacement and code-byte stores.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell_tiles.c#L434-L474",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell_tiles.c#L434-L474",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read exact live-state and saved-row condition branches; do not interpret every request as a saved flag.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/area/area.h#L572-L577",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/area/area.h#L572-L577",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read patch-type constants and map macros; retain the consumer-specific type namespace.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/overlays/area/area086/13/area086_13.c#L24-L85",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/overlays/area/area086/13/area086_13.c#L24-L85",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read gate init/wait/move callers, half-open span loops, actor field reuse and separate code/height writes.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/overlays/area/area112/13/area112_13.c#L20-L126",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/overlays/area/area112/13/area112_13.c#L20-L126",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read init/open/close/move callbacks and gate-index-specific corner/code writes; retain the distinct map update schedule.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/common/fixed.h#L7-L24",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/common/fixed.h#L7-L24",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read Coord union and integer/fraction accessors; field meaning is established by consumers, not its coordinate type alone.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_height_sample.c#L9-L56",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_height_sample.c#L9-L56",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read signed height-byte access and offset-enable multiplication to bound the gate quotient description.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-wiki/blob/d4a125b2cfa7150425cd93ca14e07a5632e2cf6c/src/content/docs/formats/area.md",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-wiki/blob/d4a125b2cfa7150425cd93ca14e07a5632e2cf6c/src/content/docs/formats/area.md",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read map header, mesh/height-table separation, consumer locators and stated unresolved semantics; corpus claims were not rerun.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/docs/editor.md#L145",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/docs/editor.md#L145",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked actual map-bundle editing row: corners, codes, descriptors, actor positions and glTF support with separate actor-marker and read-only-zone limits. Repository head remained d088c8d.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md#L57-L80",
+    "canonicalUrl": "https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Documentation/Development/BreathOfFireMaps.md#L57-L80",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Rechecked ChimeraGaming original camera/rendering/collision pipeline and its distinct representations; no dynamic-gate equivalence inferred.",
+    "checkedOn": "2026-12-31",
+    "method": "Pinned original source reading"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/chart_6.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/chart_6.html",
+    "result": "Original player account inspected",
+    "statusCode": null,
+    "reason": "RRPG Antenna Tower section separately describes jack and moving-platform puzzles; it supplies no USA module/flag mapping or callback duration. Reached the real chart_6 path through the original game index.",
+    "checkedOn": "2026-12-31",
+    "method": "Original guide and navigation reading"
+  },
+  {
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-35.html",
+    "canonicalUrl": null,
+    "result": "Direct page retrieval failed",
+    "statusCode": null,
+    "reason": "Search identified SLTE’s Freighter/Relay Point A walkthrough; both www and bare-host direct requests failed. Search text was not used to verify complete body, revision or source-module mapping.",
+    "checkedOn": "2026-12-31",
+    "method": "Original-page request and alternate-host retry"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps/196817-breath-of-fire-iii/faqs/3731",
+    "canonicalUrl": null,
+    "result": "Direct guide retrieval failed",
+    "statusCode": null,
+    "reason": "QuMarsh guide appeared in puzzle searches, but this request did not return a readable original body; no newly verified claim was taken from its search excerpt.",
+    "checkedOn": "2026-12-31",
+    "method": "Original-guide request"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breath-of-fire-iii/faqs/28172-powerup.html",
+    "canonicalUrl": null,
+    "result": "Alternative preserved guide retrieval failed",
+    "statusCode": null,
+    "reason": "Angelwingnl Power-Up Guide was an alternative puzzle reference; the requested body was unavailable. The result does not establish permanent disappearance.",
+    "checkedOn": "2026-12-31",
+    "method": "Alternative guide request"
+  },
+  {
+    "originalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "result": "Preserved original discussion inspected",
+    "statusCode": null,
+    "reason": "Kyrios started the preserved editor catalogue; the III entry credits XtraT and links a general Modding Tool thread. This catalogue does not itself prove map editing. English/Japanese map, room, terrain and tile searches added no separately confirmed map editor.",
+    "checkedOn": "2026-12-31",
+    "method": "Preserved discussion and exact III entry reading"
+  },
+  {
+    "originalUrl": "https://www.gamefaqs.com/boards/196817-breath-of-fire-iii/73895724",
+    "canonicalUrl": null,
+    "result": "Linked original editor thread retrieval failed",
+    "statusCode": null,
+    "reason": "Followed the III Modding Tool link from the preserved NGPlus catalogue. The original thread was unreadable, so no map capability or creator identity was inferred from the link label.",
+    "checkedOn": "2026-12-31",
+    "method": "Original linked-thread request"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/gui/bof3-studio/src/view/area/edit.rs#L247-L295",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/gui/bof3-studio/src/view/area/edit.rs#L247-L295",
+    "result": "Pinned editing implementation inspected",
+    "statusCode": null,
+    "reason": "Read with_corner, with_raised, with_code, with_tile_field and edit_bundle: decoded records are changed and re-encoded; raising uses checked signed-byte addition and shared descriptors are named explicitly. This supports the already listed Studio editing scope, not a new tool or local runtime claim.",
+    "checkedOn": "2026-12-31",
+    "method": "Original editing-function reading; no tool execution or game payload"
+  }
+]

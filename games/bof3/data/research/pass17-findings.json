@@ -1,0 +1,88 @@
+[
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read original source recovered by Raúl Correia and contributors, including named callers, stored fields and write destinations; retain source constants separately from native hooks and player reports.",
+    "confidence": "High for inspected source paths; no independent retail reproduction",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-009",
+    "subject": "Map initialization seeds camera words and tile origins in different coordinate spaces",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell.c#L450-L522"
+    ],
+    "file": "src/engine/area/map/area_cell.c",
+    "function": "Area_InitMapRenderer",
+    "address": "USA executable 0x80153DE8",
+    "observation": "Initialization sets geometry-screen parameter 1000 and configured screen-half offsets. Camera X/Y are 0x7FFF-(targetX>>8) and 0x8000-(targetY>>8); whole-cell tile origins are (targetX>>16)-24 and (targetY>>16)+3. Fishing uses camera height zero, otherwise the target is sampled. Nonzero bundle scroll supplies the vertical remainder, otherwise it is -2*height. The byte-code pointer is bundle base plus byte_code_offset*4. Area_BundleApplyObjects, Area_BundleRunOpcodes and Area_CellIndex follow in that order.",
+    "limitations": [
+      "These camera words, cell origins and projection parameters are different quantities, not one universal coordinate transform.",
+      "Viewport hooks and configured screen dimensions can differ in native builds.",
+      "The geometry-screen parameter alone does not establish field of view; no original scene or regional/PSP comparison was run."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read original source recovered by Raúl Correia and contributors, including named callers, stored fields and write destinations; retain source constants separately from native hooks and player reports.",
+    "confidence": "High for inspected source paths; no independent retail reproduction",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-010",
+    "subject": "Conditional map patches distinguish descriptor, current quad, corner and code writes",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell_tiles.c#L1053-L1140",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/map/area_cell_tiles.c#L434-L474",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/area/area.h#L572-L577"
+    ],
+    "file": "src/engine/area/map/area_cell_tiles.c; include/area/area.h",
+    "function": "Area_ApplyCellPatches; Area_TestCondition",
+    "address": "USA executable 0x801576FC; condition reader 0x80155E7C",
+    "observation": "A four-byte list header contains an s16 condition request and u16 body-word count. Type 0 follows a cell descriptor index, writes a selected descriptor word and falls through to the quad path. Type 1 updates the selected current-buffer quad if the cell has a primitive slot. Type 2 replaces one four-corner word and sets refresh count 2. Default switch values write one byte in the cell-code grid from a selected half of the next word. Entry advances differ, so count is words rather than uniform patch entries. Conditions include live camera/scene/script state as well as saved scene-row flags.",
+    "limitations": [
+      "These tags belong to this consumer, not a global event-script opcode table.",
+      "A descriptor may be shared by cells while the immediate quad update targets one selected cell.",
+      "All callers, valid record variants, cache effects and original instructions were not independently reproduced."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read original source recovered by Raúl Correia and contributors, including named callers, stored fields and write destinations; retain source constants separately from native hooks and player reports.",
+    "confidence": "High for inspected source paths; no independent retail reproduction",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-011",
+    "subject": "Freighter gate callbacks rewrite code and height-offset layers on each movement visit",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/overlays/area/area086/13/area086_13.c#L24-L85",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/common/fixed.h#L7-L24",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_height_sample.c#L9-L56"
+    ],
+    "file": "src/overlays/area/area086/13/area086_13.c",
+    "function": "Area_FreighterGateInit; Area_FreighterGateMove; Area_FreighterUpdateGateCells",
+    "address": "USA area086 overlay 0x801F2C48, 0x801F2D28, 0x801F2DE8",
+    "observation": "The selected half-open cell span receives code 0x21 except at integer actor z -0x200, which writes zero. A second span walk samples each cell and writes the integer quotient (-2*zInteger-sample)/32 to bundle base+height_offset*4+x+width*y. Init and every movement callback call this updater; after sixteen movement visits the phase advances modulo four. Integer actor x selects the gate, its fractional half stores a flag ID, and integer actor y selects the phase rather than representing ordinary world x/y coordinates.",
+    "limitations": [
+      "Height sampling still depends on its offset-enable state; the call was not proved to use an unmodified floor in every context.",
+      "Stored corner bytes and height-offset bytes are different layers.",
+      "Sixteen callback visits are not a measured duration or frame-rate declaration; no retail flag or movement sequence was run."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read original source recovered by Raúl Correia and contributors, including named callers, stored fields and write destinations; retain source constants separately from native hooks and player reports.",
+    "confidence": "High for inspected source paths; no independent retail reproduction",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-012",
+    "subject": "Relay gate indexes use different map layers and update timing from Freighter gates",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/overlays/area/area112/13/area112_13.c#L20-L126",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/overlays/area/area086/13/area086_13.c#L24-L85",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_height_sample.c#L9-L56"
+    ],
+    "file": "src/overlays/area/area112/13/area112_13.c",
+    "function": "Area_RelayGateInit; Area_RelayGateMove; Area_RelayGateWaitOpen; Area_RelayGateWaitClose; Area_RelayUpdateGateCells",
+    "address": "USA area112 overlay 0x801F2C5C through 0x801F2EA8",
+    "observation": "Gate index zero writes code 0x11 unless actor step 2 writes zero. Other indexes repeat one flag-selected value across all four bytes of each corner-height record. Every index then writes the height-offset byte from (-2*zInteger-sample)/32. Initialization and opening/closing entry call the updater. Movement changes z every visit, but invokes the updater only at timer >=16; drawing remains a separate call. This differs from area086 updating map cells on every movement visit.",
+    "limitations": [
+      "The source label shade does not turn a corner-record write into a palette write.",
+      "No universal moving-prop schedule, whole-scene cache behavior or equivalent regional/PSP implementation is established.",
+      "Original maps, saves and runtime were not used."
+    ]
+  }
+]

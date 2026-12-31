@@ -46,6 +46,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Exploration item groups and retry state](../fairy-village/exploration.md) separate trip results from item selection, enumerate the clamped draw boundaries and distinguish a pending worker from a reserved reward.
 
+[Map initialization and live changes](../maps/live-changes.md) distinguish startup coordinate spaces, conditional patch destinations and the different map writes and schedules of two gate modules.
+
 <!-- findings -->
 
 ## [32503] Next research tasks

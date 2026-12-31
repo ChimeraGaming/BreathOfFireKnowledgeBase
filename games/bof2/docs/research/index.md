@@ -80,4 +80,6 @@ The [battle-stat reference](../combat/stat-modifiers.md) adds reloaded field ori
 
 The [status-progression reference](../combat/status-progression.md) adds one dispatcher, asymmetric recovery calls and a pending-state countdown/conversion. Dhyerwolf's original status terminology remains distinct from the Handbook and unassigned raw flags. Complete scheduling and command bindings remain open. Fresh editor searches reached a historical monster/stat-editor discussion whose body retry failed; no new map editor was established from its indexed title.
 
+The [common enemy-action reference](../combat/enemy-actions.md) adds direct pointer-table byte offsets, an inclusive nonzero spell threshold, four-cell spell selection and target/command writers. The preserved Handbook supplies a separately credited report of unaffordable spell attempts; the original chooser and execution gate remain distinct. Special rows, full enemy bindings and regional counterparts remain open. An alternative Handbook mirror was inaccessible. Fresh English/Japanese map-editor checks reached save-field editing, without establishing another map-layout editor.
+
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

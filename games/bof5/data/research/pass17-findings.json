@@ -1,0 +1,61 @@
+[
+  {
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "method": "Read pinned public source and associated runtime notes; no original game files or runtime used.",
+    "confidence": "Attributed original-path commentary; no independent retail reproduction",
+    "limitations": [
+      "Native callers, retail reproduction and regional mappings remain incomplete.",
+      "Runtime EE coordinates do not establish on-disc or raw-save offsets."
+    ],
+    "verifiedOn": "2026-12-31",
+    "id": "DQ-115",
+    "subject": "Shared staging storage can outlive a spell-cache assumption",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp#L293-L298",
+    "observation": "The Bozos associate EE 0x01DAD000 with compressed player-model staging and effect storage, while Battle_magic_load remembers a spell-archive number at battle work +0xDC, EE 0x00550FBC. Their second-Dive failure requires remaining AP, with earlier infinite-AP use or its checkpoint identified as context; this is not a routine retail failure claim."
+  },
+  {
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "method": "Read pinned public source and associated runtime notes; no original game files or runtime used.",
+    "confidence": "High for the inspected host branch; original-path associations remain attributed",
+    "limitations": [
+      "Native callers, retail reproduction and regional mappings remain incomplete.",
+      "Runtime EE coordinates do not establish on-disc or raw-save offsets."
+    ],
+    "verifiedOn": "2026-12-31",
+    "id": "DQ-116",
+    "subject": "A model-load hook adds a two-byte spell-cache invalidation",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp#L293-L303",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp#L286-L292"
+    ],
+    "observation": "At Pl_file_load_req +0x18, site 0x00163298, the replacement preserves the a0-to-s0 move and writes FF to cache bytes 0x00550FBC and 0x00550FBD, yielding FFFF. The separate Cd_read_emi +4 trace at 0x0011FC74 preserves a3 = 1 and logs the low sixteen bits of the file number with the return address. Added invalidation and tracing are host behavior."
+  },
+  {
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "method": "Read pinned public source and associated runtime notes; no original game files or runtime used.",
+    "confidence": "Attributed runtime research, not independently traced native instructions",
+    "limitations": [
+      "Native callers, retail reproduction and regional mappings remain incomplete.",
+      "Runtime EE coordinates do not establish on-disc or raw-save offsets."
+    ],
+    "verifiedOn": "2026-12-31",
+    "id": "DQ-117",
+    "subject": "Loader chunk and work-field annotations use separate coordinates",
+    "source": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L1372-L1385",
+    "observation": "The notes report 64 KB reads into Cd_buff at 0x0073C500 and per-frame sceCdSync(1) polling. Their Cd_work watches read state at 0x0075C580 and sector at 0x0075C590. These are runtime annotations, not archive directory positions or a complete loading-state specification."
+  },
+  {
+    "version": "October 24, 2002 prototype catalogue; exact regional binary unverified",
+    "method": "Read the historical catalogue page and its stated credits; no build, image or package retrieved.",
+    "confidence": "Catalogue metadata and attributed observations; no original-build verification",
+    "limitations": [
+      "No executable identity, timezone or retail-code equivalence established.",
+      "Catalogue page authorship and archive release do not confer game-data rights."
+    ],
+    "verifiedOn": "2026-12-31",
+    "id": "DQ-118",
+    "subject": "Prototype catalogue dates and debug reports are separate preservation evidence",
+    "source": "https://hiddenpalace.org/w/index.php?oldid=53498&title=Breath_of_Fire_V%3A_Dragon_Quarter_%28Oct_24%2C_2002_prototype%29",
+    "observation": "Revision 53498 distinguishes an October 24, 2002 build timestamp from March 20, 2021 archive publication. It marks the dump for redumping and reports persistent debug information with conditional L3 display changes. Nex, the catalogue authors and anonymous donor retain separate roles."
+  }
+]

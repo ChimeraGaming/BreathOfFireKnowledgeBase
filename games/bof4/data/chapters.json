@@ -66,6 +66,12 @@
     "status": "published"
   },
   {
+    "id": "41700",
+    "title": "Fishing",
+    "path": "fishing/index.md",
+    "status": "published"
+  },
+  {
     "id": "41800",
     "title": "Fairy Village",
     "path": "fairy-village/index.md",

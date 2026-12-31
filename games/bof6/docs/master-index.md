@@ -10,4 +10,6 @@ Breath of Fire VI uses section numbers 60000-69999. Choose a chapter below or re
 
 [61820 Fellow growth and exchange](village/growth-and-exchange.md) distinguishes growth operations, durability and the June release/exchange system.
 
+[60640 Development evidence](technical/development-credits.md) separates a management interview and early design targets from final service behavior.
+
 Unresolved client, archive, map, save and server details are listed under [technical gaps](technical/index.md#60604) and [research](research/index.md#62503).

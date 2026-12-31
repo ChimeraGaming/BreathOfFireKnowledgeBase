@@ -1,0 +1,43 @@
+# [41700] Fishing
+
+These references combine Sigre's Japanese-language data and the PAL guide credited to Delldongo and Tennee at RPG Soluce. They describe player-visible rules; neither supplies the original fishing program or a complete scoring formula. [Sigre's table][sigre]; [PAL scope and credits][pal].
+
+## [41701] Records and fishing points
+
+The PAL guide awards fishing points for a new species or an improved size record, rather than every catch. A crown marks a maximum-size record. Its fish list distinguishes fishing points from Game Points. [Record rules][controls]; [fish list][fish].
+
+The existing USA [master tracker](../masters/index.md#41603) sums 30 saved point entries. That reader is useful corroboration of record-based totals, but it does not establish the catch-size equation, crown test or original Gyosil reward caller.
+
+## [41702] Casting and lure depth
+
+In the PAL guide, X sets casting direction/distance and reels in; directional input steers the lure. Its right-side gauge shows depth. Topper and Frogger remain at the surface; Spinner sinks while moving and rises while stationary. A lost equipped lure must be replaced before another cast. These are guide descriptions, without frame timings or measured attraction probabilities. [Controls and equipment][controls].
+
+## [41703] Japanese fish data
+
+Sigre's table has 30 fish rows, six lure-family columns and eleven fishing-location columns. It separates average length, king size and highest points. Selected entries are:
+
+| Source name | Average | King size | Highest points |
+| --- | --- | --- | --- |
+| グミフィッシュ | 22 cm | 30 cm | 80 |
+| バラムンディ | 150 cm | 200 cm | 700 |
+| いさな | 187 cm | 250 cm | 999 |
+
+These are the guide's Japanese names and values, not internal IDs or binary offsets. Its exact game revision is unstated. The English PAL list separately gives Whale an average of 1.87 m and 999 points; that is not evidence that the programs or localized tables are identical. [Sigre][sigre]; [PAL fish list][fish].
+
+## [41704] Manillo stamps and cards
+
+RPG Soluce distinguishes blue Manillo's fish barter from orange Manillo's Zenny shops. Barter awards stamps; twenty fill a card. Completed cards buy separate rewards, such as Magic Shard for three cards or Render for 99, with 99 cards the stated possession limit. These units are separate from fish-record points. [Manillo guide][manillo].
+
+The same page suggests GOG stamp awards may differ, without naming a build or comparison method. Keep that as an unresolved guide claim. No regional stamp change or current Windows behavior is established here.
+
+## [41705] Remaining technical gaps
+
+The original size-to-points calculation, bite/escape probabilities, line tension, lure motion and Manillo award consumers remain untraced. Tony Hedstrom's existing PC editor listing names fish-stat editing, but does not publish those algorithms. Its GOG/Steam targets must stay separate from the PAL guide and USA tracker. [Code Hut listing](https://codehut.gshi.org/BoF4PC.html).
+
+[Masters](../masters/index.md) | [Items](../items/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
+
+[sigre]: https://www.ne.jp/asahi/personal/heaven/games/bof4/fishing.html
+[pal]: https://www.rpgsoluce.com/soluces/ps1/bof4/
+[controls]: https://www.rpgsoluce.com/soluces/ps1/bof4/peche/pecher.htm
+[fish]: https://www.rpgsoluce.com/soluces/ps1/bof4/peche/poissons.htm
+[manillo]: https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm

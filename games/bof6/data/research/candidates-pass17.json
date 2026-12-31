@@ -1,0 +1,52 @@
+[
+  {
+    "originalUrl": "https://www.4gamer.net/games/289/G028968/20150203066/",
+    "canonicalUrl": "https://www.4gamer.net/games/289/G028968/20150203066/",
+    "result": "Dated organization interview read",
+    "statusCode": null,
+    "reason": "Displayed February 19 date, writer and 杉浦一徳's internal-development statement are readable. No engine follows from this management testimony.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof6-development-organization"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022774/20130802065/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022774/20130802065/",
+    "result": "Original conference report's VI section read",
+    "statusCode": null,
+    "reason": "The one-tenth single-player volume statement and spring/summer 2014 targets are early plans, not measured final content or actual service dates.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof6-conference-design"
+  },
+  {
+    "originalUrl": "https://www.behance.net/gallery/34564739/Breath-of-Fire-6-Art-Assets",
+    "canonicalUrl": "https://www.behance.net/gallery/34564739/Breath-of-Fire-6-Art-Assets",
+    "result": "Indexed contributor lead; direct page challenged",
+    "statusCode": 403,
+    "reason": "Indexed project text names Samuel Gelua, Digital Art Chefs Studio and March 1, 2016. The original body could not be independently retrieved, so no contributor finding, resource or artwork claim was promoted. Behance is the host, not the credited artist.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.capcom.co.jp/ir/english/data/pdf/annual/2014/annual_2014_10.pdf",
+    "canonicalUrl": "https://www.capcom.co.jp/ir/english/data/pdf/annual/2014/annual_2014_10.pdf",
+    "result": "Original annual-report route denied",
+    "statusCode": 403,
+    "reason": "Direct HEAD returned HTML denial and the reading route failed. Indexed device-optimization statements were not promoted. Nearby company-wide engine descriptions would not identify VI's engine by themselves.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.capcom.co.jp/ir/english/data/pdf/annual/2013/annual_2013_01.pdf",
+    "canonicalUrl": "https://www.capcom.co.jp/ir/english/data/pdf/annual/2013/annual_2013_01.pdf",
+    "result": "Alternative original annual-report route denied",
+    "statusCode": 403,
+    "reason": "Direct HEAD returned HTML denial. Search-index shared-server and early-date descriptions were not substituted for a readable report body or later service evidence.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://github.com/search?q=%22Breath%20of%20Fire%20VI%22%20editor&type=repositories",
+    "canonicalUrl": "https://github.com/search?q=%22Breath%20of%20Fire%20VI%22%20editor&type=repositories",
+    "result": "Fresh repository and map-editor searches produced no verified VI tool",
+    "statusCode": null,
+    "reason": "Repository queries for the exact VI name plus editor and for bof6 engine returned no repositories. English/Japanese map-editor searches supplied no editing-capable VI project among checked results; absence beyond those results is not claimed.",
+    "checkedOn": "2026-12-31"
+  }
+]

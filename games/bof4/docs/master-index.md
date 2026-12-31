@@ -18,6 +18,6 @@ Further references: [40740 Text banks](file-formats/text.md), [40940 Steps and c
 
 ## Not yet covered
 
-A full walkthrough, equipment/enemy catalogs, complete master rewards/prerequisites, fishing, dragon forms, complete Fairy Village jobs and event/AI documentation are not yet consolidated here. Existing technical foundations and their gaps are listed in [research](research/index.md).
+A full walkthrough, equipment/enemy catalogs, complete master rewards/prerequisites, original fishing formulas, dragon forms, complete Fairy Village jobs and event/AI documentation are not yet consolidated here. Existing technical foundations and their gaps are listed in [research](research/index.md).
 
 Use [search](search.md) for source filenames, addresses, project names and section numbers. [Return to the introduction](index.md).

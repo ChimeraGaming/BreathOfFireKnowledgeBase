@@ -2,6 +2,14 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.8 - 2026-12-31
+
+- Added III's live map patches, coordinate origins and moving-gate examples.
+- Documented I's EXP distribution boundaries and II's common enemy action selector.
+- Added IV's fishing points, lure behavior, size records and Manillo stamp exchanges.
+- Added Dragon Quarter's shared loading buffers, cache invalidation and an attributed prototype catalogue entry.
+- Separated VI's early design targets and dated development statements from released behavior.
+
 ## 0.3.7 - 2026-12-30
 
 - Added III's exploration reward groups, item slots and inventory-full retry path.

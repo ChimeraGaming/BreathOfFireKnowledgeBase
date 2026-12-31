@@ -8,6 +8,8 @@ The [encounter and escape reference](../combat/encounters-and-escape.md) follows
 
 [Area changes and camp returns](transitions.md) follow exit lookup, same-area setup, world-map points, camp eligibility and the saved return record.
 
+[Map initialization and live changes](live-changes.md) separate startup coordinates, conditional descriptor/corner/code patches and two moving-gate update schedules.
+
 ## [30901] Existing implementations
 
 `bof3-tools` includes map and area tooling, including a Studio interface with 2D/3D inspection, cell heights/codes, tile descriptors, actor placement, and project workflows. Its inspected source and license caveat are recorded in the [technical audit](../research/technical-audit.md). Features observed in source have not been exercised here with game files.

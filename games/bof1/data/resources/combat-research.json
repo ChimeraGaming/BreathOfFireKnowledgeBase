@@ -12,7 +12,7 @@
     "platforms": [
       "Super Famicom"
     ],
-    "description": "Japanese guide to derived statistics, defending, elements, ailments and battle rewards. The site homepage identifies its maintainer.",
+    "description": "Japanese guide to derived statistics, defending, elements, ailments and battle rewards. Selected EXP notes include ordinary reserves and fusion participants. The site homepage identifies its maintainer.",
     "verification": "partial",
     "status": "Accessible reference",
     "lastUpdate": null,
@@ -30,7 +30,7 @@
       "bof1-novalia-magic",
       "bof1-snes-recomp"
     ],
-    "verifiedOn": "2026-12-30",
+    "verifiedOn": "2026-12-31",
     "evidence": [
       "https://way78.com/sfc/1993/bof1/battle.html",
       "https://way78.com/"

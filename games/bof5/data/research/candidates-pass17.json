@@ -1,0 +1,90 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_port.cpp",
+    "result": "Pinned cache invalidation and trace branches inspected",
+    "statusCode": null,
+    "reason": "Original comments and added dual-byte FF writes remain distinct. Repository head is still d8a149b; no original program or runtime used.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md",
+    "result": "Selected loader and shared-storage commentary read",
+    "statusCode": null,
+    "reason": "Transfer chunks, frame polling and watched work fields retained as attributed annotations; no compression variant inferred.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://hiddenpalace.org/Breath_of_Fire_V:_Dragon_Quarter_(Oct_24,_2002_prototype)",
+    "canonicalUrl": "https://hiddenpalace.org/Breath_of_Fire_V:_Dragon_Quarter_(Oct_24,_2002_prototype)",
+    "result": "Prototype catalogue and credits inspected",
+    "statusCode": null,
+    "reason": "Build timestamp, archive publication and redump status remain separate. Nex's research, page authors and anonymous donor credited separately; no image, build or download link requested.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://hiddenpalace.org/w/index.php?oldid=53498&title=Breath_of_Fire_V%3A_Dragon_Quarter_%28Oct_24%2C_2002_prototype%29",
+    "canonicalUrl": "https://hiddenpalace.org/w/index.php?oldid=53498&title=Breath_of_Fire_V%3A_Dragon_Quarter_%28Oct_24%2C_2002_prototype%29",
+    "result": "Historical catalogue revision inspected",
+    "statusCode": null,
+    "reason": "Use revision 53498 as the preserved evidence; retail/locale identity and binary relationships remain unknown.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original editor catalogue rechecked",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map/level/editor queries reidentified ISO editor 1.8 and randomizer 0.8a, without proof of map editing. No package retrieved.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://github.com/search?q=%22Dragon+Quarter%22+map&type=repositories",
+    "canonicalUrl": "https://github.com/search?q=%22Dragon+Quarter%22+map&type=repositories",
+    "result": "Checked source-repository queries returned no candidate",
+    "statusCode": null,
+    "reason": "Connected searches for Dragon Quarter map and bof5 editor returned empty results. This is not exhaustive absence evidence.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003",
+    "canonicalUrl": null,
+    "result": "Original colony FAQ body unavailable",
+    "statusCode": null,
+    "reason": "Followed indexed author/guide references again; unreviewed job tables not adopted. Other source families supplied separate additions.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/61066-breath-of-fire-ant-colony.html",
+    "canonicalUrl": null,
+    "result": "Colony FAQ preservation unavailable",
+    "statusCode": null,
+    "reason": "Direct body retrieval failed despite an indexed introduction. No missing timing formula or job rule inferred.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=F3&refShinCode=0100000000000031071307",
+    "canonicalUrl": null,
+    "result": "Print-guide catalogue lead inaccessible on direct open",
+    "statusCode": null,
+    "reason": "Search identified a Fighting Studio/Capcom book, but no guide body was inspected and no technical claim was promoted.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://books.rakuten.co.jp/rb/1519962/",
+    "canonicalUrl": null,
+    "result": "Separate print-guide catalogue lead inaccessible",
+    "statusCode": null,
+    "reason": "Indexed Famitsu/Enterbrain bibliographic data remains a lead, not review of the book's colony or formula content.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://tcrf.net/The_Cutting_Room_Floor",
+    "canonicalUrl": null,
+    "result": "Linked general wiki route unavailable",
+    "statusCode": null,
+    "reason": "The archive page's link points to the general wiki, not a prototype-specific technical article. No additional prototype behavior inferred.",
+    "checkedOn": "2026-12-31"
+  }
+]

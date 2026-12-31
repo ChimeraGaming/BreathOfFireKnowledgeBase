@@ -1,0 +1,36 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_defx.c",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_defx.c",
+    "result": "selected-source-read",
+    "statusCode": null,
+    "reason": "Read reward/level-up annotations, original guards in recomp/bank03.cfg and actual native EXP helpers. Retain the shorter reserve versus longer story-away wording discrepancy, incomplete original instruction coverage and still-unresolved AP-affordability consumer.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://way78.com/sfc/1993/bof1/battle.html",
+    "canonicalUrl": "https://way78.com/sfc/1993/bof1/battle.html",
+    "result": "selected-original-reference-read",
+    "statusCode": null,
+    "reason": "Read the original Japanese EXP-sharing paragraph, including ordinary reserves and fusion participants. Credit 和尚油/しゃけ and 攻略大作戦; no exact revision, USA byte equivalence or rounding test inferred.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof1-way78-combat"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/snes/563529-breath-of-fire/faqs/79710",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "Fresh English reserve-EXP alternative appeared in search results, but the actual guide body returned an access error. Its indexed claims were not treated as inspected evidence.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "canonicalUrl": "https://www.vizzed.com/boards/thread.php?id=47958",
+    "result": "original-request-read",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map-editor searches reached Go-Iowa's September 30, 2012 GBA remix proposal. Its actual opening post requests a map editor and other programs; it does not demonstrate an existing editing tool. Connected GitHub repository search for the quoted game name plus map editor returned no repositories. No media, game files or linked audio were retrieved. No additional I map editor was confirmed in the checked results.",
+    "checkedOn": "2026-12-31"
+  }
+]

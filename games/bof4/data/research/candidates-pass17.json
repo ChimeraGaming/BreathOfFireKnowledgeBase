@@ -1,0 +1,62 @@
+[
+  {
+    "originalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/fishing.html",
+    "canonicalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/fishing.html",
+    "result": "Original fish table and creator footer read",
+    "statusCode": 200,
+    "reason": "Shift-JIS decoding preserves Sigre's names and separate average, king-size and highest-point columns. Exact game revision remains unstated.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-sigre-fishing"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/",
+    "result": "PAL scope and guide credits read",
+    "statusCode": 200,
+    "reason": "The introduction explicitly names PAL and credits Delldongo/Tennee. Fishing-control, fish-list and Manillo pages were read separately; the guide's copyright year does not date individual updates.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-rpgsoluce-fishing"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm",
+    "result": "Stamp/card rules and version caveat read",
+    "statusCode": 200,
+    "reason": "The claimed GOG stamp difference has no named build or comparison method. It is retained as the guide's unresolved claim, not a verified Windows change.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-rpgsoluce-fishing"
+  },
+  {
+    "originalUrl": "https://www.videogamemanual.com/ps1/Breath%20of%20Fire%20IV%20%28USA%29.pdf",
+    "canonicalUrl": "https://www.videogamemanual.com/ps1/Breath%20of%20Fire%20IV%20%28USA%29.pdf",
+    "result": "PDF header reachable; manual text not inspected",
+    "statusCode": 200,
+    "reason": "HEAD reports application/pdf, but the text-reading route failed. Search-index fishing-controller claims were not promoted without the manual body.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "canonicalUrl": "https://codehut.gshi.org/BoF4PC.html",
+    "result": "Original PC editor listing rechecked",
+    "statusCode": null,
+    "reason": "Tony Hedstrom's listing names fish-stat editing in GOG editor 0.9's history, with separate current Steam/GOG and GOG editor versions. It makes no map-editing claim or published fishing-algorithm specification. No program package requested.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md",
+    "result": "Existing map editor reconfirmed against original documentation",
+    "statusCode": 200,
+    "reason": "Field documentation explicitly describes F4 editing and Start writing map edits. Fresh level-editor/source searches reidentified the existing port family; no additional editing-capable project was confirmed among checked results.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/tree/f66873128e54f778d429f16bf950e93d4c0e6964",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/tree/f66873128e54f778d429f16bf950e93d4c0e6964",
+    "result": "Original research tree checked for fishing consumers",
+    "statusCode": null,
+    "reason": "No fishing-specific path was identified in this pinned tree. This bounded path review does not establish that every unnamed routine is unrelated to fishing.",
+    "checkedOn": "2026-12-31"
+  }
+]
