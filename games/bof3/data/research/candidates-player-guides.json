@@ -54,5 +54,13 @@
     "statusCode": 200,
     "reason": "The page has one short Spanish tip about the dragon genes and mainly promotes playing the game in a browser on another site.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://vgfacts.com/game/breathoffireiii",
+    "canonicalUrl": "https://vgfacts.com/game/breathoffireiii",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused the automated request, so the page was not read.",
+    "checkedOn": "2026-12-31"
   }
 ]

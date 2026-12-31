@@ -929,5 +929,160 @@
     "evidence": [
       "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/"
     ]
+  },
+  {
+    "id": "bof5-superjump-climbing",
+    "name": "Breath of Fire: Dragon Quarter - Climbing From Hell to Heaven",
+    "author": "Brandon R Chinn; SUPERJUMP",
+    "originalUrl": "https://www.superjumpmagazine.com/breath-of-fire-dragon-quarter-and-climbing-from-hell-to-heaven/",
+    "canonicalUrl": "https://www.superjumpmagazine.com/breath-of-fire-dragon-quarter-and-climbing-from-hell-to-heaven/",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "An article on the setting, story and reception of the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2022-10-27",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.superjumpmagazine.com/breath-of-fire-dragon-quarter-and-climbing-from-hell-to-heaven/",
+    "limitations": [
+      "Contains story spoilers.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.superjumpmagazine.com/breath-of-fire-dragon-quarter-and-climbing-from-hell-to-heaven/"
+    ]
+  },
+  {
+    "id": "bof5-avclub-bare-essentials",
+    "name": "Breath of Fire: Dragon Quarter Revealed the Ugliness of RPGs in Stripping Them to Their Bare Essentials",
+    "author": "Austin Jones; The A.V. Club",
+    "originalUrl": "https://www.avclub.com/breath-of-fire-dragon-quarter",
+    "canonicalUrl": "https://www.avclub.com/breath-of-fire-dragon-quarter",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "An essay on how the game takes apart role-playing game habits.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2022-01-31",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.avclub.com/breath-of-fire-dragon-quarter",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.avclub.com/breath-of-fire-dragon-quarter"
+    ]
+  },
+  {
+    "id": "bof5-game-wisdom-design",
+    "name": "5 Takes on Design from Japan: Breath of Fire Dragon Quarter",
+    "author": "Josh Bycer; Game Wisdom",
+    "originalUrl": "https://game-wisdom.com/series/5-takes-japanese-design-dragon-quarter",
+    "canonicalUrl": "https://game-wisdom.com/series/5-takes-japanese-design-dragon-quarter",
+    "category": "Game-system analysis",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A look at the design of replaying, D-Ratio and carried-over progress.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2013-06-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game-wisdom.com/series/5-takes-japanese-design-dragon-quarter",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game-wisdom.com/series/5-takes-japanese-design-dragon-quarter"
+    ]
+  },
+  {
+    "id": "bof5-killscreen-failure",
+    "name": "Failure and rebirth in Breath of Fire: Dragon Quarter",
+    "author": "Levi Rubeck; Kill Screen",
+    "originalUrl": "https://www.killscreen.com/failure-and-rebirth-in-breath-of-fire-dragon-quarter/",
+    "canonicalUrl": "https://www.killscreen.com/failure-and-rebirth-in-breath-of-fire-dragon-quarter/",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "An essay on losing and starting again in the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-04-11",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.killscreen.com/failure-and-rebirth-in-breath-of-fire-dragon-quarter/",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.killscreen.com/failure-and-rebirth-in-breath-of-fire-dragon-quarter/"
+    ]
+  },
+  {
+    "id": "bof5-rpgclassics-reader-review",
+    "name": "Skankin' Garbage's Breath of Fire: Dragon Quarter Review",
+    "author": "Skankin' Garbage; RPGClassics",
+    "originalUrl": "https://archive.rpgclassics.com/reviews/read/bofdq_sg.shtml",
+    "canonicalUrl": "https://archive.rpgclassics.com/reviews/read/bofdq_sg.shtml",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A reader review that explains the Scenario Overlay system.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://archive.rpgclassics.com/reviews/read/bofdq_sg.shtml",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "No publication date was found."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://archive.rpgclassics.com/reviews/read/bofdq_sg.shtml"
+    ]
   }
 ]

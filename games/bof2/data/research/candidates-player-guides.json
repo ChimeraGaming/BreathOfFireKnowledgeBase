@@ -70,5 +70,21 @@
     "statusCode": 429,
     "reason": "The Internet Archive limited automated requests, so Capcom Town's museum page was not read. It was found through Dragnier's link list and can be checked later.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://ocremix.org/remix/OCR03784",
+    "canonicalUrl": "https://ocremix.org/remix/OCR03784",
+    "result": "Automated access refused",
+    "statusCode": 406,
+    "reason": "The site refused the automated request, so the page was not read.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://retroachievements.org/game/450",
+    "canonicalUrl": "https://retroachievements.org/game/450",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused the automated request, so the page was not read.",
+    "checkedOn": "2026-12-31"
   }
 ]

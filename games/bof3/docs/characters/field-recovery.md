@@ -14,6 +14,14 @@ Camp recovery, paid inn recovery, scripted rests and field spells have separate 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-camp -->
 
+<!-- illustration:bof3-capcom25-camp -->
+![Peco, Nina, Rei, Ryu, Momo and Garr rest around the campfire. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/7f2f917ea845abdee575b21884c90958.gif)
+
+*Peco, Nina, Rei, Ryu, Momo and Garr rest around the campfire. The picture moves.*
+
+Capcom USA article image; platform and revision not stated. Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. [Source](https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years).
+<!-- /illustration:bof3-capcom25-camp -->
+
 | Inspected helper | Camp `Shop_RestoreParty(0)` | Inn `Shop_RestoreParty(1)` | `Char_RebuildPartyStats` |
 | --- | --- | --- | --- |
 | Persistent records visited | Eight slots, no joined test | Eight slots, no joined test | Eight slots, only records with party flag bit 0 |

@@ -102,5 +102,21 @@
     "statusCode": 403,
     "reason": "The site refused an automated request, so this review was not read or added.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://ocremix.org/remix/OCR00678",
+    "canonicalUrl": "https://ocremix.org/remix/OCR00678",
+    "result": "Automated access refused",
+    "statusCode": 406,
+    "reason": "The site refused the automated request, so the page was not read.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://giantbomb.com/wd/3030-15629/",
+    "canonicalUrl": "https://giantbomb.com/wd/3030-15629/",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused the automated request, so the page was not read.",
+    "checkedOn": "2026-12-31"
   }
 ]

@@ -70,5 +70,21 @@
     "statusCode": 200,
     "reason": "The Portuguese page has one battle tip and little else about the game.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://ocremix.org/remix/OCR04249",
+    "canonicalUrl": "https://ocremix.org/remix/OCR04249",
+    "result": "Automated access refused",
+    "statusCode": 406,
+    "reason": "The site refused the automated request, so the page was not read.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://giantbomb.com/wiki/Games/Breath_of_Fire_IV",
+    "canonicalUrl": "https://giantbomb.com/wiki/Games/Breath_of_Fire_IV",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused the automated request, so the page was not read.",
+    "checkedOn": "2026-12-31"
   }
 ]

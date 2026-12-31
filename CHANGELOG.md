@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.19 - 2026-12-31
+
+- Added 54 resources: player guides for I to IV from Deis' Discs, reviews and essays, Capcom USA articles and reports on the 2025 PC release of IV.
+- Added five pictures from Capcom USA's 25 year article, including the full party at camp in III and IV.
+
 ## 0.3.18 - 2026-12-31
 
 - Named the Dragon Shrines and other save places in the I and II picture captions.

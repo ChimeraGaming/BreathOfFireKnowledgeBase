@@ -162,6 +162,14 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. Place identified by matching the VGMaps map: World. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-bo-forest -->
 
+<!-- illustration:bof1-capcom25-bo-hunting -->
+![Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/d945c8ba90ccf98383c2e5c8202fc06f.gif)
+
+*Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.*
+
+Capcom USA article image; platform and revision not stated. Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. [Source](https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years).
+<!-- /illustration:bof1-capcom25-bo-hunting -->
+
 ## [10985] Dragon Shrines and saving
 
 The game is saved at the dragon statue inside a Dragon Shrine. In towns the shrine is a small stone dome. The statue speaks as the Dragon Lord and records the journey. [Let's Play Archive, part 1](https://lparchive.org/Breath-of-Fire/Update%2001/)

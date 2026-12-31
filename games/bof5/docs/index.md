@@ -18,6 +18,14 @@ Dragon Quarter gallery image; capture region and revision unidentified. Capcom (
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof5-capcom-scene-tutorial-girl -->
 
+<!-- illustration:bof5-capcom25-trio -->
+![Ryu, Nina and Lin stand among stacked crates. Lin holds her gun behind her shoulder.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/e2bba681ebeb4310efc33a8956eb6764.png)
+
+*Ryu, Nina and Lin stand among stacked crates. Lin holds her gun behind her shoulder.*
+
+Capcom USA article image; platform and revision not stated. Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. [Source](https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years).
+<!-- /illustration:bof5-capcom25-trio -->
+
 ## [50001] Guide index
 
 | Subject | Start here |

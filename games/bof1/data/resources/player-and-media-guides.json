@@ -1926,5 +1926,549 @@
     "evidence": [
       "https://www.creativeuncut.com/art_breath-of-fire-1_a.html"
     ]
+  },
+  {
+    "id": "bof1-deis-weapons",
+    "name": "Breath of Fire: Weapons",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-weapons.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-weapons.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "A short list of the best weapons and where to find them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-09-20",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-weapons.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-weapons.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-mogus-dig-spots",
+    "name": "Breath of Fire: Mogu's Dig Spots",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-mogus-dig-spots.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-mogus-dig-spots.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Places on the world map where Mogu can dig for treasure.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-09-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-mogus-dig-spots.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-mogus-dig-spots.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-karns-forms",
+    "name": "Breath of Fire: Karn's Forms",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-karns-forms.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-karns-forms.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Where Karn learns each of his forms and which party members he merges with.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-09-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-karns-forms.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-karns-forms.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-mare-tower",
+    "name": "Breath of Fire: Mare Tower",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/09/mare-tower.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/09/mare-tower.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "A hand-made map of the Mare Tower floor that turns when certain panels are stepped on.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-09-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/09/mare-tower.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/09/mare-tower.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-north-tower",
+    "name": "Breath of Fire - North Tower",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/09/north-tower.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/09/north-tower.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Sketched maps of North Tower, where floor buttons hide and show the walls.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-09-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/09/north-tower.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/09/north-tower.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-dragon-forms",
+    "name": "Breath of Fire: Dragon Forms",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-dragon-forms.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-dragon-forms.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Where Ryu gains each dragon form.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-08-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-dragon-forms.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-dragon-forms.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-rod5",
+    "name": "Breath of Fire: Rod5",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-rod5.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-rod5.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Places to fish with the Rod5 for special equipment and items.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-08-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-rod5.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-rod5.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-bleak",
+    "name": "Breath of Fire: Bleak",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-bleak.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-bleak.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "A guide to the town of Bleak, including its inn and the pouch.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-08-05",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-bleak.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-bleak.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-goddess-keys",
+    "name": "Breath of Fire: Goddess Keys",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-goddess-keys.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-goddess-keys.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Notes on the six Goddess Keys.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-08-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-goddess-keys.html",
+    "limitations": [
+      "Contains story spoilers.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/08/breath-of-fire-goddess-keys.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-fairy-ring-sidequest",
+    "name": "Breath of Fire - Fairy Ring Sidequest",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-fairy-ring-sidequest.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-fairy-ring-sidequest.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Steps for the fairy ring side quest.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-07-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-fairy-ring-sidequest.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-fairy-ring-sidequest.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-gobis-sidequest",
+    "name": "Breath of Fire - Gobi's Sidequest",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-gobis-sidequest.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-gobis-sidequest.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Steps for Gobi's shop in the Prima market.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-07-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-gobis-sidequest.html",
+    "limitations": [
+      "A player's own guide. Its values were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-gobis-sidequest.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-endings",
+    "name": "Breath of Fire: Endings (With Spoilers)",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-endings.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-endings.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "Explains the two endings and how to see both.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-09-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-endings.html",
+    "limitations": [
+      "Contains story spoilers.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/09/breath-of-fire-endings.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-storyline",
+    "name": "Breath of Fire - Storyline",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-storyline.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-storyline.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "A long retelling of the story with pictures.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-07-28",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-storyline.html",
+    "limitations": [
+      "Contains story spoilers.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-storyline.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-review",
+    "name": "Breath of Fire: Review",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-review.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-review.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "A player review.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-07-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-review.html",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/07/breath-of-fire-review.html"
+    ]
+  },
+  {
+    "id": "bof1-deis-chronology-of-breath-of-fire-series",
+    "name": "Chronology of the Breath of Fire series",
+    "author": "Bartelmy; Deis' Discs",
+    "originalUrl": "https://ryuninadeis.blogspot.com/2010/08/chronology-of-breath-of-fire-series.html",
+    "canonicalUrl": "https://ryuninadeis.blogspot.com/2010/08/chronology-of-breath-of-fire-series.html",
+    "category": "Series history",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "Game Boy Advance"
+    ],
+    "description": "A fan essay on the order in which the games might take place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-08-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ryuninadeis.blogspot.com/2010/08/chronology-of-breath-of-fire-series.html",
+    "limitations": [
+      "A fan theory, not an official timeline. Contains story spoilers.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ryuninadeis.blogspot.com/2010/08/chronology-of-breath-of-fire-series.html"
+    ]
+  },
+  {
+    "id": "bof1-capcom-25-years",
+    "name": "Breath of Fire: Looking back at 25 years",
+    "author": "Patrick Kulikowski; Capcom USA",
+    "originalUrl": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "canonicalUrl": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "category": "Official retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo",
+      "PlayStation",
+      "PlayStation 2"
+    ],
+    "description": "Capcom USA looks back at the first five games, their composers and what each one added.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2018-04-04",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "limitations": [
+      "The hub writes the dash in the title as a colon.",
+      "lastUpdate is the date shown on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years"
+    ]
+  },
+  {
+    "id": "bof1-gameinformer-opening-remarks",
+    "name": "Retrospective: Opening Remarks",
+    "author": "Jeff Cork; Game Informer",
+    "originalUrl": "https://gameinformer.com/b/features/archive/2010/05/14/retrospective-opening-remarks",
+    "canonicalUrl": "https://gameinformer.com/b/features/archive/2010/05/14/retrospective-opening-remarks",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo"
+    ],
+    "description": "Compares the introductions of several SNES role-playing games, including Breath of Fire.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-05-14",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gameinformer.com/b/features/archive/2010/05/14/retrospective-opening-remarks",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://gameinformer.com/b/features/archive/2010/05/14/retrospective-opening-remarks"
+    ]
   }
 ]

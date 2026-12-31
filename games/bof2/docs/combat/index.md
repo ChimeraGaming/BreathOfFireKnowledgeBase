@@ -26,6 +26,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-bird-battle -->
 
+<!-- illustration:bof2-capcom25-field-battle -->
+![Ryu, Bow, Katt and Nina fight a Gonghead, a round spiked enemy with a beak. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/cf291dbeb8801e8b76b8ae9ca07bf771.gif)
+
+*Ryu, Bow, Katt and Nina fight a Gonghead, a round spiked enemy with a beak. The picture moves.*
+
+Capcom USA article image; platform and revision not stated. Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. Enemy named by comparing part 1 of the Breath of Fire II playthrough at the Let's Play Archive, which calls it Gunhead, with the RPGClassics enemy list. [Source](https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years).
+<!-- /illustration:bof2-capcom25-field-battle -->
+
 ## [21201] Runtime fighter fields
 
 rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c) identifies the first runtime enemy block at WRAM $7E:1400. Its selected record-relative fields are:

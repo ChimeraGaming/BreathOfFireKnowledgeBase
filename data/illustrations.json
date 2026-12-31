@@ -666,6 +666,34 @@
     ]
   },
   {
+    "id": "bof1-capcom25-bo-hunting",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10980",
+    "title": "Bo hunting",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/d945c8ba90ccf98383c2e5c8202fc06f.gif",
+    "sourcePage": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "width": 500,
+    "height": 448,
+    "alt": "Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.",
+    "caption": "Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.",
+    "version": "Capcom USA article image; platform and revision not stated",
+    "credit": "Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "world-maps"
+    ],
+    "subjects": [
+      "Bo",
+      "Hunting",
+      "Ryu"
+    ]
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
@@ -1293,6 +1321,36 @@
     "subjects": [
       "Sten",
       "Rip"
+    ]
+  },
+  {
+    "id": "bof2-capcom25-field-battle",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/index.md",
+    "section": "21200",
+    "title": "Battle with a Gonghead",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/cf291dbeb8801e8b76b8ae9ca07bf771.gif",
+    "sourcePage": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "width": 512,
+    "height": 302,
+    "alt": "Ryu, Bow, Katt and Nina fight a Gonghead, a round spiked enemy with a beak. The picture moves.",
+    "caption": "Ryu, Bow, Katt and Nina fight a Gonghead, a round spiked enemy with a beak. The picture moves.",
+    "version": "Capcom USA article image; platform and revision not stated",
+    "credit": "Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. Enemy named by comparing part 1 of the Breath of Fire II playthrough at the Let's Play Archive, which calls it Gunhead, with the RPGClassics enemy list.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bow",
+      "Katt",
+      "Nina",
+      "Gonghead"
     ]
   },
   {
@@ -2630,6 +2688,37 @@
     ],
     "subjects": [
       "Peco"
+    ]
+  },
+  {
+    "id": "bof3-capcom25-camp",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/field-recovery.md",
+    "section": "31121",
+    "title": "The whole party at camp",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/7f2f917ea845abdee575b21884c90958.gif",
+    "sourcePage": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "width": 536,
+    "height": 307,
+    "alt": "Peco, Nina, Rei, Ryu, Momo and Garr rest around the campfire. The picture moves.",
+    "caption": "Peco, Nina, Rei, Ryu, Momo and Garr rest around the campfire. The picture moves.",
+    "version": "Capcom USA article image; platform and revision not stated",
+    "credit": "Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Camp",
+      "Peco",
+      "Nina",
+      "Rei",
+      "Ryu",
+      "Momo",
+      "Garr"
     ]
   },
   {
@@ -3990,6 +4079,37 @@
     ]
   },
   {
+    "id": "bof4-capcom25-camp",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40000",
+    "title": "The whole party at camp",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/8212bc53ae2069b104af16190a3910f4.gif",
+    "sourcePage": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "width": 500,
+    "height": 336,
+    "alt": "Ursula, Nina, Scias, Ershin, Cray and Ryu rest around the campfire beside the tent. The picture moves.",
+    "caption": "Ursula, Nina, Scias, Ershin, Cray and Ryu rest around the campfire beside the tent. The picture moves.",
+    "version": "Capcom USA article image; platform and revision not stated",
+    "credit": "Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Camp",
+      "Ursula",
+      "Nina",
+      "Scias",
+      "Ershin",
+      "Cray",
+      "Ryu"
+    ]
+  },
+  {
     "id": "bof5-ap-command-list",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/ap-and-turns.md",
@@ -4638,6 +4758,33 @@
       "LV2 Attack",
       "LV3 Attack",
       "Death Cow"
+    ]
+  },
+  {
+    "id": "bof5-capcom25-trio",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/index.md",
+    "section": "50000",
+    "title": "Ryu, Nina and Lin",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/e2bba681ebeb4310efc33a8956eb6764.png",
+    "sourcePage": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
+    "width": 600,
+    "height": 354,
+    "alt": "Ryu, Nina and Lin stand among stacked crates. Lin holds her gun behind her shoulder.",
+    "caption": "Ryu, Nina and Lin stand among stacked crates. Lin holds her gun behind her shoulder.",
+    "version": "Capcom USA article image; platform and revision not stated",
+    "credit": "Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Lin"
     ]
   },
   {
