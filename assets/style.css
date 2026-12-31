@@ -64,7 +64,7 @@ main p{overflow-wrap:anywhere}
 main>p,main>ul,main>ol,main>blockquote{max-width:78ch}
 .guide-figure{margin:28px 0;max-width:720px}
 .guide-image{display:block;width:100%;max-width:100%}
-.guide-image img{display:block;width:100%;height:auto;max-width:100%;background:transparent}
+.guide-image img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;background:transparent}
 .guide-figure figcaption{font-size:14px;line-height:1.6;max-width:78ch;margin-top:12px;overflow-wrap:anywhere}
 .figure-credit{display:block;font-size:12px;line-height:1.6;color:var(--muted);margin-top:4px}
 .figure-unavailable{font-size:14px;color:var(--muted);margin:0}

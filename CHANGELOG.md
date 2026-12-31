@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.10 - 2026-12-31
+
+- Kept complete-guide bookmarks in place when an image above the selected section becomes unavailable.
+
 ## 0.3.9 - 2026-12-31
 
 - Added 24 captioned images across the six main games and five official mobile titles.

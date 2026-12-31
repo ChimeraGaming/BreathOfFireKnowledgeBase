@@ -53,7 +53,7 @@ export function renderIllustrations(source,records,file){
     if(file&&record.file!==file)throw Error(`Illustration ${id} belongs to ${record.file}`);
     seen.add(id);
     const width=Math.min(record.width*(record.width<400?2:1),720);
-    return `<figure class="guide-figure" id="figure-${e(id)}"><a class="guide-image" href="${e(record.imageUrl)}" style="max-width:${width}px" aria-label="Open full image: ${e(record.title)}"><img src="${e(record.imageUrl)}" width="${record.width}" height="${record.height}" alt="${e(record.alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="figure-caption">${e(record.caption)}</span><span class="figure-credit">${e(record.version)}. ${e(record.credit)} <a href="${e(record.sourcePage)}">Source</a>.</span></figcaption></figure>`;
+    return `<figure class="guide-figure" id="figure-${e(id)}"><a class="guide-image" href="${e(record.imageUrl)}" style="max-width:${width}px" aria-label="Open full image: ${e(record.title)}"><img src="${e(record.imageUrl)}" width="${record.width}" height="${record.height}" style="aspect-ratio:${record.width}/${record.height}" alt="${e(record.alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="figure-caption">${e(record.caption)}</span><span class="figure-credit">${e(record.version)}. ${e(record.credit)} <a href="${e(record.sourcePage)}">Source</a>.</span></figcaption></figure>`;
   });
   if(/<!--\s*\/?illustration:/.test(result))throw Error('Unbalanced illustration markers.');
   return result;

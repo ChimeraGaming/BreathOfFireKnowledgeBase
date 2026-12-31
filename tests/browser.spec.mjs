@@ -67,6 +67,36 @@ test('unavailable guide images retain their explanation and working source link'
   await expect(figure.getByRole('link',{name:'Source',exact:true})).toHaveAttribute('href',record.sourcePage);
 });
 
+test('late image failures keep complete-guide bookmarks in view',async({page,baseURL})=>{
+  test.setTimeout(60000);
+  let releaseImages=()=>{},imageGate=Promise.resolve();
+  await page.route('**/*',async route=>{
+    if(route.request().resourceType()==='image'){
+      await imageGate;
+      await route.abort();
+    }else await route.continue();
+  });
+  try{
+    for(const gameId of ['bof1','bof4']){
+      const target=String(Number(gameId.slice(-1))*10000+600);
+      for(const hash of ['0600',target]){
+        await page.goto('about:blank');
+        imageGate=new Promise(resolve=>{releaseImages=resolve;});
+        await page.goto(new URL(`../${gameId}/guide.html#${hash}`,baseURL).href,{waitUntil:'domcontentloaded'});
+        const count=await page.locator('.guide-figure img').count();
+        expect(count).toBeGreaterThan(0);
+        await expect.poll(()=>new URL(page.url()).hash).toBe('#'+target);
+        await expect(page.locator(`[id="${target}"]`)).toBeInViewport();
+        await page.evaluate(()=>document.querySelectorAll('.guide-figure img').forEach(img=>{img.loading='eager';}));
+        releaseImages();
+        await expect(page.locator('.figure-unavailable')).toHaveCount(count);
+        await page.waitForLoadState('networkidle');
+        await expect(page.locator(`[id="${target}"]`)).toBeInViewport();
+      }
+    }
+  }finally{releaseImages();}
+});
+
 test('other official games follow the main series and are available in site search',async({page,baseURL})=>{
   const seriesURL=new URL('../',baseURL);
   await page.goto(new URL('index.html',seriesURL).href);
@@ -108,7 +138,11 @@ test.beforeEach(async({page,baseURL})=>{
     const request=route.request();
     if(request.resourceType()==='image'&&new URL(request.url()).origin!==localOrigin){
       if(failures.has(request.url()))await route.abort();
-      else await route.fulfill({status:200,contentType:'image/svg+xml',body:imageFixture});
+      else{
+        const figure=illustrations.find(record=>record.imageUrl===request.url());
+        const fixture=figure?`<svg xmlns="http://www.w3.org/2000/svg" width="${figure.width}" height="${figure.height}"><path fill="#788692" d="M0 0h${figure.width}v${figure.height}H0z"/></svg>`:imageFixture;
+        await route.fulfill({status:200,contentType:'image/svg+xml',body:fixture});
+      }
     }else await route.continue();
   });
 });

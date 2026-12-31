@@ -6,7 +6,14 @@ function illustrationFailed(img){
   const note=document.createElement('p');
   note.className='figure-unavailable';
   note.textContent='Image unavailable. Open the source below.';
+  let target;
+  try{target=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{ /* An invalid fragment has no reading position to preserve. */ }
+  const before=target?.getBoundingClientRect();
   link.replaceWith(note);
+  if(before&&before.bottom>0&&before.top<innerHeight){
+    const shift=target.getBoundingClientRect().top-before.top;
+    if(shift)scrollBy(0,shift);
+  }
 }
 document.addEventListener('error',event=>{if(event.target.tagName==='IMG'&&event.target.closest('.guide-figure'))illustrationFailed(event.target);},true);
 for(const img of document.querySelectorAll('.guide-figure img'))if(img.complete&&!img.naturalWidth)illustrationFailed(img);

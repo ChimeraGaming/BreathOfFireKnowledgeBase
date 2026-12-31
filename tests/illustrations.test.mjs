@@ -21,6 +21,7 @@ test('image rendering preserves accessible descriptions, source links and native
   assert.match(html,/<figure class="guide-figure"/);
   assert.match(html,/<figcaption>/);
   assert.match(html,/width="320" height="240"/);
+  assert.match(html,/style="aspect-ratio:320\/240"/);
   assert.match(html,/loading="lazy" decoding="async"/);
   assert.ok(html.includes(`alt="${record.alt}"`));
   assert.ok(html.includes(`href="${record.sourcePage}"`));
