@@ -34,6 +34,30 @@ Appliv Games' February 4 event demo, reported February 5, separates three stages
 February 4, 2016 media-event demo, reported February 5; exact client build unidentified. Capcom (game imagery); Appliv Games editorial staff (article metadata); Appliv Games / Nyle (publication). Photographer not named. [Source](https://games.app-liv.jp/archives/62873/).
 <!-- /illustration:bof6-event-yamame-catch -->
 
+<!-- illustration:bof6-promo-fishing-lure -->
+![The message asks where to throw the lure. Rod durability and lure count are at the top.](https://www.4gamer.net/games/227/G022777/20160204056/SS/006.jpg)
+
+*The message asks where to throw the lure. Rod durability and lure count are at the top.*
+
+Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
+<!-- /illustration:bof6-promo-fishing-lure -->
+
+<!-- illustration:bof6-promo-fishing-hook -->
+![A red mark shows a bite, and the HOOK button appears. The panel gives distance and depth.](https://www.4gamer.net/games/227/G022777/20160204056/SS/007.jpg)
+
+*A red mark shows a bite, and the HOOK button appears. The panel gives distance and depth.*
+
+Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
+<!-- /illustration:bof6-promo-fishing-hook -->
+
+<!-- illustration:bof6-promo-fishing-catch -->
+![The CATCH button appears beside the line tension bar and its DANGER end.](https://www.4gamer.net/games/227/G022777/20160204056/SS/008.jpg)
+
+*The CATCH button appears beside the line tension bar and its DANGER end.*
+
+Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
+<!-- /illustration:bof6-promo-fishing-catch -->
+
 | Stage | Reported input |
 | --- | --- |
 | Cast | Hold the cast button as the gauge rises; release at the chosen moment. |

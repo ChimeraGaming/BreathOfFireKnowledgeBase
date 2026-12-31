@@ -10,6 +10,38 @@ A technical reference for Breath of Fire II, maintained by ChimeraGaming. This g
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof2-capcom-portal-009 -->
 
+<!-- illustration:bof2-capcom-scene-first-fusion -->
+![Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.](https://www.4gamer.net/games/227/G022777/20150831057/SS/001.jpg)
+
+*Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof2-capcom-scene-first-fusion -->
+
+<!-- illustration:bof2-capcom-scene-battle-show -->
+![Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.](https://www.4gamer.net/games/227/G022777/20150831057/SS/002.jpg)
+
+*Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof2-capcom-scene-battle-show -->
+
+<!-- illustration:bof2-capcom-art-print -->
+![Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/012.jpg)
+
+*Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof2-capcom-art-print -->
+
+<!-- illustration:bof2-rpgfan-title-screen -->
+![The title screen shows the Breath of Fire II logo above PRESS START.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-020.gif)
+
+*The title screen shows the Breath of Fire II logo above PRESS START.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-title-screen -->
+
 ## [20001] Guide index
 
 | Topic | Start here |

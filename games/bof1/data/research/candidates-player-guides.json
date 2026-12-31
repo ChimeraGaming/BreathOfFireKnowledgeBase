@@ -94,5 +94,13 @@
     "statusCode": 200,
     "reason": "The address now shows only the site menu, without the guide.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.gamespot.com/gba/rpg/breathoffire/review.html",
+    "canonicalUrl": "https://www.gamespot.com/gba/rpg/breathoffire/review.html",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this review was not read or added.",
+    "checkedOn": "2026-12-31"
   }
 ]

@@ -18,6 +18,14 @@ RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imag
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-battle-menu -->
 
+<!-- illustration:bof2-rpgfan-bird-battle -->
+![Two large birds face the party. Sten lies on the ground with 3 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-06.gif)
+
+*Two large birds face the party. Sten lies on the ground with 3 HP.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-bird-battle -->
+
 ## [21201] Runtime fighter fields
 
 rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c) identifies the first runtime enemy block at WRAM $7E:1400. Its selected record-relative fields are:

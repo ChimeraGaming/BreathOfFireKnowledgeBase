@@ -10,6 +10,14 @@ The Bozos' USA `SLUS-20499 v1.00` source identifies the live AP records and the 
 Japanese promotional image published February 17, 2016; capture build unidentified. Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named. [Source](https://blog.ja.playstation.com/2016/02/17/20160217-bof/).
 <!-- /illustration:bof5-ap-command-list -->
 
+<!-- illustration:bof5-rpgfan-combo-bonus -->
+![The battle display shows テラ＝ブレイク with a combo bonus of 40%.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-017.jpg)
+
+*The battle display shows テラ＝ブレイク with a combo bonus of 40%.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-combo-bonus -->
+
 ## [51241] Current AP is not the only AP value
 
 The source distinguishes these EE locations:

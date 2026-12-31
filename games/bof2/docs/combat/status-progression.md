@@ -2,6 +2,14 @@
 
 USA SNES instructions in rages4calm's disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe. This follows one status-pass dispatcher, selected flag producers and recovery callbacks. It does not assign a player-facing name to every raw flag or establish all status durations.
 
+<!-- illustration:bof2-rpgfan-skull-status -->
+![A skull replaces the level number beside GDN in the battle window.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-019.gif)
+
+*A skull replaces the level number beside GDN in the battle window.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-skull-status -->
+
 ## [21207] Party and enemy callbacks have different recovery work
 
 code_020D3D dispatches through battle work byte $01. Its first entry increments byte $19 with saturation at $FF and clears battle work $70-$7F. Four successive entries select party positions $1000,$10A0,$1140,$11E0 and enter code_02531A. That callback advances the dispatcher byte by two, including for empty positions. The fifth entry visits enemy positions $1400 through $1680 with $80 spacing through code_0253D2, then checks outcome state. These are this pass's bounds, not a universal actor-pool definition. [Dispatcher and callers][dispatch].

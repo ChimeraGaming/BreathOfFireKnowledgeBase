@@ -647,5 +647,1127 @@
     "evidence": [
       "https://www.gamesradar.com/revisiting-this-24-year-old-jrpg-classic-from-the-ps1-era-proves-theres-no-smoke-without-fire/"
     ]
+  },
+  {
+    "id": "bof4-rpgfan-review",
+    "name": "Breath of Fire IV Review",
+    "author": "Ken Chu; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/review/breath-of-fire-iv/",
+    "canonicalUrl": "https://www.rpgfan.com/review/breath-of-fire-iv/",
+    "category": "Contemporary review",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A review from the release period of the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2000-10-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/review/breath-of-fire-iv/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/review/breath-of-fire-iv/"
+    ]
+  },
+  {
+    "id": "bof4-famitsu-gog",
+    "name": "『ブレスオブファイア4』GOGにて9.99ドル（約1400円）で配信開始、カプコンが贈る名作RPGが現代のPC向けに調整されて登場。英語と日本語の2言語に対応",
+    "author": "ファミ通.com",
+    "originalUrl": "https://www.famitsu.com/article/202504/40839",
+    "canonicalUrl": "https://www.famitsu.com/article/202504/40839",
+    "category": "Release history",
+    "versions": [
+      "GOG Windows version"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "A Japanese report on the GOG release, with its price and languages.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2025-04-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.famitsu.com/article/202504/40839",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.famitsu.com/article/202504/40839"
+    ]
+  },
+  {
+    "id": "bof4-denfami-gog",
+    "name": "『ブレス オブ ファイアIV うつろわざるもの』復刻版がPC向けに配信。発売25周年の直前にいきなり帰ってきた",
+    "author": "ヨシムネ; 電ファミニコゲーマー",
+    "originalUrl": "https://news.denfaminicogamer.jp/news/2504252r",
+    "canonicalUrl": "https://news.denfaminicogamer.jp/news/2504252r",
+    "category": "Release history",
+    "versions": [
+      "GOG Windows version"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "A Japanese report on the GOG release and the changes listed for it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2025-04-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://news.denfaminicogamer.jp/news/2504252r",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://news.denfaminicogamer.jp/news/2504252r"
+    ]
+  },
+  {
+    "id": "bof4-famitsu-steam",
+    "name": "『ブレス オブ ファイアIV』Steam版が販売開始。カプコンの名作が強化されたグラフィックで蘇る。半額セールにて500円で購入可",
+    "author": "ファミ通.com",
+    "originalUrl": "https://www.famitsu.com/article/202604/70734",
+    "canonicalUrl": "https://www.famitsu.com/article/202604/70734",
+    "category": "Release history",
+    "versions": [
+      "Steam Windows version"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "A Japanese report on the Steam release, with its price and languages. It gives the date as April 2, 2026 in Japan.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2026-04-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.famitsu.com/article/202604/70734",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.famitsu.com/article/202604/70734"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-actionreplay",
+    "name": "Breath Of Fire IV Action Replay Codes (NTSC-U)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/actionreplay/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/actionreplay/",
+    "category": "Cheat code guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/actionreplay/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/actionreplay/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-codebreaker",
+    "name": "Breath of Fire IV Codebreaker Codes (NTSC-U)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/",
+    "category": "Cheat code guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-codebreaker-japan",
+    "name": "Breath Of Fire IV Codebreaker Codes (NTSC-J)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/japan/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/japan/",
+    "category": "Cheat code guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/japan/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/codebreaker/japan/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-dragongemlocations",
+    "name": "Dragon Gem Locations and Guide",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A player guide to one part of the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-dragonlocations",
+    "name": "BoF IV - Dragon Summoning Locations and Guide",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A player guide to one part of the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-controls",
+    "name": "Breath of Fire IV Controller Layout & Button Combos",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/controls/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/controls/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Button controls for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/controls/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/controls/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-accessories",
+    "name": "Accessories - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/accessories/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/accessories/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/accessories/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/accessories/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-armor-smithing",
+    "name": "Armor Smithing - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armor-smithing/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armor-smithing/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armor-smithing/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armor-smithing/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-armors",
+    "name": "Armors - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armors/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armors/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armors/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/armors/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-bosses",
+    "name": "Bosses - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/bosses/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/bosses/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/bosses/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/bosses/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-characters",
+    "name": "Characters - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/characters/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/characters/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/characters/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/characters/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-combination-magic",
+    "name": "Combination Magic - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/combination-magic/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/combination-magic/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/combination-magic/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/combination-magic/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-dragon-forms",
+    "name": "Dragon Forms - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-forms/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-forms/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-forms/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-forms/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-dragon-skills",
+    "name": "Dragon Skills - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-skills/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-skills/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-skills/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-skills/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-dragons",
+    "name": "Dragons - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragons/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragons/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragons/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragons/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-enemies",
+    "name": "Enemies (Part 1) - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-2/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-faerie-colony",
+    "name": "Faerie Colony - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/faerie-colony/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/faerie-colony/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/faerie-colony/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/faerie-colony/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-fish",
+    "name": "Fish - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fish/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fish/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fish/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fish/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-fishing-lures",
+    "name": "Fishing Lures - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-lures/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-lures/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-lures/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-lures/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-fishing-rods",
+    "name": "Fishing Rods - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-rods/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-rods/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-rods/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-rods/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-fishing-spots",
+    "name": "Fishing Spots - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-spots/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-spots/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-spots/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-spots/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-items",
+    "name": "Items (Part 1) - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-1/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide. The list continues on 2 more pages, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-1/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-2/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-3/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-key-items",
+    "name": "Key Items - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/key-items/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/key-items/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/key-items/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/key-items/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-magic",
+    "name": "Magic - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/magic/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/magic/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/magic/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/magic/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-manillo-rare-items",
+    "name": "Manillo Rare Items - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/manillo-rare-items/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/manillo-rare-items/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/manillo-rare-items/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/manillo-rare-items/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-masters",
+    "name": "Masters - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/masters/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/masters/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/masters/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/masters/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-shops",
+    "name": "Shops (Part 1 of 2) - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-1/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-1/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-2/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-skills",
+    "name": "Skills (Part 1) - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/skills-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/skills-1/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/skills-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/skills-1/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/skills-2/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-smithing-materials",
+    "name": "Smithing Materials - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing-materials/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing-materials/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing-materials/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing-materials/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-smithing",
+    "name": "Smithing - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/smithing/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-treasure-upgrades",
+    "name": "Treasure Upgrades - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/treasure-upgrades/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/treasure-upgrades/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/treasure-upgrades/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/treasure-upgrades/"
+    ]
+  },
+  {
+    "id": "bof4-almar-ps1-weapons",
+    "name": "Weapons (Part 1) - Breath of Fire IV",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-1/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-1/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-2/"
+    ]
   }
 ]

@@ -2,6 +2,14 @@
 
 The [stored counter units](index.md#51201), a displayed percentage, and an action's cost describe different quantities. The Bozos' USA `SLUS-20499 v1.00` notes supply selected callers and replay observations. Japanese player references and Jeff 'Cosmos' Vughs' PAL run comments supply separate reports; their timings and step counts have not been tested here.
 
+<!-- illustration:bof5-capcom-scene-dragon -->
+![Capcom uses this scene of Ryu for リュウの竜変身.](https://www.4gamer.net/games/227/G022777/20150831057/SS/007.jpg)
+
+*Capcom uses this scene of Ryu for リュウの竜変身.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof5-capcom-scene-dragon -->
+
 ## [51281] Activation and reported turn increments
 
 The port notes name story flag `0x3A`, or the deep dungeon, as the gate for `Dragon_counter_addition`. This names a flag selector, not a verified save-file byte or a complete account of every caller. [Counter commentary][counter].

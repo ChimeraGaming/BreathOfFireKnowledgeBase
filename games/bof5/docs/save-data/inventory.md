@@ -2,6 +2,14 @@
 
 The Bozos' USA `SLUS-20499 v1.00` inventory reader at `d96abd4` exposes live bag records, key IDs and name lookup. Its giving command writes those records directly. That command does not specify the original treasure/drop acquisition routine or every valid item state.
 
+<!-- illustration:bof5-rpgfan-item-pickup -->
+![The Japanese message shows that one こんらんキノコ was picked up.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-013.jpg)
+
+*The Japanese message shows that one こんらんキノコ was picked up.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-item-pickup -->
+
 ## [51961] Live bag slots and key IDs
 
 | USA EE location | Meaning in the inspected reader |

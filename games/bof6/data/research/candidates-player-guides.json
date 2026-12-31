@@ -22,5 +22,13 @@
     "statusCode": 429,
     "reason": "The Internet Archive limited automated requests, so the official game site was not read. It was found through Dragnier's link list and can be checked later.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.gamer.ne.jp/game/1000003662/news/",
+    "canonicalUrl": "https://www.gamer.ne.jp/game/1000003662/news/",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so its news list was not read or added.",
+    "checkedOn": "2026-12-31"
   }
 ]

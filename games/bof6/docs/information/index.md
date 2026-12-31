@@ -22,6 +22,38 @@ Japanese service image published March 3, 2016; capture platform not stated. Cap
 Japanese service image published March 3, 2016; capture platform not stated. Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. [Source](https://dengekionline.com/elem/000/001/228/1228366/).
 <!-- /illustration:bof6-dengeki-gilliam-dialogue -->
 
+<!-- illustration:bof6-art-masamune -->
+![マサムネ is a swordsmith of the カマイタチ族.](https://www.4gamer.net/games/227/G022777/20160212133/SS/007.jpg)
+
+*マサムネ is a swordsmith of the カマイタチ族.*
+
+Official promotional artwork published February 12, 2016. Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited. [Source](https://www.4gamer.net/games/227/G022777/20160212133/).
+<!-- /illustration:bof6-art-masamune -->
+
+<!-- illustration:bof6-art-fritz -->
+![フリッツ is the king of グランツ王国.](https://www.4gamer.net/games/227/G022777/20160212133/SS/006.jpg)
+
+*フリッツ is the king of グランツ王国.*
+
+Official promotional artwork published February 12, 2016. Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited. [Source](https://www.4gamer.net/games/227/G022777/20160212133/).
+<!-- /illustration:bof6-art-fritz -->
+
+<!-- illustration:bof6-art-wilhelm -->
+![ヴィルヘルム is a well-dressed boy who approaches the main characters in グランツ王国.](https://www.4gamer.net/games/227/G022777/20160212133/SS/008.jpg)
+
+*ヴィルヘルム is a well-dressed boy who approaches the main characters in グランツ王国.*
+
+Official promotional artwork published February 12, 2016. Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited. [Source](https://www.4gamer.net/games/227/G022777/20160212133/).
+<!-- /illustration:bof6-art-wilhelm -->
+
+<!-- illustration:bof6-art-klaus -->
+![クラウス is a knight of インシディア帝国.](https://www.4gamer.net/games/227/G022777/20160212133/SS/005.jpg)
+
+*クラウス is a knight of インシディア帝国.*
+
+Official promotional artwork published February 12, 2016. Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited. [Source](https://www.4gamer.net/games/227/G022777/20160212133/).
+<!-- /illustration:bof6-art-klaus -->
+
 | Name | Published role |
 | --- | --- |
 | ニーナ, Nina | Winged-clan girl whose song connects to the dragon story |
@@ -34,6 +66,38 @@ The July 2016 interview identifies Ryu as the protagonist's brother. The player 
 ## [60102] Selected places
 
 The March 2015 setting summary identifies **ドラグニール村** as the protagonist's village, **未明の森** as its neighboring forest, and **名もなき遺跡** as mysterious ruins. These public location names do not establish map IDs, file offsets or a complete world graph. [Capcom setting summary](https://www.4gamer.net/games/227/G022777/20150320016/).
+
+<!-- illustration:bof6-story-haopu -->
+![ハオプー speaks to the party at 帝国収容所 in chapter 3.](https://www.4gamer.net/games/227/G022777/20160224059/SS/009.jpg)
+
+*ハオプー speaks to the party at 帝国収容所 in chapter 3.*
+
+Japanese promotional image published February 24, 2016. Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160224059/).
+<!-- /illustration:bof6-story-haopu -->
+
+<!-- illustration:bof6-story-gilliam-village -->
+![ギリアム explains the rules of the village at ドラグニール村 in chapter 4.](https://www.4gamer.net/games/227/G022777/20160224059/SS/013.jpg)
+
+*ギリアム explains the rules of the village at ドラグニール村 in chapter 4.*
+
+Japanese promotional image published February 24, 2016. Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160224059/).
+<!-- /illustration:bof6-story-gilliam-village -->
+
+<!-- illustration:bof6-story-jubei-forest -->
+![ジュウベエ asks what is happening to the village in 未明の森.](https://www.4gamer.net/games/227/G022777/20160224059/SS/015.jpg)
+
+*ジュウベエ asks what is happening to the village in 未明の森.*
+
+Japanese promotional image published February 24, 2016. Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160224059/).
+<!-- /illustration:bof6-story-jubei-forest -->
+
+<!-- illustration:bof6-story-castle-town -->
+![A boy shown as ？？？ sets a condition in 城下町. Capcom names him ヴィルヘルム.](https://www.4gamer.net/games/227/G022777/20160224059/SS/016.jpg)
+
+*A boy shown as ？？？ sets a condition in 城下町. Capcom names him ヴィルヘルム.*
+
+Japanese promotional image published February 24, 2016. Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160224059/).
+<!-- /illustration:bof6-story-castle-town -->
 
 ## [60103] Early descriptions changed
 

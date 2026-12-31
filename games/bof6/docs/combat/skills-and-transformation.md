@@ -19,6 +19,30 @@ The active party remains the leader and up to three Fellows. The friend entry su
 
 Capcom's February summary gives special-effect thresholds of **5, 10, 15...** chained skills. Its **eight-character** wording concerns multiplayer Buddy Change, not eight solo skill buttons. kuma's launch summary repeats both descriptions. Neither supplies exact effect tables or timing windows. [Publisher summary][test], [kuma, Inside][inside].
 
+<!-- illustration:bof6-promo-skill-connect -->
+![The counter reads 5 Connect, and the text below reports a 10% rise in DP drops.](https://www.4gamer.net/games/227/G022777/20160204056/SS/010.jpg)
+
+*The counter reads 5 Connect, and the text below reports a 10% rise in DP drops.*
+
+Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
+<!-- /illustration:bof6-promo-skill-connect -->
+
+<!-- illustration:bof6-promo-buddy-before -->
+![Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left.](https://www.4gamer.net/games/227/G022777/20160204056/SS/011.jpg)
+
+*Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left.*
+
+Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
+<!-- /illustration:bof6-promo-buddy-before -->
+
+<!-- illustration:bof6-promo-buddy-after -->
+![In the second Buddy Change picture, a different character attacks the same target.](https://www.4gamer.net/games/227/G022777/20160204056/SS/012.jpg)
+
+*In the second Buddy Change picture, a different character attacks the same target.*
+
+Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
+<!-- /illustration:bof6-promo-buddy-after -->
+
 ## [61213] Transformation duration and parameters
 
 The publisher summary describes transformation lasting **up to 20 seconds**. 箭本進一's February event report separately records the presentation's **300%アップ** parameter claim. That wording is retained without choosing a threefold or fourfold implementation formula. Neither source supplies parameter rounding, DP tick rates or every later balance change. [Capcom summary][test], [presentation report][event].

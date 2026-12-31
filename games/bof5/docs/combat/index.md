@@ -10,6 +10,14 @@ The D-Counter, D-Ratio, Party XP and individual character levels describe differ
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-fire-battle -->
 
+<!-- illustration:bof5-rpgfan-nina-padama -->
+![Nina casts パダーマ and flames surround an enemy.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-015.jpg)
+
+*Nina casts パダーマ and flames surround an enemy.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-nina-padama -->
+
 ## [51201] D-Counter units
 
 Lucasifium's raw save table labels the stored counter in hundredths of one percent. The Bozos' runtime notes use the same units and describe a clamp ending at `10000`. Thus raw value `1` represents `0.01%`, and `10000` represents `100%`. The editor's permitted range stops at `9999`; that editing limit is not a different game-over threshold. [Save table][table]; [runtime field notes][cheats].
@@ -67,6 +75,30 @@ Dragon Quarter gallery image; capture region and revision unidentified. Capcom (
 
 Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-field-bats -->
+
+<!-- illustration:bof5-rpgfan-bomb-alert -->
+![A bomb lies between enemies, and red marks appear above two of them.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-012.jpg)
+
+*A bomb lies between enemies, and red marks appear above two of them.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-bomb-alert -->
+
+<!-- illustration:bof5-rpgfan-field-crawlers -->
+![Ryu runs between long-legged enemies. The D-Counter reads 37.70%.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-08.jpg)
+
+*Ryu runs between long-legged enemies. The D-Counter reads 37.70%.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-field-crawlers -->
+
+<!-- illustration:bof5-rpgfan-lin-shooting -->
+![Lin fires from a raised walkway at the enemies below.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-04.jpg)
+
+*Lin fires from a raised walkway at the enemies below.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-lin-shooting -->
 
 [table]: https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt
 [cheats]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp

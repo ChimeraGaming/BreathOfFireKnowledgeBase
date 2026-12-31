@@ -2,6 +2,14 @@
 
 Technical documentation and references for Breath of Fire III, maintained by ChimeraGaming. Browse existing research, compare community tools, or look up game formats and mechanics. Technical notes name their sources and game versions.
 
+<!-- illustration:bof3-capcom-art-print -->
+![Official artwork of a blue-haired swordsman and a winged girl. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/013.jpg)
+
+*Official artwork of a blue-haired swordsman and a winged girl. Capcom sold it as an art print in 2015.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof3-capcom-art-print -->
+
 ## [30001] Guide index
 
 | Start here | What you will find |

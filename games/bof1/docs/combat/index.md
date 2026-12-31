@@ -18,6 +18,14 @@ Guide image filed under SNES and labeled PAL; capture edition unverified. Capcom
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-battle-commands -->
 
+<!-- illustration:bof1-rpgfan-underwater-battle -->
+![Four party members face three enemies on the sea floor. The battle command icons are at the bottom.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-011.gif)
+
+*Four party members face three enemies on the sea floor. The battle command icons are at the bottom.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-underwater-battle -->
+
 ## [11201] SNES enemy records
 
 rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) reads 31-byte records from CPU $8B:A000. These selected offsets are relative to one record:

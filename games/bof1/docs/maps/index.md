@@ -18,6 +18,46 @@ USA SNES-based native project at 492eeec; added interface. Capcom (original game
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-inn -->
 
+<!-- illustration:bof1-rpgfan-sea-floor -->
+![The party walks between patches of coral on the sea floor.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif)
+
+*The party walks between patches of coral on the sea floor.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-sea-floor -->
+
+<!-- illustration:bof1-rpgfan-desert-tents -->
+![The party walks past tents and a palm-lined pond in the desert.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif)
+
+*The party walks past tents and a palm-lined pond in the desert.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-desert-tents -->
+
+<!-- illustration:bof1-rpgfan-town-bell -->
+![A large bell stands in a garden near an INN sign and two fountains.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-016.gif)
+
+*A large bell stands in a garden near an INN sign and two fountains.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-town-bell -->
+
+<!-- illustration:bof1-rpgfan-music-floor -->
+![Music notes are marked on the floor beside the party in a hall with flowing water.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-012.gif)
+
+*Music notes are marked on the floor beside the party in a hall with flowing water.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-music-floor -->
+
+<!-- illustration:bof1-rpgfan-forest-shrine -->
+![A pointed stone building stands in a forest clearing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif)
+
+*A pointed stone building stands in a forest clearing.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-forest-shrine -->
+
 Contents: [SNES layers](#10901), [walk attributes](#10902), [doors and flags](#10903), [GBA tables](#10904), [GBA pickups](#10905), [live state](#10906).
 
 ## [10901] SNES shared sheet and layers

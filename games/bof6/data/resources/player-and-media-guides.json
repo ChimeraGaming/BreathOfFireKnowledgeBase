@@ -190,5 +190,1622 @@
     "evidence": [
       "https://app.famitsu.com/20160204_648820/"
     ]
+  },
+  {
+    "id": "bof6-4gamer-20140512049",
+    "name": "ニーナと私は共に成長してきた姉妹のような関係――「ブレス オブ ファイア6 白竜の守護者たち」でニーナ役を演じる氷上恭子さんのインタビューを掲載",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20140512049/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20140512049/",
+    "category": "Contemporary interview",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "An interview with 氷上恭子, the voice of Nina, about the character and the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-05-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20140512049/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20140512049/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20151218190",
+    "name": "カプコン・杉浦一徳氏×セガゲームス・酒井智史氏によるプロデューサー対談。両氏が語るオンラインゲームの運営やポリシー，そして今後の展望",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/034/G003450/20151218190/",
+    "canonicalUrl": "https://www.4gamer.net/games/034/G003450/20151218190/",
+    "category": "Contemporary interview",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Producers from Capcom and Sega talk about running online games.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-12-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/034/G003450/20151218190/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/034/G003450/20151218190/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160204056",
+    "name": "「ブレス オブ ファイア 6」，開催迫る「ムラオサ先発テスト」の特典が公開。「釣り」や新たなバトルシステムの情報も",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Rewards for the February 2016 test, with first details of fishing, Skill Connect and Buddy Change.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-04",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160204056/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160212133",
+    "name": "「ブレス オブ ファイア6 白竜の守護者たち」主人公やマサムネ，フリッツといったメインキャラの担当声優が明らかに。サンプルボイスも公開",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160212133/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160212133/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The voice actors for the main characters, with short character descriptions.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160212133/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160212133/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160217067",
+    "name": "「ブレス オブ ファイア 6」，運営P清川氏が体を張るWeb限定CMの第3弾，第4弾が公開。スキルコネクトと竜変身にちなんだ内容",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160217067/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160217067/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Web commercials about Skill Connect and dragon transformation.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160217067/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160217067/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160222027",
+    "name": "「ブレス オブ ファイア 6」が3月下旬に「ゼロの使い魔」とコラボを実施",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160222027/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160222027/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A collaboration with ゼロの使い魔 is announced for late March.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-22",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160222027/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160222027/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160223045",
+    "name": "「ブレス オブ ファイア 6」を帝国側の視点で楽しめるWeb小説第1章が公開に",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160223045/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160223045/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A web novel told from the side of the Empire opens with its first chapter.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160223045/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160223045/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160224059",
+    "name": "「ブレス オブ ファイア 6 白竜の守護者たち」の正式サービスが開始。ストーリーミッション第3〜5章や初心者向けマルチミッションなどが配信に",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The full service starts on February 24, 2016 with story missions up to chapter 5.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-24",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160224059/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160226080",
+    "name": "「ブレス オブ ファイア 6」マルチミッションの総クリア数が100万回を突破。記念イベントを実施",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160226080/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160226080/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "An event marks one million multiplayer mission clears.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-26",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160226080/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160226080/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160301084",
+    "name": "「BOF6」アミリア，ギリアム，ジュウベエが★5フェローで登場。歴代BOFコスも",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "アミリア, ギリアム and ジュウベエ appear as five-star Fellows, with costumes from earlier games.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-01",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160301084/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160304051",
+    "name": "「BOF6」，7日連続で竜結晶とフレンドポイントがもらえるなど5つのキャンペーン",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/256/G025658/20160304051/",
+    "canonicalUrl": "https://www.4gamer.net/games/256/G025658/20160304051/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Five campaigns, including seven days of login gifts.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-04",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/256/G025658/20160304051/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/256/G025658/20160304051/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160308040",
+    "name": "「ブレス オブ ファイア 6」強化促進のブースターアイテム4種を販売",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160308040/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160308040/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Four booster items go on sale.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-08",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160308040/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160308040/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160311058",
+    "name": "「ブレス オブ ファイア 6」竜結晶を獲得できるイベントを実施。3月24日まで",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160311058/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160311058/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "An event that gives 竜結晶 until March 24.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-11",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160311058/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160311058/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160315040",
+    "name": "「BOF 6」のマルチミッションを40回クリアすると★4フェローが手に入る",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160315040/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160315040/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A four-star Fellow is offered for clearing 40 multiplayer missions.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-15",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160315040/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160315040/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160316150",
+    "name": "ミュージック フロム ゲームワールド：Track 51 「ブレス オブ ファイア 6 白竜の守護者たち」「オメガラビリンス」",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160316150/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160316150/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A music column covers the game soundtrack.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-16",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160316150/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160316150/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160317050",
+    "name": "「ブレス オブ ファイア 6」，「ゼロの使い魔」コラボは3月29日にスタート",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160317050/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160317050/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The ゼロの使い魔 collaboration gets a March 29 start date.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160317050/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160317050/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160318097",
+    "name": "「ブレス オブ ファイア 6」3月24日にアップデートを実施。第6章が実装に",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160318097/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160318097/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A March 24 update adds chapter 6.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160318097/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160318097/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160329037",
+    "name": "「ブレス オブ ファイア 6 白竜の守護者たち」で「ゼロの使い魔」とのコラボが本日スタート。コラボフェローや武器，コスチュームを手に入れよう",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The ゼロの使い魔 collaboration starts, with Fellows, weapons and costumes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-03-29",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160329037/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160405054",
+    "name": "「ブレス オブ ファイア 6」が「かんぱに☆ガールズ」とコラボを実施。「ローズ」と「カミユ」のコスチュームを獲得できる",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A かんぱに☆ガールズ collaboration adds costumes for ローズ and カミユ.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-04-05",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160405054/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160412038",
+    "name": "「ブレス オブ ファイア 6 白竜の守護者たち」，カマイタチ族の入手確率が2倍になるキャンペーン",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160412038/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160412038/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A campaign doubles the chance of getting カマイタチ族 Fellows.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-04-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160412038/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160412038/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160419052",
+    "name": "「ブレス オブ ファイア 6」が「モンスターハンター エクスプロア」とコラボを実施",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160419052/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160419052/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A collaboration with モンスターハンター エクスプロア.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-04-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160419052/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160419052/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160427066",
+    "name": "「ブレス オブ ファイア 6」，DMM限定のアイテムパック「ムラオサ応援パック」が販売",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160427066/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160427066/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "An item pack sold only on DMM.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-04-27",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160427066/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160427066/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160502054",
+    "name": "「ブレス オブ ファイア 6」で母の日イベントがスタート。母のコスチュームなどが手に入る",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160502054/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160502054/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A Mother's Day event with costumes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-05-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160502054/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160502054/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160506042",
+    "name": "「BOF6」ミッション総クリア数1000万回突破。ログインボーナスの報酬が特別な内容に",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160506042/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160506042/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A login bonus marks ten million mission clears.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-05-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160506042/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160506042/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160510035",
+    "name": "「ブレス オブ ファイア 6」\"仲間育成の妖精”を獲得できる期間限定オーダー",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160510035/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160510035/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A limited order that gives Fellow training fairies.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-05-10",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160510035/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160510035/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160524039",
+    "name": "「ブレス オブ ファイア 6」に★5フェローなどが手に入る召喚が期間限定で登場",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160524039/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160524039/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A limited summon with five-star Fellows.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-05-24",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160524039/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160524039/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160531046",
+    "name": "「ブレス オブ ファイア 6」竜の花を集める全員参加イベント「グランツフェスタ」が開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160531046/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160531046/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "グランツフェスタ, an event where all players collect dragon flowers.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-05-31",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160531046/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160531046/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160607038",
+    "name": "「ブレス オブ ファイア 6」，梅雨にちなんだアイテムが手に入るイベントがスタート",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160607038/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160607038/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A rainy season event with items.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-06-07",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160607038/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160607038/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160621047",
+    "name": "「ブレス オブ ファイア 6」でレジェンドミッション「炎魔人バルガスの試練」が開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160621047/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160621047/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The Legend Mission 炎魔人バルガスの試練.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-06-21",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160621047/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160621047/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160628066",
+    "name": "「ブレス オブ ファイア 6」，ムラオサ全員参加のイベント「グランツフェスタ」第2回が開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160628066/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160628066/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A report on the second グランツフェスタ event.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-06-28",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160628066/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160628066/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160705057",
+    "name": "iOS版「ブレス オブ ファイア 6」のサービスが7月12日にスタート。「劇場版 魔法少女まどか☆マギカ [前編] /[後編]」とのコラボも決定",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160705057/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160705057/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The iOS version is dated for July 12, 2016, with a まどか☆マギカ collaboration.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-05",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160705057/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160705057/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160712002",
+    "name": "カプコンバーで「ブレス オブ ファイア 6」と「モンハン エクスプロア」が期間限定コラボ",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160712002/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160712002/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A Capcom Bar collaboration with モンハン エクスプロア.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160712002/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160712002/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160715102",
+    "name": "「ブレス オブ ファイア 6」で竜力育成の妖精などが毎日もらえるキャンペーン",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A campaign that gives dragon training fairies each day.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-15",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160715102/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160719056",
+    "name": "「ブレス オブ ファイア 6」が「カプコンバー」とコラボを実施。限定メニューが登場",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160719056/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160719056/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The Capcom Bar collaboration and its limited menu.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160719056/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160719056/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160719034",
+    "name": "マフィア梶田の二次元が来い！：第314回「君の笑顔と僕の笑顔に襲い来るシン・ゴジラのブレスオブファイア」",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160719034/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160719034/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "An issue of a regular 4Gamer column that names the game and シン・ゴジラ in its title.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160719034/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160719034/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160719007",
+    "name": "今夜の「RADIO 4Gamer Tap（仮）」では，「ブレス オブ ファイア 6 白竜の守護者たち」を取り上げます",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/256/G025658/20160719007/",
+    "canonicalUrl": "https://www.4gamer.net/games/256/G025658/20160719007/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A radio show notice for an episode about the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/256/G025658/20160719007/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/256/G025658/20160719007/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160721048",
+    "name": "「ブレス オブ ファイア 6」で全ユーザー参加の第1回「グランツフェスタ」が開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160721048/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160721048/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "グランツフェスタ, an event for all players.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-21",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160721048/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160721048/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160726054",
+    "name": "「ブレス オブ ファイア 6」のサウンドトラック第2弾がAmazonで7月27日に先行配信",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160726054/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160726054/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The second soundtrack is sold early on Amazon from July 27.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-26",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160726054/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160726054/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160726046",
+    "name": "「ブレス オブ ファイア 6」で★5フェロー「ポー」の獲得率がアップした召喚登場",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160726046/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160726046/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A summon with a better chance of the five-star Fellow ポー.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-26",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160726046/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160726046/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160729060",
+    "name": "「ブレス オブ ファイア 6」超高難度ミッション「将軍レトの憂鬱」を8月2日に配信",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The very hard mission 将軍レトの憂鬱 is announced for August 2.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-29",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160729060/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160802038",
+    "name": "「ブレス オブ ファイア 6」，レジェンドミッション“将軍レトの憂鬱”が配信に",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160802038/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160802038/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The Legend Mission 将軍レトの憂鬱 starts.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-08-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160802038/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160802038/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160805053",
+    "name": "「ブレス オブ ファイア 6」カプコンオンラインゲームズで8月9日にサービス開始",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160805053/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160805053/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Service on Capcom Online Games is dated for August 9.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-08-05",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160805053/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160805053/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160816047",
+    "name": "「ブレス オブ ファイア 6」が「モンスターハンター エクスプロア」とコラボを実施",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A collaboration with モンスターハンター エクスプロア in August.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-08-16",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160816047/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160823044",
+    "name": "「ブレス オブ ファイア 6」ムラオサ全員参加イベント「グランツフェスタ」の第2回を開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160823044/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160823044/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The second グランツフェスタ event in August.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-08-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160823044/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160823044/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160830036",
+    "name": "「ブレス オブ ファイア 6」が「ロックマン」とコラボ。高性能コスチュームが登場",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160830036/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160830036/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A ロックマン collaboration with costumes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-08-30",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160830036/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160830036/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160906047",
+    "name": "「ブレス オブ ファイア 6」，「バイオハザード」とのコラボイベントを開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160906047/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160906047/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A バイオハザード collaboration event.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-09-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160906047/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160906047/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160913064",
+    "name": "「ブレスオブファイア 6」で「デビル メイ クライ 4 スペシャルエディション」とのコラボが開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A デビル メイ クライ 4 スペシャルエディション collaboration.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-09-13",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160913064/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20160927041",
+    "name": "「ブレス オブ ファイア 6」，「VAMPIRE RESURRECTION」の限定コスチュームが登場",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "Limited costumes from VAMPIRE RESURRECTION.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-09-27",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160927041/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-20161004039",
+    "name": "「ブレス オブ ファイア 6」で「ストリートファイター」コラボイベントが開催",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20161004039/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20161004039/",
+    "category": "Service history",
+    "versions": [
+      "Japanese online service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A ストリートファイター collaboration event.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-10-04",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20161004039/",
+    "limitations": [
+      "This is a dated news report. The service has closed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20161004039/"
+    ]
   }
 ]

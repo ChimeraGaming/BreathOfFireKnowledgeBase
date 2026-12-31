@@ -524,5 +524,347 @@
     "evidence": [
       "https://www.gameswelt.de/breath-of-fire-v-dragon-quarter/news/future-press-leistet-erste-hilfe-74462"
     ]
+  },
+  {
+    "id": "bof5-rpgfan-review",
+    "name": "Breath of Fire: Dragon Quarter Review",
+    "author": "Mike Bracken; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter/",
+    "canonicalUrl": "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter/",
+    "category": "Contemporary review",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A review from the North American release year.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2003-07-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter/"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-to-see-the-sky",
+    "name": "To See The Sky: How Breath of Fire: Dragon Quarter Dared to Be Different",
+    "author": "Des Miller; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/feature/to-see-the-sky-how-breath-of-fire-dragon-quarter-dared-to-be-different/",
+    "canonicalUrl": "https://www.rpgfan.com/feature/to-see-the-sky-how-breath-of-fire-dragon-quarter-dared-to-be-different/",
+    "category": "Player retrospective",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "An article on how the game differs from other role-playing games.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2020-11-04",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/feature/to-see-the-sky-how-breath-of-fire-dragon-quarter-dared-to-be-different/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/feature/to-see-the-sky-how-breath-of-fire-dragon-quarter-dared-to-be-different/"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-retro-encounter",
+    "name": "Retro Encounter Final Thoughts - Breath of Fire: Dragon Quarter",
+    "author": "Aleks Franiczek and Stephanie Sybydlo; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-dragon-quarter/",
+    "canonicalUrl": "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-dragon-quarter/",
+    "category": "Player retrospective",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Closing thoughts on the game from two RPGFan writers.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-10-01",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-dragon-quarter/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-dragon-quarter/"
+    ]
+  },
+  {
+    "id": "bof5-mirror-news-review",
+    "name": "Breath of Fire: Dragon Quarter Review",
+    "author": "Terry Lakins; Mirror News",
+    "originalUrl": "https://mirrornews.hfcc.edu/node/2230",
+    "canonicalUrl": "https://mirrornews.hfcc.edu/node/2230",
+    "category": "Player retrospective",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A student newspaper review from 2014.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-09-22",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://mirrornews.hfcc.edu/node/2230",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the date of the newspaper issue."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://mirrornews.hfcc.edu/node/2230"
+    ]
+  },
+  {
+    "id": "bof5-famitsu-anniversary",
+    "name": "『ブレス オブ ファイア V ドラゴンクォーター』が発売された日。暗い地下を舞台にしたシビアな難度のRPG。最後に地上に出られたときの解放感は唯一無二【今日は何の日？】",
+    "author": "カワチ; ファミ通.com",
+    "originalUrl": "https://www.famitsu.com/article/202411/23919",
+    "canonicalUrl": "https://www.famitsu.com/article/202411/23919",
+    "category": "Series history",
+    "versions": [
+      "Japanese PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A Japanese anniversary article about the November 14, 2002 release. It was posted again in 2025 and 2026.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2024-11-14",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.famitsu.com/article/202411/23919",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.famitsu.com/article/202411/23919",
+      "https://www.famitsu.com/article/202511/57413",
+      "https://www.famitsu.com/article/202611/93563"
+    ]
+  },
+  {
+    "id": "bof5-almar-ps2-codebreaker",
+    "name": "Breath of Fire V: Dragon Quarter CodeBreaker Codes (NTSC-U)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/codebreaker/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/codebreaker/",
+    "category": "Cheat code guides",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/codebreaker/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/codebreaker/"
+    ]
+  },
+  {
+    "id": "bof5-almar-ps2-controls",
+    "name": "Breath of Fire V: Dragon Quarter Controller Layout & Button Combos",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/controls/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/controls/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Button controls for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/controls/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/controls/"
+    ]
+  },
+  {
+    "id": "bof5-almar-ps2-bait-and-bombs",
+    "name": "Bait and Bombs - Breath of Fire V: Dragon Quarter",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/bait-and-bombs/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/bait-and-bombs/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/bait-and-bombs/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/bait-and-bombs/"
+    ]
+  },
+  {
+    "id": "bof5-almar-ps2-items",
+    "name": "Items - Breath of Fire V: Dragon Quarter",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/items/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/items/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/items/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/items/"
+    ]
+  },
+  {
+    "id": "bof5-almar-ps2-resistance-armor",
+    "name": "Resistance Armor - Breath of Fire V: Dragon Quarter",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/resistance-armor/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/resistance-armor/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/resistance-armor/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/resistance-armor/"
+    ]
+  },
+  {
+    "id": "bof5-4gamer-20160217110",
+    "name": "「ブレス オブ ファイア V ドラゴンクォーター」がゲームアーカイブスで配信開始",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/085/G008540/20160217110/",
+    "canonicalUrl": "https://www.4gamer.net/games/085/G008540/20160217110/",
+    "category": "Release history",
+    "versions": [
+      "Japanese PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "description": "Breath of Fire V starts on the Japanese Game Archives service.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/085/G008540/20160217110/",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/085/G008540/20160217110/"
+    ]
   }
 ]

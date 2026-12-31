@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.15 - 2026-12-31
+
+- Added 51 pictures across all six games, including story scenes that Capcom named and official artwork.
+- Added 183 resources: dated 4Gamer reports on Breath of Fire 6, Almar's Guides pages, reviews and anniversary articles.
+
 ## 0.3.14 - 2026-12-31
 
 - Added 24 RPGFan screenshots for III and IV, covering enemies, fishing, menus, combos, skills and masters.

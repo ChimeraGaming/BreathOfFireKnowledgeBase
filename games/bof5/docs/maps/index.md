@@ -10,6 +10,14 @@ The Bozos' USA `SLUS-20499 v1.00` research at `d96abd4` identifies area warp rec
 Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-catwalks -->
 
+<!-- illustration:bof5-rpgfan-nina-water -->
+![Nina stands in water. The small map reads -1566.0M.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-010.jpg)
+
+*Nina stands in water. The small map reads -1566.0M.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-nina-water -->
+
 Contents: [area identifiers](#50901), [warp records](#50902), [destination filters](#50903), [native calls](#50904), [segment consumers](#50905), [gaps](#50906).
 
 ## [50901] Area names encode a kind and index

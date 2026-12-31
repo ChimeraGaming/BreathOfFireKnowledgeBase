@@ -1144,5 +1144,755 @@
     "evidence": [
       "https://www.nintendolife.com/news/2023/04/anniversary-capcoms-breath-of-fire-series-is-30-years-old-and-we-miss-it"
     ]
+  },
+  {
+    "id": "bof1-rpgfan-gba-review",
+    "name": "Breath of Fire (GBA) Review",
+    "author": "Mike Bracken; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/review/breath-of-fire-gba/",
+    "canonicalUrl": "https://www.rpgfan.com/review/breath-of-fire-gba/",
+    "category": "Contemporary review",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A review of the Game Boy Advance version from its release period.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2002-02-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/review/breath-of-fire-gba/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/review/breath-of-fire-gba/"
+    ]
+  },
+  {
+    "id": "bof1-nintendolife-review",
+    "name": "Breath of Fire Review (Wii U eShop / SNES)",
+    "author": "Conor McMahon; Nintendo Life",
+    "originalUrl": "https://www.nintendolife.com/reviews/wiiu-eshop/breath_of_fire_snes",
+    "canonicalUrl": "https://www.nintendolife.com/reviews/wiiu-eshop/breath_of_fire_snes",
+    "category": "Player retrospective",
+    "versions": [
+      "Wii U Virtual Console release of the SNES version"
+    ],
+    "platforms": [
+      "Wii U",
+      "SNES"
+    ],
+    "description": "A 2015 review of the SNES game on Wii U.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-01-27",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendolife.com/reviews/wiiu-eshop/breath_of_fire_snes",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.nintendolife.com/reviews/wiiu-eshop/breath_of_fire_snes"
+    ]
+  },
+  {
+    "id": "bof1-rfgeneration-article",
+    "name": "RPG: Breath of Fire",
+    "author": "SirPsycho; RF Generation",
+    "originalUrl": "https://rfgeneration.com/news/rpg/Breath-of-Fire-4354.php",
+    "canonicalUrl": "https://rfgeneration.com/news/rpg/Breath-of-Fire-4354.php",
+    "category": "Player retrospective",
+    "versions": [
+      "SNES version, with Game Boy Advance notes"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "description": "A player article about the game and its versions.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2021-04-24",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rfgeneration.com/news/rpg/Breath-of-Fire-4354.php",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://rfgeneration.com/news/rpg/Breath-of-Fire-4354.php"
+    ]
+  },
+  {
+    "id": "bof1-dengeki-30-years",
+    "name": "SFC『ブレス オブ ファイア 竜の戦士』30周年。主人公の変身能力が光るカプコン初の本格RPG！",
+    "author": "ネオン; 電撃オンライン",
+    "originalUrl": "https://dengekionline.com/articles/178864/",
+    "canonicalUrl": "https://dengekionline.com/articles/178864/",
+    "category": "Series history",
+    "versions": [
+      "Japanese Super Famicom version"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A Japanese article marking 30 years since the April 3, 1993 release.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-04-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://dengekionline.com/articles/178864/",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://dengekionline.com/articles/178864/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-actionreplay",
+    "name": "Breath of Fire Action Replay Codes (USA)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/actionreplay/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/actionreplay/",
+    "category": "Cheat code guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/actionreplay/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/actionreplay/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-codebreaker",
+    "name": "Breath of Fire CodeBreaker Codes (USA)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/codebreaker/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/codebreaker/",
+    "category": "Cheat code guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/codebreaker/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/codebreaker/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-fullplaythrough-chapter2",
+    "name": "Breath of Fire Walkthrough - Chapter 2",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Part of a full walkthrough with pictures.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-controls",
+    "name": "Breath of Fire Controller Layout & Button Combos",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/controls/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/controls/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Button controls for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/controls/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/controls/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-itemlists",
+    "name": "Item Lists- Breath of Fire Guides",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/itemlists/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/itemlists/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/itemlists/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/itemlists/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-armor",
+    "name": "Armor (Part 1) - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/armor-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/armor-1/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/armor-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/armor-1/",
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/armor-2/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-enemies",
+    "name": "Enemies (Part 1) - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/enemies-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/enemies-1/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/enemies-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/enemies-1/",
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/enemies-2/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-spells",
+    "name": "Spells (Part 1) - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/spells-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/spells-1/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/spells-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/spells-1/",
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/spells-2/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-weapons",
+    "name": "Weapons (Part 1) - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/weapons-1/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/weapons-1/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/weapons-1/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/weapons-1/",
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/lists/weapons-2/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-specialkeyitemlists",
+    "name": "Special Key Items - Breath of Fire Guides",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/specialkeyitemlists/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/specialkeyitemlists/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/specialkeyitemlists/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/specialkeyitemlists/"
+    ]
+  },
+  {
+    "id": "bof1-almar-gba-weaponandarmorlists",
+    "name": "Weapon and Armor Lists - Breath of Fire Guides",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/weaponandarmorlists/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/weaponandarmorlists/",
+    "category": "Player guides",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/weaponandarmorlists/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/misc/weaponandarmorlists/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-gamegenie",
+    "name": "Breath of Fire Game Genie Codes (USA)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/gamegenie/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/gamegenie/",
+    "category": "Cheat code guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/gamegenie/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/gamegenie/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-controls",
+    "name": "Breath of Fire Controller Layout & Button Combos",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/controls/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/controls/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Button controls for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/controls/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/controls/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-armor",
+    "name": "Armor - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/armor/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/armor/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/armor/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/armor/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-enemies",
+    "name": "Enemies 1 (A-L) - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/enemies-1-a-l/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/enemies-1-a-l/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A reference list from a player guide. The list continues on 1 more page, linked as evidence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/enemies-1-a-l/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/enemies-1-a-l/",
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/enemies-2-l-z/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-items",
+    "name": "Items - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/items/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/items/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/items/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/items/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-spells",
+    "name": "Spells - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/spells/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/spells/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/spells/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/spells/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-weapons",
+    "name": "Weapons - Breath of Fire",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/weapons/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/weapons/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A reference list from a player guide.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/weapons/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/misc/lists/weapons/"
+    ]
+  },
+  {
+    "id": "bof1-almar-snes-proactionreplay",
+    "name": "Breath of Fire Pro Action Replay Codes (USA)",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/proactionreplay/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/proactionreplay/",
+    "category": "Cheat code guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Cheat device codes for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/proactionreplay/",
+    "limitations": [
+      "The codes were not tested. Codes can change or damage a save.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire/proactionreplay/"
+    ]
+  },
+  {
+    "id": "series-4gamer-20150831057",
+    "name": "「ブレス オブ ファイア」シリーズを振り返る名場面集がポータルサイトにて公開",
+    "author": "4Gamer.net",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "category": "Official announcement",
+    "versions": [
+      "Series overview"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Capcom shares scenes from the first five games and announces art prints.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-08-31",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20150831057/"
+    ]
   }
 ]

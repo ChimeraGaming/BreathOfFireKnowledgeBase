@@ -54,5 +54,21 @@
     "statusCode": 429,
     "reason": "The Internet Archive limited automated requests, so Capcom's Yasunori Mitsuda interview was not read. It was found through Dragnier's link list and can be checked later.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://rpgamer.com/review/breath-of-fire-v-dragon-quarter-review/",
+    "canonicalUrl": "https://rpgamer.com/review/breath-of-fire-v-dragon-quarter-review/",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so its three reviews of the game were not read or added.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BreathOfFireDragonQuarter",
+    "canonicalUrl": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BreathOfFireDragonQuarter",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the page was not read or added.",
+    "checkedOn": "2026-12-31"
   }
 ]

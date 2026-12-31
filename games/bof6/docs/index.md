@@ -2,6 +2,14 @@
 
 Breath of Fire VI is the series' online entry, released as **ブレス オブ ファイア 6 白竜の守護者たち**. This guide brings together its service history, documented systems and surviving references. Capcom's online service ended in September 2017. [Service history](versions/index.md).
 
+<!-- illustration:bof6-launch-artwork -->
+![Official launch artwork shows a winged woman and other characters before a green dragon.](https://www.4gamer.net/games/227/G022777/20160224059/SS/008.jpg)
+
+*Official launch artwork shows a winged woman and other characters before a green dragon.*
+
+Japanese promotional image published February 24, 2016. Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160224059/).
+<!-- /illustration:bof6-launch-artwork -->
+
 ## [60001] Guide contents
 
 | Subject | Reference |

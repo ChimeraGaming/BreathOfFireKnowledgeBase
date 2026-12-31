@@ -358,6 +358,290 @@
     ]
   },
   {
+    "id": "bof1-capcom-scene-earth-key",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/index.md",
+    "section": "10000",
+    "title": "大地の鍵入手",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/009.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene 大地の鍵入手. The message asks whether to take something like a key from the middle.",
+    "caption": "Capcom titles this scene 大地の鍵入手. The message asks whether to take something like a key from the middle.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "大地の鍵",
+      "Ryu"
+    ]
+  },
+  {
+    "id": "bof1-capcom-scene-nina-rescue",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/index.md",
+    "section": "10000",
+    "title": "ニーナのピンチを救うリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor.",
+    "caption": "Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof1-capcom-art-print",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/index.md",
+    "section": "10000",
+    "title": "Breath of Fire art print",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 596,
+    "height": 575,
+    "alt": "Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.",
+    "caption": "Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Official artwork"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-title-screen",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/index.md",
+    "section": "10000",
+    "title": "Title screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-023.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The title screen shows the Breath of Fire logo above PRESS START.",
+    "caption": "The title screen shows the Breath of Fire logo above PRESS START.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-sea-floor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10900",
+    "title": "Party on the sea floor",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The party walks between patches of coral on the sea floor.",
+    "caption": "The party walks between patches of coral on the sea floor.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Sea floor"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-desert-tents",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10900",
+    "title": "Desert settlement",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The party walks past tents and a palm-lined pond in the desert.",
+    "caption": "The party walks past tents and a palm-lined pond in the desert.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Desert settlement"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-town-bell",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10900",
+    "title": "Town with a large bell",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-016.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "A large bell stands in a garden near an INN sign and two fountains.",
+    "caption": "A large bell stands in a garden near an INN sign and two fountains.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Town",
+      "Inn",
+      "Bell"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-music-floor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10900",
+    "title": "Hall with music notes on the floor",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-012.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "Music notes are marked on the floor beside the party in a hall with flowing water.",
+    "caption": "Music notes are marked on the floor beside the party in a hall with flowing water.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Music notes"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-forest-shrine",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10900",
+    "title": "Stone building in a forest",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "A pointed stone building stands in a forest clearing.",
+    "caption": "A pointed stone building stands in a forest clearing.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Forest"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-underwater-battle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/index.md",
+    "section": "11200",
+    "title": "Battle on the sea floor",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-011.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "Four party members face three enemies on the sea floor. The battle command icons are at the bottom.",
+    "caption": "Four party members face three enemies on the sea floor. The battle command icons are at the bottom.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Battle commands",
+      "Sea floor"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-shop-counter",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/index.md",
+    "section": "11300",
+    "title": "Inside a shop",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-09.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The party stands at a shop counter with weapons and armor on the walls.",
+    "caption": "The party stands at a shop counter with weapons and armor on the walls.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "shops",
+      "locations"
+    ],
+    "subjects": [
+      "Shop counter"
+    ]
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
@@ -709,6 +993,269 @@
     ],
     "subjects": [
       "TownShip"
+    ]
+  },
+  {
+    "id": "bof2-capcom-scene-first-fusion",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/index.md",
+    "section": "20000",
+    "title": "初めての合体",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/001.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.",
+    "caption": "Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "合体",
+      "Ryu"
+    ]
+  },
+  {
+    "id": "bof2-capcom-scene-battle-show",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/index.md",
+    "section": "20000",
+    "title": "あやしげな女を追って",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.",
+    "caption": "Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "バトルショー",
+      "コルセア"
+    ]
+  },
+  {
+    "id": "bof2-capcom-art-print",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/index.md",
+    "section": "20000",
+    "title": "Breath of Fire II art print",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/012.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 599,
+    "height": 844,
+    "alt": "Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.",
+    "caption": "Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Official artwork"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-title-screen",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/index.md",
+    "section": "20000",
+    "title": "Title screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-020.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The title screen shows the Breath of Fire II logo above PRESS START.",
+    "caption": "The title screen shows the Breath of Fire II logo above PRESS START.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-town-pub",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20900",
+    "title": "Town with pub and inn signs",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The party walks behind a building with a PUB sign. An INN sign is on the next building.",
+    "caption": "The party walks behind a building with a PUB sign. An INN sign is on the next building.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Pub",
+      "Inn"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-arena-front",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20900",
+    "title": "Outside a round arena",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-011.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The party stands before the arches of a round stone arena.",
+    "caption": "The party stands before the arches of a round stone arena.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Arena"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-town-night",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20900",
+    "title": "Town at night",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "Lit windows and street lamps show in a town at night.",
+    "caption": "Lit windows and street lamps show in a town at night.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Town",
+      "Night"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-skull-status",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/status-progression.md",
+    "section": "21206",
+    "title": "Skull status mark",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-019.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "A skull replaces the level number beside GDN in the battle window.",
+    "caption": "A skull replaces the level number beside GDN in the battle window.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Status mark"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-bird-battle",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/index.md",
+    "section": "21200",
+    "title": "Battle with two bird enemies",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-06.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "Two large birds face the party. Sten lies on the ground with 3 HP.",
+    "caption": "Two large birds face the party. Sten lies on the ground with 3 HP.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Sten",
+      "Bow",
+      "Spar"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-sten-rip",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/magic-damage.md",
+    "section": "21288",
+    "title": "Sten's Rip command",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-05.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "With Sten selected, the second battle command is Rip.",
+    "caption": "With Sten selected, the second battle command is Rip.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Sten",
+      "Rip"
     ]
   },
   {
@@ -1736,6 +2283,84 @@
     ]
   },
   {
+    "id": "bof3-capcom-scene-mcneil-manor",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32400",
+    "title": "マクニール邸への侵入",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene マクニール邸への侵入. The party stands near a man sitting beside a bed.",
+    "caption": "Capcom titles this scene マクニール邸への侵入. The party stands near a man sitting beside a bed.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "マクニール邸"
+    ]
+  },
+  {
+    "id": "bof3-capcom-scene-nina-captured",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32400",
+    "title": "ニーナ捕まる",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene ニーナ捕まる. The speaker says that the princess is worth more money.",
+    "caption": "Capcom titles this scene ニーナ捕まる. The speaker says that the princess is worth more money.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Nina",
+      "バリオ",
+      "サント"
+    ]
+  },
+  {
+    "id": "bof3-capcom-art-print",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/index.md",
+    "section": "30000",
+    "title": "Breath of Fire III art print",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/013.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 599,
+    "height": 844,
+    "alt": "Official artwork of a blue-haired swordsman and a winged girl. Capcom sold it as an art print in 2015.",
+    "caption": "Official artwork of a blue-haired swordsman and a winged girl. Capcom sold it as an art print in 2015.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Official artwork"
+    ]
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",
@@ -2444,6 +3069,61 @@
     ]
   },
   {
+    "id": "bof4-capcom-scene-parts",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40000",
+    "title": "リュウとニーナの部品集め",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene リュウとニーナの部品集め. The speaker begins a line about ウインディア.",
+    "caption": "Capcom titles this scene リュウとニーナの部品集め. The speaker begins a line about ウインディア.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "ラッソ"
+    ]
+  },
+  {
+    "id": "bof4-capcom-scene-senesta",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40000",
+    "title": "セネスタの町で情報収集",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene セネスタの町で情報収集. The party listens to マーロック, whose portrait is beside the text.",
+    "caption": "Capcom titles this scene セネスタの町で情報収集. The party listens to マーロック, whose portrait is beside the text.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マーロック",
+      "セネスタ"
+    ]
+  },
+  {
     "id": "bof5-ap-command-list",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/ap-and-turns.md",
@@ -2712,6 +3392,273 @@
     "subjects": [
       "D-Counter",
       "Minimap"
+    ]
+  },
+  {
+    "id": "bof5-capcom-scene-tutorial-girl",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/index.md",
+    "section": "50000",
+    "title": "教えたガール登場！",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.",
+    "caption": "Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "教えたガール"
+    ]
+  },
+  {
+    "id": "bof5-capcom-scene-dragon",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/d-counter-events.md",
+    "section": "51280",
+    "title": "リュウの竜変身",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/007.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom uses this scene of Ryu for リュウの竜変身.",
+    "caption": "Capcom uses this scene of Ryu for リュウの竜変身.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "transformations",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-nina-water",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/maps/index.md",
+    "section": "50900",
+    "title": "Nina in the water",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-010.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "Nina stands in water. The small map reads -1566.0M.",
+    "caption": "Nina stands in water. The small map reads -1566.0M.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Minimap"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-bomb-alert",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51205",
+    "title": "Bomb beside enemies",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-012.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "A bomb lies between enemies, and red marks appear above two of them.",
+    "caption": "A bomb lies between enemies, and red marks appear above two of them.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "items"
+    ],
+    "subjects": [
+      "Bomb",
+      "Enemies"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-field-crawlers",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51205",
+    "title": "Enemies in a tunnel",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-08.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu runs between long-legged enemies. The D-Counter reads 37.70%.",
+    "caption": "Ryu runs between long-legged enemies. The D-Counter reads 37.70%.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Counter"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-lin-shooting",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51205",
+    "title": "Lin firing on the field",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-04.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "Lin fires from a raised walkway at the enemies below.",
+    "caption": "Lin fires from a raised walkway at the enemies below.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-field-strike",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/maps/interactions.md",
+    "section": "50963",
+    "title": "Ryu striking on the field",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-027.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 321,
+    "height": 242,
+    "alt": "Ryu swings a sword at an enemy while the small map stays on screen.",
+    "caption": "Ryu swings a sword at an enemy while the small map stays on screen.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Field attack"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-item-pickup",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/save-data/inventory.md",
+    "section": "51960",
+    "title": "Picking up an item",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-013.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "The Japanese message shows that one こんらんキノコ was picked up.",
+    "caption": "The Japanese message shows that one こんらんキノコ was picked up.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "こんらんキノコ",
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-nina-padama",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51200",
+    "title": "Nina casting パダーマ",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-015.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 320,
+    "height": 248,
+    "alt": "Nina casts パダーマ and flames surround an enemy.",
+    "caption": "Nina casts パダーマ and flames surround an enemy.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Nina",
+      "パダーマ"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-combo-bonus",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/ap-and-turns.md",
+    "section": "51240",
+    "title": "Combo bonus",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-017.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 320,
+    "height": 248,
+    "alt": "The battle display shows テラ＝ブレイク with a combo bonus of 40%.",
+    "caption": "The battle display shows テラ＝ブレイク with a combo bonus of 40%.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "テラ＝ブレイク",
+      "Combo"
     ]
   },
   {
@@ -3147,6 +4094,398 @@
     "subjects": [
       "クロフェ",
       "武器ショップ"
+    ]
+  },
+  {
+    "id": "bof6-promo-fishing-lure",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/fishing/index.md",
+    "section": "61703",
+    "title": "Choosing where to cast",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160204056/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The message asks where to throw the lure. Rod durability and lure count are at the top.",
+    "caption": "The message asks where to throw the lure. Rod durability and lure count are at the top.",
+    "version": "Japanese promotional image published February 4, 2016, before the service opened",
+    "credit": "Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Lure",
+      "Rod durability"
+    ]
+  },
+  {
+    "id": "bof6-promo-fishing-hook",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/fishing/index.md",
+    "section": "61703",
+    "title": "HOOK button",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160204056/SS/007.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "width": 1280,
+    "height": 720,
+    "alt": "A red mark shows a bite, and the HOOK button appears. The panel gives distance and depth.",
+    "caption": "A red mark shows a bite, and the HOOK button appears. The panel gives distance and depth.",
+    "version": "Japanese promotional image published February 4, 2016, before the service opened",
+    "credit": "Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "HOOK"
+    ]
+  },
+  {
+    "id": "bof6-promo-fishing-catch",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/fishing/index.md",
+    "section": "61703",
+    "title": "CATCH button and line tension",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160204056/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The CATCH button appears beside the line tension bar and its DANGER end.",
+    "caption": "The CATCH button appears beside the line tension bar and its DANGER end.",
+    "version": "Japanese promotional image published February 4, 2016, before the service opened",
+    "credit": "Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "CATCH",
+      "Line tension"
+    ]
+  },
+  {
+    "id": "bof6-promo-skill-connect",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/skills-and-transformation.md",
+    "section": "61212",
+    "title": "Five skill connects",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160204056/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The counter reads 5 Connect, and the text below reports a 10% rise in DP drops.",
+    "caption": "The counter reads 5 Connect, and the text below reports a 10% rise in DP drops.",
+    "version": "Japanese promotional image published February 4, 2016, before the service opened",
+    "credit": "Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Skill Connect",
+      "DP"
+    ]
+  },
+  {
+    "id": "bof6-promo-buddy-before",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/skills-and-transformation.md",
+    "section": "61212",
+    "title": "Buddy Change button",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160204056/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "width": 1084,
+    "height": 610,
+    "alt": "Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left.",
+    "caption": "Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left.",
+    "version": "Japanese promotional image published February 4, 2016, before the service opened",
+    "credit": "Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Buddy Change"
+    ]
+  },
+  {
+    "id": "bof6-promo-buddy-after",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/skills-and-transformation.md",
+    "section": "61212",
+    "title": "After a Buddy Change",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160204056/SS/012.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160204056/",
+    "width": 1084,
+    "height": 610,
+    "alt": "In the second Buddy Change picture, a different character attacks the same target.",
+    "caption": "In the second Buddy Change picture, a different character attacks the same target.",
+    "version": "Japanese promotional image published February 4, 2016, before the service opened",
+    "credit": "Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "Buddy Change"
+    ]
+  },
+  {
+    "id": "bof6-launch-artwork",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/index.md",
+    "section": "60000",
+    "title": "Launch artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224059/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "width": 700,
+    "height": 538,
+    "alt": "Official launch artwork shows a winged woman and other characters before a green dragon.",
+    "caption": "Official launch artwork shows a winged woman and other characters before a green dragon.",
+    "version": "Japanese promotional image published February 24, 2016",
+    "credit": "Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Launch artwork"
+    ]
+  },
+  {
+    "id": "bof6-story-haopu",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60102",
+    "title": "帝国収容所",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224059/SS/009.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "width": 700,
+    "height": 394,
+    "alt": "ハオプー speaks to the party at 帝国収容所 in chapter 3.",
+    "caption": "ハオプー speaks to the party at 帝国収容所 in chapter 3.",
+    "version": "Japanese promotional image published February 24, 2016",
+    "credit": "Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "ハオプー",
+      "帝国収容所"
+    ]
+  },
+  {
+    "id": "bof6-story-gilliam-village",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60102",
+    "title": "ドラグニール村",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224059/SS/013.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "width": 700,
+    "height": 394,
+    "alt": "ギリアム explains the rules of the village at ドラグニール村 in chapter 4.",
+    "caption": "ギリアム explains the rules of the village at ドラグニール村 in chapter 4.",
+    "version": "Japanese promotional image published February 24, 2016",
+    "credit": "Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "ギリアム",
+      "ドラグニール村"
+    ]
+  },
+  {
+    "id": "bof6-story-jubei-forest",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60102",
+    "title": "未明の森",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224059/SS/015.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "width": 700,
+    "height": 394,
+    "alt": "ジュウベエ asks what is happening to the village in 未明の森.",
+    "caption": "ジュウベエ asks what is happening to the village in 未明の森.",
+    "version": "Japanese promotional image published February 24, 2016",
+    "credit": "Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "ジュウベエ",
+      "未明の森"
+    ]
+  },
+  {
+    "id": "bof6-story-castle-town",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60102",
+    "title": "城下町",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224059/SS/016.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224059/",
+    "width": 700,
+    "height": 394,
+    "alt": "A boy shown as ？？？ sets a condition in 城下町. Capcom names him ヴィルヘルム.",
+    "caption": "A boy shown as ？？？ sets a condition in 城下町. Capcom names him ヴィルヘルム.",
+    "version": "Japanese promotional image published February 24, 2016",
+    "credit": "Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "ヴィルヘルム",
+      "城下町"
+    ]
+  },
+  {
+    "id": "bof6-art-masamune",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "マサムネ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160212133/SS/007.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160212133/",
+    "width": 800,
+    "height": 800,
+    "alt": "マサムネ is a swordsmith of the カマイタチ族.",
+    "caption": "マサムネ is a swordsmith of the カマイタチ族.",
+    "version": "Official promotional artwork published February 12, 2016",
+    "credit": "Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "マサムネ"
+    ]
+  },
+  {
+    "id": "bof6-art-fritz",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "フリッツ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160212133/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160212133/",
+    "width": 800,
+    "height": 800,
+    "alt": "フリッツ is the king of グランツ王国.",
+    "caption": "フリッツ is the king of グランツ王国.",
+    "version": "Official promotional artwork published February 12, 2016",
+    "credit": "Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "フリッツ"
+    ]
+  },
+  {
+    "id": "bof6-art-wilhelm",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "ヴィルヘルム",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160212133/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160212133/",
+    "width": 800,
+    "height": 800,
+    "alt": "ヴィルヘルム is a well-dressed boy who approaches the main characters in グランツ王国.",
+    "caption": "ヴィルヘルム is a well-dressed boy who approaches the main characters in グランツ王国.",
+    "version": "Official promotional artwork published February 12, 2016",
+    "credit": "Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ヴィルヘルム"
+    ]
+  },
+  {
+    "id": "bof6-art-klaus",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "クラウス",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160212133/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160212133/",
+    "width": 800,
+    "height": 800,
+    "alt": "クラウス is a knight of インシディア帝国.",
+    "caption": "クラウス is a knight of インシディア帝国.",
+    "version": "Official promotional artwork published February 12, 2016",
+    "credit": "Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "クラウス"
     ]
   },
   {

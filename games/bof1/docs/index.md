@@ -10,6 +10,38 @@ Breath of Fire I has separate Super Nintendo and Game Boy Advance implementation
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof1-capcom-portal-005 -->
 
+<!-- illustration:bof1-capcom-scene-earth-key -->
+![Capcom titles this scene 大地の鍵入手. The message asks whether to take something like a key from the middle.](https://www.4gamer.net/games/227/G022777/20150831057/SS/009.jpg)
+
+*Capcom titles this scene 大地の鍵入手. The message asks whether to take something like a key from the middle.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof1-capcom-scene-earth-key -->
+
+<!-- illustration:bof1-capcom-scene-nina-rescue -->
+![Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor.](https://www.4gamer.net/games/227/G022777/20150831057/SS/010.jpg)
+
+*Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof1-capcom-scene-nina-rescue -->
+
+<!-- illustration:bof1-capcom-art-print -->
+![Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/011.jpg)
+
+*Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof1-capcom-art-print -->
+
+<!-- illustration:bof1-rpgfan-title-screen -->
+![The title screen shows the Breath of Fire logo above PRESS START.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-023.gif)
+
+*The title screen shows the Breath of Fire logo above PRESS START.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-title-screen -->
+
 [Scope](#10001) | [Contents](#10002)
 
 ## [10001] What is covered

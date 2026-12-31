@@ -112,6 +112,14 @@ loc_024FDC calls code_024DCB once, then stores the result either to one selected
 
 [KWhazit's battle-command reference](https://kwhazit.ucoz.net/trans/BoF2/skills.html) compares Japanese and English names and discusses ordinary and shaman-induced commands. It explicitly leaves some checks and Jab's penalty uncertain. Those reports are useful player guidance but do not supply a verified global action table. The [site credits Ben Siron's Handbook](https://kwhazit.ucoz.net/trans/BoF2/index.html) for much of its technical background. The original Handbook route and another mirror retry did not return readable bodies during this check.
 
+<!-- illustration:bof2-rpgfan-sten-rip -->
+![With Sten selected, the second battle command is Rip.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-05.gif)
+
+*With Sten selected, the second battle command is Rip.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-sten-rip -->
+
 KWhazit's [magic page](https://kwhazit.ucoz.net/trans/BoF2/magic.html) separately reports resistance and spell exceptions. Its source-coordinate convention remains the [documented unresolved difference](spell-records.md#21265); no regional formula equality is assumed.
 
 ## [21289] Remaining effect questions

@@ -18,6 +18,30 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-world-map -->
 
+<!-- illustration:bof2-rpgfan-town-pub -->
+![The party walks behind a building with a PUB sign. An INN sign is on the next building.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif)
+
+*The party walks behind a building with a PUB sign. An INN sign is on the next building.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-town-pub -->
+
+<!-- illustration:bof2-rpgfan-arena-front -->
+![The party stands before the arches of a round stone arena.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-011.gif)
+
+*The party stands before the arches of a round stone arena.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-arena-front -->
+
+<!-- illustration:bof2-rpgfan-town-night -->
+![Lit windows and street lamps show in a town at night.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif)
+
+*Lit windows and street lamps show in a town at night.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-town-night -->
+
 ## [20901] Scene metadata pointers
 
 The disassembly's scene-table document identifies 768 little-endian 16-bit pointers at file `0x6CF00-0x6D500`. Their base is the **table start, `0x6CF00`**, not the start of bank 06. Its example first pointer, `0x0600`, resolves to file `0x6D500`.

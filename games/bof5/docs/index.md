@@ -10,6 +10,14 @@ Technical documentation and source references for Breath of Fire V: Dragon Quart
 Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-party-corridor -->
 
+<!-- illustration:bof5-capcom-scene-tutorial-girl -->
+![Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.](https://www.4gamer.net/games/227/G022777/20150831057/SS/008.jpg)
+
+*Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof5-capcom-scene-tutorial-girl -->
+
 ## [50001] Guide index
 
 | Subject | Start here |

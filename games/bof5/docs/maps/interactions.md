@@ -14,6 +14,14 @@ The notes place special-triangle pointer/count fields at collision block `0x007F
 
 The source reports that dungeon CROSS input away from a door can enter `plmove_attack`, which does not call `Pl_map_check`. The bot therefore treats an attack separately from the start of dialogue. Its distance checks, repeated button pulses and waiting periods are host decisions, not original interaction limits. [`talk` and walking branches][bot].
 
+<!-- illustration:bof5-rpgfan-field-strike -->
+![Ryu swings a sword at an enemy while the small map stays on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-027.jpg)
+
+*Ryu swings a sword at an enemy while the small map stays on screen.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-field-strike -->
+
 ## [50964] Remaining work
 
 The full native trigger order, height tests, triangle selection, locked-door rules and regional layouts remain open. No collision data or original executable was loaded. The [route-search budget](route-timing.md) concerns a separate enemy system.
