@@ -1769,5 +1769,131 @@
       "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-1/",
       "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-2/"
     ]
+  },
+  {
+    "id": "bof4-creative-uncut-art",
+    "name": "Breath of Fire IV Art",
+    "author": "Creative Uncut",
+    "originalUrl": "https://www.creativeuncut.com/art_breath-of-fire-4_a.html",
+    "canonicalUrl": "https://www.creativeuncut.com/art_breath-of-fire-4_a.html",
+    "category": "Community reference",
+    "versions": [
+      "Artwork gallery; individual versions vary"
+    ],
+    "platforms": [
+      "PlayStation",
+      "Windows"
+    ],
+    "description": "A gallery of official art, character art and concept art, with a title for each picture.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.creativeuncut.com/art_breath-of-fire-4_a.html",
+    "limitations": [
+      "The gallery site hosts the pictures. Capcom and the artists keep their rights.",
+      "Titles are the gallery's own. No update date was found."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.creativeuncut.com/art_breath-of-fire-4_a.html",
+      "https://www.creativeuncut.com/art_breath-of-fire-4_b.html"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-artwork",
+    "name": "Breath of Fire IV Artwork",
+    "author": "RPGFan",
+    "originalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "canonicalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "category": "Community reference",
+    "versions": [
+      "Artwork gallery; individual versions vary"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A gallery of artwork for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "limitations": [
+      "Most pictures have no title or date on the page.",
+      "Capcom and the artists keep their rights."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-ost-review",
+    "name": "Breath of Fire IV Original Soundtrack Music Review",
+    "author": "Patrick Gann; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/music-review/breath-of-fire-iv-original-soundtrack/",
+    "canonicalUrl": "https://www.rpgfan.com/music-review/breath-of-fire-iv-original-soundtrack/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Original soundtrack, CPCA-1043~4"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "A review with the track list, credits and release date of the two-disc soundtrack.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2000-12-21",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/music-review/breath-of-fire-iv-original-soundtrack/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/music-review/breath-of-fire-iv-original-soundtrack/"
+    ]
+  },
+  {
+    "id": "bof4-squareenixmusic-ost-review",
+    "name": "Breath of Fire IV Original Soundtrack :: Review by Chris",
+    "author": "Chris; Square Enix Music Online",
+    "originalUrl": "https://www.squareenixmusic.com/reviews/chris/breathfire4.shtml",
+    "canonicalUrl": "https://www.squareenixmusic.com/reviews/chris/breathfire4.shtml",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Original soundtrack"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "A review of the soundtrack album.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.squareenixmusic.com/reviews/chris/breathfire4.shtml",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "No publication date was found."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.squareenixmusic.com/reviews/chris/breathfire4.shtml"
+    ]
   }
 ]

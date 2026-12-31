@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.16 - 2026-12-31
+
+- Added 42 pictures for III, IV, V and 6, mostly character, map and scenery artwork, with new artwork sections for III, IV and V.
+- Added 14 resources: artwork galleries for all six games, soundtrack reviews, a development article and a 2026 report on the character designer.
+
 ## 0.3.15 - 2026-12-31
 
 - Added 51 pictures across all six games, including story scenes that Capcom named and official artwork.

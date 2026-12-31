@@ -14,6 +14,14 @@ These dated Japanese reports describe service systems, without recovered save fi
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-test-fellow-panel -->
 
+<!-- illustration:bof6-legend-fellow-vargas -->
+![バルガス, a レジェンドフェロー, is much larger than the other characters on the 編成 screen.](https://www.4gamer.net/games/227/G022777/20160715102/SS/012.jpg)
+
+*バルガス, a レジェンドフェロー, is much larger than the other characters on the 編成 screen.*
+
+Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
+<!-- /illustration:bof6-legend-fellow-vargas -->
+
 | Operation | Reported requirement or result |
 | --- | --- |
 | 昇級, rank up | Consume items such as training stones, Zenny and Fellows |

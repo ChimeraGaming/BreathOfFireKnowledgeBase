@@ -120,4 +120,72 @@ Modding tools must distinguish a record slot from the character ID stored in par
 
 These are decimal identifiers. Whelp's special record is not an eighth ordinary traveling companion. `FF` is the blank stored ID. A `Character` record is `0xA4` bytes, with its derived `stats` at `+0x1C` and permanent `base` at `+0x3C`. Sources: [`CharacterIndex`, `CharacterId` and assertions](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h). [Save containers](../save-data/index.md) determine how such records relate to a supplied file.
 
+## [31107] Character artwork
+
+These drawings come from RPGFan's artwork gallery.
+
+<!-- illustration:bof3-artwork-ryu -->
+![Ryu is drawn as a child and as an adult.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-010.jpg)
+
+*Ryu is drawn as a child and as an adult.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-ryu -->
+
+<!-- illustration:bof3-artwork-nina -->
+![Nina is drawn as a child and as an adult.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-007.jpg)
+
+*Nina is drawn as a child and as an adult.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-nina -->
+
+<!-- illustration:bof3-artwork-rei -->
+![Rei has a weapon in each hand.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-009.jpg)
+
+*Rei has a weapon in each hand.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-rei -->
+
+<!-- illustration:bof3-artwork-teepo -->
+![Teepo holds a sword and its scabbard.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-011.jpg)
+
+*Teepo holds a sword and its scabbard.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-teepo -->
+
+<!-- illustration:bof3-artwork-garr -->
+![Garr puts his hands together, with his wings behind him.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-004.jpg)
+
+*Garr puts his hands together, with his wings behind him.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-garr -->
+
+<!-- illustration:bof3-artwork-momo -->
+![Momo stands beside her large weapon.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-006.jpg)
+
+*Momo stands beside her large weapon.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-momo -->
+
+<!-- illustration:bof3-artwork-honey -->
+![The name Honey is written across this drawing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-005.jpg)
+
+*The name Honey is written across this drawing.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-honey -->
+
+<!-- illustration:bof3-artwork-peco -->
+![Peco is drawn from the side.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-008.jpg)
+
+*Peco is drawn from the side.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-peco -->
+
 [Combat](../combat/index.md) | [Masters](../masters/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

@@ -2,6 +2,22 @@
 
 Ryu and Fou-Lu transform through Meditate. Their dragon HP, human combatant state and summoned-dragon abilities are separate subjects. [Red Herring's form reference][forms]. The technical notes below concern the USA PlayStation source annotations at `8906ac0` and Red Herring's research at `f668731`; the Japanese player reference has its own naming and version limits.
 
+<!-- illustration:bof4-artwork-aura-dragon -->
+![This sheet of dragon sketches is headed オーラドラゴン.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon1.jpg)
+
+*This sheet of dragon sketches is headed オーラドラゴン.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-aura-dragon -->
+
+<!-- illustration:bof4-artwork-grass-dragon -->
+![This dragon sketch is headed 草ドラゴン.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ta-pu.jpg)
+
+*This dragon sketch is headed 草ドラゴン.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-grass-dragon -->
+
 Contents: [HP records](#41501), [selection](#41502), [spell tables](#41503), [Japanese reference](#41504), [open questions](#41505).
 
 ## [41501] Dragon HP has a separate record

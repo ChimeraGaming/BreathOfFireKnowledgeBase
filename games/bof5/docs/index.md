@@ -51,3 +51,23 @@ No disc image, executable, original save or protected audio was downloaded or te
 
 Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-name-entry -->
+
+## [50004] Character artwork
+
+<!-- illustration:bof5-artwork-ryu -->
+![Ryu holds a sword behind him.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-04.jpg)
+
+*Ryu holds a sword behind him.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
+<!-- /illustration:bof5-artwork-ryu -->
+
+<!-- illustration:bof5-artwork-nina -->
+![Nina has red wing-like shapes on her back.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-02.jpg)
+
+*Nina has red wing-like shapes on her back.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
+<!-- /illustration:bof5-artwork-nina -->
+
+These drawings come from RPGFan's artwork gallery.

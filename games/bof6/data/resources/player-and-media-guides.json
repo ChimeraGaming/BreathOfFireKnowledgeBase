@@ -1807,5 +1807,39 @@
     "evidence": [
       "https://www.4gamer.net/games/227/G022777/20161004039/"
     ]
+  },
+  {
+    "id": "bof6-creative-uncut-art",
+    "name": "Breath of Fire 6 Art",
+    "author": "Creative Uncut",
+    "originalUrl": "https://www.creativeuncut.com/art_breath-of-fire-6_a.html",
+    "canonicalUrl": "https://www.creativeuncut.com/art_breath-of-fire-6_a.html",
+    "category": "Community reference",
+    "versions": [
+      "Artwork gallery; individual versions vary"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "A gallery of official art, character art and concept art, with a title for each picture.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.creativeuncut.com/art_breath-of-fire-6_a.html",
+    "limitations": [
+      "The gallery site hosts the pictures. Capcom and the artists keep their rights.",
+      "Titles are the gallery's own. No update date was found."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.creativeuncut.com/art_breath-of-fire-6_a.html",
+      "https://www.creativeuncut.com/art_breath-of-fire-6_b.html"
+    ]
   }
 ]

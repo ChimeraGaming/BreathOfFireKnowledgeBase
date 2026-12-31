@@ -40,6 +40,14 @@ Existing applications and their inspection/editing boundaries are documented in 
 
 The Video Game Atlas has 26 world-map images for the PlayStation game, made by GoldFly Pudding. Most regions have a normal view and two overhead views, one marked and one unmarked. The normal views are large files of about 6 to 8 MB. Towns and dungeons are not included. [Map list at VGMaps](https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII).
 
+<!-- illustration:bof3-artwork-world-map -->
+![This map artwork shows land and sea, with clouds over parts of the edges.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-002.jpg)
+
+*This map artwork shows land and sea, with clouds over parts of the edges.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-artwork-world-map -->
+
 | Map | Map | Map |
 | --- | --- | --- |
 | [World (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-World%28Overhead%29.png) | [World (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-World%28Overhead%29%28Unmarked%29.png) | [Dauna Hills](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-DaunaHills.png) |

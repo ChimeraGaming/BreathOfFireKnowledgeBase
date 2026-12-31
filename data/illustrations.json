@@ -2361,6 +2361,231 @@
     ]
   },
   {
+    "id": "bof3-artwork-world-map",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/maps/index.md",
+    "section": "30990",
+    "title": "World map artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-002.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 445,
+    "height": 377,
+    "alt": "This map artwork shows land and sea, with clouds over parts of the edges.",
+    "caption": "This map artwork shows land and sea, with clouds over parts of the edges.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "world-maps"
+    ],
+    "subjects": [
+      "World map"
+    ]
+  },
+  {
+    "id": "bof3-artwork-ryu",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Ryu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-010.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 342,
+    "height": 437,
+    "alt": "Ryu is drawn as a child and as an adult.",
+    "caption": "Ryu is drawn as a child and as an adult.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ]
+  },
+  {
+    "id": "bof3-artwork-nina",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Nina",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-007.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 499,
+    "height": 450,
+    "alt": "Nina is drawn as a child and as an adult.",
+    "caption": "Nina is drawn as a child and as an adult.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof3-artwork-rei",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Rei",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-009.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 333,
+    "height": 500,
+    "alt": "Rei has a weapon in each hand.",
+    "caption": "Rei has a weapon in each hand.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Rei"
+    ]
+  },
+  {
+    "id": "bof3-artwork-teepo",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Teepo",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-011.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 374,
+    "height": 428,
+    "alt": "Teepo holds a sword and its scabbard.",
+    "caption": "Teepo holds a sword and its scabbard.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Teepo"
+    ]
+  },
+  {
+    "id": "bof3-artwork-garr",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Garr",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-004.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 406,
+    "height": 500,
+    "alt": "Garr puts his hands together, with his wings behind him.",
+    "caption": "Garr puts his hands together, with his wings behind him.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Garr"
+    ]
+  },
+  {
+    "id": "bof3-artwork-momo",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Momo",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-006.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 403,
+    "height": 500,
+    "alt": "Momo stands beside her large weapon.",
+    "caption": "Momo stands beside her large weapon.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Momo"
+    ]
+  },
+  {
+    "id": "bof3-artwork-honey",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Honey",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-005.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 163,
+    "height": 167,
+    "alt": "The name Honey is written across this drawing.",
+    "caption": "The name Honey is written across this drawing.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Honey"
+    ]
+  },
+  {
+    "id": "bof3-artwork-peco",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31107",
+    "title": "Peco",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-008.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "width": 380,
+    "height": 400,
+    "alt": "Peco is drawn from the side.",
+    "caption": "Peco is drawn from the side.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Peco"
+    ]
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",
@@ -3124,6 +3349,588 @@
     ]
   },
   {
+    "id": "bof4-artwork-ryu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Ryu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ryu.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 165,
+    "height": 230,
+    "alt": "Ryu shades his eyes and holds a sword.",
+    "caption": "Ryu shades his eyes and holds a sword.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ]
+  },
+  {
+    "id": "bof4-artwork-nina",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Nina",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nina.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 165,
+    "height": 230,
+    "alt": "Nina holds a staff.",
+    "caption": "Nina holds a staff.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof4-artwork-cray",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Cray",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-01.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 473,
+    "height": 692,
+    "alt": "Cray rests one hand on a large weapon.",
+    "caption": "Cray rests one hand on a large weapon.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Cray"
+    ]
+  },
+  {
+    "id": "bof4-artwork-ershin",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Ershin",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-02.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 680,
+    "height": 876,
+    "alt": "Birds fly around Ershin.",
+    "caption": "Birds fly around Ershin.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ershin"
+    ]
+  },
+  {
+    "id": "bof4-artwork-scias",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Scias",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-03.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 620,
+    "height": 906,
+    "alt": "Scias carries a sword at the waist.",
+    "caption": "Scias carries a sword at the waist.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Scias"
+    ]
+  },
+  {
+    "id": "bof4-artwork-ursula",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Ursula",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ursula.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 165,
+    "height": 230,
+    "alt": "Ursula holds a gun.",
+    "caption": "Ursula holds a gun.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ursula"
+    ]
+  },
+  {
+    "id": "bof4-artwork-foulu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Fou-Lu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-04.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 575,
+    "height": 815,
+    "alt": "Fou-Lu stands beside a large blue beast.",
+    "caption": "Fou-Lu stands beside a large blue beast.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Fou-Lu"
+    ]
+  },
+  {
+    "id": "bof4-artwork-rasso",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Rasso",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-05.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 373,
+    "height": 736,
+    "alt": "Rasso stands in a blue uniform.",
+    "caption": "Rasso stands in a blue uniform.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Rasso"
+    ]
+  },
+  {
+    "id": "bof4-artwork-yohm",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Yohm",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch10.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 297,
+    "height": 230,
+    "alt": "This sheet of Yohm sketches is headed ヨム公.",
+    "caption": "This sheet of Yohm sketches is headed ヨム公.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Yohm",
+      "ヨム公"
+    ]
+  },
+  {
+    "id": "bof4-artwork-won-qu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Won-qu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch09.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 230,
+    "height": 297,
+    "alt": "This sheet of Won-qu sketches is headed オンクー.",
+    "caption": "This sheet of Won-qu sketches is headed オンクー.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Won-qu",
+      "オンクー"
+    ]
+  },
+  {
+    "id": "bof4-artwork-soldiers",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Soldiers, Ursula and Rasso",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch11.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 297,
+    "height": 230,
+    "alt": "Two armored soldiers stand beside Ursula and Rasso.",
+    "caption": "Two armored soldiers stand beside Ursula and Rasso.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ursula",
+      "Rasso",
+      "Soldiers"
+    ]
+  },
+  {
+    "id": "bof4-artwork-senesta",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "セネスタ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch03.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 520,
+    "height": 375,
+    "alt": "This sheet of townspeople is headed セネスタ.",
+    "caption": "This sheet of townspeople is headed セネスタ.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "セネスタ"
+    ]
+  },
+  {
+    "id": "bof4-artwork-forest",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Forest artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 1024,
+    "height": 768,
+    "alt": "Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.",
+    "caption": "Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Forest artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-sand",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Sand artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-junar.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 476,
+    "height": 356,
+    "alt": "A huge creature bursts out of the sand.",
+    "caption": "A huge creature bursts out of the sand.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Sand artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-sea",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Sea artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nosto.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 334,
+    "height": 476,
+    "alt": "A tall creature rises above the water while two figures watch from the rocks.",
+    "caption": "A tall creature rises above the water while two figures watch from the rocks.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Sea artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-ship",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Ship artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ship.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 192,
+    "height": 244,
+    "alt": "This drawing shows a sailing ship.",
+    "caption": "This drawing shows a sailing ship.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Ship artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-cannon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Cannon artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-07.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 517,
+    "height": 700,
+    "alt": "A huge cannon points up from behind a gate and walls.",
+    "caption": "A huge cannon points up from behind a gate and walls.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Cannon artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-town-red",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Town drawing in red",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town1.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 366,
+    "height": 251,
+    "alt": "This town drawing uses red and brown.",
+    "caption": "This town drawing uses red and brown.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Town artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-town-stone",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Town drawing with stone walls",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town2.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 366,
+    "height": 251,
+    "alt": "Stone buildings are packed together in this town drawing.",
+    "caption": "Stone buildings are packed together in this town drawing.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Town artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-town-blue",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Town drawing in blue",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town3.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 366,
+    "height": 251,
+    "alt": "This town drawing in blue has a tall tower.",
+    "caption": "This town drawing in blue has a tall tower.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Town artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-town-green",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Town drawing with greenery",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town4.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 366,
+    "height": 251,
+    "alt": "Trees and grass surround the houses in this town drawing.",
+    "caption": "Trees and grass surround the houses in this town drawing.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Town artwork"
+    ]
+  },
+  {
+    "id": "bof4-artwork-aura-dragon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/index.md",
+    "section": "41500",
+    "title": "オーラドラゴン",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon1.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 476,
+    "height": 356,
+    "alt": "This sheet of dragon sketches is headed オーラドラゴン.",
+    "caption": "This sheet of dragon sketches is headed オーラドラゴン.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "オーラドラゴン",
+      "Aura Dragon"
+    ]
+  },
+  {
+    "id": "bof4-artwork-grass-dragon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/index.md",
+    "section": "41500",
+    "title": "草ドラゴン",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ta-pu.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 334,
+    "height": 476,
+    "alt": "This dragon sketch is headed 草ドラゴン.",
+    "caption": "This dragon sketch is headed 草ドラゴン.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "草ドラゴン",
+      "Grass Dragon"
+    ]
+  },
+  {
     "id": "bof5-ap-command-list",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/ap-and-turns.md",
@@ -3659,6 +4466,110 @@
     "subjects": [
       "テラ＝ブレイク",
       "Combo"
+    ]
+  },
+  {
+    "id": "bof5-artwork-ryu",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/index.md",
+    "section": "50004",
+    "title": "Ryu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-04.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/",
+    "width": 640,
+    "height": 973,
+    "alt": "Ryu holds a sword behind him.",
+    "caption": "Ryu holds a sword behind him.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ]
+  },
+  {
+    "id": "bof5-artwork-nina",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/index.md",
+    "section": "50004",
+    "title": "Nina",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-02.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/",
+    "width": 400,
+    "height": 943,
+    "alt": "Nina has red wing-like shapes on her back.",
+    "caption": "Nina has red wing-like shapes on her back.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof5-archives-combo",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51200",
+    "title": "Combo attack",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg",
+    "sourcePage": "https://www.4gamer.net/games/085/G008540/20160217110/",
+    "width": 320,
+    "height": 240,
+    "alt": "The combo bonus reads 20% as an attack lands.",
+    "caption": "The combo bonus reads 20% as an attack lands.",
+    "version": "Japanese promotional image published February 17, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Combo"
+    ]
+  },
+  {
+    "id": "bof5-archives-nina-battle",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51200",
+    "title": "Nina facing a horned enemy",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/085/G008540/20160217110/",
+    "width": 320,
+    "height": 240,
+    "alt": "Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.",
+    "caption": "Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.",
+    "version": "Japanese promotional image published February 17, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Nina",
+      "LV1 Attack",
+      "LV2 Attack",
+      "LV3 Attack"
     ]
   },
   {
@@ -4486,6 +5397,165 @@
     ],
     "subjects": [
       "クラウス"
+    ]
+  },
+  {
+    "id": "bof6-fishing-ruins",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/fishing/index.md",
+    "section": "61703",
+    "title": "名も無き遺跡",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160715102/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "width": 700,
+    "height": 394,
+    "alt": "Capcom names this fishing spot 名も無き遺跡. The line tension bar and CATCH button are showing.",
+    "caption": "Capcom names this fishing spot 名も無き遺跡. The line tension bar and CATCH button are showing.",
+    "version": "Japanese promotional image published July 15, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "名も無き遺跡",
+      "Line tension",
+      "CATCH"
+    ]
+  },
+  {
+    "id": "bof6-fishing-castle",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/fishing/index.md",
+    "section": "61703",
+    "title": "シュタール城",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160715102/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "width": 700,
+    "height": 394,
+    "alt": "Capcom names this fishing spot シュタール城. The message asks where to throw the lure.",
+    "caption": "Capcom names this fishing spot シュタール城. The message asks where to throw the lure.",
+    "version": "Japanese promotional image published July 15, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "シュタール城",
+      "Lure"
+    ]
+  },
+  {
+    "id": "bof6-legend-fellow-vargas",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/village/growth-and-exchange.md",
+    "section": "61821",
+    "title": "レジェンドフェロー「バルガス」",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160715102/SS/012.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "width": 700,
+    "height": 393,
+    "alt": "バルガス, a レジェンドフェロー, is much larger than the other characters on the 編成 screen.",
+    "caption": "バルガス, a レジェンドフェロー, is much larger than the other characters on the 編成 screen.",
+    "version": "Japanese promotional image published July 15, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "バルガス",
+      "レジェンドフェロー"
+    ]
+  },
+  {
+    "id": "bof6-village-contest",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/village/index.md",
+    "section": "61801",
+    "title": "共同体",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/256/G025658/20160304051/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/256/G025658/20160304051/",
+    "width": 1280,
+    "height": 720,
+    "alt": "Capcom used this village picture for a 共同体 screenshot contest. The row at the bottom holds items to place.",
+    "caption": "Capcom used this village picture for a 共同体 screenshot contest. The row at the bottom holds items to place.",
+    "version": "Japanese promotional image published March 4, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "共同体"
+    ]
+  },
+  {
+    "id": "bof6-art-hanbei",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "ハンベエ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160412038/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160412038/",
+    "width": 500,
+    "height": 400,
+    "alt": "ハンベエ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.",
+    "caption": "ハンベエ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.",
+    "version": "Japanese promotional image published April 12, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ハンベエ",
+      "カマイタチ族"
+    ]
+  },
+  {
+    "id": "bof6-art-shigezane",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "シゲザネ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160412038/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160412038/",
+    "width": 554,
+    "height": 400,
+    "alt": "シゲザネ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.",
+    "caption": "シゲザネ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.",
+    "version": "Japanese promotional image published April 12, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "シゲザネ",
+      "カマイタチ族"
     ]
   },
   {

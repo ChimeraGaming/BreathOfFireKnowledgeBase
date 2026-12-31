@@ -1718,5 +1718,161 @@
     "evidence": [
       "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/weapons/"
     ]
+  },
+  {
+    "id": "bof3-creative-uncut-art",
+    "name": "Breath of Fire III Art",
+    "author": "Creative Uncut",
+    "originalUrl": "https://www.creativeuncut.com/art_breath-of-fire-3_a.html",
+    "canonicalUrl": "https://www.creativeuncut.com/art_breath-of-fire-3_a.html",
+    "category": "Community reference",
+    "versions": [
+      "Artwork gallery; individual versions vary"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "A gallery of official art, character art and concept art, with a title for each picture.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.creativeuncut.com/art_breath-of-fire-3_a.html",
+    "limitations": [
+      "The gallery site hosts the pictures. Capcom and the artists keep their rights.",
+      "Titles are the gallery's own. No update date was found."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.creativeuncut.com/art_breath-of-fire-3_a.html"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-artwork",
+    "name": "Breath of Fire III Artwork",
+    "author": "RPGFan",
+    "originalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "canonicalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "category": "Community reference",
+    "versions": [
+      "Artwork gallery; individual versions vary"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A gallery of artwork for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/",
+    "limitations": [
+      "Most pictures have no title or date on the page.",
+      "Capcom and the artists keep their rights."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/"
+    ]
+  },
+  {
+    "id": "bof3-unseen64-concept",
+    "name": "Breath of Fire 3 [Beta Concept - Playstation]",
+    "author": "Unseen64",
+    "originalUrl": "https://www.unseen64.net/2010/10/20/breath-of-fire-3-psx-concept/",
+    "canonicalUrl": "https://www.unseen64.net/2010/10/20/breath-of-fire-3-psx-concept/",
+    "category": "Community reference",
+    "versions": [
+      "PlayStation version; development material"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "An article about early character designs and how some differ from the finished game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-10-20",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.unseen64.net/2010/10/20/breath-of-fire-3-psx-concept/",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate comes from the date in the page address."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.unseen64.net/2010/10/20/breath-of-fire-3-psx-concept/"
+    ]
+  },
+  {
+    "id": "bof3-millenium-retro",
+    "name": "Rubrique jeux rétro : Breath of Fire 3",
+    "author": "Lloyd; Millenium",
+    "originalUrl": "https://www.millenium.org/news/167591.html",
+    "canonicalUrl": "https://www.millenium.org/news/167591.html",
+    "category": "Player retrospective",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A French look back at the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-08-16",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.millenium.org/news/167591.html",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.millenium.org/news/167591.html"
+    ]
+  },
+  {
+    "id": "bof3-4gamer-yoshikawa-exhibition",
+    "name": "「ブレス オブ ファイア」シリーズのキャラデザインなどで知られる吉川達哉氏の個展が渋谷にて開催中。会場の様子とミニインタビューをお届け",
+    "author": "箭本進一; 4Gamer",
+    "originalUrl": "https://www.4gamer.net/games/991/G999110/20261016025/",
+    "canonicalUrl": "https://www.4gamer.net/games/991/G999110/20261016025/",
+    "category": "Contemporary interview",
+    "versions": [
+      "Series character designer; not about one game version"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "A Japanese report from Tatsuya Yoshikawa's October 2026 exhibition, with a short interview about the pictures and Yoshikawa's work.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2026-10-16",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/991/G999110/20261016025/",
+    "limitations": [
+      "The interview is mainly about the exhibition, not Breath of Fire III.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.4gamer.net/games/991/G999110/20261016025/"
+    ]
   }
 ]

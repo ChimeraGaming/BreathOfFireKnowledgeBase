@@ -18,6 +18,22 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-nina-padama -->
 
+<!-- illustration:bof5-archives-combo -->
+![The combo bonus reads 20% as an attack lands.](https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg)
+
+*The combo bonus reads 20% as an attack lands.*
+
+Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
+<!-- /illustration:bof5-archives-combo -->
+
+<!-- illustration:bof5-archives-nina-battle -->
+![Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.](https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg)
+
+*Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.*
+
+Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
+<!-- /illustration:bof5-archives-nina-battle -->
+
 ## [51201] D-Counter units
 
 Lucasifium's raw save table labels the stored counter in hundredths of one percent. The Bozos' runtime notes use the same units and describe a clamp ending at `10000`. Thus raw value `1` represents `0.01%`, and `10000` represents `100%`. The editor's permitted range stops at `9999`; that editing limit is not a different game-over threshold. [Save table][table]; [runtime field notes][cheats].

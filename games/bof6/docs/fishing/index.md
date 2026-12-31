@@ -58,6 +58,22 @@ Japanese promotional image published February 4, 2016, before the service opened
 Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
 <!-- /illustration:bof6-promo-fishing-catch -->
 
+<!-- illustration:bof6-fishing-ruins -->
+![Capcom names this fishing spot 名も無き遺跡. The line tension bar and CATCH button are showing.](https://www.4gamer.net/games/227/G022777/20160715102/SS/006.jpg)
+
+*Capcom names this fishing spot 名も無き遺跡. The line tension bar and CATCH button are showing.*
+
+Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
+<!-- /illustration:bof6-fishing-ruins -->
+
+<!-- illustration:bof6-fishing-castle -->
+![Capcom names this fishing spot シュタール城. The message asks where to throw the lure.](https://www.4gamer.net/games/227/G022777/20160715102/SS/008.jpg)
+
+*Capcom names this fishing spot シュタール城. The message asks where to throw the lure.*
+
+Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
+<!-- /illustration:bof6-fishing-castle -->
+
 | Stage | Reported input |
 | --- | --- |
 | Cast | Hold the cast button as the gauge rises; release at the chosen moment. |

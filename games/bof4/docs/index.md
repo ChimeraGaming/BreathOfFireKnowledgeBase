@@ -54,3 +54,179 @@ In progress. The initial survey covers inspected community source, technical not
 Source review establishes what a project implements or documents. It does not establish a successful build, a complete playthrough or compatibility with every release. The [research chapter](research/index.md) records these limits. This repository documents existing knowledge and existing tools.
 
 Use [search](search.md) for a section number, filename, address, author or project name. [Credits](credits/index.md) explain source ownership and licenses.
+
+## [40003] Character artwork
+
+These drawings come from RPGFan's artwork gallery. Names not used elsewhere in this guide follow the [Creative Uncut gallery](https://www.creativeuncut.com/art_breath-of-fire-4_a.html).
+
+<!-- illustration:bof4-artwork-ryu -->
+![Ryu shades his eyes and holds a sword.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ryu.gif)
+
+*Ryu shades his eyes and holds a sword.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-ryu -->
+
+<!-- illustration:bof4-artwork-nina -->
+![Nina holds a staff.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nina.gif)
+
+*Nina holds a staff.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-nina -->
+
+<!-- illustration:bof4-artwork-cray -->
+![Cray rests one hand on a large weapon.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-01.jpg)
+
+*Cray rests one hand on a large weapon.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-cray -->
+
+<!-- illustration:bof4-artwork-ershin -->
+![Birds fly around Ershin.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-02.jpg)
+
+*Birds fly around Ershin.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-ershin -->
+
+<!-- illustration:bof4-artwork-scias -->
+![Scias carries a sword at the waist.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-03.jpg)
+
+*Scias carries a sword at the waist.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-scias -->
+
+<!-- illustration:bof4-artwork-ursula -->
+![Ursula holds a gun.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ursula.gif)
+
+*Ursula holds a gun.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-ursula -->
+
+<!-- illustration:bof4-artwork-foulu -->
+![Fou-Lu stands beside a large blue beast.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-04.jpg)
+
+*Fou-Lu stands beside a large blue beast.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-foulu -->
+
+<!-- illustration:bof4-artwork-rasso -->
+![Rasso stands in a blue uniform.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-05.jpg)
+
+*Rasso stands in a blue uniform.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-rasso -->
+
+<!-- illustration:bof4-artwork-yohm -->
+![This sheet of Yohm sketches is headed ヨム公.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch10.gif)
+
+*This sheet of Yohm sketches is headed ヨム公.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-yohm -->
+
+<!-- illustration:bof4-artwork-won-qu -->
+![This sheet of Won-qu sketches is headed オンクー.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch09.gif)
+
+*This sheet of Won-qu sketches is headed オンクー.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-won-qu -->
+
+<!-- illustration:bof4-artwork-soldiers -->
+![Two armored soldiers stand beside Ursula and Rasso.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch11.gif)
+
+*Two armored soldiers stand beside Ursula and Rasso.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-soldiers -->
+
+<!-- illustration:bof4-artwork-senesta -->
+![This sheet of townspeople is headed セネスタ.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch03.jpg)
+
+*This sheet of townspeople is headed セネスタ.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-senesta -->
+
+## [40004] Creature and scenery artwork
+
+<!-- illustration:bof4-artwork-forest -->
+![Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg)
+
+*Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-forest -->
+
+<!-- illustration:bof4-artwork-sand -->
+![A huge creature bursts out of the sand.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-junar.jpg)
+
+*A huge creature bursts out of the sand.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-sand -->
+
+<!-- illustration:bof4-artwork-sea -->
+![A tall creature rises above the water while two figures watch from the rocks.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nosto.jpg)
+
+*A tall creature rises above the water while two figures watch from the rocks.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-sea -->
+
+<!-- illustration:bof4-artwork-ship -->
+![This drawing shows a sailing ship.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ship.gif)
+
+*This drawing shows a sailing ship.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-ship -->
+
+<!-- illustration:bof4-artwork-cannon -->
+![A huge cannon points up from behind a gate and walls.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-07.jpg)
+
+*A huge cannon points up from behind a gate and walls.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-cannon -->
+
+<!-- illustration:bof4-artwork-town-red -->
+![This town drawing uses red and brown.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town1.jpg)
+
+*This town drawing uses red and brown.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-town-red -->
+
+<!-- illustration:bof4-artwork-town-stone -->
+![Stone buildings are packed together in this town drawing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town2.jpg)
+
+*Stone buildings are packed together in this town drawing.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-town-stone -->
+
+<!-- illustration:bof4-artwork-town-blue -->
+![This town drawing in blue has a tall tower.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town3.jpg)
+
+*This town drawing in blue has a tall tower.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-town-blue -->
+
+<!-- illustration:bof4-artwork-town-green -->
+![Trees and grass surround the houses in this town drawing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town4.jpg)
+
+*Trees and grass surround the houses in this town drawing.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-artwork-town-green -->
+
+RPGFan does not title these drawings, so the captions describe only what is visible.

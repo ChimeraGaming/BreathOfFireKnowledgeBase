@@ -16,6 +16,14 @@ VI calls the player's home village the **共同体**, or community. Its document
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game image); 箭本進一 (report); 4Gamer / Aetas (publication). Capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-building-placement -->
 
+<!-- illustration:bof6-village-contest -->
+![Capcom used this village picture for a 共同体 screenshot contest. The row at the bottom holds items to place.](https://www.4gamer.net/games/256/G025658/20160304051/SS/003.jpg)
+
+*Capcom used this village picture for a 共同体 screenshot contest. The row at the bottom holds items to place.*
+
+Japanese promotional image published March 4, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/256/G025658/20160304051/).
+<!-- /illustration:bof6-village-contest -->
+
 ## [61802] Community and town lobby differ
 
 The same report distinguishes the private community hub from the **城下町** town lobby used for recruiting multiplayer parties. It describes random and friend recruitment. It does not demonstrate multiplayer access to the private village; the writer says that feature was absent from the tested version. [Original test account](https://game.watch.impress.co.jp/docs/news/721319.html).

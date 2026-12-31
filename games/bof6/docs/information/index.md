@@ -54,6 +54,22 @@ Official promotional artwork published February 12, 2016. Capcom (official game 
 Official promotional artwork published February 12, 2016. Capcom (official game art and announcement); とんみ (editor); 4Gamer / Aetas (publication and host). Artist not individually credited. [Source](https://www.4gamer.net/games/227/G022777/20160212133/).
 <!-- /illustration:bof6-art-klaus -->
 
+<!-- illustration:bof6-art-hanbei -->
+![ハンベエ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.](https://www.4gamer.net/games/227/G022777/20160412038/SS/003.jpg)
+
+*ハンベエ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.*
+
+Japanese promotional image published April 12, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160412038/).
+<!-- /illustration:bof6-art-hanbei -->
+
+<!-- illustration:bof6-art-shigezane -->
+![シゲザネ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.](https://www.4gamer.net/games/227/G022777/20160412038/SS/005.jpg)
+
+*シゲザネ is a ★5 フェロー of the カマイタチ族, shown here as a シーフ.*
+
+Japanese promotional image published April 12, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160412038/).
+<!-- /illustration:bof6-art-shigezane -->
+
 | Name | Published role |
 | --- | --- |
 | ニーナ, Nina | Winged-clan girl whose song connects to the dragon story |
