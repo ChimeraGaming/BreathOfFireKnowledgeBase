@@ -5,6 +5,7 @@ import {creditsMarkdown} from './credits.mjs';
 import {mapEditors} from './maps.mjs';
 import {otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
+import {illustrations,renderIllustrations,illustrationCredits} from './illustrations.mjs';
 import {gameCards,otherGameCards,resourceNavigation,resourceOverview} from './homepage.mjs';
 import {themeToggle} from './theme-toggle.mjs';
 import {chapterIndexHTML,sidebarChaptersHTML,compileGuide,renderPlainGuide,plainRecord,guidePages,currentChapterId} from './guide.mjs';
@@ -16,6 +17,7 @@ const games = await readJSON('data/games.json');
 const editors = await mapEditors();
 const other = await otherGames();
 const covers = await artwork(games);
+const figures = await illustrations();
 const cards = await readJSON('data/game-cards.json');
 const otherCards = await readJSON('data/other-game-cards.json');
 const groups = await readJSON('data/resource-groups.json');
@@ -32,6 +34,7 @@ const gameRoot = gameDirectory(game.id);
 const chapters = await readGameJSON('data/chapters.json',game.id);
 const releasePath = chapters.find(chapter=>localSectionNumber(chapter.id)===300&&chapter.path)?.path ?? 'releases/index.md';
 const records = await resources(game.id);
+const creditedWorks = [...records,...illustrationCredits(figures.filter(record=>record.gameId===game.id))];
 seriesResources.push(...records.map(record=>({...record,gameId:game.id,gameName:game.name})));
 const releases = await readGameJSON('data/releases/releases.json',game.id);
 const findings = await loadFindings(game.id);
@@ -65,7 +68,7 @@ function findingDirectory() {
 const changes = await fs.readFile(path.join(root,'CHANGELOG.md'),'utf8');
 const license = await fs.readFile(path.join(root,'LICENSE'),'utf8');
 const licenseLinks = `<ul><li><a href="${seriesBase}licenses/MIT.txt">MIT license - complete text</a></li><li><a href="${seriesBase}licenses/CC-BY-4.0.txt">CC BY 4.0 - complete legal text</a></li></ul>`;
-const expandHTML=page=>page.source.replace('<!-- chapters -->',chapterIndex()).replace('<!-- resources -->',resourceDirectory()).replace('<!-- releases -->',releaseDirectory()).replace('<!-- findings -->',findingDirectory()).replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',`\n\`\`\`text\n${license}\n\`\`\`\n`).replace('<!-- license-links -->',licenseLinks);
+const expandHTML=page=>renderIllustrations(page.source,figures,`${game.directory}/docs/${page.file}`).replace('<!-- chapters -->',chapterIndex()).replace('<!-- resources -->',resourceDirectory()).replace('<!-- releases -->',releaseDirectory()).replace('<!-- findings -->',findingDirectory()).replace('<!-- credits -->',creditsMarkdown(creditedWorks)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',`\n\`\`\`text\n${license}\n\`\`\`\n`).replace('<!-- license-links -->',licenseLinks);
 const completeGuide=compileGuide({pages,chapters,base,origin:site.origin,renderPage:page=>md.render(expandHTML(page),{file:page.file})});
 function gamePage({title,file,body,breadcrumb,currentFile=file,currentChapter='',complete=false,pageNavigation=''}) {
   const pageLink=(source,text,hash='')=>complete?`<a href="${completeGuide.hrefFor(source,hash)}">${e(text)}</a>`:link(source,text,hash);
@@ -77,7 +80,7 @@ function gamePage({title,file,body,breadcrumb,currentFile=file,currentChapter=''
 <main id="main" tabindex="-1"><div class="breadcrumb">${pageLink('master-index.md',game.name)} / ${e(breadcrumb)}</div>${body}${pageNavigation}</main></div>
 <footer>Original code: MIT. Original documentation: CC BY 4.0. Third-party work retains its own terms. ${pageLink('credits/index.md','Credits and license boundaries')}.</footer></body></html>`;
 }
-const indexedPages = pages.map(page=>({...page,source:page.source.replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',license).replace('<!-- license-links -->','Complete MIT and CC BY 4.0 license terms.')}));
+const indexedPages = pages.map(page=>({...page,source:page.source.replace('<!-- credits -->',creditsMarkdown(creditedWorks)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',license).replace('<!-- license-links -->','Complete MIT and CC BY 4.0 license terms.')}));
 const search = searchIndex(indexedPages,records,chapters,base);
 search.push({title:`${game.name} Complete Guide`,context:'Complete guide',url:`${base}guide.html#contents`,gameId:game.id,gameName:game.name,text:`Complete numbered guide. Contents, all chapters and detailed pages in one document. ${guidePages(pages).map(page=>page.title).join(' ')}`,summary:'Read every chapter in one page, with numbered contents and links to individual pages.'});
 // Include all structured release fields and finding identifiers in site search.
@@ -99,7 +102,7 @@ for (const page of pages) {
   await fs.writeFile(target,html);
 }
 const recordsText=rows=>rows.map(record=>`\n\`\`\`text\n${plainRecord(record)}\n\`\`\`\n`).join('\n');
-const guide=renderPlainGuide({game,site,pages,chapters,base,expandPage:page=>page.source.replace('<!-- chapters -->','').replace('<!-- resources -->',recordsText(records)).replace('<!-- releases -->',recordsText(releases)).replace('<!-- findings -->',recordsText(findings)).replace('<!-- credits -->',creditsMarkdown(records)).replace('<!-- changelog -->',changes).replace('<!-- license-scope -->',`\n\`\`\`text\n${license}\n\`\`\`\n`).replace('<!-- license-links -->',`Full license texts: ${site.origin}${seriesBase}licenses/MIT.txt; ${site.origin}${seriesBase}licenses/CC-BY-4.0.txt`)});
+const guide=renderPlainGuide({game,site,pages,chapters,base,expandPage:page=>page.source.replace('<!-- chapters -->','').replace('<!-- resources -->',recordsText(records)).replace('<!-- releases -->',recordsText(releases)).replace('<!-- findings -->',recordsText(findings)).replace('<!-- credits -->',creditsMarkdown(creditedWorks)).replace('<!-- changelog -->',changes).replace('<!-- license-scope -->',`\n\`\`\`text\n${license}\n\`\`\`\n`).replace('<!-- license-links -->',`Full license texts: ${site.origin}${seriesBase}licenses/MIT.txt; ${site.origin}${seriesBase}licenses/CC-BY-4.0.txt`)});
 const fullBody=`<header class="guide-header"><h1 id="guide-title">${e(game.name)} Complete Guide</h1><p class="guide-meta">Version ${site.version} / Updated ${site.updated} UTC / ${e(site.maintainer)}</p><p class="guide-options">All chapters and detailed pages in one document. Use the contents or your browser's Find command to jump to a section number. <a href="${base}guide.txt">Plain-text guide</a></p></header>${completeGuide.contents}<aside class="guide-scope" aria-label="Guide scope and numbering">${completeGuide.context}</aside>${completeGuide.sections}`;
 await fs.writeFile(path.join(gameOut,'guide.html'),gamePage({title:'Complete Guide',file:'guide.html',body:fullBody,breadcrumb:'Complete guide',complete:true,pageNavigation:'<nav class="page-navigation" aria-label="Page navigation"><a href="#contents">Back to contents</a><a href="#guide-title">Back to top</a></nav>'}));
 await fs.writeFile(path.join(gameOut,'search-index.json'),JSON.stringify(search));
@@ -130,7 +133,7 @@ const artSource=await fs.readFile(path.join(root,'docs/artwork.md'),'utf8');
 await fs.writeFile(path.join(out,'artwork.html'),seriesPage('Artwork Sources',markdown(seriesBase,site.repository,'docs').render(artSource,{file:'artwork.md'}),'artwork.html'));
 siteSearch.push(...searchIndex([{file:'artwork.md',source:artSource,title:'Artwork Sources'}],[],[],seriesBase).map(entry=>({...entry,context:'Artwork / '+entry.context})));
 const otherSource=await fs.readFile(path.join(root,'docs/other-games.md'),'utf8');
-await fs.writeFile(path.join(out,'other-games.html'),seriesPage('Other official Breath of Fire games',markdown(seriesBase,site.repository,'docs').render(otherSource,{file:'other-games.md'}),'other-games.html'));
+await fs.writeFile(path.join(out,'other-games.html'),seriesPage('Other official Breath of Fire games',markdown(seriesBase,site.repository,'docs').render(renderIllustrations(otherSource,figures,'docs/other-games.md'),{file:'other-games.md'}),'other-games.html'));
 siteSearch.push(...otherGameSearch(otherSource,other,seriesBase));
 await fs.writeFile(path.join(out,'search.html'),seriesPage('Search',`<h1>Search the knowledge base</h1><p>Search all published guides, source records and research findings. Choose a game to narrow the results.</p>${searchForm()}<p><a href="${seriesBase}index.html#games">Browse the game guides</a></p>`,'search.html'));
 siteSearch.push({title:site.name,context:'Website',url:`${seriesBase}index.html`,text:'Technical notes, community projects, source references and credits for the Breath of Fire series.'});

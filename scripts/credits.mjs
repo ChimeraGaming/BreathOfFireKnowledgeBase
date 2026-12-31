@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {root,allResources,readJSON} from './lib.mjs';
 import {otherGames} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
+import {illustrations,illustrationCredits} from './illustrations.mjs';
 
 export const CREDIT_START='<!-- credits:start -->';
 export const CREDIT_END='<!-- credits:end -->';
@@ -32,6 +33,7 @@ export async function syncReadmeCredits({check=false}={}){
   const extra=other.flatMap(game=>game.sources.map((source,index)=>({id:`other-${game.id}-${index}`,name:source.title,author:source.credit,canonicalUrl:source.url})));
   const games=await readJSON('data/games.json'),regions={japanese:'Japanese','north-american':'North American',european:'European'};
   extra.push(...(await artwork(games)).map(record=>({id:`art-${record.gameId}-${record.region}`,name:`${[...games,...other].find(game=>game.id===record.gameId).name}: ${regions[record.region]} artwork reference`,author:record.credit,canonicalUrl:record.sourcePage})));
+  extra.push(...illustrationCredits(await illustrations()));
   const filename=path.join(root,'README.md'),current=await fs.readFile(filename,'utf8'),expected=replaceCredits(current,[...await allResources(),...extra]);
   if(current===expected)return true;
   if(check)return false;

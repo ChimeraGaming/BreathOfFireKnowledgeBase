@@ -2,6 +2,14 @@
 
 plaught-armor's USA `SLUS_013.24` source at `8906ac0` documents the original SGAMEN records and supplies a hand-ported menu tick. The addresses below are that source's mapped game-memory view. Its replacement behavior is not an independently traced retail instruction listing. [Menu notes][notes], [replacement and constants][camp].
 
+<!-- illustration:bof4-yorae-camp-menu-bitmap -->
+![The camp menu lists commands on the left, three front-party records and reserve portraits on the right.](https://raw.githubusercontent.com/richenberg/yorae-breath-of-fire-iv-recomp/29f69709d26aded086490e8cd7bb897784107df8/site/shots/menu-off.webp)
+
+*The camp menu puts commands beside front-party records and reserve portraits. This Yorae comparison image uses bitmap lettering; it does not prove a formation change was saved.*
+
+Yorae native project at 29f6970, based on USA SLUS-01324; project display. Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named. [Source](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L541-L547).
+<!-- /illustration:bof4-yorae-camp-menu-bitmap -->
+
 ## [40621] Commands and records have different fields
 
 SGAMEN is overlay `0x11`, loaded at `0x801AA000`; the replaced tick is `0x801AA28C`. Its seven original commands retain numbers 0-6: Item, Special, Equip, Status, Change, Setting and Save. Added Masters/Journal commands open host panels instead. [Command enum and overview][camp].

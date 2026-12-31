@@ -8,6 +8,14 @@ Two inspected projects target different original machines. Their upstream platfo
 
 [rages4calm's BreathOfFireSNESRecomp](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/README.md) uses RetroPortingToolKit's snesrecomp and requires the user's USA SNES image. It advertises Windows, Linux and Android, plus optional widescreen, gameplay changes and user-supplied patches.
 
+<!-- illustration:bof1-native-bestiary -->
+![The Field Guide bestiary lists enemies and shows selected Frogr statistics and encounter information.](https://raw.githubusercontent.com/rages4calm/BreathOfFireSNESRecomp/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/images/field-guide-bestiary.png)
+
+*The native Field Guide can also present enemy records. Its displayed statistics and encounter notes belong to this project interface.*
+
+USA SNES-based native project at 492eeec; added interface. Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named. [Source](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/README.md#screenshots).
+<!-- /illustration:bof1-native-bestiary -->
+
 Its generated code is not a complete replacement for the console execution model. In the [recompiler contract](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/README.md), `emit=false` retains an interpreted boundary; `emit=true` requests analysis, and only proven-safe instruction variants become native code. The [generation configuration](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/generate.toml) enables instruction blocks, region-paced execution and AOT resume. Do not describe this as every instruction running natively.
 
 The [movement reference](../maps/movement.md) gives one concrete boundary: optional hold-B running redirects an original doubled-speed path, while a separate host hook keeps followers aligned. That option is not an original SNES controller feature.

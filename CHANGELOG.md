@@ -2,6 +2,14 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.9 - 2026-12-31
+
+- Added 24 captioned images across the six main games and five official mobile titles.
+- Illustrated village management, fishing, reward messages, stamp cards, battle displays and community-project interfaces.
+- Kept pictured versions, original image rights, source links and individual credits beside each figure.
+- Added responsive figures, full-image links and a source fallback when an image is unavailable.
+- Kept image descriptions and links in the complete text guides and synchronized the GitHub captions.
+
 ## 0.3.8 - 2026-12-31
 
 - Added III's live map patches, coordinate origins and moving-gate examples.

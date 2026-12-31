@@ -2,6 +2,14 @@
 
 The Bozos' USA `SLUS-20499 v1.00` source identifies the live AP records and the battle work used while moving and acting. Xythar Darkmoon's preserved review supplies a separate player account of movement preview. The cited fragments do not supply a complete integer distance-to-AP formula.
 
+<!-- illustration:bof5-ap-command-list -->
+![Ryu attacks while the command list shows AP costs and a combo bonus beneath the party HUD.](https://blog.ja.playstation.com/tachyon/sites/7/2016/02/20160217-bof-03.jpg)
+
+*The command list displays AP costs while the party HUD remains visible. The publication image uses 999 statistics; these do not establish normal values or caps.*
+
+Japanese promotional image published February 17, 2016; capture build unidentified. Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named. [Source](https://blog.ja.playstation.com/2016/02/17/20160217-bof/).
+<!-- /illustration:bof5-ap-command-list -->
+
 ## [51241] Current AP is not the only AP value
 
 The source distinguishes these EE locations:

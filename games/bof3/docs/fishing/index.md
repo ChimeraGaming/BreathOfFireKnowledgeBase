@@ -8,6 +8,14 @@ The [source mechanics](mechanics.md) cover rods, casting, lure techniques, bite 
 
 Enter a world-map fishing spot with a rod and lure. Use the fishing screen's built-in GUIDE for casting and reeling controls. Rods differ in casting behavior and the reeling cursor; lures differ in movement and which fish they attract. A compatible lure matters as much as casting distance.
 
+<!-- illustration:bof3-casting-gauge -->
+![Ryu holds a fishing rod beside the water, above a casting-power meter and distance readout.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP6qRyTzQO-qLK7Z16TUkQ_WzMG140eiO8sb2WpftB6tAhBE_i_22LwiYdbjF78TUcD_pt7Tu7xHQmTuc9DUf1NCtOl2Cz8_5R3un99KLSROYNkZ1rhfb_xLlzIVaMuYLYyhVSiFNJmPOoiwlVqlwlRdAdsIPFX3stMeg1l1-H7PtrtyNNlvGmF1BE/s1440/ULES00193_01154.jpg)
+
+*The casting-power meter and distance readout sit below the fishing scene. They are separate from the controls used after a fish bites.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html).
+<!-- /illustration:bof3-casting-gauge -->
+
 When a fish is hooked, keep the reeling cursor touching the fish's cursor while reeling. Failure can cost the lure. Different species respond to different lure families. Coins attract Manillo, whose catches open trade shops. Sources: [RRPG's fishing guide](https://rrpg.jp/breath_of_fire_3/fishing.html), [technical catching notes](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md).
 
 ## [31702] Ranks
@@ -37,6 +45,14 @@ RPG Soluce's PAL guide prints 200 for the third rank and 600 for the fourth, rat
 ## [31703] How the score is calculated
 
 The recorded best catch for a species determines its contribution. Repeating a smaller catch does not add another complete catch score. In the inspected source, each species has a size limit `L` and a maximum score `M`. For a positive saved catch size `s`:
+
+<!-- illustration:bof3-fish-record -->
+![The Data tab displays an Octopus record, its points, the total score and Rodmaster rank.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI0dPyg5723LN9zLi_x6CN_CWe-lCbYXy4E0L2V-w9MUe0zwE-2tNEGtKJ6094ZbfImON7Z5DB5lXWKHmUN4qmIgrlUTTrobiUlUkzWnOb7wWPkhqz2Gl__xXUVSEuwtNXRBTLFKKG0WgG6iOo3d-ppa-VWpW1-ATF5XtWF_i6iKofIctvLiTuScle/s1440/ULES00193_01118.jpg)
+
+*The Data page shows a species record alongside the running point total and rank. This example displays Octopus and the Rodmaster label.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html).
+<!-- /illustration:bof3-fish-record -->
 
 ```text
 if s >= L:

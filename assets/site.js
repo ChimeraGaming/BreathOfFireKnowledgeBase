@@ -1,5 +1,15 @@
 const script = document.querySelector('script[data-base]');
 const base = script.dataset.base;
+function illustrationFailed(img){
+  const link=img.closest('.guide-image');
+  if(!link)return;
+  const note=document.createElement('p');
+  note.className='figure-unavailable';
+  note.textContent='Image unavailable. Open the source below.';
+  link.replaceWith(note);
+}
+document.addEventListener('error',event=>{if(event.target.tagName==='IMG'&&event.target.closest('.guide-figure'))illustrationFailed(event.target);},true);
+for(const img of document.querySelectorAll('.guide-figure img'))if(img.complete&&!img.naturalWidth)illustrationFailed(img);
 function revealAnchorDetails(){
   let target;
   try{

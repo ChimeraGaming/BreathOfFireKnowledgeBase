@@ -1,6 +1,14 @@
 # [40400] Native Ports and Recompilations
 
-Two inspected community projects translate the US PlayStation game's MIPS instructions ahead of time. Both retain recreated PlayStation hardware around the translated code. They are distinct from Capcom's [official Windows releases](../releases/index.md).
+The two projects compared below translate the US PlayStation game's MIPS instructions ahead of time. Both retain recreated PlayStation hardware around the translated code. They are distinct from Capcom's [official Windows releases](../releases/index.md). The related Yorae fork is also covered under [field-editor support](../maps/index.md#40906).
+
+<!-- illustration:bof4-yorae-battle-hud -->
+![Nina faces two Eye Goo enemies, with a redrawn HP/AP display near her feet.](https://raw.githubusercontent.com/richenberg/yorae-breath-of-fire-iv-recomp/29f69709d26aded086490e8cd7bb897784107df8/site/shots/battle.webp)
+
+*Yorae's battle screenshot shows its redrawn HUD over the field. It illustrates this native project's display, rather than a retail PlayStation capture.*
+
+Yorae native project at 29f6970, based on USA SLUS-01324; project display. Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named. [Source](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L533-L537).
+<!-- /illustration:bof4-yorae-battle-hud -->
 
 ## [40401] Project comparison
 

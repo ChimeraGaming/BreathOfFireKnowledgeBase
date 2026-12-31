@@ -6,6 +6,14 @@ The D-Counter, D-Ratio, Party XP and individual character levels describe differ
 
 Lucasifium's raw save table labels the stored counter in hundredths of one percent. The Bozos' runtime notes use the same units and describe a clamp ending at `10000`. Thus raw value `1` represents `0.01%`, and `10000` represents `100%`. The editor's permitted range stops at `9999`; that editing limit is not a different game-over threshold. [Save table][table]; [runtime field notes][cheats].
 
+<!-- illustration:bof5-battle-hud -->
+![Nina casts lightning while the party HP/AP bars and the D-Counter remain at the top of the screen.](https://blog.ja.playstation.com/tachyon/sites/7/2016/02/20160217-bof-05.jpg)
+
+*The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.*
+
+Japanese promotional image published February 17, 2016; capture build unidentified. Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named. [Source](https://blog.ja.playstation.com/2016/02/17/20160217-bof/).
+<!-- /illustration:bof5-battle-hud -->
+
 Director Makoto Ikehara describes ordinary walking as a small contribution and says the counter keeps rising during normal play. A native port's freeze/reset cheat is an added feature, not an original resource-recovery mechanic. [Developer interview][interview]; [port options][port].
 
 [Counter events and dragon actions](d-counter-events.md) compare selected turn/frame observations, action reports and differing walking estimates, with their source and version limits.

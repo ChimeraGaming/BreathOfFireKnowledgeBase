@@ -2,6 +2,14 @@
 
 This chapter compares existing source readers for USA SNES and USA GBA ABFE revision 0. Their addresses and layouts remain separate. No original map data was extracted or rendered for this guide.
 
+<!-- illustration:bof1-native-automap -->
+![The native Field Guide overlays a dungeon map, a key and counters for exits and chests.](https://raw.githubusercontent.com/rages4calm/BreathOfFireSNESRecomp/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/images/field-guide-map.png)
+
+*rages4calm's native project adds this Field Guide automap. It shows the project's map view, not an original SNES menu or a map editor.*
+
+USA SNES-based native project at 492eeec; added interface. Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named. [Source](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/README.md#screenshots).
+<!-- /illustration:bof1-native-automap -->
+
 Contents: [SNES layers](#10901), [walk attributes](#10902), [doors and flags](#10903), [GBA tables](#10904), [GBA pickups](#10905), [live state](#10906).
 
 ## [10901] SNES shared sheet and layers

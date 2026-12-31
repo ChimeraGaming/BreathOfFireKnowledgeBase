@@ -8,6 +8,14 @@ The sources below cover five official Japanese mobile titles. Current download a
 
 A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003 through DoCoMo's i-mode, J-Phone's J-Sky and au's EZweb services. The contemporary report names endless and elimination modes. [Launch report by 北村孝和, GAME Watch](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
 
+<!-- illustration:mobile-daifugo-cards -->
+![Cards, opponent portraits and a turn message occupy the small Daifugō play screen.](https://game.watch.impress.co.jp/docs/20030804/cap03.gif)
+
+*The play screen shows the hand, opponents and current turn message. The report identifies its screenshots as i-mode images.*
+
+Japanese i-mode image published August 4, 2003. Capcom (game image); 北村孝和 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
+<!-- /illustration:mobile-daifugo-cards -->
+
 A June 2004 official trial report uses the later Vodafone live! branding alongside i-mode and EZweb. That carrier-name change does not create another game entry. [Trial report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
 
 That June 1-30 trial allowed **one match** and imposed a launch-count restriction whose numeric limit is not specified in the report. These are trial limits, separate from the paid game's endless/elimination modes. The later V-app 256K and handset details in the article concern Dino Crisis, not Daifugō. [Trial-specific paragraph](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
@@ -26,6 +34,14 @@ AppGet's i-appli entry `No.029338` gives April 17, 2006 for both its distributio
 
 A standalone fishing game. Capcom's preserved product page describes 34 fish species, Manillo trading and collection records, and lists a DoCoMo version. The March 25, 2010 archive capture and the page's copyright year do not establish its original launch date. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325172524id_/http://www.capcom.co.jp/keitai/sport/sport08.html).
 
+<!-- illustration:mobile-fishing-systems -->
+![Three screens show fishing, a caught fish and a Manillo shop menu.](https://image.itmedia.co.jp/mobile/articles/0510/14/ms_emic1.jpg)
+
+*The original strip puts fishing, a catch result and Manillo trading side by side. It belongs to the later BREW release covered by ITmedia.*
+
+Japanese au EZweb / BREW image published October 14, 2005. Capcom (game images); ITmedia Mobile (report and publication). Capturer not named. [Source](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
+<!-- /illustration:mobile-fishing-systems -->
+
 The December 1, 2004 GAME Watch digest records a Vodafone release. ITmedia separately reports an au EZweb/BREW release on October 13, 2005. The 2005 date therefore belongs to that carrier version, not the first confirmed appearance of the game. An initial i-mode launch day is not established by these sources. [2004 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200412.htm), [BREW launch report, ITmedia Mobile](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
 
 ### BREW handset scope
@@ -43,6 +59,14 @@ An unsigned February 6, 2006 review identifies the handset as **A5503SA** and re
 **English gloss:** The Sword of Fire and the Magic of Wind
 
 A new action RPG episode in which Ryu and Nina explore five dungeons. The November 1, 2007 GAME Watch digest records its i-mode release; Inside's same-day coverage describes the new story and switching between the two characters. [2007 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200711.htm), [contemporary release coverage, Inside](https://www.inside-games.jp/article/2007/11/01/24711.html).
+
+<!-- illustration:mobile-hono-combat -->
+![Ryu fights on a stone floor with character portraits, HP and AP beneath the action.](https://www.inside-games.jp/imgs/zoom/18673.jpg)
+
+*Field combat keeps the character HP/AP displays below the action. This is the Honō gallery image, separate from neighboring games in the article.*
+
+Japanese DoCoMo i-mode image published November 1, 2007. Capcom (game image); 階堂 綾野 (report); Inside / IID (publication). Capturer not named. [Source](https://www.inside-games.jp/article/img/2007/11/01/24711/18673.html).
+<!-- /illustration:mobile-hono-combat -->
 
 Capcom's March 25, 2010 archived catalogue separately lists DoCoMo, au and SoftBank versions. It distinguishes monthly DoCoMo access from per-download au/SoftBank pricing. Exact initial au and SoftBank release days remain unchecked; their copyright years are not used as release dates. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325165049id_/http://www.capcom.co.jp/keitai/action/action37.html).
 
@@ -72,6 +96,14 @@ The report also says assigning a companion can trigger events. Its separate sect
 
 A sequel to the mobile action RPG, adding fairy-town development alongside dungeon exploration. Capcom released it for i-mode on November 4, 2008, with FOMA 703i/903i-series and later compatibility subject to exclusions. GAME Watch's review identifies Capcom as developer and distributor. [Launch report by 滝沢修](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review by 日高文典](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
 
+<!-- illustration:mobile-yosei-village -->
+![Buildings, paths and small fairies occupy an isometric village layout.](https://game.watch.impress.co.jp/docs/20081104/bof02.jpg)
+
+*The village view shows buildings arranged around paths. The image illustrates the town layout, without establishing the grid dimensions or building rules.*
+
+Japanese i-mode / FOMA image published November 4, 2008. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof02.htm).
+<!-- /illustration:mobile-yosei-village -->
+
 The May 21, 2009 GAME Watch digest separately records its EZweb release. This later carrier edition is kept under the same title. [2009 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digests/169814.html).
 
 ### Controls and village systems
@@ -97,6 +129,14 @@ The launch story summary refers to eight Fairy Stones; the review describes ten.
 **English gloss:** The Great Tree of Memory
 
 Capcom's third IV mobile action RPG was announced for i-mode, with May 2, 2011 as its scheduled distribution date. The story concerns restoring a withered world tree by recovering its gems. [April 28 report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/news/443123.html), [April 29 report by D, Inside](https://www.inside-games.jp/article/2011/04/29/48837.html).
+
+<!-- illustration:mobile-kioku-equipment -->
+![An equipment ring appears beside Ryu, with before-and-after statistics and item effects below.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/20.jpg)
+
+*The equipment screen compares statistics while a ring is selected. The screenshot accompanies the announcement, not a verified capture of the later service.*
+
+Japanese i-mode announcement image published April 28, 2011. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
+<!-- /illustration:mobile-kioku-equipment -->
 
 The contemporary articles also cover other Capcom releases. Their Flash and three-carrier descriptions concern those neighboring games; the GAME Watch report specifically identifies this title as an i-mode action RPG. A post-launch catalogue, exact handset list, client revision, controls and data formats remain to be checked. The scheduled day is retained as an announcement, rather than a verified client-release timestamp.
 

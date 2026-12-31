@@ -2,6 +2,14 @@
 
 Gift rewards use each worker's saved battle anchor. These notes extend the [short gift summary](mechanics.md#31829) with its full threshold table and surrounding callers. Source scope: Raúl Correia and contributors' USA PlayStation `SLUS-00422` reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. No original game or save was run.
 
+<!-- illustration:bof3-village-reward -->
+![A fairy stands beside the party while a message reads You got a Life Shard.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5HW6587l8fBbfq1xxTcxn2lEBc6wPt37NdTYn_8-Q1YWA_IiXq5OStc0x3TRbEYNNARG0Sb35VehBQuoX-Jsb3LQFiR8IrEBG05hfACbB5G4f0lCh3cO_7KUFpJxJ5dn29mIKzpFD34ZjNZS3gvdI7tgQea6CTsdJn4q_ftti_lKF6SBN4uVc9B1a/s1440/ULES00193_01085.jpg)
+
+*The message confirms that a Life Shard was received. It does not show the saved counter or reward-selection calculation.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-village-reward -->
+
 [Counting](#31804) | [Reward windows](#31805) | [Worker anchors](#31806) | [Inventory failure](#31807) | [Data and checks](#31808) | [Community comparison](#31809) | [Gaps](#31810)
 
 ## [31804] The counter advances on battle entry

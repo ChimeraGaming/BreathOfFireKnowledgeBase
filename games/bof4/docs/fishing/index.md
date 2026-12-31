@@ -28,6 +28,14 @@ These are the guide's Japanese names and values, not internal IDs or binary offs
 
 RPG Soluce distinguishes blue Manillo's fish barter from orange Manillo's Zenny shops. Barter awards stamps; twenty fill a card. Completed cards buy separate rewards, such as Magic Shard for three cards or Render for 99, with 99 cards the stated possession limit. These units are separate from fish-record points. [Manillo guide][manillo].
 
+<!-- illustration:bof4-manillo-stamp-card -->
+![A Manillo Shop card has twenty numbered stamp spaces, with a stamp in the first position.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/manillo2.jpg)
+
+*The stamp card has twenty numbered spaces. Stamps and completed cards use different units from fish-record points.*
+
+RPG Soluce PAL guide image; exact capture build unidentified. Capcom (game image); Delldongo and Tennee (guide); RPG Soluce (publication), Ikoula (hosting credit). Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm).
+<!-- /illustration:bof4-manillo-stamp-card -->
+
 The same page suggests GOG stamp awards may differ, without naming a build or comparison method. Keep that as an unresolved guide claim. No regional stamp change or current Windows behavior is established here.
 
 ## [41705] Remaining technical gaps

@@ -2,6 +2,14 @@
 
 Breath of Fire I has separate Super Nintendo and Game Boy Advance implementations. This guide brings together existing technical research, tools, patches and player references. Initial source review: 30 December 2026.
 
+<!-- illustration:bof1-capcom-portal-005 -->
+![A Japanese dialogue box appears below characters in a red stone interior.](https://www.4gamer.net/games/227/G022777/20150813040/SS/005.jpg)
+
+*Field characters, room tiles and a dialogue window share the screen. This publisher image introduces the original game's appearance.*
+
+Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
+<!-- /illustration:bof1-capcom-portal-005 -->
+
 [Scope](#10001) | [Contents](#10002)
 
 ## [10001] What is covered

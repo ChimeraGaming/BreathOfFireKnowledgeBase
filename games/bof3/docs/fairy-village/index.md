@@ -2,6 +2,14 @@
 
 This chapter brings together existing Fairy Village research, source code, save layouts and player references. It explains how the system works in Breath of Fire III and credits the projects that documented it.
 
+<!-- illustration:bof3-village-assignment -->
+![The village board shows waiting fairies, work areas and a selected worker named Melon.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDpXYjSalla6ok7EzwbtE-aYLphvP5FYhKX_sDn6epNUV1dRF1iUqt7l9JbnLO1qHJZ7VS3YCStLvER8srnPk1PzBkPSNDYa4t9JbRYVxOlgir_ZvA_KbssCW9bSXjBkPB5GrFKUUxSkArZlD9dXp1DuhaaiwQRF2-0B3_FMDYHpnwRFUpYL7tPQXx/s1440/ULES00193_01077.jpg)
+
+*The assignment board puts workers, rooms and clearing/building jobs on one screen. Selecting a worker also exposes its colored stat bars.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-village-assignment -->
+
 ## [31801] Existing implementation
 
 The decompilation exposes `include/game/fairy.h` and `src/overlays/commu/commu00/00/` files named `fairy_village.c`, `fairy_jobs.c`, and `fairy_events.c`. Review those sources alongside the upstream wiki. Exact pinned references and scope are in the [technical audit](../research/technical-audit.md).

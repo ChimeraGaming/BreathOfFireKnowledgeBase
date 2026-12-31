@@ -8,6 +8,7 @@ import {syncReadmeCredits} from './credits.mjs';
 import {syncMapEditors} from './maps.mjs';
 import {syncOtherGames,otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
+import {syncIllustrations} from './illustrations.mjs';
 import {SECTION_ID_PATTERN,sectionId,sectionBase,chapterId,gameSectionBase} from './sections.mjs';
 
 export function isCalendarDate(value) {
@@ -299,6 +300,8 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   let officialGames=[];
   try{officialGames=await otherGames();}catch(error){errors.push(`Other official game records: ${error.message}`);}
   try{await artwork(games);}catch(error){errors.push(`Artwork: ${error.message}`);}
+  try{if(!await syncIllustrations({check:true}))errors.push('Guide images or image credits are out of date. Run npm run illustrations.');}
+  catch(error){errors.push(`Guide images: ${error.message}`);}
   try{if(!await syncMapEditors({check:true}))errors.push('README map editors are out of date. Run npm run maps.');}
   catch(error){errors.push(`Map editor index: ${error.message}`);}
   try{if(!await syncOtherGames({check:true}))errors.push('README other official games are out of date. Run npm run other-games.');}

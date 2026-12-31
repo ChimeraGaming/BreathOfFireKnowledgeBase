@@ -6,6 +6,14 @@ Contents: [project and input](#20401), [native coverage](#20402), [build and lic
 
 The inspected project uses generated game code with a C/C++ host and a remaining interpreter path. Its source documents Windows, Linux and Android support. Release `v0.5.15`, published 2026-12-29, lists a Windows x64 ZIP and checksum; this review did not download the binary or establish equivalent release assets for the other platforms. [README](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md), [release](https://github.com/rages4calm/BreathOfFire2SNESRecomp/releases/tag/v0.5.15).
 
+<!-- illustration:bof2-native-automap -->
+![The native map guide shows Coursair, visited places and menu tabs for other guide subjects.](https://raw.githubusercontent.com/rages4calm/BreathOfFire2SNESRecomp/f4035f30dba55866272335673f8f31c3c562329c/docs/images/guide_map.png)
+
+*The native project's guide view shows Coursair and a visited-place list. This interface was added by the project; it is not a map editor.*
+
+USA SNES-based native project at f4035f3; added interface. Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named. [Source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md#field-guide).
+<!-- /illustration:bof2-native-automap -->
+
 It requires a plain USA SNES image with the [documented identity](../releases/index.md#20302). It is distinct from the GBA executable and from a source-matching disassembly. The host contract and build files explicitly integrate the recompilation framework, generated code, runtime and SDL support. [Host contract](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/host_contract.c), [CMake](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/CMakeLists.txt).
 
 ## [20402] What the native percentage measures

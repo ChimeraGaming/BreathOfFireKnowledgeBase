@@ -2,6 +2,14 @@
 
 This is a source-based description of the USA PlayStation `SLUS-00422` area format. It separates the archive, terrain, rendering data, actor definitions and behavior. Source review establishes where to inspect next; it does not replace a comparison with the original game.
 
+<!-- illustration:bof3-field-layers -->
+![Characters stand on a wooden mine platform among crates, pillars and machinery.](https://www.4gamer.net/games/227/G022777/20150813040/SS/013.jpg)
+
+*A field scene combines the floor, scenery and character sprites. The screenshot shows their appearance, not the separate map-data blocks.*
+
+Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
+<!-- /illustration:bof3-field-layers -->
+
 ## [30905] One area, several data blocks
 
 `BIN/WORLDnn/AREAnnn.EMI` contains several independently loaded entries. A block's load argument identifies its role more reliably than its row number. AREA layouts vary. [Source: upstream area-format inventory](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/area.md).

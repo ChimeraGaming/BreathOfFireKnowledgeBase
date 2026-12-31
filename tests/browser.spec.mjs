@@ -9,6 +9,8 @@ const games=JSON.parse(await fs.readFile(new URL('../data/games.json',import.met
 const gameChapters=new Map(await Promise.all(games.map(async game=>[game.id,JSON.parse(await fs.readFile(new URL(`../${game.directory}/data/chapters.json`,import.meta.url),'utf8'))])));
 const otherGames=JSON.parse(await fs.readFile(new URL('../data/other-games.json',import.meta.url),'utf8'));
 const artwork=JSON.parse(await fs.readFile(new URL('../data/artwork.json',import.meta.url),'utf8'));
+const illustrations=JSON.parse(await fs.readFile(new URL('../data/illustrations.json',import.meta.url),'utf8'));
+const illustrationRoute=record=>record.file==='docs/other-games.md'?'../other-games.html':'../'+record.file.replace(/^games\//,'').replace('/docs/','/').replace(/\.md$/,'.html');
 const pageErrors = new WeakMap();
 const imageFailures = new WeakMap();
 const imageFixture='<svg xmlns="http://www.w3.org/2000/svg" width="12" height="18"><path fill="#788692" d="M0 0h12v18H0z"/></svg>';
@@ -21,6 +23,50 @@ async function failReferenceImage(page,image,reason){
   imageFailures.get(page).add(url.href);
   await image.evaluate((element,src)=>{element.src=src;},url.href);
 }
+test('guide images keep captions, source credits and proportions at narrow widths',async({page,baseURL})=>{
+  test.setTimeout(60000);
+  const examples=games.map(game=>illustrations.find(record=>record.gameId===game.id));
+  examples.push(illustrations.find(record=>record.file==='docs/other-games.md'));
+  for(const record of examples){
+    expect(record).toBeTruthy();
+    await page.goto(new URL(illustrationRoute(record),baseURL).href);
+    const figure=page.locator(`#figure-${record.id}`),image=figure.locator('img');
+    await figure.scrollIntoViewIfNeeded();
+    await expect(image).toHaveAttribute('alt',record.alt);
+    await expect(image).toHaveAttribute('width',String(record.width));
+    await expect(image).toHaveAttribute('height',String(record.height));
+    await expect(figure.locator('figcaption')).toContainText(record.caption);
+    await expect(figure.locator('figcaption')).toContainText(record.credit);
+    await expect(figure.getByRole('link',{name:'Source',exact:true})).toHaveAttribute('href',record.sourcePage);
+    for(const width of [1280,320]){
+      await page.setViewportSize({width,height:800});
+      for(const theme of ['dark','light']){
+        await page.evaluate(theme=>document.documentElement.dataset.theme=theme,theme);
+        await image.scrollIntoViewIfNeeded();
+        await expect.poll(()=>image.evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
+        const dimensions=await image.evaluate(img=>{const box=img.getBoundingClientRect();return {width:box.width,height:box.height,naturalWidth:img.naturalWidth,naturalHeight:img.naturalHeight,right:box.right,bg:getComputedStyle(img).backgroundColor};});
+        expect(dimensions.width).toBeGreaterThan(0);
+        expect(dimensions.right).toBeLessThanOrEqual(width+1);
+        expect(Math.abs(dimensions.height-dimensions.width*dimensions.naturalHeight/dimensions.naturalWidth)).toBeLessThan(1);
+        expect(dimensions.bg).toBe('rgba(0, 0, 0, 0)');
+        expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+      }
+    }
+  }
+});
+
+test('unavailable guide images retain their explanation and working source link',async({page,baseURL})=>{
+  const record=illustrations.find(record=>record.gameId==='bof3');
+  await page.goto(new URL(illustrationRoute(record),baseURL).href);
+  const figure=page.locator(`#figure-${record.id}`);
+  await figure.scrollIntoViewIfNeeded();
+  await failReferenceImage(page,figure.locator('img'),'guide-image');
+  await expect(figure.locator('.figure-unavailable')).toHaveText('Image unavailable. Open the source below.');
+  await expect(figure.locator('img')).toHaveCount(0);
+  await expect(figure.locator('figcaption')).toContainText(record.caption);
+  await expect(figure.getByRole('link',{name:'Source',exact:true})).toHaveAttribute('href',record.sourcePage);
+});
+
 test('other official games follow the main series and are available in site search',async({page,baseURL})=>{
   const seriesURL=new URL('../',baseURL);
   await page.goto(new URL('index.html',seriesURL).href);
