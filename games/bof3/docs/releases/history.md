@@ -2,6 +2,14 @@
 
 Official platform and regional events are listed here without replacing the [target-specific release register](index.md).
 
+<!-- illustration:bof3-rpgfan-title-2005 -->
+![This title screen carries the copyright years 1997 and 2005.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-055.jpg)
+
+*This title screen carries the copyright years 1997 and 2005.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-title-2005 -->
+
 ## [30321] Japanese original and PSP port
 
 | Edition | Date |

@@ -10,6 +10,14 @@ This chapter compares existing source readers for USA SNES and USA GBA ABFE revi
 USA SNES-based native project at 492eeec; added interface. Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named. [Source](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/README.md#screenshots).
 <!-- /illustration:bof1-native-automap -->
 
+<!-- illustration:bof1-rpgfan-town-inn -->
+![The party walks through a stone-paved town past a building with an INN sign. The gallery does not name the town.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
+
+*The party walks through a stone-paved town past a building with an INN sign. The gallery does not name the town.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-town-inn -->
+
 Contents: [SNES layers](#10901), [walk attributes](#10902), [doors and flags](#10903), [GBA tables](#10904), [GBA pickups](#10905), [live state](#10906).
 
 ## [10901] SNES shared sheet and layers
@@ -113,5 +121,51 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-bo-forest -->
+
+## [10990] World and location maps
+
+The Video Game Atlas has 70 maps for the SNES game. Paco and Tropicon made most of them. Guard Master made the labeled in-game world map. The links open the full images. Names marked Before and After show two versions of the same place. Not every room has been compared with the game. [Map list at VGMaps](https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFire).
+
+<!-- illustration:bof1-vgmaps-world -->
+![Letters and numbers on the world map match the lists of towns, caves, dungeons, forests, towers and items at the right.](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-World%28In-GameMap%29.png)
+
+*Letters and numbers on the world map match the lists of towns, caves, dungeons, forests, towers and items at the right.*
+
+SNES version; exact region not stated. Capcom (game imagery); David Morris, Guard Master (map); VGMaps.com (host). [Source](https://www.vgmaps.com/Atlas/SuperNES/index.htm).
+<!-- /illustration:bof1-vgmaps-world -->
+
+### World
+
+| Map | Map |
+| --- | --- |
+| [World](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-World.png) | [World (In-Game Map)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-World%28In-GameMap%29.png) |
+| [World (In-Game Map) (Unmarked)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-World%28In-GameMap%29%28Unmarked%29.png) | [Undersea](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Undersea.png) |
+
+### Towns, caves and dungeons
+
+| Map | Map | Map |
+| --- | --- | --- |
+| [Drogen](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Drogen.png) | [Camlon (Before)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Camlon%28Before%29.png) | [Nanai](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Nanai.png) |
+| [Winlan](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Winlan.png) | [Aura Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-AuraCave.png) | [Romero (Before)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Romero%28Before%29.png) |
+| [Karma Forest](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-KarmaForest.png) | [Karma Tower](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-KarmaTower.png) | [Camlon (After)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Camlon%28After%29.png) |
+| [Tantar/Tuntar (Before)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Tantar-Tuntar%28Before%29.png) | [Forest Of Despair](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-ForestOfDespair.png) | [Cleansing Water Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-CleansingWaterCave.png) |
+| [Romero (After)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Romero%28After%29.png) | [Agua](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Agua.png) | [Stone Robot](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-StoneRobot.png) |
+| [Tantar/Tuntar (After)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Tantar-Tuntar%28After%29.png) | [Lake Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-LakeCave.png) | [Dragon Palace 1](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonPalace1.png) |
+| [Fairy Woods](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-FairyWoods.png) | [Flower Ring](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-FlowerRing.png) | [North Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-NorthCave.png) |
+| [Auria](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Auria.png) | [Light And Dark Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-LightAndDarkCave.png) | [Bleak](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Bleak.png) |
+| [Desert Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DesertCave.png) | [Arad](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Arad.png) | [Krypt](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Krypt.png) |
+| [Light And Dark Keep](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-LightAndDarkKeep.png) | [Dark Dragon Port](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DarkDragonPort.png) | [Island](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Island.png) |
+| [Prima](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Prima.png) | [Gant](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Gant.png) | [Dark Dragon Fortress](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DarkDragonFortress.png) |
+| [Wise Man's Home](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-WiseMan%27sHome.png) | [Grim Fowl Forest](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-GrimFowlForest.png) | [Nabal](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Nabal.png) |
+| [Wisdon](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Wisdon.png) | [Undersea Volcano](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-UnderseaVolcano.png) | [Tunlan](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Tunlan.png) |
+| [Dragon Palace 2](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonPalace2.png) | [Gust](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Gust.png) | [Corts Lab](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-CortsLab.png) |
+| [Frog Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-FrogCave.png) | [Gramor](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Gramor.png) | [Mogu's Dream](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sDream.png) |
+| [Mogu's Hole 1](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole1.png) | [Mogu's Hole 2](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole2.png) | [Dragon Cave 1](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonCave1.png) |
+| [Dragon Cave 2](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonCave2.png) | [South Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-SouthCave.png) | [Spring (Before)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Spring%28Before%29.png) |
+| [Spyre](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Spyre.png) | [World Of Dreams](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-WorldOfDreams.png) | [Spring (After)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Spring%28After%29.png) |
+| [Carmen](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Carmen.png) | [Dragon Cave 3](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonCave3.png) | [Mogu's Hole 3](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole3.png) |
+| [Tock](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Tock.png) | [South Castle](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-SouthCastle.png) | [Mogu's Hole 4](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole4.png) |
+| [Mogu's Hole 5](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole5.png) | [Dragon Palace 3](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonPalace3.png) | [Scande](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Scande.png) |
+| [Pagoda](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Pagoda.png) | [Old Woman's Home](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-OldWoman%27sHome.png) | [Obelisk](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Obelisk.png) |
 
 [Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

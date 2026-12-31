@@ -10,6 +10,8 @@ The [encounter and escape reference](../combat/encounters-and-escape.md) follows
 
 [Map initialization and live changes](live-changes.md) separate startup coordinates, conditional descriptor/corner/code patches and two moving-gate update schedules.
 
+[Ladders and party following](ladders.md) distinguish climb phases, input priority, height thresholds and the follower's separate movement choice.
+
 ## [30901] Existing implementations
 
 `bof3-tools` includes map and area tooling, including a Studio interface with 2D/3D inspection, cell heights/codes, tile descriptors, actor placement, and project workflows. Its inspected source and license caveat are recorded in the [technical audit](../research/technical-audit.md). Features observed in source have not been exercised here with game files.
@@ -33,3 +35,19 @@ No universal map architecture or comprehensive map-ID database is asserted here.
 Studio and PixelNavigator expose different paths through original data. A meaningful comparison identifies the same release, archive, texture/palette state, camera and rendering layer. A successful source build or a fixed preview does not establish a matching original scene. No original map was rendered during this audit.
 
 Existing applications and their inspection/editing boundaries are documented in [tool comparisons](../tools/comparison.md) and [existing applications](../applications/index.md). [Porymap](https://github.com/huderlem/porymap) is an editor for an unrelated game's architecture, not a compatible Breath of Fire III format implementation. This knowledge base documents existing work; it does not develop a replacement viewer or editor.
+
+## [30990] World map images
+
+The Video Game Atlas has 26 world-map images for the PlayStation game, made by GoldFly Pudding. Most regions have a normal view and two overhead views, one marked and one unmarked. The normal views are large files of about 6 to 8 MB. Towns and dungeons are not included. [Map list at VGMaps](https://vgmaps.com/Atlas/PSX/index.htm#BreathOfFireIII).
+
+| Map | Map | Map |
+| --- | --- | --- |
+| [World (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-World%28Overhead%29.png) | [World (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-World%28Overhead%29%28Unmarked%29.png) | [Dauna Hills](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-DaunaHills.png) |
+| [Dauna Hills (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-DaunaHills%28Overhead%29.png) | [Dauna Hills (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-DaunaHills%28Overhead%29%28Unmarked%29.png) | [Yraall Region](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-YraallRegion.png) |
+| [Yraall Region (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-YraallRegion%28Overhead%29.png) | [Yraall Region (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-YraallRegion%28Overhead%29%28Unmarked%29.png) | [Central Wyndia](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-CentralWyndia.png) |
+| [Central Wyndia (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-CentralWyndia%28Overhead%29.png) | [Central Wyndia (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-CentralWyndia%28Overhead%29%28Unmarked%29.png) | [Eastern Wyndia](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-EasternWyndia.png) |
+| [Eastern Wyndia (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-EasternWyndia%28Overhead%29.png) | [Eastern Wyndia (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-EasternWyndia%28Overhead%29%28Unmarked%29.png) | [Rhapala Region](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-RhapalaRegion.png) |
+| [Rhapala Region (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-RhapalaRegion%28Overhead%29.png) | [Rhapala Region (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-RhapalaRegion%28Overhead%29%28Unmarked%29.png) | [Urkan Region](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-UrkanRegion.png) |
+| [Urkan Region (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-UrkanRegion%28Overhead%29.png) | [Urkan Region (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-UrkanRegion%28Overhead%29%28Unmarked%29.png) | [Lost Shore](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-LostShore.png) |
+| [Lost Shore (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-LostShore%28Overhead%29.png) | [Lost Shore (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-LostShore%28Overhead%29%28Unmarked%29.png) | [Desert](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-Desert.png) |
+| [Desert (Overhead)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-Desert%28Overhead%29.png) | [Desert (Overhead) (Unmarked)](https://www.vgmaps.com/Atlas/PSX/BreathOfFireIII-Desert%28Overhead%29%28Unmarked%29.png) |  |

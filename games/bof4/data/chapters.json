@@ -60,6 +60,12 @@
     "status": "published"
   },
   {
+    "id": "41500",
+    "title": "Dragon Transformations",
+    "path": "dragons/index.md",
+    "status": "published"
+  },
+  {
     "id": "41600",
     "title": "Master State and Counters",
     "path": "masters/index.md",

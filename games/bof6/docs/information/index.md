@@ -6,6 +6,22 @@ Breath of Fire 6: Guardians of the White Dragon is the English title used in con
 
 These are short identifiers from Capcom's **March 2015** character descriptions, preserved by Chihiro. They are not a complete roster or final scenario database. [Original announcement](https://www.4gamer.net/games/227/G022777/20150320016/).
 
+<!-- illustration:bof6-dengeki-peridot-dialogue -->
+![ペリドット speaks in a scene labeled ドラグニール村.](https://dengekionline.com/elem/000/001/228/1228369/bof6_02_cs1w1_298x.jpg)
+
+*ペリドット speaks in a scene labeled ドラグニール村.*
+
+Japanese service image published March 3, 2016; capture platform not stated. Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. [Source](https://dengekionline.com/elem/000/001/228/1228366/).
+<!-- /illustration:bof6-dengeki-peridot-dialogue -->
+
+<!-- illustration:bof6-dengeki-gilliam-dialogue -->
+![ギリアム speaks in a scene labeled 名もなき遺跡.](https://dengekionline.com/elem/000/001/228/1228370/bof6_03_cs1w1_298x.jpg)
+
+*ギリアム speaks in a scene labeled 名もなき遺跡.*
+
+Japanese service image published March 3, 2016; capture platform not stated. Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. [Source](https://dengekionline.com/elem/000/001/228/1228366/).
+<!-- /illustration:bof6-dengeki-gilliam-dialogue -->
+
 | Name | Published role |
 | --- | --- |
 | ニーナ, Nina | Winged-clan girl whose song connects to the dragon story |

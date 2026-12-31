@@ -1,0 +1,54 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "result": "selected-source-read",
+    "statusCode": null,
+    "reason": "Read original party/enemy target helpers, pre-roll override, selected bit producers, pointer table and shared row helper. Preserve strict threshold and unequal fallback predicates, without assigning complete command bindings or a Wisdom formula. Detection helper's incoming X index after four shifts remains an explicit gap. No upstream runtime or original game input used.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof2-disassembly"
+  },
+  {
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/skills.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/skills.html",
+    "result": "selected-original-command-reference-read",
+    "statusCode": null,
+    "reason": "Read KWhazit's original Battle/Dare/Rip descriptions, including backmost-valid-target redirection and attributed Wisdom-based checks. These are separately credited player accounts, not a replacement for the still-incomplete original detection-helper trace.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof2-kwhazit-commands"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/skill.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/skill.html",
+    "result": "selected-japanese-reference-read",
+    "statusCode": null,
+    "reason": "Fresh Japanese targeting/さそう/しにまね search led through RRPG's character page to its original skill body. Read the selected attack-drawing and target-exclusion descriptions. They are player context, not proof of every USA bit, exact sampler or GBA counterpart.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof2-rrpg-skills"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/log/bof2faq.html",
+    "canonicalUrl": null,
+    "result": "inaccessible",
+    "statusCode": null,
+    "reason": "A fresh Japanese command/targeting alternative was indexed, but opening the original FAQ body returned an access error. No indexed formula, contributor credit or command probability was promoted as inspected evidence.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://github.com/search?q=%22Breath+of+Fire+II%22+tile+editor&type=repositories",
+    "canonicalUrl": null,
+    "result": "no-repositories-returned",
+    "statusCode": null,
+    "reason": "Repository search for the quoted II name plus tile editor returned no repositories. Fresh English map-editing and Japanese map-editor/modify/tool searches reached generic graphics tutorials rather than a demonstrated II map-layout editor. This does not establish absence outside the checked results.",
+    "checkedOn": "2026-12-31",
+    "method": "Repository search and English/Japanese web searches"
+  },
+  {
+    "originalUrl": "https://ameblo.jp/kaizouburoguzz/entry-11964443327.html",
+    "canonicalUrl": "https://ameblo.jp/kaizouburoguzz/entry-11964443327.html",
+    "result": "selected-original-graphics-tutorial-read",
+    "statusCode": null,
+    "reason": "Read 第23回 一番基本的な画像変更の方法 on the kaizouburoguzz account's レトロゲームの改造ブログ, with Ameba as host. Its actual body describes manually locating II town, transformed Tapeta and Ryu battle graphics in yy-chr. This is a generic graphics-editing tutorial, not demonstrated map-layout editing. Its compression remarks are tentative; no codec, offsets, game image or missing inline screenshot was inferred.",
+    "checkedOn": "2026-12-31"
+  }
+]

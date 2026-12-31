@@ -70,4 +70,6 @@ The [text-scheduling reference](../engine/text-scheduling.md) adds guarded wait/
 
 The [EXP-distribution reference](../combat/reward-distribution.md) adds original total/recipient guards, a bit-controlled loop exit, the author's level-up account and distinct native EXP options. Complete original counting/division and AP affordability remain open. A Japanese SFC reference separately reports reserve/fusion shares. Fresh English/Japanese editor checks recovered an original GBA remix request, not an additional demonstrated map editor; an English EXP guide route remained inaccessible.
 
+The [item-grant reference](../items/item-grants.md) adds original add/count carry routes and separate native delivery behavior. Two native consumers disagree about the expanded bag's last entry. Original allocation, capacity, shop affordability and regional/GBA equivalents remain open. Ray Hardgrit's play report and スバル's 表裏一体 fishing guide supply narrower player context. Fresh map-editor searches checked a separate format-tool catalogue and repository results, without confirming another I map-layout editor.
+
 [Technical specifications](../technical/index.md) | [Credits](../credits/index.md) | [Master index](../master-index.md)

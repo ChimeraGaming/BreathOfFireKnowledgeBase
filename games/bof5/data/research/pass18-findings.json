@@ -1,0 +1,79 @@
+[
+  {
+    "id": "DQ-119",
+    "subject": "Options task and input use separate pointers, widths and pad words",
+    "version": "USA SLUS-20499 v1.00 research at d8a149bb453eb7bd3b7c8e0590f91b465344c813",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L1-L12",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L44-L50",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L639-L668"
+    ],
+    "observation": "The Bozos identify config task 0x0075D3F0 and native config_prm_select at 0x0026B8F0. Their wrapper receives a task pointer in a0, reads its row at +8 as signed byte and writes help ID at +0x14 as u16. It reads repeating/pressed pad words at 0x007FDA20/0x007FD9D0 and a fade byte at 0x007FD80E. Original Options input is delegated; page switching is host code.",
+    "method": "Read pinned source comments, constants and configPrmSelect implementation; no game runtime used.",
+    "confidence": "High for concrete host reads; original task interpretation remains attributed",
+    "limitations": [
+      "The host’s 0..7 row clamp is not a universal native entry limit.",
+      "Native instruction bodies, input repeat timing and option serialization remain unchecked.",
+      "EE coordinates are not original-file or raw-save offsets."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "runtime/bofdq_menu.cpp",
+    "function": "configPrmSelect; native config_prm_select",
+    "offset": "Task +8/+0x14"
+  },
+  {
+    "id": "DQ-120",
+    "subject": "Options drawing distinguishes a window pass from task help state",
+    "version": "USA SLUS-20499 v1.00 source at d8a149b",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L7-L12",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L1010-L1040"
+    ],
+    "observation": "The source describes title/camp renderers at 0x001B5900/0x001C7350, twice per frame. configTrans reads window +0x0E as u16: zero selects panels/text, nonzero cursors. Window +0x14/+0x16/+0x18 are read as signed halfword x/y/width. These are not task +0x14, which selects the Information message.",
+    "method": "Compared the original-path commentary with configTrans and both adapters.",
+    "confidence": "High for host reads; native drawing sequence remains source-attributed",
+    "limitations": [
+      "No complete task/window type or physical PS2 frame trace reconstructed.",
+      "The cited 0x5A,7,0x14C geometry is not a general screen-size limit."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "runtime/bofdq_menu.cpp",
+    "function": "configTrans; titleConfigTrans; campConfigTrans",
+    "offset": "Window +0x0E/+0x14/+0x16/+0x18"
+  },
+  {
+    "id": "DQ-121",
+    "subject": "Port pages, help IDs and Quit remain separate from native Options",
+    "version": "The Bozos native port at d8a149b; original USA Options is delegated",
+    "source": [
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L60-L114",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L674-L689",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L1010-L1040",
+      "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp#L623-L632"
+    ],
+    "observation": "The added Video/Cheats/Warp/Items/Quit pages reuse original drawing functions. Help IDs from 0xEF00 resolve to host strings in slots from 0x000F8000; drawing strings begin at 0x000F0000. Original Options delegates its own draws with added page signs. Quit sets a host request rather than establishing retail temporary-save or SOL behavior.",
+    "method": "Read page constants, help interception, drawing delegation and Quit branch.",
+    "confidence": "High for inspected port behavior, not a retail feature claim",
+    "limitations": [
+      "Host string arena and IDs are not original message-bank limits.",
+      "No regional Quit/save equivalence or original option serialization verified."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "runtime/bofdq_menu.cpp",
+    "function": "messAdrsGet; configTrans; pageInput"
+  },
+  {
+    "id": "DQ-122",
+    "subject": "A Japanese prelaunch report separates field preparation from AP combat",
+    "version": "October 11, 2002 Japanese PlayStation 2 preview; exact prelaunch build unknown",
+    "source": "https://game.watch.impress.co.jp/docs/20021011/qua.htm",
+    "observation": "勝田哲也 describes bait distracting a field enemy, poison mushrooms carrying a condition into combat and placed bombs damaging later. The report distinguishes PETS before contact from APS after contact. These are prelaunch examples, not timer formulas or complete retail item rules.",
+    "method": "Read the original UTF-8 GAME Watch article, dated footer, reporter credit and caption rows.",
+    "confidence": "Attributed contemporary report; no independent retail verification",
+    "limitations": [
+      "No timer, radius, final item table or cross-region equivalence established.",
+      "GAME Watch is the publisher; 勝田哲也 is the reporter and Capcom owns game imagery."
+    ],
+    "verifiedOn": "2026-12-31"
+  }
+]

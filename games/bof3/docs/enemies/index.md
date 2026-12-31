@@ -2,6 +2,14 @@
 
 An enemy's drop rows, family, resistance tiers and event rules can matter as much as its HP. This chapter documents selected rules from the US PlayStation `SLUS-00422` source reconstruction at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It is not a complete bestiary or a retail playthrough.
 
+<!-- illustration:bof3-rpgfan-tankbot-multibot -->
+![TankBot and MultiBot face the party. The message at the top says that MultiBot defends.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-035.jpg)
+
+*TankBot and MultiBot face the party. The message at the top says that MultiBot defends.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-tankbot-multibot -->
+
 ## [31401] Finding the right reference
 
 [RRPG's Japanese reward guide](https://rrpg.jp/breath_of_fire_3/drop.html) distinguishes stealable items from other drops and discusses special enemy conditions. Its localized names and tactics are attributed guide claims, not US runtime results established here. The [technical wiki][wiki] documents the area records. [Combat](../combat/index.md), [equipment](../items/index.md) and [masters](../masters/index.md) explain related player systems.

@@ -32,6 +32,8 @@ Rexdawn's route notes describe seed-dependent shop, enemy and item patterns. Jef
 
 [Random state and battle entry](random-state.md) separates the two generator states, frame-counter reseeding, turn-order annotations and controlled comparison seeds.
 
+[Options task and drawing](options.md) distinguishes the config task, pressed/repeating input, window pass selector and the port's added pages.
+
 The [map reference](../maps/index.md) follows direct warp tables, their native call contract and host routing choices. [Android field readers](../maps/tracking.md) supply a separate consumer with explicit snapshot and scene-selection guards.
 
 Missing work includes a full task/event reference, complete model and collision layouts, original-game traces and independently checked cross-region mappings. [Research register](../research/index.md).

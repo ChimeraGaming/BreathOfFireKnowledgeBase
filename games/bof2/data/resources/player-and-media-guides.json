@@ -1,0 +1,712 @@
+[
+  {
+    "id": "bof2-lp-scintilla",
+    "name": "Let's Play Breath of Fire II",
+    "author": "Scintilla (author); Let's Play Archive (publication)",
+    "originalUrl": "https://lparchive.org/Breath-of-Fire-II/",
+    "canonicalUrl": "https://lparchive.org/Breath-of-Fire-II/",
+    "category": "Player guides",
+    "versions": [
+      "Edition played is not named in the checked passage"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance context"
+    ],
+    "description": "A complete screenshot playthrough in 98 parts, written from 2012 to 2013. The archive tags it as informative and completionist.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2013-04-10",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://lparchive.org/Breath-of-Fire-II/",
+    "limitations": [
+      "Checked the introduction and the list of parts, not every update.",
+      "The archive date is used as the last update."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://lparchive.org/Breath-of-Fire-II/"
+    ]
+  },
+  {
+    "id": "bof2-hg101",
+    "name": "Breath of Fire II history and review",
+    "author": "David DeRienzo (writer); Hardcore Gaming 101 (publication)",
+    "originalUrl": "https://hardcoregaming101.net/breath-of-fire-ii/",
+    "canonicalUrl": "https://hardcoregaming101.net/breath-of-fire-ii/",
+    "category": "Player guides",
+    "versions": [
+      "SNES",
+      "Game Boy Advance",
+      "Wii listing"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "description": "An overview with cover art, characters and a section on the Game Boy Advance version. It says that version keeps the SNES translation and raises battle rewards.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2008-07-27",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://hardcoregaming101.net/breath-of-fire-ii/",
+    "limitations": [
+      "lastUpdate is the publication date shown on the page.",
+      "This is a review and history article. Its opinions are the writer's own.",
+      "The version comparisons were read, not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://hardcoregaming101.net/breath-of-fire-ii/"
+    ]
+  },
+  {
+    "id": "bof2-rpgclassics-shrine",
+    "name": "RPGClassics Breath of Fire II shrine",
+    "author": "Shaggy (author); Jon Leung (Shaman chart); RPGClassics (host)",
+    "originalUrl": "https://shrines.rpgclassics.com/snes/bof2/",
+    "canonicalUrl": "https://shrines.rpgclassics.com/snes/bof2/",
+    "category": "Player guides",
+    "versions": [
+      "English item and character names; exact revision not stated"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A reference site with pages for items, equipment, enemies, bosses, fishing spots, magic, music, Shamans, TownShip recruits and walkthroughs.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://shrines.rpgclassics.com/snes/bof2/",
+    "limitations": [
+      "Read the home, Shaman and TownShip pages. The other pages were not checked.",
+      "Recruit ratings are the author's opinions."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://shrines.rpgclassics.com/snes/bof2/",
+      "https://shrines.rpgclassics.com/snes/bof2/shamans.shtml",
+      "https://shrines.rpgclassics.com/snes/bof2/township.shtml"
+    ]
+  },
+  {
+    "id": "bof2-almar-residents",
+    "name": "TownShip residents guide",
+    "author": "Almar (Almar's Guides)",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "category": "Player guides",
+    "versions": [
+      "SNES section of the site"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Lists 27 possible residents by house, where to find them and what each one offers.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "limitations": [
+      "The site shows only a copyright range, not an update date.",
+      "Recruit locations were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/"
+    ]
+  },
+  {
+    "id": "bof2-almar-shamans",
+    "name": "Shaman locations guide",
+    "author": "Almar (Almar's Guides)",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "category": "Player guides",
+    "versions": [
+      "SNES section of the site"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Explains how Shaman fusion works and where to find each Shaman, with pictures.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "limitations": [
+      "The site shows only a copyright range, not an update date.",
+      "Locations were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/"
+    ]
+  },
+  {
+    "id": "bof2-rpgfan-gallery",
+    "name": "RPGFan Breath of Fire II screenshots",
+    "author": "Capcom (game images); RPGFan (gallery)",
+    "originalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "canonicalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "category": "Player guides",
+    "versions": [
+      "English screens; version not labeled"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A gallery of 20 screenshots showing towns, the world map, battles, a dragon attack and the title screen.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "limitations": [
+      "The gallery does not name the people who captured the images.",
+      "The gallery does not label each image with its game version."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/"
+    ]
+  },
+  {
+    "id": "bof2-steam-soundtrack",
+    "name": "Breath of Fire II Sound Collection",
+    "author": "Yuko Takehara (music, as credited on the store page); Capcom (publisher)",
+    "originalUrl": "https://store.steampowered.com/app/1335080/",
+    "canonicalUrl": "https://store.steampowered.com/app/1335080/",
+    "category": "Official soundtrack",
+    "versions": [
+      "Sound Collection"
+    ],
+    "platforms": [
+      "Steam"
+    ],
+    "description": "Capcom's official release of the soundtrack, with 48 tracks. The store page lists MP3, FLAC and AAC formats.",
+    "verification": "partial",
+    "status": "Listed on Steam",
+    "lastUpdate": "2020-06-25",
+    "license": "Commercial release. Rights remain with Capcom and the credited composers.",
+    "downloads": "Paid download on Steam; not bought or tested.",
+    "sourceCode": null,
+    "documentation": "https://store.steampowered.com/app/1335080/",
+    "limitations": [
+      "lastUpdate is the Steam release date.",
+      "The store description was read. The audio was not checked."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://store.steampowered.com/app/1335080/"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-community",
+    "name": "TownShip building styles",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/community.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/community.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Compares the three carpenter styles in Japanese. The standard style gives a cooking house, the Arabian style a bar with play statistics, and the log house a display room.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/community.html",
+    "limitations": [
+      "The well-rescue conditions were read, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/community.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-residents",
+    "name": "TownShip resident list",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/residents.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/residents.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Lists residents by building in Japanese, with where to find them and what they do. It also explains how to pay for three more buildings.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/residents.html",
+    "limitations": [
+      "Resident locations were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/residents.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-cooking",
+    "name": "TownShip cooking recipes",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/cooking.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/cooking.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Recommended cooking recipes in Japanese. The author says the list is not complete because there are too many combinations to test.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/cooking.html",
+    "limitations": [
+      "Recipes were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/cooking.html"
+    ]
+  },
+  {
+    "id": "bof2-gesato-guide",
+    "name": "Breath of Fire II tips and leveling places",
+    "author": "ゲームの里 (Game no Sato)",
+    "originalUrl": "https://gesato.com/sfc/bof2/kouryaku.html",
+    "canonicalUrl": "https://gesato.com/sfc/bof2/kouryaku.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese advice on characters, dragon use, cooking, escaping and good places to level up, in story order.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gesato.com/sfc/bof2/kouryaku.html",
+    "limitations": [
+      "The escape rule and leveling advice are the author's claims and were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://gesato.com/sfc/bof2/kouryaku.html"
+    ]
+  },
+  {
+    "id": "bof2-oteage-walkthrough",
+    "name": "Breath of Fire II story walkthrough",
+    "author": "retro.oteage.net",
+    "originalUrl": "https://retro.oteage.net/Games/SupFam/bof2.htm",
+    "canonicalUrl": "https://retro.oteage.net/Games/SupFam/bof2.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A Japanese walkthrough arranged by story event, from the start of the main story in Hometown.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://retro.oteage.net/Games/SupFam/bof2.htm",
+    "limitations": [
+      "Only the opening events were read.",
+      "The page does not name its author."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://retro.oteage.net/Games/SupFam/bof2.htm"
+    ]
+  },
+  {
+    "id": "bof2-snescentral",
+    "name": "SNES Central cartridge, prototype and box record",
+    "author": "Evan G.; SNES Central",
+    "originalUrl": "https://snescentral.com/article.php?id=0251",
+    "canonicalUrl": "https://snescentral.com/article.php?id=0251",
+    "category": "Preservation reference",
+    "versions": [
+      "North American and European SNES releases; three US prototype cartridges"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Lists cartridge labels, dated circuit boards and the US box, with links to scans. It also records three US prototypes, two of them dumped and described as near final.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The site asks that its material not be reused without permission.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://snescentral.com/article.php?id=0251",
+    "limitations": [
+      "The prototype and scan pages were not checked one by one."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://snescentral.com/article.php?id=0251"
+    ]
+  },
+  {
+    "id": "bof2-pu2014-gba-diary",
+    "name": "Breath of Fire II GBA play diary, part 1",
+    "author": "ぷ (blog author)",
+    "originalUrl": "https://ameblo.jp/pu2014/entry-11928931531.html",
+    "canonicalUrl": "https://ameblo.jp/pu2014/entry-11928931531.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "The first entry of a Japanese play diary. It compares the TownShip building styles and says this version gives twice the experience and three times the money.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/pu2014/entry-11928931531.html",
+    "limitations": [
+      "Only the first entry was read.",
+      "The experience and money figures are the player's statement and were not measured."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ameblo.jp/pu2014/entry-11928931531.html"
+    ]
+  },
+  {
+    "id": "bof2-vgmaps",
+    "name": "Breath of Fire II maps at The Video Game Atlas",
+    "author": "Tropicon; JonLeung (map authors); VGMaps.com (host)",
+    "originalUrl": "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII",
+    "canonicalUrl": "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII",
+    "category": "Player maps",
+    "versions": [
+      "Super NES version; exact region not stated"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Thirty-three maps of the world, towns and dungeons, plus a chart of shaman unions.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII",
+    "limitations": [
+      "The page list and selected maps were opened. Every room was not compared with the game.",
+      "Location maps are linked in the maps guide."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII"
+    ]
+  },
+  {
+    "id": "bof2-localization-interview",
+    "name": "Interview on the localization of Breath of Fire II",
+    "author": "Chris Kramer and Justin Berenbaum (interviewed); Dragnier (interviewer)",
+    "originalUrl": "https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/",
+    "canonicalUrl": "https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/",
+    "category": "Developer interview",
+    "versions": [
+      "North American SNES release"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Two former Capcom USA employees discuss the English releases of the first two games.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2024-12-11",
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/",
+    "limitations": [
+      "Selected parts were read. Statements belong to the people interviewed.",
+      "The page says the interview first appeared on Reddit on March 21, 2022."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/"
+    ]
+  },
+  {
+    "id": "bof2-legends-localization",
+    "name": "Breath of Fire II localization review",
+    "author": "Legends of Localization",
+    "originalUrl": "https://legendsoflocalization.com/articles/bof2-localization-review/",
+    "canonicalUrl": "https://legendsoflocalization.com/articles/bof2-localization-review/",
+    "category": "Translation research",
+    "versions": [
+      "North American SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A review of the English script, with many screenshots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-12-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://legendsoflocalization.com/articles/bof2-localization-review/",
+    "limitations": [
+      "lastUpdate is the publication date.",
+      "Selected parts were read."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://legendsoflocalization.com/articles/bof2-localization-review/"
+    ]
+  },
+  {
+    "id": "bof2-ferri-design-doc",
+    "name": "Breath of Fire 2 design document translation",
+    "author": "Nicholas Ferri",
+    "originalUrl": "https://nicholasferri.com/bof2",
+    "canonicalUrl": "https://nicholasferri.com/bof2",
+    "category": "Developer document translation",
+    "versions": [
+      "Development material"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Page images of a Breath of Fire II design document in Japanese and English.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://nicholasferri.com/bof2",
+    "limitations": [
+      "The page text does not explain the document. The page images were not read or compared."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://nicholasferri.com/bof2"
+    ]
+  },
+  {
+    "id": "bof2-dragnier-album",
+    "name": "Breath of Fire II album booklet translation",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-series/merchandise/soundtracks/breath-of-fire-ii-shimei-no-ko-album/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-series/merchandise/soundtracks/breath-of-fire-ii-shimei-no-ko-album/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Breath of Fire II: Shimei no Ko album"
+    ],
+    "platforms": [
+      "Music album"
+    ],
+    "description": "Album details with an English translation of the booklet, including a behind-the-scenes section.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-series/merchandise/soundtracks/breath-of-fire-ii-shimei-no-ko-album/",
+    "limitations": [
+      "The translation was read in part and not compared with the booklet."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-series/merchandise/soundtracks/breath-of-fire-ii-shimei-no-ko-album/"
+    ]
+  },
+  {
+    "id": "bof2-dragnier-release-info",
+    "name": "Breath of Fire II release list",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-release-info/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-release-info/",
+    "category": "Release history",
+    "versions": [
+      "Releases across all listed regions"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Lists releases by platform and region with dates, product numbers, barcodes and prices.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-release-info/",
+    "limitations": [
+      "The site marks some cells as unknown or pending."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-release-info/"
+    ]
+  },
+  {
+    "id": "bof2-dragnier-hints",
+    "name": "Breath of Fire II tips for new players",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-guides/breath-of-fire-ii-hints-tips/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-guides/breath-of-fire-ii-hints-tips/",
+    "category": "Player guides",
+    "versions": [
+      "English version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Tips by location from the start to Mt. Maori. The site says more is to come.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-guides/breath-of-fire-ii-hints-tips/",
+    "limitations": [
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-guides/breath-of-fire-ii-hints-tips/"
+    ]
+  },
+  {
+    "id": "bof2-almars-index",
+    "name": "Almar's Breath of Fire II guide index",
+    "author": "Almar's Guides",
+    "originalUrl": "https://www.almarsguides.com/retro/walkthroughs/snes/games/BreathofFire2/",
+    "canonicalUrl": "https://www.almarsguides.com/retro/walkthroughs/snes/games/BreathofFire2/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "The main page for Almar's walkthrough, quest pages, lists and cheat codes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.almarsguides.com/retro/walkthroughs/snes/games/BreathofFire2/",
+    "limitations": [
+      "This is the index. Several of its pages have separate records."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.almarsguides.com/retro/walkthroughs/snes/games/BreathofFire2/"
+    ]
+  },
+  {
+    "id": "bof2-tas-glitchless",
+    "name": "Breath of Fire II best ending tool-assisted run",
+    "author": "Xujhan; TASVideos",
+    "originalUrl": "https://tasvideos.org/6821S",
+    "canonicalUrl": "https://tasvideos.org/6821S",
+    "category": "Speedrun research",
+    "versions": [
+      "North American SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A published tool-assisted run of the best ending without glitches in 4:44:37.64, with submission notes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://tasvideos.org/6821S",
+    "limitations": [
+      "A tool-assisted run is not normal play.",
+      "The input file was not replayed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://tasvideos.org/6821S"
+    ]
+  }
+]

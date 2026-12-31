@@ -1,0 +1,28 @@
+[
+  {
+    "id": "bof2-rrpg-skills",
+    "name": "RRPG: Breath of Fire II character skills",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/skill.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/skill.html",
+    "category": "Player and command reference",
+    "versions": ["Japanese guide context; exact input/revision unstated"],
+    "platforms": ["Super Famicom guide context"],
+    "description": "Selected original Japanese skill descriptions say Lin Pu's さそう draws enemy attacks and Sten's しにまね attacks while taking him out of target selection for that turn. Used as player context beside the scoped USA target-helper trace.",
+    "verification": "partial",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "RRPG reserves rights; no general reuse license established.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/skill.html",
+    "limitations": [
+      "Only selected command passages inspected, not every skill or numerical description.",
+      "The shorter player descriptions do not establish raw USA flag meanings, exact thresholds or detection arithmetic.",
+      "No regional/GBA equivalence or independent runtime check was established."
+    ],
+    "related": ["bof2-kwhazit-commands", "bof2-disassembly"],
+    "verifiedOn": "2026-12-31",
+    "evidence": ["https://rrpg.jp/breath_of_fire_2/skill.html", "https://rrpg.jp/breath_of_fire_2/character.html", "https://rrpg.jp/breath_of_fire_2/"]
+  }
+]

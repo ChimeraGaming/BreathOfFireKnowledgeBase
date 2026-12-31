@@ -12,4 +12,6 @@ Breath of Fire VI uses section numbers 60000-69999. Choose a chapter below or re
 
 [60640 Development evidence](technical/development-credits.md) separates a management interview and early design targets from final service behavior.
 
+[61240 Targeting and enemy warnings](combat/targeting-and-enemies.md) separates September 2015 controls from February 2016 encounter observations. [61703 Fishing controls](fishing/index.md#61703) distinguishes cast, hook and tension inputs in an earlier event demo.
+
 Unresolved client, archive, map, save and server details are listed under [technical gaps](technical/index.md#60604) and [research](research/index.md#62503).

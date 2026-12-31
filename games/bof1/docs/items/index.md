@@ -17,7 +17,7 @@ The inspected readers use little-endian two-byte words at WRAM $7E:5140 plus two
 
 A zero quantity can leave an old item index behind. BofMenuInfoBeforeFrame explicitly clears such a stale word before its optional unequip swap. Checking only the low byte would therefore mistake some empty entries for owned items. [Bag readers and empty-slot handling](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L317).
 
-BofGameDataBagSlots reports 48 usable entries before event flag 0, and 64 afterward or with the port's full-bag option. Its stackable test accepts category 0 and an index below $20 after masking to seven bits; sorting merges those items into stacks of at most nine. These are the existing implementation's rules, not permission to put arbitrary quantities into every word. Its preservation key retains bits outside the quantity nibble. [BagSlots, stackable, totals and sorted_bag](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gamedata.c).
+BofGameDataBagSlots returns a count of 48 before event flag 0, and 64 afterward or with the port's full-bag option. Its stackable test accepts category 0 and an index below $20 after masking to seven bits; sorting merges those items into stacks of at most nine. These are the existing implementation's rules, not permission to put arbitrary quantities into every word. Its preservation key retains bits outside the quantity nibble. [BagSlots, stackable, totals and sorted_bag](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gamedata.c).
 
 ## [11302] Categories select different ROM records
 
@@ -46,6 +46,14 @@ The [derived-stat reference](derived-stats.md) adds full-word accessory comparis
 ## [11304] Shop bytes are not inventory words
 
 shop_word reads a 16-bit stock pointer at $A7:F900 plus twice the shop number, then the highlighted stock byte. For shops below 18 it constructs category-0 quantity-one words. In equipment shops, stock IDs below $60 become weapon words; larger IDs become armor words with $60 subtracted.
+
+<!-- illustration:bof1-rpgfan-shop-list -->
+![A shop's buying list shows eight items and their prices. The cursor is on GaiaMask at 8000G, beside eight character portraits.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-08.gif)
+
+*A shop's buying list shows eight items and their prices. The cursor is on GaiaMask at 8000G, beside eight character portraits.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-shop-list -->
 
 The randomizer's stock reader checks 36 nine-byte stock blocks and scans at most eight entries per shop, stopping at a zero byte. Those checks describe the expected USA table layout. Randomized or Definitive stock can replace the highlighted byte before the menu comparison sees it. [shop_word](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L235), [BofRandoShopWord and BofRandoShops](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_rando_gen.c#L256).
 
@@ -76,6 +84,8 @@ Four equipment-fishing locations are read from LDX immediate operands in $87:A4C
 The port's optional sorting, full-bag, comparison and take-off-gear features are separate changes. Take-off-gear guides the original slot swap through an empty entry; it does not establish that every equipment slot is normally removable through the unmodified menu. [Take-off behavior](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L525).
 
 The shared give hooks identify $94:EAAB as the stack-or-new-slot path and $94:EA6C as the count-in-place path, with the item word at direct-page $00/$01. Progress records can observe those entries, while other extensions can alter the give. A hook observation and the complete original routine have different evidential scope. [Give source](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_give.c), [original entry descriptions](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_progress.c#L14).
+
+The [item-grant reference](item-grants.md) follows the guarded carry routes and the native one-unit delivery. It also records a 63-versus-64 expanded-bag discrepancy between two native consumers; neither count should be treated as a universal original-game limit.
 
 The [status and casting reference](../combat/status-and-casting.md) adds the original shield-byte gate and attributed field-item entry contracts, separately from optional accessory protection and added Ryu spells.
 

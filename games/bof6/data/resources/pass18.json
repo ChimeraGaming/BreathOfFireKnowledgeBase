@@ -1,0 +1,24 @@
+[
+  {
+    "id": "bof6-event-demo-controls",
+    "name": "February event demo and fishing-control report",
+    "author": "Appliv Games editorial staff (article metadata); Capcom (event and game); Appliv Games / Nyle (publication)",
+    "originalUrl": "https://games.app-liv.jp/archives/62873/",
+    "canonicalUrl": "https://games.app-liv.jp/archives/62873/",
+    "category": "Contemporary play report",
+    "versions": ["February 4, 2016 media-event demo; report February 5, before the February public test"],
+    "platforms": ["PC", "Smartphone"],
+    "description": "First-hand demo account separating casting, hooking and line-tension inputs.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": "2016-02-05",
+    "license": "No article or game-image reuse grant established. Original text and media retain their owners' rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://games.app-liv.jp/archives/62873/",
+    "limitations": ["No exact client build, control thresholds or final-service comparison supplied.", "No individual article byline or separate screenshot capturer established.", "The current CDN migration directory does not date the original screenshots."],
+    "related": [],
+    "evidence": ["https://games.app-liv.jp/archives/62873/"],
+    "verifiedOn": "2026-12-31"
+  }
+]

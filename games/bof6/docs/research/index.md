@@ -30,6 +30,8 @@ These records credit original authors separately from hosts. Documentary verific
 
 [Fellow growth and exchange](../village/growth-and-exchange.md) adds a March play report and June implementation notice, with Fellow points kept separate from friend points and update names separate from client builds.
 
+[Targeting and enemy warnings](../combat/targeting-and-enemies.md) add explicit retarget/retreat inputs and named encounters. The [event-demo fishing controls](../fishing/index.md#61703) predate the public test and do not supply timing formulas.
+
 ## [62503] Research gaps
 
 [Development evidence](../technical/development-credits.md) adds a dated COG organization statement and the 2013 single/multiplayer design target. Neither supplies the missing engine or client formats.

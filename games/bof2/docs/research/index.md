@@ -82,4 +82,6 @@ The [status-progression reference](../combat/status-progression.md) adds one dis
 
 The [common enemy-action reference](../combat/enemy-actions.md) adds direct pointer-table byte offsets, an inclusive nonzero spell threshold, four-cell spell selection and target/command writers. The preserved Handbook supplies a separately credited report of unaffordable spell attempts; the original chooser and execution gate remain distinct. Special rows, full enemy bindings and regional counterparts remain open. An alternative Handbook mirror was inaccessible. Fresh English/Japanese map-editor checks reached save-field editing, without establishing another map-layout editor.
 
+The [enemy target-selection reference](../combat/target-selection.md) adds a strict pre-roll override, selected bit producers and different party/enemy fallback scans. Complete detection arithmetic, command bindings and regional counterparts remain open. KWhazit and RRPG provide separately credited command context; the original つかC FAQ body was inaccessible. Fresh map-editor searches reached a Japanese yy-chr graphics tutorial, which does not demonstrate game-map editing.
+
 [Additional graphics, text and combat references](pass-2026-12-30.md) | [Technical reference](../technical/index.md) | [Credits](../credits/index.md) | [Return to master index](../master-index.md)

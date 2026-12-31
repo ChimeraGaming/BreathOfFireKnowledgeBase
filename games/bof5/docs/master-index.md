@@ -6,6 +6,8 @@ Dragon Quarter uses section numbers 50000-59999. Numbers stay stable as the docu
 
 [50620 Random state and battle entry](technical/random-state.md) separates generator state, turn-order annotations and comparison controls.
 
+[50640 Options task and drawing](technical/options.md) separates task/window fields, input gates, drawing passes and added port pages.
+
 [50720 Resource loads and shared buffers](file-formats/loading-state.md) connects staging storage, cache fields and an added invalidation hook.
 
 [50940 Enemy route search and timer budget](maps/route-timing.md) separates original timing consumers from the port's calibrated replacement.

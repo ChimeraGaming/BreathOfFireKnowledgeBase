@@ -16,8 +16,30 @@ Japanese February 2016 prelaunch test; exact client and capture platform unident
 
 Capcom's accompanying summary says rod/lure choice changes the fish selection and caught fish can be exchanged for equipment-crafting materials. A complete species table, odds and exchange catalogue remain unverified. [Capcom's February summary](https://www.4gamer.net/games/227/G022777/20160219117/).
 
+The official launch in February 2016 added two fishing spots, one each in chapters 4 and 5. Before that, the only spot was in chapter 2. [Appliv Games launch report](https://games.app-liv.jp/archives/77673).
+
 ## [61702] Later development account
 
 In July, operating producer 清川一郎 describes fishing as a separately designed activity and reports performance improvements since the Android/PC launch. That is the developer's account, not a reproduced benchmark or exact version comparison. [Interview by 笹本勇人](https://games.app-liv.jp/archives/153084/).
+
+## [61703] Cast, hook and tension controls
+
+Appliv Games' February 4 event demo, reported February 5, separates three stages:
+
+<!-- illustration:bof6-event-yamame-catch -->
+![A photograph of the demo display shows a ヤマメ catch result of 34.7 cm.](https://cdn.app-liv.jp/cms/assets/images/2026/11/ec132e5c-15a5-4e67-841b-f0df7a3cdc56.png)
+
+*The event reporter's ヤマメ catch appears on a photographed demo display.*
+
+February 4, 2016 media-event demo, reported February 5; exact client build unidentified. Capcom (game imagery); Appliv Games editorial staff (article metadata); Appliv Games / Nyle (publication). Photographer not named. [Source](https://games.app-liv.jp/archives/62873/).
+<!-- /illustration:bof6-event-yamame-catch -->
+
+| Stage | Reported input |
+| --- | --- |
+| Cast | Hold the cast button as the gauge rises; release at the chosen moment. |
+| Bite | Make an upward gesture on the button to begin the fishing battle. |
+| Catch | Holding Catch raises tension; release near DANGER to loosen the line. |
+
+The report places fish HP above line tension and identifies its catch as ヤマメ. This predates the February 19 public test; timing thresholds and final-service behavior remain unknown. [Original event play report](https://games.app-liv.jp/archives/62873/).
 
 [Combat and missions](../combat/index.md) | [Village rebuilding](../village/index.md) | [Resources](../resources/index.md) | [Master index](../master-index.md)

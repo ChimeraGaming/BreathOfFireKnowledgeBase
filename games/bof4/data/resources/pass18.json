@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bof4-sigre-dragons",
+    "name": "Personal heaveN dragon data",
+    "author": "Sigre (original guide); Personal heaveN (site); ne.jp (web host)",
+    "originalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html",
+    "canonicalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html",
+    "category": "Player research",
+    "versions": [
+      "Japanese-language PlayStation-era guide; exact retail region/revision unstated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Original Japanese transformation and summoned-dragon reference, including users, acquisition routes and an upgrade-score list that conflicts with a PAL guide.",
+    "verification": "partial",
+    "status": "Historical reference",
+    "lastUpdate": null,
+    "license": "No reuse license established. Original text and linked game media retain their owners’ rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html",
+    "limitations": [
+      "The 20000-point second threshold conflicts with RPG Soluce’s 25000; native comparison unresolved.",
+      "Guide labels are not a complete USA ID mapping.",
+      "The site’s dated ranking announcement does not date this page."
+    ],
+    "related": [
+      "bof4-herring-notes",
+      "bof4-sigre-fishing",
+      "bof4-rpgsoluce-fishing"
+    ],
+    "evidence": [
+      "https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html",
+      "https://www.ne.jp/asahi/personal/heaven/games/bof4/index.html",
+      "https://www.rpgsoluce.com/soluces/ps1/bof4/quetes/dragons.htm"
+    ],
+    "verifiedOn": "2026-12-31"
+  }
+]

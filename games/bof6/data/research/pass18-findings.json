@@ -1,0 +1,35 @@
+[
+  {
+    "id": "BOFVI-041",
+    "subject": "The September test report distinguishes retargeting from stopping an attack to move",
+    "version": "Japanese September 8-15, 2015 test, reported September 25",
+    "source": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "observation": "泊 裕一郎 reports that tapping another monster changes the attack target, while tapping away interrupts attacking and commands movement away. This is not evidence of a dedicated dodge action or invulnerability period.",
+    "method": "Read the original first-hand battle-control paragraphs and the stated test period.",
+    "confidence": "Attributed contemporary play observation",
+    "limitations": ["No original targeting code, movement timing or later-service equivalence established."],
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "BOFVI-042",
+    "subject": "Named February encounters supply warning and healer examples without an enemy script table",
+    "version": "Japanese February 2016 prelaunch test, reported February 29",
+    "source": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "observation": "箭本進一 describes a red beam-warning area for パトロールリード and captioned final-hit stun. A separate encounter pairs ちびゴブリン大将 with healer ゴブリンシャーマン; attacking the healer first is the writer's advice.",
+    "method": "Read the original battle paragraphs and their named screenshot captions.",
+    "confidence": "Attributed first-hand encounter descriptions",
+    "limitations": ["No attack interval, stun duration, healing formula or complete enemy decision table recovered.", "Do not replace source names with unverified localized names."],
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "BOFVI-043",
+    "subject": "The February event demo describes separate cast, hook and tension inputs",
+    "version": "February 4, 2016 media-event demo, reported February 5",
+    "source": "https://games.app-liv.jp/archives/62873/",
+    "observation": "The report describes releasing Cast after its gauge rises, an upward gesture at a bite, and holding/releasing Catch to raise/relax tension. It places fish HP above tension and names the catch ヤマメ.",
+    "method": "Read the demo's fishing sequence, captions and article author/date metadata.",
+    "confidence": "Contemporary event-demo observation",
+    "limitations": ["Earlier than the February 19 public test; no exact gesture threshold, tension formula or final-service behavior established.", "Article metadata names Appliv Games editorial staff, without an individual byline."],
+    "verifiedOn": "2026-12-31"
+  }
+]

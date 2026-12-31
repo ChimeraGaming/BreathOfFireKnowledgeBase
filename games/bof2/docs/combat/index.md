@@ -10,6 +10,14 @@ This chapter records selected USA SNES battle-work fields and original-bug resea
 RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo: credited original guide author. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/snes/bof2/cheminement/chapitre-2.htm).
 <!-- /illustration:bof2-original-baba-battle -->
 
+<!-- illustration:bof2-rpgfan-battle-menu -->
+![The battle menu lists Auto, Atc., Guts, Spl., Item and Run beside each character's HP, AP and level.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-014.gif)
+
+*The battle menu lists Auto, Atc., Guts, Spl., Item and Run beside each character's HP, AP and level.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-battle-menu -->
+
 ## [21201] Runtime fighter fields
 
 rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c) identifies the first runtime enemy block at WRAM $7E:1400. Its selected record-relative fields are:
@@ -75,5 +83,7 @@ The [recovery consumers](recovery.md) add staged negative HP results, selected s
 [Shaman selection and bonus arithmetic](shaman-union.md) now trace the original combination lookup, coefficient origin, full-width multiplication, sign controls and selected application caps. The unused luck step remains separate from calculated bonus data.
 
 The [encounter-step reference](../maps/encounter-steps.md) follows battle eligibility and rate profiles before formation selection. Its community escape/Vigor reports remain credited alongside the [new original-consumer comparison](escape.md#21227).
+
+The [enemy target-selection reference](target-selection.md) adds the pre-roll override, reverse party fallback, distinct forward enemy fallback and separate actor-bit producers. Complete command bindings and detection arithmetic remain open; a player's description of Dare or Rip does not settle every raw field.
 
 [Equipment, weight and items](../items/index.md) | [Enemy ROM fields](../file-formats/index.md) | [Graphics and GBA resources](../assets/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)

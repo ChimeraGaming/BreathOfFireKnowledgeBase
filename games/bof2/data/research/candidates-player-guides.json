@@ -1,0 +1,74 @@
+[
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_II/Table_of_Contents",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_II/Table_of_Contents",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this guide was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.spriters-resource.com/snes/breathoffire2/",
+    "canonicalUrl": "https://www.spriters-resource.com/snes/breathoffire2/",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the sprite listing was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.speedrun.com/breath_of_fire_ii",
+    "canonicalUrl": "https://www.speedrun.com/breath_of_fire_ii",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the speedrun page was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/bof2/kyoudoutai.html",
+    "canonicalUrl": "https://tsukac.akiba.coocan.jp/bof/bof2/kyoudoutai.html",
+    "result": "Page not found",
+    "statusCode": 404,
+    "reason": "A search listed this Japanese TownShip guide, but the page is gone.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://renote.net/articles/302193",
+    "canonicalUrl": "https://renote.net/articles/302193",
+    "result": "Opened, not added",
+    "statusCode": 200,
+    "reason": "This general story summary gives a 1995 Japanese release year, which conflicts with the game's 1994 release.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20070607150456/http://www.capcom.co.jp/newproducts/consumer/gbabof2/index.html",
+    "canonicalUrl": "https://web.archive.org/web/20070607150456/http://www.capcom.co.jp/newproducts/consumer/gbabof2/index.html",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's Game Boy Advance page was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20240601015541/https://captown.capcom.com/uploads/content/file/2024/02/20/945/SFC_BoF2_manual_JP.pdf",
+    "canonicalUrl": "https://web.archive.org/web/20240601015541/https://captown.capcom.com/uploads/content/file/2024/02/20/945/SFC_BoF2_manual_JP.pdf",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's upload of the Japanese manual was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20240602213502/https://captown.capcom.com/uploads/content/file/2024/01/23/924/SFC_BoF2_manual_NA.pdf",
+    "canonicalUrl": "https://web.archive.org/web/20240602213502/https://captown.capcom.com/uploads/content/file/2024/01/23/924/SFC_BoF2_manual_NA.pdf",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's upload of the North American manual was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20250618081358/https://captown.capcom.com/en/museums/special/21/docs/127",
+    "canonicalUrl": "https://web.archive.org/web/20250618081358/https://captown.capcom.com/en/museums/special/21/docs/127",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom Town's museum page was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  }
+]

@@ -26,6 +26,8 @@ The [status and casting notes](../combat/status-and-casting.md) credit rages4cal
 
 Fuindin supplies the [state-editor research](../save-data/states.md); its MIT license names Jack Reed. Snes9x's contributors supply the separately licensed snapshot format. The_Fake_God created the older editor, while groat and Zophar's Domain provide its preserved announcement and hosting.
 
+The [item-grant notes](../items/item-grants.md) credit rages4calm's original guards and separate native code. Ray Hardgrit wrote the Super Adventures play report; スバル maintains 表裏一体, whose fishing guide and site policy are separately credited. Their player descriptions do not establish the original USA instruction paths.
+
 ## [12902] Rights and evidence
 
 The knowledge base's original prose and structured descriptions are CC BY 4.0. That license does not cover linked code, game data, patch text or guides.

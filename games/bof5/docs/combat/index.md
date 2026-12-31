@@ -2,13 +2,13 @@
 
 The D-Counter, D-Ratio, Party XP and individual character levels describe different systems. Their labels must not be merged in a save map or gameplay reference.
 
-<!-- illustration:bof5-rpgfan-bird-enemy -->
-![A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-029.jpg)
+<!-- illustration:bof5-rpgfan-fire-battle -->
+![A character raises a sword in front of a wall of flames. The D-Counter and small map stay on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-07.jpg)
 
-*A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.*
+*A character raises a sword in front of a wall of flames. The D-Counter and small map stay on screen.*
 
-Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
-<!-- /illustration:bof5-rpgfan-bird-enemy -->
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-fire-battle -->
 
 ## [51201] D-Counter units
 
@@ -49,6 +49,16 @@ The [ranking and SOL source comparison](ranking-and-sol.md) now records selected
 D-Ratio concerns the ranking and access system, rather than the percentage counter. Exact game-side comparisons, SOL persistence and colony progression still need their original routines. Guide mirrors and a partially readable original colony FAQ now supply bounded references, with uncertain wording and access limits retained beside the claims.
 
 ## [51205] Enemies on the field
+
+Before contact, field actions and placed items can change the encounter. 勝田哲也's October 11, 2002 Japanese preview describes bait distracting an enemy so the party can pass, poison mushrooms carrying a condition into combat, and planted bombs damaging enemies later. It distinguishes PETS, preparation before contact, from APS, AP-based movement and actions after contact. This is a prelaunch report, not a recovered item timer, target-selection rule or confirmation of every retail/regional behavior. [Original GAME Watch report](https://game.watch.impress.co.jp/docs/20021011/qua.htm).
+
+<!-- illustration:bof5-rpgfan-bird-enemy -->
+![A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-029.jpg)
+
+*A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.*
+
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-bird-enemy -->
 
 <!-- illustration:bof5-rpgfan-field-bats -->
 ![Ryu faces a group of bat-like enemies while the local map remains visible.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-026.jpg)

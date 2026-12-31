@@ -1,0 +1,46 @@
+[
+  {
+    "originalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank14.cfg",
+    "canonicalUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank14.cfg",
+    "result": "selected-source-read",
+    "statusCode": null,
+    "reason": "Read original add/count expected-byte guards, hook order, Archipelago placeholder handling, replacement give/deliver and count-based sorting. Found a concrete 63-versus-64 native consumer discrepancy. The original helper bodies, earlier AP affordability and original capacity convention remain unresolved; no game files or runtime used.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof1-snes-recomp"
+  },
+  {
+    "originalUrl": "https://superadventuresingaming.blogspot.com/2019/07/breath-of-fire-snes.html",
+    "canonicalUrl": "https://superadventuresingaming.blogspot.com/2019/07/breath-of-fire-snes.html",
+    "result": "selected-original-player-report-read",
+    "statusCode": null,
+    "reason": "Fresh English inventory/shop search reached Ray Hardgrit's July 11, 2019 first-hours SNES report. Read selected shop icons, Herb stock and GBA quantity-selector comparison. Source image tags supply two ignored illustration candidates; image bytes/pixels were not checked and the writer's edited-GIF caution remains relevant.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof1-hardgrit-snes-report"
+  },
+  {
+    "originalUrl": "https://omoteura.com/breath-of-fire/fishing.html",
+    "canonicalUrl": "https://omoteura.com/breath-of-fire/fishing.html",
+    "result": "selected-japanese-reference-read",
+    "statusCode": null,
+    "reason": "Fresh Japanese full-inventory/fishing angle reached 表裏一体's original fishing overview. Read its full-bag warning, game index's SFC/GBA scope and actual site-policy page identifying maintainer スバル. This is player guidance, not a USA loop-bound or exact revision proof. The initially guessed about.html route failed; the index's actual gaiyou.html link was readable.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof1-omoteura-fishing"
+  },
+  {
+    "originalUrl": "https://github.com/search?q=%22Breath+of+Fire%22+map+editor&type=repositories",
+    "canonicalUrl": null,
+    "result": "no-repositories-returned",
+    "statusCode": null,
+    "reason": "Repository search for the quoted game name plus map editor returned no repositories. Fresh English/SNES map-editor and Japanese map/modify/tool web searches also checked alternative families. This is a bounded search observation, not proof that an editor does not exist.",
+    "checkedOn": "2026-12-31",
+    "method": "Repository search and English/Japanese web searches"
+  },
+  {
+    "originalUrl": "https://velocityra.github.io/awesome-game-file-format-reversing/full/",
+    "canonicalUrl": "https://velocityra.github.io/awesome-game-file-format-reversing/full/",
+    "result": "selected-alternative-tool-catalogue-read",
+    "statusCode": null,
+    "reason": "Read the Breath of Fire section of VelocityRa's format-reversing catalogue as a fresh map-tool alternative. It points to Fuindin's Snes9x save-state editor and a GBA disassembly, not a map-layout editor. Those existing source families retain their own capabilities and credits; no new I map editor was confirmed.",
+    "checkedOn": "2026-12-31"
+  }
+]

@@ -1,0 +1,507 @@
+[
+  {
+    "id": "bof3-lp-rabbi-raccoon",
+    "name": "Let's Play Breath of Fire III",
+    "author": "Rabbi Raccoon (author); Let's Play Archive (publication)",
+    "originalUrl": "https://lparchive.org/Breath-of-Fire-III/",
+    "canonicalUrl": "https://lparchive.org/Breath-of-Fire-III/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation game; region not stated in the checked passage"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A screenshot playthrough in 25 parts, written from 2012 to 2013. Readers voted on party choices, so the route includes challenges.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-01-09",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://lparchive.org/Breath-of-Fire-III/",
+    "limitations": [
+      "Checked the introduction and the list of parts, not every update.",
+      "The archive date is used as the last update."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://lparchive.org/Breath-of-Fire-III/"
+    ]
+  },
+  {
+    "id": "bof3-hg101",
+    "name": "Breath of Fire III history and review",
+    "author": "David DeRienzo (writer); Hardcore Gaming 101 (publication)",
+    "originalUrl": "https://hardcoregaming101.net/breath-of-fire-iii/",
+    "canonicalUrl": "https://hardcoregaming101.net/breath-of-fire-iii/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation",
+      "PSP"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "An overview of the game and its characters, with a section on the PSP version and its release in Japan and Europe.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2009-08-13",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://hardcoregaming101.net/breath-of-fire-iii/",
+    "limitations": [
+      "lastUpdate is the publication date shown on the page.",
+      "This is a review and history article. Its opinions are the writer's own.",
+      "The version comparisons were read, not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://hardcoregaming101.net/breath-of-fire-iii/"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-gallery",
+    "name": "RPGFan Breath of Fire III screenshots",
+    "author": "Capcom (game images); RPGFan (gallery)",
+    "originalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "canonicalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "category": "Player guides",
+    "versions": [
+      "English and Japanese screens; versions not labeled"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "A two-page gallery. The first page has 48 screenshots of fishing, camping, battles, menus, the world map and the title screen.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "limitations": [
+      "The gallery does not name the people who captured the images.",
+      "The gallery does not label each image with its game version."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/"
+    ]
+  },
+  {
+    "id": "bof3-soundtrack-album",
+    "name": "Breath of Fire III Original Soundtrack",
+    "author": "Akari Kaida and Yoshino Aoki (music); Square Enix Music Online (reference page)",
+    "originalUrl": "https://squareenixmusic.com/albums/b/breathfire3.shtml",
+    "canonicalUrl": "https://squareenixmusic.com/albums/b/breathfire3.shtml",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Japanese CD, FSCA-10015"
+    ],
+    "platforms": [
+      "CD"
+    ],
+    "description": "Track list and credits for the original album, released on September 19, 1997 by First Smile Entertainment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://squareenixmusic.com/albums/b/breathfire3.shtml",
+    "limitations": [
+      "The credits come from the reference page and were not compared with the printed booklet."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://squareenixmusic.com/albums/b/breathfire3.shtml"
+    ]
+  },
+  {
+    "id": "bof3-steam-soundtrack",
+    "name": "Breath of Fire III Sound Collection",
+    "author": "Akari Kaida and Yoshino Aoki (music, as credited on the store page); Capcom (publisher)",
+    "originalUrl": "https://store.steampowered.com/app/1335090/",
+    "canonicalUrl": "https://store.steampowered.com/app/1335090/",
+    "category": "Official soundtrack",
+    "versions": [
+      "Sound Collection"
+    ],
+    "platforms": [
+      "Steam"
+    ],
+    "description": "Capcom's official release of the soundtrack, with 95 tracks including \"Pure Again - Staff Roll\". The store page lists MP3, FLAC and AAC formats.",
+    "verification": "partial",
+    "status": "Listed on Steam",
+    "lastUpdate": "2020-06-25",
+    "license": "Commercial release. Rights remain with Capcom and the credited composers.",
+    "downloads": "Paid download on Steam; not bought or tested.",
+    "sourceCode": null,
+    "documentation": "https://store.steampowered.com/app/1335090/",
+    "limitations": [
+      "lastUpdate is the Steam release date.",
+      "The store description was read. The audio was not checked."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://store.steampowered.com/app/1335090/"
+    ]
+  },
+  {
+    "id": "bof3-prima-guide",
+    "name": "Prima's Official Strategy Guide: Breath of Fire III",
+    "author": "P.D. Joyce and Chip Daniels (authors); Prima (publisher); The Video Game Library (catalog page)",
+    "originalUrl": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iii",
+    "canonicalUrl": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iii",
+    "category": "Published strategy guide",
+    "versions": [
+      "English paperback, ISBN 0-7615-0924-0, 1998"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A 184-page printed guide. The description lists a walkthrough, gene combinations, enemy, item and fishing lists, and more than 130 maps.",
+    "verification": "partial",
+    "status": "Catalog entry for a printed book",
+    "lastUpdate": null,
+    "license": "Commercial book. Rights remain with its publisher and authors.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iii",
+    "limitations": [
+      "Only the catalog page was read, not the book.",
+      "The contents come from the publisher's description.",
+      "No scan is linked, because the book is a commercial work."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iii"
+    ]
+  },
+  {
+    "id": "bof3-vally8-guide",
+    "name": "Le coin de Breath of Fire 3",
+    "author": "Vally8",
+    "originalUrl": "http://vally8.free.fr/jeux/breathoffire3/soluce.php",
+    "canonicalUrl": "http://vally8.free.fr/jeux/breathoffire3/soluce.php",
+    "category": "Player guides",
+    "versions": [
+      "French-language guide; game version not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A French walkthrough in six parts, with separate pages for masters, skills, genes, fishing and the Fairy Village.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The author does not allow the walkthrough to be copied to other sites.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://vally8.free.fr/jeux/breathoffire3/soluce.php",
+    "limitations": [
+      "Selected pages were opened, but the advice was not tested in the game.",
+      "The author says the skill list is far from complete."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://vally8.free.fr/jeux/breathoffire3/soluce.php",
+      "http://vally8.free.fr/jeux/breathoffire3/soluce4.php",
+      "http://vally8.free.fr/jeux/breathoffire3/soluce6.php",
+      "http://vally8.free.fr/jeux/breathoffire3/maitres.php",
+      "http://vally8.free.fr/jeux/breathoffire3/competences.php",
+      "http://vally8.free.fr/jeux/breathoffire3/genes.php",
+      "http://vally8.free.fr/jeux/breathoffire3/peche.php",
+      "http://vally8.free.fr/jeux/breathoffire3/villagedesfees.php"
+    ]
+  },
+  {
+    "id": "bof3-playfusion-tips",
+    "name": "Breath of Fire 3 tips in French",
+    "author": "PlayFusion",
+    "originalUrl": "http://playfusion.free.fr/astuces/breath.htm",
+    "canonicalUrl": "http://playfusion.free.fr/astuces/breath.htm",
+    "category": "Player guides",
+    "versions": [
+      "French-language tips; game version not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "French advice on the Fairy Village, including what the colored ability bars mean and which jobs to assign.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://playfusion.free.fr/astuces/breath.htm",
+    "limitations": [
+      "The advice was not tested in the game.",
+      "The page does not name its author."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://playfusion.free.fr/astuces/breath.htm"
+    ]
+  },
+  {
+    "id": "bof3-kaida-interview",
+    "name": "Akari Kaida interview",
+    "author": "Akari Kaida (interviewed); VGMO",
+    "originalUrl": "https://www.vgmonline.net/akarikaidainterview/",
+    "canonicalUrl": "https://www.vgmonline.net/akarikaidainterview/",
+    "category": "Developer interview",
+    "versions": [
+      "Breath of Fire III music"
+    ],
+    "platforms": [
+      "Music"
+    ],
+    "description": "An interview with a lead composer of Breath of Fire III.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-05-31",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmonline.net/akarikaidainterview/",
+    "limitations": [
+      "Selected parts were read. Statements belong to the people interviewed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.vgmonline.net/akarikaidainterview/"
+    ]
+  },
+  {
+    "id": "bof3-aoki-interview",
+    "name": "Yoshino Aoki interview on III and IV",
+    "author": "Yoshino Aoki (interviewed); VGMO",
+    "originalUrl": "https://www.vgmonline.net/yoshinoaokiinterview2/",
+    "canonicalUrl": "https://www.vgmonline.net/yoshinoaokiinterview2/",
+    "category": "Developer interview",
+    "versions": [
+      "Breath of Fire III music",
+      "Breath of Fire IV music"
+    ],
+    "platforms": [
+      "Music"
+    ],
+    "description": "The composer looks back on scoring Breath of Fire III and IV.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-05-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmonline.net/yoshinoaokiinterview2/",
+    "limitations": [
+      "Selected parts were read. Statements belong to the people interviewed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.vgmonline.net/yoshinoaokiinterview2/"
+    ]
+  },
+  {
+    "id": "bof3-dragnier-artwork",
+    "name": "Breath of Fire III press artwork",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "category": "Official artwork reference",
+    "versions": [
+      "Press material for the PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Official art from two GamePro press discs preserved by the Video Game History Foundation.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "limitations": [
+      "The image files were not downloaded."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iii-artwork/"
+    ]
+  },
+  {
+    "id": "bof3-dragnier-trivia",
+    "name": "Breath of Fire III cameos and references",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iii-trivia/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iii-trivia/",
+    "category": "Community reference",
+    "versions": [
+      "English PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Covers the Chun-Li and Sakura cameos and the Resident Evil references.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iii-trivia/",
+    "limitations": [
+      "Contains spoilers.",
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iii-trivia/"
+    ]
+  },
+  {
+    "id": "bof3-dragnier-release-info",
+    "name": "Breath of Fire III release list",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iii/breath-of-fire-iii-release-info/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iii/breath-of-fire-iii-release-info/",
+    "category": "Release history",
+    "versions": [
+      "Releases across all listed regions"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PlayStation Portable"
+    ],
+    "description": "Lists releases by platform and region with dates, product numbers, barcodes and prices.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iii/breath-of-fire-iii-release-info/",
+    "limitations": [
+      "The site marks some cells as unknown or pending."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iii/breath-of-fire-iii-release-info/"
+    ]
+  },
+  {
+    "id": "bof3-rpgdl",
+    "name": "Breath of Fire 3 fishing, gene and bug data",
+    "author": "東京ダイモス and Kelly (text); RPG Data Library",
+    "originalUrl": "https://www.rpgdl.org/ps/bof3.html",
+    "canonicalUrl": "https://www.rpgdl.org/ps/bof3.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tables of fishing spots, which spots hold each fish, dragon genes and bugs.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgdl.org/ps/bof3.html",
+    "limitations": [
+      "The data was not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgdl.org/ps/bof3.html"
+    ]
+  },
+  {
+    "id": "bof3-takuyo-notes",
+    "name": "Breath of Fire III PSP completion notes",
+    "author": "たくよ (blog author)",
+    "originalUrl": "https://takuyo.blog.jp/archives/21050385.html",
+    "canonicalUrl": "https://takuyo.blog.jp/archives/21050385.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "A Japanese player's review and strategy notes after finishing the PSP version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-02-24",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://takuyo.blog.jp/archives/21050385.html",
+    "limitations": [
+      "lastUpdate is the publication date.",
+      "These are one player's recommendations and were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://takuyo.blog.jp/archives/21050385.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-treasure",
+    "name": "Breath of Fire III item locations",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/treasure.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/treasure.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of items found in chests, cupboards and other places, arranged by area.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/treasure.html",
+    "limitations": [
+      "Item locations were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/treasure.html"
+    ]
+  }
+]

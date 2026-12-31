@@ -14,6 +14,14 @@ These are dated Japanese test and interview observations, without recovered item
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-test-costume-equipment -->
 
+<!-- illustration:bof6-dengeki-weapon-shop -->
+![The 武器ショップ lists weapons with a level and price beside each name.](https://dengekionline.com/elem/000/001/228/1228379/bof6_12_cs1w1_298x.jpg)
+
+*The 武器ショップ lists weapons with a level and price beside each name.*
+
+Japanese service image published March 3, 2016; capture platform not stated. Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. [Source](https://dengekionline.com/elem/000/001/228/1228366/).
+<!-- /illustration:bof6-dengeki-weapon-shop -->
+
 ## [61222] Multiplayer has a different progression trade-off
 
 The February report describes automatic party formation from the town mission board. Its multiplayer caption says missions cost no stamina but award no experience, while supplying weapon crafting/evolution materials. This is the reported test behavior, not every later mission's reward policy. [Mission section and caption][play].

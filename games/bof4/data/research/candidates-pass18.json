@@ -1,0 +1,72 @@
+[
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md",
+    "result": "Pinned original-path annotations read",
+    "statusCode": 200,
+    "reason": "Skill sources, dragon records, picker and reversion paragraphs inspected through the pinned raw source. No executable, generated game code or assets retrieved.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Dragon%20Forms.md",
+    "canonicalUrl": "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Dragon%20Forms.md",
+    "result": "Original form-order, file-location and instruction note read",
+    "statusCode": 200,
+    "reason": "Red Herring receives original research credit. The first-slot chapter claim remains separate from the short printed flag-reader fragment. Raw pinned Markdown read; no game containers retrieved.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-herring-notes"
+  },
+  {
+    "originalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/index.html",
+    "canonicalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/index.html",
+    "result": "Original link index and creator footer read",
+    "statusCode": 200,
+    "reason": "The actual dragon.html link was followed. Correct Shift-JIS decoding was needed; the dated ranking announcement does not date the dragon page.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html",
+    "canonicalUrl": "https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html",
+    "result": "Original Japanese dragon page read",
+    "statusCode": 200,
+    "reason": "Sigre lists 20000 as the second upgrade threshold, versus 25000 in the separately credited PAL guide. The original comparison remains unresolved.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-sigre-dragons"
+  },
+  {
+    "originalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/quetes/dragons.htm",
+    "canonicalUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/quetes/dragons.htm",
+    "result": "Original PAL dragon reference read",
+    "statusCode": 200,
+    "reason": "Compared the Game Points paragraph, form table and summon table. Delldongo and Tennee retain guide credit separately from RPG Soluce/Ikoula hosting. Small source figures were identified but no media retrieved.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-rpgsoluce-fishing"
+  },
+  {
+    "originalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md#L960-L1000",
+    "canonicalUrl": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/field.md#L960-L1000",
+    "result": "Existing map editing capability reconfirmed",
+    "statusCode": 200,
+    "reason": "The original documentation gives F4 live editing and Start saving .edit patches, covering cells, vertices, textures and exits. Only existing tiles can be changed; world maps and minigames are excluded. This is the already listed implementation, not a new editor.",
+    "method": "Fresh English room/editor and Japanese マップエディタ and マップ 編集 ツール searches, followed by pinned original field documentation.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof4-odin-recomp"
+  },
+  {
+    "originalUrl": "https://api.github.com/search/repositories?q=%22Breath%20of%20Fire%20IV%22%20map%20editor",
+    "canonicalUrl": "https://api.github.com/search/repositories?q=%22Breath%20of%20Fire%20IV%22%20map%20editor",
+    "result": "Bounded repository search returned zero results",
+    "statusCode": 200,
+    "reason": "Exact query: \"Breath of Fire IV\" map editor. This narrow repository-name/description search misses known capability documented inside other repositories and does not establish absence of editors.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.emunews.fr/games/breath-of-fire-iv.html",
+    "canonicalUrl": "https://www.emunews.fr/games/breath-of-fire-iv.html",
+    "result": "Search result reidentified an already documented port family",
+    "statusCode": null,
+    "reason": "The indexed summary points back to the existing plaught-armor recompilation and map editor. Its article body was not inspected or promoted as independent editing evidence; the original field documentation was used instead.",
+    "checkedOn": "2026-12-31"
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "id": "bof5-lp-scintilla",
+    "name": "Let's Play Breath of Fire: Dragon Quarter",
+    "author": "Scintilla (author); Let's Play Archive (publication)",
+    "originalUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/",
+    "canonicalUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation 2 game; region not stated in the checked passage"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A screenshot playthrough in 49 parts, written from 2017 to 2018, including New Game+ updates.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2019-05-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/",
+    "limitations": [
+      "Checked the introduction and the list of parts, not every update.",
+      "The archive date is used as the last update."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/"
+    ]
+  },
+  {
+    "id": "bof5-hg101",
+    "name": "Breath of Fire V: Dragon Quarter history and review",
+    "author": "Kurt Kalata (writer); Hardcore Gaming 101 (publication)",
+    "originalUrl": "https://hardcoregaming101.net/breath-of-fire-v-dragon-quarter/",
+    "canonicalUrl": "https://hardcoregaming101.net/breath-of-fire-v-dragon-quarter/",
+    "category": "Player guides",
+    "versions": [
+      "American, Japanese and European covers shown"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "An overview of the setting, characters, battle system and replay features, with regional covers.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2008-09-21",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://hardcoregaming101.net/breath-of-fire-v-dragon-quarter/",
+    "limitations": [
+      "lastUpdate is the publication date shown on the page.",
+      "This is a review and history article. Its opinions are the writer's own.",
+      "The version comparisons were read, not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://hardcoregaming101.net/breath-of-fire-v-dragon-quarter/"
+    ]
+  },
+  {
+    "id": "bof5-rpgclassics-shrine",
+    "name": "RPGClassics Dragon Quarter shrine",
+    "author": "Skankin_Garbage and Walhalla (authors); RPGClassics (host)",
+    "originalUrl": "https://tartarus.rpgclassics.com/bof5/",
+    "canonicalUrl": "https://tartarus.rpgclassics.com/bof5/",
+    "category": "Player guides",
+    "versions": [
+      "English names; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A reference site with a walkthrough and pages for the ant colony, D-Ratio, SOL, Kokon Horay, bosses, enemies, equipment, items, skills and shops.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://tartarus.rpgclassics.com/bof5/",
+    "limitations": [
+      "Read the home, ant colony and D-Ratio pages. The other pages were not checked.",
+      "The point tables were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://tartarus.rpgclassics.com/bof5/",
+      "https://tartarus.rpgclassics.com/bof5/antz.shtml",
+      "https://tartarus.rpgclassics.com/bof5/d-ratio.shtml"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-creators-interview",
+    "name": "Creator's Talk 2003: Makoto Ikehara and Tatsuya Yoshikawa",
+    "author": "Chris Winkler and Eve C. (interviewers); Makoto Ikehara and Tatsuya Yoshikawa (interviewees); RPGFan (publication)",
+    "originalUrl": "https://www.rpgfan.com/feature/rpgfan-exclusive-interview-series-creators-talk-2003-makoto-ikehara-and-tatsuya-yoshikawa-breath-of-fire-dragon-quarter/",
+    "canonicalUrl": "https://www.rpgfan.com/feature/rpgfan-exclusive-interview-series-creators-talk-2003-makoto-ikehara-and-tatsuya-yoshikawa-breath-of-fire-dragon-quarter/",
+    "category": "Developer interviews",
+    "versions": [
+      "Dragon Quarter, Japanese and US release period"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "An interview with two of the game's developers. Ikehara describes his work as direction, scenario scripting and executive production.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2003-03-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/feature/rpgfan-exclusive-interview-series-creators-talk-2003-makoto-ikehara-and-tatsuya-yoshikawa-breath-of-fire-dragon-quarter/",
+    "limitations": [
+      "lastUpdate is the publication date.",
+      "The interview is published in English. The original wording is not shown in the checked passage."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/feature/rpgfan-exclusive-interview-series-creators-talk-2003-makoto-ikehara-and-tatsuya-yoshikawa-breath-of-fire-dragon-quarter/"
+    ]
+  },
+  {
+    "id": "bof5-steam-soundtrack",
+    "name": "Breath of Fire: Dragon Quarter Original Soundtrack",
+    "author": "Hitoshi Sakimoto (music, as credited on the store page); Capcom (publisher)",
+    "originalUrl": "https://store.steampowered.com/app/1335110/",
+    "canonicalUrl": "https://store.steampowered.com/app/1335110/",
+    "category": "Official soundtrack",
+    "versions": [
+      "Original Soundtrack"
+    ],
+    "platforms": [
+      "Steam"
+    ],
+    "description": "Capcom's official release of the soundtrack, with 47 tracks. The store page lists MP3, FLAC and AAC formats.",
+    "verification": "partial",
+    "status": "Listed on Steam",
+    "lastUpdate": "2020-06-25",
+    "license": "Commercial release. Rights remain with Capcom and the credited composers.",
+    "downloads": "Paid download on Steam; not bought or tested.",
+    "sourceCode": null,
+    "documentation": "https://store.steampowered.com/app/1335110/",
+    "limitations": [
+      "lastUpdate is the Steam release date.",
+      "The store description was read. The audio was not checked."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://store.steampowered.com/app/1335110/"
+    ]
+  },
+  {
+    "id": "bof5-psmk2-tips",
+    "name": "Dragon Quarter player tips",
+    "author": "Named contributors; psmk2.net (publication)",
+    "originalUrl": "http://www.psmk2.net/ps2/soft/rpg/breath5/urawaza.html",
+    "canonicalUrl": "http://www.psmk2.net/ps2/soft/rpg/breath5/urawaza.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Japanese reader tips on SOL, party experience, Kokon Horay, bank trading and Gold EXP. Each tip names its contributor.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://www.psmk2.net/ps2/soft/rpg/breath5/urawaza.html",
+    "limitations": [
+      "These are reader submissions and were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://www.psmk2.net/ps2/soft/rpg/breath5/urawaza.html"
+    ]
+  },
+  {
+    "id": "bof5-dragnier-overview",
+    "name": "Dragon Quarter overview and development history",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/",
+    "category": "Development history",
+    "versions": [
+      "PlayStation 2 release"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Summarizes the story and how the game was made, with a list of sources.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/",
+    "limitations": [
+      "The original interviews should be checked before quoting the developers."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/"
+    ]
+  },
+  {
+    "id": "bof5-dragnier-release-info",
+    "name": "Dragon Quarter release list",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-release-info/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-release-info/",
+    "category": "Release history",
+    "versions": [
+      "Releases across all listed regions"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Lists releases by region with dates, product numbers, barcodes and prices.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-release-info/",
+    "limitations": [
+      "The site marks some cells as unknown or pending."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-release-info/"
+    ]
+  },
+  {
+    "id": "bof5-dragnier-d-counter",
+    "name": "Why Dragon Quarter's D-Counter works",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/why-breath-of-fire-v-dragon-quarters-d-counter-works/",
+    "canonicalUrl": "https://www.dragnier.net/why-breath-of-fire-v-dragon-quarters-d-counter-works/",
+    "category": "Game-system analysis",
+    "versions": [
+      "PlayStation 2 release"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A short article and video about what the D-Counter does for the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2026-11-15",
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/why-breath-of-fire-v-dragon-quarters-d-counter-works/",
+    "limitations": [
+      "The article was opened. The video was not watched."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/why-breath-of-fire-v-dragon-quarters-d-counter-works/"
+    ]
+  },
+  {
+    "id": "bof5-sakimoto-interview",
+    "name": "Hitoshi Sakimoto career interview",
+    "author": "Hitoshi Sakimoto (interviewed); VGMO",
+    "originalUrl": "https://www.vgmonline.net/hitoshisakimotointerview3/",
+    "canonicalUrl": "https://www.vgmonline.net/hitoshisakimotointerview3/",
+    "category": "Developer interview",
+    "versions": [
+      "Composer career"
+    ],
+    "platforms": [
+      "Music"
+    ],
+    "description": "An interview with the composer of Dragon Quarter. It covers his whole career, not only this game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-07-26",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmonline.net/hitoshisakimotointerview3/",
+    "limitations": [
+      "Selected parts were read. Statements belong to the people interviewed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.vgmonline.net/hitoshisakimotointerview3/"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-soundtrack",
+    "name": "Dragon Quarter soundtrack review",
+    "author": "Christopher Holzworth; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/music-review/breath-of-fire-v-dragon-quarter-original-soundtrack/",
+    "canonicalUrl": "https://www.rpgfan.com/music-review/breath-of-fire-v-dragon-quarter-original-soundtrack/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "CPCA-1067/8"
+    ],
+    "platforms": [
+      "Music album"
+    ],
+    "description": "A review with album details and composer credits.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2003-01-08",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/music-review/breath-of-fire-v-dragon-quarter-original-soundtrack/",
+    "limitations": [
+      "lastUpdate is the review date.",
+      "Opinions belong to the reviewer."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/music-review/breath-of-fire-v-dragon-quarter-original-soundtrack/"
+    ]
+  },
+  {
+    "id": "bof5-vgmo-soundtrack",
+    "name": "Dragon Quarter soundtrack review at VGMO",
+    "author": "Chris Greening; VGMO",
+    "originalUrl": "https://www.vgmonline.net/breathfire5/",
+    "canonicalUrl": "https://www.vgmonline.net/breathfire5/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "CPCA-1067/8"
+    ],
+    "platforms": [
+      "Music album"
+    ],
+    "description": "A track-by-track look at the soundtrack.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-08-29",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmonline.net/breathfire5/",
+    "limitations": [
+      "lastUpdate is the publication date.",
+      "Opinions belong to the reviewer."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.vgmonline.net/breathfire5/"
+    ]
+  },
+  {
+    "id": "bof5-rpgclassics-rereview",
+    "name": "Dragon Quarter re-review and discussion",
+    "author": "Skankin_Garbage and forum members; RPGClassics Agora",
+    "originalUrl": "https://discourse.rpgclassics.com/t/breath-of-fire-dragon-quarter-re-review/20259",
+    "canonicalUrl": "https://discourse.rpgclassics.com/t/breath-of-fire-dragon-quarter-re-review/20259",
+    "category": "Community reference",
+    "versions": [
+      "PlayStation 2 release"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A player's 2008 re-review and the replies to it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2008-07-09",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://discourse.rpgclassics.com/t/breath-of-fire-dragon-quarter-re-review/20259",
+    "limitations": [
+      "These are player opinions.",
+      "lastUpdate is the date of the first post."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://discourse.rpgclassics.com/t/breath-of-fire-dragon-quarter-re-review/20259"
+    ]
+  }
+]

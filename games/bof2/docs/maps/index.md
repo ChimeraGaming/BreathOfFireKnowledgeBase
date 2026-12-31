@@ -2,6 +2,22 @@
 
 Contents: [scene metadata](#20901), [layout and actors](#20902), [encounters](#20903), [remaining questions](#20904).
 
+<!-- illustration:bof2-rpgfan-town-shops -->
+![The party stands near buildings marked INN and SHOP. The gallery does not name the town.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif)
+
+*The party stands near buildings marked INN and SHOP. The gallery does not name the town.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-town-shops -->
+
+<!-- illustration:bof2-rpgfan-world-map -->
+![The party crosses the world map below a round building on a raised area. Cloud shadows cover parts of the land.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-09.gif)
+
+*The party crosses the world map below a round building on a raised area. Cloud shadows cover parts of the land.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-world-map -->
+
 ## [20901] Scene metadata pointers
 
 The disassembly's scene-table document identifies 768 little-endian 16-bit pointers at file `0x6CF00-0x6D500`. Their base is the **table start, `0x6CF00`**, not the start of bank 06. Its example first pointer, `0x0600`, resolves to file `0x6D500`.
@@ -72,14 +88,40 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 
 ## [20981] TownShip
 
-The [TownShip guide](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/) illustrates carpenter choices and village services. Its first-carpenter example shows the town's houses, paths and central well.
+The [TownShip guide](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/) illustrates carpenter choices and village services. Its first-carpenter example shows the town's houses, paths and central fountain.
 
 <!-- illustration:bof2-original-township-buildings -->
-![One of the guide's TownShip layouts, with houses and paths around the central well.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/AlmarsGuides%20TownShip.png)
+![One of the guide's TownShip layouts, with houses and paths around the central fountain.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/AlmarsGuides%20TownShip.png)
 
-*One of the guide's TownShip layouts, with houses and paths around the central well.*
+*One of the guide's TownShip layouts, with houses and paths around the central fountain.*
 
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide and screenshot presentation; individual capturer unstated. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/).
 <!-- /illustration:bof2-original-township-buildings -->
+
+## [20990] World and location maps
+
+The Video Game Atlas has 33 maps for the SNES game, made by Tropicon. The links open the full images. Not every room has been compared with the game. JonLeung also made a [chart of shaman unions](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-ShamanUnisons.png). [Map list at VGMaps](https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII).
+
+<!-- illustration:bof2-vgmaps-township -->
+![Several outdoor views of TownShip are shown with separate drawings of its rooms.](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Township.png)
+
+*Several outdoor views of TownShip are shown with separate drawings of its rooms.*
+
+SNES version; exact region not stated. Capcom (game imagery); Tropicon (map); VGMaps.com (host). [Source](https://www.vgmaps.com/Atlas/SuperNES/index.htm).
+<!-- /illustration:bof2-vgmaps-township -->
+
+| Map | Map | Map |
+| --- | --- | --- |
+| [World](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-World.png) | [World (Start)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-World%28Start%29.png) | [World (End)](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-World%28End%29.png) |
+| [Gate](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Gate.png) | [Show Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-ShowCave.png) | [Hometown](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Hometown.png) |
+| [Mt. Fubi](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-MtFubi.png) | [Township](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Township.png) | [Coursair](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Coursair.png) |
+| [Tag Woods](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-TagWoods.png) | [Mt. Rocko](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-MtRocko.png) | [Windia](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Windia.png) |
+| [Capitan](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Capitan.png) | [Witch Tower](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-WitchTower.png) | [Wild Cat](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-WildCat.png) |
+| [Sima Fort](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-SimaFort.png) | [Whale Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-WhaleCave.png) | [Guntz](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Guntz.png) |
+| [Tunlan](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Tunlan.png) | [Uparupa Cave](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-UparupaCave.png) | [Highfort](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Highfort.png) |
+| [Mt. Maori](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-MtMaori.png) | [Dream World](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-DreamWorld.png) | [Sky Tower](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-SkyTower.png) |
+| [Farm Town](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-FarmTown.png) | [Namanda](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Namanda.png) | [Evrai](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Evrai.png) |
+| [Cot Land](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-CotLand.png) | [Thieves Tomb](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-ThievesTomb.png) | [Bando](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Bando.png) |
+| [Dologany](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Dologany.png) | [Infinity](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Infinity.png) | [Miscellaneous](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Miscellaneous.png) |
 
 [Historical viewer reports and editor scope](../tools/index.md#22205) | [File formats](../file-formats/index.md) | [Research gaps](../research/index.md#22503) | [Return to master index](../master-index.md)

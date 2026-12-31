@@ -1,0 +1,76 @@
+[
+  {
+    "id": "BOFIV-132",
+    "subject": "Dragon HP records and human battle copies have separate state",
+    "version": "USA PlayStation SLUS-01324 annotations at plaught-armor pin 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#L622-L628",
+    "observation": "The notes identify GAME 0x80195F40 as returning a six-byte form record: flags at +0, current/max HP halfwords at +2/+4. They identify Ryu/Fou-Lu bases 0x8011B8D8/0x8011B8FC in the selected chapter context. Reversion stores HP back, clears combatant +0x1A3 bit 0, restores human ID 0/6 and rebuilds through 0x8019671C.",
+    "method": "Read pinned original-path annotations and distinguished persistent form records from combatant fields. No game files or runtime used.",
+    "confidence": "Attributed source research; native instruction bodies not independently traced",
+    "limitations": [
+      "The Fou-Lu base is conditional on the cited chapter state being 6.",
+      "RAM coordinates do not establish raw-save offsets or regional mappings.",
+      "Full stat assembly, HP-restoration callers and AP upkeep remain unresolved."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "docs/battle.md",
+    "function": "0x80195F40; 0x801C0824; 0x801C10DC; 0x8019671C",
+    "offset": "Form record +0/+2/+4; combatant +0x1A3"
+  },
+  {
+    "id": "BOFIV-133",
+    "subject": "Dragon picker joins live HP to a four-row form table",
+    "version": "USA PlayStation SLUS-01324 source annotations at 8906ac0",
+    "source": "https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#L618-L635",
+    "observation": "The menu table at 0x801C6000 has four rows of six entries. The account uses row 2 in Fou-Lu’s chapter and the next row for upgrade flag 0x80. The picker at 0x801D0254 requires nonzero record HP and makes the form action 211 plus the table entry.",
+    "method": "Read the Skill sources and Dragon records paragraphs, keeping record flags, table entries and action IDs distinct.",
+    "confidence": "Attributed original consumer account",
+    "limitations": [
+      "Ownership and upgrade flags do not recover every story prerequisite.",
+      "No complete table, selection trace, AP rule or cross-region correspondence verified."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "docs/battle.md",
+    "function": "Dragon picker 0x801D0254",
+    "address": "0x801C6000"
+  },
+  {
+    "id": "BOFIV-134",
+    "subject": "Dragon spell rows and a chapter-flag test use different coordinates",
+    "version": "USA PlayStation research in Red Herring pin f66873128e54f778d429f16bf950e93d4c0e6964",
+    "source": [
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Dragon%20Forms.md#L18-L27",
+      "https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Dragon%20Forms.md#L187-L198"
+    ],
+    "observation": "Red Herring identifies eight-byte spell rows at BTLCOMD.EMI file offset 0x1C32C, but at 0x7232C/0x7032C in AREAB000/001.EMI. The Pre-Chapter 3 fragment masks the flag bit index with 7, extracts one bit and uses sltiu with 1 on the returned low byte. The broad first-spell lock is the original author’s annotation; all caller operands are not printed.",
+    "method": "Read the original table locator and annotated MIPS fragment; no proprietary container retrieved.",
+    "confidence": "High for printed offsets/instructions; full chapter interpretation remains attributed",
+    "limitations": [
+      "An eight-byte spell row is not the six-byte HP record.",
+      "The fragment alone does not identify the flag number or every caller.",
+      "No complete form-spell layout or regional container comparison established."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "Mechanics/Battle/Dragon Forms.md",
+    "function": "Flag reader 0x80191834; check 0x801D15F4",
+    "offset": "BTLCOMD.EMI +0x1C32C"
+  },
+  {
+    "id": "BOFIV-135",
+    "subject": "Japanese and PAL upgrade lists disagree at 20000 versus 25000 points",
+    "version": "Sigre’s Japanese-language guide and Delldongo/Tennee’s explicitly PAL guide; exact retail revisions unstated",
+    "source": [
+      "https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html",
+      "https://www.rpgsoluce.com/soluces/ps1/bof4/quetes/dragons.htm"
+    ],
+    "observation": "Sigre lists transformation upgrade scores 10000,20000,35000,50000. The RPG Soluce guide lists 10000,25000,35000,50000. Sigre separately lists transformation and summoned dragons, users and acquisition routes, but its form rows do not assign each printed threshold to a unique form.",
+    "method": "Decoded the original Japanese page as Shift-JIS, read its creator footer and compared the original PAL dragon page.",
+    "confidence": "High for the disagreement in the published texts; game-side threshold unresolved",
+    "limitations": [
+      "No original score comparison, rounding or exact endpoint verified.",
+      "The discrepancy does not establish a Japanese/PAL code difference.",
+      "Guide names have not been mapped completely to USA form IDs."
+    ],
+    "verifiedOn": "2026-12-31"
+  }
+]

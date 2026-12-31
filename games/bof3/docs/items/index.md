@@ -2,6 +2,14 @@
 
 Compare weight, element and special effects as well as Power or Defense. A stronger weapon can make a character slower, and resistance can matter more than a small Defense increase.
 
+<!-- illustration:bof3-rpgfan-items-menu -->
+![The Items menu shows Ryu, Rei and Momo with their levels, HP and AP below a row of category icons.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-018.jpg)
+
+*The Items menu shows Ryu, Rei and Momo with their levels, HP and AP below a row of category icons.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-items-menu -->
+
 This is a selected reference for US PlayStation `SLUS-00422`, based on the source reconstruction at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It is not a complete catalogue or a retail playthrough. PSP, Japanese and PAL data need separate checks.
 
 Read [stealing and battle drops](steal-and-drops.md) for immediate theft, Pilfer damage, Charm/event state, collected rewards and inventory insertion.

@@ -1,0 +1,58 @@
+[
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire:_Dragon_Quarter",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire:_Dragon_Quarter",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this guide was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://archive.rpgamer.com/games/bof/bof5/info/bof5_dq_meo.html",
+    "canonicalUrl": "https://archive.rpgamer.com/games/bof/bof5/info/bof5_dq_meo.html",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the RPGamer page was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://breathoffire.neoseeker.com/wiki/D-Ratio_(Dragon_Quarter)",
+    "canonicalUrl": "https://breathoffire.neoseeker.com/wiki/D-Ratio_(Dragon_Quarter)",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the D-Ratio page was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://gemelog.jp/games/breath-of-fire-5/secrets/",
+    "canonicalUrl": "https://gemelog.jp/games/breath-of-fire-5/secrets/",
+    "result": "Opened, not added",
+    "statusCode": 200,
+    "reason": "The page says it reorganizes information from other guide sites but does not name them, so its claims cannot be traced.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20030810051046/http://www.capcom.co.jp/dq/",
+    "canonicalUrl": "https://web.archive.org/web/20030810051046/http://www.capcom.co.jp/dq/",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's game site was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20090923210302/http://www.capcom.co.jp:80/dq/diary/diary01.html",
+    "canonicalUrl": "https://web.archive.org/web/20090923210302/http://www.capcom.co.jp:80/dq/diary/diary01.html",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so the developer diary was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20090908151639/http://www.capcom.co.jp/dq/interview/no_001.html",
+    "canonicalUrl": "https://web.archive.org/web/20090908151639/http://www.capcom.co.jp/dq/interview/no_001.html",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's Yasunori Mitsuda interview was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  }
+]

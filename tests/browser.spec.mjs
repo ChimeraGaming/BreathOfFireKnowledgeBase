@@ -55,6 +55,41 @@ test('guide images keep captions, source credits and proportions at narrow width
   }
 });
 
+test('guide images describe themselves on hover and enlarge without leaving the page',async({page,baseURL,isMobile})=>{
+  const record=illustrations.find(record=>record.gameId==='bof3');
+  await page.goto(new URL(illustrationRoute(record),baseURL).href);
+  const address=page.url(),figure=page.locator(`#figure-${record.id}`),link=figure.locator('.guide-image'),dialog=page.locator('.image-zoom');
+  await link.scrollIntoViewIfNeeded();
+  await expect(link.locator('img')).toHaveAttribute('title',record.alt);
+  const open=()=>isMobile?link.tap():link.click();
+  await open();
+  await expect(dialog).toBeVisible();
+  await expect(dialog).toContainText(record.caption);
+  const zoomed=dialog.locator('img');
+  await expect(zoomed).toHaveAttribute('alt',record.alt);
+  await expect(zoomed).toHaveAttribute('referrerpolicy','no-referrer');
+  const size=await zoomed.evaluate(img=>{const box=img.getBoundingClientRect();return {width:box.width/innerWidth,height:box.height/innerHeight,ratio:box.width/box.height};});
+  expect(Math.abs(Math.max(size.width/(isMobile?.96:.8),size.height/.8)-1)).toBeLessThan(.02);
+  expect(Math.abs(size.ratio-record.width/record.height)).toBeLessThan(.02);
+  await page.addScriptTag({path:axePath});
+  expect(await page.evaluate(async()=>(await axe.run('.image-zoom')).violations.map(item=>item.id))).toEqual([]);
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  await open();
+  await dialog.getByRole('button',{name:'Close'}).click();
+  await expect(dialog).toBeHidden();
+  await open();
+  await page.mouse.click(4,4);
+  await expect(dialog).toBeHidden();
+  await link.focus();
+  await page.keyboard.press('Enter');
+  await expect(dialog).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(link).toBeFocused();
+  expect(page.url()).toBe(address);
+  expect(page.context().pages()).toHaveLength(1);
+});
+
 test('unavailable guide images retain their explanation and working source link',async({page,baseURL})=>{
   const record=illustrations.find(record=>record.gameId==='bof3');
   await page.goto(new URL(illustrationRoute(record),baseURL).href);

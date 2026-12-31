@@ -84,6 +84,14 @@ Unmatched cases return the input. Halving truncates and forces a minimum of 1. D
 
 [KWhazit](https://kwhazit.ucoz.net/trans/BoF2/magic.html) describes dragon power using the remaining-AP fraction squared and labels the accompanying damage chart as estimated. The instruction sequence below preserves the integer truncation that such a continuous estimate omits.
 
+<!-- illustration:bof2-rpgfan-dragon-battle -->
+![A blue dragon faces a Bugbear and a Harpy, whose names and health bars appear below.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-015.gif)
+
+*A blue dragon faces a Bugbear and a Harpy, whose names and health bars appear below.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-dragon-battle -->
+
 loc_024FDC reads caster current AP at +$4C, then immediately clears that word. Maximum AP comes from +$4E. Both inputs are halved with a right shift before the ratio calculation. For the domain `0 <= current_AP <= maximum_AP <= 511`, with `maximum_AP >= 2`, the selected arithmetic is:
 
     q = floor(256 * floor(current_AP / 2) / floor(maximum_AP / 2))

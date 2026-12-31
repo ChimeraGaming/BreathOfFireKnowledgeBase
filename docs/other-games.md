@@ -123,9 +123,9 @@ The report also says assigning a companion can trigger events. Its separate sect
 A sequel to the mobile action RPG, adding fairy-town development alongside dungeon exploration. Capcom released it for i-mode on November 4, 2008, with FOMA 703i/903i-series and later compatibility subject to exclusions. GAME Watch's review identifies Capcom as developer and distributor. [Launch report by 滝沢修](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review by 日高文典](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
 
 <!-- illustration:mobile-yosei-village -->
-![Buildings, paths and small fairies occupy an isometric village layout.](https://game.watch.impress.co.jp/docs/20081104/bof02.jpg)
+![Stone houses, trees and fences stand on grass in an isometric village, with one ground area highlighted in orange.](https://game.watch.impress.co.jp/docs/20081104/bof02.jpg)
 
-*The village view shows buildings arranged around paths. The image illustrates the town layout, without establishing the grid dimensions or building rules.*
+*The village view shows houses on open grass and a highlighted ground area. The image illustrates the town layout, without establishing the grid dimensions or building rules.*
 
 Japanese i-mode / FOMA image published November 4, 2008. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof02.htm).
 <!-- /illustration:mobile-yosei-village -->
@@ -137,9 +137,9 @@ The May 21, 2009 GAME Watch digest separately records its EZweb release. This la
 日高文典's December 2008 i-mode review reports these systems:
 
 <!-- illustration:mobile-yosei-fairy-roster -->
-![The fairy roster shows names, three ratings and a small settlement view.](https://game.watch.impress.co.jp/docs/20081104/bof08.jpg)
+![The fairy roster shows names, three ratings and a small view of fairies working at a wooden platform.](https://game.watch.impress.co.jp/docs/20081104/bof08.jpg)
 
-*The fairy roster shows names, three ratings and a small settlement view.*
+*The fairy roster shows names, three ratings and a small view of fairies working at a wooden platform.*
 
 Japanese i-mode / FOMA image published November 4, 2008; build unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof08.htm).
 <!-- /illustration:mobile-yosei-fairy-roster -->
@@ -180,7 +180,11 @@ Capcom's third IV mobile action RPG was announced for i-mode, with May 2, 2011 a
 Japanese i-mode announcement image published April 28, 2011. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
 <!-- /illustration:mobile-kioku-equipment -->
 
-The contemporary articles also cover other Capcom releases. Their Flash and three-carrier descriptions concern those neighboring games; the GAME Watch report specifically identifies this title as an i-mode action RPG. A post-launch catalogue, exact handset list, client revision, controls and data formats remain to be checked. The scheduled day is retained as an announcement, rather than a verified client-release timestamp.
+### Equipment menu instruction
+
+The announcement's equipment image instructs Left/Right to change the equipped ring and previews parameter changes. This records one pictured menu instruction, not a complete control map or confirmation that the announced release occurred. [Original equipment image](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/20.jpg), [石田賀津男's report](https://game.watch.impress.co.jp/docs/news/443123.html).
+
+The contemporary articles also cover other Capcom releases. Their Flash and three-carrier descriptions concern those neighboring games; the GAME Watch report specifically identifies this title as an i-mode action RPG. A post-launch catalogue, exact handset list, client revision, complete controls and data formats remain to be checked. The scheduled day is retained as an announcement, rather than a verified client-release timestamp.
 
 ### Story and combat views
 

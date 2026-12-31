@@ -9,7 +9,7 @@ Two inspected projects target different original machines. Their upstream platfo
 [rages4calm's BreathOfFireSNESRecomp](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/README.md) uses RetroPortingToolKit's snesrecomp and requires the user's USA SNES image. It advertises Windows, Linux and Android, plus optional widescreen, gameplay changes and user-supplied patches.
 
 <!-- illustration:bof1-native-bestiary -->
-![The Field Guide bestiary lists enemies and shows selected Frogr statistics and encounter information.](https://raw.githubusercontent.com/rages4calm/BreathOfFireSNESRecomp/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/images/field-guide-bestiary.png)
+![The Field Guide bestiary lists enemies and shows selected Frog statistics and encounter information.](https://raw.githubusercontent.com/rages4calm/BreathOfFireSNESRecomp/492eeecab2f93acaf41d04cde1f533c31d5c522a/docs/images/field-guide-bestiary.png)
 
 *The native Field Guide can also present enemy records. Its displayed statistics and encounter notes belong to this project interface.*
 

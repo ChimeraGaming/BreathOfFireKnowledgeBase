@@ -1,0 +1,26 @@
+[
+  {
+    "originalUrl": "https://games.app-liv.jp/archives/94033",
+    "canonicalUrl": "https://games.app-liv.jp/archives/94033",
+    "result": "Page not found",
+    "statusCode": 404,
+    "reason": "A search listed this special-order guide, but the page is gone.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://games.app-liv.jp/archives/125963",
+    "canonicalUrl": "https://games.app-liv.jp/archives/125963",
+    "result": "Page not found",
+    "statusCode": 404,
+    "reason": "A search listed this level-cap report, but the page is gone. The Dengeki Online report covers the same update.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20190226004958/http://www.bof6.jp/pc/",
+    "canonicalUrl": "https://web.archive.org/web/20190226004958/http://www.bof6.jp/pc/",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so the official game site was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  }
+]

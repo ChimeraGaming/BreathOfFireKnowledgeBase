@@ -9,7 +9,7 @@ function renderCards(games,cards,artwork,base,other=false){
     const card=cards.find(card=>card.gameId===game.id),art=artwork.find(record=>record.gameId===game.id&&record.region==='japanese');
     if(!card||!art)throw Error(`Missing card or artwork reference for ${game.id}.`);
     const src=imageSource(art,base);
-    const picture=src?`<img src="${e(src)}" alt="${e(game.name+' - '+label(art))}" width="${art.width}" height="${art.height}" data-artwork-region="japanese" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:`<span class="art-placeholder">Artwork reference<br><span>Open the artwork source below</span></span>`;
+    const picture=src?`<img src="${e(src)}" alt="${e(game.name+' - '+label(art))}" title="${e(game.name+' - '+label(art))}" width="${art.width}" height="${art.height}" data-artwork-region="japanese" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:`<span class="art-placeholder">Artwork reference<br><span>Open the artwork source below</span></span>`;
     const href=other?`${base}other-games.html#${slug(game.name)}`:`${base}${game.guide}`;
     return `<li${other?` id="official-${e(game.id)}"`:''} data-game-card="${game.id}"><a class="game-card" href="${e(href)}"><span class="art-frame" data-art-frame>${picture}</span><span class="game-card-title">${e(game.name)}</span><span class="game-card-meta">${e(card.year)} / ${e(card.platforms.join(' / '))}</span><p>${e(card.description??game.description)}</p></a><small class="art-caption" data-art-caption>${e(label(art))}</small><a class="art-source" data-art-source href="${e(art.sourcePage)}">Artwork source</a></li>`;
   }).join('');

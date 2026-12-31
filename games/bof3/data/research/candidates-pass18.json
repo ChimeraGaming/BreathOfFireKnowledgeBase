@@ -1,0 +1,155 @@
+[
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/game/00/data.c#L3061-L3073",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/game/00/data.c#L3061-L3073",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/game/00/data.c#L3237-L3239",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/game/00/data.c#L3237-L3239",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_ladder.c#L4-L127",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_ladder.c#L4-L127",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L108-L151",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L108-L151",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L180-L216",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L180-L216",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L274-L335",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L274-L335",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/actor/task/actor_owner_run.c#L2231-L2239",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/actor/task/actor_owner_run.c#L2231-L2239",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L337-L359",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L337-L359",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_follower.c#L11-L52",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_follower.c#L11-L52",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/area/area.h#L565-L570",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/area/area.h#L565-L570",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/party/party/party_script_walk.c#L373-L380",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/party/party/party_script_walk.c#L373-L380",
+    "result": "Pinned source inspected",
+    "statusCode": null,
+    "reason": "Read ladder dispatch, movement, state or table relationships supporting MAPRT-013 through MAPRT-016; raw state fields and internal height units remain separately scoped.",
+    "checkedOn": "2026-12-31",
+    "method": "Original pinned source reading"
+  },
+  {
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-33.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-33.html",
+    "result": "Original guide and image context inspected",
+    "statusCode": 200,
+    "reason": "SLTE's Steel Grave section describes ladder routes and Momo's door. Read source HTML, actual full-image anchors and Capcom copyright title; measured and reviewed all four images, selected only the control-room interior.",
+    "checkedOn": "2026-12-31",
+    "method": "Source, guide or preserved-discussion inspection"
+  },
+  {
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/chart_6.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/chart_6.html",
+    "result": "Original Japanese guide inspected",
+    "statusCode": null,
+    "reason": "Read Steel Grave's underground door and equipment route as separate player context, without transferring source addresses or USA execution claims.",
+    "checkedOn": "2026-12-31",
+    "method": "Source, guide or preserved-discussion inspection"
+  },
+  {
+    "originalUrl": "https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html",
+    "canonicalUrl": "https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html",
+    "result": "Original guide and named-character image inspected",
+    "statusCode": 200,
+    "reason": "Web retrieval failed initially; direct source HTML returned 200. Read KatanaSoul byline, Peco's party entry and Yggdrasil conversation context; actual linked image reviewed. Capture platform/region remains unidentified.",
+    "checkedOn": "2026-12-31",
+    "method": "Source, guide or preserved-discussion inspection"
+  },
+  {
+    "originalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "canonicalUrl": "https://ro-forum.ngplus.net/forums/topic/79-does-your-game-have-an-editor-check-here-updated-102218/",
+    "result": "Preserved editor catalogue rechecked",
+    "statusCode": null,
+    "reason": "Fresh English/Japanese map, terrain, room and editor searches found the existing XtraT-credit listing; it supplies no confirmed new map-editing capability.",
+    "checkedOn": "2026-12-31",
+    "method": "Source, guide or preserved-discussion inspection"
+  },
+  {
+    "originalUrl": "https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73895724",
+    "canonicalUrl": null,
+    "result": "Original linked discussion retrieval failed",
+    "statusCode": null,
+    "reason": "Retried the editor catalogue's original Modding Tool thread; unreadable body does not establish source exhaustion or map-editing support.",
+    "checkedOn": "2026-12-31",
+    "method": "Source, guide or preserved-discussion inspection"
+  },
+  {
+    "originalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/gui/bof3-studio/src/view/area/edit.rs#L247-L295",
+    "canonicalUrl": "https://github.com/raulcorreia7/bof3-tools/blob/d088c8dddd80a59de06f6740ad85c26e0d7dbadb/gui/bof3-studio/src/view/area/edit.rs#L247-L295",
+    "result": "Existing editing source rechecked",
+    "statusCode": null,
+    "reason": "Read the existing corner/code/tile edit helpers and bundle writeback. Existing Studio remains the confirmed listed map editor; no new editor was established by this pass.",
+    "checkedOn": "2026-12-31",
+    "method": "Source, guide or preserved-discussion inspection"
+  }
+]

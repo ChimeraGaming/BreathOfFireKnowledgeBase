@@ -1,0 +1,55 @@
+[
+  {
+    "id": "bof1-hardgrit-snes-report",
+    "name": "Super Adventures: Breath of Fire SNES play report",
+    "author": "Ray Hardgrit (writer); Super Adventures in Gaming (publication)",
+    "originalUrl": "https://superadventuresingaming.blogspot.com/2019/07/breath-of-fire-snes.html",
+    "canonicalUrl": "https://superadventuresingaming.blogspot.com/2019/07/breath-of-fire-snes.html",
+    "category": "Player and interface reference",
+    "versions": ["English SNES play-report context; selected GBA comparisons; exact input revisions unstated"],
+    "platforms": ["SNES", "Game Boy Advance comparison context"],
+    "description": "Original first-hours play report. Selected item/shop passages describe the information and trade-in icons, individual Herb purchases and a separate nine-Herb stock entry, with a GBA quantity-selector comparison.",
+    "verification": "partial",
+    "status": "Accessible article",
+    "lastUpdate": "2019-07-11",
+    "license": "No general reuse license established; article and game imagery retain separate rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://superadventuresingaming.blogspot.com/2019/07/breath-of-fire-snes.html",
+    "limitations": [
+      "lastUpdate is the displayed publication date, not a verified later revision date.",
+      "Only selected item/interface passages are used; unrelated introduction metadata was not independently reconciled.",
+      "The writer explicitly edited selected animated images; an illustration needs its own context and pixel review.",
+      "A play report does not establish original instruction paths or regional/GBA equivalence."
+    ],
+    "related": ["bof1-snes-recomp"],
+    "verifiedOn": "2026-12-31",
+    "evidence": ["https://superadventuresingaming.blogspot.com/2019/07/breath-of-fire-snes.html"]
+  },
+  {
+    "id": "bof1-omoteura-fishing",
+    "name": "表裏一体: Breath of Fire fishing reference",
+    "author": "スバル (site maintainer); 表裏一体 (guide publication)",
+    "originalUrl": "https://omoteura.com/breath-of-fire/fishing.html",
+    "canonicalUrl": "https://omoteura.com/breath-of-fire/fishing.html",
+    "category": "Player and fishing reference",
+    "versions": ["Japanese SFC/GBA guide context; exact inputs and revisions unstated"],
+    "platforms": ["Super Famicom", "Game Boy Advance"],
+    "description": "Selected fishing overview warns of full-inventory failure and distinguishes equipment requirements and some SFC/GBA differences. Its game index explicitly covers both editions.",
+    "verification": "partial",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "Site policy reserves text/image rights, requires attribution for quotations and permits linking; no general image or prose reuse grant.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://omoteura.com/breath-of-fire/fishing.html",
+    "limitations": [
+      "Selected overview and site-policy passages inspected; complete fishing tables and formulas not independently verified.",
+      "The page does not identify the tested revision or resolve USA/native bag-loop boundaries.",
+      "No image was retrieved or promoted as a new published figure in this check."
+    ],
+    "related": ["bof1-snes-recomp", "bof1-rrpg"],
+    "verifiedOn": "2026-12-31",
+    "evidence": ["https://omoteura.com/breath-of-fire/fishing.html", "https://omoteura.com/breath-of-fire/", "https://omoteura.com/gaiyou.html"]
+  }
+]

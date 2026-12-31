@@ -2,6 +2,14 @@
 
 This reference follows Raul Correia and contributors' US PlayStation reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It extends the [fishing overview](index.md) with the actual casting, lure, fish and catch paths. The earlier fishing research by [glitch-in-the-herring](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md) provides useful comparisons and is credited where its descriptions differ.
 
+<!-- illustration:bof3-rpgfan-catch-message -->
+![CATCH! appears beside the line. This screen also shows the time left and a score.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-059.jpg)
+
+*CATCH! appears beside the line. This screen also shows the time left and a score.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-catch-message -->
+
 The findings come from source inspection, without original game files or a runtime test. PAL, Japanese and PSP equivalence remains unchecked. Function names below belong to the reconstruction.
 
 ## [31721] State and update paths

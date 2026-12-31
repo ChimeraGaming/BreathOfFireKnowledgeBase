@@ -60,6 +60,8 @@ The [text-bank reference](../file-formats/text.md) adds message lookup, pointer 
 
 [Camp menu records](../technical/camp-menu.md) add command/window field distinctions, selected-byte resets and a view-toggle boundary. The hand-ported tick remains separate from a complete original instruction trace.
 
+[Dragon transformations](../dragons/index.md) add separate HP records, form-selection rows, reversion consumers and the annotated chapter gate for a spell slot. Sigre's Japanese upgrade list and Delldongo/Tennee's PAL list disagree at the second threshold, 20000 versus 25000; the native comparison and any regional relationship remain unresolved.
+
 ## [42503] Access results and candidates
 
 [Fishing](../fishing/index.md) adds Sigre's original Japanese table and Delldongo/Tennee's explicitly PAL guide. Fish records, lure descriptions and Manillo stamps remain separate from original program consumers and the guide's unverified GOG comparison.

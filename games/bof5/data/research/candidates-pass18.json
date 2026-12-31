@@ -1,0 +1,86 @@
+[
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/runtime/bofdq_menu.cpp",
+    "result": "Pinned Options task and drawing source read",
+    "statusCode": 200,
+    "reason": "Original-path comments and concrete configPrmSelect, configTrans and messAdrsGet branches inspected through raw pinned source. Native annotations remain separate from added port pages.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L531-L570",
+    "canonicalUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d8a149bb453eb7bd3b7c8e0590f91b465344c813/docs/RECOMP_NOTES.md#L531-L570",
+    "result": "Associated Options research account read",
+    "statusCode": 200,
+    "reason": "The Bozos identify title/camp entry, task/window fields and added port pages. Their reported play checks are not independent tests here.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bofdq-recomp"
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/20021011/qua.htm",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/20021011/qua.htm",
+    "result": "Original Japanese prelaunch battle report read",
+    "statusCode": 200,
+    "reason": "UTF-8 body, date, caption alignment and 勝田哲也 byline read. Bait, poison and bombs remain attributed prelaunch examples; no final timing formula inferred.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "dq-gamewatch-battle-preview"
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/20021129/drq.htm",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/20021129/drq.htm",
+    "result": "Original Japanese review and colony image context read",
+    "statusCode": 200,
+    "reason": "The screenshot table explicitly associates its third column, drq14, with the colony. The broader caption discusses ant assignment and SOL; the pictured field view must not be called a management menu. Review by 勝田哲也, published by GAME Watch/Impress.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/20021129/drq14.htm",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/20021129/drq14.htm",
+    "result": "Original colony gallery metadata read",
+    "statusCode": 200,
+    "reason": "The actual gallery supplies drq14.jpg at declared 640x480 dimensions and Capcom copyright. Direct web image opening failed. Candidate metadata was saved only in ignored .cache; no local image copy.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/log/bof5faq.html",
+    "canonicalUrl": "https://tsukac.akiba.coocan.jp/bof/log/bof5faq.html",
+    "result": "Direct original FAQ returned 404",
+    "statusCode": 404,
+    "reason": "The source remains indexed, but the direct HTTPS request returned HTTP 404. Indexed weapon and FAQ claims were not adopted as an inspected body.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "canonicalUrl": "https://www.supercheats.com/playstation2/walkthroughs/breathoffiredragonquarter-walkthrough03.txt",
+    "result": "Existing original-author guide mirror access blocked",
+    "statusCode": 403,
+    "reason": "The direct request for Brian Watters' preserved guide returned 403 in this pass. No new Options/Quit claim was adopted from an unread body.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.neoseeker.com/breathoffire5/faqs/64495-breath-of-fire-v-d.html",
+    "canonicalUrl": "https://www.neoseeker.com/breathoffire5/faqs/64495-breath-of-fire-v-d.html",
+    "result": "Alternative player guide body unavailable",
+    "statusCode": null,
+    "reason": "Search identified a menu/trap discussion, but opening the body returned an internal access failure. No claim was promoted from the snippet.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://codehut.gshi.org/PS2download.html",
+    "canonicalUrl": "https://codehut.gshi.org/PS2download.html",
+    "result": "Original editor listing read through an alternative route",
+    "statusCode": null,
+    "reason": "CLI returned 403; the web reader supplied the original listing. Tony Hedstrom's Dragon Quarter ISO editor 1.8 and randomizer 0.8a are listed. That page does not establish map/room/tile editing; packages were not requested.",
+    "method": "Fresh English map editor/tile editor and Japanese ドラゴンクォーター マップ 改造 ツール searches, followed by the original author listing.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://api.github.com/search/repositories?q=%22Dragon%20Quarter%22%20map%20editor",
+    "canonicalUrl": "https://api.github.com/search/repositories?q=%22Dragon%20Quarter%22%20map%20editor",
+    "result": "Bounded repository search returned zero results",
+    "statusCode": 200,
+    "reason": "Exact query: \"Dragon Quarter\" map editor. No additional map editor confirmed in these results; repository naming and search coverage are not exhaustive.",
+    "checkedOn": "2026-12-31"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read pinned source recovered by Raúl Correia and contributors, including dispatch tables, state writers, input precedence, signed comparisons and character-indexed constants.",
+    "confidence": "High for inspected source paths; no independent retail movement test",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-013",
+    "subject": "Ladder dispatch separates actor steps from mount/dismount substeps and input priority",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/game/00/data.c#L3061-L3073",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/game/00/data.c#L3237-L3239",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_ladder.c#L4-L127"
+    ],
+    "file": "src/engine/area/collision/area_climb_ladder.c; src/engine/game/00/data.c",
+    "function": "Area_Climb; Area_ClimbMount; Area_ClimbLadder; Area_ClimbDismount",
+    "observation": "Four outer entries dispatch grab, mount, active climb and dismount through actor header.step. Mount uses five vars[0] substeps, dismount four. The follower table substitutes its active callback while sharing other entries. The active leader callback checks Up, else Down, else configured FIELD_INPUT_INTERACT, then conditionally updates scroll.",
+    "limitations": [
+      "Callback visits and animation counters do not establish a universal frame rate or wall-clock duration.",
+      "Logical interaction masks are not assigned a fixed controller button.",
+      "Complete entry-cell classification and other ladder variants were not traced."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read pinned source recovered by Raúl Correia and contributors, including dispatch tables, state writers, input precedence, signed comparisons and character-indexed constants.",
+    "confidence": "High for inspected source paths; no independent retail movement test",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-014",
+    "subject": "Active ladder increments differ from character-specific mount geometry and downward equality",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L108-L151",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L180-L216",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L274-L335",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/actor/task/actor_owner_run.c#L2231-L2239"
+    ],
+    "file": "src/engine/area/collision/area_climb_start.c",
+    "function": "Area_ClimbMountLower; Area_ClimbDismountRise; Area_ClimbUp; Area_ClimbDown",
+    "observation": "Active climb adds or subtracts 16 integer z units. Up enters actor step 3 when signed z reaches or exceeds the ahead ground sample minus character hold offset. Down completes only when updated signed z is below the current ground sample, then clamps to ground and returns walking. Mount/dismount use character-ID-indexed rise steps with nonzero values 32 or 48 and separate signed hold offsets. Equality at ground does not complete the downward branch on that call.",
+    "limitations": [
+      "Coordinates, rise steps and hold offsets are internal units rather than screen pixels or Agility.",
+      "Full character-ID mapping, malformed/wrapped coordinate states and other releases remain unverified.",
+      "No original runtime timing or trajectory was measured."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read pinned source recovered by Raúl Correia and contributors, including dispatch tables, state writers, input precedence, signed comparisons and character-indexed constants.",
+    "confidence": "High for inspected source paths; no independent retail movement test",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-015",
+    "subject": "Jumping from a ladder hands control to the party jump/fall state",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_start.c#L337-L359"
+    ],
+    "file": "src/engine/area/collision/area_climb_start.c",
+    "function": "Area_ClimbJumpOff",
+    "address": "USA GAME overlay 0x801C56E4",
+    "observation": "The helper flips facing with XOR 4, requests facing-dependent animation 58/59, restores the actor palette row, clears velocity, sets gravity=-8 and actor mode 2, then selects PARTY_MOVE_STEP_JUMP and PARTY_JUMP_STEP_FALL. This is a state handoff separate from the downward ladder helper.",
+    "limitations": [
+      "The gravity constant alone is not a full trajectory, physical acceleration unit or timing measurement.",
+      "Other jump callers, landing probes and regional/PSP behavior were not established."
+    ]
+  },
+  {
+    "version": "Breath of Fire III USA PlayStation SLUS-00422 source at 397b8a3c3f9d6dcac46410890519a7ddf9d87af8",
+    "method": "Read pinned source recovered by Raúl Correia and contributors, including dispatch tables, state writers, input precedence, signed comparisons and character-indexed constants.",
+    "confidence": "High for inspected source paths; no independent retail movement test",
+    "verifiedOn": "2026-12-31",
+    "id": "MAPRT-016",
+    "subject": "Follower ladder choices use the followed member's field mode and signed height spacing",
+    "source": [
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/area/collision/area_climb_follower.c#L11-L52",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/include/area/area.h#L565-L570",
+      "https://github.com/raulcorreia7/bof3-decomp/blob/397b8a3c3f9d6dcac46410890519a7ddf9d87af8/src/engine/party/party/party_script_walk.c#L373-L380"
+    ],
+    "file": "src/engine/area/collision/area_climb_follower.c",
+    "function": "Area_ClimbFollowerLadder; Party_LadderTransitUpdate",
+    "address": "USA GAME overlay 0x801BD83C; transit 0x801B78B4",
+    "observation": "vars[3] selects the followed party member. In field mode 3, an absolute signed integer z difference of at least 129 selects up or down by height order; a difference at most 128 produces 3, which has no active case. Outside mode 3, a lower followed member selects jump-off and equal or higher selects up. The enum maps up/down/jump to 0/1/2. Party_LadderTransitUpdate writes field mode 3 before dispatching its transit.",
+    "limitations": [
+      "The compared field-mode byte is separate from actor header.mode and ladder step/substep indexes.",
+      "The spacing threshold is not a pixel count, frame count or general collision threshold.",
+      "All callers and malformed member indexes were not reproduced in retail."
+    ]
+  }
+]

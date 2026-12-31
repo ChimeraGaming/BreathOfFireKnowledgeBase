@@ -2,6 +2,14 @@
 
 Ryu uses Accession to combine genes and select a dragon form. This chapter separates player-reference information from implementation observations. Gene names differ between localizations, so compare the effect and acquisition context rather than assuming that translated names identify different mechanics.
 
+<!-- illustration:bof3-rpgfan-dragon-egg-gang -->
+![A blue dragon fights beside another party member against Egg Gang. The move name Magic Ball is on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-033.jpg)
+
+*A blue dragon fights beside another party member against Egg Gang. The move name Magic Ball is on screen.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-dragon-egg-gang -->
+
 ## [31501] Using Accession
 
 Select up to three acquired genes. The chosen genes determine the initial AP cost and resulting form. Maintenance consumes AP on later eligible turns. The inspected US round-end routine rounds half the initial cost upward and skips the new-form step; see [AP costs and maintenance](selection.md#31521) for its exact payment and reversion conditions. [Japanese player reference](https://rrpg.jp/breath_of_fire_3/dragon.html).

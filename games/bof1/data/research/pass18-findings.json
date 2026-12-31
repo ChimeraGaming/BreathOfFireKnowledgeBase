@@ -1,0 +1,64 @@
+[
+  {
+    "id": "BOFI-097",
+    "subject": "Original add and count-in-place entries use different carry-controlled continuations",
+    "version": "Breath of Fire I, USA SNES instruction guards at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/recomp/bank14.cfg#L96",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_give.c#L1"
+    ],
+    "observation": "At $94:EAAB the guard calls $80:DAD8. Carry clear returns at $EAB1; carry set proceeds to $80:DABF. Its carry-set result reaches CLC/RTL at $EAB8, while carry clear branches to $EABA outside the guard. The separate $EA6C entry calls $DAD8 and branches to $EA7D on carry set; $EA7B is another guarded CLC/RTL. Source annotations identify existing-stack and empty-slot helpers, but their local carry conventions differ. The native hook observes first and can separately skip a placeholder through the clear-carry return.",
+    "method": "Decode the pinned expected instruction bytes, calculate relative branch destinations and read the original researcher's helper annotations and native hook order.",
+    "confidence": "High for guarded local control flow; helper meaning remains attributed source evidence",
+    "limitations": [
+      "The complete original helper bodies, $EABA continuation and bytes between the count-entry guards were not recovered.",
+      "A native successful placeholder return does not prove an ordinary item was added.",
+      "No original image, runtime or regional/GBA comparison was used."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "recomp/bank14.cfg; src/bof_give.c",
+    "address": "CPU 0x94EAAB; 0x94EAB1; 0x94EAB2; 0x94EAB8; 0x94EABA; 0x94EA6C; 0x94EA7B; 0x94EA7D"
+  },
+  {
+    "id": "BOFI-098",
+    "subject": "Two native consumers visit 64 versus 63 expanded bag entries",
+    "version": "Breath of Fire I USA SNES native inventory and Archipelago helpers at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_gamedata.c#L173",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_ap.c#L610"
+    ],
+    "observation": "BofGameDataBagSlots returns 48 initially and 64 after event flag 0 or the Full bag option. Sorting uses an index below that count. Archipelago bag_last_slot instead returns $2F or $3E and give loops through the last index inclusively: 48 initial entries but 63 expanded entries. Expanded sorting visits word $7E:51BE, while delivery stops at $7E:51BC. With only entry 63 free and no matching stack room, the replacement returns full without visiting that entry. The source's description of $3E as 64 slots is not arithmetically consistent with this loop.",
+    "method": "Compare both pinned C loop bounds and calculate zero-based entry counts and final word addresses; no upstream execution.",
+    "confidence": "High for the inspected native source discrepancy",
+    "limitations": [
+      "The derived only-last-entry-free case was not reproduced in a game or network session.",
+      "These native readers do not settle the original capacity routine, all menu limits or save allocation.",
+      "The reason for the discrepancy and later upstream revisions remain unchecked."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "src/bof_gamedata.c; src/bof_ap.c",
+    "function": "BofGameDataBagSlots; sort_bag; bag_last_slot; give",
+    "address": "WRAM 0x7E5140; expanded final words 0x7E51BC versus 0x7E51BE"
+  },
+  {
+    "id": "BOFI-099",
+    "subject": "Native delivery grants one unit and leaves a full-bag receipt pending",
+    "version": "Breath of Fire I USA SNES Archipelago implementation at 492eeecab2f93acaf41d04cde1f533c31d5c522a",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_ap.c#L616",
+      "https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_ap.c#L695"
+    ],
+    "observation": "The replacement give helper adds one to an eligible matching category-0 stack with quantity 1 through 8, or writes a quantity-one word to a zero-quantity entry; an incoming quantity nibble is not a batch count. Words recognized as gold instead read record bytes +9/+10, add to the little-endian three-byte wallet at $7E:5020 and clamp to 999,999 without a bag-space check. A failed ordinary give leaves the received-item index unchanged and sets a 120-frame retry delay; success advances it.",
+    "method": "Read both branches of native give and the failure/success consumers in deliver at the pin.",
+    "confidence": "High for selected native delivery code",
+    "limitations": [
+      "This is replacement port/network behavior, not an original chest, shop or fishing transaction trace.",
+      "Held story items have a separate path and are not covered by the ordinary retry example.",
+      "No session, frame timing or original gold-cap test was performed."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "src/bof_ap.c",
+    "function": "give; deliver",
+    "address": "WRAM 0x7E5020-0x7E5022; bag 0x7E5140"
+  }
+]

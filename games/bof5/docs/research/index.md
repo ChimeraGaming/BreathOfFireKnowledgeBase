@@ -56,6 +56,8 @@ The [AP and turn-state reference](../combat/ap-and-turns.md) adds pending moveme
 
 [Resource loading](../file-formats/loading-state.md) adds shared-buffer and cache-lifetime evidence, an explicit host invalidation and loader work coordinates. The [prototype catalogue](../releases/history.md#50325) supplies separately credited preservation metadata without establishing a retail code relationship.
 
+[Options task and drawing](../technical/options.md) add original function annotations, task-relative help state, separate input words and window drawing passes. The port's extra pages and help arena remain host additions. [The field-battle reference](../combat/index.md#51205) separately credits 勝田哲也's October 2002 Japanese preview for bait, poison and bomb preparation, without treating its prelaunch account as a complete retail timing formula.
+
 ## [52503] Research gaps
 
 - Complete regional executable, archive and save comparisons, including budget/digital editions.

@@ -23,6 +23,7 @@ Official promotional artwork published August 13, 2015. Capcom (official game ar
 | Map blocks, collision and existing editor | [Maps](maps/index.md) |
 | Story flags, spawn streams and native event calls | [Events and scripting](scripting/index.md) |
 | Combos and enemy decisions | [Combat](combat/index.md) |
+| Dragon HP, selection and progression disagreements | [Dragon transformations](dragons/index.md) |
 | Junk smith, ingredient rules and armor consumers | [Items and crafting](items/index.md) |
 | Fish records, lure behavior and Manillo cards | [Fishing](fishing/index.md) |
 | Crops, faerie profiles and source disagreements | [Fairy Village](fairy-village/index.md) |

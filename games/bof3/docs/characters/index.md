@@ -3,9 +3,9 @@
 Ryu, Nina, Rei, Momo, Garr and Peco form the main party. Up to three travel and fight together. Their equipment, natural growth, learned skills and masters give each character several useful roles.
 
 <!-- illustration:bof3-party-dialogue -->
-![Three characters stand on a forest path above a Japanese dialogue box.](https://www.4gamer.net/games/227/G022777/20150813040/SS/014.jpg)
+![Rei and Ryu stand beside a bush in a forest clearing above a Japanese dialogue box.](https://www.4gamer.net/games/227/G022777/20150813040/SS/014.jpg)
 
-*Characters and dialogue share the field view. This early-story scene is separate from the six playable characters listed below.*
+*Rei and Ryu appear in an early-story scene. Characters and dialogue share the field view.*
 
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof3-party-dialogue -->
@@ -13,6 +13,14 @@ Japanese promotional image published August 13, 2015; pictured platform and revi
 The numerical tables below describe the US PlayStation reconstruction at `b88c9bb`. Field actions come from the attributed Japanese player guide. These sources have not been compared with a retail run or PSP release.
 
 ## [31101] Party roles and field actions
+
+<!-- illustration:bof3-peco-yggdrasil -->
+![Peco faces the large tree while Ryu and Momo stand behind him; the dialogue names Yggdrasil.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDKvcB-P0kxMxAweyIJoZ7UQfkFNa-rQxWI5mh6qAEVGkzaGpuhp59HWqNU5WBRI0_5MzxI4s0o-Lxddh-o5VSHZiZZ7XHQ6iA8MAT0SNkH1wKph8HyJGz2RKH89lZz58scyBhar72N0SddUHOfKD0QHrBlqIqhIPJwUE96daww-4hHuEmuyPu45cFPcA/s1280/Snapshot_20260818_134451.jpg)
+
+*Peco at the front of the party as the dialogue names Yggdrasil. Ryu and Momo stand behind him.*
+
+English-language guide capture; platform, region and executable revision unidentified. Capcom (game imagery); KatanaSoul (guide author); Shaded Resolve / Blogger (publication and image host). Individual screenshot capturer not separately identified. [Source](https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html).
+<!-- /illustration:bof3-peco-yggdrasil -->
 
 | Character | Useful strengths | Personal field action |
 | --- | --- | --- |

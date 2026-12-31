@@ -1,0 +1,38 @@
+[
+  {
+    "id": "katanasoul-bof3-contests",
+    "name": "Breath of Fire III - Chapter 4: Contests of Character",
+    "author": "KatanaSoul",
+    "originalUrl": "https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html",
+    "canonicalUrl": "https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html",
+    "category": "Player mechanics references",
+    "versions": [
+      "English-language guide captures; exact platform, region and revision unidentified"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "description": "Original illustrated guide chapter published by Shaded Resolve. Selected Peco party-entry, camp and Yggdrasil conversation passages and their actual image links were inspected. KatanaSoul's byline is separate from Shaded Resolve/Blogger publication and hosting.",
+    "verification": "partial",
+    "status": "Available player guide",
+    "lastUpdate": null,
+    "license": "Original author copyright and Capcom game-image rights; no general reuse grant established. Source-hosted references only.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html",
+    "limitations": [
+      "Selected passages and images were inspected, rather than a complete gameplay comparison.",
+      "Publication date is not a game release or proof of the pictured platform.",
+      "Other numerical and strategy claims in the chapter were not adopted from the images.",
+      "Individual screenshot capturer was not separately identified."
+    ],
+    "related": [
+      "bof3-decomp",
+      "rrpg-bof3"
+    ],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html"
+    ]
+  }
+]

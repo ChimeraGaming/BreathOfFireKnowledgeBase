@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "bof1-lp-scintilla",
+    "name": "Let's Play Breath of Fire",
+    "author": "Scintilla (author); Let's Play Archive (publication)",
+    "originalUrl": "https://lparchive.org/Breath-of-Fire/",
+    "canonicalUrl": "https://lparchive.org/Breath-of-Fire/",
+    "category": "Player guides",
+    "versions": [
+      "Edition played is not named on the index page"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance context"
+    ],
+    "description": "A complete screenshot playthrough in 53 parts, written in 2012. The archive tags it as a completionist run.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2012-11-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://lparchive.org/Breath-of-Fire/",
+    "limitations": [
+      "Checked the introduction and the list of parts, not every update.",
+      "The archive date is used as the last update."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://lparchive.org/Breath-of-Fire/"
+    ]
+  },
+  {
+    "id": "bof1-lp-thiswayliesmadness",
+    "name": "Let's Play Breath of Fire on video",
+    "author": "Thiswayliesmadness (author); Let's Play Archive (publication)",
+    "originalUrl": "https://lparchive.org/Breath-of-Fire-(by-Thiswayliesmadness)/",
+    "canonicalUrl": "https://lparchive.org/Breath-of-Fire-(by-Thiswayliesmadness)/",
+    "category": "Player guides",
+    "versions": [
+      "SNES version, stated by the author"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A narrated video playthrough in 37 parts, made from 2019 to 2020. The author says they show some secrets but do not aim for full completion.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2020-04-13",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://lparchive.org/Breath-of-Fire-(by-Thiswayliesmadness)/",
+    "limitations": [
+      "Checked the introduction and the list of parts, not every update.",
+      "The archive date is used as the last update."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://lparchive.org/Breath-of-Fire-(by-Thiswayliesmadness)/"
+    ]
+  },
+  {
+    "id": "bof1-hg101",
+    "name": "Breath of Fire history and review",
+    "author": "David DeRienzo (writer); Hardcore Gaming 101 (publication)",
+    "originalUrl": "https://hardcoregaming101.net/breath-of-fire/",
+    "canonicalUrl": "https://hardcoregaming101.net/breath-of-fire/",
+    "category": "Player guides",
+    "versions": [
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "description": "An overview of the game with cover art, characters and a section on the Game Boy Advance version. It reports higher battle rewards and weaker sound in that version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2008-07-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://hardcoregaming101.net/breath-of-fire/",
+    "limitations": [
+      "lastUpdate is the publication date shown on the page.",
+      "This is a review and history article. Its opinions are the writer's own.",
+      "The version comparisons were read, not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://hardcoregaming101.net/breath-of-fire/"
+    ]
+  },
+  {
+    "id": "bof1-tasvideos",
+    "name": "Breath of Fire tool-assisted runs",
+    "author": "Xujhan (current run); TASVideos (publication)",
+    "originalUrl": "https://tasvideos.org/723G",
+    "canonicalUrl": "https://tasvideos.org/723G",
+    "category": "Speedrun research",
+    "versions": [
+      "Breath of Fire (USA), with SHA-1 and MD5 listed"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "The game's page on TASVideos. The featured \"best ending\" run by Xujhan takes 3:59:01.78 and relies on luck manipulation and better routing.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://tasvideos.org/723G",
+    "limitations": [
+      "A tool-assisted run does not show what a player can expect in normal play.",
+      "The run was not replayed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://tasvideos.org/723G"
+    ]
+  },
+  {
+    "id": "bof1-spook-walkthrough",
+    "name": "Breath of Fire Walkthrough from Encrypt Magazine",
+    "author": "Jay McGavren, \"The Spook\" (author); Chaos, Donald Yee and Todd Manookin (contributors); The Arcade BBS (archived copy)",
+    "originalUrl": "https://discmaster.textfiles.com/view/7499/arcadebbs.zip/arcadebbs/vid/BOFWALK.TXT",
+    "canonicalUrl": "https://discmaster.textfiles.com/view/7499/arcadebbs.zip/arcadebbs/vid/BOFWALK.TXT",
+    "category": "Player guides",
+    "versions": [
+      "English SNES item names; exact revision not stated"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A 1995 text walkthrough from Encrypt Magazine Vol. 1 #6. It covers towns in order, with shopping advice, chest contents and Game Genie codes. It contains full story spoilers.",
+    "verification": "partial",
+    "status": "Archived text file",
+    "lastUpdate": "1995-08-28",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://discmaster.textfiles.com/view/7499/arcadebbs.zip/arcadebbs/vid/BOFWALK.TXT",
+    "limitations": [
+      "lastUpdate is the file date shown by the archive.",
+      "Only the opening sections were read. The Game Genie codes were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://discmaster.textfiles.com/view/7499/arcadebbs.zip/arcadebbs/vid/BOFWALK.TXT"
+    ]
+  },
+  {
+    "id": "bof1-rpgfan-gallery",
+    "name": "RPGFan Breath of Fire screenshots",
+    "author": "Capcom (game images); RPGFan (gallery)",
+    "originalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "canonicalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "category": "Player guides",
+    "versions": [
+      "English screens; version not labeled"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A gallery of 23 screenshots showing towns, a shop, battles, underwater areas and the title screen.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "limitations": [
+      "The gallery does not name the people who captured the images.",
+      "The gallery does not label each image with its game version."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/"
+    ]
+  },
+  {
+    "id": "bof1-steam-soundtrack",
+    "name": "Breath of Fire Sound Collection",
+    "author": "Yasuaki Fujita, Mari Yamaguchi, Yoko Shimomura and Minae Fujii (music, as credited on the store page); Capcom (publisher)",
+    "originalUrl": "https://store.steampowered.com/app/1335070/",
+    "canonicalUrl": "https://store.steampowered.com/app/1335070/",
+    "category": "Official soundtrack",
+    "versions": [
+      "Sound Collection"
+    ],
+    "platforms": [
+      "Steam"
+    ],
+    "description": "Capcom's official release of the soundtrack, with 49 tracks. The store page lists MP3, FLAC and AAC formats.",
+    "verification": "partial",
+    "status": "Listed on Steam",
+    "lastUpdate": "2020-06-25",
+    "license": "Commercial release. Rights remain with Capcom and the credited composers.",
+    "downloads": "Paid download on Steam; not bought or tested.",
+    "sourceCode": null,
+    "documentation": "https://store.steampowered.com/app/1335070/",
+    "limitations": [
+      "lastUpdate is the Steam release date.",
+      "The store description was read. The audio was not checked."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://store.steampowered.com/app/1335070/"
+    ]
+  },
+  {
+    "id": "bof1-prima-guide",
+    "name": "Breath of Fire Authorized Game Secrets",
+    "author": "Rusel DeMaria (authors); Prima (publisher); The Video Game Library (catalog page)",
+    "originalUrl": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-authorized-game-secrets",
+    "canonicalUrl": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-authorized-game-secrets",
+    "category": "Published strategy guide",
+    "versions": [
+      "English printed guide"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Prima's printed guide by Rusel DeMaria. The description lists maps, treasure locations and boss strategies.",
+    "verification": "partial",
+    "status": "Catalog entry for a printed book",
+    "lastUpdate": null,
+    "license": "Commercial book. Rights remain with its publisher and authors.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-authorized-game-secrets",
+    "limitations": [
+      "Only the catalog page was read, not the book.",
+      "The contents come from the publisher's description.",
+      "No scan is linked, because the book is a commercial work."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-authorized-game-secrets"
+    ]
+  },
+  {
+    "id": "series-special-box-review",
+    "name": "Breath of Fire Original Soundtrack Special Box",
+    "author": "Emony Tjan (reviewer); RPGFan (publication)",
+    "originalUrl": "https://www.rpgfan.com/music-review/breath-of-fire-original-soundtrack-special-box/",
+    "canonicalUrl": "https://www.rpgfan.com/music-review/breath-of-fire-original-soundtrack-special-box/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Japanese 11-CD set, CPCA-10146 to 10156"
+    ],
+    "platforms": [
+      "CD"
+    ],
+    "description": "A review with track lists and composer credits for the 11-CD box released on March 31, 2006. It covers the first five games.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2006-09-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/music-review/breath-of-fire-original-soundtrack-special-box/",
+    "limitations": [
+      "lastUpdate is the review date.",
+      "The credits come from the review page and were not compared with the printed booklet."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/music-review/breath-of-fire-original-soundtrack-special-box/"
+    ]
+  },
+  {
+    "id": "series-complete-works-review",
+    "name": "Breath of Fire: Official Complete Works review",
+    "author": "Teoh Yi Chie (reviewer); Parka Blogs (publication)",
+    "originalUrl": "https://www.parkablogs.com/node/11008",
+    "canonicalUrl": "https://www.parkablogs.com/node/11008",
+    "category": "Official art book reference",
+    "versions": [
+      "Udon English edition, 2014"
+    ],
+    "platforms": [
+      "Printed book"
+    ],
+    "description": "A review with photos of the 192-page English art book. It describes concept art from I through V, character profiles and designers' comments, and says the Japanese book came out in 2005.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-09-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.parkablogs.com/node/11008",
+    "limitations": [
+      "lastUpdate is the review date.",
+      "This is a review, not the book itself."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.parkablogs.com/node/11008"
+    ]
+  },
+  {
+    "id": "bof1-snescentral",
+    "name": "SNES Central cartridge and box record",
+    "author": "Evan G.; SNES Central",
+    "originalUrl": "https://snescentral.com/article.php?id=0252",
+    "canonicalUrl": "https://snescentral.com/article.php?id=0252",
+    "category": "Preservation reference",
+    "versions": [
+      "North American SNES release (SNS-BF-USA)"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Lists the North American cartridge label, two dated circuit boards and the box, with links to scans.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The site asks that its material not be reused without permission.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://snescentral.com/article.php?id=0252",
+    "limitations": [
+      "The scans were linked from the page but not checked one by one."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://snescentral.com/article.php?id=0252"
+    ]
+  },
+  {
+    "id": "bof1-capcom-town-report",
+    "name": "Capcom Town browser release report",
+    "author": "久田晴 (writer); Denfaminicogamer (publication)",
+    "originalUrl": "https://news.denfaminicogamer.jp/news/230929i",
+    "canonicalUrl": "https://news.denfaminicogamer.jp/news/230929i",
+    "category": "Official release coverage",
+    "versions": [
+      "Free browser version on Capcom Town, September 2023"
+    ],
+    "platforms": [
+      "Web browser"
+    ],
+    "description": "Reports that Capcom put the first game on its Capcom Town site on September 29, 2023, free to play in a browser with the cartridge picture and manual.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-09-29",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://news.denfaminicogamer.jp/news/230929i",
+    "limitations": [
+      "lastUpdate is the publication date.",
+      "The Capcom Town retro games link in the article returned a 404 error on December 31, 2026, so current availability is not confirmed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://news.denfaminicogamer.jp/news/230929i"
+    ]
+  },
+  {
+    "id": "series-dengeki-story-scenes",
+    "name": "Story scenes from the series portal",
+    "author": "喜一 (report); Capcom (portal site); Dengeki Online (publication)",
+    "originalUrl": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "canonicalUrl": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "category": "Official series coverage",
+    "versions": [
+      "Japanese versions of the main series, September 2015 portal update"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Collects Japanese summaries of story scenes that Capcom added to its series site, including Danc joining in the first game and Tapeta's story in the second.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-09-14",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "limitations": [
+      "Contains story spoilers.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://dengekionline.com/elem/000/001/120/1120904/"
+    ]
+  },
+  {
+    "id": "bof1-vgmaps",
+    "name": "Breath of Fire maps at The Video Game Atlas",
+    "author": "Paco; Tropicon; Guard Master (map authors); VGMaps.com (host)",
+    "originalUrl": "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFire",
+    "canonicalUrl": "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFire",
+    "category": "Player maps",
+    "versions": [
+      "Super NES version; exact region not stated"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Seventy maps covering the world, towns, caves, towers and dungeons.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFire",
+    "limitations": [
+      "The page list and selected maps were opened. Every room was not compared with the game.",
+      "Location maps are linked in the maps guide."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFire"
+    ]
+  },
+  {
+    "id": "bof1-snesmaps",
+    "name": "Breath of Fire labeled maps at SNESMaps",
+    "author": "SNESMaps.com",
+    "originalUrl": "https://www.snesmaps.com/maps/BreathOfFire/BreathOfFire.html",
+    "canonicalUrl": "https://www.snesmaps.com/maps/BreathOfFire/BreathOfFire.html",
+    "category": "Player maps",
+    "versions": [
+      "SNES version; exact region not stated"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A smaller set of labeled maps made from screenshots. The site lists four as finished.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.snesmaps.com/maps/BreathOfFire/BreathOfFire.html",
+    "limitations": [
+      "The page was opened, but the maps were not compared with the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.snesmaps.com/maps/BreathOfFire/BreathOfFire.html"
+    ]
+  },
+  {
+    "id": "bof1-rpgclassics-shrine",
+    "name": "Breath of Fire 1 shrine",
+    "author": "RPGClassics",
+    "originalUrl": "https://shrines.rpgclassics.com/snes/bof1/index.shtml",
+    "canonicalUrl": "https://shrines.rpgclassics.com/snes/bof1/index.shtml",
+    "category": "Player guides",
+    "versions": [
+      "English SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A fan reference with a walkthrough, bosses, enemies, equipment, magic, shops, secrets and a world map.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://shrines.rpgclassics.com/snes/bof1/index.shtml",
+    "limitations": [
+      "Only the main page was read. Its tables were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://shrines.rpgclassics.com/snes/bof1/index.shtml"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-differences",
+    "name": "Breath of Fire version differences",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "category": "Game versions comparison",
+    "versions": [
+      "Super Famicom",
+      "North American SNES",
+      "Game Boy Advance"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "description": "Compares logos, title screens, menus, the dragon shrine symbol, enemy attacks, the shaman and the credits, with many side-by-side screenshots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "limitations": [
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-translations",
+    "name": "Breath of Fire Japanese and English names",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-translations/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-translations/",
+    "category": "Translation reference",
+    "versions": [
+      "Japanese version",
+      "English version"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "description": "Compares Japanese and English names for characters, enemies, places, items, equipment and magic.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-translations/",
+    "limitations": [
+      "Only part of the page was read."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-translations/"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-release-info",
+    "name": "Breath of Fire release list",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/release-info/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/release-info/",
+    "category": "Release history",
+    "versions": [
+      "Releases across all listed regions"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Lists releases by platform and region with dates, product numbers, barcodes and prices.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/release-info/",
+    "limitations": [
+      "The site marks some cells as unknown or pending."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/release-info/"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-credits",
+    "name": "Breath of Fire staff credits",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "category": "Community staff credits",
+    "versions": [
+      "Super Famicom",
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "platforms": [
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "description": "Collects the staff rolls of the Japanese and English SNES and Game Boy Advance versions.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "limitations": [
+      "The lists were not compared with the games."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-trivia",
+    "name": "Breath of Fire cameos and trivia",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/",
+    "category": "Community reference",
+    "versions": [
+      "English SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Shows where Arthur, Dr. Wily, E. Honda and Chun-Li appear in the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/",
+    "limitations": [
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-artwork",
+    "name": "Breath of Fire official artwork collection",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "category": "Official artwork reference",
+    "versions": [
+      "Super Famicom and later releases"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Gathers main art, packaging, logos and Capcom Town artwork, naming the artist where known.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "limitations": [
+      "Artist credits are the site's and were not checked separately."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-hints",
+    "name": "Breath of Fire tips for new players",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-guides/breath-of-fire-hints-tips/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-guides/breath-of-fire-hints-tips/",
+    "category": "Player guides",
+    "versions": [
+      "English version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Early-game tips arranged by location. The site says more is to come.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-guides/breath-of-fire-hints-tips/",
+    "limitations": [
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-guides/breath-of-fire-hints-tips/"
+    ]
+  },
+  {
+    "id": "bof1-dragnier-save-data",
+    "name": "Breath of Fire SNES save collection",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-save-data/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-save-data/",
+    "category": "Community save files",
+    "versions": [
+      "North American SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Lists save files for different points in the story, with the location and next goal for each.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-save-data/",
+    "limitations": [
+      "The files were not downloaded or tested.",
+      "The site advises backing up your own save first."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-save-data/"
+    ]
+  },
+  {
+    "id": "bof1-dev-madan-interview",
+    "name": "Interview with box artist Dev Madan",
+    "author": "Dev Madan (interviewed); Dragnier (interviewer)",
+    "originalUrl": "https://www.dragnier.net/a-dragnier-interview-with-breath-of-fire-box-artist-dev-madan/",
+    "canonicalUrl": "https://www.dragnier.net/a-dragnier-interview-with-breath-of-fire-box-artist-dev-madan/",
+    "category": "Developer interview",
+    "versions": [
+      "North American SNES release"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "An interview about painting the North American box art.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2024-08-10",
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/a-dragnier-interview-with-breath-of-fire-box-artist-dev-madan/",
+    "limitations": [
+      "Selected parts were read. Statements belong to the people interviewed.",
+      "Dates are the site's publication dates."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/a-dragnier-interview-with-breath-of-fire-box-artist-dev-madan/"
+    ]
+  },
+  {
+    "id": "bof1-bushouse-translation",
+    "name": "How Breath of Fire's translation handles space limits",
+    "author": "Elizabeth Bushouse",
+    "originalUrl": "https://lizbushouse.com/how-breath-of-fires-translation-handles-space-limitations/",
+    "canonicalUrl": "https://lizbushouse.com/how-breath-of-fires-translation-handles-space-limitations/",
+    "category": "Translation research",
+    "versions": [
+      "Japanese version",
+      "English version"
+    ],
+    "platforms": [
+      "Not stated"
+    ],
+    "description": "A translator compares the Japanese and English text and explains the choices forced by limited space.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://lizbushouse.com/how-breath-of-fires-translation-handles-space-limitations/",
+    "limitations": [
+      "Selected parts were read. The comparisons were not checked against game text."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://lizbushouse.com/how-breath-of-fires-translation-handles-space-limitations/"
+    ]
+  },
+  {
+    "id": "bof1-gaming-alexandria",
+    "name": "Super Famicom box, cartridge and manual scans",
+    "author": "Dustin Hubbard; Gaming Alexandria",
+    "originalUrl": "https://www.gamingalexandria.com/wp/2025/11/breath-of-fire-ryuu-no-senshi/",
+    "canonicalUrl": "https://www.gamingalexandria.com/wp/2025/11/breath-of-fire-ryuu-no-senshi/",
+    "category": "Preservation reference",
+    "versions": [
+      "Japanese Super Famicom release"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "High-resolution scans of the Japanese box, cartridge and manual.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamingalexandria.com/wp/2025/11/breath-of-fire-ryuu-no-senshi/",
+    "limitations": [
+      "The page was opened. The scan files were not downloaded."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gamingalexandria.com/wp/2025/11/breath-of-fire-ryuu-no-senshi/"
+    ]
+  },
+  {
+    "id": "bof1-sda-speedrun",
+    "name": "Breath of Fire 4:35 speedrun and notes",
+    "author": "Greg \"__sdfg\" Singer; Speed Demos Archive",
+    "originalUrl": "https://speeddemosarchive.com/BreathOfFire.html",
+    "canonicalUrl": "https://speeddemosarchive.com/BreathOfFire.html",
+    "category": "Speedrun research",
+    "versions": [
+      "SNES version; exact region not stated"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A 29-part speedrun finished in 2011, with long notes from the player about the route.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2011-08-10",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://speeddemosarchive.com/BreathOfFire.html",
+    "limitations": [
+      "lastUpdate is the date given for the run.",
+      "The notes were read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://speeddemosarchive.com/BreathOfFire.html"
+    ]
+  },
+  {
+    "id": "bof1-tas-best-ending",
+    "name": "Breath of Fire best ending tool-assisted run",
+    "author": "Xujhan; TASVideos",
+    "originalUrl": "https://tasvideos.org/9760S",
+    "canonicalUrl": "https://tasvideos.org/9760S",
+    "category": "Speedrun research",
+    "versions": [
+      "North American SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A published tool-assisted run of the best ending in 3:59:01.78, with submission notes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://tasvideos.org/9760S",
+    "limitations": [
+      "A tool-assisted run is not normal play.",
+      "The input file was not replayed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://tasvideos.org/9760S"
+    ]
+  },
+  {
+    "id": "series-capcom-25-years",
+    "name": "Breath of Fire: Looking Back at 25 Years",
+    "author": "Capcom USA",
+    "originalUrl": "https://news.capcomusa.com/lets/browse/breath-of-fire-looking-back-at-25-years",
+    "canonicalUrl": "https://news.capcomusa.com/lets/browse/breath-of-fire-looking-back-at-25-years",
+    "category": "Official retrospective",
+    "versions": [
+      "The five numbered games from 1993 to 2002"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Capcom's own look back at the first five games for the 25th anniversary.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2018-04-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://news.capcomusa.com/lets/browse/breath-of-fire-looking-back-at-25-years",
+    "limitations": [
+      "lastUpdate is the date shown on the article."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://news.capcomusa.com/lets/browse/breath-of-fire-looking-back-at-25-years"
+    ]
+  },
+  {
+    "id": "series-rpgomania-retrospective",
+    "name": "Breath of Fire series retrospective",
+    "author": "...rpg-o-mania...",
+    "originalUrl": "https://www.rpg-o-mania.com/coverage_retrospective_breathoffire.php",
+    "canonicalUrl": "https://www.rpg-o-mania.com/coverage_retrospective_breathoffire.php",
+    "category": "Series history",
+    "versions": [
+      "The main series"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "A critical overview of the series, written in 2003 and updated in 2019.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpg-o-mania.com/coverage_retrospective_breathoffire.php",
+    "limitations": [
+      "Ratings and criticism are the writer's opinion."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpg-o-mania.com/coverage_retrospective_breathoffire.php"
+    ]
+  },
+  {
+    "id": "series-vgmo-box-liners",
+    "name": "Composer comments from the series soundtrack box",
+    "author": "Yasuaki Fujita, Yuko Takehara, Akari Kaida, Yoshino Aoki and Hitoshi Sakimoto (comments); Gerardo Iuliani (translation); Chris Greening (editor); VGMO",
+    "originalUrl": "https://www.vgmonline.net/breathfireboxliners/",
+    "canonicalUrl": "https://www.vgmonline.net/breathfireboxliners/",
+    "category": "Developer interview",
+    "versions": [
+      "Special Box album, CPCA-10146/56"
+    ],
+    "platforms": [
+      "Music album"
+    ],
+    "description": "English translations of the composers' comments from the 2006 soundtrack box.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-05-12",
+    "license": "The page asks readers not to republish the translation without permission.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.vgmonline.net/breathfireboxliners/",
+    "limitations": [
+      "Selected parts were read. Statements belong to the people interviewed.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.vgmonline.net/breathfireboxliners/"
+    ]
+  },
+  {
+    "id": "series-osv-box-review",
+    "name": "Series soundtrack box review",
+    "author": "Jayson Napolitano; Original Sound Version",
+    "originalUrl": "https://www.originalsoundversion.com/a-very-special-gift-the-breath-of-fire-original-soundtrack-special-box-review/",
+    "canonicalUrl": "https://www.originalsoundversion.com/a-very-special-gift-the-breath-of-fire-original-soundtrack-special-box-review/",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Special Box album"
+    ],
+    "platforms": [
+      "Music album"
+    ],
+    "description": "A review of the soundtrack box covering all five games.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2009-07-28",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.originalsoundversion.com/a-very-special-gift-the-breath-of-fire-original-soundtrack-special-box-review/",
+    "limitations": [
+      "Opinions belong to the reviewer."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.originalsoundversion.com/a-very-special-gift-the-breath-of-fire-original-soundtrack-special-box-review/"
+    ]
+  }
+]

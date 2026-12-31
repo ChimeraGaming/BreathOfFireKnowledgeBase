@@ -1,0 +1,496 @@
+[
+  {
+    "id": "bof4-lp-daeren",
+    "name": "Let's Play Breath of Fire IV",
+    "author": "Daeren (author); Let's Play Archive (publication)",
+    "originalUrl": "https://lparchive.org/Breath-of-Fire-IV/",
+    "canonicalUrl": "https://lparchive.org/Breath-of-Fire-IV/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation game; region not stated in the checked passage"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A screenshot playthrough in 53 parts, written in 2010. Its introduction also discusses the localization and the Japanese art book.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2011-02-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://lparchive.org/Breath-of-Fire-IV/",
+    "limitations": [
+      "Checked the introduction and the list of parts, not every update.",
+      "The archive date is used as the last update.",
+      "The author says their account of the Japanese art book is second-hand."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://lparchive.org/Breath-of-Fire-IV/"
+    ]
+  },
+  {
+    "id": "bof4-almar-guides",
+    "name": "Breath of Fire IV guides and lists",
+    "author": "Almar (Almar's Guides)",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/",
+    "category": "Player guides",
+    "versions": [
+      "NTSC-U and NTSC-J code pages; other pages do not state a region"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "An index of guides for masters, dragon locations, combos, fishing, smithing, enemies, items and shops. The author says the combo list was taken from the game data.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/",
+    "limitations": [
+      "Read the index, masters, combo list and high-combo pages. The other lists were not checked.",
+      "The site shows only a copyright range, not an update date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/combos/",
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-gallery",
+    "name": "RPGFan Breath of Fire IV screenshots",
+    "author": "Capcom (game images); RPGFan (gallery)",
+    "originalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "canonicalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "category": "Player guides",
+    "versions": [
+      "English and Japanese screens; versions not labeled"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A six-page gallery. The first page has 48 images of towns, battles, story scenes and travel.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "limitations": [
+      "The gallery does not name the people who captured the images.",
+      "The gallery does not label each image with its game version."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/"
+    ]
+  },
+  {
+    "id": "bof4-soundtrack-album",
+    "name": "Breath of Fire IV Original Soundtrack album",
+    "author": "Yoshino Aoki and Taro Iwashiro (music); Square Enix Music Online (reference page)",
+    "originalUrl": "https://squareenixmusic.com/albums/b/breathfire4.shtml",
+    "canonicalUrl": "https://squareenixmusic.com/albums/b/breathfire4.shtml",
+    "category": "Official soundtrack reference",
+    "versions": [
+      "Japanese CD, CPCA-1043/4"
+    ],
+    "platforms": [
+      "CD"
+    ],
+    "description": "Track list and credits for the album released on May 24, 2000 by Suleputer. Taro Iwashiro is credited with the opening track.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://squareenixmusic.com/albums/b/breathfire4.shtml",
+    "limitations": [
+      "The credits come from the reference page and were not compared with the printed booklet."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://squareenixmusic.com/albums/b/breathfire4.shtml"
+    ]
+  },
+  {
+    "id": "bof4-steam-soundtrack",
+    "name": "Breath of Fire IV Original Soundtrack",
+    "author": "Yoshino Aoki (music, as credited on the store page); Capcom (publisher)",
+    "originalUrl": "https://store.steampowered.com/app/1335100/",
+    "canonicalUrl": "https://store.steampowered.com/app/1335100/",
+    "category": "Official soundtrack",
+    "versions": [
+      "Original Soundtrack"
+    ],
+    "platforms": [
+      "Steam"
+    ],
+    "description": "Capcom's official release of the soundtrack, with 67 tracks. The store page lists MP3, FLAC and AAC formats.",
+    "verification": "partial",
+    "status": "Listed on Steam",
+    "lastUpdate": "2020-06-25",
+    "license": "Commercial release. Rights remain with Capcom and the credited composers.",
+    "downloads": "Paid download on Steam; not bought or tested.",
+    "sourceCode": null,
+    "documentation": "https://store.steampowered.com/app/1335100/",
+    "limitations": [
+      "lastUpdate is the Steam release date.",
+      "The store description was read. The audio was not checked."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://store.steampowered.com/app/1335100/"
+    ]
+  },
+  {
+    "id": "bof4-prima-guide",
+    "name": "Prima's Official Strategy Guide: Breath of Fire IV",
+    "author": "John Shivers and Jason Young (authors); Prima (publisher); The Video Game Library (catalog page)",
+    "originalUrl": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iv",
+    "canonicalUrl": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iv",
+    "category": "Published strategy guide",
+    "versions": [
+      "English paperback, ISBN 0-7615-3367-2, 2000"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A 176-page printed guide. The description lists maps, combos, treasure locations, fishing and village building.",
+    "verification": "partial",
+    "status": "Catalog entry for a printed book",
+    "lastUpdate": null,
+    "license": "Commercial book. Rights remain with its publisher and authors.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iv",
+    "limitations": [
+      "Only the catalog page was read, not the book.",
+      "The contents come from the publisher's description.",
+      "No scan is linked, because the book is a commercial work."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-iv"
+    ]
+  },
+  {
+    "id": "bof4-takuyo-notes",
+    "name": "Breath of Fire IV completion notes",
+    "author": "たくよ (blog author)",
+    "originalUrl": "https://takuyo.blog.jp/archives/32345892.html",
+    "canonicalUrl": "https://takuyo.blog.jp/archives/32345892.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese player's review and strategy notes after finishing the game, covering fishing, Manillo shops, masters and equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://takuyo.blog.jp/archives/32345892.html",
+    "limitations": [
+      "These are one player's recommendations and were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://takuyo.blog.jp/archives/32345892.html"
+    ]
+  },
+  {
+    "id": "bof4-official-guide-satori",
+    "name": "ブレスオブファイア4 公式ガイドブック 悟之書",
+    "author": "Enterbrain (publisher); Kinokuniya (catalog page)",
+    "originalUrl": "https://www.kinokuniya.co.jp/f/dsg-01-9784757700963",
+    "canonicalUrl": "https://www.kinokuniya.co.jp/f/dsg-01-9784757700963",
+    "category": "Published strategy guide",
+    "versions": [
+      "Japanese printed guide, ISBN 9784757700963, June 2000"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "The catalog entry for a 351-page official Japanese guidebook.",
+    "verification": "partial",
+    "status": "Catalog entry for a printed book; the shop is not taking orders",
+    "lastUpdate": null,
+    "license": "Commercial book. Rights remain with its publisher and authors.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.kinokuniya.co.jp/f/dsg-01-9784757700963",
+    "limitations": [
+      "Only the catalog page was read, not the book.",
+      "One title line on the page says VI, but the main title and publication date match IV."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784757700963"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-fish-manillo",
+    "name": "Fish and Manillo Shop guide",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-fish-and-manillo-shop-guide/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-fish-and-manillo-shop-guide/",
+    "category": "Player guides",
+    "versions": [
+      "English version"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Lists rods, lures, fishing spots and fish, plus the stock and prices of each Manillo Shop and the stamp card rewards.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-fish-and-manillo-shop-guide/",
+    "limitations": [
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-fish-and-manillo-shop-guide/"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-stoll",
+    "name": "Stoll 80 item checklist",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/stoll-80-item-checklist/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/stoll-80-item-checklist/",
+    "category": "Player guides",
+    "versions": [
+      "English version"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "A checklist for collecting the 80 different items needed for Stoll's first skill, Steal.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/stoll-80-item-checklist/",
+    "limitations": [
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/stoll-80-item-checklist/"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-hints",
+    "name": "Breath of Fire IV tips for new players",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-hints-tips/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-hints-tips/",
+    "category": "Player guides",
+    "versions": [
+      "English version"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Tips for the opening of the game, including options and controls.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-hints-tips/",
+    "limitations": [
+      "Selected parts of the page were read. Its claims were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-hints-tips/"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-gog-setup",
+    "name": "Breath of Fire IV GOG setup guide",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-gog-setup-guide/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-gog-setup-guide/",
+    "category": "Player guides",
+    "versions": [
+      "GOG release"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Explains graphics options, controller setup, keyboard controls and save locations, with comparison pictures.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-gog-setup-guide/",
+    "limitations": [
+      "The steps were not carried out."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-gog-setup-guide/"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-steam-setup",
+    "name": "Breath of Fire IV Steam setup guide",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-setup-guide/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-setup-guide/",
+    "category": "Player guides",
+    "versions": [
+      "Steam release"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Explains graphics options, controller setup, keyboard controls and save locations for the Steam version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-setup-guide/",
+    "limitations": [
+      "The steps were not carried out."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-setup-guide/"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-steam-deck",
+    "name": "Breath of Fire IV Steam Deck setup guide",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-deck-setup-guide/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-deck-setup-guide/",
+    "category": "Player guides",
+    "versions": [
+      "Steam release"
+    ],
+    "platforms": [
+      "Steam Deck"
+    ],
+    "description": "Describes one way to set up the Steam version on a Steam Deck.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-deck-setup-guide/",
+    "limitations": [
+      "The steps were not carried out."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-pc-steam-deck-setup-guide/"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-mods",
+    "name": "Breath of Fire IV PC mod list",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-mods/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-mods/",
+    "category": "Gameplay mods index",
+    "versions": [
+      "GOG release",
+      "Steam release"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Lists PC mods with their authors: better descriptions, a German translation, a randomizer, more controller support and a Power Glove crash fix.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-mods/",
+    "limitations": [
+      "The mods were not downloaded or tested.",
+      "Nexus Mods refused an automated request, so its pages were not read.",
+      "The page says GOG hotfix 6 fixes the Power Glove crash without the mod."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-mods/"
+    ]
+  },
+  {
+    "id": "bof4-dragnier-art-book",
+    "name": "The Graphics of Breath of Fire IV",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/",
+    "category": "Official art book reference",
+    "versions": [
+      "Japanese art book, September 14, 2000"
+    ],
+    "platforms": [
+      "Book"
+    ],
+    "description": "Describes the official art book and gives an English translation of its staff interview.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "Original content is copyright Dragnier, all rights reserved. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/",
+    "limitations": [
+      "The translation was read in part and not compared with the book."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/"
+    ]
+  }
+]

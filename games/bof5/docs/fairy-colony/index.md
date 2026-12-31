@@ -2,6 +2,14 @@
 
 Dragon Quarter's colony uses its own systems. III's Fairy Village formulas, save offsets and job counters do not establish this game's behavior.
 
+<!-- illustration:bof5-original-colony-field -->
+![Ryu and a small winged character stand beside a board in a rocky underground room.](https://game.watch.impress.co.jp/docs/20021129/drq14.jpg)
+
+*Ryu and a winged character beside a board in the colony area. This field view accompanies the review's discussion of assigning ants.*
+
+Japanese PlayStation 2 review published November 29, 2002; capture revision unidentified. Capcom Co., Ltd. (game imagery and stated image copyright); 勝田哲也 / Tetsuya Katsuta (reviewer); GAME Watch / Impress (publication and host). Screenshot capturer not separately identified. [Source](https://game.watch.impress.co.jp/docs/20021129/drq.htm).
+<!-- /illustration:bof5-original-colony-field -->
+
 ## [51801] Original player research
 
 Jim Bierbrauer's Ant Colony FAQ, version 2 dated 2003-03-23, is listed under Arc_Baltic on GameFAQs. Its body identifies the author and earlier screen names. The inspected introduction and FAQ describe opening the laboratory's fairy door and reaching the colony. Its index covers excavation, shops, research, banking, training and other jobs. [Original FAQ](https://gamefaqs.gamespot.com/ps2/561476-breath-of-fire-dragon-quarter/faqs/22003).

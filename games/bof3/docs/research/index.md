@@ -48,6 +48,8 @@ Further references follow [shop prices and transactions](../items/shops.md), [Ma
 
 [Map initialization and live changes](../maps/live-changes.md) distinguish startup coordinate spaces, conditional patch destinations and the different map writes and schedules of two gate modules.
 
+[Ladders and party following](../maps/ladders.md) follow mount/dismount dispatch, vertical steps, jump-off state and the follower's height comparison.
+
 <!-- findings -->
 
 ## [32503] Next research tasks

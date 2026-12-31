@@ -31,6 +31,7 @@ test('image rendering preserves accessible descriptions, source links and native
   assert.match(html,/style="aspect-ratio:320\/240"/);
   assert.match(html,/loading="lazy" decoding="async"/);
   assert.ok(html.includes(`alt="${record.alt}"`));
+  assert.ok(html.includes(`title="${record.alt}"`));
   assert.ok(html.includes(`href="${record.sourcePage}"`));
   assert.ok(html.includes(record.credit));
   assert.doesNotMatch(html,/<!-- illustration:/);

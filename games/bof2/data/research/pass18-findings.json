@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BOFII-116",
+    "subject": "A pre-roll target override requires a strict sampled-byte gate and a separate actor bit",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L15513",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L9789"
+    ],
+    "observation": "code_026996 indexes binary_018FEE+$0C through actor byte +$68 and accepts only Random&15 below the resulting byte; equality fails. It scans party tokens 8,6,4,2 for character byte +$46 equal to 3, then requires a nonzero first record byte, +$45 bit 7 clear and +$86 bit 0 set. Success returns that token in Y with carry set before code_0268DF rolls an ordinary target. code_024334 sets +$86 bit 0, while code_02434E sets bit 1, calls code_02488B to rebuild live statistics and sets battle-work +$42 to $02; these are separate state producers.",
+    "method": "Follow original eight-bit tests, reverse token scan, carry return and selected producer stores; compare separately credited player command descriptions.",
+    "confidence": "High for selected original instructions",
+    "limitations": [
+      "Complete command bindings, field lifetime and every special selector remain open.",
+      "No uniform random distribution, complete Wisdom formula or universal Dare success rate is inferred.",
+      "No native optional fix or regional/GBA counterpart was substituted for these instructions."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_026996; code_024334; code_02434E",
+    "address": "CPU 0xC26996; 0xC24334; 0xC2434E"
+  },
+  {
+    "id": "BOFII-117",
+    "subject": "Ordinary party targeting falls back from the last token rather than rerolling",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L15392",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L9925",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L15557"
+    ],
+    "observation": "After the override fails, code_0268DF samples table row ($22>>1)+1 through code_0243F1. It rejects a pointed party record with +$45 bit 7 set; +$86 bit 1 otherwise adds code_0269DD's zero-result acceptance test. Failure starts a reverse even-token scan at $22 instead of making another random member draw. During fallback, work $23 equal to 2 accepts a bit-1 record without that helper. The local loop has no lower-bound or occupied-record check. In code_0269DD, four shifts of the first +$68 load do not replace X before the next indexed table load, so a simplified player-facing Wisdom formula is not established by this trace.",
+    "method": "Trace original row input, target-pointer lookup, eight-bit flag predicates, reverse scan and helper index usage.",
+    "confidence": "High for selected original control flow; complete detection interpretation unresolved",
+    "limitations": [
+      "Full row contents, exact probabilities, helper input conventions and final sampler remain open.",
+      "The missing local bounds check does not prove a reachable all-invalid failure during ordinary battles.",
+      "This does not cover later retargeting, all group targets or other regional/platform releases."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm",
+    "function": "code_0268DF; code_0243F1; code_0269DD",
+    "address": "CPU 0xC268DF; 0xC2690E; 0xC269DD"
+  },
+  {
+    "id": "BOFII-118",
+    "subject": "One enemy-side spell target helper falls forward to the first occupied record",
+    "version": "Breath of Fire II, USA SNES disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe",
+    "source": [
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank02L.asm#L15444",
+      "https://github.com/rages4calm/BreathOfFire2-Disassembly/blob/4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe/bof2-baserom/extracted/rom_banks/bank01H.asm#L41"
+    ],
+    "observation": "code_02692E samples through row ($24>>1)+$10 and accepts the target when the pointed record's first byte is nonzero. Otherwise it scans even tokens forward from $0A until a nonzero record is found. The pointer table maps $0A..$14 to six enemy records $1400..$1680. This local helper does not repeat party +$45/+$86 checks or test enemy +$55, and its fallback contains no upper-bound guard. It returns the first occupied position on fallback rather than another sampled enemy.",
+    "method": "Read the original row arithmetic, width changes, record test and pointer-table values alongside the common spell caller.",
+    "confidence": "High for the selected original helper and table",
+    "limitations": [
+      "Record occupancy is not asserted to equal every later effect's eligibility test.",
+      "Edited data with no valid record is not demonstrated safe by this local loop.",
+      "No original runtime, complete special-behavior catalogue or regional/GBA comparison was performed."
+    ],
+    "verifiedOn": "2026-12-31",
+    "file": "bof2-baserom/extracted/rom_banks/bank02L.asm; bank01H.asm",
+    "function": "code_02692E; loc_02694E; data_018BA3",
+    "address": "CPU 0xC2692E; 0xC2694E; 0xC18BA3"
+  }
+]

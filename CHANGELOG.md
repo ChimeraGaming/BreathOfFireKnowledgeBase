@@ -2,6 +2,20 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.12 - 2026-12-31
+
+- Added I's item-grant boundaries and II's enemy target-selection paths.
+- Documented III's ladder movement, jump-off state and party following.
+- Added IV's dragon records and selection rules, including conflicting upgrade-score references.
+- Added V's Options input and window-drawing references.
+- Expanded VI's targeting, enemy warnings and fishing controls, plus Kioku's equipment-menu instruction.
+- Added Peco, Steel Grave, the Ant Colony, a named VI enemy and a photographed fishing result, with source credits.
+- Added image descriptions on hover and an enlarged view when a guide image is clicked or tapped.
+- Added 107 guides, playthroughs, reports, interviews, soundtracks and books to the resource lists, and 26 more pictures with captions.
+- Added direct links to 70 world and location maps for I, 33 for II and 26 world-map images for III.
+- Added VI's attack warnings, healing areas, skill connects and launch fishing spots.
+- Corrected nine image descriptions, captions or placements after comparing each picture with its text.
+
 ## 0.3.11 - 2026-12-31
 
 - Expanded the image collection from 24 to 72 references across the series.

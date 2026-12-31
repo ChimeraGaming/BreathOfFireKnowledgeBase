@@ -1,0 +1,77 @@
+[
+  {
+    "originalUrl": "https://games.app-liv.jp/archives/62873/",
+    "canonicalUrl": "https://games.app-liv.jp/archives/62873/",
+    "result": "Original event-demo controls and article metadata read",
+    "statusCode": 200,
+    "reason": "The February 5 report covers the February 4 event, separating cast release, the upward bite gesture and Catch tension control. Structured metadata credits Appliv Games editorial staff; no individual byline was established.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof6-event-demo-controls"
+  },
+  {
+    "originalUrl": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "canonicalUrl": "https://game.watch.impress.co.jp/docs/news/721319.html",
+    "result": "Original September test's targeting inputs read",
+    "statusCode": 200,
+    "reason": "泊 裕一郎 distinguishes changing targets from interrupting attacks to move away. The stated September 8-15 test remains separate from February 2016 and final service.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof6-early"
+  },
+  {
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "result": "Named enemy prose, captions and exact image context read",
+    "statusCode": 200,
+    "reason": "The article describes パトロールリード's red warning area and captioned stun, plus a separate boss/healer pair. Gallery 013 visibly names the boss, unlike the existing 011 target. No original enemy script or formulas supplied.",
+    "checkedOn": "2026-12-31",
+    "resourceId": "bof6-play"
+  },
+  {
+    "originalUrl": "https://onlinegame-pla.net/breath-of-fire/",
+    "canonicalUrl": "https://onlinegame-pla.net/breath-of-fire/",
+    "result": "Secondary Windows specification table inspected but not promoted",
+    "statusCode": null,
+    "reason": "The page was posted February 23, 2016 and updated May 20, 2025, while its table claims February 19 data. Its browser-game label conflicts with later EXE testimony. No original manual or derivation for the listed hardware requirements was recovered.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "http://dmm-members.bof6.jp/",
+    "canonicalUrl": "http://dmm-members.bof6.jp/",
+    "result": "Original member-root request failed",
+    "statusCode": null,
+    "reason": "No readable response body or reliable HTTP status obtained. The earlier manual-publication report does not substitute for its missing body.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/cdx/search/cdx?url=dmm-members.bof6.jp%2F*&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey",
+    "canonicalUrl": "https://web.archive.org/cdx/search/cdx?url=dmm-members.bof6.jp%2F*&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey",
+    "result": "Member-site HTML catalogue temporarily unavailable",
+    "statusCode": 503,
+    "reason": "The filtered CDX request returned Internet Archive's temporary-offline HTML, not a manual capture list. It does not establish that no captures exist.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fdmm-members.bof6.jp%2F&maxItems=50",
+    "canonicalUrl": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fdmm-members.bof6.jp%2F&maxItems=50",
+    "result": "Alternative archive's exact member-root query returned no records",
+    "statusCode": 200,
+    "reason": "The JSON response reports estimated_nr_results zero and an empty response_items array. This exact-root metadata result is not a complete absence claim for every member-site path or archive.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://github.com/search?q=%22Breath%20of%20Fire%206%22%20editor&type=repositories",
+    "canonicalUrl": "https://github.com/search?q=%22Breath%20of%20Fire%206%22%20editor&type=repositories",
+    "result": "Fresh VI repository and map-editor searches checked",
+    "statusCode": null,
+    "reason": "Repository queries for the title plus editor and the Japanese subtitle returned no repositories. Fresh English/Japanese map-editor queries confirmed no editing-capable VI project among checked results, without claiming none exists elsewhere.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.neogaf.com/threads/last-ranker-jp-ot-breath-of-fire-vi-hopes-and-dreams.399895/",
+    "canonicalUrl": "https://www.neogaf.com/threads/last-ranker-jp-ot-breath-of-fire-vi-hopes-and-dreams.399895/",
+    "result": "VI search false positive identified from its original body",
+    "statusCode": null,
+    "reason": "duckroll's June 2010 thread explicitly concerns Last Ranker on PSP. The speculative VI wording in its title does not make its maps, commands or media VI documentation or an editor.",
+    "checkedOn": "2026-12-31"
+  }
+]

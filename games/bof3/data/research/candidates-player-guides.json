@@ -1,0 +1,42 @@
+[
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Table_of_Contents",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_III/Table_of_Contents",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this guide was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.jeuxvideo.com/forums/1-1235-8429605-1-0-1-0-0.htm",
+    "canonicalUrl": "https://www.jeuxvideo.com/forums/1-1235-8429605-1-0-1-0-0.htm",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the French forum guide was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20100523020452/http://www.capcom.co.jp/psp_bof3/",
+    "canonicalUrl": "https://web.archive.org/web/20100523020452/http://www.capcom.co.jp/psp_bof3/",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's PSP page was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://tsukac.akiba.coocan.jp/bof/log/bof3faq.html",
+    "canonicalUrl": "https://tsukac.akiba.coocan.jp/bof/log/bof3faq.html",
+    "result": "Page not found",
+    "statusCode": 404,
+    "reason": "A search listed this Japanese question page, but it is gone.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://wikiwiki.jp/mmnt/BREATH%20OF%20FIRE%20III",
+    "canonicalUrl": "https://wikiwiki.jp/mmnt/BREATH%20OF%20FIRE%20III",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this guide was not read or added.",
+    "checkedOn": "2026-12-31"
+  }
+]

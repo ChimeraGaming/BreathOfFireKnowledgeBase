@@ -1,0 +1,58 @@
+[
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_IV/Table_of_Contents",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire_IV/Table_of_Contents",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this guide was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.spriters-resource.com/playstation/breathoffire4/",
+    "canonicalUrl": "https://www.spriters-resource.com/playstation/breathoffire4/",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the sprite listing was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.speedrun.com/breath_of_fire_iv",
+    "canonicalUrl": "https://www.speedrun.com/breath_of_fire_iv",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the speedrun page was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.gamerevolution.com/guides/31040-breath-of-fire-iv-walkthrough",
+    "canonicalUrl": "https://www.gamerevolution.com/guides/31040-breath-of-fire-iv-walkthrough",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the walkthrough was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20100326160710/http://www.capcom.co.jp/newproducts/consumer/bof4/index.html",
+    "canonicalUrl": "https://web.archive.org/web/20100326160710/http://www.capcom.co.jp/newproducts/consumer/bof4/index.html",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's game page was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.dehdesigns.com/bof_iv/index.php",
+    "canonicalUrl": "https://www.dehdesigns.com/bof_iv/index.php",
+    "result": "Automated access refused",
+    "statusCode": 406,
+    "reason": "The site refused an automated request, so this fan guide was not read or added.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.pcgamingwiki.com/wiki/Breath_of_Fire_IV",
+    "canonicalUrl": "https://www.pcgamingwiki.com/wiki/Breath_of_Fire_IV",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this page was not read in this check.",
+    "checkedOn": "2026-12-31"
+  }
+]

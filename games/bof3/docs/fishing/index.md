@@ -2,6 +2,14 @@
 
 Fishing provides usable fish, barter goods and a score used by the master Giotto. This guide gives practical entry points and explains the score recorded by the inspected US PlayStation source. Localized guide descriptions remain attributed where they have not been reproduced.
 
+<!-- illustration:bof3-rpgfan-manillo-catch -->
+![Catching a Manillo brings up its size, points and a New Record label. The total score is shown below.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-023.jpg)
+
+*Catching a Manillo brings up its size, points and a New Record label. The total score is shown below.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-manillo-catch -->
+
 The [source mechanics](mechanics.md) cover rods, casting, lure techniques, bite checks, stamina, failures and spawning.
 
 ## [31701] Getting started

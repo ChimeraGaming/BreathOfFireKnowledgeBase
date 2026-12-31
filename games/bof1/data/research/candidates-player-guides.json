@@ -1,0 +1,98 @@
+[
+  {
+    "originalUrl": "https://strategywiki.org/wiki/Breath_of_Fire/Table_of_Contents",
+    "canonicalUrl": "https://strategywiki.org/wiki/Breath_of_Fire/Table_of_Contents",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this guide was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://bof.fandom.com/wiki/Breath_of_Fire_Wiki",
+    "canonicalUrl": "https://bof.fandom.com/wiki/Breath_of_Fire_Wiki",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the fan wiki was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.mobygames.com/group/4100/breath-of-fire-series/",
+    "canonicalUrl": "https://www.mobygames.com/group/4100/breath-of-fire-series/",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the series listing was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.spriters-resource.com/snes/breathoffire/",
+    "canonicalUrl": "https://www.spriters-resource.com/snes/breathoffire/",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the sprite listing was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://w.atwiki.jp/storyteller/pages/817.amp",
+    "canonicalUrl": "https://w.atwiki.jp/storyteller/pages/817.amp",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so the story summary was not read or added. The block was not bypassed.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://gamesurge.com/playstation/strategy/psx_man/Breath_of_fire.shtml",
+    "canonicalUrl": "https://gamesurge.com/playstation/strategy/psx_man/Breath_of_fire.shtml",
+    "result": "Opened, not added",
+    "statusCode": 200,
+    "reason": "The page is a typed copy of the commercial North American game manual.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://captown.capcom.com/ja/retro_games",
+    "canonicalUrl": "https://captown.capcom.com/ja/retro_games",
+    "result": "Page not found",
+    "statusCode": 404,
+    "reason": "This was the official Capcom Town game page linked from the September 2023 news report.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20100306174845/http://www.capcom.co.jp/newproducts/consumer/gbabof1/index.html",
+    "canonicalUrl": "https://web.archive.org/web/20100306174845/http://www.capcom.co.jp/newproducts/consumer/gbabof1/index.html",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's Game Boy Advance page was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20240524003946/https://captown.capcom.com/uploads/content/file/2023/09/11/473/SFC_BoF1_manual_JP.pdf",
+    "canonicalUrl": "https://web.archive.org/web/20240524003946/https://captown.capcom.com/uploads/content/file/2023/09/11/473/SFC_BoF1_manual_JP.pdf",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's upload of the Japanese manual was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://web.archive.org/web/20250328004513/https://captown.capcom.com/uploads/content/file/2023/09/11/477/SFC_BoF1_manual_NA.pdf",
+    "canonicalUrl": "https://web.archive.org/web/20250328004513/https://captown.capcom.com/uploads/content/file/2023/09/11/477/SFC_BoF1_manual_NA.pdf",
+    "result": "Archive refused the request",
+    "statusCode": 429,
+    "reason": "The Internet Archive limited automated requests, so Capcom's upload of the North American manual was not read. It was found through Dragnier's link list and can be checked later.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://captown.capcom.com/en/retro_games/7/en",
+    "canonicalUrl": "https://captown.capcom.com/en/retro_games/7/en",
+    "result": "Page not found",
+    "statusCode": 404,
+    "reason": "This is Capcom Town's page for the English game. Dragnier says the site has offered the games on and off since 2023.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://rpgspeedruns.com/index.php?title=Breath_of_Fire_Any%25_Guide",
+    "canonicalUrl": "https://rpgspeedruns.com/index.php?title=Breath_of_Fire_Any%25_Guide",
+    "result": "Opened, not added",
+    "statusCode": 200,
+    "reason": "The address now shows only the site menu, without the guide.",
+    "checkedOn": "2026-12-31"
+  }
+]
