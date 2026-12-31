@@ -5,7 +5,7 @@
     "result": "Page could not be retrieved",
     "statusCode": null,
     "reason": "Hardware OAM reference remained inaccessible. Game-specific source contracts were documented separately.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   },
   {
@@ -14,7 +14,7 @@
     "result": "Original page reviewed; package/version relationship unresolved",
     "statusCode": null,
     "reason": "Original page's pre-final label differs from TRAF's final catalogue label. No package inspected or compression codec inferred.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   }
 ]

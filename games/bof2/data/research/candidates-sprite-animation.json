@@ -5,7 +5,7 @@
     "result": "Direct page could not be retrieved; query-route retry also failed",
     "statusCode": null,
     "reason": "Original debug-page details remain unreviewed. A separate creator's archived discussion was read and credited.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   },
   {
@@ -14,7 +14,7 @@
     "result": "Alternative query route also inaccessible",
     "statusCode": null,
     "reason": "Failure does not prove the debug resource is permanently unavailable.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   },
   {
@@ -23,7 +23,7 @@
     "result": "Page could not be retrieved",
     "statusCode": null,
     "reason": "Search snippets about game-specific graphics modes were not adopted as verified findings.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   },
   {
@@ -32,7 +32,7 @@
     "result": "Index reviewed; individual creator and sheet checks pending",
     "statusCode": null,
     "reason": "Index access does not establish every sheet's provenance, accurate palette or decoded format.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   },
   {
@@ -41,7 +41,7 @@
     "result": "Guide mirror could not be retrieved",
     "statusCode": null,
     "reason": "Search lead names Ben Siron's guide, but completeness, text, date and version could not be reviewed.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   },
   {
@@ -50,7 +50,7 @@
     "result": "Alternative guide mirror also inaccessible",
     "statusCode": null,
     "reason": "Ben Siron remains distinct from the host. No facts attributed to this unread mirror.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   },
   {
@@ -59,7 +59,7 @@
     "result": "Viewer implementation linked by inspected creator; not yet inspected",
     "statusCode": null,
     "reason": "Archived sprite discussion credits Random Talking Bush. Source, license and build behavior of that viewer remain unchecked.",
-    "method": "In-chat web retrieval and alternative source follow-up; payloads not downloaded",
+    "method": "Web retrieval and alternative source follow-up; payloads not downloaded",
     "checkedOn": "2026-12-30"
   }
 ]
