@@ -2,6 +2,13 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.13 - 2026-12-31
+
+- Added a site icon for browser tabs and bookmarks.
+- Added link preview titles and descriptions.
+- Gave each page its own description, taken from its title and opening text.
+- Named the sidebar and website links for screen readers, and removed a duplicate search region.
+
 ## 0.3.12 - 2026-12-31
 
 - Added I's item-grant boundaries and II's enemy target-selection paths.
