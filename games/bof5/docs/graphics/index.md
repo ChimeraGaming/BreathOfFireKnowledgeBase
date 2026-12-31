@@ -2,6 +2,14 @@
 
 The Bozos' USA port notes provide an implementation-level account of PS2 drawing beyond the [developer interview](../technical/index.md#50603). These are reviewed upstream observations and host-renderer decisions, not a locally reproduced frame comparison.
 
+<!-- illustration:bof5-rpgfan-nina-mesh -->
+![Nina appears behind a wire-mesh barrier, with her red wing visible.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-018.jpg)
+
+*Nina appears behind a wire-mesh barrier, with her red wing visible.*
+
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-nina-mesh -->
+
 ## [51001] VU1 and model packets
 
 The notes describe VIF1 uploads and commands feeding VU1 programs, which emit GIF packets through XGKICK. They report 29 MPG uploads corresponding to 27 programs, with some uploads belonging to one program. Those are different measured units, not a count of model types.

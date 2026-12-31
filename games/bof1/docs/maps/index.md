@@ -94,4 +94,24 @@ The original-source [GBA position-query chain](../engine/gba-state.md#10822) rea
 
 The separate [SNES movement reference](movement.md) documents step targets, guarded debug-speed tests, follower destinations and the native port's optional hold-B behavior. These contracts do not establish a complete collision format.
 
+## [10980] Field travel examples
+
+tankMage's [SNES walkthrough](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/) illustrates Bo's forest travel and the Big Fish's undersea route. These player views accompany the different field-data readers described above.
+
+<!-- illustration:bof1-original-big-fish-travel -->
+![The Big Fish form travels among undersea rock formations.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig19.jpg)
+
+*The Big Fish form travels among undersea rock formations.*
+
+English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+<!-- /illustration:bof1-original-big-fish-travel -->
+
+<!-- illustration:bof1-original-bo-forest -->
+![Bo leads the party through forest terrain on the world map.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg)
+
+*Bo leads the party through forest terrain on the world map.*
+
+English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+<!-- /illustration:bof1-original-bo-forest -->
+
 [Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

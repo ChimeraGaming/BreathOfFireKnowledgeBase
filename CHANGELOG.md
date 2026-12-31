@@ -2,6 +2,14 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.11 - 2026-12-31
+
+- Expanded the image collection from 24 to 72 references across the series.
+- Added characters, enemies, bosses, equipment finds, transformations, masters, places and side activities.
+- Made images searchable by their pictured subjects, with direct links to the figures.
+- Kept original-game pictures separate from community-tool interfaces and limited tall artwork to a readable size.
+- Added player references for field travel, TownShip, world maps and Shisu.
+
 ## 0.3.10 - 2026-12-31
 
 - Kept complete-guide bookmarks in place when an image above the selected section becomes unavailable.

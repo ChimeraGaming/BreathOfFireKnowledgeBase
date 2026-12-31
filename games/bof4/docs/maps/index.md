@@ -76,6 +76,26 @@ richenberg's Windows Yorae project identifies plaught-armor's port as its base. 
 
 The editing implementation is inherited from plaught-armor. It is not a separately discovered retail ISO editor or proof of output compatibility with another port revision. No Yorae package or editor session was run. Its GPL-3.0 license does not cover Capcom's game data. [License][yoraeLicense].
 
+## [40990] World-map views
+
+The PAL player guide includes a [world map](https://www.rpgsoluce.com/soluces/ps1/bof4/carte/) with named places and connecting routes. Its opening walkthrough also shows Fou-Lu selecting the Tomb entrance in Zhinga Mts. These views help locate the places discussed in the guide.
+
+<!-- illustration:bof4-original-foulu-introduction -->
+![Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/04.jpg)
+
+*Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.*
+
+RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide creators. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
+<!-- /illustration:bof4-original-foulu-introduction -->
+
+<!-- illustration:bof4-player-world-map -->
+![A player guide map labels places, routes and points of interest across the world.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/map.jpg)
+
+*The guide map brings places and connecting routes together. Open the full image to read the small labels.*
+
+RPG Soluce PAL guide context; individual map revision unidentified. Capcom (game map imagery); Delldongo and Tennee (guide); RPG Soluce (publication). Individual map assembly and annotation credit not identified. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/carte/).
+<!-- /illustration:bof4-player-world-map -->
+
 [Technical reference](../technical/index.md) | [Master index](../master-index.md)
 
 [yorae]: https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/README.md

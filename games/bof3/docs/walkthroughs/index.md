@@ -17,4 +17,36 @@ Guide scope matters: confirm platform, localization, optional-content coverage, 
 | Fishing and Giotto | [Fishing](../fishing/index.md): ranks, scoring, gear and trade-table scope |
 | Fairy Village | [Village mechanics and research](../fairy-village/index.md) |
 
-The [master index](../master-index.md) still reserves character, combat, equipment/item and enemy/boss chapters. Complete datasets need verified links to shops, drops, treasure locations, maps and version-specific technical records. The current chapters identify what was read in the US source, what comes from a player guide, and what still needs original-game testing. See [versions](../releases/index.md) before applying a value to another edition.
+Player references are available in [Characters](../characters/index.md), [Combat](../combat/index.md), [Equipment and Items](../items/index.md), and [Enemies and Bosses](../enemies/index.md). Complete datasets still need verified links to shops, drops, treasure locations, maps and version-specific technical records. The current chapters identify what was read in the US source, what comes from a player guide, and what still needs original-game testing. See [versions](../releases/index.md) before applying a value to another edition.
+
+## [32403] World travel and camping
+
+Region maps identify places to enter and provide Guide and Camp controls. The examples below show the Yraall Region and the Caer Xhan entrance in the Desert. SLTE's [original guide](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html) explains travel and camping options. [Field recovery](../characters/field-recovery.md) covers the different effects of camping and staying at an inn.
+
+<!-- illustration:bof3-gameplay-00047 -->
+![The Yraall Region map shows places to enter and the Guide and Camp controls.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKgHs8caN1iceRQ9g9foL6qJTKZzaoWbF5ouR03upAo2BS-T1L8s6UlSIaJLRFr78oDujuW2fsiw7Jh7h_-Gqgp6zSlq9aSuJDBhSoBgSmFlW7medAA_U-LqVkgvhYoRo1iJ7vX9g0E1IDdDlXVirZbTfQNVMUXKvsHWD2ORIbCwhiezuU3uDquela/s1440/ULES00193_00047.jpg)
+
+*The Yraall Region map shows places to enter and the Guide and Camp controls.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html).
+<!-- /illustration:bof3-gameplay-00047 -->
+
+<!-- illustration:bof3-gameplay-00906 -->
+![Caer Xhan is selected as a world-map entrance in the Desert.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSw6M5ns-35xd0BXEzs-9y5rDIMLieFOwsCZuTT3gCwUSuejh8T_iZWIcl-ROXV25ScAFD0-7VHRfQmjwAX-YwICca46Lqz8_AMOXcGctJHhXOTtc72-gH5FSalEqBpaKaxbkJ2vaR15r0mcfVyE83NZACzDr-oqDGztRaiGKoxeCmqKhbHGDUBUnn/s1440/ULES00193_00906.jpg)
+
+*Caer Xhan is selected as a world-map entrance in the Desert.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html).
+<!-- /illustration:bof3-gameplay-00906 -->
+
+## [32404] Preparing Shisu
+
+<!-- illustration:bof3-gameplay-00759 -->
+![The Shisu preparation menu lists ingredients beside the knead and end controls. The displayed amounts belong to this example.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdAwIGEZ0MHRDv_tKz0uhff44yWVKMIAdT495oZu-XRwLe3wNb_0QKnaNfmSfSoXlL5K3k02fY7psv4twUVm5UK3C1VqhV2plz_sOIKDIlpR53v56Jpo8Y1gI9zx9YnMkuEs3yUAJZqswUPttnHgzaEXqHXrjf6f4kC8sawqAtmP3hh6JOP6xx74EL/s1440/ULES00193_00759.jpg)
+
+*The Shisu preparation menu lists ingredients beside the knead and end controls. The displayed amounts belong to this example.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html).
+<!-- /illustration:bof3-gameplay-00759 -->
+
+This side activity in Parch involves gathering ingredients and preparing Shisu with the mayor's assistant. SLTE's [walkthrough](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html) covers Kimiko's advice at Maekyss Gorge and the collection route. Ingredient amounts in the pictured batch are an example.

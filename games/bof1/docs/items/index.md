@@ -85,4 +85,24 @@ RAM bag addresses, live member offsets, ROM record addresses and [save-file offs
 
 Pelador's repository contains useful code, but its [table-list coordinates](https://github.com/pelador/Breath-of-Fire-Rando/blob/4379ba8dc623461ed0b6114c822d313988a1aba9/tables/tables_list.txt) overlap the separate [II/Painsong catalogue](https://github.com/abyssonym/painsong/blob/8f36bb80076406b6e145bbd652e6d0ebfb93c21a/tables/tables_list.txt). An unchecked table-list name must not be promoted to a verified I address. This chapter instead uses the cited USA I readers. Complete item effects, special sell/use restrictions, all acquisition paths and regional changes remain open.
 
+## [11380] Equipment pickups
+
+Clog and Rod5 are pictured at their pickup locations in tankMage's [SNES walkthrough](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+
+<!-- illustration:bof1-original-clog-find -->
+![The pickup message names Clog beside a dock.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig15.jpg)
+
+*The pickup message names Clog beside a dock.*
+
+English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+<!-- /illustration:bof1-original-clog-find -->
+
+<!-- illustration:bof1-original-rod5-find -->
+![The party receives Rod5 inside a room in Tunlan.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig18.jpg)
+
+*The party receives Rod5 inside a room in Tunlan.*
+
+English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: original guide author. RetroMaggedon Gaming: publisher; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+<!-- /illustration:bof1-original-rod5-find -->
+
 [Weapon effects and attack consumers](../combat/attack-effects.md) | [Combat and rewards](../combat/index.md) | [Maps](../maps/index.md) | [Engine flags](../engine/index.md#10803) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

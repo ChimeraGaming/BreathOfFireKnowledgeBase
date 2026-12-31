@@ -2,6 +2,14 @@
 
 Selected USA SNES table consumers and GBA comparison points. These source notes explain how existing projects read enemy data; they do not replace a complete combat or damage guide.
 
+<!-- illustration:bof1-original-frog-battle -->
+![The Frog encounter as illustrated in the Camlon walkthrough.](https://www.rpgsoluce.com/soluces/snes/bof/images/03.jpg)
+
+*The Frog encounter as illustrated in the Camlon walkthrough.*
+
+Guide image filed under SNES and labeled PAL; capture edition unverified. Capcom: game imagery. Delldongo: credited guide creator. RPG Soluce: publication; Ikoula: hosting credit. Individual screenshot capturer unstated. [Source](https://www.rpgsoluce.com/soluces/snes/bof/cheminement/chapitre-1.htm).
+<!-- /illustration:bof1-original-frog-battle -->
+
 ## [11201] SNES enemy records
 
 rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) reads 31-byte records from CPU $8B:A000. These selected offsets are relative to one record:

@@ -2,6 +2,14 @@
 
 Agility, formation, equipment and status can change a fight as much as the displayed Power value. This chapter explains useful rules and their implementation in the US PlayStation source reconstruction at `b88c9bb`. The calculations are source observations; retail and PSP behavior have not been tested here.
 
+<!-- illustration:bof3-gameplay-00040 -->
+![Ryu, Teepo and Rei face a Ripper. The command cross, HP bars and numeric AP readouts show the active battle party.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB_gwW2muwQ4gK4n_V-JTX-8wt-Mjsjmammyg66q5cTZ2zqQQOvF3-WUcdS9E-wpql7Ipy65XA2lStCj0I2UbqrWNNlt0WNIaHu5aIYlfhfO_fDfAQ5lM7CBdH3Br-H6u3Y4vrfSO78_FUQ_d0Ta9XUBSQtiEMg6w4jclPEWD32u7yusBLAMbA3D6X/s1440/ULES00193_00040.jpg)
+
+*Ryu, Teepo and Rei face a Ripper. The command cross, HP bars and numeric AP readouts show the active battle party.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html).
+<!-- /illustration:bof3-gameplay-00040 -->
+
 Read [enemy battle AI](enemy-ai.md) for action selection, targeting, conditional events, counters and compiled encounter callbacks.
 
 Read [experience and battle rewards](rewards.md) for EXP rounding and eligibility, Monopolize, Ivory Dice, level-up previews and Midas Stone.
@@ -39,6 +47,14 @@ EX actions belong to the same full round for ongoing effects. The separate round
 ## [31202] Formations
 
 The table follows the inspected US routines. Percentage descriptions below summarize integer shifts: adding half uses `floor(value/2)`, and subtracting a quarter uses `floor(value/4)`.
+
+<!-- illustration:bof3-gameplay-00050 -->
+![The Form menu lists Normal, Attack and Defense layouts beside the party portraits.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3smustCuBRTupi3QNzjgwCQ9WukuChbb0UdZQEcqqRLWEjQJRj5UjYqtsjG-xoQ8Xq8RCeumDlOL2VTGHQIGcrCsha0Wf9fpx2s5luvFJk_3JLicenGGK9mbcNyuxe6SYtxbCNEQizS2K-pIkf6j8LBTwNBgR5Mfl_ZTnamsgU70RXEKIVzjZXiFs/s1440/ULES00193_00050.jpg)
+
+*The Form menu lists Normal, Attack and Defense layouts beside the party portraits.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html).
+<!-- /illustration:bof3-gameplay-00050 -->
 
 | Formation | Source-observed effect |
 | --- | --- |

@@ -7,13 +7,20 @@ import {renderPlainGuide} from '../scripts/guide.mjs';
 import path from 'node:path';
 
 const games=[{id:'bof4',name:'Breath of Fire IV'},{id:'daifugo',name:'Breath of Daifugō'}];
-const record={id:'bof4-fishing',gameId:'bof4',file:'games/bof4/docs/fishing/index.md',section:'41702',title:'Fishing controls',kind:'screenshot',imageUrl:'https://example.test/fishing.jpg',sourcePage:'https://example.test/guide',width:320,height:240,alt:'A lure beside the depth gauge.',caption:'The depth gauge is next to the lure.',credit:'Capcom (game image); Example (source).',version:'PAL PlayStation',rights:'Image retains its original rights.',usage:'remote-reference',verifiedOn:'2026-12-31'};
+const record={id:'bof4-fishing',gameId:'bof4',file:'games/bof4/docs/fishing/index.md',section:'41702',title:'Fishing controls',kind:'screenshot',imageUrl:'https://example.test/fishing.jpg',sourcePage:'https://example.test/guide',width:320,height:240,alt:'A lure beside the depth gauge.',caption:'The depth gauge is next to the lure.',credit:'Capcom (game image); Example (source).',version:'PAL PlayStation',rights:'Image retains its original rights.',usage:'remote-reference',verifiedOn:'2026-12-31',topics:['fishing'],subjects:['Casting gauge']};
 
 test('image records reject unsafe links, missing provenance and cross-game placements',()=>{
   assert.deepEqual(validateIllustrations([record],games),[]);
-  for(const update of [{imageUrl:'javascript:alert(1)'},{imageUrl:'https:example.test/image.jpg'},{imageUrl:'https:/example.test/image.jpg'},{imageUrl:new URL(record.imageUrl)},{sourcePage:'https://user:secret@example.test/'},{credit:''},{alt:''},{width:0},{section:'31702'},{file:'games/bof3/docs/fishing/index.md'},{file:'games/bof4/docs/../secret.md'},{usage:'source-permitted'},{verifiedOn:'yesterday'}])assert.ok(validateIllustrations([{...record,...update}],games).length,JSON.stringify(update));
+  for(const update of [{imageUrl:'javascript:alert(1)'},{imageUrl:'https:example.test/image.jpg'},{imageUrl:'https:/example.test/image.jpg'},{imageUrl:new URL(record.imageUrl)},{sourcePage:'https://user:secret@example.test/'},{credit:''},{alt:''},{width:0},{section:'31702'},{file:'games/bof3/docs/fishing/index.md'},{file:'games/bof4/docs/../secret.md'},{usage:'source-permitted'},{verifiedOn:'yesterday'},{topics:[]},{topics:['unknown']},{topics:['fishing','fishing']},{subjects:[]},{subjects:['fish','fish']},{subjects:['<script>']},{kind:'tool-screenshot',topics:['combat']}])assert.ok(validateIllustrations([{...record,...update}],games).length,JSON.stringify(update));
   assert.ok(validateIllustrations([record,record],games).some(error=>error.includes('unique identifier')));
   assert.ok(validateIllustrations([{...record,gameId:'unknown'}],games).some(error=>error.includes('unknown game')));
+});
+
+test('portrait artwork keeps its proportions without becoming a page-sized poster',()=>{
+  const portrait={...record,id:'portrait',kind:'official-artwork',width:1200,height:2400,topics:['characters'],subjects:['Example character']};
+  assert.deepEqual(validateIllustrations([portrait],games),[]);
+  assert.match(renderIllustrations(illustrationMarkdown(portrait),[portrait]),/max-width:320px/);
+  assert.match(renderIllustrations(illustrationMarkdown(portrait),[portrait]),/aspect-ratio:1200\/2400/);
 });
 
 test('image rendering preserves accessible descriptions, source links and native proportions',()=>{
@@ -45,6 +52,12 @@ test('image synchronization keeps section text and lists intact and is repeatabl
   const mobile={...record,id:'mobile-test',gameId:'daifugo',file:'docs/other-games.md',section:'Breath of Daifugō'};
   assert.deepEqual(validateIllustrations([mobile],games),[]);
   assert.match(syncIllustrationSource('# Games\n\n## Breath of Daifugō\n\nCards.\n',[mobile]),/illustration:mobile-test/);
+  const child={...mobile,subsection:'Controls'};
+  const grouped='# Games\n\n## Breath of Daifugō\n\nCards.\n\n### Controls\n\nThe cards.\n\n## Another game\n\n### Controls\n\nOther controls.\n';
+  const nested=syncIllustrationSource(grouped,[child]);
+  assert.ok(nested.indexOf('<!-- illustration:mobile-test -->')<nested.indexOf('## Another game'));
+  assert.equal(syncIllustrationSource(nested,[child]),nested);
+  assert.throws(()=>syncIllustrationSource('# Games\n\n## Breath of Daifugō\n\nCards.\n\n## Another game\n\n### Controls\n\nOther controls.\n',[child]),/within Breath of Daifugō/);
 });
 
 test('plain-text guides retain the image description and each destination once',()=>{

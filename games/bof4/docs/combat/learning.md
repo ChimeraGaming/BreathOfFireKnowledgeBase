@@ -2,6 +2,14 @@
 
 Red Herring's annotated learning instructions and plaught-armor's US PlayStation research describe the roll, its record fields and the shared skill pool. They also disagree about a full learner's slots. The arithmetic below preserves those boundaries rather than treating the optional port enhancement as retail behavior.
 
+<!-- illustration:bof4-original-enemy-skill-learning -->
+![An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/02.jpg)
+
+*An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.*
+
+RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: credited guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
+<!-- /illustration:bof4-original-enemy-skill-learning -->
+
 ## [41261] Learnability and candidate records
 
 In plaught-armor's US `SLUS_013.24` notes, a skill action calls `LEARN_CHECK` at RAM `0x801D8208` in the round overlay. Skill records begin at `0x8019ADD0`, with twelve bytes per ID. The low nibble of record byte `+2` gives learning level: zero is not learnable; levels one through eight select a difficulty divisor.

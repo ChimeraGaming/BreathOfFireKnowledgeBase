@@ -2,6 +2,14 @@
 
 This chapter records selected USA SNES battle-work fields and original-bug research, plus a separately scoped European GBA mod. It is not a complete damage, AI or status reference.
 
+<!-- illustration:bof2-original-baba-battle -->
+![Ryu faces Baba in TagWoods.](https://www.rpgsoluce.com/soluces/snes/bof2/images/09.jpg)
+
+*Ryu faces Baba in TagWoods.*
+
+RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo: credited original guide author. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/snes/bof2/cheminement/chapitre-2.htm).
+<!-- /illustration:bof2-original-baba-battle -->
+
 ## [21201] Runtime fighter fields
 
 rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c) identifies the first runtime enemy block at WRAM $7E:1400. Its selected record-relative fields are:

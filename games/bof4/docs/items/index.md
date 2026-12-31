@@ -2,6 +2,14 @@
 
 plaught-armor's USA PlayStation notes at `8906ac0` trace the junk smith's input, recipe and delivery routines. Red Herring's separate USA notes locate two armor-trigger consumers. These are source references, not a tested recipe or regional compatibility list.
 
+<!-- illustration:bof4-original-ammonia-pickup -->
+![The guide identifies this bag pickup near Cliff as Ammonia.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/03.jpg)
+
+*The guide identifies this bag pickup near Cliff as Ammonia.*
+
+RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
+<!-- /illustration:bof4-original-ammonia-pickup -->
+
 Contents: [smith state](#41401), [ingredients](#41402), [rule order](#41403), [examples](#41404), [armor consumers](#41405), [limits](#41406).
 
 ## [41401] The smith keeps selection and delivery state

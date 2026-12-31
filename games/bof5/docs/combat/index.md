@@ -2,6 +2,14 @@
 
 The D-Counter, D-Ratio, Party XP and individual character levels describe different systems. Their labels must not be merged in a save map or gameplay reference.
 
+<!-- illustration:bof5-rpgfan-bird-enemy -->
+![A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-029.jpg)
+
+*A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.*
+
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-bird-enemy -->
+
 ## [51201] D-Counter units
 
 Lucasifium's raw save table labels the stored counter in hundredths of one percent. The Bozos' runtime notes use the same units and describe a clamp ending at `10000`. Thus raw value `1` represents `0.01%`, and `10000` represents `100%`. The editor's permitted range stops at `9999`; that editing limit is not a different game-over threshold. [Save table][table]; [runtime field notes][cheats].
@@ -39,6 +47,16 @@ Jeff 'Cosmos' Vughs describes a PAL run with nine initial save tokens, while Nor
 The [ranking and SOL source comparison](ranking-and-sol.md) now records selected guide benchmarks, ambiguous boundaries and limited Restart testimony. [Ant Colony](../fairy-colony/index.md) separates original guide claims from the USA entrance/flag research.
 
 D-Ratio concerns the ranking and access system, rather than the percentage counter. Exact game-side comparisons, SOL persistence and colony progression still need their original routines. Guide mirrors and a partially readable original colony FAQ now supply bounded references, with uncertain wording and access limits retained beside the claims.
+
+## [51205] Enemies on the field
+
+<!-- illustration:bof5-rpgfan-field-bats -->
+![Ryu faces a group of bat-like enemies while the local map remains visible.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-026.jpg)
+
+*Ryu faces a group of bat-like enemies while the local map remains visible.*
+
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-field-bats -->
 
 [table]: https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt
 [cheats]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp

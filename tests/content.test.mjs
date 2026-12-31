@@ -7,6 +7,7 @@ import {root, gameRoot, readJSON, readGameJSON, walk, resources, findings, markd
 import {isCalendarDate, isHTTPURL, validateData, validateDocumentation, validateReferences, validateSourceLinks, validateAggregateSearch, hasHTMLTags, validateRepository} from '../scripts/validate.mjs';
 import {otherGames,validateOtherGames,syncOtherGames,otherGameSearch} from '../scripts/other-games.mjs';
 import {artwork,validateArtwork,imageSource} from '../scripts/artwork.mjs';
+import {illustrations} from '../scripts/illustrations.mjs';
 
 const candidateFiles = (await walk(path.join(gameRoot, 'data/research'), '.json')).filter(file => path.basename(file).startsWith('candidates-'));
 const baseline = {
@@ -300,7 +301,7 @@ test('site search preserves all game indexes, repeated chapter numbers and game 
   const games=baseline.games.filter(game=>game.guide);
   const gameIndexes=new Map(await Promise.all(games.map(async game=>[game.id,JSON.parse(await fs.readFile(path.join(root,'dist',game.id,'search-index.json'),'utf8'))])));
   const officialGames=await otherGames(),officialSource=await fs.readFile(path.join(root,'docs/other-games.md'),'utf8');
-  const officialEntries=otherGameSearch(officialSource,officialGames,baseline.site.basePath);
+  const officialEntries=otherGameSearch(officialSource,officialGames,baseline.site.basePath,await illustrations());
   assert.deepEqual(validateAggregateSearch({entries:index,games,base:baseline.site.basePath,origin:baseline.site.origin,gameIndexes,officialGames,officialEntries,manifest}),[]);
   assert.ok(manifest.pages.includes('search.html'));
   const chapters=index.filter(entry=>/^\[[1-6]0600\]/.test(entry.title));

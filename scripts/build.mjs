@@ -6,6 +6,7 @@ import {mapEditors} from './maps.mjs';
 import {otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
 import {illustrations,renderIllustrations,illustrationCredits} from './illustrations.mjs';
+import {illustrationSearch,mainGameSearchKeywords} from './illustration-search.mjs';
 import {gameCards,otherGameCards,resourceNavigation,resourceOverview} from './homepage.mjs';
 import {themeToggle} from './theme-toggle.mjs';
 import {chapterIndexHTML,sidebarChaptersHTML,compileGuide,renderPlainGuide,plainRecord,guidePages,currentChapterId} from './guide.mjs';
@@ -82,11 +83,12 @@ function gamePage({title,file,body,breadcrumb,currentFile=file,currentChapter=''
 }
 const indexedPages = pages.map(page=>({...page,source:page.source.replace('<!-- credits -->',creditsMarkdown(creditedWorks)).replace('<!-- changelog -->',changes.replace(/^# /,'## ')).replace('<!-- license-scope -->',license).replace('<!-- license-links -->','Complete MIT and CC BY 4.0 license terms.')}));
 const search = searchIndex(indexedPages,records,chapters,base);
+search.push(...illustrationSearch(figures.filter(record=>record.gameId===game.id),[game],seriesBase));
 search.push({title:`${game.name} Complete Guide`,context:'Complete guide',url:`${base}guide.html#contents`,gameId:game.id,gameName:game.name,text:`Complete numbered guide. Contents, all chapters and detailed pages in one document. ${guidePages(pages).map(page=>page.title).join(' ')}`,summary:'Read every chapter in one page, with numbered contents and links to individual pages.'});
 // Include all structured release fields and finding identifiers in site search.
 for (const r of releases) search.push({title:r.name,context:'Game version',url:`${base}${route(releasePath)}#release-${r.id}`,text:JSON.stringify(r),summary:`${r.platform} / ${r.region} / ${r.serial??'Serial unknown'}. ${r.notes??''}`});
 for (const f of findings) search.push({title:`${f.id}: ${f.subject}`,context:'Research evidence',url:`${base}research/index.html#${f.id}`,text:JSON.stringify(f),summary:f.observation});
-for(const entry of search)siteSearch.push({...entry,gameId:game.id,gameName:game.name,context:`${game.name} / ${entry.context}`,keywords:`${game.id} BoF${game.name.match(/Fire ([IV]+)/)?.[1]??''} Breath of Fire ${game.id.slice(-1)}`});
+for(const entry of search)siteSearch.push({...entry,gameId:game.id,gameName:game.name,context:`${game.name} / ${entry.context}`,keywords:mainGameSearchKeywords(entry,game)});
 for (const page of pages) {
   const tokens = md.parse(page.source,{file:page.file});
   const headings = tokens.flatMap((t,i)=>t.type==='heading_open'&&['h2','h3'].includes(t.tag)?[{title:tokens[i+1].content,id:t.attrGet('id')}]:[]);
@@ -134,7 +136,7 @@ await fs.writeFile(path.join(out,'artwork.html'),seriesPage('Artwork Sources',ma
 siteSearch.push(...searchIndex([{file:'artwork.md',source:artSource,title:'Artwork Sources'}],[],[],seriesBase).map(entry=>({...entry,context:'Artwork / '+entry.context})));
 const otherSource=await fs.readFile(path.join(root,'docs/other-games.md'),'utf8');
 await fs.writeFile(path.join(out,'other-games.html'),seriesPage('Other official Breath of Fire games',markdown(seriesBase,site.repository,'docs').render(renderIllustrations(otherSource,figures,'docs/other-games.md'),{file:'other-games.md'}),'other-games.html'));
-siteSearch.push(...otherGameSearch(otherSource,other,seriesBase));
+siteSearch.push(...otherGameSearch(otherSource,other,seriesBase,figures));
 await fs.writeFile(path.join(out,'search.html'),seriesPage('Search',`<h1>Search the knowledge base</h1><p>Search all published guides, source records and research findings. Choose a game to narrow the results.</p>${searchForm()}<p><a href="${seriesBase}index.html#games">Browse the game guides</a></p>`,'search.html'));
 siteSearch.push({title:site.name,context:'Website',url:`${seriesBase}index.html`,text:'Technical notes, community projects, source references and credits for the Breath of Fire series.'});
 siteSearch.push({title:'Map editors',context:'Website / Series index',url:`${seriesBase}index.html#map-editors`,text:editors.map(row=>`${row.gameName}: ${row.name??'Still looking'}. ${row.description}`).join('\n')});

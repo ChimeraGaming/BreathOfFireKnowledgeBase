@@ -58,4 +58,28 @@ ChimeraGaming's Europe AB2P [resource extractor](https://github.com/ChimeraGamin
 
 The [live atlas](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Android/source/com/chimeragaming/pixelnavigator/games/breathoffireiigba/Bof2GbaLiveAtlas.java) records captured background pages with camera-origin correction. Captured coverage is not a complete offline map, and neither these readers nor an ID list establish a map editor.
 
+## [20980] Sten's field ability
+
+Almar's [SNES walkthrough](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/) shows Sten reaching between posts to cross a world-map gap.
+
+<!-- illustration:bof2-original-sten-gap -->
+![Sten stretches between posts to carry the party across a world-map gap.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
+
+*Sten stretches between posts to carry the party across a world-map gap.*
+
+SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
+<!-- /illustration:bof2-original-sten-gap -->
+
+## [20981] TownShip
+
+The [TownShip guide](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/) illustrates carpenter choices and village services. Its first-carpenter example shows the town's houses, paths and central well.
+
+<!-- illustration:bof2-original-township-buildings -->
+![One of the guide's TownShip layouts, with houses and paths around the central well.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/AlmarsGuides%20TownShip.png)
+
+*One of the guide's TownShip layouts, with houses and paths around the central well.*
+
+SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide and screenshot presentation; individual capturer unstated. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/).
+<!-- /illustration:bof2-original-township-buildings -->
+
 [Historical viewer reports and editor scope](../tools/index.md#22205) | [File formats](../file-formats/index.md) | [Research gaps](../research/index.md#22503) | [Return to master index](../master-index.md)

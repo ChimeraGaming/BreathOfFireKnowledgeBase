@@ -26,6 +26,22 @@ AppGet's i-appli entry `No.029338` gives April 17, 2006 for both its distributio
 
 滝沢修's October 13, 2004 report identifies a new EZアプリ **Java phase3** edition, with phase2 already available. It describes card exchange based on the previous result and an elimination mode ending when the player falls to second-last place or below. This is a documented runtime-family distinction, not a verified Java version string or a new game title. [GAME Watch's phase3 report](https://game.watch.impress.co.jp/docs/20041013/capk.htm).
 
+<!-- illustration:mobile-daifugo-phase3-dealing -->
+![Four character portraits surround the card-dealing screen in the later EZweb Java edition.](https://game.watch.impress.co.jp/docs/20041013/capk15.jpg)
+
+*Four character portraits surround the card-dealing screen in the later EZweb Java edition.*
+
+Japanese EZweb Java phase3 image, published October 13, 2004; client revision unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20041013/capk15.htm).
+<!-- /illustration:mobile-daifugo-phase3-dealing -->
+
+<!-- illustration:mobile-daifugo-phase3-hand -->
+![The play screen places the current cards and turn message above the player's hand.](https://game.watch.impress.co.jp/docs/20041013/capk16.jpg)
+
+*The play screen places the current cards and turn message above the player's hand.*
+
+Japanese EZweb Java phase3 image, published October 13, 2004; client revision unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20041013/capk16.htm).
+<!-- /illustration:mobile-daifugo-phase3-hand -->
+
 ## Breath of Fire: Ryū no Tsurishi
 
 **Japanese title:** ブレス オブ ファイア 竜の釣り師
@@ -74,6 +90,16 @@ Capcom's March 25, 2010 archived catalogue separately lists DoCoMo, au and SoftB
 
 NTT DoCoMo's September 18, 2007 announcement lists this title as a **メガゲーム** supplied by Capcom for Tokyo Game Show. Its separate free-game campaign, which included trial editions, lists the title in the September 18-30 group but gives Capcom's entry a specific **September 20** start footnote. That is a promotional schedule, not evidence that the full November release was already available or that every campaign game had the same start day. The table does not identify this title's offered build as complete or a trial. [DoCoMo's original announcement and footnote 3](https://www.docomo.ne.jp/info/news_release/page/070918_01.html).
 
+### Character view
+
+<!-- illustration:mobile-hono-character-closeup -->
+![Ryu appears in an action close-up above the party HP/AP strip.](https://www.inside-games.jp/imgs/zoom/18672.jpg)
+
+*Ryu appears in an action close-up above the party HP/AP strip.*
+
+Japanese DoCoMo i-mode image published November 1, 2007; build unverified. Capcom (game image); 階堂 綾野 (report); Inside / IID (publication and host). Capturer not named. [Source](https://www.inside-games.jp/article/img/2007/11/01/24711/18672.html).
+<!-- /illustration:mobile-hono-character-closeup -->
+
 ### Controls and companion shortcuts
 
 階堂 綾野's November 2007 Inside coverage describes the DoCoMo edition's controls:
@@ -110,6 +136,22 @@ The May 21, 2009 GAME Watch digest separately records its EZweb release. This la
 
 日高文典's December 2008 i-mode review reports these systems:
 
+<!-- illustration:mobile-yosei-fairy-roster -->
+![The fairy roster shows names, three ratings and a small settlement view.](https://game.watch.impress.co.jp/docs/20081104/bof08.jpg)
+
+*The fairy roster shows names, three ratings and a small settlement view.*
+
+Japanese i-mode / FOMA image published November 4, 2008; build unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof08.htm).
+<!-- /illustration:mobile-yosei-fairy-roster -->
+
+<!-- illustration:mobile-yosei-spell-combat -->
+![Whirlwind effects cover the field above the two-character HP/AP display.](https://game.watch.impress.co.jp/docs/20081104/bof03.jpg)
+
+*Whirlwind effects cover the field above the two-character HP/AP display.*
+
+Japanese i-mode / FOMA image published November 4, 2008; build unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof03.htm).
+<!-- /illustration:mobile-yosei-spell-combat -->
+
 | System | Reported behavior |
 | --- | --- |
 | Controls | Direction keys move; confirm attacks; `#` switches Ryu/Nina. Holding confirm gives up to three sword swings. |
@@ -139,6 +181,24 @@ Japanese i-mode announcement image published April 28, 2011. Capcom (game image)
 <!-- /illustration:mobile-kioku-equipment -->
 
 The contemporary articles also cover other Capcom releases. Their Flash and three-carrier descriptions concern those neighboring games; the GAME Watch report specifically identifies this title as an i-mode action RPG. A post-launch catalogue, exact handset list, client revision, controls and data formats remain to be checked. The scheduled day is retained as an announcement, rather than a verified client-release timestamp.
+
+### Story and combat views
+
+<!-- illustration:mobile-kioku-field-attack -->
+![A sweeping attack crosses the field beneath the HP/AP, skill and map displays.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/19.jpg)
+
+*A sweeping attack crosses the field beneath the HP/AP, skill and map displays.*
+
+Japanese i-mode announcement image published April 28, 2011; capture build unidentified. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
+<!-- /illustration:mobile-kioku-field-attack -->
+
+<!-- illustration:mobile-kioku-great-tree -->
+![Characters stand beneath the tree and its suspended gem.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/18.jpg)
+
+*Characters stand beneath the tree and its suspended gem.*
+
+Japanese i-mode announcement image published April 28, 2011; capture build unidentified. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
+<!-- /illustration:mobile-kioku-great-tree -->
 
 ## Coverage and credits
 

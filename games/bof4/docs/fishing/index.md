@@ -2,6 +2,14 @@
 
 These references combine Sigre's Japanese-language data and the PAL guide credited to Delldongo and Tennee at RPG Soluce. They describe player-visible rules; neither supplies the original fishing program or a complete scoring formula. [Sigre's table][sigre]; [PAL scope and credits][pal].
 
+<!-- illustration:bof4-original-first-fishing-location -->
+![The world map labels a Fish Spot in the South Desert.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/06.jpg)
+
+*The world map labels a Fish Spot in the South Desert.*
+
+RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: original guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
+<!-- /illustration:bof4-original-first-fishing-location -->
+
 ## [41701] Records and fishing points
 
 The PAL guide awards fishing points for a new species or an improved size record, rather than every catch. A crown marks a maximum-size record. Its fish list distinguishes fishing points from Game Points. [Record rules][controls]; [fish list][fish].

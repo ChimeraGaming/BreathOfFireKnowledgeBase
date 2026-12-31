@@ -8,7 +8,8 @@ import {syncReadmeCredits} from './credits.mjs';
 import {syncMapEditors} from './maps.mjs';
 import {syncOtherGames,otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
-import {syncIllustrations} from './illustrations.mjs';
+import {syncIllustrations,illustrations} from './illustrations.mjs';
+import {illustrationSearch,validateIllustrationSearch,mainGameSearchKeywords} from './illustration-search.mjs';
 import {SECTION_ID_PATTERN,sectionId,sectionBase,chapterId,gameSectionBase} from './sections.mjs';
 
 export function isCalendarDate(value) {
@@ -263,13 +264,13 @@ export function validateAggregateSearch({entries,games,base,origin,gameIndexes=n
       if(officialOwners.has(key)||games.some(game=>pathname.startsWith(`${base}${game.id}/`)))errors.push(`${label}: game target is missing gameId`);
     }
   }
-  const signature=entry=>JSON.stringify([entry.title,entry.context,entry.url,entry.text,entry.summary??null]);
+  const signature=entry=>JSON.stringify([entry.title,entry.context,entry.url,entry.text,entry.summary??null,entry.illustrationId??null,entry.illustrationId?entry.keywords??null:null]);
   for(const game of published){
     const local=gameIndexes.get(game.id);
     if(!Array.isArray(local))continue;
     const aggregate=entries.filter(entry=>entry?.gameId===game.id);
     if(aggregate.length!==local.length)errors.push(`site search-index/${game.id}: entry count differs from game search index`);
-    const expected=local.map(entry=>signature({...entry,context:`${game.name} / ${entry.context}`})).sort();
+    const expected=local.map(entry=>signature({...entry,context:`${game.name} / ${entry.context}`,...(entry.illustrationId?{keywords:mainGameSearchKeywords(entry,game)}:{})})).sort();
     const actual=aggregate.map(signature).sort();
     if(JSON.stringify(expected)!==JSON.stringify(actual))errors.push(`site search-index/${game.id}: content differs from game search index`);
     if(manifest&&manifest.games?.find(row=>row.id===game.id)?.searchEntries!==local.length)errors.push(`${game.id}: stale manifest searchEntries count`);
@@ -297,9 +298,10 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   const site=await readJSON('data/site.json'),games=await readJSON('data/games.json');
   const errors=validateData({site,games,chapters:[],resources:[],releases:[],findings:[],candidates:[]});
   const datasets=[],sources=[];
-  let officialGames=[];
+  let officialGames=[],figures=[];
   try{officialGames=await otherGames();}catch(error){errors.push(`Other official game records: ${error.message}`);}
   try{await artwork(games);}catch(error){errors.push(`Artwork: ${error.message}`);}
+  try{figures=await illustrations();}catch(error){errors.push(`Illustration search records: ${error.message}`);}
   try{if(!await syncIllustrations({check:true}))errors.push('Guide images or image credits are out of date. Run npm run illustrations.');}
   catch(error){errors.push(`Guide images: ${error.message}`);}
   try{if(!await syncMapEditors({check:true}))errors.push('README map editors are out of date. Run npm run maps.');}
@@ -336,7 +338,7 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
   errors.push(...sourceLinks.errors);
   const base=basePath(expectedBase??process.env.BASE_PATH??site.basePath);
   let officialEntries=[];
-  try{officialEntries=otherGameSearch(sources.find(source=>source.file==='docs/other-games.md')?.source??'',officialGames,base);}
+  try{officialEntries=otherGameSearch(sources.find(source=>source.file==='docs/other-games.md')?.source??'',officialGames,base,figures);}
   catch(error){errors.push(`Other official game search: ${error.message}`);}
   let manifest,allOutput;
   try{
@@ -369,6 +371,7 @@ export async function validateRepository({outputDirectory = path.join(root, 'dis
     try{
       const entries=JSON.parse(await fs.readFile(path.join(outputDirectory,game.id,'search-index.json'),'utf8'));
       if(!Array.isArray(entries))throw Error('search index must be an array');
+      errors.push(...validateIllustrationSearch(entries,illustrationSearch(figures.filter(record=>record.gameId===game.id),[game],base)).map(error=>`${game.id}: ${error}`));
       gameIndexes.set(game.id,entries);
       const scoped=validateReferences({htmlPages,files,entries,base,origin:site.origin,chapters:data.chapters,masterPage:`${game.id}/master-index.html`,searchBase:gameBase,searchPage:`${game.id}/search.html`,checkPageLinks:false});
       errors.push(...scoped.errors.map(error=>`${game.id}: ${error}`));checked+=scoped.checked;

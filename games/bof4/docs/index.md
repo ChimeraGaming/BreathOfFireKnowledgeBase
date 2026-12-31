@@ -2,6 +2,14 @@
 
 Breath of Fire IV technical references, community projects and player research. This guide brings existing work together and credits the people who produced it.
 
+<!-- illustration:bof4-official-ryu-foulu-art -->
+![Official artwork places Ryu above Fou-Lu against a landscape.](https://www.4gamer.net/games/227/G022777/20150813040/SS/016.jpg)
+
+*Ryu and Fou-Lu in Capcom's series-history artwork.*
+
+Official promotional artwork published August 13, 2015. Capcom (official game art); Gueed (editor); 4Gamer / Aetas (publication). Artist not individually credited. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
+<!-- /illustration:bof4-official-ryu-foulu-art -->
+
 ## [40001] Guide index
 
 | Topic | Start here |

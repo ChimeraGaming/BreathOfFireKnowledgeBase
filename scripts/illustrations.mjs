@@ -9,6 +9,8 @@ const markdownText=value=>value.replace(/[\\[\]*_`<>|]/g,'\\$&').replace(/\r?\n/
 const markdownURL=value=>value.replaceAll('(','%28').replaceAll(')','%29');
 const url=value=>{try{if(typeof value!=='string'||!/^https:\/\//i.test(value)||/[\\\s]/.test(value))return false;const parsed=new URL(value);return parsed.protocol==='https:'&&!parsed.username&&!parsed.password;}catch{return false;}};
 
+export const ILLUSTRATION_TOPICS={characters:'Characters',enemies:'Enemies',bosses:'Bosses',items:'Items',equipment:'Equipment',abilities:'Skills and magic',transformations:'Transformations',locations:'Towns and dungeons','world-maps':'World maps',combat:'Combat',menus:'Menus',shops:'Shops',masters:'Masters',fishing:'Fishing',settlements:'Town and colony management',minigames:'Minigames',story:'Story scenes','community-tools':'Community tools',technical:'Technical diagrams'};
+
 export function validateIllustrations(records,games){
   if(!Array.isArray(records))return ['Illustrations must be an array.'];
   const errors=[],ids=new Set(),known=new Map(games.map(game=>[game.id,game]));
@@ -22,12 +24,16 @@ export function validateIllustrations(records,games){
     if(!url(record.sourcePage)||!url(record.imageUrl))errors.push(`${label}: HTTPS source and image URLs required`);
     if(!Number.isInteger(record.width)||record.width<1||record.width>12000||!Number.isInteger(record.height)||record.height<1||record.height>12000)errors.push(`${label}: native pixel dimensions required`);
     if(record.usage!=='remote-reference')errors.push(`${label}: use the source-hosted image`);
-    if(!['screenshot','tool-screenshot','diagram'].includes(record.kind))errors.push(`${label}: unknown image kind`);
+    if(!['screenshot','tool-screenshot','diagram','official-artwork','guide-map'].includes(record.kind))errors.push(`${label}: unknown image kind`);
+    if(!Array.isArray(record.topics)||!record.topics.length||new Set(record.topics).size!==record.topics.length||record.topics.some(topic=>!Object.hasOwn(ILLUSTRATION_TOPICS,topic)))errors.push(`${label}: known, distinct image topics required`);
+    if(!Array.isArray(record.subjects)||!record.subjects.length||new Set(record.subjects).size!==record.subjects.length||record.subjects.some(subject=>typeof subject!=='string'||!subject.trim()||/[\r\n<>]/.test(subject)))errors.push(`${label}: distinct pictured subjects required`);
+    if(record.kind==='tool-screenshot'&&(!Array.isArray(record.topics)||record.topics.length!==1||record.topics[0]!=='community-tools'))errors.push(`${label}: community interfaces must stay separate from original-game coverage`);
     if(typeof record.verifiedOn==='string'&&!/^\d{4}-\d{2}-\d{2}$/.test(record.verifiedOn))errors.push(`${label}: verification date required`);
     const main=/^bof[1-6]$/.test(record.gameId??'');
     if(typeof record.file!=='string'||record.file.includes('..')||record.file.includes('\\')||!(main?record.file.startsWith(`games/${record.gameId}/docs/`)&&record.file.endsWith('.md'):record.file==='docs/other-games.md'))errors.push(`${label}: source file must belong to its game`);
     if(main&&!(new RegExp(`^${record.gameId.slice(-1)}[0-9]{4}$`)).test(record.section??''))errors.push(`${label}: section belongs to another game`);
     if(!main&&game&&record.section!==game.name)errors.push(`${label}: mobile section must identify its game`);
+    if(record.subsection!==undefined&&(main||typeof record.subsection!=='string'||!record.subsection.trim()||/[\r\n<>]/.test(record.subsection)))errors.push(`${label}: a mobile subsection must be a single heading within its game`);
   }
   return errors;
 }
@@ -52,7 +58,7 @@ export function renderIllustrations(source,records,file){
     if(seen.has(id))throw Error(`Repeated illustration ${id}`);
     if(file&&record.file!==file)throw Error(`Illustration ${id} belongs to ${record.file}`);
     seen.add(id);
-    const width=Math.min(record.width*(record.width<400?2:1),720);
+    const width=Math.min(record.width*(record.width<400?2:1),720,640*record.width/record.height);
     return `<figure class="guide-figure" id="figure-${e(id)}"><a class="guide-image" href="${e(record.imageUrl)}" style="max-width:${width}px" aria-label="Open full image: ${e(record.title)}"><img src="${e(record.imageUrl)}" width="${record.width}" height="${record.height}" style="aspect-ratio:${record.width}/${record.height}" alt="${e(record.alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="figure-caption">${e(record.caption)}</span><span class="figure-credit">${e(record.version)}. ${e(record.credit)} <a href="${e(record.sourcePage)}">Source</a>.</span></figcaption></figure>`;
   });
   if(/<!--\s*\/?illustration:/.test(result))throw Error('Unbalanced illustration markers.');
@@ -64,14 +70,24 @@ export function syncIllustrationSource(source,records){
   if(/<!--\s*\/?illustration:/.test(result))throw Error('Unbalanced illustration markers.');
   const sections=new Map();
   for(const record of records){
-    if(!sections.has(record.section))sections.set(record.section,[]);
-    sections.get(record.section).push(record);
+    const key=JSON.stringify([record.section,record.subsection??null]);
+    if(!sections.has(key))sections.set(key,[]);
+    sections.get(key).push(record);
   }
-  for(const [section,rows] of sections){
+  for(const [key,rows] of sections){
+    const [section,subsection]=JSON.parse(key);
     const pattern=/^[1-6][0-9]{4}$/.test(section)?new RegExp(`^#{1,4} \\[${section}\\][^\\n]*(?:\\n|$)`,'gm'):new RegExp(`^## ${escapePattern(section)}(?:\\n|$)`,'gm');
     const matches=[...result.matchAll(pattern)];
     if(matches.length!==1)throw Error(`Illustration section ${section} must occur once`);
-    let insert=matches[0].index+matches[0][0].length;
+    let heading=matches[0];
+    if(subsection){
+      const start=heading.index+heading[0].length,tail=result.slice(start),next=tail.search(/^#{1,2} /m);
+      const block=next<0?tail:tail.slice(0,next);
+      const children=[...block.matchAll(new RegExp(`^### ${escapePattern(subsection)}(?:\\n|$)`,'gm'))];
+      if(children.length!==1)throw Error(`Illustration subsection ${subsection} must occur once within ${section}`);
+      heading={0:children[0][0],index:start+children[0].index};
+    }
+    let insert=heading.index+heading[0].length;
     const paragraph=offset=>result.slice(offset).match(/^\n*([^\n]+(?:\n(?!\n)[^\n]+)*)(?:\n\n|$)/);
     let first=paragraph(insert);
     while(first&&/^\*\*(?:Japanese title|English gloss):/.test(first[1])){insert+=first[0].length;first=paragraph(insert);}
@@ -79,7 +95,7 @@ export function syncIllustrationSource(source,records){
     if(first&&!/^(?:#|\||`|~|>|<|[-*+] |\d+\. )/.test(first[1]))insert+=first[0].length;
     result=result.slice(0,insert).trimEnd()+'\n\n'+rows.map(illustrationMarkdown).join('\n\n')+'\n\n'+result.slice(insert).trimStart();
   }
-  return result;
+  return result.replace(/\n+$/,'')+'\n';
 }
 
 export function illustrationCredits(records){

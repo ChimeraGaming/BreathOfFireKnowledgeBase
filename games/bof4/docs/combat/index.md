@@ -2,6 +2,14 @@
 
 This overview covers existing US PlayStation combo research. Further references cover [Guard and KO recovery](recovery.md), [skill learning](learning.md), [combo state and substitution](combos.md), [healing amounts and dragon state](healing.md), [accuracy, dodge and critical hits](hits-and-criticals.md), and [battle state and enemy decisions](decisions.md).
 
+<!-- illustration:bof4-original-kham-battle -->
+![Kham is the selected enemy in Fou-Lu's early encounter.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/b-01.jpg)
+
+*Kham is the selected enemy in Fou-Lu's early encounter.*
+
+RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
+<!-- /illustration:bof4-original-kham-battle -->
+
 ## [41201] Combo connection thresholds
 
 Red Herring's [Success Rate note](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md) includes annotated US battle-overlay instructions. It identifies these threshold constants:

@@ -6,6 +6,14 @@ These are dated Japanese test and interview observations, without recovered item
 
 箭本進一's February 2016 test report describes eight costume positions and parameter changes from equipment. 清川一郎's July interview discusses a newer costume summon; 笹本勇人's accompanying explanation identifies friend-point pulls and randomized costume parameters. Neither provides slot IDs or a roll table. [February report][play], [July interview][july].
 
+<!-- illustration:bof6-test-costume-equipment -->
+![The costume tab pairs appearance slots with the player avatar and parameter panel.](https://www.4gamer.net/games/227/G022777/20160224048/SS/029.jpg)
+
+*The costume tab pairs appearance slots with the player avatar and parameter panel.*
+
+Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
+<!-- /illustration:bof6-test-costume-equipment -->
+
 ## [61222] Multiplayer has a different progression trade-off
 
 The February report describes automatic party formation from the town mission board. Its multiplayer caption says missions cost no stamina but award no experience, while supplying weapon crafting/evolution materials. This is the reported test behavior, not every later mission's reward policy. [Mission section and caption][play].
@@ -13,6 +21,14 @@ The February report describes automatic party formation from the town mission bo
 ## [61223] Additional rewards are visible purchases
 
 The same report distinguishes additional reward slots 1/2, exchanged for 竜結晶 after viewing their contents, from ordinary rewards. That does not establish price, drop odds or a guarantee that either slot can be purchased independently. [Reward caption][play].
+
+<!-- illustration:bof6-test-reward-panels -->
+![The result screen separates basic rewards from two additional-reward panels.](https://www.4gamer.net/games/227/G022777/20160224048/SS/034.jpg)
+
+*The result screen separates basic rewards from two additional-reward panels.*
+
+Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
+<!-- /illustration:bof6-test-reward-panels -->
 
 ## [61224] Character setup is a separate report
 

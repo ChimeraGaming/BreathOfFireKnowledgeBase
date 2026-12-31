@@ -2,6 +2,14 @@
 
 The Bozos' USA `SLUS-20499 v1.00` research at `d96abd4` identifies area warp records and original function contracts. Host navigation code interprets a useful subset of field data. Original-game comments, host code and independent tests remain separate evidence; no retail area was loaded for this guide.
 
+<!-- illustration:bof5-rpgfan-catwalks -->
+![Ryu overlooks stairs, platforms and lower passages on several levels.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-014.jpg)
+
+*Ryu overlooks stairs, platforms and lower passages on several levels.*
+
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-catwalks -->
+
 Contents: [area identifiers](#50901), [warp records](#50902), [destination filters](#50903), [native calls](#50904), [segment consumers](#50905), [gaps](#50906).
 
 ## [50901] Area names encode a kind and index

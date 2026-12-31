@@ -2,6 +2,14 @@
 
 Technical documentation and source references for Breath of Fire V: Dragon Quarter. Current notes cover the PlayStation 2 game, existing native-port research, archives, text, saved state and community tools.
 
+<!-- illustration:bof5-rpgfan-party-corridor -->
+![Lin and Nina stand together in an industrial corridor.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-022.jpg)
+
+*Lin and Nina stand together in an industrial corridor.*
+
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-party-corridor -->
+
 ## [50001] Guide index
 
 | Subject | Start here |
@@ -24,4 +32,14 @@ Technical documentation and source references for Breath of Fire V: Dragon Quart
 
 The strongest inspected code references target North American PlayStation 2 `SLUS-20499`. European text and Japanese packaging have separate sources. A source reader, an author's runtime report and a locally reproduced result are different evidence.
 
-No game image, executable, original save or protected audio was downloaded or tested. These notes document existing work and credit its authors. They are not a complete format specification or a new implementation.
+No disc image, executable, original save or protected audio was downloaded or tested. These notes document existing work and credit its authors. They are not a complete format specification or a new implementation.
+
+## [50003] Name entry
+
+<!-- illustration:bof5-rpgfan-name-entry -->
+![The name-entry screen combines an identity card, Ryu's portrait and an on-screen keyboard.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-01.jpg)
+
+*The name-entry screen combines an identity card, Ryu's portrait and an on-screen keyboard.*
+
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-name-entry -->

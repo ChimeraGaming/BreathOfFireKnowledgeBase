@@ -6,6 +6,14 @@ Ryu uses Accession to combine genes and select a dragon form. This chapter separ
 
 Select up to three acquired genes. The chosen genes determine the initial AP cost and resulting form. Maintenance consumes AP on later eligible turns. The inspected US round-end routine rounds half the initial cost upward and skips the new-form step; see [AP costs and maintenance](selection.md#31521) for its exact payment and reversion conditions. [Japanese player reference](https://rrpg.jp/breath_of_fire_3/dragon.html).
 
+<!-- illustration:bof3-gameplay-01049 -->
+![The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHqTx8wYXtIPViSfJDlIl5EpUK-TcVtp8uMicQIUoGAD8xOExZ39shlr1oOFCjanSI2csqlW35mE7xuRSl39eIDePJ16hmS88x0zUPFK5_hB1xH-_1prheglOEdi5E1S4oo7PqiQ0A1RYS9YNbLeF8bYJRDRKUTxnkuB8BHe-Xl8eiJWl3CSiijBVk/s1440/ULES00193_01049.jpg)
+
+*The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
+<!-- /illustration:bof3-gameplay-01049 -->
+
 For the inspected US source, the menu has three selection slots and adds the chosen genes' cost-table entries. Special recipes are checked before the ordinary affinity-based forms. [Source: `battle_gene_menu.c`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c).
 
 ## [31502] Gene reference
@@ -38,6 +46,14 @@ IDs are hexadecimal. Sources: [`GeneId`](https://github.com/raulcorreia7/bof3-de
 ## [31503] Named combinations
 
 These recipe labels come from the inspected US `DragonForm` definitions. They identify notable required combinations, not a complete enumeration of every valid three-gene selection or every stat variation.
+
+<!-- illustration:bof3-gameplay-01058 -->
+![A humanoid Warrior-family form appears in battle. The guide groups its Warrior and Myrmidon examples in one entry.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1gcI04vcmeittZEkWiAaaBMtqyxgKYS4tXKMOQ91E6-zjHMiAU8cjDwpUGvJ13Bs6TToWCXD-TVuLzX098QDPxoEKgPCWkEeimzyPA6wMhNtLQP6NeowKntbCA-rICtTkj1DtDBxjfkei42RGjoZkpB_3G53j667QDovrKEv82rIRlvEU8M_Jjif9/s1440/ULES00193_01058.jpg)
+
+*A humanoid Warrior-family form appears in battle. The guide groups its Warrior and Myrmidon examples in one entry.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
+<!-- /illustration:bof3-gameplay-01058 -->
 
 | Required genes | Named form |
 | --- | --- |

@@ -1,5 +1,35 @@
 [
   {
+    "id": "bof1-original-frog-battle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/index.md",
+    "section": "11200",
+    "title": "Frog boss encounter in Camlon",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/snes/bof/images/03.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/snes/bof/cheminement/chapitre-1.htm",
+    "width": 889,
+    "height": 681,
+    "alt": "The Frog encounter as illustrated in the Camlon walkthrough.",
+    "caption": "The Frog encounter as illustrated in the Camlon walkthrough.",
+    "version": "Guide image filed under SNES and labeled PAL; capture edition unverified",
+    "credit": "Capcom: game imagery. Delldongo: credited guide creator. RPG Soluce: publication; Ikoula: hosting credit. Individual screenshot capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Frog",
+      "Camlon"
+    ]
+  },
+  {
     "id": "bof1-capcom-portal-005",
     "gameId": "bof1",
     "file": "games/bof1/docs/index.md",
@@ -16,7 +46,69 @@
     "credit": "Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Dialogue and field view"
+    ]
+  },
+  {
+    "id": "bof1-original-clog-find",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/index.md",
+    "section": "11380",
+    "title": "The hidden Clog pickup beside a dock",
+    "kind": "screenshot",
+    "imageUrl": "https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig15.jpg",
+    "sourcePage": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "width": 256,
+    "height": 224,
+    "alt": "The pickup message names Clog beside a dock.",
+    "caption": "The pickup message names Clog beside a dock.",
+    "version": "English SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication; individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Clog"
+    ]
+  },
+  {
+    "id": "bof1-original-rod5-find",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/index.md",
+    "section": "11380",
+    "title": "Rod5's hidden location in Tunlan",
+    "kind": "screenshot",
+    "imageUrl": "https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig18.jpg",
+    "sourcePage": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party receives Rod5 inside a room in Tunlan.",
+    "caption": "The party receives Rod5 inside a room in Tunlan.",
+    "version": "English SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. tankMage: original guide author. RetroMaggedon Gaming: publisher; individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "equipment",
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "Rod5",
+      "Tunlan"
+    ]
   },
   {
     "id": "bof1-native-automap",
@@ -35,7 +127,68 @@
     "credit": "Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "community-tools"
+    ],
+    "subjects": [
+      "Native Field Guide map"
+    ]
+  },
+  {
+    "id": "bof1-original-big-fish-travel",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10980",
+    "title": "The Big Fish field form crossing undersea rocks",
+    "kind": "screenshot",
+    "imageUrl": "https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig19.jpg",
+    "sourcePage": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "width": 256,
+    "height": 224,
+    "alt": "The Big Fish form travels among undersea rock formations.",
+    "caption": "The Big Fish form travels among undersea rock formations.",
+    "version": "English SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication; individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Big Fish"
+    ]
+  },
+  {
+    "id": "bof1-original-bo-forest",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10980",
+    "title": "Bo leading the party through forest terrain",
+    "kind": "screenshot",
+    "imageUrl": "https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg",
+    "sourcePage": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "width": 256,
+    "height": 224,
+    "alt": "Bo leads the party through forest terrain on the world map.",
+    "caption": "Bo leads the party through forest terrain on the world map.",
+    "version": "English SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Bo",
+      "Forest travel"
+    ]
   },
   {
     "id": "bof1-native-bestiary",
@@ -54,7 +207,43 @@
     "credit": "Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "community-tools"
+    ],
+    "subjects": [
+      "Native Field Guide bestiary"
+    ]
+  },
+  {
+    "id": "bof2-original-baba-battle",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/index.md",
+    "section": "21200",
+    "title": "Baba encounter in TagWoods",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/snes/bof2/images/09.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/snes/bof2/cheminement/chapitre-2.htm",
+    "width": 889,
+    "height": 681,
+    "alt": "Ryu faces Baba in TagWoods.",
+    "caption": "Ryu faces Baba in TagWoods.",
+    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
+    "credit": "Capcom: game imagery. Delldongo: credited original guide author. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Baba",
+      "TagWoods"
+    ]
   },
   {
     "id": "bof2-capcom-portal-009",
@@ -73,7 +262,15 @@
     "credit": "Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "Dialogue and character recruitment"
+    ]
   },
   {
     "id": "bof2-native-shop-comparison",
@@ -92,7 +289,126 @@
     "credit": "Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "community-tools"
+    ],
+    "subjects": [
+      "Native shop comparison"
+    ]
+  },
+  {
+    "id": "bof2-original-cooking-menu",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/index.md",
+    "section": "21380",
+    "title": "TownShip cooking ingredients",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Gold%20Bar%20Crafting.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/",
+    "width": 1191,
+    "height": 990,
+    "alt": "The cooking interface lists selected ingredients and asks for confirmation. This capture includes Tuna and Cond.Up.",
+    "caption": "The cooking interface lists selected ingredients and asks for confirmation. This capture includes Tuna and Cond.Up.",
+    "version": "SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. Almar's Guides: original guide publication; individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "minigames",
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "TownShip",
+      "Cooking",
+      "Tuna",
+      "Cond.Up"
+    ]
+  },
+  {
+    "id": "bof2-original-lovebr-fishing",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/index.md",
+    "section": "21380",
+    "title": "LoveBR as a fishing reward",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/LoveBR%20Fishing%20Reward.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/fishingrewards/",
+    "width": 1056,
+    "height": 920,
+    "alt": "The treasure catch displays LoveBR in its reward message.",
+    "caption": "The treasure catch displays LoveBR in its reward message.",
+    "version": "SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. Almar's Guides: guide and screenshot publication; individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "equipment",
+      "fishing"
+    ],
+    "subjects": [
+      "LoveBR",
+      "Treasure fishing"
+    ]
+  },
+  {
+    "id": "bof2-original-sten-gap",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20980",
+    "title": "Sten's world-map gap-crossing ability",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/",
+    "width": 741,
+    "height": 647,
+    "alt": "Sten stretches between posts to carry the party across a world-map gap.",
+    "caption": "Sten stretches between posts to carry the party across a world-map gap.",
+    "version": "SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Sten",
+      "Gap crossing"
+    ]
+  },
+  {
+    "id": "bof2-original-township-buildings",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20981",
+    "title": "TownShip with the first carpenter's buildings",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/AlmarsGuides%20TownShip.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/",
+    "width": 1138,
+    "height": 996,
+    "alt": "One of the guide's TownShip layouts, with houses and paths around the central well.",
+    "caption": "One of the guide's TownShip layouts, with houses and paths around the central well.",
+    "version": "SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. Almar's Guides: original guide and screenshot presentation; individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "settlements",
+      "locations"
+    ],
+    "subjects": [
+      "TownShip"
+    ]
   },
   {
     "id": "bof2-native-automap",
@@ -111,7 +427,13 @@
     "credit": "Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "community-tools"
+    ],
+    "subjects": [
+      "Native map guide"
+    ]
   },
   {
     "id": "bof3-party-dialogue",
@@ -130,7 +452,191 @@
     "credit": "Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Party dialogue on the field"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00040",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/index.md",
+    "section": "31200",
+    "title": "Early combat, commands and party HP/AP",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB_gwW2muwQ4gK4n_V-JTX-8wt-Mjsjmammyg66q5cTZ2zqQQOvF3-WUcdS9E-wpql7Ipy65XA2lStCj0I2UbqrWNNlt0WNIaHu5aIYlfhfO_fDfAQ5lM7CBdH3Br-H6u3Y4vrfSO78_FUQ_d0Ta9XUBSQtiEMg6w4jclPEWD32u7yusBLAMbA3D6X/s1440/ULES00193_00040.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Ryu, Teepo and Rei face a Ripper. The command cross, HP bars and numeric AP readouts show the active battle party.",
+    "caption": "Ryu, Teepo and Rei face a Ripper. The command cross, HP bars and numeric AP readouts show the active battle party.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "enemies",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Teepo",
+      "Rei",
+      "Ripper",
+      "Battle commands"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00050",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/index.md",
+    "section": "31202",
+    "title": "Party formation example",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3smustCuBRTupi3QNzjgwCQ9WukuChbb0UdZQEcqqRLWEjQJRj5UjYqtsjG-xoQ8Xq8RCeumDlOL2VTGHQIGcrCsha0Wf9fpx2s5luvFJk_3JLicenGGK9mbcNyuxe6SYtxbCNEQizS2K-pIkf6j8LBTwNBgR5Mfl_ZTnamsgU70RXEKIVzjZXiFs/s1440/ULES00193_00050.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The Form menu lists Normal, Attack and Defense layouts beside the party portraits.",
+    "caption": "The Form menu lists Normal, Attack and Defense layouts beside the party portraits.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Rei",
+      "Teepo",
+      "Ryu",
+      "Formations"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-01049",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31501",
+    "title": "Accession and gene-selection example",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHqTx8wYXtIPViSfJDlIl5EpUK-TcVtp8uMicQIUoGAD8xOExZ39shlr1oOFCjanSI2csqlW35mE7xuRSl39eIDePJ16hmS88x0zUPFK5_hB1xH-_1prheglOEdi5E1S4oo7PqiQ0A1RYS9YNbLeF8bYJRDRKUTxnkuB8BHe-Xl8eiJWl3CSiijBVk/s1440/ULES00193_01049.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.",
+    "caption": "The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Accession",
+      "Dragon genes"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-01058",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31503",
+    "title": "Warrior-family dragon form",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1gcI04vcmeittZEkWiAaaBMtqyxgKYS4tXKMOQ91E6-zjHMiAU8cjDwpUGvJ13Bs6TToWCXD-TVuLzX098QDPxoEKgPCWkEeimzyPA6wMhNtLQP6NeowKntbCA-rICtTkj1DtDBxjfkei42RGjoZkpB_3G53j667QDovrKEv82rIRlvEU8M_Jjif9/s1440/ULES00193_01058.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "A humanoid Warrior-family form appears in battle. The guide groups its Warrior and Myrmidon examples in one entry.",
+    "caption": "A humanoid Warrior-family form appears in battle. The guide groups its Warrior and Myrmidon examples in one entry.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Warrior-family form",
+      "Garr",
+      "Momo"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00905",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31402",
+    "title": "Berserker enemy example",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi58k2SlV1puRmc4DuKyan3lqzWqMsvZ3iMJPmH_kDAw4Uiu_mTAcE94cWynlfSt-pN-0L-Zl4cxuahhy2smoMxmZNH8k2zkOTswl-f-OTFHtUgSycIKghXYaAhrcGzfI9nLj-RCoQuFO91BVhaPi4e2rZQN52fMosLCRn7kJOtJxGL40-J0xy0ByLA/s1440/ULES00193_00905.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The guide illustrates a Berserker encounter on the Container Yard rails.",
+    "caption": "The guide illustrates a Berserker encounter on the Container Yard rails.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "combat",
+      "locations"
+    ],
+    "subjects": [
+      "Berserker",
+      "Container Yard",
+      "Garr",
+      "Momo"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-01027",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31410",
+    "title": "Myria boss encounter",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4V_wBeELLGqkpHc-lEoPzH0ahDMBaPPQ50C6YodvCewI-Da2UQzJ_ssMORRvWgBb46IG-LG4F6Yyp2McJBESHbWZr8zv3DSn97OWayb2RWd4O5QCSUakkKJoGuL3hRS_QVYnIKqD5ABrpy-E-kdievFlS9ZGIDSgPFEiNQfTcctRfuFw3_izD-0uT/s1440/ULES00193_01027.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Myria faces the party on a raised platform near the end of the story.",
+    "caption": "Myria faces the party on a raised platform near the end of the story.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Myria"
+    ]
   },
   {
     "id": "bof3-village-reward",
@@ -149,7 +655,15 @@
     "credit": "Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "settlements",
+      "items"
+    ],
+    "subjects": [
+      "Life Shard",
+      "Village reward message"
+    ]
   },
   {
     "id": "bof3-village-assignment",
@@ -168,7 +682,42 @@
     "credit": "Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "Fairy Village",
+      "Assignment board"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-01086",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/merchants.md",
+    "section": "31880",
+    "title": "Fairy merchant shop example",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghZu8TwBHYQFkuzhpRbEbACu4lQAOOnHDvjp1LCrRqK4rBdUMXj2VmKy_ulHBZAuaYIULfiVuVODA5uPMlHM6eplX5E3X5rWRR6CZ3w-gGWLd2DdOXMpd_6QKCXEMLkq--XRoCEuSsVNBUHsRHE8ZmK5WYJ8J-dvRdxRab9W0cNoltNKMWPtoH4iE6/s1440/ULES00193_01086.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "A merchant greets the party inside one of the village rooms.",
+    "caption": "A merchant greets the party inside one of the village rooms.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "shops",
+      "settlements"
+    ],
+    "subjects": [
+      "Fairy Village",
+      "Merchant"
+    ]
   },
   {
     "id": "bof3-casting-gauge",
@@ -187,7 +736,13 @@
     "credit": "Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Fishing cast gauge"
+    ]
   },
   {
     "id": "bof3-fish-record",
@@ -206,7 +761,44 @@
     "credit": "Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing",
+      "menus"
+    ],
+    "subjects": [
+      "Octopus",
+      "Rodmaster rank",
+      "Fish records"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00935",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/index.md",
+    "section": "31301",
+    "title": "Demonsbane treasure",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn8oF8yXYZQ9X-h2qD30xMYn1UglsgqWgWBryPMFuaFBmyf13lwRJsVPy1ISH7TN6MHCcGk2WKrlZV7nDfdggsvC-Wg1pTUy3-6WOznV96pk92MAg6S4tFXrmEfJlQgEa5jrJ_NXarpIglaQs93sx36w7R9gBwM6nZGg1woyyTPoqh2IWe0R4aea2J/s1440/ULES00193_00935.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The party receives Demonsbane from a chest in Myria Station.",
+    "caption": "The party receives Demonsbane from a chest in Myria Station.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "equipment",
+      "locations"
+    ],
+    "subjects": [
+      "Demonsbane",
+      "Myria Station"
+    ]
   },
   {
     "id": "bof3-field-layers",
@@ -225,7 +817,209 @@
     "credit": "Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Field scenery and character sprites"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00099",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/masters/index.md",
+    "section": "31604",
+    "title": "Mygas master introduction",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7DdffFUg24rH2obl92Hop6AmQ8nDsA7Qxa4DV0k8yYJH43NJ1H4HtQqH2WQBqp0oofFMAJ_2Tq2v5Hbi0rH1XxjCUbTjCYeNSvmJ4SWQ_SZrqs4CRuqByzcPM9oQ00ShhTiBdld2y-_qr7B7pfcgYTEH-PWaaSblqrFcgGmGWevGJfr5xGMA_RRO5/s1440/ULES00193_00099.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-masters.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The party meets Mygas beside a stump in his woodland clearing.",
+    "caption": "The party meets Mygas beside a stump in his woodland clearing.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "masters",
+      "locations"
+    ],
+    "subjects": [
+      "Mygas"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00047",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32403",
+    "title": "Yraall Region world travel",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKgHs8caN1iceRQ9g9foL6qJTKZzaoWbF5ouR03upAo2BS-T1L8s6UlSIaJLRFr78oDujuW2fsiw7Jh7h_-Gqgp6zSlq9aSuJDBhSoBgSmFlW7medAA_U-LqVkgvhYoRo1iJ7vX9g0E1IDdDlXVirZbTfQNVMUXKvsHWD2ORIbCwhiezuU3uDquela/s1440/ULES00193_00047.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The Yraall Region map shows places to enter and the Guide and Camp controls.",
+    "caption": "The Yraall Region map shows places to enter and the Guide and Camp controls.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Yraall Region"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00906",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32403",
+    "title": "Caer Xhan world-map entrance",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSw6M5ns-35xd0BXEzs-9y5rDIMLieFOwsCZuTT3gCwUSuejh8T_iZWIcl-ROXV25ScAFD0-7VHRfQmjwAX-YwICca46Lqz8_AMOXcGctJHhXOTtc72-gH5FSalEqBpaKaxbkJ2vaR15r0mcfVyE83NZACzDr-oqDGztRaiGKoxeCmqKhbHGDUBUnn/s1440/ULES00193_00906.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Caer Xhan is selected as a world-map entrance in the Desert.",
+    "caption": "Caer Xhan is selected as a world-map entrance in the Desert.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Caer Xhan",
+      "Desert"
+    ]
+  },
+  {
+    "id": "bof3-gameplay-00759",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32404",
+    "title": "Shisu preparation side activity",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdAwIGEZ0MHRDv_tKz0uhff44yWVKMIAdT495oZu-XRwLe3wNb_0QKnaNfmSfSoXlL5K3k02fY7psv4twUVm5UK3C1VqhV2plz_sOIKDIlpR53v56Jpo8Y1gI9zx9YnMkuEs3yUAJZqswUPttnHgzaEXqHXrjf6f4kC8sawqAtmP3hh6JOP6xx74EL/s1440/ULES00193_00759.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The Shisu preparation menu lists ingredients beside the knead and end controls. The displayed amounts belong to this example.",
+    "caption": "The Shisu preparation menu lists ingredients beside the knead and end controls. The displayed amounts belong to this example.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "minigames",
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "Shisu",
+      "Mackerel",
+      "Seeds",
+      "Vinegar",
+      "Horseradish"
+    ]
+  },
+  {
+    "id": "bof4-original-kham-battle",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/index.md",
+    "section": "41200",
+    "title": "Fou-Lu's Kham encounter",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/b-01.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
+    "width": 1394,
+    "height": 1074,
+    "alt": "Kham is the selected enemy in Fou-Lu's early encounter.",
+    "caption": "Kham is the selected enemy in Fou-Lu's early encounter.",
+    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
+    "credit": "Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "Kham"
+    ]
+  },
+  {
+    "id": "bof4-original-enemy-skill-learning",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/learning.md",
+    "section": "41260",
+    "title": "Early enemy-skill learning opportunity",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/02.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
+    "width": 1394,
+    "height": 1074,
+    "alt": "An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.",
+    "caption": "An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.",
+    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
+    "credit": "Capcom: game imagery. Delldongo and Tennee: credited guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Eye Goo",
+      "Rest",
+      "Ryu",
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof4-original-first-fishing-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/index.md",
+    "section": "41700",
+    "title": "South Desert fishing location",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/06.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
+    "width": 1394,
+    "height": 1074,
+    "alt": "The world map labels a Fish Spot in the South Desert.",
+    "caption": "The world map labels a Fish Spot in the South Desert.",
+    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
+    "credit": "Capcom: game imagery. Delldongo and Tennee: original guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing",
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "South Desert",
+      "Fish Spot"
+    ]
   },
   {
     "id": "bof4-manillo-stamp-card",
@@ -242,6 +1036,121 @@
     "caption": "The stamp card has twenty numbered spaces. Stamps and completed cards use different units from fish-record points.",
     "version": "RPG Soluce PAL guide image; exact capture build unidentified",
     "credit": "Capcom (game image); Delldongo and Tennee (guide); RPG Soluce (publication), Ikoula (hosting credit). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Manillo stamp card"
+    ]
+  },
+  {
+    "id": "bof4-official-ryu-foulu-art",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40000",
+    "title": "Ryu and Fou-Lu official artwork",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150813040/SS/016.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150813040/",
+    "width": 700,
+    "height": 689,
+    "alt": "Official artwork places Ryu above Fou-Lu against a landscape.",
+    "caption": "Ryu and Fou-Lu in Capcom's series-history artwork.",
+    "version": "Official promotional artwork published August 13, 2015",
+    "credit": "Capcom (official game art); Gueed (editor); 4Gamer / Aetas (publication). Artist not individually credited.",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fou-Lu"
+    ],
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31"
+  },
+  {
+    "id": "bof4-original-ammonia-pickup",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/index.md",
+    "section": "41400",
+    "title": "Ammonia bag pickup near Cliff",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/03.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
+    "width": 1394,
+    "height": 1074,
+    "alt": "The guide identifies this bag pickup near Cliff as Ammonia.",
+    "caption": "The guide identifies this bag pickup near Cliff as Ammonia.",
+    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
+    "credit": "Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Ammonia",
+      "Cliff"
+    ]
+  },
+  {
+    "id": "bof4-original-foulu-introduction",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/maps/index.md",
+    "section": "40990",
+    "title": "Fou-Lu at the Tomb entrance",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/04.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
+    "width": 1394,
+    "height": 1074,
+    "alt": "Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.",
+    "caption": "Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.",
+    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
+    "credit": "Capcom: game imagery. Delldongo and Tennee: guide creators. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "Tomb",
+      "Zhinga Mts."
+    ]
+  },
+  {
+    "id": "bof4-player-world-map",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/maps/index.md",
+    "section": "40990",
+    "title": "World routes and places",
+    "kind": "guide-map",
+    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/map.jpg",
+    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/carte/",
+    "width": 2718,
+    "height": 2924,
+    "alt": "A player guide map labels places, routes and points of interest across the world.",
+    "caption": "The guide map brings places and connecting routes together. Open the full image to read the small labels.",
+    "version": "RPG Soluce PAL guide context; individual map revision unidentified",
+    "credit": "Capcom (game map imagery); Delldongo and Tennee (guide); RPG Soluce (publication). Individual map assembly and annotation credit not identified.",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "World routes"
+    ],
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31"
@@ -263,7 +1172,13 @@
     "credit": "Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "community-tools"
+    ],
+    "subjects": [
+      "Yorae battle display"
+    ]
   },
   {
     "id": "bof4-yorae-camp-menu-bitmap",
@@ -282,45 +1197,13 @@
     "credit": "Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
-  },
-  {
-    "id": "mobile-hono-combat",
-    "gameId": "bof4-hono-no-ken",
-    "file": "docs/other-games.md",
-    "section": "Breath of Fire IV: Honō no Ken to Kaze no Mahō",
-    "title": "Honō field combat",
-    "kind": "screenshot",
-    "imageUrl": "https://www.inside-games.jp/imgs/zoom/18673.jpg",
-    "sourcePage": "https://www.inside-games.jp/article/img/2007/11/01/24711/18673.html",
-    "width": 240,
-    "height": 240,
-    "alt": "Ryu fights on a stone floor with character portraits, HP and AP beneath the action.",
-    "caption": "Field combat keeps the character HP/AP displays below the action. This is the Honō gallery image, separate from neighboring games in the article.",
-    "version": "Japanese DoCoMo i-mode image published November 1, 2007",
-    "credit": "Capcom (game image); 階堂 綾野 (report); Inside / IID (publication). Capturer not named.",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
-  },
-  {
-    "id": "mobile-yosei-village",
-    "gameId": "bof4-yosei-to-hikari-no-kagi",
-    "file": "docs/other-games.md",
-    "section": "Breath of Fire IV: Yōsei-tachi to Hikari no Kagi",
-    "title": "Yōsei village buildings",
-    "kind": "screenshot",
-    "imageUrl": "https://game.watch.impress.co.jp/docs/20081104/bof02.jpg",
-    "sourcePage": "https://game.watch.impress.co.jp/docs/20081104/bof02.htm",
-    "width": 240,
-    "height": 240,
-    "alt": "Buildings, paths and small fairies occupy an isometric village layout.",
-    "caption": "The village view shows buildings arranged around paths. The image illustrates the town layout, without establishing the grid dimensions or building rules.",
-    "version": "Japanese i-mode / FOMA image published November 4, 2008",
-    "credit": "Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication). Capturer not named.",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "community-tools"
+    ],
+    "subjects": [
+      "Camp menu with bitmap lettering"
+    ]
   },
   {
     "id": "bof5-ap-command-list",
@@ -339,7 +1222,40 @@
     "credit": "Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "AP command list"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-bird-enemy",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51200",
+    "title": "Bird-like enemy",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-029.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 321,
+    "height": 242,
+    "alt": "A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.",
+    "caption": "A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.",
+    "version": "Dragon Quarter gallery image; capture region and revision unidentified",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Bird-like creature"
+    ]
   },
   {
     "id": "bof5-battle-hud",
@@ -358,7 +1274,294 @@
     "credit": "Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Nina",
+      "D-Counter",
+      "Magic"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-field-bats",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51205",
+    "title": "Enemies on the field",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-026.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 321,
+    "height": 242,
+    "alt": "Ryu faces a group of bat-like enemies while the local map remains visible.",
+    "caption": "Ryu faces a group of bat-like enemies while the local map remains visible.",
+    "version": "Dragon Quarter gallery image; capture region and revision unidentified",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "combat",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bat-like enemies",
+      "Local map"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-nina-mesh",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/index.md",
+    "section": "51000",
+    "title": "Nina character view",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-018.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 320,
+    "height": 248,
+    "alt": "Nina appears behind a wire-mesh barrier, with her red wing visible.",
+    "caption": "Nina appears behind a wire-mesh barrier, with her red wing visible.",
+    "version": "Dragon Quarter gallery image; capture region and revision unidentified",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-party-corridor",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/index.md",
+    "section": "50000",
+    "title": "Lin and Nina in a corridor",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-022.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 321,
+    "height": 242,
+    "alt": "Lin and Nina stand together in an industrial corridor.",
+    "caption": "Lin and Nina stand together in an industrial corridor.",
+    "version": "Dragon Quarter gallery image; capture region and revision unidentified",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Lin",
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-name-entry",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/index.md",
+    "section": "50003",
+    "title": "Name-entry interface",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-01.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "The name-entry screen combines an identity card, Ryu's portrait and an on-screen keyboard.",
+    "caption": "The name-entry screen combines an identity card, Ryu's portrait and an on-screen keyboard.",
+    "version": "Dragon Quarter gallery image; capture region and revision unidentified",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Name entry",
+      "Identity card"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-catwalks",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/maps/index.md",
+    "section": "50900",
+    "title": "Layered industrial location",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-014.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 320,
+    "height": 248,
+    "alt": "Ryu overlooks stairs, platforms and lower passages on several levels.",
+    "caption": "Ryu overlooks stairs, platforms and lower passages on several levels.",
+    "version": "Dragon Quarter gallery image; capture region and revision unidentified",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Industrial catwalks"
+    ]
+  },
+  {
+    "id": "bof6-test-costume-equipment",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61221",
+    "title": "Costume and equipment menu",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224048/SS/029.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "width": 1275,
+    "height": 730,
+    "alt": "The costume tab pairs appearance slots with the player avatar and parameter panel.",
+    "caption": "The costume tab pairs appearance slots with the player avatar and parameter panel.",
+    "version": "Japanese February 2016 prelaunch test; exact client and capture platform unidentified",
+    "credit": "Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "Player avatar",
+      "Costume slots",
+      "Equipment menu"
+    ]
+  },
+  {
+    "id": "bof6-test-reward-panels",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61223",
+    "title": "Basic and additional rewards",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224048/SS/034.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "width": 1275,
+    "height": 730,
+    "alt": "The result screen separates basic rewards from two additional-reward panels.",
+    "caption": "The result screen separates basic rewards from two additional-reward panels.",
+    "version": "Japanese February 2016 prelaunch test; exact client and capture platform unidentified",
+    "credit": "Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "Basic rewards",
+      "Additional rewards"
+    ]
+  },
+  {
+    "id": "bof6-test-party-enemy",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/index.md",
+    "section": "61202",
+    "title": "Party and selected enemy",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224048/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "width": 1270,
+    "height": 730,
+    "alt": "The leader and Fellows target an enemy, with party HP and skill controls visible.",
+    "caption": "The leader and Fellows target an enemy, with party HP and skill controls visible.",
+    "version": "Japanese February 2016 prelaunch test; exact client and capture platform unidentified",
+    "credit": "Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Player leader",
+      "Fellows",
+      "Selected enemy"
+    ]
+  },
+  {
+    "id": "bof6-test-dragon-status",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/skills-and-transformation.md",
+    "section": "61213",
+    "title": "Dragon-form status",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224048/SS/016.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "width": 1275,
+    "height": 730,
+    "alt": "The dragon status page puts a form model beside its parameters and skill/status tabs.",
+    "caption": "The dragon status page puts a form model beside its parameters and skill/status tabs.",
+    "version": "Japanese February 2016 prelaunch test; exact client and capture platform unidentified",
+    "credit": "Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "Dragon form",
+      "Transformation parameters"
+    ]
+  },
+  {
+    "id": "bof6-test-class-branches",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/skills-and-transformation.md",
+    "section": "61214",
+    "title": "Class-change branches",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224048/SS/022.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "width": 1275,
+    "height": 730,
+    "alt": "The class-change help panel shows two branches from the starting class.",
+    "caption": "The class-change help panel shows two branches from the starting class.",
+    "version": "Japanese February 2016 prelaunch test; exact client and capture platform unidentified",
+    "credit": "Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Class changes",
+      "ノービス",
+      "スレイヤー",
+      "ハイガード"
+    ]
   },
   {
     "id": "bof6-fishing-cast",
@@ -377,7 +1580,40 @@
     "credit": "Capcom (game image); 箭本進一 (report); 4Gamer / Aetas (publication). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Fishing cast interface"
+    ]
+  },
+  {
+    "id": "bof6-test-fellow-panel",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/village/growth-and-exchange.md",
+    "section": "61821",
+    "title": "Fellow presentation panel",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160224048/SS/020.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160224048/",
+    "width": 1275,
+    "height": 730,
+    "alt": "A Fellow presentation panel shows a character model, a star row and role, attack and defense icons.",
+    "caption": "A Fellow presentation panel shows a character model, a star row and role, attack and defense icons.",
+    "version": "Japanese February 2016 prelaunch test; exact client and capture platform unidentified",
+    "credit": "Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "Fellows",
+      "Character presentation"
+    ]
   },
   {
     "id": "bof6-building-placement",
@@ -396,7 +1632,14 @@
     "credit": "Capcom (game image); 箭本進一 (report); 4Gamer / Aetas (publication). Capturer not separately named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "Bench",
+      "Village decoration"
+    ]
   },
   {
     "id": "mobile-daifugo-cards",
@@ -415,26 +1658,71 @@
     "credit": "Capcom (game image); 北村孝和 (report); GAME Watch / Impress (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "minigames",
+      "menus"
+    ],
+    "subjects": [
+      "Daifugō play screen"
+    ]
   },
   {
-    "id": "mobile-kioku-equipment",
-    "gameId": "kioku-no-daiju",
+    "id": "mobile-daifugo-phase3-dealing",
+    "gameId": "breath-of-daifugo",
     "file": "docs/other-games.md",
-    "section": "Breath of Fire IV: Kioku no Daiju",
-    "title": "Kioku equipment-ring screen",
+    "section": "Breath of Daifugō",
+    "title": "Java phase3 dealing screen",
     "kind": "screenshot",
-    "imageUrl": "https://asset.watch.impress.co.jp/img/gmw/docs/443/123/20.jpg",
-    "sourcePage": "https://game.watch.impress.co.jp/docs/news/443123.html",
+    "imageUrl": "https://game.watch.impress.co.jp/docs/20041013/capk15.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/20041013/capk15.htm",
     "width": 240,
-    "height": 320,
-    "alt": "An equipment ring appears beside Ryu, with before-and-after statistics and item effects below.",
-    "caption": "The equipment screen compares statistics while a ring is selected. The screenshot accompanies the announcement, not a verified capture of the later service.",
-    "version": "Japanese i-mode announcement image published April 28, 2011",
-    "credit": "Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication). Capturer not named.",
+    "height": 240,
+    "alt": "Four character portraits surround the card-dealing screen in the later EZweb Java edition.",
+    "caption": "Four character portraits surround the card-dealing screen in the later EZweb Java edition.",
+    "version": "Japanese EZweb Java phase3 image, published October 13, 2004; client revision unverified",
+    "credit": "Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "minigames",
+      "menus"
+    ],
+    "subjects": [
+      "IV cast portraits",
+      "Card dealing"
+    ],
+    "subsection": "Java edition and rules"
+  },
+  {
+    "id": "mobile-daifugo-phase3-hand",
+    "gameId": "breath-of-daifugo",
+    "file": "docs/other-games.md",
+    "section": "Breath of Daifugō",
+    "title": "Java phase3 hand and current turn",
+    "kind": "screenshot",
+    "imageUrl": "https://game.watch.impress.co.jp/docs/20041013/capk16.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/20041013/capk16.htm",
+    "width": 240,
+    "height": 240,
+    "alt": "The play screen places the current cards and turn message above the player's hand.",
+    "caption": "The play screen places the current cards and turn message above the player's hand.",
+    "version": "Japanese EZweb Java phase3 image, published October 13, 2004; client revision unverified",
+    "credit": "Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "minigames",
+      "menus"
+    ],
+    "subjects": [
+      "Daifugō hand",
+      "Turn message"
+    ],
+    "subsection": "Java edition and rules"
   },
   {
     "id": "mobile-fishing-systems",
@@ -453,6 +1741,243 @@
     "credit": "Capcom (game images); ITmedia Mobile (report and publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing",
+      "shops",
+      "menus"
+    ],
+    "subjects": [
+      "Manillo shop",
+      "Fishing",
+      "Catch results"
+    ]
+  },
+  {
+    "id": "mobile-hono-combat",
+    "gameId": "bof4-hono-no-ken",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Honō no Ken to Kaze no Mahō",
+    "title": "Honō field combat",
+    "kind": "screenshot",
+    "imageUrl": "https://www.inside-games.jp/imgs/zoom/18673.jpg",
+    "sourcePage": "https://www.inside-games.jp/article/img/2007/11/01/24711/18673.html",
+    "width": 240,
+    "height": 240,
+    "alt": "Ryu fights on a stone floor with character portraits, HP and AP beneath the action.",
+    "caption": "Field combat keeps the character HP/AP displays below the action. This is the Honō gallery image, separate from neighboring games in the article.",
+    "version": "Japanese DoCoMo i-mode image published November 1, 2007",
+    "credit": "Capcom (game image); 階堂 綾野 (report); Inside / IID (publication). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Field combat"
+    ]
+  },
+  {
+    "id": "mobile-hono-character-closeup",
+    "gameId": "bof4-hono-no-ken",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Honō no Ken to Kaze no Mahō",
+    "title": "Ryu character close-up",
+    "kind": "screenshot",
+    "imageUrl": "https://www.inside-games.jp/imgs/zoom/18672.jpg",
+    "sourcePage": "https://www.inside-games.jp/article/img/2007/11/01/24711/18672.html",
+    "width": 240,
+    "height": 240,
+    "alt": "Ryu appears in an action close-up above the party HP/AP strip.",
+    "caption": "Ryu appears in an action close-up above the party HP/AP strip.",
+    "version": "Japanese DoCoMo i-mode image published November 1, 2007; build unverified",
+    "credit": "Capcom (game image); 階堂 綾野 (report); Inside / IID (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "subsection": "Character view"
+  },
+  {
+    "id": "mobile-yosei-village",
+    "gameId": "bof4-yosei-to-hikari-no-kagi",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Yōsei-tachi to Hikari no Kagi",
+    "title": "Yōsei village buildings",
+    "kind": "screenshot",
+    "imageUrl": "https://game.watch.impress.co.jp/docs/20081104/bof02.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/20081104/bof02.htm",
+    "width": 240,
+    "height": 240,
+    "alt": "Buildings, paths and small fairies occupy an isometric village layout.",
+    "caption": "The village view shows buildings arranged around paths. The image illustrates the town layout, without establishing the grid dimensions or building rules.",
+    "version": "Japanese i-mode / FOMA image published November 4, 2008",
+    "credit": "Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "settlements",
+      "locations"
+    ],
+    "subjects": [
+      "Yōsei village buildings"
+    ]
+  },
+  {
+    "id": "mobile-yosei-fairy-roster",
+    "gameId": "bof4-yosei-to-hikari-no-kagi",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Yōsei-tachi to Hikari no Kagi",
+    "title": "Fairy roster and village view",
+    "kind": "screenshot",
+    "imageUrl": "https://game.watch.impress.co.jp/docs/20081104/bof08.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/20081104/bof08.htm",
+    "width": 240,
+    "height": 240,
+    "alt": "The fairy roster shows names, three ratings and a small settlement view.",
+    "caption": "The fairy roster shows names, three ratings and a small settlement view.",
+    "version": "Japanese i-mode / FOMA image published November 4, 2008; build unverified",
+    "credit": "Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "Fairy roster",
+      "Town buildings"
+    ],
+    "subsection": "Controls and village systems"
+  },
+  {
+    "id": "mobile-yosei-spell-combat",
+    "gameId": "bof4-yosei-to-hikari-no-kagi",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Yōsei-tachi to Hikari no Kagi",
+    "title": "Spell effects and party HUD",
+    "kind": "screenshot",
+    "imageUrl": "https://game.watch.impress.co.jp/docs/20081104/bof03.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/20081104/bof03.htm",
+    "width": 240,
+    "height": 240,
+    "alt": "Whirlwind effects cover the field above the two-character HP/AP display.",
+    "caption": "Whirlwind effects cover the field above the two-character HP/AP display.",
+    "version": "Japanese i-mode / FOMA image published November 4, 2008; build unverified",
+    "credit": "Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Field spell effects"
+    ],
+    "subsection": "Controls and village systems"
+  },
+  {
+    "id": "mobile-kioku-equipment",
+    "gameId": "kioku-no-daiju",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Kioku no Daiju",
+    "title": "Kioku equipment-ring screen",
+    "kind": "screenshot",
+    "imageUrl": "https://asset.watch.impress.co.jp/img/gmw/docs/443/123/20.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/news/443123.html",
+    "width": 240,
+    "height": 320,
+    "alt": "An equipment ring appears beside Ryu, with before-and-after statistics and item effects below.",
+    "caption": "The equipment screen compares statistics while a ring is selected. The screenshot accompanies the announcement, not a verified capture of the later service.",
+    "version": "Japanese i-mode announcement image published April 28, 2011",
+    "credit": "Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "equipment",
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Equipment rings"
+    ]
+  },
+  {
+    "id": "mobile-kioku-field-attack",
+    "gameId": "kioku-no-daiju",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Kioku no Daiju",
+    "title": "Field attack with skill and map displays",
+    "kind": "screenshot",
+    "imageUrl": "https://asset.watch.impress.co.jp/img/gmw/docs/443/123/19.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/news/443123.html",
+    "width": 240,
+    "height": 320,
+    "alt": "A sweeping attack crosses the field beneath the HP/AP, skill and map displays.",
+    "caption": "A sweeping attack crosses the field beneath the HP/AP, skill and map displays.",
+    "version": "Japanese i-mode announcement image published April 28, 2011; capture build unidentified",
+    "credit": "Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Field attack",
+      "Skill and map displays"
+    ],
+    "subsection": "Story and combat views"
+  },
+  {
+    "id": "mobile-kioku-great-tree",
+    "gameId": "kioku-no-daiju",
+    "file": "docs/other-games.md",
+    "section": "Breath of Fire IV: Kioku no Daiju",
+    "title": "The great tree and characters",
+    "kind": "screenshot",
+    "imageUrl": "https://asset.watch.impress.co.jp/img/gmw/docs/443/123/18.jpg",
+    "sourcePage": "https://game.watch.impress.co.jp/docs/news/443123.html",
+    "width": 240,
+    "height": 320,
+    "alt": "Characters stand beneath the tree and its suspended gem.",
+    "caption": "Characters stand beneath the tree and its suspended gem.",
+    "version": "Japanese i-mode announcement image published April 28, 2011; capture build unidentified",
+    "credit": "Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "story",
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Story tree",
+      "Ryu"
+    ],
+    "subsection": "Story and combat views"
   }
 ]

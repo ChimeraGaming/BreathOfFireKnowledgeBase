@@ -2,6 +2,14 @@
 
 Fairy merchants reveal a prefix of a fixed catalogue. Their saved room level controls how many entries are available; it does not generate a new random inventory. These notes follow Raúl Correia and contributors' USA PlayStation `SLUS-00422` source at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. No original game or save was run. [Source project][project].
 
+<!-- illustration:bof3-gameplay-01086 -->
+![A merchant greets the party inside one of the village rooms.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghZu8TwBHYQFkuzhpRbEbACu4lQAOOnHDvjp1LCrRqK4rBdUMXj2VmKy_ulHBZAuaYIULfiVuVODA5uPMlHM6eplX5E3X5rWRR6CZ3w-gGWLd2DdOXMpd_6QKCXEMLkq--XRoCEuSsVNBUHsRHE8ZmK5WYJ8J-dvRdxRab9W0cNoltNKMWPtoH4iE6/s1440/ULES00193_01086.jpg)
+
+*A merchant greets the party inside one of the village rooms.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-gameplay-01086 -->
+
 ## [31881] Six catalogues from two settings
 
 Merchant is room type 5. Its subtype selects Weapons, Items or Handyman, while style selects Speed or Ability. The management menu's text rows and option tables establish this ordering; these are separate saved bytes. [Menu labels and rows][labels], [option renderer][options], [room fields](state.md#31844).

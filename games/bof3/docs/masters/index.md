@@ -73,6 +73,14 @@ The US menu path tests successive formation-unlock bits and stores the correspon
 
 Some requirements need preparation before returning to a master. The following are attributed player-guide conditions, not newly reproduced game tests.
 
+<!-- illustration:bof3-gameplay-00099 -->
+![The party meets Mygas beside a stump in his woodland clearing.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7DdffFUg24rH2obl92Hop6AmQ8nDsA7Qxa4DV0k8yYJH43NJ1H4HtQqH2WQBqp0oofFMAJ_2Tq2v5Hbi0rH1XxjCUbTjCYeNSvmJ4SWQ_SZrqs4CRuqByzcPM9oQ00ShhTiBdld2y-_qr7B7pfcgYTEH-PWaaSblqrFcgGmGWevGJfr5xGMA_RRO5/s1440/ULES00193_00099.jpg)
+
+*The party meets Mygas beside a stump in his woodland clearing.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-masters.html).
+<!-- /illustration:bof3-gameplay-00099 -->
+
 | Master | Requirement to prepare |
 | --- | --- |
 | D'Lonzo | Carry 15 different unequipped weapon types |

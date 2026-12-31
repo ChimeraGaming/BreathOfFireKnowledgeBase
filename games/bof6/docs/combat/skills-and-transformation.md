@@ -23,7 +23,23 @@ Capcom's February summary gives special-effect thresholds of **5, 10, 15...** ch
 
 The publisher summary describes transformation lasting **up to 20 seconds**. 箭本進一's February event report separately records the presentation's **300%アップ** parameter claim. That wording is retained without choosing a threefold or fourfold implementation formula. Neither source supplies parameter rounding, DP tick rates or every later balance change. [Capcom summary][test], [presentation report][event].
 
+<!-- illustration:bof6-test-dragon-status -->
+![The dragon status page puts a form model beside its parameters and skill/status tabs.](https://www.4gamer.net/games/227/G022777/20160224048/SS/016.jpg)
+
+*The dragon status page puts a form model beside its parameters and skill/status tabs.*
+
+Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
+<!-- /illustration:bof6-test-dragon-status -->
+
 ## [61214] Class and weapon examples
+
+<!-- illustration:bof6-test-class-branches -->
+![The class-change help panel shows two branches from the starting class.](https://www.4gamer.net/games/227/G022777/20160224048/SS/022.jpg)
+
+*The class-change help panel shows two branches from the starting class.*
+
+Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
+<!-- /illustration:bof6-test-class-branches -->
 
 | February example | Weapon |
 | --- | --- |

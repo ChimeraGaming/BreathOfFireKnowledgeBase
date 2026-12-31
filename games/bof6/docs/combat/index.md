@@ -14,6 +14,14 @@ The February test report describes clicking or tapping destinations and enemies,
 
 Capcom's February summary allows the player character, the **ムラオサ** or village leader, to take up to three **Fellows** into story missions. It describes multiplayer Buddy Change between the leader and a Fellow, class-dependent weapons and skills, and cross-platform cooperative missions. These are the announced systems for that period. [Capcom summary hosted by 4Gamer](https://www.4gamer.net/games/227/G022777/20160219117/).
 
+<!-- illustration:bof6-test-party-enemy -->
+![The leader and Fellows target an enemy, with party HP and skill controls visible.](https://www.4gamer.net/games/227/G022777/20160224048/SS/011.jpg)
+
+*The leader and Fellows target an enemy, with party HP and skill controls visible.*
+
+Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
+<!-- /illustration:bof6-test-party-enemy -->
+
 ## [61203] DP and dragon transformation
 
 The first-hand February report describes **DP** gained by attacks, a Skill Connect bonus from chained skills, DP draining during transformation, and reset on mission end or the leader's defeat. It also reports weapon-dependent transformed forms. This establishes the reported flow, not exact gain or damage equations. [箭本進一's report](https://www.4gamer.net/games/227/G022777/20160224048/).

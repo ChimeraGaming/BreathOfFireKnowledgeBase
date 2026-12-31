@@ -76,4 +76,24 @@ The [battle item-use reference](../combat/action-use.md#21254) traces selected r
 
 The disassembly is GPL-3.0 and Painsong has no established top-level license in the inspected scope. These original summaries do not redistribute their code or game data.
 
+## [21380] Fishing rewards and cooking
+
+Almar's Guides illustrates a [LoveBR treasure catch](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/fishingrewards/) and the [TownShip cooking screen](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/). The cooking picture shows ingredient selection and confirmation; it does not show the finished result.
+
+<!-- illustration:bof2-original-cooking-menu -->
+![The cooking interface lists selected ingredients and asks for confirmation. This capture includes Tuna and Cond.Up.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Gold%20Bar%20Crafting.png)
+
+*The cooking interface lists selected ingredients and asks for confirmation. This capture includes Tuna and Cond.Up.*
+
+SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capturer not separately named. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/).
+<!-- /illustration:bof2-original-cooking-menu -->
+
+<!-- illustration:bof2-original-lovebr-fishing -->
+![The treasure catch displays LoveBR in its reward message.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/LoveBR%20Fishing%20Reward.png)
+
+*The treasure catch displays LoveBR in its reward message.*
+
+SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: guide and screenshot publication; individual capturer not separately named. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/fishingrewards/).
+<!-- /illustration:bof2-original-lovebr-fishing -->
+
 [File formats](../file-formats/index.md) | [Combat](../combat/index.md) | [Union bonuses](../combat/shaman-union.md) | [Save data](../save-data/index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

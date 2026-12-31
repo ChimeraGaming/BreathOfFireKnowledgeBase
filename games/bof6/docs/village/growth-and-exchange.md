@@ -6,6 +6,14 @@ These dated Japanese reports describe service systems, without recovered save fi
 
 ねこリセット's March 13, 2016 PC/Android play report distinguishes:
 
+<!-- illustration:bof6-test-fellow-panel -->
+![A Fellow presentation panel shows a character model, a star row and role, attack and defense icons.](https://www.4gamer.net/games/227/G022777/20160224048/SS/020.jpg)
+
+*A Fellow presentation panel shows a character model, a star row and role, attack and defense icons.*
+
+Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
+<!-- /illustration:bof6-test-fellow-panel -->
+
 | Operation | Reported requirement or result |
 | --- | --- |
 | 昇級, rank up | Consume items such as training stones, Zenny and Fellows |

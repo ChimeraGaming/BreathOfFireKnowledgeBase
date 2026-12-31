@@ -10,6 +10,14 @@ An enemy's drop rows, family, resistance tiers and event rules can matter as muc
 
 An area-local record index differs from the enemy's stored ID. `EnemyIdCode` is a halfword with the enemy number in its low byte and family in its high byte. `Battle_LoadEnemyBattler(slot, enemy_index)` copies the indexed area row into a battle work row and retains the area index in a separate `type` field. Sources: [declarations][enemy], [loader][setup].
 
+<!-- illustration:bof3-gameplay-00905 -->
+![The guide illustrates a Berserker encounter on the Container Yard rails.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi58k2SlV1puRmc4DuKyan3lqzWqMsvZ3iMJPmH_kDAw4Uiu_mTAcE94cWynlfSt-pN-0L-Zl4cxuahhy2smoMxmZNH8k2zkOTswl-f-OTFHtUgSycIKghXYaAhrcGzfI9nLj-RCoQuFO91BVhaPi4e2rZQN52fMosLCRn7kJOtJxGL40-J0xy0ByLA/s1440/ULES00193_00905.jpg)
+
+*The guide illustrates a Berserker encounter on the Container Yard rails.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html).
+<!-- /illustration:bof3-gameplay-00905 -->
+
 The header gives separate IDs to repeated encounters: Nue `0x0D`/`0x0E`, Beyd `0x58`/`0x59`, Ammonite `0x95`/`0x96`, and Garr `0x0454`/`0x0465`. A displayed name is not enough to identify the record. These enum labels do not establish identical stats. Family `1` is Dragon and `4` is Demon; selected [weapons](../items/index.md#31305) test those bytes. [Source: enemy IDs and families][enemy].
 
 ## [31403] Two drop rows
@@ -105,6 +113,14 @@ The loader copies drops, stats and resistances, initializes current stats from b
 ## [31410] Boss-specific state
 
 Ordinary attack application skips direct HP changes when enemy HP equals `65535`. This sentinel alone establishes neither effective boss HP nor whether a scripted fight can be won. The relevant boss handler and ending conditions need separate examination. [Source: `Battle_ApplyDamage`][apply-damage].
+
+<!-- illustration:bof3-gameplay-01027 -->
+![Myria faces the party on a raised platform near the end of the story.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4V_wBeELLGqkpHc-lEoPzH0ahDMBaPPQ50C6YodvCewI-Da2UQzJ_ssMORRvWgBb46IG-LG4F6Yyp2McJBESHbWZr8zv3DSn97OWayb2RWd4O5QCSUakkKJoGuL3hRS_QVYnIKqD5ABrpy-E-kdievFlS9ZGIDSgPFEiNQfTcctRfuFw3_izD-0uT/s1440/ULES00193_01027.jpg)
+
+*Myria faces the party on a raised platform near the end of the story.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html).
+<!-- /illustration:bof3-gameplay-01027 -->
 
 ## [31411] Remaining checks
 
