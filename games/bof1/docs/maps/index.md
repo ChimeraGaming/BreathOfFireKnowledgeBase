@@ -11,51 +11,51 @@ USA SNES-based native project at 492eeec; added interface. Capcom (original game
 <!-- /illustration:bof1-native-automap -->
 
 <!-- illustration:bof1-rpgfan-town-inn -->
-![The party walks through a stone-paved town past a building with an INN sign. The gallery does not name the town.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
+![The party walks through Bleak, north of the building with the INN sign.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
 
-*The party walks through a stone-paved town past a building with an INN sign. The gallery does not name the town.*
+*The party walks through Bleak, north of the building with the INN sign.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-inn -->
 
 <!-- illustration:bof1-rpgfan-sea-floor -->
-![The party walks between patches of coral on the sea floor.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif)
+![The party walks on the sea floor below the exit that leads up to the beach at Gust.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif)
 
-*The party walks between patches of coral on the sea floor.*
+*The party walks on the sea floor below the exit that leads up to the beach at Gust.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Undersea. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-sea-floor -->
 
 <!-- illustration:bof1-rpgfan-desert-tents -->
-![The party walks past tents and a palm-lined pond in the desert.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif)
+![The party stands by the pond in Arad, the desert settlement of tents.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif)
 
-*The party walks past tents and a palm-lined pond in the desert.*
+*The party stands by the pond in Arad, the desert settlement of tents.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Arad. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-desert-tents -->
 
 <!-- illustration:bof1-rpgfan-town-bell -->
-![A large bell stands in a garden near an INN sign and two fountains.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-016.gif)
+![A large bell stands in the garden at Camlon. VGMaps lists this view of the town as Camlon (After). The INN sign is to the right.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-016.gif)
 
-*A large bell stands in a garden near an INN sign and two fountains.*
+*A large bell stands in the garden at Camlon. VGMaps lists this view of the town as Camlon (After). The INN sign is to the right.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Camlon (After). [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-bell -->
 
 <!-- illustration:bof1-rpgfan-music-floor -->
-![Music notes are marked on the floor beside the party in a hall with flowing water.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-012.gif)
+![Music notes are marked on the floor in Tunlan, between the waterfalls and green stairs.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-012.gif)
 
-*Music notes are marked on the floor beside the party in a hall with flowing water.*
+*Music notes are marked on the floor in Tunlan, between the waterfalls and green stairs.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Tunlan. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-music-floor -->
 
 <!-- illustration:bof1-rpgfan-forest-shrine -->
-![A pointed stone building stands in a forest clearing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif)
+![Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif)
 
-*A pointed stone building stands in a forest clearing.*
+*Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Dragon Palace 1. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-forest-shrine -->
 
 Contents: [SNES layers](#10901), [walk attributes](#10902), [doors and flags](#10903), [GBA tables](#10904), [GBA pickups](#10905), [live state](#10906).
@@ -155,11 +155,11 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 <!-- /illustration:bof1-original-big-fish-travel -->
 
 <!-- illustration:bof1-original-bo-forest -->
-![Bo leads the party through forest terrain on the world map.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg)
+![Bo leads the party through the forest on the world map, east of Agua and north of Romero.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg)
 
-*Bo leads the party through forest terrain on the world map.*
+*Bo leads the party through the forest on the world map, east of Agua and north of Romero.*
 
-English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. Place identified by matching the VGMaps map: World. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-bo-forest -->
 
 ## [10990] World and location maps

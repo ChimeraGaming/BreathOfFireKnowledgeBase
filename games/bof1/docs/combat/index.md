@@ -11,17 +11,17 @@ Guide image filed under SNES and labeled PAL; capture edition unverified. Capcom
 <!-- /illustration:bof1-original-frog-battle -->
 
 <!-- illustration:bof1-rpgfan-battle-commands -->
-![Six command icons sit beside Gdn's level, HP and AP while the party faces a fiery enemy.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-03.gif)
+![Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of the hero, named Gdn.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-03.gif)
 
-*Six command icons sit beside Gdn's level, HP and AP while the party faces a fiery enemy.*
+*Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of the hero, named Gdn.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-battle-commands -->
 
 <!-- illustration:bof1-rpgfan-underwater-battle -->
-![Four party members face three enemies on the sea floor. The battle command icons are at the bottom.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-011.gif)
+![Ryu, Ox, Bleu and Karn face three enemies on the sea floor. The enemy names are not shown.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-011.gif)
 
-*Four party members face three enemies on the sea floor. The battle command icons are at the bottom.*
+*Ryu, Ox, Bleu and Karn face three enemies on the sea floor. The enemy names are not shown.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-underwater-battle -->
@@ -31,9 +31,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) reads 31-byte records from CPU $8B:A000. These selected offsets are relative to one record:
 
 <!-- illustration:bof1-rpgfan-warlock-bar -->
-![The name Warlock appears above a blue bar during a battle. Two party panels are shown in red, one of them with zero HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-01.gif)
+![Two Warlocks fight the party. Gobi is down with 0 HP, and the bar shows the health of one Warlock.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-01.gif)
 
-*The name Warlock appears above a blue bar during a battle. Two party panels are shown in red, one of them with zero HP.*
+*Two Warlocks fight the party. Gobi is down with 0 HP, and the bar shows the health of one Warlock.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-warlock-bar -->

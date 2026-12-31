@@ -11,9 +11,9 @@ RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imag
 <!-- /illustration:bof4-original-ammonia-pickup -->
 
 <!-- illustration:bof4-rpgfan-battle-equip -->
-![An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif)
+![Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif)
 
-*An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.*
+*Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.*
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-battle-equip -->

@@ -19,9 +19,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof2-rpgfan-battle-menu -->
 
 <!-- illustration:bof2-rpgfan-bird-battle -->
-![Two large birds face the party. Sten lies on the ground with 3 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-06.gif)
+![GDN, Bow, Sten and Spar face two large birds. Sten lies on the ground with 3 HP. The enemy names are not shown.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-06.gif)
 
-*Two large birds face the party. Sten lies on the ground with 3 HP.*
+*GDN, Bow, Sten and Spar face two large birds. Sten lies on the ground with 3 HP. The enemy names are not shown.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-bird-battle -->

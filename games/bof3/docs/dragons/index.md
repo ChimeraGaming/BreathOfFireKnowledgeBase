@@ -3,17 +3,17 @@
 Ryu uses Accession to combine genes and select a dragon form. This chapter separates player-reference information from implementation observations. Gene names differ between localizations, so compare the effect and acquisition context rather than assuming that translated names identify different mechanics.
 
 <!-- illustration:bof3-rpgfan-dragon-egg-gang -->
-![A blue dragon fights beside another party member against Egg Gang. The move name Magic Ball is on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-033.jpg)
+![Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-033.jpg)
 
-*A blue dragon fights beside another party member against Egg Gang. The move name Magic Ball is on screen.*
+*Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-dragon-egg-gang -->
 
 <!-- illustration:bof3-rpgfan-dragon-tankbot -->
-![With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-036.jpg)
+![Ryu fights TankBot and two Thrashers in dragon form. Only Ryu is listed in the party display.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-036.jpg)
 
-*With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.*
+*Ryu fights TankBot and two Thrashers in dragon form. Only Ryu is listed in the party display.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-dragon-tankbot -->

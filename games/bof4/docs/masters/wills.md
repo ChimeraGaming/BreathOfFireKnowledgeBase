@@ -7,9 +7,9 @@ Red Herring's pinned notes distinguish innate Wills from master-dependent Wills.
 The Cheering note identifies Nina's innate action as skill `0xE1`/225, targeting the front player party, with AP cost zero. It describes activation from the back row. These are attributed spell/behavior descriptions, not a recovered trigger probability. plaught-armor's separate US battle catalogue also lists 225 Cheering and 226 CoveringFire as actions without menu descriptions. [Spell note][cheering], [US skill-source catalogue][battle].
 
 <!-- illustration:bof4-rpgfan-nina-cheer -->
-![Nina's portrait appears with the line ファイトです！ while light surrounds her allies.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0218.gif)
+![Nina calls ファイトです！ while light surrounds her allies on a beach. スイミンクラブ is the enemy listed.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0218.gif)
 
-*Nina's portrait appears with the line ファイトです！ while light surrounds her allies.*
+*Nina calls ファイトです！ while light surrounds her allies on a beach. スイミンクラブ is the enemy listed.*
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-nina-cheer -->

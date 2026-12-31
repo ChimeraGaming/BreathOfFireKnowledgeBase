@@ -97,19 +97,19 @@ RPG Soluce PAL guide context; individual map revision unidentified. Capcom (game
 <!-- /illustration:bof4-player-world-map -->
 
 <!-- illustration:bof4-rpgfan-pier-compass -->
-![Ryu stands on a wooden pier. The compass in the corner is marked 360°.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0240.jpg)
+![Ryu stands on a wooden pier with Ershin and Scias. The compass is marked 360°. The gallery does not name the place.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0240.jpg)
 
-*Ryu stands on a wooden pier. The compass in the corner is marked 360°.*
+*Ryu stands on a wooden pier with Ershin and Scias. The compass is marked 360°. The gallery does not name the place.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-pier-compass -->
 
 <!-- illustration:bof4-rpgfan-tower-compass -->
-![The party stands on a stone balcony beside large sails. The compass here is marked 90°.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0241.jpg)
+![Cray, Ryu and Nina stand on the castle ramparts at Wyndia, beside the sails of a windmill. The compass is marked 90°.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0241.jpg)
 
-*The party stands on a stone balcony beside large sails. The compass here is marked 90°.*
+*Cray, Ryu and Nina stand on the castle ramparts at Wyndia, beside the sails of a windmill. The compass is marked 90°.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 22 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-tower-compass -->
 
 [Technical reference](../technical/index.md) | [Master index](../master-index.md)

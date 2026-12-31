@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.17 - 2026-12-31
+
+- Rewrote vague picture captions, titles and hover text to name the place, enemy or characters shown.
+- Matched screenshots from I and II against the labeled VGMaps maps, and checked III, IV and V against other published screenshots. The credit line says how each place was identified.
+- Pictures that could not be identified now say so.
+
 ## 0.3.16 - 2026-12-31
 
 - Added 42 pictures for III, IV, V and 6, mostly character, map and scenery artwork, with new artwork sections for III, IV and V.

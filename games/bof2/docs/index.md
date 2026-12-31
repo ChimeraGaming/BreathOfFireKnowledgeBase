@@ -3,9 +3,9 @@
 A technical reference for Breath of Fire II, maintained by ChimeraGaming. This guide brings together existing disassembly, ROM tables, save layouts, translations, randomizers and tools. Most exact ROM offsets currently concern the USA SNES release. GBA information has its own scope.
 
 <!-- illustration:bof2-capcom-portal-009 -->
-![A purple dialogue window with a green gem ornament appears below a Japanese indoor scene.](https://www.4gamer.net/games/227/G022777/20150813040/SS/009.jpg)
+![ボッシュ (Bow in the English version) introduces himself, and the message says that he has joined the party.](https://www.4gamer.net/games/227/G022777/20150813040/SS/009.jpg)
 
-*A dialogue window sits over the field scene as a new companion joins. This publication image shows the Japanese interface, not an English translation patch.*
+*ボッシュ (Bow in the English version) introduces himself, and the message says that he has joined the party.*
 
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof2-capcom-portal-009 -->

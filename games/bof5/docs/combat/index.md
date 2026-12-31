@@ -3,9 +3,9 @@
 The D-Counter, D-Ratio, Party XP and individual character levels describe different systems. Their labels must not be merged in a save map or gameplay reference.
 
 <!-- illustration:bof5-rpgfan-fire-battle -->
-![A character raises a sword in front of a wall of flames. The D-Counter and small map stay on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-07.jpg)
+![Ryu raises his sword in front of a wall of flames. The small map reads -1992.0M.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-07.jpg)
 
-*A character raises a sword in front of a wall of flames. The D-Counter and small map stay on screen.*
+*Ryu raises his sword in front of a wall of flames. The small map reads -1992.0M.*
 
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-fire-battle -->
@@ -19,19 +19,19 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 <!-- /illustration:bof5-rpgfan-nina-padama -->
 
 <!-- illustration:bof5-archives-combo -->
-![The combo bonus reads 20% as an attack lands.](https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg)
+![舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.](https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg)
 
-*The combo bonus reads 20% as an attack lands.*
+*舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.*
 
 Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
 <!-- /illustration:bof5-archives-combo -->
 
 <!-- illustration:bof5-archives-nina-battle -->
-![Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.](https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg)
+![Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.](https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg)
 
-*Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.*
+*Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.*
 
-Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
+Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. Identified by comparison with part 8 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
 <!-- /illustration:bof5-archives-nina-battle -->
 
 ## [51201] D-Counter units
@@ -77,25 +77,25 @@ D-Ratio concerns the ranking and access system, rather than the percentage count
 Before contact, field actions and placed items can change the encounter. 勝田哲也's October 11, 2002 Japanese preview describes bait distracting an enemy so the party can pass, poison mushrooms carrying a condition into combat, and planted bombs damaging enemies later. It distinguishes PETS, preparation before contact, from APS, AP-based movement and actions after contact. This is a prelaunch report, not a recovered item timer, target-selection rule or confirmation of every retail/regional behavior. [Original GAME Watch report](https://game.watch.impress.co.jp/docs/20021011/qua.htm).
 
 <!-- illustration:bof5-rpgfan-bird-enemy -->
-![A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-029.jpg)
+![A Mama Nugget stands on the rails in a tunnel, with its babies behind it.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-029.jpg)
 
-*A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.*
+*A Mama Nugget stands on the rails in a tunnel, with its babies behind it.*
 
-Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 3 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-bird-enemy -->
 
 <!-- illustration:bof5-rpgfan-field-bats -->
-![Ryu faces a group of bat-like enemies while the local map remains visible.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-026.jpg)
+![Ryu faces a swarm of Lil' Lantern Bats. The small map reads -1049.0M.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-026.jpg)
 
-*Ryu faces a group of bat-like enemies while the local map remains visible.*
+*Ryu faces a swarm of Lil' Lantern Bats. The small map reads -1049.0M.*
 
-Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 3 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-field-bats -->
 
 <!-- illustration:bof5-rpgfan-bomb-alert -->
-![A bomb lies between enemies, and red marks appear above two of them.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-012.jpg)
+![A bomb lies between armored enemies in a room with bunk beds, and red marks appear above two of them. The small map reads -1584.0M.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-012.jpg)
 
-*A bomb lies between enemies, and red marks appear above two of them.*
+*A bomb lies between armored enemies in a room with bunk beds, and red marks appear above two of them. The small map reads -1584.0M.*
 
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-bomb-alert -->
@@ -109,9 +109,9 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 <!-- /illustration:bof5-rpgfan-field-crawlers -->
 
 <!-- illustration:bof5-rpgfan-lin-shooting -->
-![Lin fires from a raised walkway at the enemies below.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-04.jpg)
+![Lin fires from a raised walkway at the enemies below. The small map reads -999M.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-04.jpg)
 
-*Lin fires from a raised walkway at the enemies below.*
+*Lin fires from a raised walkway at the enemies below. The small map reads -999M.*
 
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-lin-shooting -->

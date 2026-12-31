@@ -3,9 +3,9 @@
 Ryu, Nina, Rei, Momo, Garr and Peco form the main party. Up to three travel and fight together. Their equipment, natural growth, learned skills and masters give each character several useful roles.
 
 <!-- illustration:bof3-party-dialogue -->
-![Rei and Ryu stand beside a bush in a forest clearing above a Japanese dialogue box.](https://www.4gamer.net/games/227/G022777/20150813040/SS/014.jpg)
+![Rei and Ryu stand in the forest. The line tells リュウ to go, calling it a test of his nerve (根性だめし).](https://www.4gamer.net/games/227/G022777/20150813040/SS/014.jpg)
 
-*Rei and Ryu appear in an early-story scene. Characters and dialogue share the field view.*
+*Rei and Ryu stand in the forest. The line tells リュウ to go, calling it a test of his nerve (根性だめし).*
 
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof3-party-dialogue -->

@@ -3,43 +3,43 @@
 Contents: [scene metadata](#20901), [layout and actors](#20902), [encounters](#20903), [remaining questions](#20904).
 
 <!-- illustration:bof2-rpgfan-town-shops -->
-![The party stands near buildings marked INN and SHOP. The gallery does not name the town.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif)
+![The party walks through HomeTown, between the buildings marked INN and SHOP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif)
 
-*The party stands near buildings marked INN and SHOP. The gallery does not name the town.*
+*The party walks through HomeTown, between the buildings marked INN and SHOP.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-shops -->
 
 <!-- illustration:bof2-rpgfan-world-map -->
-![The party crosses the world map below a round building on a raised area. Cloud shadows cover parts of the land.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-09.gif)
+![The party crosses the world map just south of Coursair, the round building on the raised area.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-09.gif)
 
-*The party crosses the world map below a round building on a raised area. Cloud shadows cover parts of the land.*
+*The party crosses the world map just south of Coursair, the round building on the raised area.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: World (Start). [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-world-map -->
 
 <!-- illustration:bof2-rpgfan-town-pub -->
-![The party walks behind a building with a PUB sign. An INN sign is on the next building.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif)
+![The party walks behind the PUB in Coursair. The INN is the next building.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif)
 
-*The party walks behind a building with a PUB sign. An INN sign is on the next building.*
+*The party walks behind the PUB in Coursair. The INN is the next building.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-pub -->
 
 <!-- illustration:bof2-rpgfan-arena-front -->
-![The party stands before the arches of a round stone arena.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-011.gif)
+![The party stands at the entrance of the round arena in Coursair.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-011.gif)
 
-*The party stands before the arches of a round stone arena.*
+*The party stands at the entrance of the round arena in Coursair.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-arena-front -->
 
 <!-- illustration:bof2-rpgfan-town-night -->
-![Lit windows and street lamps show in a town at night.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif)
+![Lit windows and street lamps show in Coursair at night. The church is on the left.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif)
 
-*Lit windows and street lamps show in a town at night.*
+*Lit windows and street lamps show in Coursair at night. The church is on the left.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-night -->
 
 ## [20901] Scene metadata pointers
@@ -103,11 +103,11 @@ The [live atlas](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58c
 Almar's [SNES walkthrough](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/) shows Sten reaching between posts to cross a world-map gap.
 
 <!-- illustration:bof2-original-sten-gap -->
-![Sten stretches between posts to carry the party across a world-map gap.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
+![Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
 
-*Sten stretches between posts to carry the party across a world-map gap.*
+*Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.*
 
-SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
+SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
 <!-- /illustration:bof2-original-sten-gap -->
 
 ## [20981] TownShip

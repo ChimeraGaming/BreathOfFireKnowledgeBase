@@ -33,11 +33,11 @@ The source comments identify a visit dispatcher at `0x800F8A30` and a first-talk
 The [Fairy Village reference](../fairy-village/index.md) follows crop workers at the same documented faerie-record base while keeping those production rules separate from this population-count reader.
 
 <!-- illustration:bof4-rpgfan-master-combo-goal -->
-![The Japanese dialogue tells the party to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
+![Rwolf, a master, tells the party to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
 
-*The Japanese dialogue tells the party to aim for a combo of five hits or more next.*
+*Rwolf, a master, tells the party to aim for a combo of five hits or more next.*
 
-Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-master-combo-goal -->
 
 These are the tracker mappings and read widths, not a declaration that every field has the same native update path:

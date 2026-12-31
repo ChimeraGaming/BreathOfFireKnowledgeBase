@@ -3,9 +3,9 @@
 Breath of Fire I has separate Super Nintendo and Game Boy Advance implementations. This guide brings together existing technical research, tools, patches and player references. Initial source review: 30 December 2026.
 
 <!-- illustration:bof1-capcom-portal-005 -->
-![A Japanese dialogue box appears below a group of characters outside red stone walls.](https://www.4gamer.net/games/227/G022777/20150813040/SS/005.jpg)
+![ジュダス tells the soldiers that the order is to leave no one with the blood of the 白竜 (Light Dragons).](https://www.4gamer.net/games/227/G022777/20150813040/SS/005.jpg)
 
-*Field characters, room tiles and a dialogue window share the screen. This publisher image introduces the original game's appearance.*
+*ジュダス tells the soldiers that the order is to leave no one with the blood of the 白竜 (Light Dragons).*
 
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof1-capcom-portal-005 -->
@@ -27,9 +27,9 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 <!-- /illustration:bof1-capcom-scene-nina-rescue -->
 
 <!-- illustration:bof1-capcom-art-print -->
-![Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/011.jpg)
+![Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/011.jpg)
 
-*Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.*
+*Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof1-capcom-art-print -->

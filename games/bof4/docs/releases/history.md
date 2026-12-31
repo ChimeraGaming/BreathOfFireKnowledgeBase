@@ -5,11 +5,11 @@ The original editions and modern Windows storefront releases have different date
 ## [40321] Japanese original editions
 
 <!-- illustration:bof4-rpgfan-now-printing -->
-![The portrait box beside the Japanese dialogue says NOW PRINTING instead of showing a face. The gallery does not identify the build.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-084.gif)
+![In Marlok's house, the line asks where 姉さま (big sister) was taken. The portrait box says NOW PRINTING instead of showing a face.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-084.gif)
 
-*The portrait box beside the Japanese dialogue says NOW PRINTING instead of showing a face. The gallery does not identify the build.*
+*In Marlok's house, the line asks where 姉さま (big sister) was taken. The portrait box says NOW PRINTING instead of showing a face.*
 
-Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 14 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-now-printing -->
 
 | Platform | Date |

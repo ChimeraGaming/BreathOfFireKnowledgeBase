@@ -3,9 +3,9 @@
 USA SNES instructions in rages4calm's disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe. This follows one status-pass dispatcher, selected flag producers and recovery callbacks. It does not assign a player-facing name to every raw flag or establish all status durations.
 
 <!-- illustration:bof2-rpgfan-skull-status -->
-![A skull replaces the level number beside GDN in the battle window.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-019.gif)
+![Two one-eyed enemies face GDN, Bow, Sten and Spar. A skull replaces the level number beside GDN, who has 0 AP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-019.gif)
 
-*A skull replaces the level number beside GDN in the battle window.*
+*Two one-eyed enemies face GDN, Bow, Sten and Spar. A skull replaces the level number beside GDN, who has 0 AP.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-skull-status -->

@@ -3,11 +3,11 @@
 The Bozos' USA `SLUS-20499 v1.00` research at `d96abd4` identifies area warp records and original function contracts. Host navigation code interprets a useful subset of field data. Original-game comments, host code and independent tests remain separate evidence; no retail area was loaded for this guide.
 
 <!-- illustration:bof5-rpgfan-catwalks -->
-![Ryu overlooks stairs, platforms and lower passages on several levels.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-014.jpg)
+![Ryu looks over the wooden stairs and platforms of EndSector Borough.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-014.jpg)
 
-*Ryu overlooks stairs, platforms and lower passages on several levels.*
+*Ryu looks over the wooden stairs and platforms of EndSector Borough.*
 
-Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 7 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-catwalks -->
 
 <!-- illustration:bof5-rpgfan-nina-water -->

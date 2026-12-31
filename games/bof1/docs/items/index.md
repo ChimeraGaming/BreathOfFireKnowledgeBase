@@ -3,11 +3,11 @@
 Selected USA SNES inventory, equipment and acquisition readers from rages4calm's recompilation at 492eeecab2f93acaf41d04cde1f533c31d5c522a. This is a format and behavior reference, not a complete item catalogue.
 
 <!-- illustration:bof1-rpgfan-shop-counter -->
-![The party stands at a shop counter with weapons and armor on the walls.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-09.gif)
+![The party stands at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-09.gif)
 
-*The party stands at a shop counter with weapons and armor on the walls.*
+*The party stands at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Layout compared with the VGMaps maps of Nanai, Tantar/Tuntar and Spring. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-shop-counter -->
 
 Contents: [packed words](#11301), [record lookup](#11302), [equipping](#11303), [shops](#11304), [containers](#11305), [hidden items](#11306), [existing options](#11307), [limits](#11308).

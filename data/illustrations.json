@@ -34,14 +34,14 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/index.md",
     "section": "10000",
-    "title": "Dialogue and field view",
+    "title": "ジュダス gives the order",
     "kind": "screenshot",
     "imageUrl": "https://www.4gamer.net/games/227/G022777/20150813040/SS/005.jpg",
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150813040/",
     "width": 1091,
     "height": 819,
-    "alt": "A Japanese dialogue box appears below a group of characters outside red stone walls.",
-    "caption": "Field characters, room tiles and a dialogue window share the screen. This publisher image introduces the original game's appearance.",
+    "alt": "ジュダス tells the soldiers that the order is to leave no one with the blood of the 白竜 (Light Dragons).",
+    "caption": "ジュダス tells the soldiers that the order is to leave no one with the blood of the 白竜 (Light Dragons).",
     "version": "Japanese promotional image published August 13, 2015; pictured platform and revision unidentified",
     "credit": "Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -52,7 +52,9 @@
       "locations"
     ],
     "subjects": [
-      "Dialogue and field view"
+      "Dialogue and field view",
+      "ジュダス",
+      "白竜"
     ]
   },
   {
@@ -167,16 +169,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10980",
-    "title": "Bo leading the party through forest terrain",
+    "title": "Bo in the forest near Romero and Agua",
     "kind": "screenshot",
     "imageUrl": "https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg",
     "sourcePage": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
     "width": 256,
     "height": 224,
-    "alt": "Bo leads the party through forest terrain on the world map.",
-    "caption": "Bo leads the party through forest terrain on the world map.",
+    "alt": "Bo leads the party through the forest on the world map, east of Agua and north of Romero.",
+    "caption": "Bo leads the party through the forest on the world map, east of Agua and north of Romero.",
     "version": "English SNES guide image; exact region and revision unverified",
-    "credit": "Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated.",
+    "credit": "Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. Place identified by matching the VGMaps map: World.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -187,7 +189,9 @@
     ],
     "subjects": [
       "Bo",
-      "Forest travel"
+      "Forest travel",
+      "Romero",
+      "Agua"
     ]
   },
   {
@@ -260,8 +264,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "Six command icons sit beside Gdn's level, HP and AP while the party faces a fiery enemy.",
-    "caption": "Six command icons sit beside Gdn's level, HP and AP while the party faces a fiery enemy.",
+    "alt": "Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of the hero, named Gdn.",
+    "caption": "Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of the hero, named Gdn.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -273,7 +277,10 @@
     ],
     "subjects": [
       "Battle command icons",
-      "Gdn"
+      "Gdn",
+      "Ox",
+      "Bleu",
+      "Karn"
     ]
   },
   {
@@ -281,14 +288,14 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/index.md",
     "section": "11201",
-    "title": "Warlock name and health bar",
+    "title": "Battle with Warlocks",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-01.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The name Warlock appears above a blue bar during a battle. Two party panels are shown in red, one of them with zero HP.",
-    "caption": "The name Warlock appears above a blue bar during a battle. Two party panels are shown in red, one of them with zero HP.",
+    "alt": "Two Warlocks fight the party. Gobi is down with 0 HP, and the bar shows the health of one Warlock.",
+    "caption": "Two Warlocks fight the party. Gobi is down with 0 HP, and the bar shows the health of one Warlock.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -308,16 +315,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Town street with an inn",
+    "title": "Bleak",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party walks through a stone-paved town past a building with an INN sign. The gallery does not name the town.",
-    "caption": "The party walks through a stone-paved town past a building with an INN sign. The gallery does not name the town.",
+    "alt": "The party walks through Bleak, north of the building with the INN sign.",
+    "caption": "The party walks through Bleak, north of the building with the INN sign.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -325,7 +332,8 @@
       "locations"
     ],
     "subjects": [
-      "Inn"
+      "Inn",
+      "Bleak"
     ]
   },
   {
@@ -422,8 +430,8 @@
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
     "width": 596,
     "height": 575,
-    "alt": "Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.",
-    "caption": "Official artwork of a winged woman above dark figures. Capcom sold it as an art print in 2015.",
+    "alt": "Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.",
+    "caption": "Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.",
     "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -433,7 +441,8 @@
       "characters"
     ],
     "subjects": [
-      "Official artwork"
+      "Official artwork",
+      "Nina"
     ]
   },
   {
@@ -466,16 +475,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Party on the sea floor",
+    "title": "Undersea path to Gust",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party walks between patches of coral on the sea floor.",
-    "caption": "The party walks between patches of coral on the sea floor.",
+    "alt": "The party walks on the sea floor below the exit that leads up to the beach at Gust.",
+    "caption": "The party walks on the sea floor below the exit that leads up to the beach at Gust.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Undersea.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -483,7 +492,9 @@
       "locations"
     ],
     "subjects": [
-      "Sea floor"
+      "Sea floor",
+      "Undersea",
+      "Gust"
     ]
   },
   {
@@ -491,16 +502,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Desert settlement",
+    "title": "Arad",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party walks past tents and a palm-lined pond in the desert.",
-    "caption": "The party walks past tents and a palm-lined pond in the desert.",
+    "alt": "The party stands by the pond in Arad, the desert settlement of tents.",
+    "caption": "The party stands by the pond in Arad, the desert settlement of tents.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Arad.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -508,7 +519,8 @@
       "locations"
     ],
     "subjects": [
-      "Desert settlement"
+      "Desert settlement",
+      "Arad"
     ]
   },
   {
@@ -516,16 +528,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Town with a large bell",
+    "title": "Camlon",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-016.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "A large bell stands in a garden near an INN sign and two fountains.",
-    "caption": "A large bell stands in a garden near an INN sign and two fountains.",
+    "alt": "A large bell stands in the garden at Camlon. VGMaps lists this view of the town as Camlon (After). The INN sign is to the right.",
+    "caption": "A large bell stands in the garden at Camlon. VGMaps lists this view of the town as Camlon (After). The INN sign is to the right.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Camlon (After).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -535,7 +547,8 @@
     "subjects": [
       "Town",
       "Inn",
-      "Bell"
+      "Bell",
+      "Camlon"
     ]
   },
   {
@@ -543,16 +556,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Hall with music notes on the floor",
+    "title": "Tunlan",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-012.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "Music notes are marked on the floor beside the party in a hall with flowing water.",
-    "caption": "Music notes are marked on the floor beside the party in a hall with flowing water.",
+    "alt": "Music notes are marked on the floor in Tunlan, between the waterfalls and green stairs.",
+    "caption": "Music notes are marked on the floor in Tunlan, between the waterfalls and green stairs.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Tunlan.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -560,7 +573,8 @@
       "locations"
     ],
     "subjects": [
-      "Music notes"
+      "Music notes",
+      "Tunlan"
     ]
   },
   {
@@ -568,16 +582,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Stone building in a forest",
+    "title": "Dragon Palace entrance",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "A pointed stone building stands in a forest clearing.",
-    "caption": "A pointed stone building stands in a forest clearing.",
+    "alt": "Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.",
+    "caption": "Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Dragon Palace 1.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -585,7 +599,9 @@
       "locations"
     ],
     "subjects": [
-      "Forest"
+      "Forest",
+      "Dragon Palace",
+      "Ryu"
     ]
   },
   {
@@ -599,8 +615,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "Four party members face three enemies on the sea floor. The battle command icons are at the bottom.",
-    "caption": "Four party members face three enemies on the sea floor. The battle command icons are at the bottom.",
+    "alt": "Ryu, Ox, Bleu and Karn face three enemies on the sea floor. The enemy names are not shown.",
+    "caption": "Ryu, Ox, Bleu and Karn face three enemies on the sea floor. The enemy names are not shown.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -612,7 +628,10 @@
     ],
     "subjects": [
       "Battle commands",
-      "Sea floor"
+      "Sea floor",
+      "Ox",
+      "Bleu",
+      "Karn"
     ]
   },
   {
@@ -620,16 +639,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/items/index.md",
     "section": "11300",
-    "title": "Inside a shop",
+    "title": "Weapon shop",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-09.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party stands at a shop counter with weapons and armor on the walls.",
-    "caption": "The party stands at a shop counter with weapons and armor on the walls.",
+    "alt": "The party stands at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.",
+    "caption": "The party stands at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Layout compared with the VGMaps maps of Nanai, Tantar/Tuntar and Spring.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -638,7 +657,8 @@
       "locations"
     ],
     "subjects": [
-      "Shop counter"
+      "Shop counter",
+      "Weapon shop"
     ]
   },
   {
@@ -676,14 +696,14 @@
     "gameId": "bof2",
     "file": "games/bof2/docs/index.md",
     "section": "20000",
-    "title": "Dialogue and character recruitment",
+    "title": "ボッシュ joins",
     "kind": "screenshot",
     "imageUrl": "https://www.4gamer.net/games/227/G022777/20150813040/SS/009.jpg",
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150813040/",
     "width": 1280,
     "height": 962,
-    "alt": "A purple dialogue window with a green gem ornament appears below a Japanese indoor scene.",
-    "caption": "A dialogue window sits over the field scene as a new companion joins. This publication image shows the Japanese interface, not an English translation patch.",
+    "alt": "ボッシュ (Bow in the English version) introduces himself, and the message says that he has joined the party.",
+    "caption": "ボッシュ (Bow in the English version) introduces himself, and the message says that he has joined the party.",
     "version": "Japanese promotional image published August 13, 2015; pictured platform and revision unidentified",
     "credit": "Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -695,7 +715,9 @@
       "menus"
     ],
     "subjects": [
-      "Dialogue and character recruitment"
+      "Dialogue and character recruitment",
+      "ボッシュ",
+      "Bow"
     ]
   },
   {
@@ -787,16 +809,16 @@
     "gameId": "bof2",
     "file": "games/bof2/docs/maps/index.md",
     "section": "20980",
-    "title": "Sten's world-map gap-crossing ability",
+    "title": "Sten crossing the gap east of Windia",
     "kind": "screenshot",
     "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png",
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/",
     "width": 741,
     "height": 647,
-    "alt": "Sten stretches between posts to carry the party across a world-map gap.",
-    "caption": "Sten stretches between posts to carry the party across a world-map gap.",
+    "alt": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
+    "caption": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
     "version": "SNES guide image; exact region and revision unverified",
-    "credit": "Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified.",
+    "credit": "Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -807,7 +829,8 @@
     ],
     "subjects": [
       "Sten",
-      "Gap crossing"
+      "Gap crossing",
+      "Windia"
     ]
   },
   {
@@ -866,16 +889,16 @@
     "gameId": "bof2",
     "file": "games/bof2/docs/maps/index.md",
     "section": "20900",
-    "title": "Town with inn and shop signs",
+    "title": "HomeTown",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party stands near buildings marked INN and SHOP. The gallery does not name the town.",
-    "caption": "The party stands near buildings marked INN and SHOP. The gallery does not name the town.",
+    "alt": "The party walks through HomeTown, between the buildings marked INN and SHOP.",
+    "caption": "The party walks through HomeTown, between the buildings marked INN and SHOP.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -884,7 +907,8 @@
     ],
     "subjects": [
       "Inn",
-      "Shop"
+      "Shop",
+      "HomeTown"
     ]
   },
   {
@@ -892,16 +916,16 @@
     "gameId": "bof2",
     "file": "games/bof2/docs/maps/index.md",
     "section": "20900",
-    "title": "Party on the world map",
+    "title": "World map below Coursair",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-09.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party crosses the world map below a round building on a raised area. Cloud shadows cover parts of the land.",
-    "caption": "The party crosses the world map below a round building on a raised area. Cloud shadows cover parts of the land.",
+    "alt": "The party crosses the world map just south of Coursair, the round building on the raised area.",
+    "caption": "The party crosses the world map just south of Coursair, the round building on the raised area.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: World (Start).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -909,7 +933,8 @@
       "world-maps"
     ],
     "subjects": [
-      "World map"
+      "World map",
+      "Coursair"
     ]
   },
   {
@@ -1104,16 +1129,16 @@
     "gameId": "bof2",
     "file": "games/bof2/docs/maps/index.md",
     "section": "20900",
-    "title": "Town with pub and inn signs",
+    "title": "Coursair PUB and INN",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party walks behind a building with a PUB sign. An INN sign is on the next building.",
-    "caption": "The party walks behind a building with a PUB sign. An INN sign is on the next building.",
+    "alt": "The party walks behind the PUB in Coursair. The INN is the next building.",
+    "caption": "The party walks behind the PUB in Coursair. The INN is the next building.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -1122,7 +1147,8 @@
     ],
     "subjects": [
       "Pub",
-      "Inn"
+      "Inn",
+      "Coursair"
     ]
   },
   {
@@ -1130,16 +1156,16 @@
     "gameId": "bof2",
     "file": "games/bof2/docs/maps/index.md",
     "section": "20900",
-    "title": "Outside a round arena",
+    "title": "Coursair arena",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-011.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party stands before the arches of a round stone arena.",
-    "caption": "The party stands before the arches of a round stone arena.",
+    "alt": "The party stands at the entrance of the round arena in Coursair.",
+    "caption": "The party stands at the entrance of the round arena in Coursair.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -1147,7 +1173,8 @@
       "locations"
     ],
     "subjects": [
-      "Arena"
+      "Arena",
+      "Coursair"
     ]
   },
   {
@@ -1155,16 +1182,16 @@
     "gameId": "bof2",
     "file": "games/bof2/docs/maps/index.md",
     "section": "20900",
-    "title": "Town at night",
+    "title": "Coursair at night",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "Lit windows and street lamps show in a town at night.",
-    "caption": "Lit windows and street lamps show in a town at night.",
+    "alt": "Lit windows and street lamps show in Coursair at night. The church is on the left.",
+    "caption": "Lit windows and street lamps show in Coursair at night. The church is on the left.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -1173,7 +1200,8 @@
     ],
     "subjects": [
       "Town",
-      "Night"
+      "Night",
+      "Coursair"
     ]
   },
   {
@@ -1187,8 +1215,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "A skull replaces the level number beside GDN in the battle window.",
-    "caption": "A skull replaces the level number beside GDN in the battle window.",
+    "alt": "Two one-eyed enemies face GDN, Bow, Sten and Spar. A skull replaces the level number beside GDN, who has 0 AP.",
+    "caption": "Two one-eyed enemies face GDN, Bow, Sten and Spar. A skull replaces the level number beside GDN, who has 0 AP.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -1199,7 +1227,10 @@
       "menus"
     ],
     "subjects": [
-      "Status mark"
+      "Status mark",
+      "Bow",
+      "Sten",
+      "Spar"
     ]
   },
   {
@@ -1213,8 +1244,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "Two large birds face the party. Sten lies on the ground with 3 HP.",
-    "caption": "Two large birds face the party. Sten lies on the ground with 3 HP.",
+    "alt": "GDN, Bow, Sten and Spar face two large birds. Sten lies on the ground with 3 HP. The enemy names are not shown.",
+    "caption": "GDN, Bow, Sten and Spar face two large birds. Sten lies on the ground with 3 HP. The enemy names are not shown.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -1263,14 +1294,14 @@
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",
     "section": "31100",
-    "title": "Party dialogue on the field",
+    "title": "Rei tells Ryu to go",
     "kind": "screenshot",
     "imageUrl": "https://www.4gamer.net/games/227/G022777/20150813040/SS/014.jpg",
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150813040/",
     "width": 830,
     "height": 617,
-    "alt": "Rei and Ryu stand beside a bush in a forest clearing above a Japanese dialogue box.",
-    "caption": "Rei and Ryu appear in an early-story scene. Characters and dialogue share the field view.",
+    "alt": "Rei and Ryu stand in the forest. The line tells リュウ to go, calling it a test of his nerve (根性だめし).",
+    "caption": "Rei and Ryu stand in the forest. The line tells リュウ to go, calling it a test of his nerve (根性だめし).",
     "version": "Japanese promotional image published August 13, 2015; pictured platform and revision unidentified",
     "credit": "Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -1283,7 +1314,8 @@
     "subjects": [
       "Rei",
       "Ryu",
-      "Party dialogue on the field"
+      "Party dialogue on the field",
+      "根性だめし"
     ]
   },
   {
@@ -1885,8 +1917,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "A blue dragon fights beside another party member against Egg Gang. The move name Magic Ball is on screen.",
-    "caption": "A blue dragon fights beside another party member against Egg Gang. The move name Magic Ball is on screen.",
+    "alt": "Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.",
+    "caption": "Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -1899,7 +1931,8 @@
     ],
     "subjects": [
       "Egg Gang",
-      "Magic Ball"
+      "Magic Ball",
+      "Ryu"
     ]
   },
   {
@@ -1913,8 +1946,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "TankBot and MultiBot face the party. The message at the top says that MultiBot defends.",
-    "caption": "TankBot and MultiBot face the party. The message at the top says that MultiBot defends.",
+    "alt": "Ryu, Nina and Rei fight TankBot and MultiBot. Ryu is in dragon form, and the message says that MultiBot defends.",
+    "caption": "Ryu, Nina and Rei fight TankBot and MultiBot. Ryu is in dragon form, and the message says that MultiBot defends.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -2022,8 +2055,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "A BossGbln and two Goblins face the party. Question marks fill their health bars.",
-    "caption": "A BossGbln and two Goblins face the party. Question marks fill their health bars.",
+    "alt": "Ryu, Teepo and Rei face a BossGbln and two Goblins on a forest road. Question marks fill the enemy health bars.",
+    "caption": "Ryu, Teepo and Rei face a BossGbln and two Goblins on a forest road. Question marks fill the enemy health bars.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -2035,7 +2068,8 @@
     ],
     "subjects": [
       "BossGbln",
-      "Goblin"
+      "Goblin",
+      "Teepo"
     ]
   },
   {
@@ -2099,16 +2133,16 @@
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/index.md",
     "section": "31400",
-    "title": "Gisshan, Charyb and Scylla",
+    "title": "Gisshan, Charyb and Scylla at Mount Zublo",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 960,
     "height": 540,
-    "alt": "Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.",
-    "caption": "Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.",
+    "alt": "The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.",
+    "caption": "The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 13 of the Breath of Fire III playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -2120,7 +2154,8 @@
     "subjects": [
       "Gisshan",
       "Charyb",
-      "Scylla"
+      "Scylla",
+      "Mount Zublo"
     ]
   },
   {
@@ -2185,8 +2220,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "The party gathers around a campfire beside a tent.",
-    "caption": "The party gathers around a campfire beside a tent.",
+    "alt": "Nina, Rei, Ryu and Momo rest around the campfire beside the tent.",
+    "caption": "Nina, Rei, Ryu and Momo rest around the campfire beside the tent.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -2196,7 +2231,11 @@
       "characters"
     ],
     "subjects": [
-      "Camp"
+      "Camp",
+      "Nina",
+      "Rei",
+      "Ryu",
+      "Momo"
     ]
   },
   {
@@ -2204,14 +2243,14 @@
     "gameId": "bof3",
     "file": "games/bof3/docs/dragons/index.md",
     "section": "31500",
-    "title": "Dragon against TankBot and Thrasher",
+    "title": "Dragon against TankBot and Thrashers",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-036.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.",
-    "caption": "With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.",
+    "alt": "Ryu fights TankBot and two Thrashers in dragon form. Only Ryu is listed in the party display.",
+    "caption": "Ryu fights TankBot and two Thrashers in dragon form. Only Ryu is listed in the party display.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -2346,8 +2385,8 @@
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
     "width": 599,
     "height": 844,
-    "alt": "Official artwork of a blue-haired swordsman and a winged girl. Capcom sold it as an art print in 2015.",
-    "caption": "Official artwork of a blue-haired swordsman and a winged girl. Capcom sold it as an art print in 2015.",
+    "alt": "Ryu holds his sword behind Nina in this official artwork, with a red dragon around them. Capcom sold it as an art print in 2015.",
+    "caption": "Ryu holds his sword behind Nina in this official artwork, with a red dragon around them. Capcom sold it as an art print in 2015.",
     "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -2357,7 +2396,9 @@
       "characters"
     ],
     "subjects": [
-      "Official artwork"
+      "Official artwork",
+      "Ryu",
+      "Nina"
     ]
   },
   {
@@ -2865,8 +2906,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "Ryu stands on a wooden pier. The compass in the corner is marked 360°.",
-    "caption": "Ryu stands on a wooden pier. The compass in the corner is marked 360°.",
+    "alt": "Ryu stands on a wooden pier with Ershin and Scias. The compass is marked 360°. The gallery does not name the place.",
+    "caption": "Ryu stands on a wooden pier with Ershin and Scias. The compass is marked 360°. The gallery does not name the place.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -2877,7 +2918,9 @@
     ],
     "subjects": [
       "Ryu",
-      "Compass"
+      "Compass",
+      "Ershin",
+      "Scias"
     ]
   },
   {
@@ -2885,16 +2928,16 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/maps/index.md",
     "section": "40990",
-    "title": "Tower balcony with a 90° marker",
+    "title": "Wyndia castle ramparts",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0241.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "The party stands on a stone balcony beside large sails. The compass here is marked 90°.",
-    "caption": "The party stands on a stone balcony beside large sails. The compass here is marked 90°.",
+    "alt": "Cray, Ryu and Nina stand on the castle ramparts at Wyndia, beside the sails of a windmill. The compass is marked 90°.",
+    "caption": "Cray, Ryu and Nina stand on the castle ramparts at Wyndia, beside the sails of a windmill. The compass is marked 90°.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 22 of the Breath of Fire IV playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -2905,7 +2948,8 @@
       "Ryu",
       "Nina",
       "Cray",
-      "Compass"
+      "Compass",
+      "Wyndia"
     ]
   },
   {
@@ -2913,16 +2957,16 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/releases/history.md",
     "section": "40321",
-    "title": "NOW PRINTING portrait box",
+    "title": "Marlok's house",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-084.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 145,
     "height": 105,
-    "alt": "The portrait box beside the Japanese dialogue says NOW PRINTING instead of showing a face. The gallery does not identify the build.",
-    "caption": "The portrait box beside the Japanese dialogue says NOW PRINTING instead of showing a face. The gallery does not identify the build.",
+    "alt": "In Marlok's house, the line asks where 姉さま (big sister) was taken. The portrait box says NOW PRINTING instead of showing a face.",
+    "caption": "In Marlok's house, the line asks where 姉さま (big sister) was taken. The portrait box says NOW PRINTING instead of showing a face.",
     "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 14 of the Breath of Fire IV playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -2931,7 +2975,8 @@
     ],
     "subjects": [
       "Portrait",
-      "Dialogue"
+      "Dialogue",
+      "Marlok's house"
     ]
   },
   {
@@ -3163,16 +3208,16 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/masters/index.md",
     "section": "41603",
-    "title": "A combo goal",
+    "title": "Rwolf sets a combo goal",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 145,
     "height": 105,
-    "alt": "The Japanese dialogue tells the party to aim for a combo of five hits or more next.",
-    "caption": "The Japanese dialogue tells the party to aim for a combo of five hits or more next.",
+    "alt": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
+    "caption": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
     "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -3181,7 +3226,8 @@
       "combat"
     ],
     "subjects": [
-      "Combo"
+      "Combo",
+      "Rwolf"
     ]
   },
   {
@@ -3223,8 +3269,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 181,
     "height": 131,
-    "alt": "Nina's portrait appears with the line ファイトです！ while light surrounds her allies.",
-    "caption": "Nina's portrait appears with the line ファイトです！ while light surrounds her allies.",
+    "alt": "Nina calls ファイトです！ while light surrounds her allies on a beach. スイミンクラブ is the enemy listed.",
+    "caption": "Nina calls ファイトです！ while light surrounds her allies on a beach. スイミンクラブ is the enemy listed.",
     "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3235,7 +3281,8 @@
       "combat"
     ],
     "subjects": [
-      "Nina"
+      "Nina",
+      "スイミンクラブ"
     ]
   },
   {
@@ -3276,8 +3323,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 181,
     "height": 131,
-    "alt": "An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
-    "caption": "An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
+    "alt": "Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
+    "caption": "Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
     "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3509,8 +3556,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 575,
     "height": 815,
-    "alt": "Fou-Lu stands beside a large blue beast.",
-    "caption": "Fou-Lu stands beside a large blue beast.",
+    "alt": "Fou-Lu stands beside Won-qu, his large blue beast.",
+    "caption": "Fou-Lu stands beside Won-qu, his large blue beast.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3520,7 +3567,8 @@
       "characters"
     ],
     "subjects": [
-      "Fou-Lu"
+      "Fou-Lu",
+      "Won-qu"
     ]
   },
   {
@@ -3658,16 +3706,16 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Forest artwork",
+    "title": "Forest Creature Concept Art",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 1024,
     "height": 768,
-    "alt": "Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.",
-    "caption": "Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.",
+    "alt": "Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.",
+    "caption": "Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
-    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -3675,7 +3723,10 @@
       "locations"
     ],
     "subjects": [
-      "Forest artwork"
+      "Forest artwork",
+      "Ryu",
+      "Nina",
+      "Forest Creature"
     ]
   },
   {
@@ -3683,16 +3734,16 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Sand artwork",
+    "title": "Sand Worm",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-junar.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 476,
     "height": 356,
-    "alt": "A huge creature bursts out of the sand.",
-    "caption": "A huge creature bursts out of the sand.",
+    "alt": "A Sand Worm bursts out of the sand beside a small sailing craft.",
+    "caption": "A Sand Worm bursts out of the sand beside a small sailing craft.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
-    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -3700,7 +3751,8 @@
       "locations"
     ],
     "subjects": [
-      "Sand artwork"
+      "Sand artwork",
+      "Sand Worm"
     ]
   },
   {
@@ -3708,16 +3760,16 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Sea artwork",
+    "title": "Creature Concept Art",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nosto.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 334,
     "height": 476,
-    "alt": "A tall creature rises above the water while two figures watch from the rocks.",
-    "caption": "A tall creature rises above the water while two figures watch from the rocks.",
+    "alt": "A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.",
+    "caption": "A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
-    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -3725,7 +3777,8 @@
       "locations"
     ],
     "subjects": [
-      "Sea artwork"
+      "Sea artwork",
+      "Creature Concept Art"
     ]
   },
   {
@@ -3733,14 +3786,14 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Ship artwork",
+    "title": "Untitled ship drawing",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ship.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 192,
     "height": 244,
-    "alt": "This drawing shows a sailing ship.",
-    "caption": "This drawing shows a sailing ship.",
+    "alt": "This drawing of a sailing ship has no title at RPGFan, so the ship is not identified.",
+    "caption": "This drawing of a sailing ship has no title at RPGFan, so the ship is not identified.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3758,14 +3811,14 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Cannon artwork",
+    "title": "Untitled cannon drawing",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-07.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 517,
     "height": 700,
-    "alt": "A huge cannon points up from behind a gate and walls.",
-    "caption": "A huge cannon points up from behind a gate and walls.",
+    "alt": "A huge cannon points up from behind a gate and walls. The drawing has no title at RPGFan.",
+    "caption": "A huge cannon points up from behind a gate and walls. The drawing has no title at RPGFan.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3783,14 +3836,14 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Town drawing in red",
+    "title": "Untitled town drawing in red and brown",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town1.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 366,
     "height": 251,
-    "alt": "This town drawing uses red and brown.",
-    "caption": "This town drawing uses red and brown.",
+    "alt": "This town drawing in red and brown has no title at RPGFan, so the town is not identified.",
+    "caption": "This town drawing in red and brown has no title at RPGFan, so the town is not identified.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3808,14 +3861,14 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Town drawing with stone walls",
+    "title": "Untitled town drawing in gray stone",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town2.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 366,
     "height": 251,
-    "alt": "Stone buildings are packed together in this town drawing.",
-    "caption": "Stone buildings are packed together in this town drawing.",
+    "alt": "This town drawing in gray stone has no title at RPGFan, so the town is not identified.",
+    "caption": "This town drawing in gray stone has no title at RPGFan, so the town is not identified.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3833,14 +3886,14 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Town drawing in blue",
+    "title": "Untitled town drawing in blue",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town3.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 366,
     "height": 251,
-    "alt": "This town drawing in blue has a tall tower.",
-    "caption": "This town drawing in blue has a tall tower.",
+    "alt": "This town drawing in blue has no title at RPGFan, so the town is not identified.",
+    "caption": "This town drawing in blue has no title at RPGFan, so the town is not identified.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3858,14 +3911,14 @@
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
     "section": "40004",
-    "title": "Town drawing with greenery",
+    "title": "Untitled town drawing in green",
     "kind": "official-artwork",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town4.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 366,
     "height": 251,
-    "alt": "Trees and grass surround the houses in this town drawing.",
-    "caption": "Trees and grass surround the houses in this town drawing.",
+    "alt": "This town drawing in green has no title at RPGFan, so the town is not identified.",
+    "caption": "This town drawing in green has no title at RPGFan, so the town is not identified.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -3962,16 +4015,16 @@
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/index.md",
     "section": "51205",
-    "title": "Bird-like enemy",
+    "title": "Mama Nugget",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-029.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 321,
     "height": 242,
-    "alt": "A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.",
-    "caption": "A large bird-like creature appears beside an industrial passage. Its name is not identified by the gallery.",
+    "alt": "A Mama Nugget stands on the rails in a tunnel, with its babies behind it.",
+    "caption": "A Mama Nugget stands on the rails in a tunnel, with its babies behind it.",
     "version": "Dragon Quarter gallery image; capture region and revision unidentified",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 3 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -3979,7 +4032,8 @@
       "enemies"
     ],
     "subjects": [
-      "Bird-like creature"
+      "Bird-like creature",
+      "Mama Nugget"
     ]
   },
   {
@@ -4015,16 +4069,16 @@
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/index.md",
     "section": "51205",
-    "title": "Enemies on the field",
+    "title": "Lil' Lantern Bats",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-026.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 321,
     "height": 242,
-    "alt": "Ryu faces a group of bat-like enemies while the local map remains visible.",
-    "caption": "Ryu faces a group of bat-like enemies while the local map remains visible.",
+    "alt": "Ryu faces a swarm of Lil' Lantern Bats. The small map reads -1049.0M.",
+    "caption": "Ryu faces a swarm of Lil' Lantern Bats. The small map reads -1049.0M.",
     "version": "Dragon Quarter gallery image; capture region and revision unidentified",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 3 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -4036,7 +4090,8 @@
     "subjects": [
       "Ryu",
       "Bat-like enemies",
-      "Local map"
+      "Local map",
+      "Lil' Lantern Bats"
     ]
   },
   {
@@ -4098,16 +4153,16 @@
     "gameId": "bof5",
     "file": "games/bof5/docs/index.md",
     "section": "50000",
-    "title": "Lin and Nina in a corridor",
+    "title": "Lin and Nina at the EndSector station",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-022.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 321,
     "height": 242,
-    "alt": "Lin and Nina stand together in an industrial corridor.",
-    "caption": "Lin and Nina stand together in an industrial corridor.",
+    "alt": "Lin and Nina stand together on the lift train platform at EndSector.",
+    "caption": "Lin and Nina stand together on the lift train platform at EndSector.",
     "version": "Dragon Quarter gallery image; capture region and revision unidentified",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 7 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -4117,7 +4172,8 @@
     ],
     "subjects": [
       "Lin",
-      "Nina"
+      "Nina",
+      "EndSector"
     ]
   },
   {
@@ -4153,16 +4209,16 @@
     "gameId": "bof5",
     "file": "games/bof5/docs/maps/index.md",
     "section": "50900",
-    "title": "Layered industrial location",
+    "title": "EndSector Borough",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-014.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 320,
     "height": 248,
-    "alt": "Ryu overlooks stairs, platforms and lower passages on several levels.",
-    "caption": "Ryu overlooks stairs, platforms and lower passages on several levels.",
+    "alt": "Ryu looks over the wooden stairs and platforms of EndSector Borough.",
+    "caption": "Ryu looks over the wooden stairs and platforms of EndSector Borough.",
     "version": "Dragon Quarter gallery image; capture region and revision unidentified",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 7 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -4172,7 +4228,8 @@
     ],
     "subjects": [
       "Ryu",
-      "Industrial catwalks"
+      "Industrial catwalks",
+      "EndSector Borough"
     ]
   },
   {
@@ -4180,14 +4237,14 @@
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/index.md",
     "section": "51200",
-    "title": "Attack surrounded by flames",
+    "title": "Ryu in front of flames",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-07.jpg",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 512,
     "height": 448,
-    "alt": "A character raises a sword in front of a wall of flames. The D-Counter and small map stay on screen.",
-    "caption": "A character raises a sword in front of a wall of flames. The D-Counter and small map stay on screen.",
+    "alt": "Ryu raises his sword in front of a wall of flames. The small map reads -1992.0M.",
+    "caption": "Ryu raises his sword in front of a wall of flames. The small map reads -1992.0M.",
     "version": "Dragon Quarter gallery image; region and revision not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -4198,7 +4255,8 @@
     ],
     "subjects": [
       "D-Counter",
-      "Minimap"
+      "Minimap",
+      "Ryu"
     ]
   },
   {
@@ -4292,8 +4350,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 512,
     "height": 448,
-    "alt": "A bomb lies between enemies, and red marks appear above two of them.",
-    "caption": "A bomb lies between enemies, and red marks appear above two of them.",
+    "alt": "A bomb lies between armored enemies in a room with bunk beds, and red marks appear above two of them. The small map reads -1584.0M.",
+    "caption": "A bomb lies between armored enemies in a room with bunk beds, and red marks appear above two of them. The small map reads -1584.0M.",
     "version": "Dragon Quarter gallery image; region and revision not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -4346,8 +4404,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 512,
     "height": 448,
-    "alt": "Lin fires from a raised walkway at the enemies below.",
-    "caption": "Lin fires from a raised walkway at the enemies below.",
+    "alt": "Lin fires from a raised walkway at the enemies below. The small map reads -999M.",
+    "caption": "Lin fires from a raised walkway at the enemies below. The small map reads -999M.",
     "version": "Dragon Quarter gallery image; region and revision not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -4372,8 +4430,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
     "width": 321,
     "height": 242,
-    "alt": "Ryu swings a sword at an enemy while the small map stays on screen.",
-    "caption": "Ryu swings a sword at an enemy while the small map stays on screen.",
+    "alt": "Ryu swings his sword at an enemy that sits inside a barrel. The small map reads -1175.0M.",
+    "caption": "Ryu swings his sword at an enemy that sits inside a barrel. The small map reads -1175.0M.",
     "version": "Dragon Quarter gallery image; region and revision not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -4523,14 +4581,14 @@
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/index.md",
     "section": "51200",
-    "title": "Combo attack",
+    "title": "Combo attack with 舞散",
     "kind": "screenshot",
     "imageUrl": "https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg",
     "sourcePage": "https://www.4gamer.net/games/085/G008540/20160217110/",
     "width": 320,
     "height": 240,
-    "alt": "The combo bonus reads 20% as an attack lands.",
-    "caption": "The combo bonus reads 20% as an attack lands.",
+    "alt": "舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.",
+    "caption": "舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.",
     "version": "Japanese promotional image published February 17, 2016",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -4540,7 +4598,10 @@
       "combat"
     ],
     "subjects": [
-      "Combo"
+      "Combo",
+      "舞散",
+      "テラ＝ブレイク",
+      "円舞陣"
     ]
   },
   {
@@ -4548,16 +4609,16 @@
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/index.md",
     "section": "51200",
-    "title": "Nina facing a horned enemy",
+    "title": "Nina facing a Death Cow",
     "kind": "screenshot",
     "imageUrl": "https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg",
     "sourcePage": "https://www.4gamer.net/games/085/G008540/20160217110/",
     "width": 320,
     "height": 240,
-    "alt": "Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.",
-    "caption": "Nina faces a horned enemy. The menu lists LV1, LV2 and LV3 attacks.",
+    "alt": "Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.",
+    "caption": "Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.",
     "version": "Japanese promotional image published February 17, 2016",
-    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. Identified by comparison with part 8 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -4569,7 +4630,8 @@
       "Nina",
       "LV1 Attack",
       "LV2 Attack",
-      "LV3 Attack"
+      "LV3 Attack",
+      "Death Cow"
     ]
   },
   {

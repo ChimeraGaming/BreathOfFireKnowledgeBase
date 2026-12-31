@@ -3,17 +3,17 @@
 An enemy's drop rows, family, resistance tiers and event rules can matter as much as its HP. This chapter documents selected rules from the US PlayStation `SLUS-00422` source reconstruction at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It is not a complete bestiary or a retail playthrough.
 
 <!-- illustration:bof3-rpgfan-tankbot-multibot -->
-![TankBot and MultiBot face the party. The message at the top says that MultiBot defends.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-035.jpg)
+![Ryu, Nina and Rei fight TankBot and MultiBot. Ryu is in dragon form, and the message says that MultiBot defends.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-035.jpg)
 
-*TankBot and MultiBot face the party. The message at the top says that MultiBot defends.*
+*Ryu, Nina and Rei fight TankBot and MultiBot. Ryu is in dragon form, and the message says that MultiBot defends.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-tankbot-multibot -->
 
 <!-- illustration:bof3-rpgfan-goblins -->
-![A BossGbln and two Goblins face the party. Question marks fill their health bars.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-014.jpg)
+![Ryu, Teepo and Rei face a BossGbln and two Goblins on a forest road. Question marks fill the enemy health bars.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-014.jpg)
 
-*A BossGbln and two Goblins face the party. Question marks fill their health bars.*
+*Ryu, Teepo and Rei face a BossGbln and two Goblins on a forest road. Question marks fill the enemy health bars.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-goblins -->
@@ -35,11 +35,11 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof3-rpgfan-insector-dragnfly -->
 
 <!-- illustration:bof3-rpgfan-gisshan-charyb-scylla -->
-![Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg)
+![The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg)
 
-*Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.*
+*The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 13 of the Breath of Fire III playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-gisshan-charyb-scylla -->
 
 ## [31401] Finding the right reference

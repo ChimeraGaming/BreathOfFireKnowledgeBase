@@ -108,9 +108,9 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 <!-- /illustration:bof4-artwork-ursula -->
 
 <!-- illustration:bof4-artwork-foulu -->
-![Fou-Lu stands beside a large blue beast.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-04.jpg)
+![Fou-Lu stands beside Won-qu, his large blue beast.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-04.jpg)
 
-*Fou-Lu stands beside a large blue beast.*
+*Fou-Lu stands beside Won-qu, his large blue beast.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-foulu -->
@@ -158,75 +158,75 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 ## [40004] Creature and scenery artwork
 
 <!-- illustration:bof4-artwork-forest -->
-![Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg)
+![Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg)
 
-*Capcom artwork shows two figures in a forest beside a giant creature that looks like a tree.*
+*Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.*
 
-Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-forest -->
 
 <!-- illustration:bof4-artwork-sand -->
-![A huge creature bursts out of the sand.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-junar.jpg)
+![A Sand Worm bursts out of the sand beside a small sailing craft.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-junar.jpg)
 
-*A huge creature bursts out of the sand.*
+*A Sand Worm bursts out of the sand beside a small sailing craft.*
 
-Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-sand -->
 
 <!-- illustration:bof4-artwork-sea -->
-![A tall creature rises above the water while two figures watch from the rocks.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nosto.jpg)
+![A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nosto.jpg)
 
-*A tall creature rises above the water while two figures watch from the rocks.*
+*A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.*
 
-Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-sea -->
 
 <!-- illustration:bof4-artwork-ship -->
-![This drawing shows a sailing ship.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ship.gif)
+![This drawing of a sailing ship has no title at RPGFan, so the ship is not identified.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-ship.gif)
 
-*This drawing shows a sailing ship.*
+*This drawing of a sailing ship has no title at RPGFan, so the ship is not identified.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-ship -->
 
 <!-- illustration:bof4-artwork-cannon -->
-![A huge cannon points up from behind a gate and walls.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-07.jpg)
+![A huge cannon points up from behind a gate and walls. The drawing has no title at RPGFan.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-07.jpg)
 
-*A huge cannon points up from behind a gate and walls.*
+*A huge cannon points up from behind a gate and walls. The drawing has no title at RPGFan.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-cannon -->
 
 <!-- illustration:bof4-artwork-town-red -->
-![This town drawing uses red and brown.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town1.jpg)
+![This town drawing in red and brown has no title at RPGFan, so the town is not identified.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town1.jpg)
 
-*This town drawing uses red and brown.*
+*This town drawing in red and brown has no title at RPGFan, so the town is not identified.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-town-red -->
 
 <!-- illustration:bof4-artwork-town-stone -->
-![Stone buildings are packed together in this town drawing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town2.jpg)
+![This town drawing in gray stone has no title at RPGFan, so the town is not identified.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town2.jpg)
 
-*Stone buildings are packed together in this town drawing.*
+*This town drawing in gray stone has no title at RPGFan, so the town is not identified.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-town-stone -->
 
 <!-- illustration:bof4-artwork-town-blue -->
-![This town drawing in blue has a tall tower.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town3.jpg)
+![This town drawing in blue has no title at RPGFan, so the town is not identified.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town3.jpg)
 
-*This town drawing in blue has a tall tower.*
+*This town drawing in blue has no title at RPGFan, so the town is not identified.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-town-blue -->
 
 <!-- illustration:bof4-artwork-town-green -->
-![Trees and grass surround the houses in this town drawing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town4.jpg)
+![This town drawing in green has no title at RPGFan, so the town is not identified.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-town4.jpg)
 
-*Trees and grass surround the houses in this town drawing.*
+*This town drawing in green has no title at RPGFan, so the town is not identified.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-town-green -->
 
-RPGFan does not title these drawings, so the captions describe only what is visible.
+RPGFan does not title these drawings. Where a drawing also appears in the [Creative Uncut gallery](https://www.creativeuncut.com/art_breath-of-fire-4_b.html), the caption uses the title given there.

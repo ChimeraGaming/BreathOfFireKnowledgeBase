@@ -3,11 +3,11 @@
 Technical documentation and source references for Breath of Fire V: Dragon Quarter. Current notes cover the PlayStation 2 game, existing native-port research, archives, text, saved state and community tools.
 
 <!-- illustration:bof5-rpgfan-party-corridor -->
-![Lin and Nina stand together in an industrial corridor.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-022.jpg)
+![Lin and Nina stand together on the lift train platform at EndSector.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-022.jpg)
 
-*Lin and Nina stand together in an industrial corridor.*
+*Lin and Nina stand together on the lift train platform at EndSector.*
 
-Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+Dragon Quarter gallery image; capture region and revision unidentified. Capcom (game imagery); RPGFan (gallery publication and host). Mike Salbato is named on the media index; individual screenshot capture credit is not established. Identified by comparison with part 7 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-party-corridor -->
 
 <!-- illustration:bof5-capcom-scene-tutorial-girl -->
