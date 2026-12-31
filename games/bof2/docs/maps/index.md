@@ -100,7 +100,7 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 
 ## [20990] World and location maps
 
-The Video Game Atlas has 33 maps for the SNES game, made by Tropicon. The links open the full images. Not every room has been compared with the game. JonLeung also made a [chart of shaman unions](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-ShamanUnisons.png). [Map list at VGMaps](https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII).
+The Video Game Atlas has 33 maps for the SNES game, made by Tropicon. The links open the full images. Not every room has been compared with the game. JonLeung also made a [Shaman Unisons chart](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-ShamanUnisons.png). [Map list at VGMaps](https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII).
 
 <!-- illustration:bof2-vgmaps-township -->
 ![Several outdoor views of TownShip are shown with separate drawings of its rooms.](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-Township.png)

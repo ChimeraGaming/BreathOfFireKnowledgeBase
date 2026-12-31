@@ -101,7 +101,7 @@
   },
   {
     "id": "bof2-almar-residents",
-    "name": "TownShip residents guide",
+    "name": "All the TownShip Residents & how to get them",
     "author": "Almar (Almar's Guides)",
     "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
     "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
@@ -132,7 +132,7 @@
   },
   {
     "id": "bof2-almar-shamans",
-    "name": "Shaman locations guide",
+    "name": "Shamans and How to Locate Them (Breath of Fire 2)",
     "author": "Almar (Almar's Guides)",
     "originalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
     "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
@@ -163,7 +163,7 @@
   },
   {
     "id": "bof2-rpgfan-gallery",
-    "name": "RPGFan Breath of Fire II screenshots",
+    "name": "Breath of Fire II Screenshots",
     "author": "Capcom (game images); RPGFan (gallery)",
     "originalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "canonicalUrl": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
@@ -225,7 +225,7 @@
   },
   {
     "id": "bof2-rrpg-community",
-    "name": "TownShip building styles",
+    "name": "共同体 (TownShip building styles)",
     "author": "RRPG",
     "originalUrl": "https://rrpg.jp/breath_of_fire_2/community.html",
     "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/community.html",
@@ -255,7 +255,7 @@
   },
   {
     "id": "bof2-rrpg-residents",
-    "name": "TownShip resident list",
+    "name": "住民の勧誘 (TownShip resident list)",
     "author": "RRPG",
     "originalUrl": "https://rrpg.jp/breath_of_fire_2/residents.html",
     "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/residents.html",
@@ -285,7 +285,7 @@
   },
   {
     "id": "bof2-rrpg-cooking",
-    "name": "TownShip cooking recipes",
+    "name": "料理 (TownShip cooking recipes)",
     "author": "RRPG",
     "originalUrl": "https://rrpg.jp/breath_of_fire_2/cooking.html",
     "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/cooking.html",
@@ -315,7 +315,7 @@
   },
   {
     "id": "bof2-gesato-guide",
-    "name": "Breath of Fire II tips and leveling places",
+    "name": "ブレスオブファイア2 使命の子 / 攻略 (tips and leveling places)",
     "author": "ゲームの里 (Game no Sato)",
     "originalUrl": "https://gesato.com/sfc/bof2/kouryaku.html",
     "canonicalUrl": "https://gesato.com/sfc/bof2/kouryaku.html",
@@ -345,7 +345,7 @@
   },
   {
     "id": "bof2-oteage-walkthrough",
-    "name": "Breath of Fire II story walkthrough",
+    "name": "ブレスオブファイア２ 攻略 [Breath Of Fire 2] (story walkthrough)",
     "author": "retro.oteage.net",
     "originalUrl": "https://retro.oteage.net/Games/SupFam/bof2.htm",
     "canonicalUrl": "https://retro.oteage.net/Games/SupFam/bof2.htm",
@@ -406,7 +406,7 @@
   },
   {
     "id": "bof2-pu2014-gba-diary",
-    "name": "Breath of Fire II GBA play diary, part 1",
+    "name": "BOF2_プレイ日記01_始める前に (GBA play diary, part 1)",
     "author": "ぷ (blog author)",
     "originalUrl": "https://ameblo.jp/pu2014/entry-11928931531.html",
     "canonicalUrl": "https://ameblo.jp/pu2014/entry-11928931531.html",
@@ -448,7 +448,7 @@
     "platforms": [
       "SNES"
     ],
-    "description": "Thirty-three maps of the world, towns and dungeons, plus a chart of shaman unions.",
+    "description": "Thirty-three maps of the world, towns and dungeons, plus a Shaman Unisons chart.",
     "verification": "partial",
     "status": "Accessible web page",
     "lastUpdate": null,
@@ -468,7 +468,7 @@
   },
   {
     "id": "bof2-localization-interview",
-    "name": "Interview on the localization of Breath of Fire II",
+    "name": "The Localization of Breath of Fire II - An interview with former Capcom USA employees Chris Kramer and Justin Berenbaum",
     "author": "Chris Kramer and Justin Berenbaum (interviewed); Dragnier (interviewer)",
     "originalUrl": "https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/",
     "canonicalUrl": "https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/",
@@ -499,7 +499,7 @@
   },
   {
     "id": "bof2-legends-localization",
-    "name": "Breath of Fire II localization review",
+    "name": "Breath of Fire II (Super NES) Localization Review",
     "author": "Legends of Localization",
     "originalUrl": "https://legendsoflocalization.com/articles/bof2-localization-review/",
     "canonicalUrl": "https://legendsoflocalization.com/articles/bof2-localization-review/",
@@ -530,7 +530,7 @@
   },
   {
     "id": "bof2-ferri-design-doc",
-    "name": "Breath of Fire 2 design document translation",
+    "name": "Breath of Fire 2 (design document translation)",
     "author": "Nicholas Ferri",
     "originalUrl": "https://nicholasferri.com/bof2",
     "canonicalUrl": "https://nicholasferri.com/bof2",
@@ -560,7 +560,7 @@
   },
   {
     "id": "bof2-dragnier-album",
-    "name": "Breath of Fire II album booklet translation",
+    "name": "Breath of Fire II: Shimei no Ko (album)",
     "author": "Odjn Ryu; Dragnier",
     "originalUrl": "https://www.dragnier.net/breath-of-fire-series/merchandise/soundtracks/breath-of-fire-ii-shimei-no-ko-album/",
     "canonicalUrl": "https://www.dragnier.net/breath-of-fire-series/merchandise/soundtracks/breath-of-fire-ii-shimei-no-ko-album/",
@@ -590,7 +590,7 @@
   },
   {
     "id": "bof2-dragnier-release-info",
-    "name": "Breath of Fire II release list",
+    "name": "Breath of Fire II Release Info",
     "author": "Odjn Ryu; Dragnier",
     "originalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-release-info/",
     "canonicalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-release-info/",
@@ -620,7 +620,7 @@
   },
   {
     "id": "bof2-dragnier-hints",
-    "name": "Breath of Fire II tips for new players",
+    "name": "Breath of Fire II Hints & Tips",
     "author": "Odjn Ryu; Dragnier",
     "originalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-guides/breath-of-fire-ii-hints-tips/",
     "canonicalUrl": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-guides/breath-of-fire-ii-hints-tips/",
@@ -650,7 +650,7 @@
   },
   {
     "id": "bof2-almars-index",
-    "name": "Almar's Breath of Fire II guide index",
+    "name": "Breath of Fire 2 Guides and Walkthroughs",
     "author": "Almar's Guides",
     "originalUrl": "https://www.almarsguides.com/retro/walkthroughs/snes/games/BreathofFire2/",
     "canonicalUrl": "https://www.almarsguides.com/retro/walkthroughs/snes/games/BreathofFire2/",
@@ -680,7 +680,7 @@
   },
   {
     "id": "bof2-tas-glitchless",
-    "name": "Breath of Fire II best ending tool-assisted run",
+    "name": "Xujhan's SNES Breath of Fire II \"best ending, glitchless\" in 4:44:37.64",
     "author": "Xujhan; TASVideos",
     "originalUrl": "https://tasvideos.org/6821S",
     "canonicalUrl": "https://tasvideos.org/6821S",
