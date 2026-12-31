@@ -1020,5 +1020,129 @@
     "evidence": [
       "https://www.originalsoundversion.com/a-very-special-gift-the-breath-of-fire-original-soundtrack-special-box-review/"
     ]
+  },
+  {
+    "id": "bof1-gameswelt-review",
+    "name": "Breath of Fire - Test (German review)",
+    "author": "Sascha Szopko; Gameswelt",
+    "originalUrl": "https://www.gameswelt.de/breath-of-fire/test/breath-of-fire-3531",
+    "canonicalUrl": "https://www.gameswelt.de/breath-of-fire/test/breath-of-fire-3531",
+    "category": "Contemporary review",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A German review of the Game Boy Advance version from its release period.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2002-05-15",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameswelt.de/breath-of-fire/test/breath-of-fire-3531",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gameswelt.de/breath-of-fire/test/breath-of-fire-3531"
+    ]
+  },
+  {
+    "id": "series-gamevicio-history",
+    "name": "A história da série - Breath of Fire (series history in Portuguese)",
+    "author": "GameVicio",
+    "originalUrl": "https://www.gamevicio.com/noticias/2010/06/a-historia-da-serie-breath-of-fire/",
+    "canonicalUrl": "https://www.gamevicio.com/noticias/2010/06/a-historia-da-serie-breath-of-fire/",
+    "category": "Series history",
+    "versions": [
+      "Series overview"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "A Portuguese article about the history of the series.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-06-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamevicio.com/noticias/2010/06/a-historia-da-serie-breath-of-fire/",
+    "limitations": [
+      "Its dates and claims were not checked.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gamevicio.com/noticias/2010/06/a-historia-da-serie-breath-of-fire/"
+    ]
+  },
+  {
+    "id": "series-avocado-history",
+    "name": "Franchise Festival #114: Breath of Fire",
+    "author": "The Avocado",
+    "originalUrl": "https://the-avocado.org/2021/12/17/franchise-festival-114-breath-of-fire/",
+    "canonicalUrl": "https://the-avocado.org/2021/12/17/franchise-festival-114-breath-of-fire/",
+    "category": "Series history",
+    "versions": [
+      "Series overview"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "A long article on the background and games of the series.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2021-12-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://the-avocado.org/2021/12/17/franchise-festival-114-breath-of-fire/",
+    "limitations": [
+      "Its dates and claims were not checked.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://the-avocado.org/2021/12/17/franchise-festival-114-breath-of-fire/"
+    ]
+  },
+  {
+    "id": "series-nintendolife-30-years",
+    "name": "Anniversary: Capcom's Breath Of Fire Series Is 30 Years Old, And We Miss It",
+    "author": "Alana Hagues; Nintendo Life",
+    "originalUrl": "https://www.nintendolife.com/news/2023/04/anniversary-capcoms-breath-of-fire-series-is-30-years-old-and-we-miss-it",
+    "canonicalUrl": "https://www.nintendolife.com/news/2023/04/anniversary-capcoms-breath-of-fire-series-is-30-years-old-and-we-miss-it",
+    "category": "Series history",
+    "versions": [
+      "Series overview"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "An article marking 30 years since the first game came out in Japan.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-04-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendolife.com/news/2023/04/anniversary-capcoms-breath-of-fire-series-is-30-years-old-and-we-miss-it",
+    "limitations": [
+      "Opinions belong to the writer.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.nintendolife.com/news/2023/04/anniversary-capcoms-breath-of-fire-series-is-30-years-old-and-we-miss-it"
+    ]
   }
 ]

@@ -6,6 +6,14 @@ Camp recovery, paid inn recovery, scripted rests and field spells have separate 
 
 ## [31121] Three recovery paths
 
+<!-- illustration:bof3-rpgfan-camp -->
+![The party gathers around a campfire beside a tent.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-025.jpg)
+
+*The party gathers around a campfire beside a tent.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-camp -->
+
 | Inspected helper | Camp `Shop_RestoreParty(0)` | Inn `Shop_RestoreParty(1)` | `Char_RebuildPartyStats` |
 | --- | --- | --- | --- |
 | Persistent records visited | Eight slots, no joined test | Eight slots, no joined test | Eight slots, only records with party flag bit 0 |
@@ -111,4 +119,3 @@ Still open: every bed/script caller, complete camp exceptions, field-effect targ
 [lapierre]: https://www.geocities.ws/gillou.geo/Bof3Walk.html
 [ash]: https://revolutionarena.com/english/breath-of-fire-iii-complete-walkthrough-step-by-step-guide/
 [itemIds]: https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/item.h#L334-L342
-

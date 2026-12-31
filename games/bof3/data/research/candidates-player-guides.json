@@ -38,5 +38,21 @@
     "statusCode": 403,
     "reason": "The site refused an automated request, so this guide was not read or added.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.spaziogames.it/recensioni/Breath-of-Fire-III-236135",
+    "canonicalUrl": "https://www.spaziogames.it/recensioni/Breath-of-Fire-III-236135",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this Italian review was not read or added.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.juegomania.org/psone/231/breath-of-fire-iii-psone-231",
+    "canonicalUrl": "https://www.juegomania.org/psone/231/breath-of-fire-iii-psone-231",
+    "result": "Opened, not added",
+    "statusCode": 200,
+    "reason": "The page has one short Spanish tip about the dragon genes and mainly promotes playing the game in a browser on another site.",
+    "checkedOn": "2026-12-31"
   }
 ]

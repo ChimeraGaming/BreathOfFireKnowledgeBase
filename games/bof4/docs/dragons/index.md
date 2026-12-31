@@ -26,6 +26,14 @@ The same source lists form actions 211 through 224. Red Herring's [internal-orde
 
 Red Herring identifies eight-byte spell-table entries at file offset `0x1C32C` in `BIN/BATTLE/BTLCOMD.EMI`. The corresponding table occurs at different offsets in BWORLD containers: the note gives `0x7232C` for `AREAB000.EMI` and `0x7032C` for `AREAB001.EMI`. A RAM address, a form ID and a container offset are different coordinates. [Original table locations][forms].
 
+<!-- illustration:bof4-rpgfan-foulu-magic -->
+![A Japanese battle list has 地破土 selected. The text above it says single-target earth magic, CL2. The last entry, 変身かいじょ, ends the transformation.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0168.gif)
+
+*A Japanese battle list has 地破土 selected. The text above it says single-target earth magic, CL2. The last entry, 変身かいじょ, ends the transformation.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-foulu-magic -->
+
 The note says that the first dragon spell is locked before Chapter 3. Its printed instructions show a chapter-flag byte reader, a bit-index mask of 7, extraction of one bit, and `sltiu ... ,1` producing one when the returned low byte is zero. That fragment does not include every caller argument or a complete spell-table layout; the broad chapter interpretation remains Red Herring's annotation. [Pre-Chapter 3 instructions][chapter].
 
 ## [41504] Japanese names and progression reports

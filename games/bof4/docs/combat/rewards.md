@@ -8,6 +8,14 @@ Red Herring's note does not separately identify a revision; its locators and cla
 
 plaught-armor describes the battle-file entry loaded at `0x801F5800` as `0xA0` bytes of formations followed by `0x108`-byte enemy definitions. Selected definition fields are u16 Zenny at `+0x10`, u16 EXP at `+0x12` and u32 HP at `+0x28`. This definition stride differs from the [live enemy combatant](decisions.md#41221).
 
+<!-- illustration:bof4-rpgfan-enemy-data -->
+![The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0223.gif)
+
+*The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-enemy-data -->
+
 A won battle leaves u32 EXP at `0x8011DF48` and u32 Zenny at `0x8011DF4C`. Those are totals, rather than the amount already credited to each character or the saved party balance. [Battle rewards and formation loading][battle].
 
 ## [41292] Shared probability table

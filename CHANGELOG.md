@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.14 - 2026-12-31
+
+- Added 24 RPGFan screenshots for III and IV, covering enemies, fishing, menus, combos, skills and masters.
+- Added 21 guides, reviews and articles, including German, Italian, Portuguese and Polish pages.
+
 ## 0.3.13 - 2026-12-31
 
 - Added a site icon for browser tabs and bookmarks.

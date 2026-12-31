@@ -10,6 +10,14 @@ The master note does not separately identify a revision; that scope remains dist
 
 Character records begin at `0x8011A94C`, stride `0x98`; current master is u8 record `+0x84`, with zero meaning none. The source's master IDs run from 1 through 12. The tracker finds current pupils through six record indices at `0x8011AD88`, keeping the first pupil it finds for each master. That list is separate from the [battle-order list](../combat/combos.md#41285).
 
+<!-- illustration:bof4-rpgfan-una-apprentice -->
+![The Japanese screen asks which party member should study under ウナ (Una). Each current master is listed below the member name.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0198.gif)
+
+*The Japanese screen asks which party member should study under ウナ (Una). Each current master is listed below the member name.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-una-apprentice -->
+
 Red Herring's Lyta prerequisite fragment at RAM `0x801F0D28`, `AREAS011.EMI +0xC6D28`, loads a record's master byte and compares it with Gyosil ID 6. The fragment and note identify that check; they do not provide a complete enrollment or party-scanning control flow. [Original prerequisite note][notes]; [record/pupil readers][tracker]; [shared record constants][game].
 
 ## [41602] Meeting bits and next-reward bytes
@@ -23,6 +31,14 @@ The source comments identify a visit dispatcher at `0x800F8A30` and a first-talk
 ## [41603] Requirement counters have different shapes
 
 The [Fairy Village reference](../fairy-village/index.md) follows crop workers at the same documented faerie-record base while keeping those production rules separate from this population-count reader.
+
+<!-- illustration:bof4-rpgfan-master-combo-goal -->
+![The Japanese dialogue tells the party to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
+
+*The Japanese dialogue tells the party to aim for a combo of five hits or more next.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-master-combo-goal -->
 
 These are the tracker mappings and read widths, not a declaration that every field has the same native update path:
 
@@ -47,6 +63,14 @@ The Ryu-level read is wider than the u8 field used by the [selected save readers
 ## [41604] Milestones, reward references and provenance
 
 Red Herring locates master milestone/reward data in the corresponding AREA files. Its reward-table description is 24 bytes per master: up to four two-byte reward references followed by sixteen bytes described as addresses, whose roles remain unexplained. The note's tentative shared RAM location must not be generalized into a revision-independent callback table.
+
+<!-- illustration:bof4-rpgfan-una-lesson -->
+![The Japanese dialogue offers to teach Ryu 全力.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0201.gif)
+
+*The Japanese dialogue offers to teach Ryu 全力.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-una-lesson -->
 
 For example, it locates Momo's milestones at `AREAS002.EMI +0x89160` and explicitly credits **Tony H** for that location. That exact upstream credit is retained without expanding the name into an unverified identity. The same note places Momo's reward table at `+0x8A6A8`. Milestone element widths and all trailing address roles are not established by those offsets alone. [Master note and footnote][notes].
 

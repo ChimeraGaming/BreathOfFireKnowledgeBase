@@ -69,6 +69,14 @@ Later level or story rewards are separate from these templates. For a localized 
 
 The US level-up routine supports levels through 99. It reads a separate growth row for each gained level, applies all six master modifiers, and attempts both ability rewards in that row. Natural Power/Defense gains share a byte; Agility/Intelligence gains share another. The high and low nibbles hold separate gains, rather than a single combined statistic. [Source: `LevelGrowth`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/character.h), [`Char_ApplyLevelUps`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c).
 
+<!-- illustration:bof3-rpgfan-japanese-equipment -->
+![The Japanese equipment screen lists Ryu's 攻撃, 防御, 賢さ and 素早さ above six equipped items.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-041.jpg)
+
+*The Japanese equipment screen lists Ryu's 攻撃, 防御, 賢さ and 素早さ above six equipped items.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-japanese-equipment -->
+
 Each level's adjusted gain bottoms out at zero, and each resulting base statistic caps at 999. The [master table](../masters/index.md#31602) gives the modifiers. Joining a master does not retroactively change levels already gained.
 
 The current stat block is rebuilt from the permanent base, then weapon, armor, accessories and active master effects are applied. Weapon weight subtracts from Agility before weapon-specific bonuses. An equipment change can therefore alter [turn order and EX eligibility](../combat/index.md#31201) as well as attack power. See [31300 Equipment and Items](../master-index.md#31300). Sources: [`Char_RebuildStats`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c), [`Char_ApplyWeapon`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c).

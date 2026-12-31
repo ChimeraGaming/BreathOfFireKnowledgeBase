@@ -14,6 +14,38 @@ When the chain breaks, `0x801CE2B0` resets combo state. Round end at `0x801D11C8
 
 The substitution cycle is fire, wind, water, earth, then fire again. Both spells need a recognized combo level and the second must be the next element in that cycle. Reversing two elements is not the same recipe.
 
+<!-- illustration:bof4-rpgfan-fire-combo -->
+![The 火 (fire) emblem appears at the lower left. The combo counter reads 13 hits, with 3123 damage.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0160.gif)
+
+*The 火 (fire) emblem appears at the lower left. The combo counter reads 13 hits, with 3123 damage.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-fire-combo -->
+
+<!-- illustration:bof4-rpgfan-wind-combo -->
+![The 風 (wind) emblem appears at the lower left. The combo counter reads 5 hits, with 1185 damage.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0161.gif)
+
+*The 風 (wind) emblem appears at the lower left. The combo counter reads 5 hits, with 1185 damage.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-wind-combo -->
+
+<!-- illustration:bof4-rpgfan-water-combo -->
+![The 水 (water) emblem appears at the lower left. The combo counter reads 1 hit, with 305 damage.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0162.gif)
+
+*The 水 (water) emblem appears at the lower left. The combo counter reads 1 hit, with 305 damage.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-water-combo -->
+
+<!-- illustration:bof4-rpgfan-earth-combo -->
+![The 土 (earth) emblem appears at the lower left. The combo counter reads 2 hits, with 314 damage.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0163.gif)
+
+*The 土 (earth) emblem appears at the lower left. The combo counter reads 2 hits, with 314 damage.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-earth-combo -->
+
 | Earlier element | Following element | Result ID group |
 | --- | --- | --- |
 | Fire | Wind | 13 through 16 |

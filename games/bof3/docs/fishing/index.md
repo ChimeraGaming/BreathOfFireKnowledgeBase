@@ -10,6 +10,22 @@ Fishing provides usable fish, barter goods and a score used by the master Giotto
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-manillo-catch -->
 
+<!-- illustration:bof3-rpgfan-coin-lure -->
+![Coin is shown as the lure on the fishing panel while fish shadows move in the water.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-022.jpg)
+
+*Coin is shown as the lure on the fishing panel while fish shadows move in the water.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-coin-lure -->
+
+<!-- illustration:bof3-rpgfan-bigmouth-catch -->
+![The Japanese catch record shows ビッグマウス at 23 cm and 200 points.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-042.jpg)
+
+*The Japanese catch record shows ビッグマウス at 23 cm and 200 points.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-bigmouth-catch -->
+
 The [source mechanics](mechanics.md) cover rods, casting, lure techniques, bite checks, stamina, failures and spawning.
 
 ## [31701] Getting started

@@ -54,5 +54,21 @@
     "statusCode": 403,
     "reason": "The site refused an automated request, so this page was not read in this check.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://www.spaziogames.it/recensioni/Breath-Of-Fire-IV-238676",
+    "canonicalUrl": "https://www.spaziogames.it/recensioni/Breath-Of-Fire-IV-238676",
+    "result": "Automated access refused",
+    "statusCode": 403,
+    "reason": "The site refused an automated request, so this Italian review was not read or added.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "originalUrl": "https://criticalhits.com.br/dicas/breath-of-fire-iv-cheats-codigos-dicas-e-desbloqueaveis/",
+    "canonicalUrl": "https://criticalhits.com.br/dicas/breath-of-fire-iv-cheats-codigos-dicas-e-desbloqueaveis/",
+    "result": "Opened, not added",
+    "statusCode": 200,
+    "reason": "The Portuguese page has one battle tip and little else about the game.",
+    "checkedOn": "2026-12-31"
   }
 ]

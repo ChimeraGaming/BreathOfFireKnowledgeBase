@@ -10,6 +10,14 @@ Ryu uses Accession to combine genes and select a dragon form. This chapter separ
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-dragon-egg-gang -->
 
+<!-- illustration:bof3-rpgfan-dragon-tankbot -->
+![With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-036.jpg)
+
+*With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-dragon-tankbot -->
+
 ## [31501] Using Accession
 
 Select up to three acquired genes. The chosen genes determine the initial AP cost and resulting form. Maintenance consumes AP on later eligible turns. The inspected US round-end routine rounds half the initial cost upward and skips the new-form step; see [AP costs and maintenance](selection.md#31521) for its exact payment and reversion conditions. [Japanese player reference](https://rrpg.jp/breath_of_fire_3/dragon.html).

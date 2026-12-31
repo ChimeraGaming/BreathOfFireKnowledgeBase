@@ -503,5 +503,222 @@
     "evidence": [
       "https://rrpg.jp/breath_of_fire_3/treasure.html"
     ]
+  },
+  {
+    "id": "bof3-gameswelt-review",
+    "name": "Breath of Fire III - Test (German review)",
+    "author": "Sven Mittag; Gameswelt",
+    "originalUrl": "https://www.gameswelt.de/breath-of-fire-iii/test/breath-of-fire-iii-1147",
+    "canonicalUrl": "https://www.gameswelt.de/breath-of-fire-iii/test/breath-of-fire-iii-1147",
+    "category": "Contemporary review",
+    "versions": [
+      "PlayStation Portable version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "A German review of the PSP version from its European release period.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2006-02-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameswelt.de/breath-of-fire-iii/test/breath-of-fire-iii-1147",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gameswelt.de/breath-of-fire-iii/test/breath-of-fire-iii-1147"
+    ]
+  },
+  {
+    "id": "bof3-gameswelt-tips",
+    "name": "Breath of Fire III (PSP) - Tipp (German unlock notes)",
+    "author": "Michael Beer; Gameswelt",
+    "originalUrl": "https://www.gameswelt.de/breath-of-fire-iii/tipp/breath-of-fire-iii-psp-115286",
+    "canonicalUrl": "https://www.gameswelt.de/breath-of-fire-iii/tipp/breath-of-fire-iii-psp-115286",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation Portable version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "A short German note on unlocking the fishing mode and artwork.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2006-12-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameswelt.de/breath-of-fire-iii/tipp/breath-of-fire-iii-psp-115286",
+    "limitations": [
+      "The advice was not tested in the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gameswelt.de/breath-of-fire-iii/tipp/breath-of-fire-iii-psp-115286"
+    ]
+  },
+  {
+    "id": "bof3-slte-walkthrough",
+    "name": "Breath of Fire III Walkthrough",
+    "author": "SLTE; arrpeegeez.com",
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough.html",
+    "category": "Player guides",
+    "versions": [
+      "English version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "The index of a full walkthrough, with separate pages for masters, fishing and the Faerie Village.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-02-02",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough.html",
+    "limitations": [
+      "Only the index was read for this entry. Its advice was not tested in the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough.html"
+    ]
+  },
+  {
+    "id": "bof3-pocketgamer-review",
+    "name": "Breath of Fire III Review",
+    "author": "Simon Parkin; Pocket Gamer",
+    "originalUrl": "https://www.pocketgamer.com/breath-of-fire-iii/review/",
+    "canonicalUrl": "https://www.pocketgamer.com/breath-of-fire-iii/review/",
+    "category": "Contemporary review",
+    "versions": [
+      "PlayStation Portable version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "An English review of the PSP version from its European release period.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2006-02-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.pocketgamer.com/breath-of-fire-iii/review/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.pocketgamer.com/breath-of-fire-iii/review/"
+    ]
+  },
+  {
+    "id": "bof3-darkzero-review",
+    "name": "Breath of Fire III PSP Review",
+    "author": "Johelian; DarkZero",
+    "originalUrl": "https://darkzero.co.uk/game-reviews/breath-of-fire-iii-psp/",
+    "canonicalUrl": "https://darkzero.co.uk/game-reviews/breath-of-fire-iii-psp/",
+    "category": "Contemporary review",
+    "versions": [
+      "PlayStation Portable version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "A review of the PSP version with notes on graphics, gameplay and controls.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2006-05-24",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://darkzero.co.uk/game-reviews/breath-of-fire-iii-psp/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://darkzero.co.uk/game-reviews/breath-of-fire-iii-psp/"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-psp-review",
+    "name": "Breath of Fire III Review (Japanese PSP version)",
+    "author": "James Quentin Clark; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/review/breath-of-fire-iii-3/",
+    "canonicalUrl": "https://www.rpgfan.com/review/breath-of-fire-iii-3/",
+    "category": "Contemporary review",
+    "versions": [
+      "Japanese PlayStation Portable version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "A review based on the Japanese PSP version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2008-07-30",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/review/breath-of-fire-iii-3/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/review/breath-of-fire-iii-3/"
+    ]
+  },
+  {
+    "id": "bof3-ppe-review",
+    "name": "Breath of Fire III (PSP) (Polish player review)",
+    "author": "Sephirothek; PPE.pl",
+    "originalUrl": "https://www.ppe.pl/blog/28381/281765/Breath-of-Fire-III-PSP.html",
+    "canonicalUrl": "https://www.ppe.pl/blog/28381/281765/Breath-of-Fire-III-PSP.html",
+    "category": "Player retrospective",
+    "versions": [
+      "PlayStation Portable version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "A Polish reader review of the PSP version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2013-11-01",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.ppe.pl/blog/28381/281765/Breath-of-Fire-III-PSP.html",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.ppe.pl/blog/28381/281765/Breath-of-Fire-III-PSP.html"
+    ]
   }
 ]

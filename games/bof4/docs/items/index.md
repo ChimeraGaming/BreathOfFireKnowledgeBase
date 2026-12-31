@@ -10,6 +10,14 @@ plaught-armor's USA PlayStation notes at `8906ac0` trace the junk smith's input,
 RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
 <!-- /illustration:bof4-original-ammonia-pickup -->
 
+<!-- illustration:bof4-rpgfan-battle-equip -->
+![An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif)
+
+*An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-battle-equip -->
+
 Contents: [smith state](#41401), [ingredients](#41402), [rule order](#41403), [examples](#41404), [armor consumers](#41405), [limits](#41406).
 
 ## [41401] The smith keeps selection and delivery state

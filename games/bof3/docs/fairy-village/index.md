@@ -10,6 +10,14 @@ This chapter brings together existing Fairy Village research, source code, save 
 Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-village-assignment -->
 
+<!-- illustration:bof3-rpgfan-village-menu -->
+![The Japanese village menu shows 文化 7 at the top, with 狩り, 開拓 and 建築 at the right.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-045.jpg)
+
+*The Japanese village menu shows 文化 7 at the top, with 狩り, 開拓 and 建築 at the right.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-village-menu -->
+
 ## [31801] Existing implementation
 
 The decompilation exposes `include/game/fairy.h` and `src/overlays/commu/commu00/00/` files named `fairy_village.c`, `fairy_jobs.c`, and `fairy_events.c`. Review those sources alongside the upstream wiki. Exact pinned references and scope are in the [technical audit](../research/technical-audit.md).

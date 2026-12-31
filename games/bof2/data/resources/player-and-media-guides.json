@@ -708,5 +708,36 @@
     "evidence": [
       "https://tasvideos.org/6821S"
     ]
+  },
+  {
+    "id": "bof2-gameswelt-review",
+    "name": "Breath of Fire II - Test (German review)",
+    "author": "Wolfgang Korba; Gameswelt",
+    "originalUrl": "https://www.gameswelt.de/breath-of-fire-ii/test/breath-of-fire-ii-3607",
+    "canonicalUrl": "https://www.gameswelt.de/breath-of-fire-ii/test/breath-of-fire-ii-3607",
+    "category": "Contemporary review",
+    "versions": [
+      "Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A German review of the Game Boy Advance version. It notes that the game was not translated into German.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2002-07-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameswelt.de/breath-of-fire-ii/test/breath-of-fire-ii-3607",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gameswelt.de/breath-of-fire-ii/test/breath-of-fire-ii-3607"
+    ]
   }
 ]

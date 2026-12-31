@@ -492,5 +492,160 @@
     "evidence": [
       "https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/"
     ]
+  },
+  {
+    "id": "bof4-gameswelt-tips",
+    "name": "Breath of Fire IV - Tipp (German tips)",
+    "author": "Stefanie Gwinner; Gameswelt",
+    "originalUrl": "https://www.gameswelt.de/breath-of-fire-iv/tipp/breath-of-fire-iv-113262",
+    "canonicalUrl": "https://www.gameswelt.de/breath-of-fire-iv/tipp/breath-of-fire-iv-113262",
+    "category": "Player guides",
+    "versions": [
+      "Version not stated"
+    ],
+    "platforms": [
+      "Not stated"
+    ],
+    "description": "German tips on the alternate ending, healing apples and how to meet the masters. Contains ending spoilers.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2003-08-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameswelt.de/breath-of-fire-iv/tipp/breath-of-fire-iv-113262",
+    "limitations": [
+      "The advice was not tested in the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gameswelt.de/breath-of-fire-iv/tipp/breath-of-fire-iv-113262"
+    ]
+  },
+  {
+    "id": "bof4-gameswelt-ps-review",
+    "name": "Breath of Fire IV - Test (German PlayStation review)",
+    "author": "Gameswelt Redaktion",
+    "originalUrl": "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-3227",
+    "canonicalUrl": "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-3227",
+    "category": "Contemporary review",
+    "versions": [
+      "PAL PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A German review of the PAL PlayStation version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2001-08-24",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-3227",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-3227"
+    ]
+  },
+  {
+    "id": "bof4-gameswelt-2003-review",
+    "name": "Breath of Fire IV - Test (German review, 2003)",
+    "author": "Patrick Schröder; Gameswelt",
+    "originalUrl": "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-4021",
+    "canonicalUrl": "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-4021",
+    "category": "Contemporary review",
+    "versions": [
+      "Version not confirmed"
+    ],
+    "platforms": [
+      "Not stated"
+    ],
+    "description": "A second German review of the game, published in 2003.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2003-04-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-4021",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-4021"
+    ]
+  },
+  {
+    "id": "bof4-multiplayer-it-review",
+    "name": "Breath of Fire IV - Recensione (Italian review)",
+    "author": "La Redazione; Multiplayer.it",
+    "originalUrl": "https://multiplayer.it/recensioni/breath-of-fire-iv.html",
+    "canonicalUrl": "https://multiplayer.it/recensioni/breath-of-fire-iv.html",
+    "category": "Contemporary review",
+    "versions": [
+      "Version not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "An Italian review from 2001.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2001-08-30",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://multiplayer.it/recensioni/breath-of-fire-iv.html",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://multiplayer.it/recensioni/breath-of-fire-iv.html"
+    ]
+  },
+  {
+    "id": "bof4-gamesradar-retrospective",
+    "name": "Revisiting this 24-year-old JRPG classic from the PS1 era proves there's no smoke without fire",
+    "author": "Jon Bailes; PLAY magazine and GamesRadar+",
+    "originalUrl": "https://www.gamesradar.com/revisiting-this-24-year-old-jrpg-classic-from-the-ps1-era-proves-theres-no-smoke-without-fire/",
+    "canonicalUrl": "https://www.gamesradar.com/revisiting-this-24-year-old-jrpg-classic-from-the-ps1-era-proves-theres-no-smoke-without-fire/",
+    "category": "Player retrospective",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A 2024 look back at the game, its story and its battles.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2024-03-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamesradar.com/revisiting-this-24-year-old-jrpg-classic-from-the-ps1-era-proves-theres-no-smoke-without-fire/",
+    "limitations": [
+      "Opinions belong to the writer. Contains story details.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gamesradar.com/revisiting-this-24-year-old-jrpg-classic-from-the-ps1-era-proves-theres-no-smoke-without-fire/"
+    ]
   }
 ]

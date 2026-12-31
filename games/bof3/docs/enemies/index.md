@@ -10,6 +10,38 @@ An enemy's drop rows, family, resistance tiers and event rules can matter as muc
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-tankbot-multibot -->
 
+<!-- illustration:bof3-rpgfan-goblins -->
+![A BossGbln and two Goblins face the party. Question marks fill their health bars.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-014.jpg)
+
+*A BossGbln and two Goblins face the party. Question marks fill their health bars.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-goblins -->
+
+<!-- illustration:bof3-rpgfan-bombers -->
+![Two Bombers face Ryu, Garr and Rei on a wooden walkway above the water.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-021.jpg)
+
+*Two Bombers face Ryu, Garr and Rei on a wooden walkway above the water.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-bombers -->
+
+<!-- illustration:bof3-rpgfan-insector-dragnfly -->
+![Insector and Dragnfly are listed at the top right during a battle with Ryu, Nina and Rei.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-029.jpg)
+
+*Insector and Dragnfly are listed at the top right during a battle with Ryu, Nina and Rei.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-insector-dragnfly -->
+
+<!-- illustration:bof3-rpgfan-gisshan-charyb-scylla -->
+![Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg)
+
+*Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-rpgfan-gisshan-charyb-scylla -->
+
 ## [31401] Finding the right reference
 
 [RRPG's Japanese reward guide](https://rrpg.jp/breath_of_fire_3/drop.html) distinguishes stealable items from other drops and discusses special enemy conditions. Its localized names and tactics are attributed guide claims, not US runtime results established here. The [technical wiki][wiki] documents the area records. [Combat](../combat/index.md), [equipment](../items/index.md) and [masters](../masters/index.md) explain related player systems.

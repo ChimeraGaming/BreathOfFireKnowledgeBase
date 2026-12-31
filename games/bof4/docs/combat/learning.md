@@ -14,6 +14,14 @@ RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imag
 
 In plaught-armor's US `SLUS_013.24` notes, a skill action calls `LEARN_CHECK` at RAM `0x801D8208` in the round overlay. Skill records begin at `0x8019ADD0`, with twelve bytes per ID. The low nibble of record byte `+2` gives learning level: zero is not learnable; levels one through eight select a difficulty divisor.
 
+<!-- illustration:bof4-rpgfan-scias-learns -->
+![The Japanese message says that サイアス (Scias) has learned みだれ撃ち.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0181.gif)
+
+*The Japanese message says that サイアス (Scias) has learned みだれ撃ち.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-scias-learns -->
+
 The original path considers guarding party members in party order. Its return values are documented as zero for a non-learnable skill, one for a successful acquisition and `255` when nobody learns it. The learned action need not be an ordinary Attack: the action record distinguishes kind 1 Attack from kind 4 skill. [Battle notes, Enemy-skill learning][battle]; [skill-table note][skills].
 
 Selected fields below are relative to a party combatant, whose copied character record begins at combatant `+0x9C`. These are live battle coordinates, not complete-save offsets.
@@ -52,6 +60,14 @@ For the upstream example of Ryu's learning stat 25, zero gauge and level 3, the 
 ## [41263] Shared ownership and eight equipped slots
 
 plaught-armor identifies `SKILL_ADD` at RAM `0x80194DA8`. Party ownership is represented by bits at `0x8011B5C8`, using bit index `skill - 0x54` for the learned-skill range discussed there. Each character separately has eight assigned learned-skill slots at copied character-record `+0x2E`.
+
+<!-- illustration:bof4-rpgfan-skill-menu -->
+![The Japanese skill screen lists eight skills and their costs beside the party. Each member has a Stock number.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0180.gif)
+
+*The Japanese skill screen lists eight skills and their costs beside the party. Each member has a Stock number.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-skill-menu -->
 
 The source distinguishes mode 1, used by the original learning path, from mode 0, used by the enhancement. Its commentary says mode 1 requires a free assigned slot, while mode 0 can set the shared bit alone and leave the skill available at camp. A skill being present in the shared pool is therefore different from it occupying one character's eight slots. [Skill ownership and `SKILL_ADD` commentary][battle]; [hook constants and call][hook].
 

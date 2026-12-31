@@ -1465,6 +1465,277 @@
     ]
   },
   {
+    "id": "bof3-rpgfan-goblins",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "BossGbln and Goblin battle",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-014.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 320,
+    "height": 240,
+    "alt": "A BossGbln and two Goblins face the party. Question marks fill their health bars.",
+    "caption": "A BossGbln and two Goblins face the party. Question marks fill their health bars.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "BossGbln",
+      "Goblin"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-bombers",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "Bomber battle",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-021.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 320,
+    "height": 240,
+    "alt": "Two Bombers face Ryu, Garr and Rei on a wooden walkway above the water.",
+    "caption": "Two Bombers face Ryu, Garr and Rei on a wooden walkway above the water.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Bomber",
+      "Ryu",
+      "Garr",
+      "Rei"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-insector-dragnfly",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "Insector and Dragnfly",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-029.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 320,
+    "height": 240,
+    "alt": "Insector and Dragnfly are listed at the top right during a battle with Ryu, Nina and Rei.",
+    "caption": "Insector and Dragnfly are listed at the top right during a battle with Ryu, Nina and Rei.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Insector",
+      "Dragnfly"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-gisshan-charyb-scylla",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "Gisshan, Charyb and Scylla",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 960,
+    "height": 540,
+    "alt": "Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.",
+    "caption": "Gisshan, Charyb and Scylla are listed at the lower right. A dragon fights for the party, and Nina has 0 HP.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Gisshan",
+      "Charyb",
+      "Scylla"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-coin-lure",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31700",
+    "title": "Coin lure",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-022.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 320,
+    "height": 240,
+    "alt": "Coin is shown as the lure on the fishing panel while fish shadows move in the water.",
+    "caption": "Coin is shown as the lure on the fishing panel while fish shadows move in the water.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Coin",
+      "Lure"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-bigmouth-catch",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31700",
+    "title": "Japanese catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-042.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 512,
+    "height": 283,
+    "alt": "The Japanese catch record shows ビッグマウス at 23 cm and 200 points.",
+    "caption": "The Japanese catch record shows ビッグマウス at 23 cm and 200 points.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "ビッグマウス"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-camp",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/field-recovery.md",
+    "section": "31121",
+    "title": "Party at camp",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-025.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 320,
+    "height": 240,
+    "alt": "The party gathers around a campfire beside a tent.",
+    "caption": "The party gathers around a campfire beside a tent.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Camp"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-dragon-tankbot",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31500",
+    "title": "Dragon against TankBot and Thrasher",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-036.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 320,
+    "height": 240,
+    "alt": "With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.",
+    "caption": "With a dragon on the field, only Ryu is listed in the party display. TankBot and Thrasher are the enemies.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu",
+      "TankBot",
+      "Thrasher"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-japanese-equipment",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31103",
+    "title": "Japanese equipment screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-041.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 512,
+    "height": 288,
+    "alt": "The Japanese equipment screen lists Ryu's 攻撃, 防御, 賢さ and 素早さ above six equipped items.",
+    "caption": "The Japanese equipment screen lists Ryu's 攻撃, 防御, 賢さ and 素早さ above six equipped items.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "equipment",
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Equipment"
+    ]
+  },
+  {
+    "id": "bof3-rpgfan-village-menu",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/index.md",
+    "section": "31800",
+    "title": "Japanese village menu",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-045.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 512,
+    "height": 287,
+    "alt": "The Japanese village menu shows 文化 7 at the top, with 狩り, 開拓 and 建築 at the right.",
+    "caption": "The Japanese village menu shows 文化 7 at the top, with 狩り, 開拓 and 建築 at the right.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "Fairy Village"
+    ]
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",
@@ -1785,6 +2056,391 @@
       "Nina",
       "Cray",
       "Compass"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-now-printing",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/history.md",
+    "section": "40321",
+    "title": "NOW PRINTING portrait box",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-084.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 145,
+    "height": 105,
+    "alt": "The portrait box beside the Japanese dialogue says NOW PRINTING instead of showing a face. The gallery does not identify the build.",
+    "caption": "The portrait box beside the Japanese dialogue says NOW PRINTING instead of showing a face. The gallery does not identify the build.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Portrait",
+      "Dialogue"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-fire-combo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41282",
+    "title": "Fire emblem in a combo",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0160.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 200,
+    "height": 150,
+    "alt": "The 火 (fire) emblem appears at the lower left. The combo counter reads 13 hits, with 3123 damage.",
+    "caption": "The 火 (fire) emblem appears at the lower left. The combo counter reads 13 hits, with 3123 damage.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Combo",
+      "Fire",
+      "火"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-wind-combo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41282",
+    "title": "Wind emblem in a combo",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0161.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 200,
+    "height": 150,
+    "alt": "The 風 (wind) emblem appears at the lower left. The combo counter reads 5 hits, with 1185 damage.",
+    "caption": "The 風 (wind) emblem appears at the lower left. The combo counter reads 5 hits, with 1185 damage.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Combo",
+      "Wind",
+      "風"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-water-combo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41282",
+    "title": "Water emblem in a combo",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0162.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 200,
+    "height": 150,
+    "alt": "The 水 (water) emblem appears at the lower left. The combo counter reads 1 hit, with 305 damage.",
+    "caption": "The 水 (water) emblem appears at the lower left. The combo counter reads 1 hit, with 305 damage.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Combo",
+      "Water",
+      "水"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-earth-combo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41282",
+    "title": "Earth emblem in a combo",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0163.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 200,
+    "height": 150,
+    "alt": "The 土 (earth) emblem appears at the lower left. The combo counter reads 2 hits, with 314 damage.",
+    "caption": "The 土 (earth) emblem appears at the lower left. The combo counter reads 2 hits, with 314 damage.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Combo",
+      "Earth",
+      "土"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-foulu-magic",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/index.md",
+    "section": "41503",
+    "title": "Japanese dragon spell list",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0168.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 219,
+    "height": 162,
+    "alt": "A Japanese battle list has 地破土 selected. The text above it says single-target earth magic, CL2. The last entry, 変身かいじょ, ends the transformation.",
+    "caption": "A Japanese battle list has 地破土 selected. The text above it says single-target earth magic, CL2. The last entry, 変身かいじょ, ends the transformation.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "地破土",
+      "変身かいじょ"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-skill-menu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/learning.md",
+    "section": "41263",
+    "title": "Japanese skill screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0180.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 219,
+    "height": 162,
+    "alt": "The Japanese skill screen lists eight skills and their costs beside the party. Each member has a Stock number.",
+    "caption": "The Japanese skill screen lists eight skills and their costs beside the party. Each member has a Stock number.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Skills",
+      "スーパーコンボ"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-scias-learns",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/learning.md",
+    "section": "41261",
+    "title": "Scias learns a skill",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0181.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 200,
+    "height": 150,
+    "alt": "The Japanese message says that サイアス (Scias) has learned みだれ撃ち.",
+    "caption": "The Japanese message says that サイアス (Scias) has learned みだれ撃ち.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Scias",
+      "みだれ撃ち"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-una-apprentice",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/masters/index.md",
+    "section": "41601",
+    "title": "Choosing an apprentice for Una",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0198.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 145,
+    "height": 105,
+    "alt": "The Japanese screen asks which party member should study under ウナ (Una). Each current master is listed below the member name.",
+    "caption": "The Japanese screen asks which party member should study under ウナ (Una). Each current master is listed below the member name.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "masters",
+      "menus"
+    ],
+    "subjects": [
+      "Una",
+      "Ryu",
+      "Cray",
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-master-combo-goal",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/masters/index.md",
+    "section": "41603",
+    "title": "A combo goal",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 145,
+    "height": 105,
+    "alt": "The Japanese dialogue tells the party to aim for a combo of five hits or more next.",
+    "caption": "The Japanese dialogue tells the party to aim for a combo of five hits or more next.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "masters",
+      "combat"
+    ],
+    "subjects": [
+      "Combo"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-una-lesson",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/masters/index.md",
+    "section": "41604",
+    "title": "A lesson for Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0201.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 145,
+    "height": 105,
+    "alt": "The Japanese dialogue offers to teach Ryu 全力.",
+    "caption": "The Japanese dialogue offers to teach Ryu 全力.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "masters",
+      "abilities"
+    ],
+    "subjects": [
+      "Una",
+      "Ryu",
+      "全力"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-nina-cheer",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/masters/wills.md",
+    "section": "41621",
+    "title": "Nina's battle call",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0218.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 181,
+    "height": 131,
+    "alt": "Nina's portrait appears with the line ファイトです！ while light surrounds her allies.",
+    "caption": "Nina's portrait appears with the line ファイトです！ while light surrounds her allies.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "masters",
+      "combat"
+    ],
+    "subjects": [
+      "Nina"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-enemy-data",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/rewards.md",
+    "section": "41291",
+    "title": "Enemy data display",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0223.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 181,
+    "height": 131,
+    "alt": "The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure.",
+    "caption": "The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "menus"
+    ],
+    "subjects": [
+      "めだまグミ",
+      "Treasure"
+    ]
+  },
+  {
+    "id": "bof4-rpgfan-battle-equip",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/index.md",
+    "section": "41400",
+    "title": "Equip window in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 181,
+    "height": 131,
+    "alt": "An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
+    "caption": "An Equip window opens during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "equipment",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ershin",
+      "ラプタークロー"
     ]
   },
   {
