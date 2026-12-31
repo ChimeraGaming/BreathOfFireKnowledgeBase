@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.18 - 2026-12-31
+
+- Named the Dragon Shrines and other save places in the I and II picture captions.
+- Corrected the forest building in I: it is a Dragon Training Shrine, and two of them look the same from outside.
+- Added short sections on where the game is saved in I and II.
+
 ## 0.3.17 - 2026-12-31
 
 - Rewrote vague picture captions, titles and hover text to name the place, enemy or characters shown.

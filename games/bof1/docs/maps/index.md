@@ -11,9 +11,9 @@ USA SNES-based native project at 492eeec; added interface. Capcom (original game
 <!-- /illustration:bof1-native-automap -->
 
 <!-- illustration:bof1-rpgfan-town-inn -->
-![The party walks through Bleak, north of the building with the INN sign.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
+![The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
 
-*The party walks through Bleak, north of the building with the INN sign.*
+*The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-inn -->
@@ -51,11 +51,11 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof1-rpgfan-music-floor -->
 
 <!-- illustration:bof1-rpgfan-forest-shrine -->
-![Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif)
+![Ryu stands at a Dragon Training Shrine, where he must fight a dragon spirit alone to gain new dragon forms. It is built like the Dragon Shrines where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif)
 
-*Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.*
+*Ryu stands at a Dragon Training Shrine, where he must fight a dragon spirit alone to gain new dragon forms. It is built like the Dragon Shrines where the game is saved.*
 
-English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Dragon Palace 1. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Dragon Palace 1 and Dragon Palace 2, which look the same from outside. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-forest-shrine -->
 
 Contents: [SNES layers](#10901), [walk attributes](#10902), [doors and flags](#10903), [GBA tables](#10904), [GBA pickups](#10905), [live state](#10906).
@@ -161,6 +161,12 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. Place identified by matching the VGMaps map: World. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-bo-forest -->
+
+## [10985] Dragon Shrines and saving
+
+The game is saved at the dragon statue inside a Dragon Shrine. In towns the shrine is a small stone dome. The statue speaks as the Dragon Lord and records the journey. [Let's Play Archive, part 1](https://lparchive.org/Breath-of-Fire/Update%2001/)
+
+Dragon Training Shrines are built in the same style but have another purpose. Ryu goes in alone and fights a dragon spirit to gain new dragon forms. The first one is south of the hardened lava and teaches SnoDr, FlmDr and ThrDr. VGMaps labels these places Dragon Palace. [Almar's Guides, chapter 2](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/) [Text walkthrough](https://discmaster.textfiles.com/view/7499/arcadebbs.zip/arcadebbs/vid/BOFWALK.TXT)
 
 ## [10990] World and location maps
 

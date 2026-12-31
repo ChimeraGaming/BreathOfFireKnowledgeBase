@@ -35,9 +35,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof2-rpgfan-arena-front -->
 
 <!-- illustration:bof2-rpgfan-town-night -->
-![Lit windows and street lamps show in Coursair at night. The church is on the left.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif)
+![Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif)
 
-*Lit windows and street lamps show in Coursair at night. The church is on the left.*
+*Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-night -->
@@ -121,6 +121,12 @@ The [TownShip guide](https://almarsguides.com/retro/walkthroughs/snes/games/brea
 
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide and screenshot presentation; individual capturer unstated. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/).
 <!-- /illustration:bof2-original-township-buildings -->
+
+## [20985] Dragon statues, churches and saving
+
+The game can be saved at dragon statues, as in the first game. Face the statue and press A to open the save prompt. [Let's Play Archive, part 2](https://lparchive.org/Breath-of-Fire-II/Update%2002/)
+
+Churches can also save the game. The priest talks about the party members and the current goal too. [Let's Play Archive, part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/)
 
 ## [20990] World and location maps
 

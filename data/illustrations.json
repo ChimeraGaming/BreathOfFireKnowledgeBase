@@ -315,14 +315,14 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Bleak",
+    "title": "Bleak and its Dragon Shrine",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party walks through Bleak, north of the building with the INN sign.",
-    "caption": "The party walks through Bleak, north of the building with the INN sign.",
+    "alt": "The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.",
+    "caption": "The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -333,7 +333,9 @@
     ],
     "subjects": [
       "Inn",
-      "Bleak"
+      "Bleak",
+      "Dragon Shrine",
+      "Save point"
     ]
   },
   {
@@ -582,16 +584,16 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/maps/index.md",
     "section": "10900",
-    "title": "Dragon Palace entrance",
+    "title": "Dragon Training Shrine",
     "kind": "screenshot",
     "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif",
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.",
-    "caption": "Ryu stands at the entrance of the Dragon Palace, a pointed stone building in a forest clearing.",
+    "alt": "Ryu stands at a Dragon Training Shrine, where he must fight a dragon spirit alone to gain new dragon forms. It is built like the Dragon Shrines where the game is saved.",
+    "caption": "Ryu stands at a Dragon Training Shrine, where he must fight a dragon spirit alone to gain new dragon forms. It is built like the Dragon Shrines where the game is saved.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Dragon Palace 1.",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Dragon Palace 1 and Dragon Palace 2, which look the same from outside.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2026-12-31",
@@ -601,7 +603,9 @@
     "subjects": [
       "Forest",
       "Dragon Palace",
-      "Ryu"
+      "Ryu",
+      "Dragon Shrine",
+      "Dragon Training Shrine"
     ]
   },
   {
@@ -1188,8 +1192,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "Lit windows and street lamps show in Coursair at night. The church is on the left.",
-    "caption": "Lit windows and street lamps show in Coursair at night. The church is on the left.",
+    "alt": "Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.",
+    "caption": "Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -1201,7 +1205,9 @@
     "subjects": [
       "Town",
       "Night",
-      "Coursair"
+      "Coursair",
+      "Church",
+      "Save point"
     ]
   },
   {
