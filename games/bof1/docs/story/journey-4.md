@@ -678,4 +678,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 The ふるいブーメラン (B.Rang) from 盗人の墓 (Krypt) is broken and cannot be used yet. In ガンツ (Gant) a hidden way in the storeroom leads to an old man behind rocks. Talk to him with ダンク (Karn) in the lead. ダンク learns シャイアン (Shin), which fuses him with ギリアム (Bo) and マニーロ (Gobi). [diary part 15](https://studiopoppo.jp/poppoblog/game-play/53816/), [playthrough part 20](https://lparchive.org/Breath-of-Fire/Update%2020/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 5](journey-5.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

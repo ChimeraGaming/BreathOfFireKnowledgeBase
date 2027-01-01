@@ -106,5 +106,6 @@ The first survey inspected project source, build files, save-layout tables and p
 | [The journey, part 2](story/journey-2.md) | Tantar, the Forest of Despair, Agua, the Stone Robot and Auria |
 | [The journey, part 3](story/journey-3.md) | Bleak, Arad, Krypt, the Tower of Darkness and the ship of the Dark Dragons |
 | [The journey, part 4](story/journey-4.md) | The sea trip, Prima, Gant, Ox and the first fusion |
+| [The journey, part 5](story/journey-5.md) | The fort, Nabal Castle, Wisdon, Bleu and the defense of Prima |
 
 [Search](search.md) | [Master index](master-index.md)

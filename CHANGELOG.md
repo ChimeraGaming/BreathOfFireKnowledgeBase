@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.52 - 2027-01-01
+
+- Added the fifth part of the journey of I: the fort, Nabal Castle, Wisdon, Bleu, the sea volcano and the defense of Prima.
+- Added 116 pictures to it, 58 scenes in Japanese and English each.
+
 ## 0.3.51 - 2027-01-01
 
 - Added the fourth part of the journey of I: the sea trip, the desert island, Prima, Gant, Ox and the first fusion.
