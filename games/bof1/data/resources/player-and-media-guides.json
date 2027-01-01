@@ -2988,5 +2988,131 @@
     "evidence": [
       "https://ameblo.jp/ryointothesky/entry-12049044136.html"
     ]
+  },
+  {
+    "id": "bof1-chihaya-gba-diary",
+    "name": "12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』",
+    "author": "千早; 千早のレトロから最新までほぼ毎日ゲームブログ更新中 (Ameba Blog)",
+    "originalUrl": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "The first of five diary parts with about 340 photos, from the box to the good ending. The other parts are in the evidence list.",
+    "lastUpdate": "2025-12-15",
+    "limitations": [
+      "In Japanese. The photos show the screen of a Game Boy Advance SP and are dark in places."
+    ],
+    "evidence": [
+      "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+      "https://ameblo.jp/chihayafuru0402/entry-12949328846.html",
+      "https://ameblo.jp/chihayafuru0402/entry-12949328861.html",
+      "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+      "https://ameblo.jp/chihayafuru0402/entry-12949985136.html"
+    ],
+    "canonicalUrl": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "related": [],
+    "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "bof1-reniese-review",
+    "name": "【ゲームレビュー】ブレスオブファイア　竜の戦士",
+    "author": "reniese; 光と闇のゲーマー空間_Ver2",
+    "originalUrl": "https://reniese.livedoor.blog/archives/1077432604.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese Super Famicom version"
+    ],
+    "platforms": [
+      "Super Famicom",
+      "Nintendo Switch"
+    ],
+    "description": "A review after two full plays, one on the original console and one on Switch. It covers story, music, systems and battles, with the slow start as the main weak point.",
+    "lastUpdate": "2020-05-06",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://reniese.livedoor.blog/archives/1077432604.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://reniese.livedoor.blog/archives/1077432604.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://reniese.livedoor.blog/archives/1077432604.html"
+    ]
+  },
+  {
+    "id": "bof1-gesato-review",
+    "name": "ブレスオブファイア 竜の戦士 / レビュー",
+    "author": "ゲームの里",
+    "originalUrl": "https://gesato.com/sfc/bof/review.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese Super Famicom version"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Good and bad points of the first game: every character has a use, hidden things and the true ending, but uneven bosses and very strong fusions.",
+    "lastUpdate": null,
+    "limitations": [
+      "In Japanese. The opinion of one player.",
+      "It tells the story to the end."
+    ],
+    "canonicalUrl": "https://gesato.com/sfc/bof/review.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gesato.com/sfc/bof/review.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://gesato.com/sfc/bof/review.html"
+    ]
+  },
+  {
+    "id": "bof1-honestgamers-review",
+    "name": "Breath of Fire (SNES) review",
+    "author": "Rob Hamilton; HonestGamers",
+    "originalUrl": "https://www.honestgamers.com/8016/snes/breath-of-fire/review.html",
+    "category": "Player retrospective",
+    "versions": [
+      "English SNES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A staff review that praises the pacing, the long dungeons and the eight characters, and finds the early game rough.",
+    "lastUpdate": "2009-05-08",
+    "limitations": [
+      "The opinion of one reviewer."
+    ],
+    "canonicalUrl": "https://www.honestgamers.com/8016/snes/breath-of-fire/review.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.honestgamers.com/8016/snes/breath-of-fire/review.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.honestgamers.com/8016/snes/breath-of-fire/review.html"
+    ]
   }
 ]

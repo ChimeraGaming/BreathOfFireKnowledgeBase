@@ -20,6 +20,14 @@ Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレ
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始). [Source](https://muuniel.livedoor.blog/archives/21777396.html).
 <!-- /illustration:bof1-diary-m21777396-n3-japanese -->
 
+<!-- illustration:bof1-chihaya-e-13-japanese -->
+![The item menu of the Game Boy Advance version with the list とっておき. こけむすせきばん says that the final power sleeps where holy water springs up.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/55/9e/j/o1080072815711954742.jpg)
+
+*The item menu of the Game Boy Advance version with the list とっておき. こけむすせきばん says that the final power sleeps where holy water springs up.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-13-japanese -->
+
 | Command | What it does |
 | --- | --- |
 | 道 | Use, explain, move or throw away items. Important items cannot be thrown away. |
@@ -67,6 +75,22 @@ European Wii U Virtual Console version, which is the US version of the game. Cap
 European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html).
 <!-- /illustration:bof1-nintendo-midget -->
 
+<!-- illustration:bof1-chihaya-a-33-japanese -->
+![リュウ (Ryu) at level 1 meets a スライム. The commands are とつげき, たたかう, いれかえ, とくのう, アイテム and てったい.](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/dd/b4/j/o1080071415705176449.jpg)
+
+*リュウ (Ryu) at level 1 meets a スライム. The commands are とつげき, たたかう, いれかえ, とくのう, アイテム and てったい.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
+<!-- /illustration:bof1-chihaya-a-33-japanese -->
+
+<!-- illustration:bof1-chihaya-c-76-japanese -->
+![リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor.](https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/80/04/j/o1080072515708979134.jpg)
+
+*リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html).
+<!-- /illustration:bof1-chihaya-c-76-japanese -->
+
 | Command | What it does |
 | --- | --- |
 | 戦 | 攻 attacks, 防 defends, 能 uses a special ability and 道 uses an item. |
@@ -91,6 +115,14 @@ An inn, certain items and certain magic heal ailments. Some also end with the ba
 ## [12303] Party and rows
 
 The party grows to as many as eight characters, and four of them take part in battle. Those in the front row are attacked more often, but swords and hammers work better from there. The manual advises putting characters who use magic or bows in the back row.
+
+<!-- illustration:bof1-chihaya-d-45-japanese -->
+![モグ (Mogu) has joined in みなみのどうくつ, and the menu shows all eight members. The four on the left are ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn).](https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/e5/7d/j/o1080072315710423361.jpg)
+
+*モグ (Mogu) has joined in みなみのどうくつ, and the menu shows all eight members. The four on the left are ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
+<!-- /illustration:bof1-chihaya-d-45-japanese -->
 
 ## [12304] Field skills
 
@@ -213,5 +245,21 @@ The manual says that other things may happen in towns at night.
 ## [12308] The story before the game
 
 The dragon people ruled in peace for thousands of years until the goddess ミリア (Myria) tempted them. They split in two and fought over her power. One hero of the dragon people and seven companions stood up against her. They could not defeat her, but sealed her with six keys. The 白竜族 then sealed their own power as a warning. Now the 黒竜族 are moving again.
+
+<!-- illustration:bof1-chihaya-a-28-japanese -->
+![The story at the start tells how ミリア (Tyr), who grants every wish, led people astray, and how a war over her covered the world.](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/05/de/j/o1080071915705176411.jpg)
+
+*The story at the start tells how ミリア (Tyr), who grants every wish, led people astray, and how a war over her covered the world.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
+<!-- /illustration:bof1-chihaya-a-28-japanese -->
+
+<!-- illustration:bof1-chihaya-a-30-japanese -->
+![A brave dragon warrior and seven companions challenged ミリア (Tyr) and sealed her with six keys. It is said that the keys are still hidden in the world.](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/f7/23/j/o1080072415705176426.jpg)
+
+*A brave dragon warrior and seven companions challenged ミリア (Tyr) and sealed her with six keys. It is said that the keys are still hidden in the world.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
+<!-- /illustration:bof1-chihaya-a-30-japanese -->
 
 [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Story scenes](../story/index.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

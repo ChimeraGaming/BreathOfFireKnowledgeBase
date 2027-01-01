@@ -238,6 +238,22 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 
 The game is saved at the dragon statue inside a Dragon Shrine. In towns the shrine is a small stone dome. The statue speaks as the Dragon Lord and records the journey. [Let's Play Archive, part 1](https://lparchive.org/Breath-of-Fire/Update%2001/)
 
+<!-- illustration:bof1-chihaya-c-45-japanese -->
+![A man in the second training shrine says that nobody may enter without breaking the first seal and owning the ドラゴンブレード (DragonSD).](https://stat.ameba.jp/user_images/20251103/13/chihayafuru0402/f0/4d/j/o1080071715708517400.jpg)
+
+*A man in the second training shrine says that nobody may enter without breaking the first seal and owning the ドラゴンブレード (DragonSD).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html).
+<!-- /illustration:bof1-chihaya-c-45-japanese -->
+
+<!-- illustration:bof1-chihaya-e-10-japanese -->
+![The dragon says わが しれんを うけよ, "take my trial", before リュウ (Ryu) fights セントクイナ (Avian) alone.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/ee/ec/j/o1080073215711954731.jpg)
+
+*The dragon says わが しれんを うけよ, "take my trial", before リュウ (Ryu) fights セントクイナ (Avian) alone.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-10-japanese -->
+
 Dragon Training Shrines are built in the same style but have another purpose. Ryu goes in alone and fights a dragon spirit to gain new dragon forms. The first one is south of the hardened lava and teaches SnoDr, FlmDr and ThrDr. VGMaps labels these places Dragon Palace. [Almar's Guides, chapter 2](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/) [Text walkthrough](https://discmaster.textfiles.com/view/7499/arcadebbs.zip/arcadebbs/vid/BOFWALK.TXT)
 
 ## [10990] World and location maps

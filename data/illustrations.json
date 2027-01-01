@@ -3497,6 +3497,33 @@
     "scene": "bof1-boss-grimfowl"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-c-51-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11213",
+    "title": "コカトリス (GrimFowl) and the words つよくなれ",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/8e/b1/j/o1080072615708978592.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328861.html",
+    "width": 1080,
+    "height": 726,
+    "alt": "The words つよくなれ, \"become strong\", stand over the fight against コカトリス (GrimFowl) in コカトリスの森. ビルダー (Ox), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) fight.",
+    "caption": "The words つよくなれ, \"become strong\", stand over the fight against コカトリス (GrimFowl) in コカトリスの森. ビルダー (Ox), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) fight.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "コカトリス"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-boss-slimex",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/bosses.md",
@@ -4167,6 +4194,33 @@
     "scene": "bof1-boss-mothro"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-47-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11215",
+    "title": "ドリーマー (Mothro) and the words じかんよ とまれ",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/7f/ec/j/o1080073015710423366.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 730,
+    "alt": "The words じかんよ とまれ, \"stop, time\", stand over the fight against ドリーマー (Mothro) in the dream of モグ (Mogu).",
+    "caption": "The words じかんよ とまれ, \"stop, time\", stand over the fight against ドリーマー (Mothro) in the dream of モグ (Mogu).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ドリーマー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-boss-mote",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/bosses.md",
@@ -4227,6 +4281,33 @@
     ],
     "language": "japanese",
     "scene": "bof1-boss-mote"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-60-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11215",
+    "title": "ジグムト (Mote) becomes clearer",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/8b/11/j/o1080074715710423558.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 747,
+    "alt": "The squares of ジグムト (Mote) are smaller after some plain attacks, and his shape starts to show. リュウ (Ryu), the fused ダンク (Karn), ニーナ (Nina) and ディース (Bleu) fight him.",
+    "caption": "The squares of ジグムト (Mote) are smaller after some plain attacks, and his shape starts to show. リュウ (Ryu), the fused ダンク (Karn), ニーナ (Nina) and ディース (Bleu) fight him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ジグムト"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-poppo-boss-mote-true",
@@ -4516,6 +4597,33 @@
     "scene": "bof1-boss-sara"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-41-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11216",
+    "title": "ドラゴン・ソウル (D.Hrt) in the item list",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/e0/6c/j/o1080071815711955997.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 718,
+    "alt": "The party has 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.",
+    "caption": "The party has 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "items"
+    ],
+    "subjects": [
+      "シスタードラゴン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-boss-goda",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/bosses.md",
@@ -4642,6 +4750,33 @@
     ],
     "language": "japanese",
     "scene": "bof1-boss-jade"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-60-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11216",
+    "title": "カイザードラゴン (Rudra) against ジュダス (Jade)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/ad/1c/j/o1080074315711956612.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 743,
+    "alt": "リュウ (Ryu) as カイザードラゴン (Rudra) fights ジュダス (Jade) in 浮遊要塞 (Obelisk), with ディース (Bleu), ニーナ (Nina) and the fused ダンク (Karn). This player found him the hardest boss of the game.",
+    "caption": "リュウ (Ryu) as カイザードラゴン (Rudra) fights ジュダス (Jade) in 浮遊要塞 (Obelisk), with ディース (Bleu), ニーナ (Nina) and the fused ダンク (Karn). This player found him the hardest boss of the game.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ジュダス"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-boss-tyr",
@@ -40109,6 +40244,34 @@
     "scene": "bof1-monster-warhog"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-b-9-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Two skeleton riders in 嘆きの森",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/fa/89/j/o1080071415707449512.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328846.html",
+    "width": 1080,
+    "height": 714,
+    "alt": "Two S.Riders in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).",
+    "caption": "Two S.Riders in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "S.Rider"
+    ],
+    "language": "japanese",
+    "scene": "bof1-monster-s-rider"
+  },
+  {
     "id": "bof1-monster-s-rider",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -40133,7 +40296,8 @@
     "subjects": [
       "S.Rider"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-monster-s-rider"
   },
   {
     "id": "bof1-monster-g-knight",
@@ -40741,6 +40905,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-c-70-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Two Tentacles under the sea",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/47/7a/j/o1080071215708978970.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328861.html",
+    "width": 1080,
+    "height": 712,
+    "alt": "Two Tentacles on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.",
+    "caption": "Two Tentacles on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Tentacle"
+    ],
+    "language": "japanese",
+    "scene": "bof1-monster-tentacle"
+  },
+  {
     "id": "bof1-monster-tentacle",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -40765,7 +40957,8 @@
     "subjects": [
       "Tentacle"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-monster-tentacle"
   },
   {
     "id": "bof1-monster-ameblobx",
@@ -42790,6 +42983,33 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-b-59-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "The first three dragons in the menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/48/a4/j/o1080071315707450664.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328846.html",
+    "width": 1080,
+    "height": 713,
+    "alt": "リュウ (Ryu) has スノウパピー (SnoDr), ファイアパピー (FlmDr) and サンダーパピー (ThrDr) after the first shrine.",
+    "caption": "リュウ (Ryu) has スノウパピー (SnoDr), ファイアパピー (FlmDr) and サンダーパピー (ThrDr) after the first shrine.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-form-12-057",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/dragons-and-fusions.md",
@@ -43032,6 +43252,33 @@
       "Seven dragons"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-5-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "Seven dragons after the second shrine",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/d5/64/j/o1080070315710422832.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 703,
+    "alt": "The list after the second shrine has スノウドラゴン, ファイアドラゴン, サンダードラゴン and ホーリードラゴン as new dragons.",
+    "caption": "The list after the second shrine has スノウドラゴン, ファイアドラゴン, サンダードラゴン and ホーリードラゴン as new dragons.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-form-26-065",
@@ -146047,6 +146294,645 @@
     "caption": "The text says that リュウ (Ryu) thinks of his friends.",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-a-0-japanese",
+    "file": "games/bof1/docs/versions/history.md",
+    "section": "10326",
+    "title": "The box of the Game Boy Advance version",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/da/73/j/o1080068515705174638.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "width": 1080,
+    "height": 685,
+    "alt": "The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG.",
+    "caption": "The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-a-1-japanese",
+    "file": "games/bof1/docs/versions/history.md",
+    "section": "10326",
+    "title": "The back of the box",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/d8/82/j/o1080069215705174646.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "width": 1080,
+    "height": 692,
+    "alt": "The back of the Japanese box names what is new: suspending the game, running and trading items by link cable.",
+    "caption": "The back of the Japanese box names what is new: suspending the game, running and trading items by link cable.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "Game Boy Advance"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-b-0-japanese",
+    "file": "games/bof1/docs/versions/history.md",
+    "section": "10326",
+    "title": "The title screen on a Game Boy Advance SP",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/d8/77/j/o1080082115707449490.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328846.html",
+    "width": 1080,
+    "height": 821,
+    "alt": "The title screen of 竜の戦士 ブレス オブ ファイア, with the years 1993 and 2001.",
+    "caption": "The title screen of 竜の戦士 ブレス オブ ファイア, with the years 1993 and 2001.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』).",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "Game Boy Advance"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-a-14-japanese",
+    "file": "games/bof1/docs/versions/history.md",
+    "section": "10326",
+    "title": "The name of the hero",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/af/28/j/o1080071715705175501.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "width": 1080,
+    "height": 717,
+    "alt": "The hero gets his name at the start of the game. The player has written リュウ (Ryu).",
+    "caption": "The hero gets his name at the start of the game. The player has written リュウ (Ryu).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-13-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12301",
+    "title": "The special items on the Game Boy Advance",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/55/9e/j/o1080072815711954742.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 728,
+    "alt": "The item menu of the Game Boy Advance version with the list とっておき. こけむすせきばん says that the final power sleeps where holy water springs up.",
+    "caption": "The item menu of the Game Boy Advance version with the list とっておき. こけむすせきばん says that the final power sleeps where holy water springs up.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "menus",
+      "items"
+    ],
+    "subjects": [
+      "こけむすせきばん"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-a-33-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12302",
+    "title": "The battle commands on the Game Boy Advance",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/dd/b4/j/o1080071415705176449.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "width": 1080,
+    "height": 714,
+    "alt": "リュウ (Ryu) at level 1 meets a スライム. The commands are とつげき, たたかう, いれかえ, とくのう, アイテム and てったい.",
+    "caption": "リュウ (Ryu) at level 1 meets a スライム. The commands are とつげき, たたかう, いれかえ, とくのう, アイテム and てったい.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-c-76-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12302",
+    "title": "One HP against デスクラブ (Pincher)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/80/04/j/o1080072515708979134.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328861.html",
+    "width": 1080,
+    "height": 725,
+    "alt": "リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor.",
+    "caption": "リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "combat",
+      "bosses"
+    ],
+    "subjects": [
+      "デスクラブ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-45-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12303",
+    "title": "All eight in the menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/e5/7d/j/o1080072315710423361.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 723,
+    "alt": "モグ (Mogu) has joined in みなみのどうくつ, and the menu shows all eight members. The four on the left are ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn).",
+    "caption": "モグ (Mogu) has joined in みなみのどうくつ, and the menu shows all eight members. The four on the left are ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "モグ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-a-28-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12308",
+    "title": "The goddess and the war",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/05/de/j/o1080071915705176411.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "width": 1080,
+    "height": 719,
+    "alt": "The story at the start tells how ミリア (Tyr), who grants every wish, led people astray, and how a war over her covered the world.",
+    "caption": "The story at the start tells how ミリア (Tyr), who grants every wish, led people astray, and how a war over her covered the world.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-a-30-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12308",
+    "title": "The six keys",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/f7/23/j/o1080072415705176426.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328829.html",
+    "width": 1080,
+    "height": 724,
+    "alt": "A brave dragon warrior and seven companions challenged ミリア (Tyr) and sealed her with six keys. It is said that the keys are still hidden in the world.",
+    "caption": "A brave dragon warrior and seven companions challenged ミリア (Tyr) and sealed her with six keys. It is said that the keys are still hidden in the world.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-b-89-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "A small dragon against バックベアード (EyeSpy)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/61/9f/j/o1080070615707451110.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328846.html",
+    "width": 1080,
+    "height": 706,
+    "alt": "リュウ (Ryu) as a small blue dragon fights バックベアード (EyeSpy) in 盗人の墓 (Krypt), beside ギリアム (Bo) and ニーナ (Nina).",
+    "caption": "リュウ (Ryu) as a small blue dragon fights バックベアード (EyeSpy) in 盗人の墓 (Krypt), beside ギリアム (Bo) and ニーナ (Nina).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "バックベアード"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-28-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "A small dragon against コダイバナ (FlowerX)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/0f/ef/j/o1080072915710423187.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 729,
+    "alt": "リュウ (Ryu) as a small red dragon fights コダイバナ (FlowerX) near 風の村 (Gust). ひっさつ marks a critical hit.",
+    "caption": "リュウ (Ryu) as a small red dragon fights コダイバナ (FlowerX) near 風の村 (Gust). ひっさつ marks a critical hit.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "コダイバナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-31-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "A white dragon against かいぞうニコル (RugaX)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/67/50/j/o1080072015710423192.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 720,
+    "alt": "リュウ (Ryu) as a white dragon fights かいぞうニコル (RugaX) in 風の村 (Gust), beside ニーナ (Nina) and the fused ダンク (Karn).",
+    "caption": "リュウ (Ryu) as a white dragon fights かいぞうニコル (RugaX) in 風の村 (Gust), beside ニーナ (Nina) and the fused ダンク (Karn).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "かいぞうニコル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-73-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "A golden dragon against カーラ (Cerl)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/23/chihayafuru0402/8a/c8/j/o1080071515710424308.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 715,
+    "alt": "リュウ (Ryu) as a golden dragon fights カーラ (Cerl) in 時空の塔 (Tock).",
+    "caption": "リュウ (Ryu) as a golden dragon fights カーラ (Cerl) in 時空の塔 (Tock).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "カーラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-15-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "All nine dragons on the Game Boy Advance",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/20/68/j/o1080073115711955109.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 731,
+    "alt": "The list of リュウ (Ryu) is complete: カイザードラゴン (Rudra) and さいごのちから (Agni) are the last two.",
+    "caption": "The list of リュウ (Ryu) is complete: カイザードラゴン (Rudra) and さいごのちから (Agni) are the last two.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-56-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "カイザードラゴン (Rudra) fills the screen",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/cc/2d/j/o1080074315711956367.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 743,
+    "alt": "This picture fills the screen of the Game Boy Advance as リュウ (Ryu) turns into カイザードラゴン (Rudra) in the fight against ゴダ (Goda).",
+    "caption": "This picture fills the screen of the Game Boy Advance as リュウ (Ryu) turns into カイザードラゴン (Rudra) in the fight against ゴダ (Goda).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "カイザードラゴン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-28-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "カイザードラゴン (Rudra) against ゾーゴン (Zog)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/58/08/j/o1080072915711955139.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 729,
+    "alt": "リュウ (Ryu) as カイザードラゴン (Rudra) fights ゾーゴン (Zog) in 帝都 (Scande), beside ニーナ (Nina), ディース (Bleu) and the fused ダンク (Karn).",
+    "caption": "リュウ (Ryu) as カイザードラゴン (Rudra) fights ゾーゴン (Zog) in 帝都 (Scande), beside ニーナ (Nina), ディース (Bleu) and the fused ダンク (Karn).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "ゾーゴン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-65-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから (Agni) fills the screen",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/1a/df/j/o1080074015711956628.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 740,
+    "alt": "This picture fills the screen of the Game Boy Advance as everyone becomes さいごのちから (Agni) in the fight against ミリア (Tyr).",
+    "caption": "This picture fills the screen of the Game Boy Advance as everyone becomes さいごのちから (Agni) in the fight against ミリア (Tyr).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "さいごのちから"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-70-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから (Agni) against the true ミリア (Tyr)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/5a/13/j/o1080072415711956641.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 724,
+    "alt": "さいごのちから (Agni) does 999 damage to the true form of ミリア (Tyr). リュウ (Ryu) has 799 HP and 5 AP left.",
+    "caption": "さいごのちから (Agni) does 999 damage to the true form of ミリア (Tyr). リュウ (Ryu) has 799 HP and 5 AP left.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-b-78-japanese",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11371",
+    "title": "The gold bar in the item shop",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/16/fa/j/o1080071715707450917.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328846.html",
+    "width": 1080,
+    "height": 717,
+    "alt": "The item shop of 光の町 (Auria) sells きんののべぼう (G.Bar) for 65,000. The party has 79,317.",
+    "caption": "The item shop of 光の町 (Auria) sells きんののべぼう (G.Bar) for 65,000. The party has 79,317.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』).",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "きんののべぼう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-c-45-japanese",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10985",
+    "title": "The guard of the second training shrine",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251103/13/chihayafuru0402/f0/4d/j/o1080071715708517400.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328861.html",
+    "width": 1080,
+    "height": 717,
+    "alt": "A man in the second training shrine says that nobody may enter without breaking the first seal and owning the ドラゴンブレード (DragonSD).",
+    "caption": "A man in the second training shrine says that nobody may enter without breaking the first seal and owning the ドラゴンブレード (DragonSD).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "locations",
+      "transformations"
+    ],
+    "subjects": [
+      "ドラゴンブレード"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-10-japanese",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10985",
+    "title": "リュウ (Ryu) at the altar of the third training shrine",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/ee/ec/j/o1080073215711954731.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 732,
+    "alt": "The dragon says わが しれんを うけよ, \"take my trial\", before リュウ (Ryu) fights セントクイナ (Avian) alone.",
+    "caption": "The dragon says わが しれんを うけよ, \"take my trial\", before リュウ (Ryu) fights セントクイナ (Avian) alone.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "locations",
+      "transformations"
+    ],
+    "subjects": [
+      "セントクイナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-83-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12627",
+    "title": "The thanks of the makers",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/e2/ec/j/o1080074615711956865.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 746,
+    "alt": "The words after the credits thank the player for playing.",
+    "caption": "The words after the credits thank the player for playing.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Credits"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-84-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12627",
+    "title": "ニーナ (Nina) and リュウ (Ryu) on the last picture",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/5f/21/j/o1080071715711956870.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 717,
+    "alt": "The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END.",
+    "caption": "The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
     "topics": [
       "story",
       "characters"

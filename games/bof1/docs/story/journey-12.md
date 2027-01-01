@@ -1085,6 +1085,22 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-poppo-55658-26-japanese -->
 
+<!-- illustration:bof1-chihaya-e-83-japanese -->
+![The words after the credits thank the player for playing.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/e2/ec/j/o1080074615711956865.jpg)
+
+*The words after the credits thank the player for playing.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-83-japanese -->
+
+<!-- illustration:bof1-chihaya-e-84-japanese -->
+![The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/5f/21/j/o1080071715711956870.jpg)
+
+*The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-84-japanese -->
+
 Then the friends fly home to mend what the war has broken, and part one by one. [diary part 35](https://studiopoppo.jp/poppoblog/game-play/55658/), [playthrough part 45](https://lparchive.org/Breath-of-Fire/Update%2045/).
 
 [Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Part 9](journey-9.md) | [Part 10](journey-10.md) | [Part 11](journey-11.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

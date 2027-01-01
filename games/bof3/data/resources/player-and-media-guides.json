@@ -3603,5 +3603,67 @@
     "documentation": "https://xneo.jp/breath-of-fire3/",
     "related": [],
     "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "bof3-tat-clear-report",
+    "name": "ブレスオブファイア3をクリアしました！",
+    "author": "TAT",
+    "originalUrl": "http://unzari.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%82%92%E3%82%AF%E3%83%AA%E3%82%A2%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "Thoughts after a first play of 46 hours and 20 minutes, on balance, the desert and the characters.",
+    "lastUpdate": "2020-03-15",
+    "limitations": [
+      "In Japanese. The opinion of one player.",
+      "It tells the story to the end."
+    ],
+    "canonicalUrl": "http://unzari.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%82%92%E3%82%AF%E3%83%AA%E3%82%A2%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://unzari.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%82%92%E3%82%AF%E3%83%AA%E3%82%A2%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://unzari.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%82%92%E3%82%AF%E3%83%AA%E3%82%A2%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81"
+    ]
+  },
+  {
+    "id": "bof3-izumi-essay",
+    "name": "ブレスオブファイア3　クリア記念雑感書き散らし",
+    "author": "泉　とも (カクヨム)",
+    "originalUrl": "https://kakuyomu.jp/works/16818622174560023114/episodes/16818622174560215992",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A mostly critical essay after a second look at the game, with notes on how each character grows and which masters suit them.",
+    "lastUpdate": null,
+    "limitations": [
+      "In Japanese. The opinion of one player.",
+      "It tells the story to the end."
+    ],
+    "canonicalUrl": "https://kakuyomu.jp/works/16818622174560023114/episodes/16818622174560215992",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kakuyomu.jp/works/16818622174560023114/episodes/16818622174560215992",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://kakuyomu.jp/works/16818622174560023114/episodes/16818622174560215992"
+    ]
   }
 ]

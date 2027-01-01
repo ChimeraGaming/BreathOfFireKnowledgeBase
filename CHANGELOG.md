@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.135 - 2027-01-01
+
+- Added 33 pictures of the Japanese Game Boy Advance version to Breath of Fire, the first ones from that version.
+- Added a section on what the Japanese Game Boy Advance version brought.
+- Added ten diaries, reviews and reports on the first four games.
+
 ## 0.3.134 - 2027-01-01
 
 - Added 41 Japanese pictures to Breath of Fire II: the bosses in action, scenes of the story and the last counts in TownShip.

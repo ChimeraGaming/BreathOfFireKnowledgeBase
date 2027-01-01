@@ -113,6 +113,14 @@ Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【旅�
 
 マッカ (Prima) under the sea has more shops than any other town.
 
+<!-- illustration:bof1-chihaya-b-78-japanese -->
+![The item shop of 光の町 (Auria) sells きんののべぼう (G.Bar) for 65,000. The party has 79,317.](https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/16/fa/j/o1080071715707450917.jpg)
+
+*The item shop of 光の町 (Auria) sells きんののべぼう (G.Bar) for 65,000. The party has 79,317.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328846.html).
+<!-- /illustration:bof1-chihaya-b-78-japanese -->
+
 ### ひかりのまち (Auria)
 
 | Shop | Price | Goods |

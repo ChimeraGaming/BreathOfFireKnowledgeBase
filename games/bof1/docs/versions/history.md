@@ -12,6 +12,52 @@ This commercial chronology sits beside the [identified game inputs](index.md#103
 
 Japanese dates come from [Capcom's history published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). [Nintendo's 2001 catalogue](https://www.nintendo.co.jp/n08/before/01_0709.html) independently lists the GBA date. Patrick Kulikowski's [2018 Capcom retrospective](https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years) supplies the North American date.
 
+## [10326] The Japanese Game Boy Advance version
+
+The box calls the game a チェンジフルRPG and lists what is new since the Super Famicom:
+
+<!-- illustration:bof1-chihaya-a-0-japanese -->
+![The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG.](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/da/73/j/o1080068515705174638.jpg)
+
+*The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
+<!-- /illustration:bof1-chihaya-a-0-japanese -->
+
+<!-- illustration:bof1-chihaya-a-1-japanese -->
+![The back of the Japanese box names what is new: suspending the game, running and trading items by link cable.](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/d8/82/j/o1080069215705174646.jpg)
+
+*The back of the Japanese box names what is new: suspending the game, running and trading items by link cable.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
+<!-- /illustration:bof1-chihaya-a-1-japanese -->
+
+<!-- illustration:bof1-chihaya-b-0-japanese -->
+![The title screen of 竜の戦士 ブレス オブ ファイア, with the years 1993 and 2001.](https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/d8/77/j/o1080082115707449490.jpg)
+
+*The title screen of 竜の戦士 ブレス オブ ファイア, with the years 1993 and 2001.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328846.html).
+<!-- /illustration:bof1-chihaya-b-0-japanese -->
+
+<!-- illustration:bof1-chihaya-a-14-japanese -->
+![The hero gets his name at the start of the game. The player has written リュウ (Ryu).](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/af/28/j/o1080071715705175501.jpg)
+
+*The hero gets his name at the start of the game. The player has written リュウ (Ryu).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
+<!-- /illustration:bof1-chihaya-a-14-japanese -->
+
+- **中断機能:** the game can be suspended anywhere, so it can be left at any time.
+- **ダッシュ機能:** the characters can run.
+- **アイテム交換:** two players can trade items with a link cable. Each needs a cartridge.
+
+The box also says that the game runs only on the Game Boy Advance, not on Game Boy Color, Game Boy or Super Game Boy.
+
+The menus use whole words, such as アイテム (items), とくのう (abilities) and たいれつ (rows), where the Super Famicom version has single characters. ちゅうだん in the menu is the command to suspend the game.
+
+The pictures are photos of a Game Boy Advance SP, taken by the player 千早. They are in a diary in five parts: [1](https://ameblo.jp/chihayafuru0402/entry-12949328829.html), [2](https://ameblo.jp/chihayafuru0402/entry-12949328846.html), [3](https://ameblo.jp/chihayafuru0402/entry-12949328861.html), [4](https://ameblo.jp/chihayafuru0402/entry-12949328875.html) and [5](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+
 ## [10322] Official digital rerelease
 
 Nintendo Australia's current [Super NES Nintendo Classics catalogue](https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/) lists Breath of Fire. It identifies the collection as Switch software with Switch 2 compatibility. This entry concerns the Super NES game, not a newly identified GBA build.

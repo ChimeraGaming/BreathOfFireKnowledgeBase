@@ -206,6 +206,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2007/).
 <!-- /illustration:bof1-monster-warhog -->
 
+<!-- illustration:bof1-chihaya-b-9-japanese -->
+![Two S.Riders in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).](https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/fa/89/j/o1080071415707449512.jpg)
+
+*Two S.Riders in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328846.html).
+<!-- /illustration:bof1-chihaya-b-9-japanese -->
+
 <!-- illustration:bof1-monster-s-rider -->
 ![An S.Rider in the Forest of Despair.](https://lparchive.org/Breath-of-Fire/Update%2007/38-033.png)
 
@@ -436,6 +444,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2024/).
 <!-- /illustration:bof1-monster-dogfish -->
+
+<!-- illustration:bof1-chihaya-c-70-japanese -->
+![Two Tentacles on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.](https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/47/7a/j/o1080071215708978970.jpg)
+
+*Two Tentacles on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html).
+<!-- /illustration:bof1-chihaya-c-70-japanese -->
 
 <!-- illustration:bof1-monster-tentacle -->
 ![Two Tentacles under the sea.](https://lparchive.org/Breath-of-Fire/Update%2024/4-003.png)

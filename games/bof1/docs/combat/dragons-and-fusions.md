@@ -26,6 +26,14 @@ The first three hit one enemy.
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2012/).
 <!-- /illustration:bof1-form-12-056 -->
 
+<!-- illustration:bof1-chihaya-b-59-japanese -->
+![リュウ (Ryu) has スノウパピー (SnoDr), ファイアパピー (FlmDr) and サンダーパピー (ThrDr) after the first shrine.](https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/48/a4/j/o1080071315707450664.jpg)
+
+*リュウ (Ryu) has スノウパピー (SnoDr), ファイアパピー (FlmDr) and サンダーパピー (ThrDr) after the first shrine.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328846.html).
+<!-- /illustration:bof1-chihaya-b-59-japanese -->
+
 <!-- illustration:bof1-form-12-057 -->
 ![Lightning strikes Ryu as he turns into a dragon beside Nina and Bo.](https://lparchive.org/Breath-of-Fire/Update%2012/28-022.png)
 
@@ -82,6 +90,22 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-form-54291-06 -->
 
+<!-- illustration:bof1-chihaya-b-89-japanese -->
+![リュウ (Ryu) as a small blue dragon fights バックベアード (EyeSpy) in 盗人の墓 (Krypt), beside ギリアム (Bo) and ニーナ (Nina).](https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/61/9f/j/o1080070615707451110.jpg)
+
+*リュウ (Ryu) as a small blue dragon fights バックベアード (EyeSpy) in 盗人の墓 (Krypt), beside ギリアム (Bo) and ニーナ (Nina).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328846.html).
+<!-- /illustration:bof1-chihaya-b-89-japanese -->
+
+<!-- illustration:bof1-chihaya-d-28-japanese -->
+![リュウ (Ryu) as a small red dragon fights コダイバナ (FlowerX) near 風の村 (Gust). ひっさつ marks a critical hit.](https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/0f/ef/j/o1080072915710423187.jpg)
+
+*リュウ (Ryu) as a small red dragon fights コダイバナ (FlowerX) near 風の村 (Gust). ひっさつ marks a critical hit.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
+<!-- /illustration:bof1-chihaya-d-28-japanese -->
+
 | Dragon | AP | Defense | Damage |
 | --- | --- | --- | --- |
 | スノウパピー (SnoDr) | 7 | 112% | 100 ice, one enemy |
@@ -109,6 +133,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2026/).
 <!-- /illustration:bof1-form-26-064 -->
+
+<!-- illustration:bof1-chihaya-d-5-japanese -->
+![The list after the second shrine has スノウドラゴン, ファイアドラゴン, サンダードラゴン and ホーリードラゴン as new dragons.](https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/d5/64/j/o1080070315710422832.jpg)
+
+*The list after the second shrine has スノウドラゴン, ファイアドラゴン, サンダードラゴン and ホーリードラゴン as new dragons.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
+<!-- /illustration:bof1-chihaya-d-5-japanese -->
 
 <!-- illustration:bof1-form-26-065 -->
 ![Ryu as the IceDgn hits for 190.](https://lparchive.org/Breath-of-Fire/Update%2026/39-029.png)
@@ -141,6 +173,22 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2026/).
 <!-- /illustration:bof1-form-26-068 -->
+
+<!-- illustration:bof1-chihaya-d-31-japanese -->
+![リュウ (Ryu) as a white dragon fights かいぞうニコル (RugaX) in 風の村 (Gust), beside ニーナ (Nina) and the fused ダンク (Karn).](https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/67/50/j/o1080072015710423192.jpg)
+
+*リュウ (Ryu) as a white dragon fights かいぞうニコル (RugaX) in 風の村 (Gust), beside ニーナ (Nina) and the fused ダンク (Karn).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
+<!-- /illustration:bof1-chihaya-d-31-japanese -->
+
+<!-- illustration:bof1-chihaya-d-73-japanese -->
+![リュウ (Ryu) as a golden dragon fights カーラ (Cerl) in 時空の塔 (Tock).](https://stat.ameba.jp/user_images/20251105/23/chihayafuru0402/8a/c8/j/o1080071515710424308.jpg)
+
+*リュウ (Ryu) as a golden dragon fights カーラ (Cerl) in 時空の塔 (Tock).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
+<!-- /illustration:bof1-chihaya-d-73-japanese -->
 
 | Dragon | AP | Defense | Damage |
 | --- | --- | --- | --- |
@@ -218,6 +266,46 @@ Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2045/).
 <!-- /illustration:bof1-form-45-078 -->
+
+<!-- illustration:bof1-chihaya-e-15-japanese -->
+![The list of リュウ (Ryu) is complete: カイザードラゴン (Rudra) and さいごのちから (Agni) are the last two.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/20/68/j/o1080073115711955109.jpg)
+
+*The list of リュウ (Ryu) is complete: カイザードラゴン (Rudra) and さいごのちから (Agni) are the last two.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-15-japanese -->
+
+<!-- illustration:bof1-chihaya-e-56-japanese -->
+![This picture fills the screen of the Game Boy Advance as リュウ (Ryu) turns into カイザードラゴン (Rudra) in the fight against ゴダ (Goda).](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/cc/2d/j/o1080074315711956367.jpg)
+
+*This picture fills the screen of the Game Boy Advance as リュウ (Ryu) turns into カイザードラゴン (Rudra) in the fight against ゴダ (Goda).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-56-japanese -->
+
+<!-- illustration:bof1-chihaya-e-28-japanese -->
+![リュウ (Ryu) as カイザードラゴン (Rudra) fights ゾーゴン (Zog) in 帝都 (Scande), beside ニーナ (Nina), ディース (Bleu) and the fused ダンク (Karn).](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/58/08/j/o1080072915711955139.jpg)
+
+*リュウ (Ryu) as カイザードラゴン (Rudra) fights ゾーゴン (Zog) in 帝都 (Scande), beside ニーナ (Nina), ディース (Bleu) and the fused ダンク (Karn).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-28-japanese -->
+
+<!-- illustration:bof1-chihaya-e-65-japanese -->
+![This picture fills the screen of the Game Boy Advance as everyone becomes さいごのちから (Agni) in the fight against ミリア (Tyr).](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/1a/df/j/o1080074015711956628.jpg)
+
+*This picture fills the screen of the Game Boy Advance as everyone becomes さいごのちから (Agni) in the fight against ミリア (Tyr).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-65-japanese -->
+
+<!-- illustration:bof1-chihaya-e-70-japanese -->
+![さいごのちから (Agni) does 999 damage to the true form of ミリア (Tyr). リュウ (Ryu) has 799 HP and 5 AP left.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/5a/13/j/o1080072415711956641.jpg)
+
+*さいごのちから (Agni) does 999 damage to the true form of ミリア (Tyr). リュウ (Ryu) has 799 HP and 5 AP left.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-70-japanese -->
 
 | Dragon | AP | Defense | Damage |
 | --- | --- | --- | --- |

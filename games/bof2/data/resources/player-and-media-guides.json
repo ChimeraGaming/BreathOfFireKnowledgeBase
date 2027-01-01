@@ -3029,5 +3029,95 @@
     "evidence": [
       "https://ameblo.jp/ryointothesky/entry-12077285826.html"
     ]
+  },
+  {
+    "id": "bof2-reniese-clear-report",
+    "name": "【ゲーム】ブレスオブファイアⅡクリア",
+    "author": "reniese; 光と闇のゲーマー空間_Ver2",
+    "originalUrl": "https://reniese.livedoor.blog/archives/1077431956.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese Super Famicom version"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A report after about 25 hours of play: the hidden holy shaman, what the good ending needs, and a comparison with the first game.",
+    "lastUpdate": "2020-05-06",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://reniese.livedoor.blog/archives/1077431956.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://reniese.livedoor.blog/archives/1077431956.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://reniese.livedoor.blog/archives/1077431956.html"
+    ]
+  },
+  {
+    "id": "bof2-unigon-review",
+    "name": "ストーリーの良さと難易度がグッと上がった！「ブレスオブファイア2」クリア",
+    "author": "うにごん (note)",
+    "originalUrl": "https://note.com/tutuki_777/n/n7cb998e9c3b9",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese version on Nintendo Switch"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "A review after about 40 hours on Switch, with little about the plot and with advice for new players on rewinding, the Dragon's Tear and the map button.",
+    "lastUpdate": "2022-06-25",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://note.com/tutuki_777/n/n7cb998e9c3b9",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/tutuki_777/n/n7cb998e9c3b9",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://note.com/tutuki_777/n/n7cb998e9c3b9"
+    ]
+  },
+  {
+    "id": "bof2-poponponpo-characters",
+    "name": "ブレスオブファイアⅡ 使命の子 あらすじとキャラ解説",
+    "author": "早く仕事辞めたい日記 (Hatena Blog)",
+    "originalUrl": "https://poponponpo.hatenablog.com/entry/2020/10/08/073900",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese Super Famicom version"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A short summary of the story and one player's view of each of the nine party members and their fusions.",
+    "lastUpdate": "2020-10-08",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://poponponpo.hatenablog.com/entry/2020/10/08/073900",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://poponponpo.hatenablog.com/entry/2020/10/08/073900",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://poponponpo.hatenablog.com/entry/2020/10/08/073900"
+    ]
   }
 ]

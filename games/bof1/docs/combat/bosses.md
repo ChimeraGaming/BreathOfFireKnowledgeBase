@@ -383,6 +383,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-poppo-boss-grimfowl -->
 
+<!-- illustration:bof1-chihaya-c-51-japanese -->
+![The words つよくなれ, "become strong", stand over the fight against コカトリス (GrimFowl) in コカトリスの森. ビルダー (Ox), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) fight.](https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/8e/b1/j/o1080072615708978592.jpg)
+
+*The words つよくなれ, "become strong", stand over the fight against コカトリス (GrimFowl) in コカトリスの森. ビルダー (Ox), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) fight.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html).
+<!-- /illustration:bof1-chihaya-c-51-japanese -->
+
 <!-- illustration:bof1-boss-slimex -->
 ![Three SlimeX fight the party in Nabal Castle.](https://lparchive.org/Breath-of-Fire/Update%2022/27-019.png)
 
@@ -583,6 +591,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-poppo-boss-mothro -->
 
+<!-- illustration:bof1-chihaya-d-47-japanese -->
+![The words じかんよ とまれ, "stop, time", stand over the fight against ドリーマー (Mothro) in the dream of モグ (Mogu).](https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/7f/ec/j/o1080073015710423366.jpg)
+
+*The words じかんよ とまれ, "stop, time", stand over the fight against ドリーマー (Mothro) in the dream of モグ (Mogu).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
+<!-- /illustration:bof1-chihaya-d-47-japanese -->
+
 <!-- illustration:bof1-boss-mote -->
 ![Mote is a blur of squares at the start of the fight in his own dream.](https://lparchive.org/Breath-of-Fire/Update%2035/60-048.png)
 
@@ -598,6 +614,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-poppo-boss-mote -->
+
+<!-- illustration:bof1-chihaya-d-60-japanese -->
+![The squares of ジグムト (Mote) are smaller after some plain attacks, and his shape starts to show. リュウ (Ryu), the fused ダンク (Karn), ニーナ (Nina) and ディース (Bleu) fight him.](https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/8b/11/j/o1080074715710423558.jpg)
+
+*The squares of ジグムト (Mote) are smaller after some plain attacks, and his shape starts to show. リュウ (Ryu), the fused ダンク (Karn), ニーナ (Nina) and ディース (Bleu) fight him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
+<!-- /illustration:bof1-chihaya-d-60-japanese -->
 
 <!-- illustration:bof1-poppo-boss-mote-true -->
 ![The true shape of ジグムト (Mote) shows after enough damage. A hit does 28 to him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/f71977703bf5c33214e847bf2d617765.png)
@@ -683,6 +707,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-poppo-boss-sara -->
 
+<!-- illustration:bof1-chihaya-e-41-japanese -->
+![The party has 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/e0/6c/j/o1080071815711955997.jpg)
+
+*The party has 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-41-japanese -->
+
 <!-- illustration:bof1-boss-goda -->
 ![Goda fights Ryu, Nina, Bleu and the fused Karn in the Obelisk.](https://lparchive.org/Breath-of-Fire/Update%2044/64-053.png)
 
@@ -714,6 +746,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-poppo-boss-jade -->
+
+<!-- illustration:bof1-chihaya-e-60-japanese -->
+![リュウ (Ryu) as カイザードラゴン (Rudra) fights ジュダス (Jade) in 浮遊要塞 (Obelisk), with ディース (Bleu), ニーナ (Nina) and the fused ダンク (Karn). This player found him the hardest boss of the game.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/ad/1c/j/o1080074315711956612.jpg)
+
+*リュウ (Ryu) as カイザードラゴン (Rudra) fights ジュダス (Jade) in 浮遊要塞 (Obelisk), with ディース (Bleu), ニーナ (Nina) and the fused ダンク (Karn). This player found him the hardest boss of the game.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+<!-- /illustration:bof1-chihaya-e-60-japanese -->
 
 <!-- illustration:bof1-boss-tyr -->
 ![The goddess Tyr floats in a ring of light before Ryu, Nina, Bleu and Ox.](https://lparchive.org/Breath-of-Fire/Update%2045/43-032.png)
