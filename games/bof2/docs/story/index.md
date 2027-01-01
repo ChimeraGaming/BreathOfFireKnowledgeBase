@@ -2,6 +2,8 @@
 
 In 2015 Capcom showed scenes from the series in たびのきろく (travel record) on its Japanese series site. This page lists 9 of them for Breath of Fire II in story order, with the title that Capcom gave each scene. The text follows the published reports. The English pictures use a later translation, so some names differ from the official English game. This page has story spoilers.
 
+For the whole story in pictures, see the journey: [part 1](journey.md)
+
 ## [22401] 巨大カエルとの出会い
 
 Ryu sails to find the person who did the crime that ボッシュ (Bow) was blamed for. In シャロンの森 he meets a giant frog. The frog says a witch cursed it and asks the party to go to the 魔女の塔. [Report](https://dengekionline.com/elem/000/001/120/1120904/).

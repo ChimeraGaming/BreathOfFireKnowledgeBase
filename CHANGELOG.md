@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.59 - 2027-01-01
+
+- Added the first part of the journey of II: the lost pet, the Battle Show, Joker, Windia, the first fusion and the prince who was a frog.
+- It has 70 pictures, 35 scenes in Japanese and English each.
+
 ## 0.3.58 - 2027-01-01
 
 - Added a page of official artwork to the guide of I, with 43 drawings of the heroes, villains, dragons, fusions, monsters, bosses and keys.
