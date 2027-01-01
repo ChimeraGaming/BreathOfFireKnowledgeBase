@@ -1,0 +1,357 @@
+# [32550] Training and Rare Items
+
+How to raise the six heroes of Breath of Fire III with the right masters, where to gain levels quickly, and how to get the rarest items.
+
+Everything here comes from the play diary of pu2014, [BOF3_キャラ育成1_大まかな育成方針](https://ameblo.jp/pu2014/entry-11910523198.html) and the entries after it. The author played the Japanese PSP version twice and then went on to level 99. The values at level 99 were worked out from tables by the author, and the menus in the pictures show what was reached in the game. We have not tested any of it.
+
+Contents: [How to plan](#32551), [A plan for each hero](#32552), [Quick levels](#32553), [Rare items](#32554), [Counts and small finds](#32555).
+
+## [32551] How to plan
+
+Each [master](../masters/index.md#31602) adds to some values and takes from others whenever a pupil gains a level. The author sums up what follows from that:
+
+<!-- illustration:bof3-training-62531-4 -->
+![リュウ (Ryu) at level 41, レイ (Rei) at 37 and モモ (Momo) at 37 after the second game. Two of them learn from ファール (Fahl), Rei from メルリープ (Meryleep).](https://stat.ameba.jp/user_images/20141114/00/pu2014/d0/5b/p/o0384021813128369902.png)
+
+*リュウ (Ryu) at level 41, レイ (Rei) at 37 and モモ (Momo) at 37 after the second game. Two of them learn from ファール (Fahl), Rei from メルリープ (Meryleep).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html).
+<!-- /illustration:bof3-training-62531-4 -->
+
+- **Start early.** The bonus comes with each level, so a low level at the first lesson is worth more. In the second game Ryu stayed at level 1 until he could learn from ファール (Fahl).
+- **One level at a time.** A loss cannot push a gain below zero. If two levels come at once, the gains are added up first and the loss counts twice against the sum. Gains of 1 and 3 AP with a loss of 2 per level give 1 AP when taken one by one, and nothing when taken together.
+- **Hard masters late.** After level 50 the heroes grow little by themselves, so losses hurt less. ディース (Deis) and 竜の神 (Ladon) take a lot of HP. In the first game モモ (Momo) went to Ladon before level 50 and stayed weak for the rest of it.
+- **999 is the limit.** Equipment and assist spells count toward it. They can double a value, so about 500 is enough.
+- **Agility of 120** is enough for an extra turn against バーサーカー (Berserkr), and 160 against マジックマスター (ArchMage). One ハサート (Speed) helps to get there.
+- **Intelligence from fish.** さかなのお頭 (Fish-head) raises it. With 15 faeries making gifts and 5 hunting, the author got 15 of them after every seven battles. The plans of the second game therefore leave intelligence out.
+
+Sources: [育成1](https://ameblo.jp/pu2014/entry-11910523198.html), [プレイ日記16](https://ameblo.jp/pu2014/entry-11926505641.html), [プレイ日記17](https://ameblo.jp/pu2014/entry-11952062531.html), [プレイ日記18](https://ameblo.jp/pu2014/entry-11952839257.html).
+
+## [32552] A plan for each hero
+
+The plans of the second game, with the number of levels spent with each master up to level 99. The author's entries give the order level by level.
+
+<!-- illustration:bof3-training-58528-4 -->
+![リュウ (Ryu) at level 99 has 675 HP and 360 AP.](https://stat.ameba.jp/user_images/20141125/00/pu2014/a0/00/j/o0480027213139481897.jpg)
+
+*リュウ (Ryu) at level 99 has 675 HP and 360 AP.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-training-58528-4 -->
+
+<!-- illustration:bof3-training-58528-5 -->
+![ガーランド (Garr) at level 99 has 510 HP and 496 power.](https://stat.ameba.jp/user_images/20141125/00/pu2014/6a/8f/j/o0480027213139483705.jpg)
+
+*ガーランド (Garr) at level 99 has 510 HP and 496 power.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-training-58528-5 -->
+
+<!-- illustration:bof3-training-58528-6 -->
+![モモ (Momo) at level 99 has 497 power and 500 intelligence.](https://stat.ameba.jp/user_images/20141125/00/pu2014/c2/eb/j/o0480027213139483706.jpg)
+
+*モモ (Momo) at level 99 has 497 power and 500 intelligence.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-training-58528-6 -->
+
+| Hero | Masters and levels | Idea |
+| --- | --- | --- |
+| リュウ (Ryu) | ファール (Fahl) 45, ギョド (Giotto) 44, メルリープ (Meryleep) 9 | Made for カイザードラゴン (Kaiser), which multiplies his values. He is slow at first |
+| ニーナ (Nina) | ファール (Fahl) 32, メルリープ (Meryleep) 25, ディース (Deis) 12, 賢樹 (Yggdrasil) 8, ホンダラ (Hondara) 5, and 3 each with デュランダール (Durandal), リー (Lee), ラング (Lang) and ウィン (Wynn) | Fast, to heal and help in extra turns. She collects many skills |
+| レイ (Rei) | ババデル (Bunyan) 45, ファール (Fahl) 21, 竜の神 (Ladon) 6, バイス (Bais) 3, ディース (Deis) 3, メイガス (Mygas) 1 | HP and power. ワータイガー (Weretiger) triples his power, so 333 is enough |
+| モモ (Momo) | 竜の神 (Ladon) 20, ババデル (Bunyan) 18, ファール (Fahl) 16, ディース (Deis) 12, メルリープ (Meryleep) 9, エミタイ (Emitai) 8, ドロンゾ (D'Lonzo) 4, ギョド (Giotto) 2 | Power, because her weapons are strong. シャドウウォーク (Shadowwalk) never misses |
+| ペコロス (Peco) | ファール (Fahl) 88, ギョド (Giotto) 10 | HP and defense. はいすいのじん (Last Resort) turns his defense into power |
+| ガーランド (Garr) | ババデル (Bunyan) 30, ファール (Fahl) 19, 竜の神 (Ladon) 15, ディース (Deis) 15, ハチオー (Hachio) 4, メルリープ (Meryleep) 2, ギョド (Giotto) 1 | HP and power. He learns from Deis and Ladon last |
+
+The values at level 99, without a master and with these plans, before equipment:
+
+| Hero |  | HP | AP | Power | Defense | Agility | Intelligence |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| リュウ (Ryu) | no master | 328 | 228 | 208 | 144 | 91 | 187 |
+|  | trained | 675 | 360 | 209 | 239 | 71 | 114 |
+| ニーナ (Nina) | no master | 220 | 321 | 103 | 112 | 100 | 229 |
+|  | trained | 320 | 370 | 114 | 200 | 162 | 243 |
+| レイ (Rei) | no master | 285 | 112 | 178 | 144 | 123 | 139 |
+|  | trained | 459 | 85 | 307 | 263 | 132 | 91 |
+| モモ (Momo) | no master | 272 | 212 | 177 | 124 | 74 | 267 |
+|  | trained | 350 | 249 | 274 | 210 | 128 | 297 |
+| ペコロス (Peco) | no master | 472 | 200 | 242 | 203 | 41 | 57 |
+|  | trained | 864 | 230 | 328 | 467 | 5 | 14 |
+| ガーランド (Garr) | no master | 385 | 47 | 252 | 189 | 61 | 100 |
+|  | trained | 510 | 80 | 382 | 299 | 94 | 121 |
+
+For the first game the author used other plans, among them one that gave ニーナ (Nina) 431 intelligence with 28 levels at エミタイ (Emitai).
+
+Sources: [リュウ2](https://ameblo.jp/pu2014/entry-11947694273.html), [ニーナ2](https://ameblo.jp/pu2014/entry-11950360273.html), [レイ2](https://ameblo.jp/pu2014/entry-11950364611.html), [モモ2](https://ameblo.jp/pu2014/entry-11950778035.html), [ペコロス2](https://ameblo.jp/pu2014/entry-11950783083.html), [ガーランド2](https://ameblo.jp/pu2014/entry-11950781367.html), and the [first plan for ニーナ](https://ameblo.jp/pu2014/entry-11924217525.html).
+
+## [32553] Quick levels
+
+<!-- illustration:bof3-training-92937-0 -->
+![リュウ (Ryu) as a winged hybrid, ペコロス (Peco) and ニーナ (Nina) fight two アンモナイカ on the 黒い船 (Black Ship). One is hit for 2,663.](https://stat.ameba.jp/user_images/20140906/23/pu2014/20/00/j/o0480027213058678995.jpg)
+
+*リュウ (Ryu) as a winged hybrid, ペコロス (Peco) and ニーナ (Nina) fight two アンモナイカ on the 黒い船 (Black Ship). One is hit for 2,663.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-training-92937-0 -->
+
+<!-- illustration:bof3-training-92937-1 -->
+![ペコロス (Peco) reaches level 37 on the 黒い船 (Black Ship) and gains 125 HP at once.](https://stat.ameba.jp/user_images/20140906/23/pu2014/56/e5/j/o0480027213058678997.jpg)
+
+*ペコロス (Peco) reaches level 37 on the 黒い船 (Black Ship) and gains 125 HP at once.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-training-92937-1 -->
+
+<!-- illustration:bof3-training-27894-2 -->
+![Three スタリオン (Stallion) samples gave リュウ (Ryu), ペコロス (Peco) and レイ (Rei) 196,605 EXP, three times the limit.](https://stat.ameba.jp/user_images/20140915/19/pu2014/c4/3f/j/o0480027213067656516.jpg)
+
+*Three スタリオン (Stallion) samples gave リュウ (Ryu), ペコロス (Peco) and レイ (Rei) 196,605 EXP, three times the limit.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html).
+<!-- /illustration:bof3-training-27894-2 -->
+
+<!-- illustration:bof3-training-27894-3 -->
+![ペコロス (Peco) took all of it with そうどり (Monopolize) and is now at level 48.](https://stat.ameba.jp/user_images/20140915/19/pu2014/67/ad/j/o0480027213067656518.jpg)
+
+*ペコロス (Peco) took all of it with そうどり (Monopolize) and is now at level 48.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html).
+<!-- /illustration:bof3-training-27894-3 -->
+
+<!-- illustration:bof3-training-39257-0 -->
+![13,751 EXP on ズブロ火山 (Mt. Zublo) for リュウ (Ryu), モモ (Momo) and ガーランド (Garr).](https://stat.ameba.jp/user_images/20141115/23/pu2014/6c/95/j/o0480027213130310308.jpg)
+
+*13,751 EXP on ズブロ火山 (Mt. Zublo) for リュウ (Ryu), モモ (Momo) and ガーランド (Garr).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記18\_レベル上げとレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11952839257.html).
+<!-- /illustration:bof3-training-39257-0 -->
+
+<!-- illustration:bof3-training-58528-3 -->
+![LVMAX: リュウ (Ryu) cannot rise any further. ガーランド (Garr) and モモ (Momo) come close on ズブロ火山 (Mt. Zublo).](https://stat.ameba.jp/user_images/20141125/00/pu2014/13/af/j/o0480027213139481840.jpg)
+
+*LVMAX: リュウ (Ryu) cannot rise any further. ガーランド (Garr) and モモ (Momo) come close on ズブロ火山 (Mt. Zublo).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-training-58528-3 -->
+
+- **カザンガン (Vulcan)** on ズブロ火山 (Mt. Zublo) is the author's choice for most of the game. 夢氷撃 (Frost Strike) and weapons of ice make it easy.
+- **グミダイン (GooTitan)** near リヴェット山 (Mt. Levett) falls in one blow to レイ (Rei) as a ワータイガー (Weretiger), alone at the front.
+- **The two アンモナイカ** on the 黒い船 (Black Ship) give a lot of EXP for their strength. ペコロス (Peco) used そうどり (Monopolize) and the party threw リッチマード (Ivory Dice).
+- **The three スタリオン (Stallion) samples** near the end give 5,000 EXP each. Four リッチマード (Ivory Dice) bring one of them to the limit of 65,535.
+- **ラーバビースト (Lava Man)** on ズブロ火山 (Mt. Zublo) is the best of all, see below.
+
+One enemy gives 65,535 EXP at most, and the three in the party share it. そうどり (Monopolize) gives everything to one. A hero who is knocked out gets nothing, so the rest gets more.
+
+Each attack with fire makes the ラーバビースト (Lava Man) worth 1.6 times as much:
+
+| Fire attacks | EXP | Fire attacks | EXP |
+| ---: | ---: | ---: | ---: |
+| 0 | 90 | 8 | 3,858 |
+| 1 | 144 | 9 | 6,173 |
+| 2 | 230 | 10 | 9,877 |
+| 3 | 368 | 11 | 15,803 |
+| 4 | 589 | 12 | 25,285 |
+| 5 | 942 | 13 | 40,456 |
+| 6 | 1,507 | 14 | 64,730 |
+| 7 | 2,411 | 15 | 65,535 |
+
+It also gets stronger each time. The author gives the party ぐれんのゆびわ (Ring of Fire), puts リュウ (Ryu) alone at the front and uses ルビーセプター (Ruby Scepter), ブラスナックル (Brass Claws) or ドラゴンブレイド (Dragon Blade) as items for the fire. In the end a weapon of ice with くうきうち (Spirit Blast), せんぎり (Mighty Chop) or シャドウウォーク (Shadowwalk) finishes it. One of them takes about five minutes, and two to four of them were enough for a level even above 80.
+
+Sources: [プレイ日記08](https://ameblo.jp/pu2014/entry-11917554896.html), [11](https://ameblo.jp/pu2014/entry-11921092937.html), [15](https://ameblo.jp/pu2014/entry-11925427894.html), [18](https://ameblo.jp/pu2014/entry-11952839257.html), [20](https://ameblo.jp/pu2014/entry-11956558528.html).
+
+## [32554] Rare items
+
+What the author hunted in the last places of the game. おまじない (Charm) helps to make enemies leave items. Where each enemy lives is on the page for [monsters of the second half](../enemies/monsters-adult.md).
+
+<!-- illustration:bof3-training-39257-2 -->
+![ガーランド (Garr), モモ (Momo) and リュウ (Ryu) get the ミストアーマー (Mist Armor) from the enemy of the same name.](https://stat.ameba.jp/user_images/20141116/07/pu2014/30/00/j/o0480027213130498205.jpg)
+
+*ガーランド (Garr), モモ (Momo) and リュウ (Ryu) get the ミストアーマー (Mist Armor) from the enemy of the same name.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記18\_レベル上げとレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11952839257.html).
+<!-- /illustration:bof3-training-39257-2 -->
+
+<!-- illustration:bof3-training-20426-3 -->
+![闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.](https://stat.ameba.jp/user_images/20140913/19/pu2014/26/5e/j/o0480027213065420670.jpg)
+
+*闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-training-20426-3 -->
+
+<!-- illustration:bof3-training-20426-4 -->
+![ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).](https://stat.ameba.jp/user_images/20140913/19/pu2014/3d/ef/j/o0480027213065420827.jpg)
+
+*ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-training-20426-4 -->
+
+<!-- illustration:bof3-training-27894-0 -->
+![ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.](https://stat.ameba.jp/user_images/20140915/19/pu2014/bb/55/j/o0480027213067660005.jpg)
+
+*ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html).
+<!-- /illustration:bof3-training-27894-0 -->
+
+<!-- illustration:bof3-training-92937-5 -->
+![レイ (Rei), ガーランド (Garr) and リュウ (Ryu) get the ファントムドレス (PhantomDress) on the 鉄塔 (Antenna Tower).](https://stat.ameba.jp/user_images/20140906/23/pu2014/7c/6a/j/o0480027213058682680.jpg)
+
+*レイ (Rei), ガーランド (Garr) and リュウ (Ryu) get the ファントムドレス (PhantomDress) on the 鉄塔 (Antenna Tower).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-training-92937-5 -->
+
+<!-- illustration:bof3-training-92937-4 -->
+![The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).](https://stat.ameba.jp/user_images/20140906/23/pu2014/d7/65/j/o0480027213058682679.jpg)
+
+*The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-training-92937-4 -->
+
+<!-- illustration:bof3-training-38222-0 -->
+![A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr).](https://stat.ameba.jp/user_images/20140907/21/pu2014/6c/8c/j/o0480027213059575225.jpg)
+
+*A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記12\_青年期砂漠越え手前). [Source](https://ameblo.jp/pu2014/entry-11921538222.html).
+<!-- /illustration:bof3-training-38222-0 -->
+
+<!-- illustration:bof3-training-20426-2 -->
+![The copy shop of the village has turned one 命のうでわ (Ivory Charm) into two.](https://stat.ameba.jp/user_images/20140913/19/pu2014/82/04/j/o0480027213065420015.jpg)
+
+*The copy shop of the village has turned one 命のうでわ (Ivory Charm) into two.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-training-20426-2 -->
+
+| Enemy | Item | Chance | Notes |
+| --- | --- | --- | --- |
+| レッドドラコ (RedDrake), ブルードラコ (IceDrake) | ドラゴンファング (Dragonfang) | 1/256 | Took the longest |
+| グミオウ (Goo King) | グミオウの剣 (GooKingSword) | 1/256 | Came after about 15 of them |
+| ドゥエルガル (Revenant) | ディアナのドレス (Diana'sDress) | 1/256 | Came at the first try |
+| ガードソウル (Wraith) | ディバインヘルム (Divine Helm) | 1/128 | Not found |
+| ナイトロード (Vampire) | 闇しょうぞく (Burglar Garb) | 1/128 | Beat it before its bats for 4,000 EXP each |
+| ナイトロード (Vampire) | ライフスティール (Lifestealer) | 1/128 | Not found |
+| ナイトメア (Nitemare) | 闇しょうぞく (Burglar Garb) | 1/128 |  |
+| ミストアーマー (Mist Man) | ミストアーマー (Mist Armor) | 1/64 | Beat it with few strong blows |
+| リビングアーマー (Armor) | ギデオンスーツ (Gideon's Garb) | 1/64 |  |
+| ベネトレイター (Reaper) | ファントムドレス (PhantomDress) | 1/64 | On the 鉄塔 (Antenna Tower) |
+| バーサーカー (Berserkr) | ぶしんの小手 (Aries Gloves) | 1/64 | Easy to steal after おまじない (Charm) |
+| バーサーカー (Berserkr) | ラムファダスピア (Rufad'sSpear) | 1/64 | Not found after more than 30 |
+
+- **グミオウ (Goo King)** runs away. Stealing the あおりんご (Green Apple) is not enough to stop it: it also has to be attacked afterwards. モモ (Momo) stole and リュウ (Ryu) struck, with two いだてんのたび (Speed Boots) for an agility above 70.
+- **マジックマスター (ArchMage)** always leaves the ティルヴィング (Holy Avenger). In the first game the author used a 時の砂 (Hourglass) to act first and then only オーラスマッシュ (Aura). Later a single dragon was enough, because it casts nothing but ベネディクション (Benediction) against one hero alone.
+- **命のうでわ (Ivory Charm)** comes from faerie explorers sent far away. It took about 15 tries with 8 faeries. The copy shop of the village made a second one.
+- **Money** comes from きんのたまご (Gold Egg) in the ファクトリー (Factory): 20,000 ゼニー for each.
+
+Sources: [プレイ日記11](https://ameblo.jp/pu2014/entry-11921092937.html), [12](https://ameblo.jp/pu2014/entry-11921538222.html), [13](https://ameblo.jp/pu2014/entry-11924420426.html), [18](https://ameblo.jp/pu2014/entry-11952839257.html), [19](https://ameblo.jp/pu2014/entry-11953705270.html), [20](https://ameblo.jp/pu2014/entry-11956558528.html).
+
+## [32555] Counts and small finds
+
+A faerie in the village counts what the party has done. At the end of the two games the author wrote down:
+
+<!-- illustration:bof3-training-20426-0 -->
+![ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.](https://stat.ameba.jp/user_images/20140913/19/pu2014/00/00/j/o0480027213065420017.jpg)
+
+*ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-training-20426-0 -->
+
+<!-- illustration:bof3-training-05641-0 -->
+![The faerie says that リュウ (Ryu) has searched 94 drawers. レイ (Rei) and ニーナ (Nina) are with him.](https://stat.ameba.jp/user_images/20140917/23/pu2014/d7/a1/j/o0480027213070088521.jpg)
+
+*The faerie says that リュウ (Ryu) has searched 94 drawers. レイ (Rei) and ニーナ (Nina) are with him.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記16\_クリア情報とその後). [Source](https://ameblo.jp/pu2014/entry-11926505641.html).
+<!-- /illustration:bof3-training-05641-0 -->
+
+<!-- illustration:bof3-training-54896-0 -->
+![The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.](https://stat.ameba.jp/user_images/20140831/10/pu2014/a1/71/j/o0480027213051777253.jpg)
+
+*The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記08\_青年期共同体とLv上げ). [Source](https://ameblo.jp/pu2014/entry-11917554896.html).
+<!-- /illustration:bof3-training-54896-0 -->
+
+<!-- illustration:bof3-training-58528-10 -->
+![The last count with モモ (Momo), ガーランド (Garr) and リュウ (Ryu): 70 hours 58 minutes, 2,337 battles and 1,315,524 ゼニー.](https://stat.ameba.jp/user_images/20141125/00/pu2014/9a/d9/j/o0480041513139484657.jpg)
+
+*The last count with モモ (Momo), ガーランド (Garr) and リュウ (Ryu): 70 hours 58 minutes, 2,337 battles and 1,315,524 ゼニー.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-training-58528-10 -->
+
+<!-- illustration:bof3-training-62531-3 -->
+![ニーナ (Nina) and リュウ (Ryu) find a bag beside bones in the desert.](https://stat.ameba.jp/user_images/20141114/00/pu2014/83/81/p/o0384021813128369515.png)
+
+*ニーナ (Nina) and リュウ (Ryu) find a bag beside bones in the desert.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html).
+<!-- /illustration:bof3-training-62531-3 -->
+
+<!-- illustration:bof3-training-62531-2 -->
+![The crowd on リュウ (Ryu)'s side at the last fight of the contest. Chun-Li stands among them at the right, in blue.](https://stat.ameba.jp/user_images/20141114/00/pu2014/e0/a1/p/o0384021813128369513.png)
+
+*The crowd on リュウ (Ryu)'s side at the last fight of the contest. Chun-Li stands among them at the right, in blue.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html).
+<!-- /illustration:bof3-training-62531-2 -->
+
+<!-- illustration:bof3-training-27894-1 -->
+![Five サンプル８ (Sample 8), copies of ヒヨちゃん (Rocky), are hit by モモ (Momo), リュウ (Ryu) and ニーナ (Nina) below Station Myria.](https://stat.ameba.jp/user_images/20140915/19/pu2014/33/68/j/o0480027213067656517.jpg)
+
+*Five サンプル８ (Sample 8), copies of ヒヨちゃん (Rocky), are hit by モモ (Momo), リュウ (Ryu) and ニーナ (Nina) below Station Myria.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html).
+<!-- /illustration:bof3-training-27894-1 -->
+
+<!-- illustration:bof3-training-17095-0 -->
+![リュウ (Ryu) as a large horned dragon fights ヘルライダー (Arwan), which uses れいき (Chill), in his dream.](https://stat.ameba.jp/user_images/20140915/14/pu2014/f0/00/j/o0478027013067339037.jpg)
+
+*リュウ (Ryu) as a large horned dragon fights ヘルライダー (Arwan), which uses れいき (Chill), in his dream.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html).
+<!-- /illustration:bof3-training-17095-0 -->
+
+<!-- illustration:bof3-training-17095-1 -->
+![リュウ (Ryu) as カイザードラゴン (Kaiser) stands before the ドラゴンロード (Dragon Lord) in エデン (Eden).](https://stat.ameba.jp/user_images/20140915/14/pu2014/13/22/j/o0478027013067339034.jpg)
+
+*リュウ (Ryu) as カイザードラゴン (Kaiser) stands before the ドラゴンロード (Dragon Lord) in エデン (Eden).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html).
+<!-- /illustration:bof3-training-17095-1 -->
+
+<!-- illustration:bof3-training-17095-3 -->
+![ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).](https://stat.ameba.jp/user_images/20140915/14/pu2014/90/00/j/o0478027013067339036.jpg)
+
+*ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html).
+<!-- /illustration:bof3-training-17095-3 -->
+
+| Count | First game | Second game |
+| --- | ---: | ---: |
+| Time | 45:22 | 39:38 |
+| Battles | 1,286 | 1,249 |
+| ゼニー earned | 786,644 | 672,032 |
+| Drawers searched | 94 | 94 |
+| Treasure found | 200 | 246 |
+| Times fishing | 55 | 50 |
+
+- **94 drawers** is probably all there are, but the author is not sure. Treasure has no limit, because the bags found in the field count too.
+- **The desert** has more than its four big finds. On the way to them the author picked up 10 つばめのす (Swallow Eye), 5 さかなのお頭 (Fish-head) and 7 つきのしずく (Moon Tears) in bags.
+- **Chun-Li** from Street Fighter stands among the crowd on Ryu's side at the last fight of the contest. The author already knew that Sakura from the same series is in the crowd too.
+- **イワオカイン (Magmaite)** in the desert is hard to hurt, but weak to earth. ペコロス (Peco) alone at the front with the ロックブレイカー (Rockbreaker) nearly or fully beats it with one blow.
+- **Old bosses return** as samples below Station Myria. Not all of them have to be fought. Among them are five giant chickens that carry 命のかけら (Life Shard) to steal.
+- **ドラゴンロード (Dragon Lord).** The ドラゴンのやり (Dragon Spear) from a room on the way is made for this fight. ガーランド (Garr) did 3,200 damage with it and シャドウウォーク (Shadowwalk).
+- **The ghost of ヘルライダー (Arwan).** When it swings its scythe, a skull can be seen for two frames.
+- **セラピ,** the dream before the end, can be entered only once. It has three chests.
+
+Sources: [プレイ日記13](https://ameblo.jp/pu2014/entry-11924420426.html), [14](https://ameblo.jp/pu2014/entry-11924917095.html), [15](https://ameblo.jp/pu2014/entry-11925427894.html), [16](https://ameblo.jp/pu2014/entry-11926505641.html), [17](https://ameblo.jp/pu2014/entry-11952062531.html).
+
+[Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Masters](../masters/index.md) | [Steals and drops](../items/steal-and-drops.md) | [Monsters](../enemies/monsters-adult.md) | [Master index](../master-index.md)

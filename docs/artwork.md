@@ -3534,6 +3534,34 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: Light Bangle at Station Myria | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/) |
 | Breath of Fire III: Force Armor | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2022/) |
 | Breath of Fire III: Cupid's Lyre | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/) |
+| Breath of Fire III: End of the second game | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html) |
+| Breath of Fire III: Ryu at level 99 | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html) |
+| Breath of Fire III: Garr at level 99 | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html) |
+| Breath of Fire III: Momo at level 99 | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html) |
+| Breath of Fire III: Battle on the Black Ship | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html) |
+| Breath of Fire III: Peco at level 37 | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html) |
+| Breath of Fire III: 196,605 EXP | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html) |
+| Breath of Fire III: Peco at level 48 | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html) |
+| Breath of Fire III: EXP on Mt. Zublo | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記18\_レベル上げとレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11952839257.html) |
+| Breath of Fire III: Ryu at the highest level | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html) |
+| Breath of Fire III: Mist Armor | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記18\_レベル上げとレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11952839257.html) |
+| Breath of Fire III: Burglar Garb | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html) |
+| Breath of Fire III: Gideon's Garb | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html) |
+| Breath of Fire III: Diana's Dress | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html) |
+| Breath of Fire III: Phantom Dress | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html) |
+| Breath of Fire III: Flame Shield | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html) |
+| Breath of Fire III: The explorers return | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記12\_青年期砂漠越え手前). [Source](https://ameblo.jp/pu2014/entry-11921538222.html) |
+| Breath of Fire III: Two Ivory Charms | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html) |
+| Breath of Fire III: Magmaite in the desert | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html) |
+| Breath of Fire III: 94 drawers | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記16\_クリア情報とその後). [Source](https://ameblo.jp/pu2014/entry-11926505641.html) |
+| Breath of Fire III: 507 battles | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記08\_青年期共同体とLv上げ). [Source](https://ameblo.jp/pu2014/entry-11917554896.html) |
+| Breath of Fire III: The last count | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html) |
+| Breath of Fire III: A bag in the desert | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html) |
+| Breath of Fire III: Chun-Li in the crowd | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html) |
+| Breath of Fire III: Five giant chickens | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html) |
+| Breath of Fire III: Ryu against Arwan | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html) |
+| Breath of Fire III: Two dragons | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html) |
+| Breath of Fire III: Garr strikes the Dragon Lord | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html) |
 | Breath of Fire IV: Fou-Lu's Kham encounter | RPG Soluce PAL guide image; exact capture revision unverified | Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm) |
 | Breath of Fire IV: Battle with フォウル | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html) |
 | Breath of Fire IV: Early enemy-skill learning opportunity | RPG Soluce PAL guide image; exact capture revision unverified | Capcom: game imagery. Delldongo and Tennee: credited guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm) |

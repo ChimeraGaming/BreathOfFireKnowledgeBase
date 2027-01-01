@@ -23,6 +23,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Existing applications](applications/index.md) | Community applications and their documented features |
 | [Recent updates](revisions/index.md) | Changes to this knowledge base |
 | [Playing Breath of Fire III](walkthroughs/playing.md) | Where to find every master, dragon gene and shop, with the dragon forms |
+| [Training and rare items](walkthroughs/training.md) | Which masters to choose for each hero, quick levels and the rarest items |
 | [Bosses](enemies/bosses.md) | Every boss in story order with place, HP, items and tactics |
 | Enemies of the [childhood](enemies/monsters.md) and the [adult years](enemies/monsters-adult.md) | 103 ordinary enemies in Japanese and English with places, values, weaknesses and items |
 | [All skills](enemies/skills.md) | All 80 skills in Japanese and English with AP, effect and who teaches them |

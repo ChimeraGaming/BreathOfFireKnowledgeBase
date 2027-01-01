@@ -101173,6 +101173,762 @@
     "language": "english"
   },
   {
+    "id": "bof3-training-62531-4",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32551",
+    "title": "End of the second game",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141114/00/pu2014/d0/5b/p/o0384021813128369902.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11952062531.html",
+    "width": 384,
+    "height": 218,
+    "alt": "リュウ (Ryu) at level 41, レイ (Rei) at 37 and モモ (Momo) at 37 after the second game. Two of them learn from ファール (Fahl), Rei from メルリープ (Meryleep).",
+    "caption": "リュウ (Ryu) at level 41, レイ (Rei) at 37 and モモ (Momo) at 37 after the second game. Two of them learn from ファール (Fahl), Rei from メルリープ (Meryleep).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記17_まさかの2周目).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "End of the second game"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-58528-4",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32552",
+    "title": "Ryu at level 99",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/a0/00/j/o0480027213139481897.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu) at level 99 has 675 HP and 360 AP.",
+    "caption": "リュウ (Ryu) at level 99 has 675 HP and 360 AP.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu at level 99"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-58528-5",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32552",
+    "title": "Garr at level 99",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/6a/8f/j/o0480027213139483705.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ガーランド (Garr) at level 99 has 510 HP and 496 power.",
+    "caption": "ガーランド (Garr) at level 99 has 510 HP and 496 power.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Garr at level 99"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-58528-6",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32552",
+    "title": "Momo at level 99",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/c2/eb/j/o0480027213139483706.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "モモ (Momo) at level 99 has 497 power and 500 intelligence.",
+    "caption": "モモ (Momo) at level 99 has 497 power and 500 intelligence.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Momo at level 99"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-92937-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32553",
+    "title": "Battle on the Black Ship",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140906/23/pu2014/20/00/j/o0480027213058678995.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921092937.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu) as a winged hybrid, ペコロス (Peco) and ニーナ (Nina) fight two アンモナイカ on the 黒い船 (Black Ship). One is hit for 2,663.",
+    "caption": "リュウ (Ryu) as a winged hybrid, ペコロス (Peco) and ニーナ (Nina) fight two アンモナイカ on the 黒い船 (Black Ship). One is hit for 2,663.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記11_青年期彼の地と開通).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Battle on the Black Ship"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-92937-1",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32553",
+    "title": "Peco at level 37",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140906/23/pu2014/56/e5/j/o0480027213058678997.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921092937.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ペコロス (Peco) reaches level 37 on the 黒い船 (Black Ship) and gains 125 HP at once.",
+    "caption": "ペコロス (Peco) reaches level 37 on the 黒い船 (Black Ship) and gains 125 HP at once.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記11_青年期彼の地と開通).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Peco at level 37"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-27894-2",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32553",
+    "title": "196,605 EXP",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/19/pu2014/c4/3f/j/o0480027213067656516.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11925427894.html",
+    "width": 480,
+    "height": 272,
+    "alt": "Three スタリオン (Stallion) samples gave リュウ (Ryu), ペコロス (Peco) and レイ (Rei) 196,605 EXP, three times the limit.",
+    "caption": "Three スタリオン (Stallion) samples gave リュウ (Ryu), ペコロス (Peco) and レイ (Rei) 196,605 EXP, three times the limit.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記15_エンディング).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "196,605 EXP"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-27894-3",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32553",
+    "title": "Peco at level 48",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/19/pu2014/67/ad/j/o0480027213067656518.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11925427894.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ペコロス (Peco) took all of it with そうどり (Monopolize) and is now at level 48.",
+    "caption": "ペコロス (Peco) took all of it with そうどり (Monopolize) and is now at level 48.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記15_エンディング).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Peco at level 48"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-39257-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32553",
+    "title": "EXP on Mt. Zublo",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141115/23/pu2014/6c/95/j/o0480027213130310308.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11952839257.html",
+    "width": 480,
+    "height": 272,
+    "alt": "13,751 EXP on ズブロ火山 (Mt. Zublo) for リュウ (Ryu), モモ (Momo) and ガーランド (Garr).",
+    "caption": "13,751 EXP on ズブロ火山 (Mt. Zublo) for リュウ (Ryu), モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記18_レベル上げとレアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "EXP on Mt. Zublo"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-58528-3",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32553",
+    "title": "Ryu at the highest level",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/13/af/j/o0480027213139481840.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "LVMAX: リュウ (Ryu) cannot rise any further. ガーランド (Garr) and モモ (Momo) come close on ズブロ火山 (Mt. Zublo).",
+    "caption": "LVMAX: リュウ (Ryu) cannot rise any further. ガーランド (Garr) and モモ (Momo) come close on ズブロ火山 (Mt. Zublo).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu at the highest level"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-39257-2",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Mist Armor",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141116/07/pu2014/30/00/j/o0480027213130498205.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11952839257.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ガーランド (Garr), モモ (Momo) and リュウ (Ryu) get the ミストアーマー (Mist Armor) from the enemy of the same name.",
+    "caption": "ガーランド (Garr), モモ (Momo) and リュウ (Ryu) get the ミストアーマー (Mist Armor) from the enemy of the same name.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記18_レベル上げとレアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Mist Armor"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-20426-3",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Burglar Garb",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/26/5e/j/o0480027213065420670.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.",
+    "caption": "闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Burglar Garb"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-20426-4",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Gideon's Garb",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/3d/ef/j/o0480027213065420827.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).",
+    "caption": "ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Gideon's Garb"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-27894-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Diana's Dress",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/19/pu2014/bb/55/j/o0480027213067660005.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11925427894.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.",
+    "caption": "ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記15_エンディング).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Diana's Dress"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-92937-5",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Phantom Dress",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140906/23/pu2014/7c/6a/j/o0480027213058682680.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921092937.html",
+    "width": 480,
+    "height": 272,
+    "alt": "レイ (Rei), ガーランド (Garr) and リュウ (Ryu) get the ファントムドレス (PhantomDress) on the 鉄塔 (Antenna Tower).",
+    "caption": "レイ (Rei), ガーランド (Garr) and リュウ (Ryu) get the ファントムドレス (PhantomDress) on the 鉄塔 (Antenna Tower).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記11_青年期彼の地と開通).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Phantom Dress"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-92937-4",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Flame Shield",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140906/23/pu2014/d7/65/j/o0480027213058682679.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921092937.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).",
+    "caption": "The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記11_青年期彼の地と開通).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Flame Shield"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-38222-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "The explorers return",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140907/21/pu2014/6c/8c/j/o0480027213059575225.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921538222.html",
+    "width": 480,
+    "height": 272,
+    "alt": "A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr).",
+    "caption": "A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記12_青年期砂漠越え手前).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "The explorers return"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-20426-2",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Two Ivory Charms",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/82/04/j/o0480027213065420015.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The copy shop of the village has turned one 命のうでわ (Ivory Charm) into two.",
+    "caption": "The copy shop of the village has turned one 命のうでわ (Ivory Charm) into two.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Two Ivory Charms"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-20426-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "Magmaite in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/00/00/j/o0480027213065420017.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.",
+    "caption": "ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "Magmaite in the desert"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-05641-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "94 drawers",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140917/23/pu2014/d7/a1/j/o0480027213070088521.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11926505641.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The faerie says that リュウ (Ryu) has searched 94 drawers. レイ (Rei) and ニーナ (Nina) are with him.",
+    "caption": "The faerie says that リュウ (Ryu) has searched 94 drawers. レイ (Rei) and ニーナ (Nina) are with him.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記16_クリア情報とその後).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "94 drawers"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-54896-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "507 battles",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140831/10/pu2014/a1/71/j/o0480027213051777253.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11917554896.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.",
+    "caption": "The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記08_青年期共同体とLv上げ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "507 battles"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-58528-10",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "The last count",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/9a/d9/j/o0480041513139484657.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 415,
+    "alt": "The last count with モモ (Momo), ガーランド (Garr) and リュウ (Ryu): 70 hours 58 minutes, 2,337 battles and 1,315,524 ゼニー.",
+    "caption": "The last count with モモ (Momo), ガーランド (Garr) and リュウ (Ryu): 70 hours 58 minutes, 2,337 battles and 1,315,524 ゼニー.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "The last count"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-62531-3",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "A bag in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141114/00/pu2014/83/81/p/o0384021813128369515.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11952062531.html",
+    "width": 384,
+    "height": 218,
+    "alt": "ニーナ (Nina) and リュウ (Ryu) find a bag beside bones in the desert.",
+    "caption": "ニーナ (Nina) and リュウ (Ryu) find a bag beside bones in the desert.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記17_まさかの2周目).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "A bag in the desert"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-62531-2",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "Chun-Li in the crowd",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141114/00/pu2014/e0/a1/p/o0384021813128369513.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11952062531.html",
+    "width": 384,
+    "height": 218,
+    "alt": "The crowd on リュウ (Ryu)'s side at the last fight of the contest. Chun-Li stands among them at the right, in blue.",
+    "caption": "The crowd on リュウ (Ryu)'s side at the last fight of the contest. Chun-Li stands among them at the right, in blue.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記17_まさかの2周目).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "Chun-Li in the crowd"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-27894-1",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "Five giant chickens",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/19/pu2014/33/68/j/o0480027213067656517.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11925427894.html",
+    "width": 480,
+    "height": 272,
+    "alt": "Five サンプル８ (Sample 8), copies of ヒヨちゃん (Rocky), are hit by モモ (Momo), リュウ (Ryu) and ニーナ (Nina) below Station Myria.",
+    "caption": "Five サンプル８ (Sample 8), copies of ヒヨちゃん (Rocky), are hit by モモ (Momo), リュウ (Ryu) and ニーナ (Nina) below Station Myria.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記15_エンディング).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "Five giant chickens"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-17095-0",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "Ryu against Arwan",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/14/pu2014/f0/00/j/o0478027013067339037.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924917095.html",
+    "width": 478,
+    "height": 270,
+    "alt": "リュウ (Ryu) as a large horned dragon fights ヘルライダー (Arwan), which uses れいき (Chill), in his dream.",
+    "caption": "リュウ (Ryu) as a large horned dragon fights ヘルライダー (Arwan), which uses れいき (Chill), in his dream.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記14_カードキーA頂きました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu against Arwan"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-17095-1",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "Two dragons",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/14/pu2014/13/22/j/o0478027013067339034.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924917095.html",
+    "width": 478,
+    "height": 270,
+    "alt": "リュウ (Ryu) as カイザードラゴン (Kaiser) stands before the ドラゴンロード (Dragon Lord) in エデン (Eden).",
+    "caption": "リュウ (Ryu) as カイザードラゴン (Kaiser) stands before the ドラゴンロード (Dragon Lord) in エデン (Eden).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記14_カードキーA頂きました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "Two dragons"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-training-17095-3",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32555",
+    "title": "Garr strikes the Dragon Lord",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/14/pu2014/90/00/j/o0478027013067339036.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924917095.html",
+    "width": 478,
+    "height": 270,
+    "alt": "ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).",
+    "caption": "ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記14_カードキーA頂きました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "Garr strikes the Dragon Lord"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",

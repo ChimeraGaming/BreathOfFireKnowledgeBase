@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.115 - 2027-01-01
+
+- Added a page on training and rare items in Breath of Fire III, with a plan of masters for each hero and 28 Japanese pictures.
+
 ## 0.3.114 - 2027-01-01
 
 - Added tips and secrets of Breath of Fire II, with the 27 people who can live in TownShip and 11 pictures.

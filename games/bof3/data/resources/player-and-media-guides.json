@@ -3473,5 +3473,40 @@
     "evidence": [
       "https://rrpg.jp/breath_of_fire_3/master.html"
     ]
+  },
+  {
+    "id": "bof3-pu2014-training",
+    "name": "BOF3_キャラ育成1_大まかな育成方針",
+    "author": "pu2014",
+    "originalUrl": "https://ameblo.jp/pu2014/entry-11910523198.html",
+    "canonicalUrl": "https://ameblo.jp/pu2014/entry-11910523198.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "Play diary with a plan of masters for each of the six heroes, in two versions, and entries on quick levels and rare items.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-08-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/pu2014/entry-11910523198.html",
+    "limitations": [
+      "The values at level 99 were calculated by the author from tables. They were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/pu2014/entry-11910523198.html",
+      "https://ameblo.jp/pu2014/entry-11947694273.html",
+      "https://ameblo.jp/pu2014/entry-11952839257.html",
+      "https://ameblo.jp/pu2014/entry-11953705270.html",
+      "https://ameblo.jp/pu2014/entry-11956558528.html"
+    ]
   }
 ]
