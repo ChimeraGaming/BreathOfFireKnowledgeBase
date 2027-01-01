@@ -11018,6 +11018,729 @@
     "language": "english"
   },
   {
+    "id": "bof4-play-rwolf",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Rwolf",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rwolf, a master of magic, speaks to Ryu and Nina on the cliffs of Kurok.",
+    "caption": "Rwolf, a master of magic, speaks to Ryu and Nina on the cliffs of Kurok.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Rwolf",
+      "Kurok",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-stoll",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Stoll the Thief",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/66-Breath_of_Fire_IV_00773.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/",
+    "width": 640,
+    "height": 480,
+    "alt": "Stoll the Thief speaks to Ryu, Cray and Ershin in his hideout near Synesta.",
+    "caption": "Stoll the Thief speaks to Ryu, Cray and Ershin in his hideout near Synesta.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Stoll",
+      "Hideout",
+      "Ryu",
+      "Cray",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-momo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Momo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/26-Breath_of_Fire_IV_01185.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/",
+    "width": 640,
+    "height": 480,
+    "alt": "Momo stands with Ryu, Nina and Cray in the windmill in Wyndia.",
+    "caption": "Momo stands with Ryu, Nina and Cray in the windmill in Wyndia.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Momo",
+      "Wyndia",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-njomo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Njomo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/13-Breath_of_Fire_IV_01722.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/",
+    "width": 640,
+    "height": 480,
+    "alt": "Njomo, a faerie, offers to teach faerie magic to the party in her house.",
+    "caption": "Njomo, a faerie, offers to teach faerie magic to the party in her house.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Njomo",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-abbess",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Abbess",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/37-Breath_of_Fire_IV_02303.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Abbess of Chek speaks to Ryu, Nina and Ursula in her house.",
+    "caption": "The Abbess of Chek speaks to Ryu, Nina and Ursula in her house.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Abbess",
+      "Chek",
+      "Ryu",
+      "Nina",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-kryrik",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Kryrik",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/12-Breath_of_Fire_IV_02061.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kryrik, a sailor, offers to teach Finale at the harbor in Shikk.",
+    "caption": "Kryrik, a sailor, offers to teach Finale at the harbor in Shikk.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Kryrik",
+      "Shikk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-gyosil",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Gyosil",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/19-Breath_of_Fire_IV_02290.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "Gyosil sits on the pier in Lyp beside Ryu. He teaches once the party has 3,000 fishing points.",
+    "caption": "Gyosil sits on the pier in Lyp beside Ryu. He teaches once the party has 3,000 fishing points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters",
+      "fishing"
+    ],
+    "subjects": [
+      "Gyosil",
+      "Lyp",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-lyta",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Lyta",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/22-Breath_of_Fire_IV_02292.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "Lyta, who runs the orphanage in Synesta, is ready to teach Ryu, Nina and Ursula.",
+    "caption": "Lyta, who runs the orphanage in Synesta, is ready to teach Ryu, Nina and Ursula.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Lyta",
+      "Synesta",
+      "Ryu",
+      "Nina",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-kahn-master",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Kahn as a master",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/45-Breath_of_Fire_IV_02371.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kahn meets Ryu, Ursula and Ershin on the rocks by the sea and becomes a master.",
+    "caption": "Kahn meets Ryu, Ursula and Ershin on the rocks by the sea and becomes a master.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Kahn",
+      "Ryu",
+      "Ursula",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-bunyan",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Bunyan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/29-Breath_of_Fire_IV_02399.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/",
+    "width": 640,
+    "height": 480,
+    "alt": "Bunyan, the last master, meets Ryu, Cray and Ursula outside his house.",
+    "caption": "Bunyan, the last master, meets Ryu, Cray and Ursula outside his house.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Bunyan",
+      "Ryu",
+      "Cray",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-bunyan-screen",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Choosing who studies under Bunyan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/31-Breath_of_Fire_IV_02400.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/",
+    "width": 640,
+    "height": 480,
+    "alt": "The master screen for Bunyan shows what changes at each level up. HP and AP go down and the other four go up. His Will is Vision.",
+    "caption": "The master screen for Bunyan shows what changes at each level up. HP and AP go down and the other four go up. His Will is Vision.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "menus"
+    ],
+    "subjects": [
+      "Master screen",
+      "Bunyan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-manillo-astana",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42302",
+    "title": "The Manillo shop in Astana",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/28-Breath_of_Fire_IV_02562.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Manillo shop in Astana asks for a Whale, two Sturgeon and two Barandy for the Culverin, a gun.",
+    "caption": "The Manillo shop in Astana asks for a Whale, two Sturgeon and two Barandy for the Culverin, a gun.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Manillo shop",
+      "Astana",
+      "Culverin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-tin-ball",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42303",
+    "title": "Tin Ball",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/26-Breath_of_Fire_IV_01731.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/",
+    "width": 640,
+    "height": 480,
+    "alt": "A child at the orphanage in Synesta has traded the Tin Ball to the party.",
+    "caption": "A child at the orphanage in Synesta has traded the Tin Ball to the party.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "locations"
+    ],
+    "subjects": [
+      "Tin Ball",
+      "Synesta",
+      "Ryu",
+      "Nina",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-silver-ball",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42303",
+    "title": "Silver Ball",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/50-Breath_of_Fire_IV_02374.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fu Chuman in Chiqua has traded the Silver Ball for the Copper Ball.",
+    "caption": "Fu Chuman in Chiqua has traded the Silver Ball for the Copper Ball.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "locations"
+    ],
+    "subjects": [
+      "Silver Ball",
+      "Chiqua",
+      "Ryu",
+      "Ursula",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-platinum-ball",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42303",
+    "title": "Platinum Ball",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/14-Breath_of_Fire_IV_02851.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "A traveler in the abandoned village has traded the Platinum Ball to Ryu, Nina and Cray for the Gold Ball.",
+    "caption": "A traveler in the abandoned village has traded the Platinum Ball to Ryu, Nina and Cray for the Gold Ball.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "locations"
+    ],
+    "subjects": [
+      "Platinum Ball",
+      "Abandoned village",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-marlok-roulette",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42303",
+    "title": "Marlok teaches Roulette",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/15-Breath_of_Fire_IV_02852.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "Marlok, in his house in Synesta, teaches Roulette after seeing the Platinum Ball.",
+    "caption": "Marlok, in his house in Synesta, teaches Roulette after seeing the Platinum Ball.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "abilities"
+    ],
+    "subjects": [
+      "Marlok",
+      "Roulette",
+      "Synesta"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-faerie-jobs",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42304",
+    "title": "Jobs in the faerie village",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/41-Breath_of_Fire_IV_02306.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.",
+    "caption": "The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "Faerie village",
+      "Job list"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-sa-ryong",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "Sa Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/19-Breath_of_Fire_IV_01774.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.",
+    "caption": "Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "Sa Ryong",
+      "North Desert",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-ni-ryong",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "Ni Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/33-Breath_of_Fire_IV_01737.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ni Ryong, the Mud Dragon, speaks to Ryu, Nina and Ursula above the sea of mud near the dam.",
+    "caption": "Ni Ryong, the Mud Dragon, speaks to Ryu, Nina and Ursula above the sea of mud near the dam.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "Ni Ryong",
+      "Sea of Mud",
+      "Ryu",
+      "Nina",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-shining-bird",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "The shining bird in the Golden Plains",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/29-Breath_of_Fire_IV_01782.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "A shining bird flies ahead of Ryu in the Golden Plains. It leads to Ch'o Ryong, the Grass Dragon.",
+    "caption": "A shining bird flies ahead of Ryu in the Golden Plains. It leads to Ch'o Ryong, the Grass Dragon.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "Shining bird",
+      "Golden Plains",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-su-ryong",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "Su Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/5-Breath_of_Fire_IV_01823.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/",
+    "width": 640,
+    "height": 480,
+    "alt": "Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.",
+    "caption": "Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "Su Ryong",
+      "Shikk region",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-hae-ryong",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "Hae Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/62-Breath_of_Fire_IV_01988.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/",
+    "width": 640,
+    "height": 480,
+    "alt": "Hae Ryong, the Sea Dragon, speaks to Ryu, Nina and Cray on a small island.",
+    "caption": "Hae Ryong, the Sea Dragon, speaks to Ryu, Nina and Cray on a small island.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "Hae Ryong",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-nameless-one",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "The Nameless One",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/35-Breath_of_Fire_IV_02248.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.",
+    "caption": "The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "The Nameless One",
+      "Quarry",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-smith",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42306",
+    "title": "Choosing materials for armor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/36-Breath_of_Fire_IV_01787.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "The smith in Mt. Glom asks for three materials to make armor for Ershin.",
+    "caption": "The smith in Mt. Glom asks for three materials to make armor for Ershin.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops",
+      "menus"
+    ],
+    "subjects": [
+      "Smith",
+      "Mt. Glom",
+      "Materials"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof5-ap-command-list",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/ap-and-turns.md",

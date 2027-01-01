@@ -108,6 +108,12 @@
     "status": "published"
   },
   {
+    "id": "42300",
+    "title": "Playing the Game",
+    "path": "playing/index.md",
+    "status": "published"
+  },
+  {
     "id": "42400",
     "title": "Story Scenes",
     "path": "story/index.md",

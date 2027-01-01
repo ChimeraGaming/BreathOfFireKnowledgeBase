@@ -1,0 +1,449 @@
+# [42300] Playing the Game
+
+These tables follow the Japanese player site bof4.kouryaku.red. Item, skill and fish names are kept as that site writes them. English names come from [Daeren's playthrough](https://lparchive.org/Breath-of-Fire-IV/) and are given where its pictures or text show them. The figures were not tested. The technical side is on the pages for [masters](../masters/index.md), [fishing](../fishing/index.md), the [fairy village](../fairy-village/index.md) and [items](../items/index.md).
+
+## [42301] Masters
+
+A master changes what a pupil gains at each level up, gives a Will and teaches skills when a condition is met.
+
+<!-- illustration:bof4-play-rwolf -->
+![Rwolf, a master of magic, speaks to Ryu and Nina on the cliffs of Kurok.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg)
+
+*Rwolf, a master of magic, speaks to Ryu and Nina on the cliffs of Kurok.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2009/).
+<!-- /illustration:bof4-play-rwolf -->
+
+<!-- illustration:bof4-play-stoll -->
+![Stoll the Thief speaks to Ryu, Cray and Ershin in his hideout near Synesta.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/66-Breath_of_Fire_IV_00773.jpg)
+
+*Stoll the Thief speaks to Ryu, Cray and Ershin in his hideout near Synesta.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-play-stoll -->
+
+<!-- illustration:bof4-play-momo -->
+![Momo stands with Ryu, Nina and Cray in the windmill in Wyndia.](https://lparchive.org/Breath-of-Fire-IV/Update%2022/26-Breath_of_Fire_IV_01185.jpg)
+
+*Momo stands with Ryu, Nina and Cray in the windmill in Wyndia.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2022/).
+<!-- /illustration:bof4-play-momo -->
+
+<!-- illustration:bof4-play-njomo -->
+![Njomo, a faerie, offers to teach faerie magic to the party in her house.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/13-Breath_of_Fire_IV_01722.jpg)
+
+*Njomo, a faerie, offers to teach faerie magic to the party in her house.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
+<!-- /illustration:bof4-play-njomo -->
+
+<!-- illustration:bof4-play-abbess -->
+![The Abbess of Chek speaks to Ryu, Nina and Ursula in her house.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/37-Breath_of_Fire_IV_02303.jpg)
+
+*The Abbess of Chek speaks to Ryu, Nina and Ursula in her house.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
+<!-- /illustration:bof4-play-abbess -->
+
+<!-- illustration:bof4-play-kryrik -->
+![Kryrik, a sailor, offers to teach Finale at the harbor in Shikk.](https://lparchive.org/Breath-of-Fire-IV/Update%2039/12-Breath_of_Fire_IV_02061.jpg)
+
+*Kryrik, a sailor, offers to teach Finale at the harbor in Shikk.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
+<!-- /illustration:bof4-play-kryrik -->
+
+<!-- illustration:bof4-play-gyosil -->
+![Gyosil sits on the pier in Lyp beside Ryu. He teaches once the party has 3,000 fishing points.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/19-Breath_of_Fire_IV_02290.jpg)
+
+*Gyosil sits on the pier in Lyp beside Ryu. He teaches once the party has 3,000 fishing points.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
+<!-- /illustration:bof4-play-gyosil -->
+
+<!-- illustration:bof4-play-lyta -->
+![Lyta, who runs the orphanage in Synesta, is ready to teach Ryu, Nina and Ursula.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/22-Breath_of_Fire_IV_02292.jpg)
+
+*Lyta, who runs the orphanage in Synesta, is ready to teach Ryu, Nina and Ursula.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
+<!-- /illustration:bof4-play-lyta -->
+
+<!-- illustration:bof4-play-kahn-master -->
+![Kahn meets Ryu, Ursula and Ershin on the rocks by the sea and becomes a master.](https://lparchive.org/Breath-of-Fire-IV/Update%2044/45-Breath_of_Fire_IV_02371.jpg)
+
+*Kahn meets Ryu, Ursula and Ershin on the rocks by the sea and becomes a master.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
+<!-- /illustration:bof4-play-kahn-master -->
+
+<!-- illustration:bof4-play-bunyan -->
+![Bunyan, the last master, meets Ryu, Cray and Ursula outside his house.](https://lparchive.org/Breath-of-Fire-IV/Update%2045/29-Breath_of_Fire_IV_02399.jpg)
+
+*Bunyan, the last master, meets Ryu, Cray and Ursula outside his house.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2045/).
+<!-- /illustration:bof4-play-bunyan -->
+
+<!-- illustration:bof4-play-bunyan-screen -->
+![The master screen for Bunyan shows what changes at each level up. HP and AP go down and the other four go up. His Will is Vision.](https://lparchive.org/Breath-of-Fire-IV/Update%2045/31-Breath_of_Fire_IV_02400.jpg)
+
+*The master screen for Bunyan shows what changes at each level up. HP and AP go down and the other four go up. His Will is Vision.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2045/).
+<!-- /illustration:bof4-play-bunyan-screen -->
+
+| Master | Place | Accepts you when | At each level up | Will |
+| --- | --- | --- | --- | --- |
+| Rwolf (ラウルフ) | クロクの谷 (Kurok) | No condition | AP +1, attack -1, wisdom +1 | Haste (さきがけ): acts before the enemy |
+| Stoll (ストル) | アジト (the hideout) | Give him all your zenny | speed +1 | Filch (いただき): steals items not seen before by itself |
+| Una (ウナ) | フーレンの里 (Worent) | A combo with 1,000 damage | HP +12, AP -2, attack +2, defense +1, wisdom -1 | Wild (全力): stronger weapon attacks, lower accuracy |
+| Njomo (妖精ンジョモ) | North-east end of 黄金平野 | A house stands in the faerie village | HP -8, AP +1, speed +2 | Pique (なきむし): fewer counters, but each is a critical hit |
+| Momo (モモ) | ウインディア (Wyndia) | No condition | HP +8 | Drowse (のんびり): sleeps in the back row and gets back 10% HP and AP |
+| Abbess (チェクの長老) | チェクの村 (Chek) | Two summon dragons found | AP +2, attack -2, defense -2, wisdom +4 | Reck (かんさつ): learns enemy skills more often |
+| Marlok (マーロック) | セネスタ (Synesta) | A treasure of the grade そうとうのお宝 or better | HP +16, AP +3, attack -1, defense -1, speed -1, wisdom -1 | Greed (よくばり): more zenny after battle |
+| Kryrik (クランク) | シューク (Shikk) | A combo of 25 hits | HP +25, AP -2, attack +3, defense +2, speed -2, wisdom -2 | Finale (おいうち): attacks a nearly beaten enemy again after a combo |
+| Gyosil (ギョシル) | リプ (Lyp) | 3,000 fishing points | HP -8, AP +2 | Ward (けんやく): a used item is sometimes kept |
+| Lyta (リタ) | The orphanage in セネスタ (Synesta) | Someone has the Will けんやく (Ward) | AP +1, defense -1, wisdom +1 | Guard (かばう): takes attacks for a nearly beaten ally |
+| Kahn (カーン) | サルディン島 (Saldine) | No condition | HP +20, AP -4, attack +3, speed +1, wisdom -3 | Valor (ガッツ！): sometimes comes back with 1 HP after a knockout |
+| Bunyan (ババデル) | 山小屋 (his house) | All the other masters have accepted you | HP -16, AP -3, attack +1, defense +1, speed +1, wisdom +1 | Vision (しんがん): weapon attacks always hit |
+
+| Master | Condition | Teaches |
+| --- | --- | --- |
+| Rwolf | A combo of 5 hits | つむじ風 (Eddy) |
+| Rwolf | A combo of 10 hits | お立ちだい |
+| Rwolf | A combo of 15 hits | マジックボール (Magic Ball) |
+| Rwolf | A combo of 20 hits | ほむらばしら (Flame Pillar) |
+| Stoll | 80 kinds of items held | ぬすむ |
+| Stoll | 120 kinds of items held | チキンアタック |
+| Una | A combo with 1,500 damage | ぶんどり (Pilfer) |
+| Una | A combo with 3,000 damage | スーパーコンボ |
+| Una | A combo with 10,000 damage | あばれる (Blitz) |
+| Njomo | 8 faeries | ばくげき (FaerieAttack) |
+| Njomo | 12 faeries | みんなげんき |
+| Njomo | 16 faeries | バトルソング |
+| Njomo | 20 faeries | ダンスマカブル |
+| Momo | 25 hours of play | スプレー |
+| Momo | 30 hours of play | 草むしり |
+| Momo | 40 hours of play | オラクル |
+| Momo | 50 hours of play | からにこもる |
+| Abbess | 70 kinds of enemies beaten | 魔法ため (Concentrate) |
+| Abbess | 85 kinds of enemies beaten | 結界 (Sanctuary) |
+| Abbess | 100 kinds of enemies beaten | セブンスセンス |
+| Marlok | A treasure of the grade フダつきのお宝 or better | おまじない (Charm) |
+| Marlok | A treasure of the grade 生え抜きのお宝 or better | ひとりじめ |
+| Marlok | A treasure of the grade お宝の中のお宝 or better | ルーレット (Roulette) |
+| Kryrik | A combo of 30 hits | メガホン |
+| Kryrik | A combo of 40 hits | くうき撃ち |
+| Kryrik | A combo of 50 hits | せんぎり |
+| Kryrik | A combo of 70 hits | 滅殺 |
+| Gyosil | 4,000 fishing points | 水のゆびわ |
+| Gyosil | 6,000 fishing points | たくみのさお |
+| Gyosil | 9,000 fishing points | きわめのさお |
+| Lyta | Ryu at level 20 | おいのり (Supplication) |
+| Lyta | Ryu at level 25 | 神撃 |
+| Lyta | Ryu at level 30 | 大防御 |
+| Lyta | Ryu at level 35 | ベネディクション (Benediction) |
+| Kahn | 300 battles | 気合ため (Focus) |
+| Kahn | 400 battles | おたけび (Shout) |
+| Kahn | 500 battles | 散烈拳 |
+| Kahn | 600 battles | りきむ |
+| Bunyan | One hit with 3,000 damage | みねうち |
+| Bunyan | One hit with 5,000 damage | カウンター |
+| Bunyan | One hit with 8,000 damage | シャドウウォーク |
+| Bunyan | One hit with 12,000 damage | カクゴ (Final Hope) |
+
+Gyosil gives items, not skills. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry14.html).
+
+## [42302] Trading fish at the Manillo shops
+
+The blue Manillo takes fish in place of zenny. Each row is one item and the fish it costs.
+
+<!-- illustration:bof4-play-manillo-astana -->
+![The Manillo shop in Astana asks for a Whale, two Sturgeon and two Barandy for the Culverin, a gun.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/28-Breath_of_Fire_IV_02562.jpg)
+
+*The Manillo shop in Astana asks for a Whale, two Sturgeon and two Barandy for the Culverin, a gun.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+<!-- /illustration:bof4-play-manillo-astana -->
+
+| Place | Item | Fish |
+| --- | --- | --- |
+| サライの町 (Sarai) | ひょうがのかけら | ペペタ×3 |
+| サライの町 (Sarai) | ドメガ爆弾 | タイタン×3 |
+| サライの町 (Sarai) | サンダークラッカー | タコ×3 |
+| サライの町 (Sarai) | 特攻薬 | カツオ×1, タコ×1, タイタン×1 |
+| サライの町 (Sarai) | 竜のウロコ | カツオ×1, タコ×1, ペペタ×1 |
+| サライの町 (Sarai) | 必勝はちまき | カツオ×1, タイタン×1, ペペタ×1 |
+| サライの町 (Sarai) | つきのしずく | ホーンドマリーナ×1, ガンチ×1, カツオ×1 |
+| サライの町 (Sarai) | メタル | シーマウス×3 |
+| シェドの町 (Shyde) | ガイアクロー | あゆ×5 |
+| シェドの町 (Shyde) | ルビーセプター | ヤマメ×5 |
+| シェドの町 (Shyde) | ブロードソード | レインボー×2, ヤマメ×2, あゆ×2 |
+| シェドの町 (Shyde) | フレイル | ラージマウス×3, ブルーギル×3, ピラニー×6 |
+| シェドの町 (Shyde) | フィランギ | ラージマウス×3, 火星タコ×3, ビッグマウス×6 |
+| シェドの町 (Shyde) | スニークシューズ | レインボー×3, ブラウン×6 |
+| シェドの町 (Shyde) | ガラスのくつ | レインボー×3, ブラウン×6 |
+| シェドの町 (Shyde) | メタル | グミフィッシュ×5 |
+| ウインディア (Wyndia) | きんのスピナ | イシムペスラ×1, トベータ×2 |
+| ウインディア (Wyndia) | ナザンワープラー | イシムペスラ×1, トベータ×2 |
+| ウインディア (Wyndia) | ペンシル | イシムペスラ×2 |
+| ウインディア (Wyndia) | サスペンド | イシムペスラ×2 |
+| ウインディア (Wyndia) | かえるさん | トベータ×3 |
+| ウインディア (Wyndia) | テール | トベータ×3 |
+| ウインディア (Wyndia) | たけざお | タイタン×2 |
+| ウインディア (Wyndia) | メタル | グミフロート×5 |
+| 関所 (the checkpoint before シューク) | バリアリング | ジャケ×1, レインボー×2, ブラウン×4 |
+| 関所 (the checkpoint before シューク) | 光のうでわ | 火星ダコ×2, ブルーギル×2, ピラニー×4 |
+| 関所 (the checkpoint before シューク) | タリスマン | ジャケ×1, レインボー×2, ブラウン×4 |
+| 関所 (the checkpoint before シューク) | アストラルガード | ドラード×1, ラージマウス×4, ビッグマウス×6 |
+| 関所 (the checkpoint before シューク) | ソリッドガード | ドラード×1, ラージマウス×4, ビッグマウス×6 |
+| 関所 (the checkpoint before シューク) | ソウルリング | スタージョン×1, ジャケ×1, ブルキャット×2 |
+| 関所 (the checkpoint before シューク) | 女神のなみだ | バラムンディ×1, ドラード×2, 火星ダコ×2 |
+| 関所 (the checkpoint before シューク) | メタル | ビッグマウス×3 |
+| リプの町 (Lyp) | プラチナのスピナ | ブラウン×1, ヤマメ×1, あゆ×1 |
+| リプの町 (Lyp) | ダンサー | ラージマウス×1, ブルーギル×1, ピラニー×1 |
+| リプの町 (Lyp) | スウィッシャー | ブラウン×1, ヤマメ×1, あゆ×1 |
+| リプの町 (Lyp) | ディープダイブ | ラージマウス×1, ブルーギル×1, ピラニー×1 |
+| リプの町 (Lyp) | かえるどの | ブラウン×1, ヤマメ×1, あゆ×1 |
+| リプの町 (Lyp) | グラブ | ラージマウス×1, ブルーギル×1, ピラニー×1 |
+| リプの町 (Lyp) | とびまるのさお | ジャケ×2, ドラード×2, 火星だこ×2 |
+| リプの町 (Lyp) | メタル | ビッグマウス×3 |
+| チクア村 (Chiqua) | デスサイズ | グミフィッシュ×10, グミフロート×10 |
+| チクア村 (Chiqua) | おハシ | 火星ダコ×2, タコ×2 |
+| チクア村 (Chiqua) | 連発銃 | ホーンドマリーナ×1, カツオ×3 |
+| チクア村 (Chiqua) | ギガンテス | チヌーク×2, タイタン×6 |
+| チクア村 (Chiqua) | ファイナルブロー | チヌーク×2, タイタン×6 |
+| チクア村 (Chiqua) | フォースアーマー | ホーンドマリーナ×1, ガンチ×1, ペペタ×5 |
+| チクア村 (Chiqua) | ホーリーローブ | ホーンドマリーナ×1, ガンチ×1, タコ×5 |
+| チクア村 (Chiqua) | メタル | シーマウス×3 |
+| アスタナ (Astana) | リッチマード (Ivory Dice) | エンジェル×5, サンバソウ×5 |
+| アスタナ (Astana) | 方天ガゲキ (Earthbreaker) | いさな×1, バラムンディ×1, ドラード×3 |
+| アスタナ (Astana) | 飛天雷神筒 (Culverin) | いさな×1, スタージョン×2, バラムンディ×2 |
+| アスタナ (Astana) | 命のよろい (Life Armor) | いさな×1, スタージョン×1, ブルキャット×3 |
+| アスタナ (Astana) | スターライト (Star Dress) | いさな×3, アケロン×8 |
+| アスタナ (Astana) | いやしのうでわ (Healing Ring) | ホーンドマリーナ×1, ガンチ×1, チヌーク×2 |
+| アスタナ (Astana) | 愛のバングル (Cupid's Lyre) | ホーンドマリーナ×1, ガンチ×1, チヌーク×2 |
+| アスタナ (Astana) | メタル (Aurum) | エンジェル×1, サンバソウ×1 |
+
+The shop in Astana opens late in the game. Full stamp cards buy these:
+
+| Cards | Item |
+| --- | --- |
+| 3 | 魔法のかけら |
+| 3 | パワーフード |
+| 3 | つばめのす |
+| 3 | サカナのお頭 |
+| 25 | マーチャントパス |
+| 50 | 竜のなみだ |
+| 75 | にゃんにゃんぼう |
+| 99 | 羅刹覇王剣 |
+
+Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry21.html). The English names for Astana follow the order of the shop list in [part 48](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+
+## [42303] Trading treasures
+
+One treasure can be traded for a better one at each of these places, in any order. Marlok teaches more when he is shown a better treasure.
+
+<!-- illustration:bof4-play-tin-ball -->
+![A child at the orphanage in Synesta has traded the Tin Ball to the party.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/26-Breath_of_Fire_IV_01731.jpg)
+
+*A child at the orphanage in Synesta has traded the Tin Ball to the party.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
+<!-- /illustration:bof4-play-tin-ball -->
+
+<!-- illustration:bof4-play-silver-ball -->
+![Fu Chuman in Chiqua has traded the Silver Ball for the Copper Ball.](https://lparchive.org/Breath-of-Fire-IV/Update%2044/50-Breath_of_Fire_IV_02374.jpg)
+
+*Fu Chuman in Chiqua has traded the Silver Ball for the Copper Ball.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
+<!-- /illustration:bof4-play-silver-ball -->
+
+<!-- illustration:bof4-play-platinum-ball -->
+![A traveler in the abandoned village has traded the Platinum Ball to Ryu, Nina and Cray for the Gold Ball.](https://lparchive.org/Breath-of-Fire-IV/Update%2053/14-Breath_of_Fire_IV_02851.jpg)
+
+*A traveler in the abandoned village has traded the Platinum Ball to Ryu, Nina and Cray for the Gold Ball.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
+<!-- /illustration:bof4-play-platinum-ball -->
+
+<!-- illustration:bof4-play-marlok-roulette -->
+![Marlok, in his house in Synesta, teaches Roulette after seeing the Platinum Ball.](https://lparchive.org/Breath-of-Fire-IV/Update%2053/15-Breath_of_Fire_IV_02852.jpg)
+
+*Marlok, in his house in Synesta, teaches Roulette after seeing the Platinum Ball.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
+<!-- /illustration:bof4-play-marlok-roulette -->
+
+| Place | Who trades | Received in the playthrough |
+| --- | --- | --- |
+| サライの町 (Sarai) | A merchant in the bar sells the first treasure for 158 zenny | Lead Ball |
+| シェド (Shyde) | A man under the roof near the entrance | Bronze Ball |
+| ルディア (Ludia) | A man in the town on the night Cray is rescued | |
+| ターボの神殿 | A man in the hut near the exit | Iron Ball |
+| ウインディア (Wyndia) | A prisoner in the castle jail | |
+| こわれた砂船 | A man where the sandflier broke down at the start | |
+| シューク (Shikk) | A strong man in a basement by the water | Copper Ball |
+| セネスタ (Synesta) | A child at the orphanage | Tin Ball |
+| チクア村 (Chiqua) | フーマンチュ (Fu Chuman) | Silver Ball |
+| ソン村 (Sonne) | A villager | |
+| 捨てられた町 (abandoned village) | A man who trades here only if the trade in ルディア was missed | Platinum Ball |
+
+Sources: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry36.html) and the playthrough, [part 21](https://lparchive.org/Breath-of-Fire-IV/Update%2021/), [part 33](https://lparchive.org/Breath-of-Fire-IV/Update%2033/), [part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [part 44](https://lparchive.org/Breath-of-Fire-IV/Update%2044/) and [part 53](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
+
+## [42304] The faerie village
+
+Time and culture in the village move with the number of battles. Resting does not move them. With more food there are more new faeries, and with too little they starve. The last faerie never dies. The site suggests two hunters and one builder for the first three.
+
+<!-- illustration:bof4-play-faerie-jobs -->
+![The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/41-Breath_of_Fire_IV_02306.jpg)
+
+*The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
+<!-- /illustration:bof4-play-faerie-jobs -->
+
+| Job | Culture needed | What it does |
+| --- | --- | --- |
+| 狩り | | Gathers food |
+| 開拓 | | Clears land in five steps and builds up to eight houses |
+| 農業 | | Grows crops |
+| 道具屋 (Items) | 15 | Sells items |
+| 宿屋 (Inn) | 20 | Rest and save. More faeries here show play data |
+| 武器屋 (Arms) | 25 | Sells weapons |
+| 探検家 (Search) | 30 | Brings back items, but may fail or die |
+| よう兵 (Troops) | 40 | Come when a skill from Njomo is used |
+| 音楽家 (Music) | 50 | Plays the music of the game |
+| 芸術家 (Art) | 60 | Shows design drawings |
+| メタル屋 (Aurum) | 70 | Trades メタル and zenny at a changing price |
+| 遊び屋 (Games) | 80 | Minigames and changing names |
+| 保健屋 | 90 | Insurance that revives the party outside boss battles, for a fee |
+
+An explorer returns after a set number of battles with one of these at random. HP and explorer level raise the chance of coming back.
+
+| Difficulty | Battles | Items |
+| --- | --- | --- |
+| 1 | 8 | 木の実, リンゴ, おこげ, デスおじや, メタル, おハシ, つまようじ, スプーン |
+| 2 | 11 | ガラスのはへん, 鉄クズ, まがったネジ, よごれたタイヤ, つまったフィルタ, やけたプラグ, さびたラジエター, タリスマン |
+| 3 | 14 | 純元気玉, リッチマード, ストロー, フォーク, プラチナのスピナ, ダンサー, スウィッシャー, バリアリング |
+| 4 | 17 | 超元気玉, グラブ, ディープダイブ, かえるどの, 魔法のかけら, 命のかけら, プロテイン, ひかりのうでわ |
+| 5 | 20 | 特攻薬, 竜のウロコ, 知力の種, つきのしずく, パワーフード, つばめのす, サカナのお頭, スピリットリング |
+
+Sources: [village guide](https://bof4.kouryaku.red/entry23.html) and [explorer table](https://bof4.kouryaku.red/entry2.html) at bof4.kouryaku.red.
+
+## [42305] Finding the dragons
+
+Ryu has to speak to them, because only the Yorae Dragon understands what they say. After that they can be called in battle.
+
+<!-- illustration:bof4-play-sa-ryong -->
+![Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.](https://lparchive.org/Breath-of-Fire-IV/Update%2034/19-Breath_of_Fire_IV_01774.jpg)
+
+*Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-play-sa-ryong -->
+
+<!-- illustration:bof4-play-ni-ryong -->
+![Ni Ryong, the Mud Dragon, speaks to Ryu, Nina and Ursula above the sea of mud near the dam.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/33-Breath_of_Fire_IV_01737.jpg)
+
+*Ni Ryong, the Mud Dragon, speaks to Ryu, Nina and Ursula above the sea of mud near the dam.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
+<!-- /illustration:bof4-play-ni-ryong -->
+
+<!-- illustration:bof4-play-shining-bird -->
+![A shining bird flies ahead of Ryu in the Golden Plains. It leads to Ch'o Ryong, the Grass Dragon.](https://lparchive.org/Breath-of-Fire-IV/Update%2034/29-Breath_of_Fire_IV_01782.jpg)
+
+*A shining bird flies ahead of Ryu in the Golden Plains. It leads to Ch'o Ryong, the Grass Dragon.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-play-shining-bird -->
+
+<!-- illustration:bof4-play-su-ryong -->
+![Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.](https://lparchive.org/Breath-of-Fire-IV/Update%2035/5-Breath_of_Fire_IV_01823.jpg)
+
+*Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+<!-- /illustration:bof4-play-su-ryong -->
+
+<!-- illustration:bof4-play-hae-ryong -->
+![Hae Ryong, the Sea Dragon, speaks to Ryu, Nina and Cray on a small island.](https://lparchive.org/Breath-of-Fire-IV/Update%2037/62-Breath_of_Fire_IV_01988.jpg)
+
+*Hae Ryong, the Sea Dragon, speaks to Ryu, Nina and Cray on a small island.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
+<!-- /illustration:bof4-play-hae-ryong -->
+
+<!-- illustration:bof4-play-nameless-one -->
+![The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.](https://lparchive.org/Breath-of-Fire-IV/Update%2042/35-Breath_of_Fire_IV_02248.jpg)
+
+*The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/).
+<!-- /illustration:bof4-play-nameless-one -->
+
+| Dragon | Where | Teaches | Effect |
+| --- | --- | --- | --- |
+| P'ung Ryong (ラーウィ) | In the story | 大天聖 | Holy breath |
+| Su Ryong (賢樹) | Enter the ? between 関所 and シューク and go north-east to a second ? | 最大防御 (Holy Circle) | Guards the front row against everything for that turn |
+| Sa Ryong (ジュナー) | On the sandflier course from シューク to シェド, jump the wall into the empty space at the south | 大突撃 (Onslaught) | Wind breath that confuses |
+| Ni Ryong (ノスト) | The ? between ダム and キリア村, where the old woman sang | 大泥流 (Mud Flow) | Water and earth breath |
+| Hae Ryong (アビト) | The shallows right of 火の山島, between four rocks on the left and two on the right | 大海流 (Flood Tide) | Wind and water breath that stuns |
+| Ch'o Ryong (タープ) | In 黄金平野, go east to the rock and follow the shining bird | 大回復 (Healing Wind) | Heals the party and its ailments |
+| The Nameless One (岩竜) | The ? west of the one between 運河 and パウク村. It appears after talking about dragons with the man at 運河 | 大特異 (Fulguration) | Gravity attack that depends on the enemy's remaining HP |
+
+The forms Ryu and Fou-Lu turn into need these crystals:
+
+| Form | Crystal | Where |
+| --- | --- | --- |
+| オーラ | | From the start |
+| カイザー | | In the story |
+| ワイバーン | イグニス | ギガ山 |
+| ウォリア | エアリアル | The edge of the burnt forest, left of 皇帝墓所 |
+| ベヘモス | ガイア | サルディン島 |
+| ヘンナー | エラー | The last room of エン・ジュ, behind the cracked wall. Ershin can break it |
+| サーペント (Fou-Lu only) | アクエアリアス | ほこら |
+
+Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry15.html).
+
+## [42306] The smith and special combos
+
+After the King's Sword the smith makes armor for Ershin from three materials. Three of the same give these. The [full table](https://bof4.kouryaku.red/entry24.html) has every mix.
+
+<!-- illustration:bof4-play-smith -->
+![The smith in Mt. Glom asks for three materials to make armor for Ershin.](https://lparchive.org/Breath-of-Fire-IV/Update%2034/36-Breath_of_Fire_IV_01787.jpg)
+
+*The smith in Mt. Glom asks for three materials to make armor for Ershin.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-play-smith -->
+
+| Three of | Armor |
+| --- | --- |
+| ガラス | サイトラックス |
+| 鉄 | へヴィメタル |
+| ネジ | ライトニング |
+| タイヤ | マッドギア |
+| フィルタ | ワールウインド |
+| プラグ | フレアスカート |
+| ラジエター | ハイドロパシー |
+
+These orders of skills give special combos:
+
+| Order | Result | Hits | Added effect |
+| --- | --- | --- | --- |
+| Any skill, earth magic, 火炎 | スーパーノヴァ | All enemies | Confusion |
+| Any skill, water magic, 波土破 | カタストロフ | All enemies | Poison |
+| Any skill, fire magic, 牙流風 | テラブレイク | All enemies | Stun |
+| Fire, wind, physical skill of Nina | 火の鳥 | One enemy | |
+| Water, earth, physical skill of Cray | ワータイガー | One enemy | |
+| Earth, fire, physical skill of Ursula | 反射打ち | All enemies | |
+| Wind, water, physical skill of Scias | 夢氷絶命剣 | One enemy | Death |
+
+Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry27.html).
+
+[Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

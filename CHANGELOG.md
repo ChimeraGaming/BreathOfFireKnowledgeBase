@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.39 - 2027-01-01
+
+- Added a page on playing IV with the twelve masters and what they teach, fish and treasure trades, faerie village jobs, where the dragons are, the smith and special combos, with 24 pictures.
+
 ## 0.3.38 - 2027-01-01
 
 - Added the Japanese names, tactics and rewards of the bosses of IV, three more fights, five strong enemies and a list of place names in both languages.
