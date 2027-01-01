@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.150 - 2027-01-01
+
+- Added Japanese pictures to five sections of Breath of Fire IV that had only English ones: helmets, accessories, guns, fishing ranks and the faerie village. マントル and グミオウ (Goo King) have pictures now too.
+- The faerie village of IV now says what the faeries at the inn count.
+
 ## 0.3.149 - 2027-01-01
 
 - Added English pictures to seven more sections that had only Japanese ones: staffs, healing items, items for battle and key items in Breath of Fire II, the first values of the characters in III, and combos in IV.

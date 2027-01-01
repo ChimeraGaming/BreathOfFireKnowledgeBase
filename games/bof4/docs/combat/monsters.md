@@ -539,6 +539,22 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_�
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
 <!-- /illustration:bof4-journey-battlesuit-in-41277-japanese -->
 
+<!-- illustration:bof4-monster-mantle-japanese -->
+![The data of マントル of ヨギ火山 (Mt. Yogy), with 6,634 HP. The game says that fire makes it stronger and raises its EXP, but that too much of it ends badly.](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/6b/fc/j/o1080081015310856445.jpg?caw=800)
+
+*The data of マントル of ヨギ火山 (Mt. Yogy), with 6,634 HP. The game says that fire makes it stronger and raises its EXP, but that too much of it ends badly.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-monster-mantle-japanese -->
+
+<!-- illustration:bof4-monster-gooking-japanese -->
+![グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/22/90/j/o1080081015310856462.jpg?caw=800)
+
+*グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-monster-gooking-japanese -->
+
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [27](https://lparchive.org/Breath-of-Fire-IV/Update%2027/), [31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |

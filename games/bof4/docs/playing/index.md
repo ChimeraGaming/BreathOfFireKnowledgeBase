@@ -338,6 +338,14 @@ Time and culture in the village move with the number of battles. Resting does no
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
 <!-- /illustration:bof4-play-faerie-jobs -->
 
+<!-- illustration:bof4-play-faerie-inn-japanese -->
+![A faerie at the inn of the village tells リュウ (Ryu) and ニーナ (Nina) that they have earned 215,794 zenny so far.](https://assets.st-note.com/img/1728372178-HvAunoO278tcZ4yY5Jas3DhX.png?width=1200)
+
+*A faerie at the inn of the village tells リュウ (Ryu) and ニーナ (Nina) that they have earned 215,794 zenny so far.*
+
+Japanese version; release not stated. Capcom (game imagery); えくるあ (ブレスオブファイア４ 縛りプレイに役立ちそうな無駄知識). [Source](https://note.com/eklua/n/necc323bc235d).
+<!-- /illustration:bof4-play-faerie-inn-japanese -->
+
 | Job | Culture needed | What it does |
 | --- | --- | --- |
 | 狩り | | Gathers food |
@@ -353,6 +361,15 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | メタル屋 (Aurum) | 70 | Trades メタル and zenny at a changing price |
 | 遊び屋 (Games) | 80 | Minigames and changing names |
 | 保健屋 | 90 | Insurance that revives the party outside boss battles, for a fee |
+
+With one faerie the inn is only an inn. The second one tells how many monsters the party has met, how often it has slept and camped, and how much zenny it has earned. The third one counts searched drawers, treasures and visits to fishing spots. えくるあ tested on a PS Vita what goes into the numbers:
+
+- Running away from a battle also counts as meeting monsters.
+- Sleeping counts at inns, at the books where one can rest, and in camp. Only saving does not count.
+- Empty drawers do not count. Treasure chests and leather bags do.
+- A visit to a fishing spot counts even without a catch, and the number stops at 99.
+
+Boss battles and most of the chapters of フォウル (Fou-Lu) were not checked. We have not tried this ourselves. ([えくるあ on note](https://note.com/eklua/n/necc323bc235d))
 
 An explorer returns after a set number of battles with one of these at random. HP and explorer level raise the chance of coming back.
 

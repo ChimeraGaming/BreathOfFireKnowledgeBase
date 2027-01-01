@@ -302,6 +302,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 <!-- /illustration:bof4-rods-53-54 -->
 
+<!-- illustration:bof4-journey-results-in-41724-japanese -->
+![The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.](https://stat.ameba.jp/user_images/20170103/18/pu2014/c6/89/j/o1080072013837003168.jpg?caw=800)
+
+*The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html).
+<!-- /illustration:bof4-journey-results-in-41724-japanese -->
+
 | Rank | Points in RPG Data Library | Points seen in the English playthrough |
 | --- | --- | --- |
 | Beginner | From 0 | 150 |

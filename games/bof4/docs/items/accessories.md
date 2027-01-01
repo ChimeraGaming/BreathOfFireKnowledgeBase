@@ -26,6 +26,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
 <!-- /illustration:bof4-gear-dragon-helm -->
 
+<!-- illustration:bof4-gear-dragon-helm-japanese -->
+![リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233.](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/7e/31/j/o1080081015310856468.jpg?caw=800)
+
+*リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-gear-dragon-helm-japanese -->
+
 Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
 
 | Japanese | English | Defense | Weight | Effect | Who can wear it | Where to get it |
@@ -118,6 +126,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
 <!-- /illustration:bof4-magic-ring-of-fire -->
+
+<!-- illustration:bof4-gear-shamans-ring-japanese -->
+![The game describes シャーマンリング (Shaman's Ring) as a booster for magic: everything costs only three quarters of its AP.](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/7e/31/j/o1080081015310856468.jpg?caw=800)
+
+*The game describes シャーマンリング (Shaman's Ring) as a booster for magic: everything costs only three quarters of its AP.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-gear-shamans-ring-japanese -->
 
 Pictures from playthrough parts [7](https://lparchive.org/Breath-of-Fire-IV/Update%2007/), [19](https://lparchive.org/Breath-of-Fire-IV/Update%2019/), [37](https://lparchive.org/Breath-of-Fire-IV/Update%2037/), [47](https://lparchive.org/Breath-of-Fire-IV/Update%2047/) and [53](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 

@@ -113617,6 +113617,36 @@
     "language": "english"
   },
   {
+    "id": "bof4-play-faerie-inn-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42304",
+    "title": "The faerie of the inn",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1728372178-HvAunoO278tcZ4yY5Jas3DhX.png?width=1200",
+    "sourcePage": "https://note.com/eklua/n/necc323bc235d",
+    "width": 640,
+    "height": 480,
+    "alt": "A faerie at the inn of the village tells リュウ (Ryu) and ニーナ (Nina) that they have earned 215,794 zenny so far.",
+    "caption": "A faerie at the inn of the village tells リュウ (Ryu) and ニーナ (Nina) that they have earned 215,794 zenny so far.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); えくるあ (ブレスオブファイア４ 縛りプレイに役立ちそうな無駄知識).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "共同体",
+      "宿屋",
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-play-sa-ryong",
     "gameId": "bof4",
     "file": "games/bof4/docs/playing/index.md",
@@ -142046,6 +142076,39 @@
     "language": "english"
   },
   {
+    "id": "bof4-journey-marlok-caught-in-41434-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41434",
+    "title": "マーロック and the party",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMpFMdwhnKBSnEaZNLcr6eqN2xNQFPFaDkTqmnKUQ26I3Uqi3cWFvKyofjxM0E1lI7MItwqpCa4sWjHZJHBugLUTwJoX0AbPKyqyR4tZUcwPl0avlCa0mUCaeUiWiG22QB51vYKpgjAlP7/s800/BoF4-098.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-18.html",
+    "width": 800,
+    "height": 600,
+    "alt": "マーロック (Marlok) says that they went to the empire and came back as robbers. アースラ (Ursula) points her gun, and サイアス (Scias), クレイ (Cray), リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) stand around him.",
+    "caption": "マーロック (Marlok) says that they went to the empire and came back as robbers. アースラ (Ursula) points her gun, and サイアス (Scias), クレイ (Cray), リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) stand around him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "characters"
+    ],
+    "subjects": [
+      "マーロック",
+      "アースラ",
+      "サイアス",
+      "クレイ",
+      "リュウ",
+      "ニーナ",
+      "マスター"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-rpgfan-battle-equip-in-41435-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/items/weapons.md",
@@ -142151,7 +142214,38 @@
       "Ryu",
       "Dragon Helm"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-gear-dragon-helm"
+  },
+  {
+    "id": "bof4-gear-dragon-helm-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41441",
+    "title": "ドラゴンヘルム",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/7e/31/j/o1080081015310856468.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233.",
+    "caption": "リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "ドラゴンヘルム",
+      "シャーマンリング",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-gear-dragon-helm"
   },
   {
     "id": "bof4-gear-life-sandals-chest",
@@ -142642,6 +142736,34 @@
       "Island of Fire"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-gear-shamans-ring-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41444",
+    "title": "シャーマンリング",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/7e/31/j/o1080081015310856468.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The game describes シャーマンリング (Shaman's Ring) as a booster for magic: everything costs only three quarters of its AP.",
+    "caption": "The game describes シャーマンリング (Shaman's Ring) as a booster for magic: everything costs only three quarters of its AP.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "シャーマンリング",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-journey-aura-change-in-41511-japanese",
@@ -144035,6 +144157,34 @@
       "The last prize of Gyosil"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-journey-results-in-41724-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41724",
+    "title": "The results after the ending",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/18/pu2014/c6/89/j/o1080072013837003168.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12234159022.html",
+    "width": 800,
+    "height": 533,
+    "alt": "The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.",
+    "caption": "The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_08_第四章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "menus"
+    ],
+    "subjects": [
+      "エンディング",
+      "Game points"
+    ],
+    "language": "japanese"
   },
   {
     "gameId": "bof2",
@@ -149944,6 +150094,59 @@
       "リュウ",
       "クレイ",
       "アースラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-monster-mantle-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "マントル",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/6b/fc/j/o1080081015310856445.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of マントル of ヨギ火山 (Mt. Yogy), with 6,634 HP. The game says that fire makes it stronger and raises its EXP, but that too much of it ends badly.",
+    "caption": "The data of マントル of ヨギ火山 (Mt. Yogy), with 6,634 HP. The game says that fire makes it stronger and raises its EXP, but that too much of it ends badly.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "マントル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-monster-gooking-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "グミオウ and グミナース",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/22/90/j/o1080081015310856462.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).",
+    "caption": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "グミオウ",
+      "グミナース"
     ],
     "language": "japanese"
   },

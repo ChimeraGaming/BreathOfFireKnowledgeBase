@@ -148,6 +148,14 @@ Guns are for アースラ (Ursula). Some hit all enemies at once.
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
 <!-- /illustration:bof4-gear-scattershot -->
 
+<!-- illustration:bof4-journey-marlok-caught-in-41434-japanese -->
+![マーロック (Marlok) says that they went to the empire and came back as robbers. アースラ (Ursula) points her gun, and サイアス (Scias), クレイ (Cray), リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) stand around him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMpFMdwhnKBSnEaZNLcr6eqN2xNQFPFaDkTqmnKUQ26I3Uqi3cWFvKyofjxM0E1lI7MItwqpCa4sWjHZJHBugLUTwJoX0AbPKyqyR4tZUcwPl0avlCa0mUCaeUiWiG22QB51vYKpgjAlP7/s800/BoF4-098.jpg)
+
+*マーロック (Marlok) says that they went to the empire and came back as robbers. アースラ (Ursula) points her gun, and サイアス (Scias), クレイ (Cray), リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) stand around him.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html).
+<!-- /illustration:bof4-journey-marlok-caught-in-41434-japanese -->
+
 Pictures from playthrough part [32](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
 
 | Japanese | English | Attack | Weight | Effect | Where to get it |
