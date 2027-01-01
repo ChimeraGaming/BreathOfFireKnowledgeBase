@@ -180,6 +180,90 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 Gyosil gives items, not skills. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry14.html).
 
+## [42307] Masters on the world map
+
+These pictures of Almar's Guides show where to go on the world map. The boxes at the lower right name the places that can be reached from there. モモ (Momo) is not among them: she is in the windmill of ウインディア (Wyndia). ([Masters Location and Guide](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/))
+
+<!-- illustration:bof4-almar-rwolf-master-map-location -->
+![Ryu at Kurok in the South Desert, the place of Rwolf.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Rwolf%20Master%20Map%20Location.png)
+
+*Ryu at Kurok in the South Desert, the place of Rwolf.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-rwolf-master-map-location -->
+
+<!-- illustration:bof4-almar-stoll-master-map-location -->
+![Ryu at the Hideout in the North Desert, the place of Stoll.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Stoll%20Master%20Map%20Location.png)
+
+*Ryu at the Hideout in the North Desert, the place of Stoll.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-stoll-master-map-location -->
+
+<!-- illustration:bof4-almar-una-worent-overworld-location -->
+![Ryu at Worent in the Gold Plains, the place of Una.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Una%20Worent%20Overworld%20Location.png)
+
+*Ryu at Worent in the Gold Plains, the place of Una.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-una-worent-overworld-location -->
+
+<!-- illustration:bof4-almar-njomo-master-map-location -->
+![Ryu at the ? mark in the Gold Plains. The guide shows it for Njomo, who lives in the faerie village.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Njomo%20Master%20Map%20Location.png)
+
+*Ryu at the ? mark in the Gold Plains. The guide shows it for Njomo, who lives in the faerie village.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-njomo-master-map-location -->
+
+<!-- illustration:bof4-almar-abbess-master-map-location -->
+![Ryu at Chek in the Highlands, the place of the Abbess.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Abbess%20Master%20Map%20Location.png)
+
+*Ryu at Chek in the Highlands, the place of the Abbess.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-abbess-master-map-location -->
+
+<!-- illustration:bof4-almar-marlok-master-map-location -->
+![Ryu at Synesta in the North Desert, the place of Marlok and Lyta.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Marlok%20Master%20Map%20Location.png)
+
+*Ryu at Synesta in the North Desert, the place of Marlok and Lyta.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-marlok-master-map-location -->
+
+<!-- illustration:bof4-almar-kryrik-master-map-location -->
+![Ryu at Shikk in the Shikk Region, the place of Kryrik.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Kryrik%20Master%20Map%20Location.png)
+
+*Ryu at Shikk in the Shikk Region, the place of Kryrik.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-kryrik-master-map-location -->
+
+<!-- illustration:bof4-almar-gyosil-lyp-map-location -->
+![Ryu at Lyp in the N. Islands, the place of Gyosil.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Gyosil%20Lyp%20Map%20Location.png)
+
+*Ryu at Lyp in the N. Islands, the place of Gyosil.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-gyosil-lyp-map-location -->
+
+<!-- illustration:bof4-almar-kahn-master-map-location -->
+![Ryu at the ? mark next to Saldine in the N. Islands, the place of Kahn.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Kahn%20Master%20Map%20Location.png)
+
+*Ryu at the ? mark next to Saldine in the N. Islands, the place of Kahn.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-kahn-master-map-location -->
+
+<!-- illustration:bof4-almar-master-bunyan-map-location -->
+![Ryu at the Hut in the Zhinga Mts., the place of Bunyan.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Master%20Bunyan%20Map%20Location.png)
+
+*Ryu at the Hut in the Zhinga Mts., the place of Bunyan.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
+<!-- /illustration:bof4-almar-master-bunyan-map-location -->
+
 ## [42302] Trading fish at the Manillo shops
 
 The blue Manillo takes fish in place of zenny. Each row is one item and the fish it costs.
@@ -482,6 +566,97 @@ The forms Ryu and Fou-Lu turn into need these crystals:
 | サーペント (Fou-Lu only) | アクエアリアス | ほこら |
 
 Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry15.html).
+
+## [42308] Dragons and gems on the world map
+
+These pictures of Almar's Guides show where the dragons and the gems for the dragon forms are found. They are in the order of the guide.
+
+<!-- illustration:bof4-almar-mud-dragon-map-location -->
+![Ni Ryong, the Mud Dragon: Ryu at the ? mark north of the Dam in the South Desert.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Mud%20Dragon%20Map%20Location.png)
+
+*Ni Ryong, the Mud Dragon: Ryu at the ? mark north of the Dam in the South Desert.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/).
+<!-- /illustration:bof4-almar-mud-dragon-map-location -->
+
+<!-- illustration:bof4-almar-gold-plains-grass-dragon-map-location -->
+![Ch'o Ryong, the Grass Dragon: Ryu at the Plains in the Gold Plains. Worent and Mt. Glom are next to it.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Gold%20Plains%20Grass%20Dragon%20Map%20Location.png)
+
+*Ch'o Ryong, the Grass Dragon: Ryu at the Plains in the Gold Plains. Worent and Mt. Glom are next to it.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/).
+<!-- /illustration:bof4-almar-gold-plains-grass-dragon-map-location -->
+
+<!-- illustration:bof4-almar-sandflier-race-for-sand-dragon -->
+![Sa Ryong, the Sand Dragon: the course of the sandflier from the Shikk Region to Shyde. The small map at the lower left shows a part that is not joined to the rest.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Sandflier%20Race%20for%20Sand%20Dragon.png)
+
+*Sa Ryong, the Sand Dragon: the course of the sandflier from the Shikk Region to Shyde. The small map at the lower left shows a part that is not joined to the rest.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/).
+<!-- /illustration:bof4-almar-sandflier-race-for-sand-dragon -->
+
+<!-- illustration:bof4-almar-tree-dragon-map-location -->
+![Su Ryong, the Tree Dragon: Ryu at the ? mark that appears in the Shikk Region.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Tree%20Dragon%20Map%20Location.png)
+
+*Su Ryong, the Tree Dragon: Ryu at the ? mark that appears in the Shikk Region.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/).
+<!-- /illustration:bof4-almar-tree-dragon-map-location -->
+
+<!-- illustration:bof4-almar-sea-dragon-location -->
+![Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Sea%20Dragon%20Location.png)
+
+*Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/).
+<!-- /illustration:bof4-almar-sea-dragon-location -->
+
+<!-- illustration:bof4-almar-rock-dragon-map-location -->
+![The Nameless One, the Rock Dragon: Ryu at the ? mark in the Zhinga Mts.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Rock%20Dragon%20Map%20Location.png)
+
+*The Nameless One, the Rock Dragon: Ryu at the ? mark in the Zhinga Mts.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/).
+<!-- /illustration:bof4-almar-rock-dragon-map-location -->
+
+<!-- illustration:bof4-almar-wyvern-dragon-gem-mt-giga-map-location -->
+![The Fire Gem for the Wyvern: Ryu at Mt. Giga in the Shikk Region.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Wyvern%20Dragon%20Gem%20Mt%20Giga%20Map%20Location.png)
+
+*The Fire Gem for the Wyvern: Ryu at Mt. Giga in the Shikk Region.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/).
+<!-- /illustration:bof4-almar-wyvern-dragon-gem-mt-giga-map-location -->
+
+<!-- illustration:bof4-almar-behemoth-dragon-gem-map-location -->
+![The Earth Gem for the Behemoth: Ryu at the ? mark between Pabpab and Saldine in the N. Islands.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Behemoth%20Dragon%20Gem%20Map%20Location.png)
+
+*The Earth Gem for the Behemoth: Ryu at the ? mark between Pabpab and Saldine in the N. Islands.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/).
+<!-- /illustration:bof4-almar-behemoth-dragon-gem-map-location -->
+
+<!-- illustration:bof4-almar-mutant-en-jhou-ruins -->
+![The Flawed Gem for the Mutant: Ryu at En Jhou in Paedra.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Mutant%20En%20Jhou%20Ruins.png)
+
+*The Flawed Gem for the Mutant: Ryu at En Jhou in Paedra.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/).
+<!-- /illustration:bof4-almar-mutant-en-jhou-ruins -->
+
+<!-- illustration:bof4-almar-myrmidon-dragon-gem-map-location -->
+![The Wind Gem for the Myrmidon: Ryu at the ? mark next to the Tomb in the Zhinga Mts.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Myrmidon%20Dragon%20Gem%20Map%20Location.png)
+
+*The Wind Gem for the Myrmidon: Ryu at the ? mark next to the Tomb in the Zhinga Mts.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/).
+<!-- /illustration:bof4-almar-myrmidon-dragon-gem-map-location -->
+
+- The ? mark of 賢樹 (Su Ryong) appears after visiting another ? mark between シューク (Shikk) and the checkpoint. It has two exits, and one of them opens the way.
+- The guide reached アビト (Hae Ryong) only by rowing: northwest from リプ (Lyp), or north and a little west from シューク (Shikk).
+- The ? mark of 岩竜 (the Nameless One) appears after a talk about dragons with a man at the river south of チクア村 (Chiqua).
+- The sandflier has to go fast and hit the mound of sand north of the separate part of the course.
+
+([Dragon Summoning Locations and Guide](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/), [Dragon Gem Locations and Guide](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/))
 
 ## [42306] The smith and special combos
 

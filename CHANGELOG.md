@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.153 - 2027-01-01
+
+- Breath of Fire III: pictures of the world map for ten masters, the Flower Jewel and ten dragon genes.
+- Breath of Fire IV: pictures of the world map for the places of eleven masters, six dragons and four gems.
+
 ## 0.3.152 - 2027-01-01
 
 - Breath of Fire IV: a new section on a good place for long combos, with four English pictures and the Japanese data screen of モクジン (Trean).

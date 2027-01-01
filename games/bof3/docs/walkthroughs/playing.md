@@ -214,6 +214,104 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_�
 
 Each of them gives one reward after three levels. All four hide where the camera has to be turned to see them. Japanese names and places: [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.sisyou.htm).
 
+## [32438] Masters on the world map
+
+These pictures of Almar's Guides show where to stand on the world map. The ? marks are places without a name, and some appear only later in the story. What each master asks for is in the tables above.
+
+<!-- illustration:bof3-almar-mygas-master-location -->
+![Ryu at the ? mark in a forest of the Yraall Region. Mygas waits there after the Nue is beaten.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Mygas%20Master%20Location.png)
+
+*Ryu at the ? mark in a forest of the Yraall Region. Mygas waits there after the Nue is beaten.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-mygas-master-location -->
+
+<!-- illustration:bof3-almar-dlonzo-master-map-location -->
+![Ryu at the Coffee Shop in Eastern Wyndia, where D'Lonzo takes apprentices.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Dlonzo%20Master%20Map%20Location.png)
+
+*Ryu at the Coffee Shop in Eastern Wyndia, where D'Lonzo takes apprentices.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-dlonzo-master-map-location -->
+
+<!-- illustration:bof3-almar-yggdrasil-master-map-location -->
+![Ryu at the ? mark in the forest of Eastern Wyndia that leads to the great tree Yggdrasil.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Yggdrasil%20Master%20Map%20Location.png)
+
+*Ryu at the ? mark in the forest of Eastern Wyndia that leads to the great tree Yggdrasil.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-yggdrasil-master-map-location -->
+
+<!-- illustration:bof3-almar-durandal-master-map-location -->
+![Ryu at the ? mark beside the wall of Wyndia, in Central Wyndia. Durandal lives there.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Durandal%20Master%20Map%20Location.png)
+
+*Ryu at the ? mark beside the wall of Wyndia, in Central Wyndia. Durandal lives there.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-durandal-master-map-location -->
+
+<!-- illustration:bof3-almar-fahl-master-map-location -->
+![Ryu at the Arena in Central Wyndia, where Fahl teaches.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Fahl%20Master%20Map%20Location.png)
+
+*Ryu at the Arena in Central Wyndia, where Fahl teaches.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-fahl-master-map-location -->
+
+<!-- illustration:bof3-almar-deis-master-mt-zublo-map-location -->
+![Ryu at Mt. Zublo in the Rhapala Region, the way to Deis.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Deis%20Master%20Mt%20Zublo%20Map%20Location.png)
+
+*Ryu at Mt. Zublo in the Rhapala Region, the way to Deis.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-deis-master-mt-zublo-map-location -->
+
+<!-- illustration:bof3-almar-emitai-master-map-location -->
+![Ryu at the ? mark beside the long bridge in the Dauna Hills. Emitai lives there.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Emitai%20Master%20Map%20Location.png)
+
+*Ryu at the ? mark beside the long bridge in the Dauna Hills. Emitai lives there.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-emitai-master-map-location -->
+
+<!-- illustration:bof3-almar-eastern-wyndia-pond-for-meryleep -->
+![Ryu at the ? mark in the forest of Eastern Wyndia that leads to the pond of Meryleep.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Eastern%20Wyndia%20Pond%20for%20Meryleep.png)
+
+*Ryu at the ? mark in the forest of Eastern Wyndia that leads to the pond of Meryleep.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/).
+<!-- /illustration:bof3-almar-eastern-wyndia-pond-for-meryleep -->
+
+<!-- illustration:bof3-almar-location-for-flower-jewel -->
+![Ryu at the ? mark behind a mountain in Central Wyndia. The Flower Jewel for Meryleep is found there.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Location%20for%20Flower%20Jewel.png)
+
+*Ryu at the ? mark behind a mountain in Central Wyndia. The Flower Jewel for Meryleep is found there.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/).
+<!-- /illustration:bof3-almar-location-for-flower-jewel -->
+
+<!-- illustration:bof3-almar-urkan-tapa-hondara-master-map-location -->
+![Ryu at Urkan Tapa in the Urkan Region, where Hondara teaches.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Urkan%20Tapa%20Hondara%20master%20Map%20location.png)
+
+*Ryu at Urkan Tapa in the Urkan Region, where Hondara teaches.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-urkan-tapa-hondara-master-map-location -->
+
+<!-- illustration:bof3-almar-ladon-master-map-location -->
+![Ryu at Dragnier on the Lost Shore, where the dragon god Ladon is found.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Ladon%20Master%20Map%20Location.png)
+
+*Ryu at Dragnier on the Lost Shore, where the dragon god Ladon is found.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
+<!-- /illustration:bof3-almar-ladon-master-map-location -->
+
+- メイガス (Mygas) takes all zenny, so the guide advises to spend it first.
+- ギョド (Giotto) waits on the shore of the Rhapala Region, shown in [Masters of the first half](#32431).
+- ババデル (Bunyan) lives in シーダの森 (Cedar Woods), and ハチオー (Hachio) cooks in Castle Wyndia.
+
+([Masters Locations & Walkthrough](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/), [How to Unlock Meryleep as a Master](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/))
+
 ## [32434] Dragon genes of the first half
 
 Genes are sealed in purple chrysm. Put Ryu in front and look at the chrysm to get the gene. None of them can be missed for good.
@@ -481,6 +579,96 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 | Infinity (アンフィニ) | 40 | Under the well in Dragnier, after the fight with the elder |
 
 Sources: [SLTE](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html), [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.zi-n.htm).
+
+## [32439] Dragon genes on the world map
+
+These pictures of Almar's Guides show where to enter from the world map. The tables above tell where the gene lies inside.
+
+<!-- illustration:bof3-almar-reverse-gene-eastern-wyndia-map-location -->
+![The Reverse Gene: Ryu at the ? mark at the foot of the mountains in Eastern Wyndia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Reverse%20Gene%20Eastern%20Wyndia%20Map%20Location.png)
+
+*The Reverse Gene: Ryu at the ? mark at the foot of the mountains in Eastern Wyndia.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-reverse-gene-eastern-wyndia-map-location -->
+
+<!-- illustration:bof3-almar-thorn-dragon-gene-map-location -->
+![The Thorn Gene: Ryu at the ? mark in Eastern Wyndia where the rocket came down. It appears only after Momo's Tower.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Thorn%20Dragon%20Gene%20Map%20Location.png)
+
+*The Thorn Gene: Ryu at the ? mark in Eastern Wyndia where the rocket came down. It appears only after Momo's Tower.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-thorn-dragon-gene-map-location -->
+
+<!-- illustration:bof3-almar-dragon-frost-gene-maekyss-gorge-map -->
+![The Frost Gene: Ryu at Maekyss Gorge in Central Wyndia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Dragon%20Frost%20Gene%20Maekyss%20Gorge%20Map.png)
+
+*The Frost Gene: Ryu at Maekyss Gorge in Central Wyndia.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-dragon-frost-gene-maekyss-gorge-map -->
+
+<!-- illustration:bof3-almar-thunder-dragon-gene-map-location -->
+![The Thunder Gene: Ryu at the ? mark with the hut in the north of the Rhapala Region.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Thunder%20Dragon%20Gene%20Map%20Location.png)
+
+*The Thunder Gene: Ryu at the ? mark with the hut in the north of the Rhapala Region.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-thunder-dragon-gene-map-location -->
+
+<!-- illustration:bof3-almar-eldritch-dragon-gene-map-location -->
+![The Eldritch Gene: Ryu at the Lighthouse in the Rhapala Region.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Eldritch%20Dragon%20Gene%20Map%20Location.png)
+
+*The Eldritch Gene: Ryu at the Lighthouse in the Rhapala Region.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-eldritch-dragon-gene-map-location -->
+
+<!-- illustration:bof3-almar-tidal-caves-map-location-for-gross-gene -->
+![The Gross Gene: Ryu at the Tidal Caves in the Rhapala Region.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Tidal%20Caves%20Map%20Location%20for%20Gross%20Gene.png)
+
+*The Gross Gene: Ryu at the Tidal Caves in the Rhapala Region.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-tidal-caves-map-location-for-gross-gene -->
+
+<!-- illustration:bof3-almar-mutant-gene-steel-beach-location -->
+![The Mutant Gene: Ryu at Steel Beach in the Urkan Region.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Mutant%20Gene%20Steel%20Beach%20Location.png)
+
+*The Mutant Gene: Ryu at Steel Beach in the Urkan Region.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-mutant-gene-steel-beach-location -->
+
+<!-- illustration:bof3-almar-question-mark-gene-map-location -->
+![The ??? Gene: Ryu at the ? mark with the hut on the peninsula of the Urkan Region.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Question%20Mark%20Gene%20Map%20Location.png)
+
+*The ??? Gene: Ryu at the ? mark with the hut on the peninsula of the Urkan Region.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-question-mark-gene-map-location -->
+
+<!-- illustration:bof3-almar-trance-dragon-gene-map-location -->
+![The Trance Gene: Ryu at the ? mark in a small wood on the Lost Shore, where a second Yggdrasil stands.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Trance%20Dragon%20Gene%20Map%20Location.png)
+
+*The Trance Gene: Ryu at the ? mark in a small wood on the Lost Shore, where a second Yggdrasil stands.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-trance-dragon-gene-map-location -->
+
+<!-- illustration:bof3-almar-failure-gene-map-location-for-colony -->
+![The Failure Gene: Ryu at the Colony on the Lost Shore.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Failure%20Gene%20Map%20Location%20for%20Colony.png)
+
+*The Failure Gene: Ryu at the Colony on the Lost Shore.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
+<!-- /illustration:bof3-almar-failure-gene-map-location-for-colony -->
+
+- The Gross Gene is at the southern end of the Tidal Caves, so entering from the south is shorter.
+- The Radiance Gene can be reached early with the portal at Steel Beach, which also leads to the Container Yard.
+- In the hut of the ??? Gene and behind the hut of the Thunder Gene the camera has to be turned to see the gene.
+
+([Dragon Genes Locations & Guide](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/))
 
 ## [32436] Dragon forms and how to make them
 

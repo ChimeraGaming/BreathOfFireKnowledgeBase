@@ -79185,6 +79185,627 @@
     "scene": "bof3-play-infinity"
   },
   {
+    "id": "bof3-almar-reverse-gene-eastern-wyndia-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Reverse Gene Eastern Wyndia Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Reverse%20Gene%20Eastern%20Wyndia%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1276,
+    "height": 997,
+    "alt": "The Reverse Gene: Ryu at the ? mark at the foot of the mountains in Eastern Wyndia.",
+    "caption": "The Reverse Gene: Ryu at the ? mark at the foot of the mountains in Eastern Wyndia.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Reverse Gene",
+      "Ryu",
+      "Eastern Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-thorn-dragon-gene-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Thorn Dragon Gene Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Thorn%20Dragon%20Gene%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1278,
+    "height": 997,
+    "alt": "The Thorn Gene: Ryu at the ? mark in Eastern Wyndia where the rocket came down. It appears only after Momo's Tower.",
+    "caption": "The Thorn Gene: Ryu at the ? mark in Eastern Wyndia where the rocket came down. It appears only after Momo's Tower.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Thorn Gene",
+      "Ryu",
+      "Eastern Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-dragon-frost-gene-maekyss-gorge-map",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Dragon Frost Gene Maekyss Gorge",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Dragon%20Frost%20Gene%20Maekyss%20Gorge%20Map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1277,
+    "height": 997,
+    "alt": "The Frost Gene: Ryu at Maekyss Gorge in Central Wyndia.",
+    "caption": "The Frost Gene: Ryu at Maekyss Gorge in Central Wyndia.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Frost Gene",
+      "Ryu",
+      "Maekyss Gorge",
+      "Central Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-thunder-dragon-gene-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Thunder Dragon Gene Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Thunder%20Dragon%20Gene%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1277,
+    "height": 997,
+    "alt": "The Thunder Gene: Ryu at the ? mark with the hut in the north of the Rhapala Region.",
+    "caption": "The Thunder Gene: Ryu at the ? mark with the hut in the north of the Rhapala Region.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Thunder Gene",
+      "Ryu",
+      "Rhapala Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-eldritch-dragon-gene-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Eldritch Dragon Gene Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Eldritch%20Dragon%20Gene%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1278,
+    "height": 997,
+    "alt": "The Eldritch Gene: Ryu at the Lighthouse in the Rhapala Region.",
+    "caption": "The Eldritch Gene: Ryu at the Lighthouse in the Rhapala Region.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Eldritch Gene",
+      "Ryu",
+      "Lighthouse",
+      "Rhapala Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-tidal-caves-map-location-for-gross-gene",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Tidal Caves Map Location for Gross Gene",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Tidal%20Caves%20Map%20Location%20for%20Gross%20Gene.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1277,
+    "height": 997,
+    "alt": "The Gross Gene: Ryu at the Tidal Caves in the Rhapala Region.",
+    "caption": "The Gross Gene: Ryu at the Tidal Caves in the Rhapala Region.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Gross Gene",
+      "Ryu",
+      "Tidal Caves",
+      "Rhapala Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-mutant-gene-steel-beach-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Mutant Gene Steel Beach",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Mutant%20Gene%20Steel%20Beach%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1278,
+    "height": 997,
+    "alt": "The Mutant Gene: Ryu at Steel Beach in the Urkan Region.",
+    "caption": "The Mutant Gene: Ryu at Steel Beach in the Urkan Region.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Mutant Gene",
+      "Ryu",
+      "Steel Beach",
+      "Urkan Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-question-mark-gene-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Question Mark Gene Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Question%20Mark%20Gene%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1276,
+    "height": 997,
+    "alt": "The ??? Gene: Ryu at the ? mark with the hut on the peninsula of the Urkan Region.",
+    "caption": "The ??? Gene: Ryu at the ? mark with the hut on the peninsula of the Urkan Region.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "??? Gene",
+      "Ryu",
+      "Urkan Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-trance-dragon-gene-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Trance Dragon Gene Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Trance%20Dragon%20Gene%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1278,
+    "height": 997,
+    "alt": "The Trance Gene: Ryu at the ? mark in a small wood on the Lost Shore, where a second Yggdrasil stands.",
+    "caption": "The Trance Gene: Ryu at the ? mark in a small wood on the Lost Shore, where a second Yggdrasil stands.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Trance Gene",
+      "Ryu",
+      "Yggdrasil",
+      "Lost Shore"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-failure-gene-map-location-for-colony",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "Failure Gene Map Location for Colony",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Failure%20Gene%20Map%20Location%20for%20Colony.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/",
+    "width": 1277,
+    "height": 996,
+    "alt": "The Failure Gene: Ryu at the Colony on the Lost Shore.",
+    "caption": "The Failure Gene: Ryu at the Colony on the Lost Shore.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Failure Gene",
+      "Ryu",
+      "Colony",
+      "Lost Shore"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-mygas-master-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Mygas Master",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Mygas%20Master%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1276,
+    "height": 997,
+    "alt": "Ryu at the ? mark in a forest of the Yraall Region. Mygas waits there after the Nue is beaten.",
+    "caption": "Ryu at the ? mark in a forest of the Yraall Region. Mygas waits there after the Nue is beaten.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Mygas",
+      "Ryu",
+      "Yraall Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-dlonzo-master-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Dlonzo Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Dlonzo%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1276,
+    "height": 997,
+    "alt": "Ryu at the Coffee Shop in Eastern Wyndia, where D'Lonzo takes apprentices.",
+    "caption": "Ryu at the Coffee Shop in Eastern Wyndia, where D'Lonzo takes apprentices.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "D'Lonzo",
+      "Ryu",
+      "Coffee Shop",
+      "Eastern Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-yggdrasil-master-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Yggdrasil Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Yggdrasil%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1276,
+    "height": 997,
+    "alt": "Ryu at the ? mark in the forest of Eastern Wyndia that leads to the great tree Yggdrasil.",
+    "caption": "Ryu at the ? mark in the forest of Eastern Wyndia that leads to the great tree Yggdrasil.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Yggdrasil",
+      "Ryu",
+      "Eastern Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-durandal-master-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Durandal Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Durandal%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1278,
+    "height": 997,
+    "alt": "Ryu at the ? mark beside the wall of Wyndia, in Central Wyndia. Durandal lives there.",
+    "caption": "Ryu at the ? mark beside the wall of Wyndia, in Central Wyndia. Durandal lives there.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Durandal",
+      "Ryu",
+      "Central Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-fahl-master-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Fahl Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Fahl%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1277,
+    "height": 997,
+    "alt": "Ryu at the Arena in Central Wyndia, where Fahl teaches.",
+    "caption": "Ryu at the Arena in Central Wyndia, where Fahl teaches.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Fahl",
+      "Ryu",
+      "Arena",
+      "Central Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-deis-master-mt-zublo-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Deis Master Mt Zublo Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Deis%20Master%20Mt%20Zublo%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1277,
+    "height": 996,
+    "alt": "Ryu at Mt. Zublo in the Rhapala Region, the way to Deis.",
+    "caption": "Ryu at Mt. Zublo in the Rhapala Region, the way to Deis.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Deis",
+      "Ryu",
+      "Mt. Zublo",
+      "Rhapala Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-emitai-master-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Emitai Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Emitai%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1277,
+    "height": 997,
+    "alt": "Ryu at the ? mark beside the long bridge in the Dauna Hills. Emitai lives there.",
+    "caption": "Ryu at the ? mark beside the long bridge in the Dauna Hills. Emitai lives there.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Emitai",
+      "Ryu",
+      "Dauna Hills"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-eastern-wyndia-pond-for-meryleep",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Eastern Wyndia Pond for Meryleep",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Eastern%20Wyndia%20Pond%20for%20Meryleep.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/",
+    "width": 1277,
+    "height": 996,
+    "alt": "Ryu at the ? mark in the forest of Eastern Wyndia that leads to the pond of Meryleep.",
+    "caption": "Ryu at the ? mark in the forest of Eastern Wyndia that leads to the pond of Meryleep.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Meryleep",
+      "Ryu",
+      "Eastern Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-location-for-flower-jewel",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Location for Flower Jewel",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Location%20for%20Flower%20Jewel.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/",
+    "width": 1277,
+    "height": 997,
+    "alt": "Ryu at the ? mark behind a mountain in Central Wyndia. The Flower Jewel for Meryleep is found there.",
+    "caption": "Ryu at the ? mark behind a mountain in Central Wyndia. The Flower Jewel for Meryleep is found there.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "items"
+    ],
+    "subjects": [
+      "Flower Jewel",
+      "Meryleep",
+      "Ryu",
+      "Central Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-urkan-tapa-hondara-master-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Urkan Tapa Hondara master Map location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Urkan%20Tapa%20Hondara%20master%20Map%20location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1277,
+    "height": 997,
+    "alt": "Ryu at Urkan Tapa in the Urkan Region, where Hondara teaches.",
+    "caption": "Ryu at Urkan Tapa in the Urkan Region, where Hondara teaches.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Hondara",
+      "Ryu",
+      "Urkan Tapa",
+      "Urkan Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-ladon-master-map-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "Ladon Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Ladon%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/",
+    "width": 1275,
+    "height": 997,
+    "alt": "Ryu at Dragnier on the Lost Shore, where the dragon god Ladon is found.",
+    "caption": "Ryu at Dragnier on the Lost Shore, where the dragon god Ladon is found.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Ladon",
+      "Ryu",
+      "Dragnier",
+      "Lost Shore"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof3-play-whelp",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -116568,6 +117189,598 @@
     ],
     "language": "japanese",
     "scene": "bof4-play-stoll"
+  },
+  {
+    "id": "bof4-almar-mud-dragon-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Mud Dragon Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Mud%20Dragon%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "width": 1272,
+    "height": 979,
+    "alt": "Ni Ryong, the Mud Dragon: Ryu at the ? mark north of the Dam in the South Desert.",
+    "caption": "Ni Ryong, the Mud Dragon: Ryu at the ? mark north of the Dam in the South Desert.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Ni Ryong",
+      "Ryu",
+      "South Desert"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-gold-plains-grass-dragon-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Gold Plains Grass Dragon Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Gold%20Plains%20Grass%20Dragon%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "width": 1270,
+    "height": 987,
+    "alt": "Ch'o Ryong, the Grass Dragon: Ryu at the Plains in the Gold Plains. Worent and Mt. Glom are next to it.",
+    "caption": "Ch'o Ryong, the Grass Dragon: Ryu at the Plains in the Gold Plains. Worent and Mt. Glom are next to it.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Ch'o Ryong",
+      "Ryu",
+      "Gold Plains"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-sandflier-race-for-sand-dragon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Sandflier Race for Sand Dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Sandflier%20Race%20for%20Sand%20Dragon.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "width": 1277,
+    "height": 997,
+    "alt": "Sa Ryong, the Sand Dragon: the course of the sandflier from the Shikk Region to Shyde. The small map at the lower left shows a part that is not joined to the rest.",
+    "caption": "Sa Ryong, the Sand Dragon: the course of the sandflier from the Shikk Region to Shyde. The small map at the lower left shows a part that is not joined to the rest.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "minigames"
+    ],
+    "subjects": [
+      "Sa Ryong",
+      "Sandflier",
+      "Shyde"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-tree-dragon-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Tree Dragon Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Tree%20Dragon%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "width": 1277,
+    "height": 989,
+    "alt": "Su Ryong, the Tree Dragon: Ryu at the ? mark that appears in the Shikk Region.",
+    "caption": "Su Ryong, the Tree Dragon: Ryu at the ? mark that appears in the Shikk Region.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Su Ryong",
+      "Ryu",
+      "Shikk Region"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-sea-dragon-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Sea Dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Sea%20Dragon%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "width": 1277,
+    "height": 997,
+    "alt": "Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.",
+    "caption": "Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "minigames"
+    ],
+    "subjects": [
+      "Hae Ryong",
+      "Boat"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-rock-dragon-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Rock Dragon Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Rock%20Dragon%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "width": 1273,
+    "height": 986,
+    "alt": "The Nameless One, the Rock Dragon: Ryu at the ? mark in the Zhinga Mts.",
+    "caption": "The Nameless One, the Rock Dragon: Ryu at the ? mark in the Zhinga Mts.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "The Nameless One",
+      "Ryu",
+      "Zhinga Mts."
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-wyvern-dragon-gem-mt-giga-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Wyvern Dragon Gem Mt Giga Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Wyvern%20Dragon%20Gem%20Mt%20Giga%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/",
+    "width": 1276,
+    "height": 995,
+    "alt": "The Fire Gem for the Wyvern: Ryu at Mt. Giga in the Shikk Region.",
+    "caption": "The Fire Gem for the Wyvern: Ryu at Mt. Giga in the Shikk Region.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Fire Gem",
+      "Wyvern",
+      "Ryu",
+      "Mt. Giga"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-behemoth-dragon-gem-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Behemoth Dragon Gem Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Behemoth%20Dragon%20Gem%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/",
+    "width": 1273,
+    "height": 991,
+    "alt": "The Earth Gem for the Behemoth: Ryu at the ? mark between Pabpab and Saldine in the N. Islands.",
+    "caption": "The Earth Gem for the Behemoth: Ryu at the ? mark between Pabpab and Saldine in the N. Islands.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Earth Gem",
+      "Behemoth",
+      "Ryu",
+      "N. Islands"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-mutant-en-jhou-ruins",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Mutant En Jhou Ruins",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Mutant%20En%20Jhou%20Ruins.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/",
+    "width": 1272,
+    "height": 989,
+    "alt": "The Flawed Gem for the Mutant: Ryu at En Jhou in Paedra.",
+    "caption": "The Flawed Gem for the Mutant: Ryu at En Jhou in Paedra.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Flawed Gem",
+      "Mutant",
+      "Ryu",
+      "En Jhou",
+      "Paedra"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-myrmidon-dragon-gem-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "Myrmidon Dragon Gem Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonGemLocations/Myrmidon%20Dragon%20Gem%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/",
+    "width": 1271,
+    "height": 992,
+    "alt": "The Wind Gem for the Myrmidon: Ryu at the ? mark next to the Tomb in the Zhinga Mts.",
+    "caption": "The Wind Gem for the Myrmidon: Ryu at the ? mark next to the Tomb in the Zhinga Mts.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Wind Gem",
+      "Myrmidon",
+      "Ryu",
+      "Zhinga Mts."
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-rwolf-master-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Rwolf Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Rwolf%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1275,
+    "height": 980,
+    "alt": "Ryu at Kurok in the South Desert, the place of Rwolf.",
+    "caption": "Ryu at Kurok in the South Desert, the place of Rwolf.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Rwolf",
+      "Ryu",
+      "Kurok",
+      "South Desert"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-stoll-master-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Stoll Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Stoll%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1276,
+    "height": 997,
+    "alt": "Ryu at the Hideout in the North Desert, the place of Stoll.",
+    "caption": "Ryu at the Hideout in the North Desert, the place of Stoll.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Stoll",
+      "Ryu",
+      "Hideout",
+      "North Desert"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-una-worent-overworld-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Una Worent Overworld",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Una%20Worent%20Overworld%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1278,
+    "height": 996,
+    "alt": "Ryu at Worent in the Gold Plains, the place of Una.",
+    "caption": "Ryu at Worent in the Gold Plains, the place of Una.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Una",
+      "Ryu",
+      "Worent",
+      "Gold Plains"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-njomo-master-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Njomo Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Njomo%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1275,
+    "height": 982,
+    "alt": "Ryu at the ? mark in the Gold Plains. The guide shows it for Njomo, who lives in the faerie village.",
+    "caption": "Ryu at the ? mark in the Gold Plains. The guide shows it for Njomo, who lives in the faerie village.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Njomo",
+      "Ryu",
+      "Gold Plains"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-abbess-master-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Abbess Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Abbess%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1278,
+    "height": 997,
+    "alt": "Ryu at Chek in the Highlands, the place of the Abbess.",
+    "caption": "Ryu at Chek in the Highlands, the place of the Abbess.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Abbess",
+      "Ryu",
+      "Chek",
+      "Highlands"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-marlok-master-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Marlok Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Marlok%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1277,
+    "height": 996,
+    "alt": "Ryu at Synesta in the North Desert, the place of Marlok and Lyta.",
+    "caption": "Ryu at Synesta in the North Desert, the place of Marlok and Lyta.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Marlok",
+      "Lyta",
+      "Ryu",
+      "Synesta",
+      "North Desert"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-kryrik-master-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Kryrik Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Kryrik%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1274,
+    "height": 985,
+    "alt": "Ryu at Shikk in the Shikk Region, the place of Kryrik.",
+    "caption": "Ryu at Shikk in the Shikk Region, the place of Kryrik.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Kryrik",
+      "Ryu",
+      "Shikk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-gyosil-lyp-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Gyosil Lyp Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Gyosil%20Lyp%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1277,
+    "height": 996,
+    "alt": "Ryu at Lyp in the N. Islands, the place of Gyosil.",
+    "caption": "Ryu at Lyp in the N. Islands, the place of Gyosil.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Gyosil",
+      "Ryu",
+      "Lyp",
+      "N. Islands"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-kahn-master-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Kahn Master Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Kahn%20Master%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1274,
+    "height": 988,
+    "alt": "Ryu at the ? mark next to Saldine in the N. Islands, the place of Kahn.",
+    "caption": "Ryu at the ? mark next to Saldine in the N. Islands, the place of Kahn.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Kahn",
+      "Ryu",
+      "N. Islands"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-master-bunyan-map-location",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "Master Bunyan Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Masters/Master%20Bunyan%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/",
+    "width": 1272,
+    "height": 981,
+    "alt": "Ryu at the Hut in the Zhinga Mts., the place of Bunyan.",
+    "caption": "Ryu at the Hut in the Zhinga Mts., the place of Bunyan.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Bunyan",
+      "Ryu",
+      "Hut",
+      "Zhinga Mts."
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-solrappy-boss-joh",
