@@ -5505,6 +5505,10 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: Fou-Lu and Soniel | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/) |
 | Breath of Fire I: 眠る兵士 | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/) |
 | Breath of Fire I: Sleeping guard | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/) |
+| Breath of Fire II: Picture for the box | Official artwork shown in a playthrough; the source does not name the book or page it was printed in | Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2049/) |
+| Breath of Fire II: ゴミばこの中 | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/13/164343) |
+| Breath of Fire II: The garbage can | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2007/) |
+| Breath of Fire II: Romero Brace | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2076/) |
 <!-- illustrations:end -->
 
 ## Record details

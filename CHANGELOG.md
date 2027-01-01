@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.166 - 2027-01-01
+
+- Breath of Fire II: a page on how the game was made and translated, and ten release dates that were missing, among them the Japanese Wii version.
+
 ## 0.3.165 - 2027-01-01
 
 - Breath of Fire I: early concept art from 1991, some of it printed in Famitsu, and three more large official pictures.

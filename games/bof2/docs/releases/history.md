@@ -33,6 +33,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); ã
 | Japan, Super Famicom | 1994-12-02 |
 | Japan, Game Boy Advance | 2001-12-21 |
 | North America, Super NES | 1995-12-10 |
+| Europe, Super NES | 1996-04-25, given by [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
+| North America, Game Boy Advance | 2002-04-16, given by [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
+| Europe, Game Boy Advance | 2002-06-28, given by [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
 
 Japanese dates come from [Capcom's history published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). [Nintendo's 2001 GBA catalogue](https://www.nintendo.co.jp/n08/before/01_1012.html) independently confirms December 21. Patrick Kulikowski's [2018 Capcom retrospective](https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years) gives the North American Super NES date.
 
@@ -44,14 +47,20 @@ Nintendo Australia's current [Super NES Nintendo Classics catalogue](https://www
 
 | Market and platform | Date | Source |
 | --- | --- | --- |
+| Japan, Wii | 2007-06-26 | [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
 | Europe, Wii | 2007-08-10 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html) |
 | North America, Wii | 2007-08-27, 800 Wii Points | [Nintendo Life](https://www.nintendolife.com/news/2007/08/us_vc_releases_27th_august_ghouls_n_ghosts) |
 | Japan, Wii U | 2013-07-10, 800 yen | [Inside](https://www.inside-games.jp/article/2013/07/03/68097.html) |
 | Europe, Wii U | 2013-09-05 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html) |
+| North America, Wii U | 2013-09-05 | [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
 | Europe, New Nintendo 3DS | 2016-10-06 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html) |
 | North America, New Nintendo 3DS | 2016-11-24 | [Nintendo Wire](https://nintendowire.com/news/2016/11/23/breath-fire-ii-sears-onto-new-nintendo-3ds-virtual-consoles-tomorrow/) |
+| Japan, New Nintendo 3DS | 2017-08-23 | [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
+| North America and Europe, Nintendo Switch Online | 2019-12-12 | [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
+| Japan, Nintendo Switch Online | 2020-02-19 | [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
+| Capcom Town, in the browser | 2024-02-06 to 2024-09-02 | [Dragnier](https://www.dragnier.net/breath-of-fire-ii/) |
 
-Nintendo says that the European Wii U and New Nintendo 3DS versions are the US version of the game. Purchases in the eShop of both systems ended on March 27, 2023. The Japanese Wii version has an [official guide](../playing/index.md), which gives no release date.
+Nintendo says that the European Wii U and New Nintendo 3DS versions are the US version of the game. Purchases in the eShop of both systems ended on March 27, 2023. The Japanese Wii version has an [official guide](../playing/index.md).
 
 ## [20323] Regional and port differences
 

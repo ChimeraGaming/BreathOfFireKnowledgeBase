@@ -157511,5 +157511,126 @@
     ],
     "language": "english",
     "scene": "bof1-journey-guard-in-10912"
+  },
+  {
+    "id": "bof2-making-cover",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/making-of.md",
+    "section": "20331",
+    "title": "Picture for the box",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2049/4-bof2-boxart.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
+    "width": 570,
+    "height": 800,
+    "alt": "The picture for the box, with a red dragon behind the party. Only ディース (Bleu) is missing.",
+    "caption": "The picture for the box, with a red dragon behind the party. Only ディース (Bleu) is missing.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bow",
+      "Katt",
+      "Rand",
+      "Nina",
+      "Sten",
+      "Jean",
+      "Spar"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-making-garbage-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/making-of.md",
+    "section": "20332",
+    "title": "ゴミばこの中",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240713/20240713163007.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/13/164343",
+    "width": 1024,
+    "height": 768,
+    "alt": "The guard asks what リュウ (Ryu) is carrying. ボッシュ (Bow) hides in the garbage can.",
+    "caption": "The guard asks what リュウ (Ryu) is carrying. ボッシュ (Bow) hides in the garbage can.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ",
+      "番兵"
+    ],
+    "language": "japanese",
+    "scene": "bof2-making-garbage"
+  },
+  {
+    "id": "bof2-making-garbage",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/making-of.md",
+    "section": "20332",
+    "title": "The garbage can",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2007/6-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2007/",
+    "width": 512,
+    "height": 448,
+    "alt": "The guard asks what is in the garbage can. Bow hides in it.",
+    "caption": "The guard asks what is in the garbage can. Bow hides in it.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bow",
+      "Guard",
+      "HomeTown"
+    ],
+    "language": "english",
+    "scene": "bof2-making-garbage"
+  },
+  {
+    "id": "bof2-making-romero",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/making-of.md",
+    "section": "20333",
+    "title": "Romero Brace",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/22-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Romero Brace one floor lower in the Thieves' Tomb. It is the ロメロのうでわ (KramerBR).",
+    "caption": "Ryu picks up the Romero Brace one floor lower in the Thieves' Tomb. It is the ロメロのうでわ (KramerBR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Romero Brace"
+    ],
+    "language": "english"
   }
 ]
