@@ -78,4 +78,4 @@ These are source-defined read relationships. No image was decoded here. The port
 
 Complete sprite asset banks, every animation selector and timing consumer, graphics compression variants, palette ownership and regional relocation still need their own evidence. A map viewer, an OAM viewer and an asset replacement option answer different questions. None establishes map editing.
 
-[File formats](../file-formats/index.md) | [Engine](../engine/index.md) | [Maps](../maps/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
+[Official artwork](artwork.md) | [File formats](../file-formats/index.md) | [Engine](../engine/index.md) | [Maps](../maps/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)

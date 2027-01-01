@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.58 - 2027-01-01
+
+- Added a page of official artwork to the guide of I, with 43 drawings of the heroes, villains, dragons, fusions, monsters, bosses and keys.
+
 ## 0.3.57 - 2027-01-01
 
 - Added the last three parts of the journey of I: the fruit for Cerl and the lost Nina, Agni and Zog, and the way to Tyr and the ending.

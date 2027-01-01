@@ -725,4 +725,4 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 - Tyr does not attack at first. She begs for mercy when her HP bar is empty, and the fight then goes on.
 - To get the good ending, use Agni right away. Scintilla writes that a plain win leads to the bad ending, in which Tyr is still alive.
 
-[Combat](index.md) | [Karn fusion consumers](fusions.md) | [Playing](../playing/index.md) | [Story](../story/index.md) | [Master index](../master-index.md)
+[Combat](index.md) | [Official artwork](../assets/artwork.md) | [Karn fusion consumers](fusions.md) | [Playing](../playing/index.md) | [Story](../story/index.md) | [Master index](../master-index.md)

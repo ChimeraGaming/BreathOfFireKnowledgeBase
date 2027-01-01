@@ -36381,6 +36381,1189 @@
     "scene": "bof1-journey-credits"
   },
   {
+    "id": "bof1-art-party",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "The eight heroes",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2051/1-bof1-misc02.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
+    "width": 670,
+    "height": 570,
+    "alt": "All eight heroes together: ニーナ (Nina), ギリアム (Bo), ビルダー (Ox), マニーロ (Gobi), ディース (Bleu), モグ (Mogu), Ryu and ダンク (Karn).",
+    "caption": "All eight heroes together: ニーナ (Nina), ギリアム (Bo), ビルダー (Ox), マニーロ (Gobi), ディース (Bleu), モグ (Mogu), Ryu and ダンク (Karn).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Ox",
+      "Gobi",
+      "Bleu",
+      "Mogu",
+      "Karn"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-ryu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "Ryu",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2046/3-bof1-ryu.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2046/",
+    "width": 630,
+    "height": 600,
+    "alt": "Three drawings of Ryu, the hero, with his sword.",
+    "caption": "Three drawings of Ryu, the hero, with his sword.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-nina",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "ニーナ (Nina)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2046/4-bof1-nina.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2046/",
+    "width": 700,
+    "height": 650,
+    "alt": "Two drawings of ニーナ (Nina), the winged princess of ウインディア (Winlan).",
+    "caption": "Two drawings of ニーナ (Nina), the winged princess of ウインディア (Winlan).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-bo",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "ギリアム (Bo)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2047/2-bof1-bo.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
+    "width": 600,
+    "height": 600,
+    "alt": "Two drawings of ギリアム (Bo), the archer, with his bow.",
+    "caption": "Two drawings of ギリアム (Bo), the archer, with his bow.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bo"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-karn",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "ダンク (Karn)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2048/1-bof1-karn.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2048/",
+    "width": 650,
+    "height": 500,
+    "alt": "Two drawings of ダンク (Karn), the thief, with his dagger.",
+    "caption": "Two drawings of ダンク (Karn), the thief, with his dagger.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Karn"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-gobi",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "マニーロ (Gobi)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2048/2-bof1-gobi.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2048/",
+    "width": 620,
+    "height": 450,
+    "alt": "Two drawings of マニーロ (Gobi), the merchant, with his abacus.",
+    "caption": "Two drawings of マニーロ (Gobi), the merchant, with his abacus.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Gobi"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-ox",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "ビルダー (Ox)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2049/1-bof1-ox.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2049/",
+    "width": 600,
+    "height": 500,
+    "alt": "Two drawings of ビルダー (Ox) with his hammer.",
+    "caption": "Two drawings of ビルダー (Ox) with his hammer.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ox"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-bleu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "ディース (Bleu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2049/2-bof1-bleu.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2049/",
+    "width": 630,
+    "height": 700,
+    "alt": "Three drawings of ディース (Bleu), the sorceress with the tail of a snake, with her staff.",
+    "caption": "Three drawings of ディース (Bleu), the sorceress with the tail of a snake, with her staff.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bleu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-mogu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11011",
+    "title": "モグ (Mogu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2050/1-bof1-mogu.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2050/",
+    "width": 560,
+    "height": 450,
+    "alt": "Two drawings of モグ (Mogu), the mole, with his long claws.",
+    "caption": "Two drawings of モグ (Mogu), the mole, with his long claws.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Mogu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-sara",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11012",
+    "title": "セイラ (Sara)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2046/5-bof1-sara.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2046/",
+    "width": 300,
+    "height": 540,
+    "alt": "セイラ (Sara), the sister of Ryu.",
+    "caption": "セイラ (Sara), the sister of Ryu.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Sara"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-jade",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11012",
+    "title": "ジュダス (Jade)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2046/6-bof1-jade.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2046/",
+    "width": 380,
+    "height": 540,
+    "alt": "ジュダス (Jade) in golden armor.",
+    "caption": "ジュダス (Jade) in golden armor.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Jade"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-zog",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11012",
+    "title": "ゾーゴン (Zog)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2049/4-bof1-zog.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2049/",
+    "width": 460,
+    "height": 560,
+    "alt": "ゾーゴン (Zog), the emperor of the 黒竜族 (Dark Dragons), in armor.",
+    "caption": "ゾーゴン (Zog), the emperor of the 黒竜族 (Dark Dragons), in armor.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Zog"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-tyr",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11012",
+    "title": "ミリア (Tyr)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/7-bof1-tyr.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 300,
+    "height": 380,
+    "alt": "The goddess ミリア (Tyr) in the shape of a little girl.",
+    "caption": "The goddess ミリア (Tyr) in the shape of a little girl.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Tyr"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-thunder",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "The thunder dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2048/3-bof1-meta02.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2048/",
+    "width": 400,
+    "height": 480,
+    "alt": "The small thunder dragon, one of the first shapes that Ryu can take.",
+    "caption": "The small thunder dragon, one of the first shapes that Ryu can take.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragons"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-firedragon",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "The red dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2050/5-bof1-meta03.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2050/",
+    "width": 470,
+    "height": 470,
+    "alt": "The red dragon, a later shape of Ryu.",
+    "caption": "The red dragon, a later shape of Ryu.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragons"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-rudra",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "カイザードラゴン (Rudra)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/6-bof1-meta01.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 500,
+    "height": 480,
+    "alt": "カイザードラゴン (Rudra), the shape that Ryu gets from the third temple of the dragon.",
+    "caption": "カイザードラゴン (Rudra), the shape that Ryu gets from the third temple of the dragon.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Rudra"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-shin",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "シャイアン (Shin)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2048/4-bof1-meta06.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2048/",
+    "width": 470,
+    "height": 530,
+    "alt": "シャイアン (Shin), the first fusion of ダンク (Karn).",
+    "caption": "シャイアン (Shin), the first fusion of ダンク (Karn).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Karn",
+      "Shin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-debo",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "デボ (Debo)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2050/2-bof1-meta07.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2050/",
+    "width": 440,
+    "height": 570,
+    "alt": "デボ (Debo), a fusion of ダンク (Karn).",
+    "caption": "デボ (Debo), a fusion of ダンク (Karn).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Karn",
+      "Debo"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-doof",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "ランクル (Doof)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2050/3-bof1-meta09.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2050/",
+    "width": 400,
+    "height": 600,
+    "alt": "ランクル (Doof), a fusion of ダンク (Karn).",
+    "caption": "ランクル (Doof), a fusion of ダンク (Karn).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Karn",
+      "Doof"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-puka",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "ぷかぎゅる (Puka)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2050/4-bof1-meta08.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2050/",
+    "width": 380,
+    "height": 380,
+    "alt": "ぷかぎゅる (Puka), a fusion of ダンク (Karn).",
+    "caption": "ぷかぎゅる (Puka), a fusion of ダンク (Karn).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Karn",
+      "Puka"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-bigfish",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "The Big Fish",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2049/3-bof1-meta04.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2049/",
+    "width": 460,
+    "height": 380,
+    "alt": "The Big Fish, the shape in which マニーロ (Gobi) carries the party through the sea.",
+    "caption": "The Big Fish, the shape in which マニーロ (Gobi) carries the party through the sea.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Gobi",
+      "Big Fish"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-bird",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11013",
+    "title": "The Great Bird",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2051/2-bof1-meta05.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
+    "width": 480,
+    "height": 450,
+    "alt": "The Great Bird, the shape in which ニーナ (Nina) carries the party through the sky.",
+    "caption": "The Great Bird, the shape in which ニーナ (Nina) carries the party through the sky.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Nina",
+      "Great Bird"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-mob1",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11014",
+    "title": "Monsters from the beginning",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2047/3-bof1-mob01.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
+    "width": 850,
+    "height": 540,
+    "alt": "Six monsters from the beginning of the game, among them a Gloom and a Flea.",
+    "caption": "Six monsters from the beginning of the game, among them a Gloom and a Flea.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Enemies",
+      "Gloom",
+      "Flea"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-mob2",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11014",
+    "title": "Eight more monsters",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2047/4-bof1-mob02.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
+    "width": 880,
+    "height": 590,
+    "alt": "Eight monsters, among them a Zombie, a beetle, a spider and a knight in blue armor.",
+    "caption": "Eight monsters, among them a Zombie, a beetle, a spider and a knight in blue armor.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Enemies",
+      "Zombie"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-mob3",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11014",
+    "title": "Guards and other monsters",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2047/5-bof1-mob03.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
+    "width": 820,
+    "height": 530,
+    "alt": "Eight monsters. The upper row shows guards with a bow, a trident and a halberd, and a walking helmet.",
+    "caption": "Eight monsters. The upper row shows guards with a bow, a trident and a halberd, and a walking helmet.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Enemies"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-mob4",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11014",
+    "title": "Monsters with spikes",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2048/5-bof1-mob04.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2048/",
+    "width": 830,
+    "height": 540,
+    "alt": "Eight monsters, among them a scorpion, a cactus with one eye, a fish and a treasure chest with eyes.",
+    "caption": "Eight monsters, among them a scorpion, a cactus with one eye, a fish and a treasure chest with eyes.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Enemies"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-mob5",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11014",
+    "title": "Seven monsters",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2051/3-bof1-mob05.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
+    "width": 880,
+    "height": 550,
+    "alt": "Seven monsters, among them a ghost, a burning bird and a big frog with a tuft of hair.",
+    "caption": "Seven monsters, among them a ghost, a burning bird and a big frog with a tuft of hair.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Enemies"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-boss1",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "Knight, Wisp, Wizard and Pog",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2051/4-bof1-mob06.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
+    "width": 880,
+    "height": 540,
+    "alt": "Four bosses from the early game: Knight, Wisp, the Wizard of カーマの塔 (Karma) and Pog.",
+    "caption": "Four bosses from the early game: Knight, Wisp, the Wizard of カーマの塔 (Karma) and Pog.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Knight",
+      "Wisp",
+      "Wizard",
+      "Pog"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-boss2",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "Squids, flower, crab, moth and roach",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2051/5-bof1-mob07.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
+    "width": 880,
+    "height": 560,
+    "alt": "Six enemies: two squids, a flower, a crab, a moth and a roach.",
+    "caption": "Six enemies: two squids, a flower, a crab, a moth and a roach.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Enemies",
+      "Bosses"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-boss3",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "マッスル (Gremlin) and two others",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2051/6-bof1-mob08.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
+    "width": 950,
+    "height": 400,
+    "alt": "マッスル (Gremlin), at the left, a worm that breaks out of the ground, and a big fowl.",
+    "caption": "マッスル (Gremlin), at the left, a worm that breaks out of the ground, and a big fowl.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Gremlin",
+      "Bosses"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-boss4",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "Cort, Mote and Sara",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/1-bof1-mob09.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 980,
+    "height": 330,
+    "alt": "From left to right: キュラ (Cort), ジグムト (Mote) in his true shape, and セイラ (Sara) as a dragon.",
+    "caption": "From left to right: キュラ (Cort), ジグムト (Mote) in his true shape, and セイラ (Sara) as a dragon.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Cort",
+      "Mote",
+      "Sara"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-boss5",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "Cerl, Goda and a reaper",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/2-bof1-mob10.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 900,
+    "height": 430,
+    "alt": "From left to right: カーラ (Cerl), ゴダ (Goda) and a reaper with a scythe.",
+    "caption": "From left to right: カーラ (Cerl), ゴダ (Goda) and a reaper with a scythe.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Cerl",
+      "Goda",
+      "Morte"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-zogdragon",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "ゾーゴン (Zog) as a dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/3-bof1-mob11.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 350,
+    "height": 250,
+    "alt": "The dragon shape of ゾーゴン (Zog).",
+    "caption": "The dragon shape of ゾーゴン (Zog).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Zog"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-jadeboss",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "ジュダス (Jade) as a monster",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/4-bof1-mob12.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 420,
+    "height": 370,
+    "alt": "The monster shape of ジュダス (Jade).",
+    "caption": "The monster shape of ジュダス (Jade).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Jade"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-tyrboss",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11015",
+    "title": "The true form of ミリア (Tyr)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/5-bof1-mob13.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 400,
+    "height": 370,
+    "alt": "The true form of ミリア (Tyr), the last boss.",
+    "caption": "The true form of ミリア (Tyr), the last boss.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Tyr"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-earthkey",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11016",
+    "title": "だいちのかぎ (E.Key)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2052/1-Earth_Key.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2052/",
+    "width": 392,
+    "height": 373,
+    "alt": "The だいちのかぎ (E.Key), with a golden wreath.",
+    "caption": "The だいちのかぎ (E.Key), with a golden wreath.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "E.Key",
+      "Goddess Keys"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-kingkeyart",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11016",
+    "title": "王の鍵 (KngKey)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2052/2-King_Key.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2052/",
+    "width": 447,
+    "height": 508,
+    "alt": "The 王の鍵 (KngKey), with two wings and a red stone.",
+    "caption": "The 王の鍵 (KngKey), with two wings and a red stone.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "KngKey",
+      "Goddess Keys"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-darkkeyart",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11016",
+    "title": "闇の鍵 (DkKey)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2052/3-Dark_Key.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2052/",
+    "width": 419,
+    "height": 334,
+    "alt": "The 闇の鍵 (DkKey), with a head like a cluster of skulls.",
+    "caption": "The 闇の鍵 (DkKey), with a head like a cluster of skulls.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "DkKey",
+      "Goddess Keys"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-lightkeyart",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11016",
+    "title": "ひかりのかぎ (LtKey)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2052/4-Light_Key.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2052/",
+    "width": 492,
+    "height": 450,
+    "alt": "The ひかりのかぎ (LtKey), with a round disk and four points.",
+    "caption": "The ひかりのかぎ (LtKey), with a round disk and four points.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "LtKey",
+      "Goddess Keys"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-skykeyart",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11016",
+    "title": "てんのかぎ (SkyKey)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2052/5-Sky_Key.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2052/",
+    "width": 558,
+    "height": 537,
+    "alt": "The てんのかぎ (SkyKey), with a yellow stone and a fan of golden spikes.",
+    "caption": "The てんのかぎ (SkyKey), with a yellow stone and a fan of golden spikes.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "SkyKey",
+      "Goddess Keys"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-timekeyart",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11016",
+    "title": "ときのかぎ (TmKey)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2052/6-Time_Key.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2052/",
+    "width": 425,
+    "height": 401,
+    "alt": "The ときのかぎ (TmKey), with a round red dial.",
+    "caption": "The ときのかぎ (TmKey), with a round red dial.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "TmKey",
+      "Goddess Keys"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-gbabox",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11017",
+    "title": "The box picture of the GBA version",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2047/1-bof1-gba2.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
+    "width": 660,
+    "height": 670,
+    "alt": "The full picture from the box of the Japanese GBA version, with ニーナ (Nina) in front of the other heroes.",
+    "caption": "The full picture from the box of the Japanese GBA version, with ニーナ (Nina) in front of the other heroes.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Game Boy Advance"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-art-lakefight",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11017",
+    "title": "A fight in the water",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/8-bof1-misc01.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 540,
+    "height": 700,
+    "alt": "Ryu, ビルダー (Ox), ニーナ (Nina) and モグ (Mogu) meet a horned monster in the water.",
+    "caption": "Ryu, ビルダー (Ox), ニーナ (Nina) and モグ (Mogu) meet a horned monster in the water.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Ox",
+      "Nina",
+      "Mogu"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
