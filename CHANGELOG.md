@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.61 - 2027-01-01
+
+- Added the third part of the journey of II: the circus and Spar, Highfort, the queen of Tunlan and the memory of the wise tree.
+- It has 76 pictures, 38 scenes in Japanese and English each.
+
 ## 0.3.60 - 2027-01-01
 
 - Added the second part of the journey of II: the false prince of SimaFort, the house of Trout, the whale and Bleu.

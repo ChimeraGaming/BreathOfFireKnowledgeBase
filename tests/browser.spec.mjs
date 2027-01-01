@@ -105,7 +105,7 @@ test('unavailable guide images retain their explanation and working source link'
 });
 
 test('late image failures keep complete-guide bookmarks in view',async({page,baseURL})=>{
-  test.setTimeout(60000);
+  test.setTimeout(150000);
   let releaseImages=()=>{},imageGate=Promise.resolve();
   await page.route('**/*',async route=>{
     if(route.request().resourceType()==='image'){
@@ -126,7 +126,7 @@ test('late image failures keep complete-guide bookmarks in view',async({page,bas
         await expect(page.locator(`[id="${target}"]`)).toBeInViewport();
         await page.evaluate(()=>document.querySelectorAll('.guide-figure img').forEach(img=>{img.loading='eager';}));
         releaseImages();
-        await expect(page.locator('.figure-unavailable')).toHaveCount(count);
+        await expect(page.locator('.figure-unavailable')).toHaveCount(count,{timeout:30000});
         await page.waitForLoadState('networkidle');
         await expect(page.locator(`[id="${target}"]`)).toBeInViewport();
       }

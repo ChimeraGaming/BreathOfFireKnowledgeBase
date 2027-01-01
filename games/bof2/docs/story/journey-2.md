@@ -604,4 +604,4 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 The playthrough follows the coast from 共同体 (TownShip) down and around the southern end to the first beach. From there the cave is six steps up and one step right. She is not at home. She sits among the students upstairs in the magic school of HomeTown. [diary entry of 2024-08-25](https://kiroe.hatenablog.com/entry/2024/08/25/164822), [playthrough part 44](https://lparchive.org/Breath-of-Fire-II/Update%2044/), [playthrough part 45](https://lparchive.org/Breath-of-Fire-II/Update%2045/).
 
-[Part 1](journey.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

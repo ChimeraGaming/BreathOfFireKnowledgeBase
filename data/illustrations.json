@@ -46423,6 +46423,2260 @@
     "scene": "bof2-journey-dontleave"
   },
   {
+    "id": "bof2-journey-circusqueen-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22441",
+    "title": "すごくデブッチョ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173814.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "A visitor of the circus says that her queen is so fat that she hardly looks human any more.",
+    "caption": "A visitor of the circus says that her queen is so fat that she hardly looks human any more.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-circusqueen"
+  },
+  {
+    "id": "bof2-journey-circusqueen",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22441",
+    "title": "The queen and the freaks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/8-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "A visitor of the circus says that her queen has become so fat that she hardly looks human.",
+    "caption": "A visitor of the circus says that her queen has become so fat that she hardly looks human.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-circusqueen"
+  },
+  {
+    "id": "bof2-journey-lastshow-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22441",
+    "title": "草の人の見世物",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173810.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The chief of the circus stands at the cage of アスパー (Spar). It is another matter, he says, if Spar is eaten and dies.",
+    "caption": "The chief of the circus stands at the cage of アスパー (Spar). It is another matter, he says, if Spar is eaten and dies.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アスパー",
+      "団長",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-lastshow"
+  },
+  {
+    "id": "bof2-journey-lastshow",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22441",
+    "title": "The last show",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/11-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chief of the circus (M-C-Tusk) says that nobody comes to see Spar any more. This translation calls Spar the Grassman.",
+    "caption": "The chief of the circus (M-C-Tusk) says that nobody comes to see Spar any more. This translation calls Spar the Grassman.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Spar",
+      "M-C-Tusk",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-lastshow"
+  },
+  {
+    "id": "bof2-journey-hunterdiary-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "モンスターハンターのにっき",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173743.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu) finds the diary of a monster hunter in the empty house of the hunters.",
+    "caption": "リュウ (Ryu) finds the diary of a monster hunter in the empty house of the hunters.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-hunterdiary"
+  },
+  {
+    "id": "bof2-journey-hunterdiary",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "Someone's journal",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/29-Breath_of_Fire_II_%28USA%29022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds a journal on the table in the empty house of the hunters.",
+    "caption": "Ryu finds a journal on the table in the empty house of the hunters.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-hunterdiary"
+  },
+  {
+    "id": "bof2-journey-singinggirl-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "少女のうた声",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906174237.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The diary warns that whoever hears the song of the girl must cover the ears and run far away.",
+    "caption": "The diary warns that whoever hears the song of the girl must cover the ears and run far away.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "リュウ",
+      "アルジャーノン"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-singinggirl"
+  },
+  {
+    "id": "bof2-journey-singinggirl",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "The singing girl",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/36-Breath_of_Fire_II_%28USA%29029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "The journal warns to run away with covered ears from the singing girl.",
+    "caption": "The journal warns to run away with covered ears from the singing girl.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu",
+      "Algernon"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-singinggirl"
+  },
+  {
+    "id": "bof2-journey-diaryends-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "にっきはここでとぎれている",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173759.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The diary of the monster hunter breaks off here.",
+    "caption": "The diary of the monster hunter breaks off here.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-diaryends"
+  },
+  {
+    "id": "bof2-journey-diaryends",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "The same fate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/37-Breath_of_Fire_II_%28USA%29030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "The journal ends with the words that the reader will otherwise suffer the same fate.",
+    "caption": "The journal ends with the words that the reader will otherwise suffer the same fate.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-diaryends"
+  },
+  {
+    "id": "bof2-journey-algernongirl-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "い・じ・わ・る！",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173751.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "アルジャーノン (Algernon) looks like a girl. She calls リュウ (Ryu) mean.",
+    "caption": "アルジャーノン (Algernon) looks like a girl. She calls リュウ (Ryu) mean.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "アルジャーノン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-algernongirl"
+  },
+  {
+    "id": "bof2-journey-algernongirl",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "The voice of Algernon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/47-Breath_of_Fire_II_%28USA%29039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "Algernon looks like a girl, but the voice is not a girl's any more.",
+    "caption": "Algernon looks like a girl, but the voice is not a girl's any more.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Algernon",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-algernongirl"
+  },
+  {
+    "id": "bof2-journey-upa-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "うぱ？",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173830.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "An ウパルパ (Uparupa) in its cave says うぱ.",
+    "caption": "An ウパルパ (Uparupa) in its cave says うぱ.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "ウパルパ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-upa"
+  },
+  {
+    "id": "bof2-journey-upa",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "Upa!",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/31-Breath_of_Fire_II_%28USA%29026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "An Uparupa in its cave says Upa.",
+    "caption": "An Uparupa in its cave says Upa.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Uparupa",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-upa"
+  },
+  {
+    "id": "bof2-journey-upachest-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "おれいに宝ばこ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173822.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The ウパルパ (Uparupa) gives リュウ (Ryu) a chest as thanks, because he let it go.",
+    "caption": "The ウパルパ (Uparupa) gives リュウ (Ryu) a chest as thanks, because he let it go.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "ウパルパ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-upachest"
+  },
+  {
+    "id": "bof2-journey-upachest",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22442",
+    "title": "The thanks of the Uparupa",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/40-Breath_of_Fire_II_%28USA%29034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest of the Uparupa holds the Buster Sword, because Ryu let it go.",
+    "caption": "The chest of the Uparupa holds the Buster Sword, because Ryu let it go.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Uparupa",
+      "Ryu",
+      "Buster Sword"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-upachest"
+  },
+  {
+    "id": "bof2-journey-tusk-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "ほんげーーー！",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173739.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The chief of the circus has turned into a monster.",
+    "caption": "The chief of the circus has turned into a monster.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "団長",
+      "アスパー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-tusk"
+  },
+  {
+    "id": "bof2-journey-tusk",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "The chief changes",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/47-Breath_of_Fire_II_%28USA%29040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chief of the circus has turned into a monster in front of the cage of Spar.",
+    "caption": "The chief of the circus has turned into a monster in front of the cage of Spar.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "M-C-Tusk",
+      "Spar",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-tusk"
+  },
+  {
+    "id": "bof2-journey-chiefdies-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "死ぬのはいやだ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173747.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The beaten chief does not want to die and complains that they ought not to laugh about it.",
+    "caption": "The beaten chief does not want to die and complains that they ought not to laugh about it.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "団長",
+      "アスパー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-chiefdies"
+  },
+  {
+    "id": "bof2-journey-chiefdies",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "How could you?",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/50-Breath_of_Fire_II_%28USA%29042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The beaten chief cannot believe that they could kill him.",
+    "caption": "The beaten chief cannot believe that they could kill him.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "M-C-Tusk",
+      "Spar",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-chiefdies"
+  },
+  {
+    "id": "bof2-journey-sadfight-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "かなしい事",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173803.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) says that nothing is as sad as beating a human who has become a monster.",
+    "caption": "ステン (Sten) says that nothing is as sad as beating a human who has become a monster.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "アスパー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-sadfight"
+  },
+  {
+    "id": "bof2-journey-sadfight",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "After the fight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/53-Breath_of_Fire_II_%28USA%29044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "Rand says that they meet another one of these monsters every time they turn around.",
+    "caption": "Rand says that they meet another one of these monsters every time they turn around.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Rand",
+      "Spar",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-sadfight"
+  },
+  {
+    "id": "bof2-journey-whystay-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "草のダンナ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173827.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) asks why アスパー (Spar) never left the cage before.",
+    "caption": "ステン (Sten) asks why アスパー (Spar) never left the cage before.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "アスパー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-whystay"
+  },
+  {
+    "id": "bof2-journey-whystay",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "An explanation",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/58-Breath_of_Fire_II_%28USA%29048.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "Spar, called Aspara in this translation, says that an explanation is due.",
+    "caption": "Spar, called Aspara in this translation, says that an explanation is due.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Spar",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-whystay"
+  },
+  {
+    "id": "bof2-journey-heorshe-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "アスパーって",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173755.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "ボッシュ (Bow) wonders in 共同体 (TownShip) whether アスパー (Spar) is a girl or a man.",
+    "caption": "ボッシュ (Bow) wonders in 共同体 (TownShip) whether アスパー (Spar) is a girl or a man.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ",
+      "アスパー",
+      "共同体"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-heorshe"
+  },
+  {
+    "id": "bof2-journey-heorshe",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "He or she?",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2048/2-New_Breath_of_Fire_II_%28USA%29001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2048/",
+    "width": 512,
+    "height": 448,
+    "alt": "Bow says in TownShip that he cannot tell if Spar is a he or a she.",
+    "caption": "Bow says in TownShip that he cannot tell if Spar is a he or a she.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bow",
+      "Ryu",
+      "Spar",
+      "TownShip"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-heorshe"
+  },
+  {
+    "id": "bof2-journey-forgetful-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22444",
+    "title": "君のせいだからね",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240907/20240907165031.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/07/170323",
+    "width": 1024,
+    "height": 768,
+    "alt": "大賢樹 says that it will be the fault of アスパー (Spar) if he never remembers anything again.",
+    "caption": "大賢樹 says that it will be the fault of アスパー (Spar) if he never remembers anything again.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "大賢樹",
+      "アスパー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-forgetful"
+  },
+  {
+    "id": "bof2-journey-forgetful",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22444",
+    "title": "All your fault",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2050/40-Breath_of_Fire_II_%28USA%29035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2050/",
+    "width": 512,
+    "height": 448,
+    "alt": "The wise tree, called Elder Tree in this translation, says that it is all the fault of Spar.",
+    "caption": "The wise tree, called Elder Tree in this translation, says that it is all the fault of Spar.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elder Tree",
+      "Spar"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-forgetful"
+  },
+  {
+    "id": "bof2-journey-instrument-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22444",
+    "title": "楽器を持ってらっしゃい",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240907/20240907165035.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/07/170323",
+    "width": 1024,
+    "height": 768,
+    "alt": "In 音楽の国 (Tunlan) リュウ (Ryu) learns that whoever wants to talk here has to bring an instrument.",
+    "caption": "In 音楽の国 (Tunlan) リュウ (Ryu) learns that whoever wants to talk here has to bring an instrument.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "音楽の国",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-instrument"
+  },
+  {
+    "id": "bof2-journey-instrument",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22444",
+    "title": "Bring an instrument",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2050/47-Breath_of_Fire_II_%28USA%29042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2050/",
+    "width": 512,
+    "height": 448,
+    "alt": "In Tunlan, called Melodia in this translation, Ryu learns that he needs a musical instrument to talk to the people.",
+    "caption": "In Tunlan, called Melodia in this translation, Ryu learns that he needs a musical instrument to talk to the people.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Tunlan",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-instrument"
+  },
+  {
+    "id": "bof2-journey-mustwe-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "入らないとダメ？",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154218.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) asks on the bridge of ハイランド城 (Highfort) if they really have to go into this castle.",
+    "caption": "ステン (Sten) asks on the bridge of ハイランド城 (Highfort) if they really have to go into this castle.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-mustwe"
+  },
+  {
+    "id": "bof2-journey-mustwe",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "Do we have to go in?",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2051/24-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2051/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten asks on the bridge of Highfort, called Highland in this translation, if they really have to go in.",
+    "caption": "Sten asks on the bridge of Highfort, called Highland in this translation, if they really have to go in.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-mustwe"
+  },
+  {
+    "id": "bof2-journey-stenstays-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "ちょーっとつごうが悪い",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154201.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) says sorry through the door. It does not suit him to come along into ハイランド城 (Highfort).",
+    "caption": "ステン (Sten) says sorry through the door. It does not suit him to come along into ハイランド城 (Highfort).",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-stenstays"
+  },
+  {
+    "id": "bof2-journey-stenstays",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "On your own",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2051/41-Breath_of_Fire_II_%28USA%29035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2051/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten apologizes through the door. The others have to ask for the Master's Flute on their own.",
+    "caption": "Sten apologizes through the door. The others have to ask for the Master's Flute on their own.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-stenstays"
+  },
+  {
+    "id": "bof2-journey-secretweapon-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "れいの兵器",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154142.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "シュプケー (Shupukay) says alone in ハイランド城 (Highfort) that nobody outside may hear about the weapon.",
+    "caption": "シュプケー (Shupukay) says alone in ハイランド城 (Highfort) that nobody outside may hear about the weapon.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "シュプケー",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-secretweapon"
+  },
+  {
+    "id": "bof2-journey-secretweapon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "The little secret",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2051/71-Breath_of_Fire_II_%28USA%29064.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2051/",
+    "width": 512,
+    "height": 448,
+    "alt": "Shupukay, called Spuke in this translation, says that the world must not know about the secret yet.",
+    "caption": "Shupukay, called Spuke in this translation, says that the world must not know about the secret yet.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Shupukay",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-secretweapon"
+  },
+  {
+    "id": "bof2-journey-jealous-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "ふやけたモンキー",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154222.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey over him.",
+    "caption": "トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey over him.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "トゥルボー",
+      "ステン",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-jealous"
+  },
+  {
+    "id": "bof2-journey-jealous",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "The choice of the princess",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2052/28-Breath_of_Fire_II_%28USA%29025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2052/",
+    "width": 512,
+    "height": 448,
+    "alt": "Torubo, called Turvoe in this translation, will not forgive the man whom the princess chose instead of him.",
+    "caption": "Torubo, called Turvoe in this translation, will not forgive the man whom the princess chose instead of him.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Torubo",
+      "Sten",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-jealous"
+  },
+  {
+    "id": "bof2-journey-toolate-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "ばかステン！",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154209.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "After the fall トゥルボー (Torubo) tells ステン (Sten) that he came back far too late.",
+    "caption": "After the fall トゥルボー (Torubo) tells ステン (Sten) that he came back far too late.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "トゥルボー",
+      "ステン",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-toolate"
+  },
+  {
+    "id": "bof2-journey-toolate",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "While you were away",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2052/43-Breath_of_Fire_II_%28USA%29039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2052/",
+    "width": 512,
+    "height": 448,
+    "alt": "After the fall Torubo tells Sten that a lot has happened while he was away.",
+    "caption": "After the fall Torubo tells Sten that a lot has happened while he was away.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Torubo",
+      "Sten",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-toolate"
+  },
+  {
+    "id": "bof2-journey-wrongmonkey-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "カクゴしな、シュプケー",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154138.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) threatens シュプケー (Shupukay) with a spanking in front of the princess.",
+    "caption": "ステン (Sten) threatens シュプケー (Shupukay) with a spanking in front of the princess.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "シュプケー",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-wrongmonkey"
+  },
+  {
+    "id": "bof2-journey-wrongmonkey",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "The wrong monkey",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/44-Breath_of_Fire_II_%28USA%29040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten tells Shupukay in front of the princess that she has messed with the wrong monkey.",
+    "caption": "Sten tells Shupukay in front of the princess that she has messed with the wrong monkey.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Shupukay",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-wrongmonkey"
+  },
+  {
+    "id": "bof2-journey-control-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "コントロールはおれがつぶす",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154134.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "トゥルボー (Torubo) wants to smash the controls and sends ステン (Sten) to the princess.",
+    "caption": "トゥルボー (Torubo) wants to smash the controls and sends ステン (Sten) to the princess.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "トゥルボー",
+      "ステン",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-control"
+  },
+  {
+    "id": "bof2-journey-control",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "The control room",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2054/34-Breath_of_Fire_II_%28USA%29027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2054/",
+    "width": 512,
+    "height": 448,
+    "alt": "Torubo welcomes the party to the control room.",
+    "caption": "Torubo welcomes the party to the control room.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Torubo",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-control"
+  },
+  {
+    "id": "bof2-journey-takecare-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "王女のことよろしくね",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154126.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) asks the others to take care of the princess. Somebody has to stay behind to work the lift.",
+    "caption": "ステン (Sten) asks the others to take care of the princess. Somebody has to stay behind to work the lift.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-takecare"
+  },
+  {
+    "id": "bof2-journey-takecare",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "No more orders",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2055/33-Breath_of_Fire_II_%28USA%29025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2055/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten tells the princess that he no longer takes orders. Somebody has to stay behind to work the elevator.",
+    "caption": "Sten tells the princess that he no longer takes orders. Somebody has to stay behind to work the elevator.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-takecare"
+  },
+  {
+    "id": "bof2-journey-farewell-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "ごきげんよう、ステン",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154153.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "The princess says goodbye to ステン (Sten) from the lift.",
+    "caption": "The princess says goodbye to ステン (Sten) from the lift.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-farewell"
+  },
+  {
+    "id": "bof2-journey-farewell",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "Until we meet again",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2055/34-Breath_of_Fire_II_%28USA%29026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2055/",
+    "width": 512,
+    "height": 448,
+    "alt": "The princess says goodbye to Sten from the elevator.",
+    "caption": "The princess says goodbye to Sten from the elevator.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-farewell"
+  },
+  {
+    "id": "bof2-journey-hersorrow-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "あんなかお見るのって",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154146.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "トゥルボー (Torubo) says how hard it is to see such a face on the woman he loves.",
+    "caption": "トゥルボー (Torubo) says how hard it is to see such a face on the woman he loves.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "トゥルボー",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-hersorrow"
+  },
+  {
+    "id": "bof2-journey-hersorrow",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "The sorrow of Torubo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2055/46-Breath_of_Fire_II_%28USA%29038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2055/",
+    "width": 512,
+    "height": 448,
+    "alt": "Torubo says that it hurts to see the princess so sad.",
+    "caption": "Torubo says that it hurts to see the princess so sad.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Torubo",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-hersorrow"
+  },
+  {
+    "id": "bof2-journey-survivor-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "また死にそこなっちまった",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154205.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) is alive. He says that he has failed to die once again.",
+    "caption": "ステン (Sten) is alive. He says that he has failed to die once again.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "トゥルボー",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-survivor"
+  },
+  {
+    "id": "bof2-journey-survivor",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "The names of the dead",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2055/54-Breath_of_Fire_II_%28USA%29046.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2055/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten is alive and says the names of his dead comrades.",
+    "caption": "Sten is alive and says the names of his dead comrades.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Torubo",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-survivor"
+  },
+  {
+    "id": "bof2-journey-waitforyou-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "お前を待ってるからな",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154149.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "トゥルボー (Torubo) tells ステン (Sten) that he and the princess will wait for him.",
+    "caption": "トゥルボー (Torubo) tells ステン (Sten) that he and the princess will wait for him.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "トゥルボー",
+      "ステン",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-waitforyou"
+  },
+  {
+    "id": "bof2-journey-waitforyou",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "Don't you die",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2055/55-Breath_of_Fire_II_%28USA%29047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2055/",
+    "width": 512,
+    "height": 448,
+    "alt": "Torubo tells Sten not to die.",
+    "caption": "Torubo tells Sten not to die.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Torubo",
+      "Sten",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-waitforyou"
+  },
+  {
+    "id": "bof2-journey-sorryall-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "いやーすみませんねぇ！",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154157.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "ステン (Sten) is his old self again and says sorry for all the trouble.",
+    "caption": "ステン (Sten) is his old self again and says sorry for all the trouble.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "リュウ",
+      "ハイランド城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-sorryall"
+  },
+  {
+    "id": "bof2-journey-sorryall",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "Terribly sorry",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2055/57-Breath_of_Fire_II_%28USA%29049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2055/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten is his old self again and says sorry for all the trouble.",
+    "caption": "Sten is his old self again and says sorry for all the trouble.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Ryu",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-sorryall"
+  },
+  {
+    "id": "bof2-journey-gedstick-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "ぼうをひっこめてくれ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164322.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/15/165841",
+    "width": 1024,
+    "height": 768,
+    "alt": "ゲド begs リンプー (Katt) to put her staff away.",
+    "caption": "ゲド begs リンプー (Katt) to put her staff away.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ゲド",
+      "リンプー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-gedstick"
+  },
+  {
+    "id": "bof2-journey-gedstick",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "Only a joke",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2057/53-Breath_of_Fire_II_%28USA%29047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2057/",
+    "width": 512,
+    "height": 448,
+    "alt": "The doctor, called Gedd in this translation, says to Katt that it was only a joke.",
+    "caption": "The doctor, called Gedd in this translation, says to Katt that it was only a joke.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Gedd",
+      "Katt",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-gedstick"
+  },
+  {
+    "id": "bof2-journey-queenill-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "魔物になってしまう人",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164340.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/15/165841",
+    "width": 1024,
+    "height": 768,
+    "alt": "In 音楽の国 (Tunlan) they have heard that more and more people turn into monsters.",
+    "caption": "In 音楽の国 (Tunlan) they have heard that more and more people turn into monsters.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "音楽の国",
+      "ゲド",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-queenill"
+  },
+  {
+    "id": "bof2-journey-queenill",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "The illness of the queen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2059/24-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2059/",
+    "width": 512,
+    "height": 448,
+    "alt": "The old woman of Tunlan has heard of people who turned into monsters, but cannot believe it of her queen.",
+    "caption": "The old woman of Tunlan has heard of people who turned into monsters, but cannot believe it of her queen.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Tunlan",
+      "Gedd",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-queenill"
+  },
+  {
+    "id": "bof2-journey-keepgoing-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "がんばってくれ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164348.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/15/165841",
+    "width": 1024,
+    "height": 768,
+    "alt": "ゲド says that there is still a long way to go and that he counts on the party inside the queen.",
+    "caption": "ゲド says that there is still a long way to go and that he counts on the party inside the queen.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ゲド",
+      "音楽の国"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-keepgoing"
+  },
+  {
+    "id": "bof2-journey-keepgoing",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "Keep going",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2060/29-Breath_of_Fire_II_%28USA%29024.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2060/",
+    "width": 512,
+    "height": 448,
+    "alt": "Gedd praises the party inside the queen and tells them to keep going.",
+    "caption": "Gedd praises the party inside the queen and tells them to keep going.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Gedd",
+      "Tunlan"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-keepgoing"
+  },
+  {
+    "id": "bof2-journey-queencured-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "魔物にはならんじゃろう",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164332.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/15/165841",
+    "width": 1024,
+    "height": 768,
+    "alt": "ゲド says that the queen of 音楽の国 (Tunlan) will not turn into a monster any more.",
+    "caption": "ゲド says that the queen of 音楽の国 (Tunlan) will not turn into a monster any more.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ゲド",
+      "音楽の国",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-queencured"
+  },
+  {
+    "id": "bof2-journey-queencured",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "The thin queen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2060/41-Breath_of_Fire_II_%28USA%29038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2060/",
+    "width": 512,
+    "height": 448,
+    "alt": "The queen of Tunlan is thin now. Gedd says that one can have too much of a good thing.",
+    "caption": "The queen of Tunlan is thin now. Gedd says that one can have too much of a good thing.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Gedd",
+      "Tunlan",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-queencured"
+  },
+  {
+    "id": "bof2-journey-enterheart-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "わしの心の中に",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171047.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
+    "width": 1024,
+    "height": 768,
+    "alt": "大賢樹 asks if リュウ (Ryu) will go into his heart. The answers はいでちゅ and いやでちゅ have his way of speaking.",
+    "caption": "大賢樹 asks if リュウ (Ryu) will go into his heart. The answers はいでちゅ and いやでちゅ have his way of speaking.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "大賢樹",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-enterheart"
+  },
+  {
+    "id": "bof2-journey-enterheart",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "Into the soul of the tree",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2062/7-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2062/",
+    "width": 512,
+    "height": 448,
+    "alt": "The wise tree asks if they want to enter his soul. Even the answers have his way of speaking.",
+    "caption": "The wise tree asks if they want to enter his soul. Even the answers have his way of speaking.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elder Tree",
+      "Spar"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-enterheart"
+  },
+  {
+    "id": "bof2-journey-dragonclan-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "使命",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171056.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
+    "width": 1024,
+    "height": 768,
+    "alt": "In the memory of the tree they hear that the dragon clan vanished soon after it had spoken of its mission.",
+    "caption": "In the memory of the tree they hear that the dragon clan vanished soon after it had spoken of its mission.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "竜の一族",
+      "大賢樹",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-dragonclan"
+  },
+  {
+    "id": "bof2-journey-dragonclan",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "The fate of the world",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2062/37-Breath_of_Fire_II_%28USA%29030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2062/",
+    "width": 512,
+    "height": 448,
+    "alt": "In the memory of the tree they hear the words of the dragon clan: the fate of the world rests with them.",
+    "caption": "In the memory of the tree they hear the words of the dragon clan: the fate of the world rests with them.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Dragon Clan",
+      "Elder Tree",
+      "Spar"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-dragonclan"
+  },
+  {
+    "id": "bof2-journey-oldmen-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "記憶の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171043.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
+    "width": 1024,
+    "height": 768,
+    "alt": "Old men stand in the 記憶の塔 in the memory of 大賢樹.",
+    "caption": "Old men stand in the 記憶の塔 in the memory of 大賢樹.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "大賢樹",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-oldmen"
+  },
+  {
+    "id": "bof2-journey-oldmen",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "The Tower of Memories",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/25-Breath_of_Fire_II_%28USA%29024.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "Old men stand in the Tower of Memories.",
+    "caption": "Old men stand in the Tower of Memories.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elder Tree",
+      "Spar",
+      "Tower of Memories"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-oldmen"
+  },
+  {
+    "id": "bof2-journey-eraser-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "きおくをこわしとる",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171034.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
+    "width": 1024,
+    "height": 768,
+    "alt": "アルハメル (Aruhamel) says that he keeps breaking the memories of the old tree.",
+    "caption": "アルハメル (Aruhamel) says that he keeps breaking the memories of the old tree.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アルハメル",
+      "リュウ",
+      "大賢樹"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-eraser"
+  },
+  {
+    "id": "bof2-journey-eraser",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "The eraser",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/32-Breath_of_Fire_II_%28USA%29028.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "Aruhamel, called Alzheimer in this translation, says that he is there to erase the truth.",
+    "caption": "Aruhamel, called Alzheimer in this translation, says that he is there to erase the truth.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Aruhamel",
+      "Spar",
+      "Elder Tree"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-eraser"
+  },
+  {
+    "id": "bof2-journey-gatememory-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "ゲイト村のきおく",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171102.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
+    "width": 1024,
+    "height": 768,
+    "alt": "アルハメル (Aruhamel) tells リュウ (Ryu) that it was he who removed him from the memory of everyone in ゲイト村 (Gate).",
+    "caption": "アルハメル (Aruhamel) tells リュウ (Ryu) that it was he who removed him from the memory of everyone in ゲイト村 (Gate).",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アルハメル",
+      "リュウ",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-gatememory"
+  },
+  {
+    "id": "bof2-journey-gatememory",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "The memories of Gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/38-Breath_of_Fire_II_%28USA%29032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "Aruhamel tells Ryu that he erased the memories of everyone in his home town.",
+    "caption": "Aruhamel tells Ryu that he erased the memories of everyone in his home town.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Aruhamel",
+      "Ryu",
+      "Gate",
+      "Spar"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-gatememory"
+  },
+  {
+    "id": "bof2-journey-treeawake-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "思い出せん！",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171051.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
+    "width": 1024,
+    "height": 768,
+    "alt": "大賢樹 still cannot remember everything.",
+    "caption": "大賢樹 still cannot remember everything.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "大賢樹",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-treeawake"
+  },
+  {
+    "id": "bof2-journey-treeawake",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22448",
+    "title": "The thanks of the tree",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2065/4-Breath_of_Fire_II_%28USA%29001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2065/",
+    "width": 512,
+    "height": 448,
+    "alt": "The wise tree thanks them for driving the creature out.",
+    "caption": "The wise tree thanks them for driving the creature out.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elder Tree",
+      "Spar"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-treeawake"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",
