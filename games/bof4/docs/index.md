@@ -70,6 +70,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Character records and save containers | [Save data](save-data/index.md) |
 | Existing extraction and editing tools | [Development tools](tools/index.md) |
 | Evidence and open questions | [Research](research/index.md) |
+| Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 
 ## [40002] Coverage
 

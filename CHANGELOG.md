@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.32 - 2027-01-01
+
+- Added a page of story scenes for each of the first five games, 46 scenes in all, with the titles Capcom gave them in 2015.
+- Added 91 pictures: the Japanese picture of each scene and an English picture of the same scene for all but one.
+- Added 3 resources on the scenes.
+
 ## 0.3.31 - 2027-01-01
 
 - Added 46 pictures for 6: story scenes from chapters 6 and 7, more characters and Fellows, bosses, weapons and events.

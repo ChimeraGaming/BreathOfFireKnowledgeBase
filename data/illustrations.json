@@ -1325,6 +1325,469 @@
     "language": "none"
   },
   {
+    "id": "bof1-memory-karn",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12401",
+    "title": "ダンクが仲間に！",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120909/blessoffire_003_cs1w1_700x526.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 526,
+    "alt": "Nina asks ダンク (Karn) if that is really his name, among the chests in 盗人の墓.",
+    "caption": "Nina asks ダンク (Karn) if that is really his name, among the chests in 盗人の墓.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "ダンク",
+      "盗人の墓",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-karn"
+  },
+  {
+    "id": "bof1-memory-karn-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12401",
+    "title": "Karn in the tomb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2015/12-007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2015/",
+    "width": 480,
+    "height": 320,
+    "alt": "Nina tells Karn that she almost drowned looking for him.",
+    "caption": "Nina tells Karn that she almost drowned looking for him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Karn",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-karn"
+  },
+  {
+    "id": "bof1-memory-light-key",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12402",
+    "title": "ひかりのかぎを入手",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120910/blessoffire_004_cs1w1_700x523.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 523,
+    "alt": "Ryu takes the ひかりのかぎ (Light Key) and puts it in his bag.",
+    "caption": "Ryu takes the ひかりのかぎ (Light Key) and puts it in his bag.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "ひかりのかぎ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-light-key"
+  },
+  {
+    "id": "bof1-memory-light-key-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12402",
+    "title": "The Light Key",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2017/7-003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2017/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the shiny LtKey and puts it in a bag.",
+    "caption": "Ryu takes the shiny LtKey and puts it in a bag.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "LtKey"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-light-key"
+  },
+  {
+    "id": "bof1-memory-gobi",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12403",
+    "title": "マニーロが仲間に！",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120911/blessoffire_005_cs1w1_700x524.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 524,
+    "alt": "マニーロ (Gobi) tells the party to work hard so that they can pay him back, on the desert island.",
+    "caption": "マニーロ (Gobi) tells the party to work hard so that they can pay him back, on the desert island.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "マニーロ",
+      "無人島"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-gobi"
+  },
+  {
+    "id": "bof1-memory-gobi-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12403",
+    "title": "Gobi on the island",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/21-015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi wishes the party luck and says he is counting on that money.",
+    "caption": "Gobi wishes the party luck and says he is counting on that money.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-gobi"
+  },
+  {
+    "id": "bof1-memory-ox",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12404",
+    "title": "ビルダーが仲間に！",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130115/bof_009_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "ビルダー (Ox) recalls how soldiers tried to make his people build a terrible weapon.",
+    "caption": "ビルダー (Ox) recalls how soldiers tried to make his people build a terrible weapon.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "ビルダー"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-ox"
+  },
+  {
+    "id": "bof1-memory-ox-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12404",
+    "title": "Ox recalls the Metal Smiths",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/37-029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ox recalls how the Dragons forced the Metal Smiths to make a secret weapon.",
+    "caption": "Ox recalls how the Dragons forced the Metal Smiths to make a secret weapon.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Ox",
+      "Metal Smiths"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-ox"
+  },
+  {
+    "id": "bof1-memory-bleu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12405",
+    "title": "ディースが仲間に",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130114/bof_008_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "ディース (Bleu) laughs and tells Ryu to get going.",
+    "caption": "ディース (Bleu) laughs and tells Ryu to get going.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "ディース"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-bleu"
+  },
+  {
+    "id": "bof1-memory-bleu-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12405",
+    "title": "Bleu joins",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2024/20-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2024/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bleu agrees to go with Ryu.",
+    "caption": "Bleu agrees to go with Ryu.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Bleu"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-bleu"
+  },
+  {
+    "id": "bof1-memory-roach",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12406",
+    "title": "しゃべるゴキブリ登場",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120912/blessoffire_006_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 525,
+    "alt": "A talking cockroach in 四天王研究所 tells Ryu that it hates humans.",
+    "caption": "A talking cockroach in 四天王研究所 tells Ryu that it hates humans.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "ゴキブリ",
+      "四天王研究所"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-roach"
+  },
+  {
+    "id": "bof1-memory-roach-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12406",
+    "title": "The talking cockroach",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2028/18-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2028/",
+    "width": 480,
+    "height": 320,
+    "alt": "The cockroach tells Ryu that it hates humans because they always cause trouble.",
+    "caption": "The cockroach tells Ryu that it hates humans because they always cause trouble.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "K.Roach"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-roach"
+  },
+  {
+    "id": "bof1-memory-brawl",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12407",
+    "title": "美女たちの乱闘",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141718/bof_002_cs1w1_700x536.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 536,
+    "alt": "Nina shouts that someone touched her, in the fight over the 時の鍵 in 音楽の国.",
+    "caption": "Nina shouts that someone touched her, in the fight over the 時の鍵 in 音楽の国.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "ニーナ",
+      "時の鍵",
+      "音楽の国"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-brawl"
+  },
+  {
+    "id": "bof1-memory-brawl-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12407",
+    "title": "The fight in Tunlan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2031/54-044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2031/",
+    "width": 480,
+    "height": 320,
+    "alt": "A cloud of dust covers the fight between Bleu, Nina and the Princess of Tunlan.",
+    "caption": "A cloud of dust covers the fight between Bleu, Nina and the Princess of Tunlan.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Bleu",
+      "Nina",
+      "Princess",
+      "Tunlan"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-brawl"
+  },
+  {
+    "id": "bof1-memory-mogu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12408",
+    "title": "モグが仲間に！",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141719/bof_003_cs1w1_700x544.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 544,
+    "alt": "モグ (Mogu) joins the party inside his dream.",
+    "caption": "モグ (Mogu) joins the party inside his dream.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "モグ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-memory-mogu"
+  },
+  {
+    "id": "bof1-memory-mogu-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/index.md",
+    "section": "12408",
+    "title": "Mogu joins in his dream",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/20-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mogu joins the party inside his dream.",
+    "caption": "Mogu joins the party inside his dream.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Mogu"
+    ],
+    "language": "english",
+    "scene": "bof1-memory-mogu"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
@@ -2723,6 +3186,535 @@
     ],
     "language": "english",
     "scene": "bof2-gamespark-sten-highfort"
+  },
+  {
+    "id": "bof2-memory-frog",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22401",
+    "title": "巨大カエルとの出会い",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120915/blessoffire_009_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 525,
+    "alt": "The giant frog in シャロンの森 greets the travelers with 「ボンジュール」.",
+    "caption": "The giant frog in シャロンの森 greets the travelers with 「ボンジュール」.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "巨大カエル",
+      "シャロンの森"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-frog"
+  },
+  {
+    "id": "bof2-memory-frog-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22401",
+    "title": "The giant frog",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2021/44-Breath_of_Fire_II_(USA)038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2021/",
+    "width": 512,
+    "height": 448,
+    "alt": "The giant frog greets the party and says it is sorry for the trouble.",
+    "caption": "The giant frog greets the party and says it is sorry for the trouble.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Tapeta"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-frog"
+  },
+  {
+    "id": "bof2-memory-frog-kiss",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22402",
+    "title": "巨大カエルが変身",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120916/blessoffire_010_cs1w1_700x523.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 523,
+    "alt": "リンプー (Katt) gets ready to kiss the giant frog.",
+    "caption": "リンプー (Katt) gets ready to kiss the giant frog.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "リンプー",
+      "巨大カエル"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-frog-kiss"
+  },
+  {
+    "id": "bof2-memory-frog-kiss-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22402",
+    "title": "Katt and the frog",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2023/46-Breath_of_Fire_II_(USA)038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2023/",
+    "width": 512,
+    "height": 448,
+    "alt": "リンプー (Katt), called Lin in this translation, gets ready to kiss the frog.",
+    "caption": "リンプー (Katt), called Lin in this translation, gets ready to kiss the frog.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Katt",
+      "Tapeta"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-frog-kiss"
+  },
+  {
+    "id": "bof2-memory-tapeta-jail",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22403",
+    "title": "牢獄のタペタ",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120917/blessoffire_011_cs1w1_700x517.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 517,
+    "alt": "Soldiers of スイマー城 take タペタ away. He says it hurts to be held like this.",
+    "caption": "Soldiers of スイマー城 take タペタ away. He says it hurts to be held like this.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "タペタ",
+      "スイマー城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-tapeta-jail"
+  },
+  {
+    "id": "bof2-memory-tapeta-jail-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22403",
+    "title": "Tapeta is taken away",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2026/14-Breath_of_Fire_II_(USA)025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2026/",
+    "width": 512,
+    "height": 448,
+    "alt": "The soldiers of the castle take Tapeta away.",
+    "caption": "The soldiers of the castle take Tapeta away.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Tapeta",
+      "Soldier"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-tapeta-jail"
+  },
+  {
+    "id": "bof2-memory-cooking",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22404",
+    "title": "料理勝負",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130117/bof_011_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "Ryu feels sick at the table during the cooking contest in スイマー城.",
+    "caption": "Ryu feels sick at the table during the cooking contest in スイマー城.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "料理勝負",
+      "スイマー城",
+      "タペタ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-cooking"
+  },
+  {
+    "id": "bof2-memory-cooking-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22404",
+    "title": "The cooking contest",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2033/57-Breath_of_Fire_II_(USA)047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2033/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu throws up after he tastes the food at the cooking contest.",
+    "caption": "Ryu throws up after he tastes the food at the cooking contest.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Tapeta"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-cooking"
+  },
+  {
+    "id": "bof2-memory-tapeta-joins",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22405",
+    "title": "タペタが仲間に",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120918/blessoffire_012_cs1w1_700x519.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 519,
+    "alt": "タペタ joins the party again in front of the king of スイマー城.",
+    "caption": "タペタ joins the party again in front of the king of スイマー城.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "タペタ",
+      "スイマー城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-tapeta-joins"
+  },
+  {
+    "id": "bof2-memory-tapeta-joins-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22405",
+    "title": "Tapeta joins again",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2034/60-Breath_of_Fire_II_(USA)049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2034/",
+    "width": 512,
+    "height": 448,
+    "alt": "Tapeta joins the party again in front of the king.",
+    "caption": "Tapeta joins the party again in front of the king.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Tapeta"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-tapeta-joins"
+  },
+  {
+    "id": "bof2-memory-real-thief",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22406",
+    "title": "遂に真犯人を確保！",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130116/bof_010_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "The message says that the real thief is caught at last.",
+    "caption": "The message says that the real thief is caught at last.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "真犯人"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-real-thief"
+  },
+  {
+    "id": "bof2-memory-real-thief-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22406",
+    "title": "The real thief",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2037/9-Breath_of_Fire_II_(USA)005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2037/",
+    "width": 512,
+    "height": 448,
+    "alt": "The message says that Ryu caught the real thief and can clear the name of ボッシュ (Bow).",
+    "caption": "The message says that Ryu caught the real thief and can clear the name of ボッシュ (Bow).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Patty"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-real-thief"
+  },
+  {
+    "id": "bof2-memory-trout-dungeon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22407",
+    "title": "トラウトの地下牢",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141721/bof_005_cs1w1_700x591.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 591,
+    "alt": "パティ says that トラウト is the bad one and that she steals only from bad people.",
+    "caption": "パティ says that トラウト is the bad one and that she steals only from bad people.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "パティ",
+      "トラウト",
+      "地下牢"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-trout-dungeon"
+  },
+  {
+    "id": "bof2-memory-trout-dungeon-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22407",
+    "title": "Patty in the dungeon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2038/21-Breath_of_Fire_II_(USA)017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2038/",
+    "width": 512,
+    "height": 448,
+    "alt": "Patty explains the code of the Phantom Thief in the dungeon of Trout.",
+    "caption": "Patty explains the code of the Phantom Thief in the dungeon of Trout.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Patty",
+      "Trout"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-trout-dungeon"
+  },
+  {
+    "id": "bof2-memory-spar",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22408",
+    "title": "アスパーが仲間に",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141722/bof_006_cs1w1_700x543.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 543,
+    "alt": "アスパー (Spar) joins the party beside the cage in the 見世物小屋.",
+    "caption": "アスパー (Spar) joins the party beside the cage in the 見世物小屋.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "アスパー",
+      "見世物小屋"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-spar"
+  },
+  {
+    "id": "bof2-memory-spar-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22408",
+    "title": "Spar joins",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/65-Breath_of_Fire_II_(USA)055.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "アスパー (Spar), called Aspara in this translation, joins the party beside the cage.",
+    "caption": "アスパー (Spar), called Aspara in this translation, joins the party beside the cage.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Spar"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-spar"
+  },
+  {
+    "id": "bof2-memory-great-tree",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22409",
+    "title": "大賢樹",
+    "kind": "screenshot",
+    "imageUrl": "https://i3.gamebiz.jp/images/original/8758214305640323d0e5740022.png",
+    "sourcePage": "https://gamebiz.jp/news/152194",
+    "width": 640,
+    "height": 478,
+    "alt": "アスパー (Spar) tells the 大賢樹 that he has returned.",
+    "caption": "アスパー (Spar) tells the 大賢樹 that he has returned.",
+    "version": "Japanese picture from たびのきろく on the series site, published November 9, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); gamebiz (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "アスパー",
+      "大賢樹"
+    ],
+    "language": "japanese",
+    "scene": "bof2-memory-great-tree"
+  },
+  {
+    "id": "bof2-memory-great-tree-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22409",
+    "title": "Spar and the great tree",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2050/30-Breath_of_Fire_II_(USA)029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2050/",
+    "width": 512,
+    "height": 448,
+    "alt": "アスパー (Spar), called Aspara in this translation, tells the great tree that he has returned.",
+    "caption": "アスパー (Spar), called Aspara in this translation, tells the great tree that he has returned.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Spar",
+      "Elder Tree"
+    ],
+    "language": "english",
+    "scene": "bof2-memory-great-tree"
   },
   {
     "id": "bof3-party-dialogue",
@@ -5179,6 +6171,657 @@
     "language": "none"
   },
   {
+    "id": "bof3-memory-locked-in",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32411",
+    "title": "閉じ込められた2人",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120921/blessoffire_015_cs1w1_700x558.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 558,
+    "alt": "Nina asks メイソン (Mason) to open the door. She and Ryu are locked in.",
+    "caption": "Nina asks メイソン (Mason) to open the door. She and Ryu are locked in.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "メイソン",
+      "ボウモウ山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-locked-in"
+  },
+  {
+    "id": "bof3-memory-locked-in-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32411",
+    "title": "Locked in",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/75-SLUS_004.22_07012013_113254_0080.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu and Nina find that the door is locked.",
+    "caption": "Ryu and Nina find that the door is locked.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Mason"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-locked-in"
+  },
+  {
+    "id": "bof3-memory-summit-jump",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32412",
+    "title": "山頂から決死のジャンプ",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120922/blessoffire_016_cs1w1_700x573.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 573,
+    "alt": "サント (Sunder) shouts as Ryu and Nina stand at the top of ボウモウ山.",
+    "caption": "サント (Sunder) shouts as Ryu and Nina stand at the top of ボウモウ山.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "サント",
+      "ボウモウ山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-summit-jump"
+  },
+  {
+    "id": "bof3-memory-summit-jump-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32412",
+    "title": "Cornered at the top",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/90-SLUS_004.22_07012013_113522_0349.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "Sunder tells Ryu and Nina to give up at the top of the mountain.",
+    "caption": "Sunder tells Ryu and Nina to give up at the top of the mountain.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Sunder"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-summit-jump"
+  },
+  {
+    "id": "bof3-memory-momo",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32413",
+    "title": "モモとの出会い",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120923/blessoffire_017_cs1w1_700x526.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 526,
+    "alt": "Nina says sorry to モモ (Momo) in her room in the tower.",
+    "caption": "Nina says sorry to モモ (Momo) in her room in the tower.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "モモ",
+      "塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-momo"
+  },
+  {
+    "id": "bof3-memory-momo-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32413",
+    "title": "Meeting Momo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/122-SLUS_004.22_07012013_115736_0146.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "Nina answers Momo in her room in the tower.",
+    "caption": "Nina answers Momo in her room in the tower.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Momo",
+      "Tower"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-momo"
+  },
+  {
+    "id": "bof3-memory-palet",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32414",
+    "title": "実験プラント所長の依頼",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120924/blessoffire_018_cs1w1_700x580.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 580,
+    "alt": "モモ (Momo) tells ペレット (Palet) that she will do something about it, at the 実験プラント.",
+    "caption": "モモ (Momo) tells ペレット (Palet) that she will do something about it, at the 実験プラント.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "モモ",
+      "ペレット",
+      "実験プラント"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-palet"
+  },
+  {
+    "id": "bof3-memory-palet-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32414",
+    "title": "The request of Palet",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2009/53-SLUS_004.22_07012013_210846_0331.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2009/",
+    "width": 512,
+    "height": 384,
+    "alt": "Palet thanks Momo at the Plant.",
+    "caption": "Palet thanks Momo at the Plant.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Palet",
+      "Momo",
+      "Plant"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-palet"
+  },
+  {
+    "id": "bof3-memory-peco",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32415",
+    "title": "ペコロスが仲間に！",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130118/bof_012_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "ペコロス (Peco) cries out near the lava in the dump of the 実験プラント.",
+    "caption": "ペコロス (Peco) cries out near the lava in the dump of the 実験プラント.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "ペコロス"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-peco"
+  },
+  {
+    "id": "bof3-memory-peco-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32415",
+    "title": "Peco in the dump",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2009/94-SLUS_004.22_07012013_211803_0865.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2009/",
+    "width": 512,
+    "height": 384,
+    "alt": "Peco cries out near the lava in the dump of the Plant.",
+    "caption": "Peco cries out near the lava in the dump of the Plant.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Peco"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-peco"
+  },
+  {
+    "id": "bof3-memory-betrayal",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32416",
+    "title": "所長の裏切り",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130119/bof_013_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "サント (Sunder) says he will take the cart from here.",
+    "caption": "サント (Sunder) says he will take the cart from here.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "サント"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-betrayal"
+  },
+  {
+    "id": "bof3-memory-betrayal-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32416",
+    "title": "Sunder stops the cart",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2010/23-SLUS_004.22_11012013_122731_0095.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
+    "width": 512,
+    "height": 384,
+    "alt": "Sunder stops the cart from the Plant and asks what it is.",
+    "caption": "Sunder stops the cart from the Plant and asks what it is.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Sunder"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-betrayal"
+  },
+  {
+    "id": "bof3-memory-contest",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32417",
+    "title": "漢羅狂烈大武会",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141724/bof_008_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 525,
+    "alt": "バリオ (Balio) agrees to let the party enter the contest.",
+    "caption": "バリオ (Balio) agrees to let the party enter the contest.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "闘都"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-contest"
+  },
+  {
+    "id": "bof3-memory-contest-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32417",
+    "title": "The deal with Balio and Sunder",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2010/26-SLUS_004.22_11012013_122802_0350.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
+    "width": 512,
+    "height": 384,
+    "alt": "Balio talks to the party in the room with the cage.",
+    "caption": "Balio talks to the party in the room with the cage.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Balio",
+      "Sunder"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-contest"
+  },
+  {
+    "id": "bof3-memory-champion",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32418",
+    "title": "チャンピオン",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141725/bof_009_cs1w1_700x584.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 584,
+    "alt": "The announcer calls ガーランド (Garr) the champion. Ryu lies on the stage.",
+    "caption": "The announcer calls ガーランド (Garr) the champion. Ryu lies on the stage.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat",
+      "story"
+    ],
+    "subjects": [
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-champion"
+  },
+  {
+    "id": "bof3-memory-champion-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32418",
+    "title": "Garr wins the final",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2010/93-SLUS_004.22_11012013_130437_0488.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
+    "width": 512,
+    "height": 384,
+    "alt": "The announcer ends the final. Garr stands and Ryu lies on the stage.",
+    "caption": "The announcer ends the final. Garr stands and Ryu lies on the stage.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat",
+      "story"
+    ],
+    "subjects": [
+      "Garr"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-champion"
+  },
+  {
+    "id": "bof3-memory-checkpoint",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32419",
+    "title": "関所越え",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141726/bof_010_cs1w1_700x582.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 582,
+    "alt": "A guard at the 関所 (Checkpoint) is surprised to hear the word daughter.",
+    "caption": "A guard at the 関所 (Checkpoint) is surprised to hear the word daughter.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "関所",
+      "守備兵",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-checkpoint"
+  },
+  {
+    "id": "bof3-memory-checkpoint-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32419",
+    "title": "At the Checkpoint",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2011/45-SLUS_004.22_15012013_110419_0350.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2011/",
+    "width": 512,
+    "height": 384,
+    "alt": "A guard at the Checkpoint is surprised to hear the word daughter.",
+    "caption": "A guard at the Checkpoint is surprised to hear the word daughter.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Checkpoint",
+      "Guard",
+      "Garr"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-checkpoint"
+  },
+  {
+    "id": "bof3-memory-dolphin",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32420",
+    "title": "かんさいいるかとの戦い",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141727/bof_011_cs1w1_700x582.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 582,
+    "alt": "The かんさいいるか asks Ryu why he hit it out of the blue, in Kansai dialect.",
+    "caption": "The かんさいいるか asks Ryu why he hit it out of the blue, in Kansai dialect.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "かんさいいるか"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-dolphin"
+  },
+  {
+    "id": "bof3-memory-dolphin-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32420",
+    "title": "The dolphin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2012/112-SLUS_004.22_19012013_231900_0392.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2012/",
+    "width": 512,
+    "height": 384,
+    "alt": "The dolphin asks Ryu about the lighthouse.",
+    "caption": "The dolphin asks Ryu about the lighthouse.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Dolphin"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-dolphin"
+  },
+  {
+    "id": "bof3-memory-new-start",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32421",
+    "title": "新たなる始まり",
+    "kind": "screenshot",
+    "imageUrl": "https://i3.gamebiz.jp/images/original/20857520105640323d93cff0022.png",
+    "sourcePage": "https://gamebiz.jp/news/152194",
+    "width": 640,
+    "height": 481,
+    "alt": "ガーランド (Garr) calls out to Ryu in ダウナ鉱山 (Dauna Mine).",
+    "caption": "ガーランド (Garr) calls out to Ryu in ダウナ鉱山 (Dauna Mine).",
+    "version": "Japanese picture from たびのきろく on the series site, published November 9, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); gamebiz (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "ガーランド",
+      "ダウナ鉱山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-memory-new-start"
+  },
+  {
+    "id": "bof3-memory-new-start-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/index.md",
+    "section": "32421",
+    "title": "Garr finds Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/7-SLUS_004.22_21012013_233056_0703.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr calls out to Ryu in Dauna Mine. The player named Ryu Ken.",
+    "caption": "Garr calls out to Ryu in Dauna Mine. The player named Ryu Ken.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Garr",
+      "Dauna Mine"
+    ],
+    "language": "english",
+    "scene": "bof3-memory-new-start"
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",
@@ -7188,6 +8831,569 @@
     "language": "none"
   },
   {
+    "id": "bof4-memory-cray-joins",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42401",
+    "title": "クレイが仲間に",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120927/blessoffire_021_cs1w1_700x460.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 460,
+    "alt": "クレイ (Cray) says he wants to believe what he saw, at the camp in the desert.",
+    "caption": "クレイ (Cray) says he wants to believe what he saw, at the camp in the desert.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "クレイ",
+      "ニーナ",
+      "マスター"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-cray-joins"
+  },
+  {
+    "id": "bof4-memory-cray-joins-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42401",
+    "title": "Cray at the camp",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/39-Breath_of_Fire_IV_00470.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/",
+    "width": 640,
+    "height": 480,
+    "alt": "Cray says to call the dream an omen or a vision, at the camp in the desert.",
+    "caption": "Cray says to call the dream an omen or a vision, at the camp in the desert.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Cray",
+      "Nina",
+      "Ershin"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-cray-joins"
+  },
+  {
+    "id": "bof4-memory-bunyan",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42402",
+    "title": "フォウルとババデル",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120928/blessoffire_022_cs1w1_700x508.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 508,
+    "alt": "フォウル (Fou-Lu) thanks ババデル (Bunyan) and says he will go.",
+    "caption": "フォウル (Fou-Lu) thanks ババデル (Bunyan) and says he will go.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "フォウル",
+      "ババデル",
+      "ジンガの山"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-bunyan"
+  },
+  {
+    "id": "bof4-memory-bunyan-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42402",
+    "title": "Fou-Lu and Bunyan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/41-Breath_of_Fire_IV_00807.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/",
+    "width": 640,
+    "height": 480,
+    "alt": "Bunyan tells Fou-Lu that he looks a lot better.",
+    "caption": "Bunyan tells Fou-Lu that he looks a lot better.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "Bunyan"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-bunyan"
+  },
+  {
+    "id": "bof4-memory-yohm",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42403",
+    "title": "ヨムとの戦い",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120929/blessoffire_023_cs1w1_700x444.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 444,
+    "alt": "The dragon フォウル (Fou-Lu) in front of ヨム (Yohm) and his soldiers in the ジンガの山.",
+    "caption": "The dragon フォウル (Fou-Lu) in front of ヨム (Yohm) and his soldiers in the ジンガの山.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "フォウル",
+      "ヨム"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-yohm"
+  },
+  {
+    "id": "bof4-memory-yohm-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42403",
+    "title": "Yohm finds Fou-Lu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/49-Breath_of_Fire_IV_00810.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/",
+    "width": 640,
+    "height": 480,
+    "alt": "Yohm and his soldiers stand in front of Fou-Lu in the mountains.",
+    "caption": "Yohm and his soldiers stand in front of Fou-Lu in the mountains.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "Yohm",
+      "Fou-Lu"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-yohm"
+  },
+  {
+    "id": "bof4-memory-empire",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42404",
+    "title": "帝国への侵入",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120930/blessoffire_024_cs1w1_700x491.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 491,
+    "alt": "Ryu and クレイ (Cray) come through the gate at the 大帝橋.",
+    "caption": "Ryu and クレイ (Cray) come through the gate at the 大帝橋.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "大帝橋",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-empire"
+  },
+  {
+    "id": "bof4-memory-empire-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42404",
+    "title": "Through the gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/1-Breath_of_Fire_IV_00836.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina comes through the gate at the end of the bridge.",
+    "caption": "Nina comes through the gate at the end of the bridge.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Gate",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-empire"
+  },
+  {
+    "id": "bof4-memory-yuna",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42405",
+    "title": "ユンナと遭遇",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130121/bof_015_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "ユンナ (Yuna) tells Nina that they have been found.",
+    "caption": "ユンナ (Yuna) tells Nina that they have been found.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "ユンナ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-yuna"
+  },
+  {
+    "id": "bof4-memory-yuna-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42405",
+    "title": "Yuna",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/35-Breath_of_Fire_IV_00869.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
+    "width": 640,
+    "height": 480,
+    "alt": "Yuna finds the party and says that he cannot have this.",
+    "caption": "Yuna finds the party and says that he cannot have this.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Yuna"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-yuna"
+  },
+  {
+    "id": "bof4-memory-scias",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42406",
+    "title": "サイアスが仲間に！",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130120/bof_014_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 525,
+    "alt": "サイアス (Scias) asks where the party is going and says he will come along.",
+    "caption": "サイアス (Scias) asks where the party is going and says he will come along.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "サイアス"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-scias"
+  },
+  {
+    "id": "bof4-memory-scias-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42406",
+    "title": "Scias comes along",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/53-Breath_of_Fire_IV_00885.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
+    "width": 640,
+    "height": 480,
+    "alt": "Scias asks where the party is going and says he will come along.",
+    "caption": "Scias asks where the party is going and says he will come along.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Scias"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-scias"
+  },
+  {
+    "id": "bof4-memory-trial",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42407",
+    "title": "クレイの裁判",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141729/bof_013_cs1w1_700x566.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 566,
+    "alt": "クレイ (Cray) tells the court that エリーナ (Elina) has been taken to the Empire.",
+    "caption": "クレイ (Cray) tells the court that エリーナ (Elina) has been taken to the Empire.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "クレイ",
+      "エリーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-memory-rescue",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42408",
+    "title": "クレイ救出",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141730/bof_014_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 525,
+    "alt": "クレイ (Cray) is surprised to see Nina and Ryu on the balcony of ルディア城 at night.",
+    "caption": "クレイ (Cray) is surprised to see Nina and Ryu on the balcony of ルディア城 at night.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "クレイ",
+      "ニーナ",
+      "ルディア城"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-rescue"
+  },
+  {
+    "id": "bof4-memory-rescue-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42408",
+    "title": "Cray on the balcony",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/24-Breath_of_Fire_IV_01121.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/",
+    "width": 640,
+    "height": 480,
+    "alt": "Cray asks Nina how she came here, on the balcony at night.",
+    "caption": "Cray asks Nina how she came here, on the balcony at night.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Cray",
+      "Nina",
+      "Castle Ludia"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-rescue"
+  },
+  {
+    "id": "bof4-memory-chek",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42409",
+    "title": "チェクの村にて",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141731/bof_015_cs1w1_700x525.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 525,
+    "alt": "The elder of チェク asks マスター (Ershin) about being sealed, in the dream.",
+    "caption": "The elder of チェク asks マスター (Ershin) about being sealed, in the dream.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "チェク",
+      "マスター",
+      "長老"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-chek"
+  },
+  {
+    "id": "bof4-memory-chek-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42409",
+    "title": "Ershin in the dream",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/19-Breath_of_Fire_IV_01335.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/",
+    "width": 640,
+    "height": 480,
+    "alt": "The elder of Chek is surprised to see Ershin in the dream.",
+    "caption": "The elder of Chek is surprised to see Ershin in the dream.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Chek",
+      "Ershin"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-chek"
+  },
+  {
+    "id": "bof4-memory-seal",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42410",
+    "title": "マスターの封印解除",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141732/bof_016_cs1w1_700x504.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 504,
+    "alt": "The woman inside マスター says the seal is gone at last.",
+    "caption": "The woman inside マスター says the seal is gone at last.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "マスター",
+      "封印"
+    ],
+    "language": "japanese",
+    "scene": "bof4-memory-seal"
+  },
+  {
+    "id": "bof4-memory-seal-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42410",
+    "title": "The seal breaks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/44-Breath_of_Fire_IV_01352.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/",
+    "width": 640,
+    "height": 480,
+    "alt": "Deis says \"Finally!\" as the seal breaks.",
+    "caption": "Deis says \"Finally!\" as the seal breaks.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Deis",
+      "Ershin"
+    ],
+    "language": "english",
+    "scene": "bof4-memory-seal"
+  },
+  {
     "id": "bof5-ap-command-list",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/ap-and-turns.md",
@@ -8196,6 +10402,474 @@
       "Lin"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof5-memory-zeno-report",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52401",
+    "title": "ゼノ隊長への報告",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130122/bof_016_cs1w1_700x394.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 394,
+    "alt": "ボッシュ (Bosch) says he did not fail his mission.",
+    "caption": "ボッシュ (Bosch) says he did not fail his mission.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "ゼノ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-zeno-report"
+  },
+  {
+    "id": "bof5-memory-zeno-report-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52401",
+    "title": "Bosch reports to Zeno",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/104-099.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch tells Zeno about the fall from that height.",
+    "caption": "Bosch tells Zeno about the fall from that height.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Bosch",
+      "Zeno"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-zeno-report"
+  },
+  {
+    "id": "bof5-memory-zeno-order",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52402",
+    "title": "ニーナ抹殺の指令",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120933/blessoffire_027_cs1w1_700x505.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 505,
+    "alt": "ゼノ (Zeno) orders ボッシュ (Bosch) to get rid of the cargo for good.",
+    "caption": "ゼノ (Zeno) orders ボッシュ (Bosch) to get rid of the cargo for good.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "ゼノ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-zeno-order"
+  },
+  {
+    "id": "bof5-memory-zeno-order-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52402",
+    "title": "The order of Zeno",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/108-103.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Zeno tells Bosch to get rid of the cargo.",
+    "caption": "Zeno tells Bosch to get rid of the cargo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Zeno",
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-zeno-order"
+  },
+  {
+    "id": "bof5-memory-awakening",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52403",
+    "title": "力の覚醒",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120934/blessoffire_028_cs1w1_700x543.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 543,
+    "alt": "Ryu in dragon form after the fight with ボッシュ (Bosch).",
+    "caption": "Ryu in dragon form after the fight with ボッシュ (Bosch).",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "竜変身"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-awakening"
+  },
+  {
+    "id": "bof5-memory-awakening-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52403",
+    "title": "Ryu after the fight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/129-119.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu in dragon form roars after the fight with Bosch.",
+    "caption": "Ryu in dragon form roars after the fight with Bosch.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragon form"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-awakening"
+  },
+  {
+    "id": "bof5-memory-quarrel",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52404",
+    "title": "リュウとリンの喧嘩",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120935/blessoffire_029_cs1w1_700x505.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 505,
+    "alt": "リン (Lin) leans close to Ryu and asks if he means to do something to her.",
+    "caption": "リン (Lin) leans close to Ryu and asks if he means to do something to her.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "リン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-quarrel"
+  },
+  {
+    "id": "bof5-memory-quarrel-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52404",
+    "title": "Ryu and Lin quarrel",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/151-141.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin and Ryu quarrel about using that power again.",
+    "caption": "Lin and Ryu quarrel about using that power again.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Lin",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-quarrel"
+  },
+  {
+    "id": "bof5-memory-biocorp",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52405",
+    "title": "バイオ公社へ",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/120/1120936/blessoffire_030_cs1w1_700x506.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
+    "width": 700,
+    "height": 506,
+    "alt": "リン (Lin) says they have to go to the lab of バイオ公社 (BioCorp).",
+    "caption": "リン (Lin) says they have to go to the lab of バイオ公社 (BioCorp).",
+    "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "リン",
+      "バイオ公社"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-biocorp"
+  },
+  {
+    "id": "bof5-memory-biocorp-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52405",
+    "title": "The way to BioCorp",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/162-151.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin says that the BioCorp labs are the place to go.",
+    "caption": "Lin says that the BioCorp labs are the place to go.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Lin",
+      "BioCorp"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-biocorp"
+  },
+  {
+    "id": "bof5-memory-gathering",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52406",
+    "title": "メンバーの召集",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/130/1130123/bof_017_cs1w1_700x394.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
+    "width": 700,
+    "height": 394,
+    "alt": "One of the gathered members says it is too early in any case.",
+    "caption": "One of the gathered members says it is too early in any case.",
+    "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "メンバー"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-gathering"
+  },
+  {
+    "id": "bof5-memory-gathering-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52406",
+    "title": "The members gather",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/14-025.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/",
+    "width": 696,
+    "height": 524,
+    "alt": "One of the gathered members speaks of a great weapon of old.",
+    "caption": "One of the gathered members speaks of a great weapon of old.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Members"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-gathering"
+  },
+  {
+    "id": "bof5-memory-nina-power",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52407",
+    "title": "ニーナの力",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141734/bof_018_cs1w1_700x469.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 469,
+    "alt": "リン (Lin) watches a pillar of light rise over 下層区街.",
+    "caption": "リン (Lin) watches a pillar of light rise over 下層区街.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "リン",
+      "ニーナ",
+      "下層区街"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-nina-power"
+  },
+  {
+    "id": "bof5-memory-nina-power-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52407",
+    "title": "The light of Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/180-180.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin watches a pillar of light rise over the LowSector. The gas is gone after it.",
+    "caption": "Lin watches a pillar of light rise over the LowSector. The gas is gone after it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Lin",
+      "Nina",
+      "LowSector"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-nina-power"
+  },
+  {
+    "id": "bof5-memory-sky",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52408",
+    "title": "君を、空へ 連れて行く",
+    "kind": "screenshot",
+    "imageUrl": "https://dengekionline.com/elem/000/001/141/1141735/bof_019_cs1w1_700x492.jpg",
+    "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
+    "width": 700,
+    "height": 492,
+    "alt": "Ryu tells Nina that he will take her to the sky.",
+    "caption": "Ryu tells Nina that he will take her to the sky.",
+    "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
+    "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-memory-sky"
+  },
+  {
+    "id": "bof5-memory-sky-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/index.md",
+    "section": "52408",
+    "title": "Ryu and Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/82-080.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu tells Nina that he will save her.",
+    "caption": "Ryu tells Nina that he will save her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-memory-sky"
   },
   {
     "id": "bof6-test-costume-equipment",

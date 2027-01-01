@@ -78,6 +78,12 @@
     "status": "published"
   },
   {
+    "id": "52400",
+    "title": "Story Scenes",
+    "path": "story/index.md",
+    "status": "published"
+  },
+  {
     "id": "52500",
     "title": "Research and Sources",
     "path": "research/index.md",

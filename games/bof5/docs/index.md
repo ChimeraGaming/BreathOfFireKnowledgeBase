@@ -51,6 +51,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Raw save offsets | [Save data](save-data/index.md) |
 | Editors and translations | [Tools and modifications](tools/index.md) |
 | Evidence and missing work | [Research](research/index.md) |
+| Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 
 ## [50002] Scope
 

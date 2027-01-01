@@ -22,6 +22,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Research status](research/index.md) | Findings, audit reports, open questions, and priorities |
 | [Existing applications](applications/index.md) | Community applications and their documented features |
 | [Recent updates](revisions/index.md) | Changes to this knowledge base |
+| [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 
 Use the search field to find a section number such as `31800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
 

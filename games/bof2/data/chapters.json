@@ -90,6 +90,12 @@
     "status": "published"
   },
   {
+    "id": "22400",
+    "title": "Story Scenes",
+    "path": "story/index.md",
+    "status": "published"
+  },
+  {
     "id": "22500",
     "title": "Research and Discoveries",
     "path": "research/index.md",

@@ -102,6 +102,12 @@
     "status": "published"
   },
   {
+    "id": "42400",
+    "title": "Story Scenes",
+    "path": "story/index.md",
+    "status": "published"
+  },
+  {
     "id": "42500",
     "title": "Research and Discoveries",
     "path": "research/index.md",

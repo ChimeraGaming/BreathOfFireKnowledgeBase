@@ -99,5 +99,6 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Development tools](tools/index.md) | Editors and randomizers |
 | [Research](research/index.md) | Evidence and remaining gaps |
 | [Credits](credits/index.md) | Researchers, creators and rights |
+| [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 
 [Search](search.md) | [Master index](master-index.md)

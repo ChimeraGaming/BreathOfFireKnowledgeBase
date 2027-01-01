@@ -71,6 +71,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Battle behavior | [Combat fields and source-reported bugs](combat/index.md) |
 | Changes to the game | [Translations and patches](modding/index.md) and [existing tools](tools/index.md) |
 | Evidence and unfinished questions | [Research register](research/index.md) |
+| Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 
 The [master index](master-index.md) lists every published chapter. [Search](search.md) accepts section numbers, filenames, addresses, project names and authors.
 
