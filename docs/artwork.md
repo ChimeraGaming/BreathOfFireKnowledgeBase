@@ -4984,6 +4984,7 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire II: アーガス (Augus) has won | Japanese version on Nintendo Switch Online | Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話). [Source](https://eriomura.com/blog/3934) |
 | Breath of Fire II: リリフ (Cure 1) in the menu | Japanese version on Nintendo Switch Online | Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513) |
 | Breath of Fire III: The road over ズブロ火山 (Mt. Zublo) on the map | Japanese version; photo of the screen | Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/) |
+| Breath of Fire III: ルアーテクニック page | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_釣り攻略). [Source](https://ameblo.jp/pu2014/entry-11911414121.html) |
 <!-- illustrations:end -->
 
 ## Record details

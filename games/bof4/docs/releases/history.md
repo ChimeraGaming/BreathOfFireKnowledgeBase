@@ -38,6 +38,8 @@ These Japanese-market dates come from [Capcom's history published by Famitsu](ht
 
 Japanese news reported the Steam release on April 2, 2026, Japan time. [Dengeki Online](https://dengekionline.com/article/202604/70730) says that it is the same version that came to GOG in April 2025, with Japanese and English text and full Japanese voices. The price was 1,000 yen, with a launch price of 500 yen. Before the GOG release, [Game*Spark](https://www.gamespark.jp/article/2025/02/14/149446.html) reported in February 2025 that the series, and IV above all, was getting many votes on the GOG Dreamlist. Pictures from the Steam page are in [Story Scenes](../story/index.md#42411).
 
+A [GameSpace review](https://gamespace.com/all-articles/news/breath-of-fire-iv-pc-review/) of May 2026 saw differences all the same. It lists cloud saves, a sharp picture filter, good sound and controller support for the GOG version. For the Steam version it lists no cloud saves, a blur that cannot be turned off, flat sound without reverb, and controllers that barely work. Neither has achievements. This is one reviewer's report. It was not tested here, and later updates may have changed it.
+
 ## [40323] Regional and storefront differences
 
 Both modern listings include English and Japanese localizations. The [version index](index.md#40303) records GOG's offline/DRM-free distribution and Steam's listed DRM separately. Matching filenames or titles do not establish interchangeable executables, patches or saves.

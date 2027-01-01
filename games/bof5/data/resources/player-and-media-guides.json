@@ -1967,5 +1967,96 @@
     "evidence": [
       "http://www.psmk2.net/ps2/soft/rpg/breath5/koryaku.html"
     ]
+  },
+  {
+    "id": "bof5-daydreamer-review",
+    "name": "ブレスオブファイア5 ドラゴンクォーター",
+    "author": "DayTripper; DayDreamer (Hatena Blog)",
+    "originalUrl": "https://daytripper.hatenadiary.jp/entry/20081107/1225988305",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A Japanese player looks back at V after a first clear in 24 hours with two SOL restarts: the systems, ボッシュ (Bosch), the story, the film scenes and the difficulty.",
+    "lastUpdate": "2008-11-07",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://daytripper.hatenadiary.jp/entry/20081107/1225988305",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://daytripper.hatenadiary.jp/entry/20081107/1225988305",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://daytripper.hatenadiary.jp/entry/20081107/1225988305"
+    ]
+  },
+  {
+    "id": "bof5-r14-diary",
+    "name": "ブレスオブファイア5 ドラゴンクォーター プレイ日記アーカイブ（1/2）",
+    "author": "R14",
+    "originalUrl": "http://r14g.blogspot.com/2003/04/bof5-01.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Japanese play diary in six parts from April 24 to May 31, 2003, from the hard first hours to the ending.",
+    "lastUpdate": "2003-05-31",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "evidence": [
+      "http://r14g.blogspot.com/2003/04/bof5-01.html",
+      "http://r14g.blogspot.com/2003/04/bof5-02.html"
+    ],
+    "canonicalUrl": "http://r14g.blogspot.com/2003/04/bof5-01.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://r14g.blogspot.com/2003/04/bof5-01.html",
+    "related": [],
+    "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "bof5-guendren-impressions",
+    "name": "ブレスオブファイア５ ドラゴンクォーター　クリア感想",
+    "author": "クロートー; とりとめのない記録 (Rakuten Blog)",
+    "originalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201103250000/",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Thoughts after two playthroughs of V: how learning the systems makes the game easier, why at least one SOL restart helps to follow the story, and how the D-Counter adds to the mood.",
+    "lastUpdate": "2011-03-25",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201103250000/",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://plaza.rakuten.co.jp/guendren/diary/201103250000/",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://plaza.rakuten.co.jp/guendren/diary/201103250000/"
+    ]
   }
 ]

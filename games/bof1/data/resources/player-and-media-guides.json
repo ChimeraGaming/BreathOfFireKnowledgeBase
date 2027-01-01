@@ -2958,5 +2958,35 @@
     "evidence": [
       "https://www.nintendo.co.jp/data/software/manual/man_JCVJ_00.pdf"
     ]
+  },
+  {
+    "id": "bof1-rtos-gba-review",
+    "name": "ブレス オブ ファイア 竜の戦士（GBA）クリア",
+    "author": "RとSのゲームアニメレビュー (Ameba Blog)",
+    "originalUrl": "https://ameblo.jp/ryointothesky/entry-12049044136.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A Japanese player looks back after finishing the Game Boy Advance version, with good and bad points: the character actions and fusions are praised, the many random battles are not.",
+    "lastUpdate": "2015-07-11",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://ameblo.jp/ryointothesky/entry-12049044136.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/ryointothesky/entry-12049044136.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/ryointothesky/entry-12049044136.html"
+    ]
   }
 ]

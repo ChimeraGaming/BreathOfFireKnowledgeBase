@@ -2999,5 +2999,35 @@
     "documentation": "https://eriomura.com/blog/3513",
     "related": [],
     "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "bof2-rtos-wiiu-review",
+    "name": "ブレス オブ ファイア2 使命の子（WiiUVC）クリア",
+    "author": "RとSのゲームアニメレビュー (Ameba Blog)",
+    "originalUrl": "https://ameblo.jp/ryointothesky/entry-12077285826.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese Wii U Virtual Console version"
+    ],
+    "platforms": [
+      "Wii U"
+    ],
+    "description": "A Japanese player looks back after finishing the Wii U Virtual Console version. Praises the story, music and dragon effects, and finds that the random battles come too often.",
+    "lastUpdate": "2015-09-26",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://ameblo.jp/ryointothesky/entry-12077285826.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/ryointothesky/entry-12077285826.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/ryointothesky/entry-12077285826.html"
+    ]
   }
 ]

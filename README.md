@@ -396,6 +396,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | DMM.com | [DMM PC partnership announcement](https://prtimes.jp/main/html/rd/p/000000606.000002581.html) |
 | Daeren (author); Let's Play Archive (publication) | [Let's Play Breath of Fire IV](https://lparchive.org/Breath-of-Fire-IV/) |
 | David DeRienzo (writer); Hardcore Gaming 101 (publication) | [Breath of Fire history and review](https://hardcoregaming101.net/breath-of-fire/), [Breath of Fire II history and review](https://hardcoregaming101.net/breath-of-fire-ii/), [Breath of Fire III history and review](https://hardcoregaming101.net/breath-of-fire-iii/) |
+| DayTripper; DayDreamer (Hatena Blog) | [ブレスオブファイア5 ドラゴンクォーター](https://daytripper.hatenadiary.jp/entry/20081107/1225988305) |
 | Delldongo and Tennee (credited guide creators); RPG Soluce (publisher); Ikoula (site hosting credit) | [RPG Soluce PAL fishing and Manillo guide](https://www.rpgsoluce.com/soluces/ps1/bof4/) |
 | Delldongo, Malikuss and Tennee / RPG Soluce | [RPG Soluce Breath of Fire III guide](https://www.rpgsoluce.com/soluces/ps1/bof3/) |
 | Dengeki Online | [名作RPG『ブレス オブ ファイアIV うつろわざるもの』がSteamで配信開始。今なら50％オフの500円で購入可能](https://dengekionline.com/article/202604/70730) |
@@ -542,6 +543,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Patrick Schröder; Gameswelt | [Breath of Fire IV - Test (German review, 2003)](https://www.gameswelt.de/breath-of-fire-iv/test/breath-of-fire-iv-4021) |
 | Pelador and contributors | [Breath of Fire Rando](https://github.com/pelador/Breath-of-Fire-Rando) |
 | PlayFusion | [Les astuces de Breath of Fire 3 (tips in French)](http://playfusion.free.fr/astuces/breath.htm) |
+| R14 | [ブレスオブファイア5 ドラゴンクォーター プレイ日記アーカイブ（1/2）](http://r14g.blogspot.com/2003/04/bof5-01.html) |
 | RPGClassics | [Breath of Fire 1 Shrine](https://shrines.rpgclassics.com/snes/bof1/index.shtml), [Breath of Fire 2 Enemies](https://shrines.rpgclassics.com/snes/bof2/enemies.shtml) |
 | RPGFan | [Breath of Fire III Artwork](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/), [Breath of Fire IV Artwork](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/), [Breath of Fire: Dragon Quarter Artwork](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/) |
 | RRPG | [Breath of Fire: RRPG Guide](https://rrpg.jp/breath_of_fire/), [防具 ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/equip.html), [共同体 (TownShip building styles)](https://rrpg.jp/breath_of_fire_2/community.html), [料理 (TownShip cooking recipes)](https://rrpg.jp/breath_of_fire_2/cooking.html), [ドロップアイテム ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/drop.html), [釣り ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/fishing.html), [道具 ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/item.html), [習得イベント ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/learn.html), [魔法 ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/magic.html), [ビルメダル ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/medal.html), [住民の勧誘 (TownShip resident list)](https://rrpg.jp/breath_of_fire_2/residents.html), [お店情報 ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/shop.html), [RRPG: Breath of Fire II character skills](https://rrpg.jp/breath_of_fire_2/skill.html), [特能 ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/special.html), [取得アイテム ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/treasure.html), [武器 ‐ ブレスオブファイア２ 使命の子](https://rrpg.jp/breath_of_fire_2/weapon.html), [装飾 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/accessory.html), [防具 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/equip.html), [ドロップアイテム ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/drop.html), [道具 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/item.html), [スキル習得 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/learn.html), [魔法 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/magic.html), [師匠 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/master.html), [お店情報 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/shop.html), [スキル ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/skill.html), [取得アイテム (Breath of Fire III item locations)](https://rrpg.jp/breath_of_fire_3/treasure.html), [武器 ‐ ブレスオブファイア３](https://rrpg.jp/breath_of_fire_3/weapon.html), [RRPG Breath of Fire III guide](https://rrpg.jp/breath_of_fire_3/), [RRPG Fairy Village mechanics and jobs](https://rrpg.jp/breath_of_fire_3/community.html) |
@@ -556,6 +558,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Ritsumeikan Center for Game Studies | [RCGS physical-package catalog: PlayStation the Best](https://collection.rcgs.jp/page/PACKAGE0004231), [RCGS Japanese physical-package catalog](https://collection.rcgs.jp/page/PACKAGE0005400) |
 | Rusel DeMaria (authors); Prima (publisher); The Video Game Library (catalog page) | [Breath of Fire Authorized Game Secrets](https://www.thevideogamelibrary.org/book/prima-s-official-strategy-guide-breath-of-fire-authorized-game-secrets) |
 | Ryusui / Watercrown Productions; d4s and Team BOF2 | [Breath of Fire II English Retranslation v1.2b](https://watercrown.info/translations/) |
+| RとSのゲームアニメレビュー (Ameba Blog) | [ブレス オブ ファイア 竜の戦士（GBA）クリア](https://ameblo.jp/ryointothesky/entry-12049044136.html), [ブレス オブ ファイア2 使命の子（WiiUVC）クリア](https://ameblo.jp/ryointothesky/entry-12077285826.html), [ブレス オブ ファイア3（PSP）クリア](https://ameblo.jp/ryointothesky/entry-12734067838.html) |
 | S.K.Y (report); 4Gamer (publication); Capcom (reproduced announcement) | [October 2016 chapter and crafting implementation report](https://www.4gamer.net/games/227/G022777/20161018071/) |
 | SLTE | [Breath of Fire III Walkthrough: Dragon Genes and Accession Guide](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html) |
 | SLTE; arrpeegeez.com | [Breath of Fire III Walkthrough](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough.html) |
@@ -581,6 +584,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Stefanie Gwinner; Gameswelt | [Breath of Fire IV - Tipp (German tips)](https://www.gameswelt.de/breath-of-fire-iv/tipp/breath-of-fire-iv-113262) |
 | Stuart Hoggan (writer); RPGFan | [Breath of Fire: Dragon Quarter (second review)](https://www.rpgfan.com/review/breath-of-fire-dragon-quarter-2/) |
 | Sven Mittag; Gameswelt | [Breath of Fire III - Test (German review)](https://www.gameswelt.de/breath-of-fire-iii/test/breath-of-fire-iii-1147) |
+| Taoshi; GameSpace.com | [Breath of Fire IV PC Review - Dragons, Fairies, Shameful Steam Port & Why You Should Still Play It](https://gamespace.com/all-articles/news/breath-of-fire-iv-pc-review/) |
 | Teoh Yi Chie (reviewer); Parka Blogs (publication) | [Book Review: Breath of Fire: Official Complete Works](https://www.parkablogs.com/node/11008) |
 | Terry Lakins; Mirror News | [Breath of Fire: Dragon Quarter Review](https://mirrornews.hfcc.edu/node/2230) |
 | The Avocado | [Franchise Festival #114: Breath of Fire](https://the-avocado.org/2021/12/17/franchise-festival-114-breath-of-fire/) |
@@ -607,6 +611,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Vg65 | [Gift battle-start and escape explanation](https://www.reddit.com/r/breathoffire/comments/1vkuho8/comment/p309sy4/) |
 | Weekly ASCII | [【500円】「ブレス オブ ファイアIV うつろわざるもの」Steamで突如配信開始](https://weekly.ascii.jp/elem/000/004/386/4386905/) |
 | Wolfgang Korba; Gameswelt | [Breath of Fire II - Test (German review)](https://www.gameswelt.de/breath-of-fire-ii/test/breath-of-fire-ii-3607) |
+| XNEO | [ブレス オブ ファイア3完全攻略](https://xneo.jp/breath-of-fire3/) |
 | Xujhan (current run); TASVideos (publication) | [Breath of Fire tool-assisted runs](https://tasvideos.org/723G) |
 | Xujhan; TASVideos | [Xujhan's SNES Breath of Fire "best ending" in 3:59:01.78](https://tasvideos.org/9760S), [Xujhan's SNES Breath of Fire II "best ending, glitchless" in 4:44:37.64](https://tasvideos.org/6821S) |
 | Xythar Darkmoon; Video Gamer X site, preserved by GeoCities.ws | [Dragon Quarter review and AP account](https://geocities.ws/wik25/~max/vgxbofdq.htm) |
@@ -681,7 +686,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | みるきぃ | [Breath of Fire 3 PlayStation any% route](https://gmokiba.amebaownd.com/pages/1974236/page_201806022106) |
 | や | [Preserved Breath of Fire 3 route and battle notes](https://note.com/yakkyun893/n/ncb28701f5928) |
 | カワチ; ファミ通.com | [『ブレス オブ ファイアII 使命の子』30周年。前作の500年後を舞台にしたストーリーで、自分の町を作る“共同体”を導入したのは本作から【今日は何の日？】](https://www.famitsu.com/article/202412/25708), [『ブレス オブ ファイア V ドラゴンクォーター』が発売された日。暗い地下を舞台にしたシビアな難度のRPG。最後に地上に出られたときの解放感は唯一無二【今日は何の日？】](https://www.famitsu.com/article/202411/23919) |
-| クロートー; とりとめのない記録 (Rakuten Blog) | [ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（探索編）](https://plaza.rakuten.co.jp/guendren/diary/201103230000/), [ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（戦闘編）](https://plaza.rakuten.co.jp/guendren/diary/201103240000/) |
+| クロートー; とりとめのない記録 (Rakuten Blog) | [ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（探索編）](https://plaza.rakuten.co.jp/guendren/diary/201103230000/), [ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（戦闘編）](https://plaza.rakuten.co.jp/guendren/diary/201103240000/), [ブレスオブファイア５ ドラゴンクォーター　クリア感想](https://plaza.rakuten.co.jp/guendren/diary/201103250000/) |
 | ケイ | [#３「ブレスオブファイア 竜の戦士」(1993)](https://note.com/kei_modanica449/n/nec0878858674) |
 | ケシノ; Game*Spark | [『ブレス オブ ファイアIV』PC向け配信要望が急増―希望ゲームに投票する「GOG Dreamlist」総700万票以上集まる中ピックアップ](https://www.gamespark.jp/article/2025/02/14/149446.html) |
 | ゲームの里 | [ブレスオブファイア 竜の戦士 / 改造コード](https://gesato.com/sfc/bof/code.html), [ブレスオブファイア 竜の戦士 / 裏技・小ネタ](https://gesato.com/sfc/bof/koneta.html) |

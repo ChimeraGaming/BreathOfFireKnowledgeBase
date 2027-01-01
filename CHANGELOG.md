@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.130 - 2027-01-01
+
+- Added what the PSP version of Breath of Fire III changed: widescreen, logo, FISHING MODE, GALLERY MODE and some enemies.
+- Added a reviewer's comparison of the GOG and Steam versions of Breath of Fire IV.
+- Added eight resources: a Japanese guide to III, a review of IV on Steam, and play diaries and reviews of I, II, III and V.
+
 ## 0.3.129 - 2027-01-01
 
 - Added 6 Japanese pictures to Breath of Fire II: three enemies, the Cure 1 and fishing menus, and a lost fight against Augus.

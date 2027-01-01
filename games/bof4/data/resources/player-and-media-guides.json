@@ -4276,5 +4276,35 @@
     "evidence": [
       "https://plaza.rakuten.co.jp/otomoyami/diary/200511270000/"
     ]
+  },
+  {
+    "id": "bof4-gamespace-steam-review",
+    "name": "Breath of Fire IV PC Review - Dragons, Fairies, Shameful Steam Port & Why You Should Still Play It",
+    "author": "Taoshi; GameSpace.com",
+    "originalUrl": "https://gamespace.com/all-articles/news/breath-of-fire-iv-pc-review/",
+    "category": "Contemporary review",
+    "versions": [
+      "Steam version of 2026, compared with the GOG version of 2025"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Review that gives the game 9 out of 10 and the Steam version 4 out of 10, with a table that compares the GOG and Steam versions.",
+    "lastUpdate": "2026-05-19",
+    "limitations": [
+      "The opinion of one reviewer. The comparison was not tested here."
+    ],
+    "canonicalUrl": "https://gamespace.com/all-articles/news/breath-of-fire-iv-pc-review/",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gamespace.com/all-articles/news/breath-of-fire-iv-pc-review/",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://gamespace.com/all-articles/news/breath-of-fire-iv-pc-review/"
+    ]
   }
 ]

@@ -25,6 +25,30 @@ Kellen Haney's [Capcom launch announcement](https://news.capcomusa.com/capkel/bl
 
 This is a PSP digital-release event. It is not the original PlayStation launch, and the 2016 announcement does not establish today's store availability.
 
+## [30325] What the PSP version changed
+
+Capcom's [North American announcement](https://news.capcomusa.com/capkel/blog/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn) names widescreen support, a redesigned logo, a version of the fishing game that can be played on its own, and a few other updates.
+
+<!-- illustration:bof3-pu2014-lure-technique-in-30325-japanese -->
+![The fishing rules on the wide screen of the PSP version: the page explains ルアーテクニック, with button rhythms from 2びょうし to 7びょうし.](https://stat.ameba.jp/user_images/20140817/23/pu2014/8e/d7/j/o0480027213038108187.jpg)
+
+*The fishing rules on the wide screen of the PSP version: the page explains ルアーテクニック, with button rhythms from 2びょうし to 7びょうし.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_釣り攻略). [Source](https://ameblo.jp/pu2014/entry-11911414121.html).
+<!-- /illustration:bof3-pu2014-lure-technique-in-30325-japanese -->
+
+| Change | Source |
+| --- | --- |
+| Widescreen support | Capcom |
+| New title logo | Capcom, [XNEO](https://xneo.jp/breath-of-fire3/) |
+| FISHING MODE, for fishing only | Capcom, XNEO |
+| GALLERY MODE, with design material of the game | XNEO |
+| Different colors and moves for some enemies | XNEO |
+
+FISHING MODE has timed challenges and is opened from the start menu. ([RPGFan](https://www.rpgfan.com/review/breath-of-fire-iii-3/)) One player reports that it unlocks when you save after the last battle, and that the challenges open pictures in GALLERY MODE. ([Chapter Cheats](https://www.chaptercheats.com/cheats/psp/19300/breath-of-fire-3-cheat-codes)) A [Japanese player](https://ameblo.jp/ryointothesky/entry-12734067838.html) also describes the two modes this way: fishing opens the gallery.
+
+The same RPGFan review says that the seven playable characters are unchanged. It also found the loading times worse on PSP, above all at the end of battles. XNEO does not say which enemies changed. For the display itself, see the [PSP comparison](../technical/psp.md).
+
 ## [30323] Regional and version boundaries
 
 The matching decompilation's USA PlayStation target is distinct from Japanese, PAL and PSP editions. The [PSP comparison](../technical/psp.md) records the inspected evidence without assigning PS1 overlays or offsets to PSP. Commercial release dates do not establish executable equivalence.

@@ -142756,5 +142756,33 @@
       "ズブロ火山"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof3-pu2014-lure-technique-in-30325-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30325",
+    "title": "ルアーテクニック page",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140817/23/pu2014/8e/d7/j/o0480027213038108187.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11911414121.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The fishing rules on the wide screen of the PSP version: the page explains ルアーテクニック, with button rhythms from 2びょうし to 7びょうし.",
+    "caption": "The fishing rules on the wide screen of the PSP version: the page explains ルアーテクニック, with button rhythms from 2びょうし to 7びょうし.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_釣り攻略).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "menus"
+    ],
+    "subjects": [
+      "ルアーテクニック",
+      "Fishing menu"
+    ],
+    "language": "japanese"
   }
 ]

@@ -3539,5 +3539,69 @@
     "documentation": "https://rgp.yurecord.com/console-game/190/",
     "related": [],
     "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "bof3-rtos-psp-review",
+    "name": "ブレス オブ ファイア3（PSP）クリア",
+    "author": "RとSのゲームアニメレビュー (Ameba Blog)",
+    "originalUrl": "https://ameblo.jp/ryointothesky/entry-12734067838.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese PSP version, played on PlayStation Vita"
+    ],
+    "platforms": [
+      "PSP",
+      "PlayStation Vita"
+    ],
+    "description": "A Japanese player looks back after about 64 hours with the PSP version: masters, skills, fishing, the faerie village, and the FISHING MODE and GALLERY MODE added on PSP.",
+    "lastUpdate": "2022-03-27",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://ameblo.jp/ryointothesky/entry-12734067838.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/ryointothesky/entry-12734067838.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/ryointothesky/entry-12734067838.html"
+    ]
+  },
+  {
+    "id": "bof3-xneo-guide",
+    "name": "ブレス オブ ファイア3完全攻略",
+    "author": "XNEO",
+    "originalUrl": "https://xneo.jp/breath-of-fire3/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation version; PSP changes listed"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "Japanese walkthrough in two charts, one for childhood (幼年期) and one for adulthood (青年期), with a short list of what the PSP version changed.",
+    "lastUpdate": "2019-10-02",
+    "limitations": [
+      "In Japanese. The walkthrough was not tested here."
+    ],
+    "evidence": [
+      "https://xneo.jp/breath-of-fire3/",
+      "https://xneo.jp/chart1-breath-of-fire3/",
+      "https://xneo.jp/chart2-breath-of-fire3/"
+    ],
+    "canonicalUrl": "https://xneo.jp/breath-of-fire3/",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://xneo.jp/breath-of-fire3/",
+    "related": [],
+    "verifiedOn": "2027-01-01"
   }
 ]
