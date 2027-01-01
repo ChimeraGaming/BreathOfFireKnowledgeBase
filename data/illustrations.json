@@ -70715,6 +70715,797 @@
     "scene": "bof3-journey-zublo-map"
   },
   {
+    "id": "bof3-journey-wonder-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32491",
+    "title": "ワンダーのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803524",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/769/",
+    "width": 632,
+    "height": 439,
+    "alt": "リュウ (Ryu) finds the ワンダー (Miracle) gene in ズブロ火山 (Mt. Zublo).",
+    "caption": "リュウ (Ryu) finds the ワンダー (Miracle) gene in ズブロ火山 (Mt. Zublo).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ワンダー",
+      "リュウ",
+      "ニーナ",
+      "ペコロス",
+      "ズブロ火山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-wonder"
+  },
+  {
+    "id": "bof3-journey-wonder",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32491",
+    "title": "The Miracle Gene",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/45-SLUS_004.22_21012013_183705_0280.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "The party finds the Miracle Gene in Mt. Zublo.",
+    "caption": "The party finds the Miracle Gene in Mt. Zublo.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Miracle",
+      "Momo",
+      "Peco",
+      "Mt. Zublo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-wonder"
+  },
+  {
+    "id": "bof3-journey-asleep-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32492",
+    "title": "ペコロス sleeps",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171001/20171001194705.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/01/195438",
+    "width": 1024,
+    "height": 768,
+    "alt": "At the camp, リュウ (Ryu) looks at ペコロス (Peco) and ハニー (Honey). ニーナ (Nina) sits by the fire.",
+    "caption": "At the camp, リュウ (Ryu) looks at ペコロス (Peco) and ハニー (Honey). ニーナ (Nina) sits by the fire.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ペコロス",
+      "ハニー",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-asleep"
+  },
+  {
+    "id": "bof3-journey-asleep",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32492",
+    "title": "Peco sleeps",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/68-SLUS_004.22_21012013_184523_0461.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "At the camp, Ryu looks at Peco, who sleeps next to Honey. He wishes he could be as calm.",
+    "caption": "At the camp, Ryu looks at Peco, who sleeps next to Honey. He wishes he could be as calm.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Peco",
+      "Honey"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-asleep"
+  },
+  {
+    "id": "bof3-journey-urkan-tapa-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32492",
+    "title": "ウルカン・タパ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803532",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/769/",
+    "width": 640,
+    "height": 431,
+    "alt": "リュウ (Ryu) in front of ウルカン・タパ (Urkan Tapa) on the map of ウルカン地方 (Urkan Region).",
+    "caption": "リュウ (Ryu) in front of ウルカン・タパ (Urkan Tapa) on the map of ウルカン地方 (Urkan Region).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ウルカン・タパ",
+      "ウルカン地方",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-urkan-tapa"
+  },
+  {
+    "id": "bof3-journey-urkan-tapa",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32492",
+    "title": "Urkan Tapa",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/71-SLUS_004.22_21012013_184452_0848.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu in front of Urkan Tapa on the map, the home of the Urkan people.",
+    "caption": "Ryu in front of Urkan Tapa on the map, the home of the Urkan people.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Urkan Tapa",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-urkan-tapa"
+  },
+  {
+    "id": "bof3-journey-sudama-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32492",
+    "title": "スーダマ and ガーランド",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803536",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/769/",
+    "width": 640,
+    "height": 425,
+    "alt": "The elder スーダマ (Sudama) tells ガーランド (Garr) that the time of his sleep has come. He calls him a Guardian.",
+    "caption": "The elder スーダマ (Sudama) tells ガーランド (Garr) that the time of his sleep has come. He calls him a Guardian.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "スーダマ",
+      "ガーランド",
+      "リュウ",
+      "ニーナ",
+      "ウルカン・タパ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-sudama"
+  },
+  {
+    "id": "bof3-journey-sudama",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32492",
+    "title": "Sudama and Garr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/74-SLUS_004.22_21012013_185200_0833.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "The elder Sudama welcomes Garr, who has come back to Urkan Tapa with Ryu and Nina.",
+    "caption": "The elder Sudama welcomes Garr, who has come back to Urkan Tapa with Ryu and Nina.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Sudama",
+      "Garr",
+      "Ryu",
+      "Nina",
+      "Urkan Tapa"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-sudama"
+  },
+  {
+    "id": "bof3-journey-tower-east-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32493",
+    "title": "天使の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803539",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/769/",
+    "width": 640,
+    "height": 406,
+    "alt": "リュウ (Ryu) in front of 天使の塔 (Angel Tower). The text calls it a place that is holy to the Urkan.",
+    "caption": "リュウ (Ryu) in front of 天使の塔 (Angel Tower). The text calls it a place that is holy to the Urkan.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天使の塔",
+      "ウルカン地方",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-tower-east"
+  },
+  {
+    "id": "bof3-journey-tower-east",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32493",
+    "title": "Angel Tower",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/91-SLUS_004.22_21012013_190410_0497.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu in front of Angel Tower. The text calls it an area that is holy to the Urkan.",
+    "caption": "Ryu in front of Angel Tower. The text calls it an area that is holy to the Urkan.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Angel Tower",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-tower-east"
+  },
+  {
+    "id": "bof3-journey-wall-of-light-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32493",
+    "title": "Behind the wall of light",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235456",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 638,
+    "height": 395,
+    "alt": "In 天使の塔 (Angel Tower), ガーランド (Garr), ニーナ (Nina) and リュウ (Ryu) see a woman lying behind a wall of light.",
+    "caption": "In 天使の塔 (Angel Tower), ガーランド (Garr), ニーナ (Nina) and リュウ (Ryu) see a woman lying behind a wall of light.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天使の塔",
+      "ガーランド",
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-wall-of-light"
+  },
+  {
+    "id": "bof3-journey-wall-of-light",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32493",
+    "title": "Behind the wall of light",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/95-SLUS_004.22_21012013_190450_0716.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "In Angel Tower, Garr, Nina and Ryu see a woman lying behind a wall of light.",
+    "caption": "In Angel Tower, Garr, Nina and Ryu see a woman lying behind a wall of light.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Angel Tower",
+      "Garr",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-wall-of-light"
+  },
+  {
+    "id": "bof3-journey-blocks-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32493",
+    "title": "ガーランド moves the blocks",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235460",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 639,
+    "height": 399,
+    "alt": "ガーランド (Garr) pushes stone blocks in 天使の塔 (Angel Tower) to build a way across.",
+    "caption": "ガーランド (Garr) pushes stone blocks in 天使の塔 (Angel Tower) to build a way across.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天使の塔",
+      "ガーランド",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-blocks"
+  },
+  {
+    "id": "bof3-journey-blocks",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32493",
+    "title": "Garr moves the blocks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/107-SLUS_004.22_21012013_191138_0043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr has pushed two stone blocks together in Angel Tower to build a way across.",
+    "caption": "Garr has pushed two stone blocks together in Angel Tower to build a way across.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Angel Tower",
+      "Garr",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-blocks"
+  },
+  {
+    "id": "bof3-journey-stones-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "The names on the stones",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235465",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 639,
+    "height": 423,
+    "alt": "At the lowest level of 天使の塔 (Angel Tower), ガーランド (Garr) says that the Guardians have another name: dragon slayers.",
+    "caption": "At the lowest level of 天使の塔 (Angel Tower), ガーランド (Garr) says that the Guardians have another name: dragon slayers.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ガーランド",
+      "リュウ",
+      "天使の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-stones"
+  },
+  {
+    "id": "bof3-journey-stones",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "The names on the stones",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/113-SLUS_004.22_21012013_191300_0569.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "The stone in Angel Tower bears the name of Garr and the number 299, the dragons he killed in the war.",
+    "caption": "The stone in Angel Tower bears the name of Garr and the number 299, the dragons he killed in the war.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Angel Tower"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-stones"
+  },
+  {
+    "id": "bof3-journey-last-one-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "The last of the 竜族",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235469",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 449,
+    "alt": "ガーランド (Garr) tells リュウ (Ryu) that most of the 竜族 (Brood) were sealed away in this place.",
+    "caption": "ガーランド (Garr) tells リュウ (Ryu) that most of the 竜族 (Brood) were sealed away in this place.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ガーランド",
+      "リュウ",
+      "天使の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-last-one"
+  },
+  {
+    "id": "bof3-journey-last-one",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "The last of the Brood",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/118-SLUS_004.22_21012013_191336_0405.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr turns to Ken (Ryu). He is the last of the Brood.",
+    "caption": "Garr turns to Ken (Ryu). He is the last of the Brood.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Angel Tower"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-last-one"
+  },
+  {
+    "id": "bof3-journey-garr-fight-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "The fight with ガーランド",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235474",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 440,
+    "alt": "リュウ (Ryu) fights alone against ガーランド (Garr) in 天使の塔 (Angel Tower).",
+    "caption": "リュウ (Ryu) fights alone against ガーランド (Garr) in 天使の塔 (Angel Tower).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ガーランド",
+      "リュウ",
+      "天使の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-garr-fight"
+  },
+  {
+    "id": "bof3-journey-garr-fight",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "The fight with Garr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/120-SLUS_004.22_21012013_191550_0125.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr hits Ken (Ryu) with Pyrokinesis in Angel Tower.",
+    "caption": "Garr hits Ken (Ryu) with Pyrokinesis in Angel Tower.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Angel Tower"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-garr-fight"
+  },
+  {
+    "id": "bof3-journey-garr-beaten-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "ガーランド is beaten",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-Yz1bkIAW2Jf3r4MjitSRpNu0.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "リュウ (Ryu) has won. ガーランド (Garr) kneels on the ground.",
+    "caption": "リュウ (Ryu) has won. ガーランド (Garr) kneels on the ground.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ガーランド",
+      "リュウ",
+      "天使の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-garr-beaten"
+  },
+  {
+    "id": "bof3-journey-garr-beaten",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32494",
+    "title": "Garr is beaten",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/121-SLUS_004.22_21012013_191602_0353.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu has won. Garr kneels on the ground.",
+    "caption": "Ryu has won. Garr kneels on the ground.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Angel Tower"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-garr-beaten"
+  },
+  {
+    "id": "bof3-journey-spirit-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32495",
+    "title": "Something takes hold of リュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235477",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 638,
+    "height": 386,
+    "alt": "After the fight, a white dragon head passes over リュウ (Ryu) in front of ガーランド (Garr).",
+    "caption": "After the fight, a white dragon head passes over リュウ (Ryu) in front of ガーランド (Garr).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ガーランド",
+      "天使の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-spirit"
+  },
+  {
+    "id": "bof3-journey-spirit",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32495",
+    "title": "Ryu loses control",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/127-SLUS_004.22_21012013_191658_0870.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "After the fight, Ryu holds his head and glows red in front of Garr.",
+    "caption": "After the fight, Ryu holds his head and glows red in front of Garr.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Garr",
+      "Angel Tower"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-spirit"
+  },
+  {
+    "id": "bof3-journey-kaiser-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32495",
+    "title": "カイザードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235482",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 467,
+    "alt": "リュウ (Ryu) has become a huge dragon. ガーランド (Garr) wonders if it is the カイザードラゴン (Kaiser Dragon).",
+    "caption": "リュウ (Ryu) has become a huge dragon. ガーランド (Garr) wonders if it is the カイザードラゴン (Kaiser Dragon).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "カイザードラゴン",
+      "リュウ",
+      "ガーランド",
+      "天使の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-kaiser"
+  },
+  {
+    "id": "bof3-journey-kaiser",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32495",
+    "title": "The Kaiser Dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/130-SLUS_004.22_21012013_191718_0501.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu has become a huge dragon. Garr wonders if it is the Kaiser Dragon.",
+    "caption": "Ryu has become a huge dragon. Garr wonders if it is the Kaiser Dragon.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Kaiser",
+      "Ryu",
+      "Garr",
+      "Angel Tower"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-kaiser"
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",

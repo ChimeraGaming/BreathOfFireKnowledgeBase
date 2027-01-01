@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.73 - 2027-01-01
+
+- Added the sixth part of the journey of III: Mt. Zublo, Urkan Tapa, Angel Tower, the fight with Garr and the end of the childhood of Ryu.
+- It has 26 pictures, 13 scenes in Japanese and English each.
+
 ## 0.3.72 - 2027-01-01
 
 - Added the fifth part of the journey of III: the Checkpoint, Rhapala, the training and the duel of Beyd, Gazer in the Lighthouse, the faeries and the Dolphin.

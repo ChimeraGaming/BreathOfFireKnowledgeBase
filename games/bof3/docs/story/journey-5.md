@@ -485,4 +485,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 The head of the guild can only offer the road over ズブロ火山 (Mt. Zublo). In the English pictures the party already asks him about it on the first visit, and is turned down because of an eruption. [diary day 9](https://labyrinthwalk.no-mania.com/Entry/768/), [playthrough part 11](https://lparchive.org/Breath-of-Fire-III/Update%2011/), [playthrough part 13](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 6](journey-6.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
