@@ -157987,5 +157987,416 @@
     ],
     "language": "english",
     "scene": "bof3-making-psp"
+  },
+  {
+    "id": "bof3-art-group",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31011",
+    "title": "Main picture with the heroes",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Key-Art-Group-Artwork-Japan.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 598,
+    "height": 760,
+    "alt": "The heroes of the Japanese main picture: Ryu with his sword, ニーナ (Nina) with open wings and レイ (Rei) on one knee. ガーランド (Garr) stands behind them with his hands together.",
+    "caption": "The heroes of the Japanese main picture: Ryu with his sword, ニーナ (Nina) with open wings and レイ (Rei) on one knee. ガーランド (Garr) stands behind them with his hands together.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "ニーナ",
+      "Nina",
+      "レイ",
+      "Rei",
+      "ガーランド",
+      "Garr"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-background",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31011",
+    "title": "Background of the main picture",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Key-Art-Background-Japan.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 744,
+    "height": 579,
+    "alt": "The background of the Japanese main picture: a huge round station hangs in the sky above the sea, a forest and two rivers.",
+    "caption": "The background of the Japanese main picture: a huge round station hangs in the sky above the sea, a forest and two rivers.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Background of the main picture"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-fishing",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31011",
+    "title": "Ryu while fishing",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ryu-Adult-Fishing-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 778,
+    "height": 601,
+    "alt": "Ryu as an adult pulls on his rod. マニーロ (Manillo), the fish merchant, has the hook in his mouth.",
+    "caption": "Ryu as an adult pulls on his rod. マニーロ (Manillo), the fish merchant, has the hook in his mouth.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "fishing"
+    ],
+    "subjects": [
+      "Ryu",
+      "マニーロ",
+      "Manillo"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-whelp",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31012",
+    "title": "Ryu as a Whelp",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ryu-Whelp-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 616,
+    "height": 558,
+    "alt": "ドラゴンパピー (Whelp), the small green dragon.",
+    "caption": "ドラゴンパピー (Whelp), the small green dragon.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ドラゴンパピー",
+      "Whelp"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-pygmy",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31012",
+    "title": "Ryu as a Pygmy",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ryu-Pygmy-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 689,
+    "height": 587,
+    "alt": "ドラゴンヘンナー (Pygmy), a round orange dragon with blue stripes and small horns.",
+    "caption": "ドラゴンヘンナー (Pygmy), a round orange dragon with blue stripes and small horns.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ドラゴンヘンナー",
+      "Pygmy"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-tiamat",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31012",
+    "title": "Ryu as Tiamat",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ryu-Tiamat-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 553,
+    "height": 712,
+    "alt": "ティアマト (Tiamat), a blue dragon that lies in coils, with burning horns.",
+    "caption": "ティアマト (Tiamat), a blue dragon that lies in coils, with burning horns.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ティアマト",
+      "Tiamat"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-rei-hybrid",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31012",
+    "title": "Hybrid with Rei",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Rei-Hybrid-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 746,
+    "height": 588,
+    "alt": "The ハイブリッド (Hybrid) that Ryu makes with レイ (Rei): a winged tiger with a red mane.",
+    "caption": "The ハイブリッド (Hybrid) that Ryu makes with レイ (Rei): a winged tiger with a red mane.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "Hybrid",
+      "レイ",
+      "Rei"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-fire-dragon",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31012",
+    "title": "Red dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ryu-Fire-Dragon-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 752,
+    "height": 544,
+    "alt": "A red dragon with a light belly and wide wings. Dragnier calls it Fire Dragon.",
+    "caption": "A red dragon with a light belly and wide wings. Dragnier calls it Fire Dragon.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Fire Dragon"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-gba-sketch-ryu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Sketch of Ryu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-02.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/",
+    "width": 486,
+    "height": 500,
+    "alt": "Ryu laughs, with a red scarf and the mark on his forehead.",
+    "caption": "Ryu laughs, with a red scarf and the mark on his forehead.",
+    "version": "Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-gba-sketch-bo",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Sketch of Bo",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-07.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/",
+    "width": 383,
+    "height": 500,
+    "alt": "ギリアム (Bo) from the side. His Japanese name is written in pencil below him.",
+    "caption": "ギリアム (Bo) from the side. His Japanese name is written in pencil below him.",
+    "version": "Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ギリアム",
+      "Bo"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-gba-sketch-karn",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Sketch of Karn",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-03.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/",
+    "width": 441,
+    "height": 500,
+    "alt": "ダンク (Karn) with a red scarf.",
+    "caption": "ダンク (Karn) with a red scarf.",
+    "version": "Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ダンク",
+      "Karn"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-gba-sketch-gobi",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Sketch of Gobi",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-05.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/",
+    "width": 515,
+    "height": 500,
+    "alt": "マニーロ (Gobi) shows his teeth above a green scarf.",
+    "caption": "マニーロ (Gobi) shows his teeth above a green scarf.",
+    "version": "Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "マニーロ",
+      "Gobi"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-gba-sketch-ox",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Sketch of Ox",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-08.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/",
+    "width": 400,
+    "height": 500,
+    "alt": "ビルダー (Ox) looks down with a stern face.",
+    "caption": "ビルダー (Ox) looks down with a stern face.",
+    "version": "Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ビルダー",
+      "Ox"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-gba-sketch-bleu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Sketch of Bleu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-06.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/",
+    "width": 370,
+    "height": 500,
+    "alt": "ディース (Bleu) in her purple hood.",
+    "caption": "ディース (Bleu) in her purple hood.",
+    "version": "Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ディース",
+      "Bleu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-gba-sketch-mogu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Sketch of Mogu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-04.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/",
+    "width": 451,
+    "height": 500,
+    "alt": "モグ (Mogu) in a white turban with a feather.",
+    "caption": "モグ (Mogu) in a white turban with a feather.",
+    "version": "Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "モグ",
+      "Mogu"
+    ],
+    "language": "none"
   }
 ]

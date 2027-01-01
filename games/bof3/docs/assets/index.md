@@ -2,6 +2,8 @@
 
 Breath of Fire III combines textured terrain, sprite actors, palette state and several text drawers. An EMI graphics entry is not automatically a TIM, a complete image or a self-contained sprite. This reference follows USA PlayStation `SLUS-00422` source and codecs inspected on 2026-12-30. No original game assets were downloaded or rendered here.
 
+The drawings of the artists are on [Official Artwork](artwork.md).
+
 ## [31001] Contents
 
 - [31002 Asset and load paths](#31002)

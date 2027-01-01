@@ -186,7 +186,7 @@ These are decimal identifiers. Whelp's special record is not an eighth ordinary 
 
 ## [31107] Character artwork
 
-These drawings come from RPGFan's artwork gallery.
+These drawings come from RPGFan's artwork gallery. More art is on [Official Artwork](../assets/artwork.md).
 
 <!-- illustration:bof3-artwork-ryu -->
 ![Ryu is drawn as a child and as an adult.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-art-010.jpg)

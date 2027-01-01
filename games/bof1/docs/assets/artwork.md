@@ -2,7 +2,7 @@
 
 Drawings of the heroes, villains, monsters and keys of Breath of Fire. They were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The pictures of bosses and the last shapes are story spoilers.
 
-Contents: [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [early art from 1991](#11018).
+Contents: [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [early art from 1991](#11018), [sketches for the Game Boy Advance version](#11019).
 
 ## [11011] The heroes
 
@@ -476,5 +476,68 @@ Early artwork on Dragnier; the page does not say where it was first printed. Cap
 | The windows in battle | Each hero has a window with L, H and M. In the second drawing a red bar shows the damage |
 
 The artists are named by [Dragnier](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/), which also has Ryu standing, a third early ニーナ and the page of the magazine with her. It also shows a double page from the spring 1994 issue of the magazine Club Capcom with small scenes of the heroes, restored by Pedro Soares.
+
+
+## [11019] Sketches for the Game Boy Advance version
+
+Seven heroes were drawn again for the Game Boy Advance version of 2001. The pencil lines and notes of the artist can still be seen.
+
+<!-- illustration:bof1-gba-sketch-ryu -->
+![Ryu laughs, with a red scarf and the mark on his forehead.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-02.jpg)
+
+*Ryu laughs, with a red scarf and the mark on his forehead.*
+
+Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
+<!-- /illustration:bof1-gba-sketch-ryu -->
+
+<!-- illustration:bof1-gba-sketch-bo -->
+![ギリアム (Bo) from the side. His Japanese name is written in pencil below him.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-07.jpg)
+
+*ギリアム (Bo) from the side. His Japanese name is written in pencil below him.*
+
+Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
+<!-- /illustration:bof1-gba-sketch-bo -->
+
+<!-- illustration:bof1-gba-sketch-karn -->
+![ダンク (Karn) with a red scarf.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-03.jpg)
+
+*ダンク (Karn) with a red scarf.*
+
+Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
+<!-- /illustration:bof1-gba-sketch-karn -->
+
+<!-- illustration:bof1-gba-sketch-gobi -->
+![マニーロ (Gobi) shows his teeth above a green scarf.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-05.jpg)
+
+*マニーロ (Gobi) shows his teeth above a green scarf.*
+
+Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
+<!-- /illustration:bof1-gba-sketch-gobi -->
+
+<!-- illustration:bof1-gba-sketch-ox -->
+![ビルダー (Ox) looks down with a stern face.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-08.jpg)
+
+*ビルダー (Ox) looks down with a stern face.*
+
+Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
+<!-- /illustration:bof1-gba-sketch-ox -->
+
+<!-- illustration:bof1-gba-sketch-bleu -->
+![ディース (Bleu) in her purple hood.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-06.jpg)
+
+*ディース (Bleu) in her purple hood.*
+
+Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
+<!-- /illustration:bof1-gba-sketch-bleu -->
+
+<!-- illustration:bof1-gba-sketch-mogu -->
+![モグ (Mogu) in a white turban with a feather.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-04.jpg)
+
+*モグ (Mogu) in a white turban with a feather.*
+
+Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
+<!-- /illustration:bof1-gba-sketch-mogu -->
+
+モグ (Mogu) wears a turban with a feather here, as in the [early art from 1991](#11018). RPGFan's [gallery](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/) has no such sketch of ニーナ (Nina) and does not name the artist.
 
 [Graphics and assets](index.md) | [Bosses](../combat/bosses.md) | [Fusions](../combat/fusions.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
