@@ -94,6 +94,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（探索編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103230000/).
 <!-- /illustration:bof5-kuroto-23-2-japanese -->
 
+<!-- illustration:bof5-gif-d-dash -->
+![リュウ (Ryu) runs down a dark passage with D-ダッシュ (D-Dash), and the map at the lower right moves along. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-D-Dash-1.gif)
+
+*リュウ (Ryu) runs down a dark passage with D-ダッシュ (D-Dash), and the map at the lower right moves along. The picture moves.*
+
+PlayStation 2 version; region not stated. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/).
+<!-- /illustration:bof5-gif-d-dash -->
+
 - Bait such as Fresh Meat draws enemies away. Attack while they eat, and pick the bait up again after the fight. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
 - Dynamite and bombs hurt enemies on the field. Whatever lies on the ground stays there in the fight. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
 - The doors of a danger room stay locked until all enemies are beaten. The music changes there. ([part 3](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/))
@@ -298,6 +306,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/).
 <!-- /illustration:bof5-play-08-25 -->
+
+<!-- illustration:bof5-gif-d-dive -->
+![リュウ (Ryu) turns into a dragon with D-Dive. The picture moves and ends in bright white.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Ryu-D-Dive-1-2-Smaller.gif)
+
+*リュウ (Ryu) turns into a dragon with D-Dive. The picture moves and ends in bright white.*
+
+PlayStation 2 version; region not stated. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/).
+<!-- /illustration:bof5-gif-d-dive -->
 
 | What raises the D-Counter | By |
 | --- | ---: |

@@ -4550,5 +4550,35 @@
     "evidence": [
       "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/"
     ]
+  },
+  {
+    "id": "bof4-dragnier-gifs",
+    "name": "Breath of Fire IV GIFs",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "category": "Community reference",
+    "versions": [
+      "PlayStation"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A gallery of moving pictures made from the game, among them the turning camera in Lyp, dragons, transformations, fishing and the children called Fantam.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The page lets everyone use the GIFs and asks for credit or a link back. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "limitations": [
+      "Two of the full pictures were opened. The contents are named from the titles in the gallery. The files are large, 8 MB and more."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/"
+    ]
   }
 ]

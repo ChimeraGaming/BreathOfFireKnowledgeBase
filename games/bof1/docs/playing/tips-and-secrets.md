@@ -4,7 +4,7 @@ What the values of the characters do, the rules of battle, and the small secrets
 
 Most of this comes from two Japanese guides to the Super Famicom version, 攻略大作戦 and [ゲームの里](https://gesato.com/sfc/bof/koneta.html). Other versions may differ. Where the pictures come from the Game Boy Advance version, its names are used.
 
-Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks](#12324), [Chun-Li in Bleak](#12325), [More secrets](#12326), [Guests from other Capcom games](#12331), [As early as possible](#12327), [Starting in the middle](#12328).
+Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks](#12324), [Chun-Li in Bleak](#12325), [More secrets](#12326), [Guests from other Capcom games](#12331), [Day and night](#12332), [As early as possible](#12327), [Starting in the middle](#12328).
 
 ## [12321] Values
 
@@ -439,5 +439,32 @@ SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication an
 | Statues that look like E. Honda | ストリートファイターII (Street Fighter II) | The house of ロズオータ (Ross) in 光の町 (Auria): six outside, five at the entrance and two upstairs |
 
 [Chun-Li](#12325) can no longer be seen once the やみのかぎ (DkKey) is found.
+
+
+## [12332] Day and night
+
+On the map of the world, day turns into night and back while time passes.
+
+<!-- illustration:bof1-gif-day-night -->
+![リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) stand by a waterfall on the world map while day turns into night and back. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/10/Breath-of-Fire-SNES-Day-Night-Cycle-Party-4X-PAR.gif)
+
+*リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) stand by a waterfall on the world map while day turns into night and back. The picture moves.*
+
+Super Famicom or SNES version; the gallery does not say which. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/).
+<!-- /illustration:bof1-gif-day-night -->
+
+- ナナイ王国 (Nanai) is best entered [at night](../story/journey.md#12414), when the guard sleeps.
+- In ロメロ村 (Romero) the dead walk at night, see [the story](../story/journey.md).
+- 闇の町 (Bleak) is [always dark](../story/journey-3.md).
+
+Three things change the time when they are used on the map. They are in the [item list](../items/list.md).
+
+| Item | What it does | Where it is |
+| --- | --- | --- |
+| すなどけい (HrGlas) | Switches day and night | ガンツ (Gant) |
+| やみのかぎ (DkKey) | Turns day into night | ひかりとやみのとう (Tower of Darkness) |
+| ひかりのかぎ (LtKey) | Turns night into day | ひかりのまち (Auria) |
+
+Dragnier has [more moving pictures](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/) of this game.
 
 [Playing the game](index.md) | [The eight heroes](heroes.md) | [Items that run out](../items/limited.md) | [Bosses](../combat/bosses.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

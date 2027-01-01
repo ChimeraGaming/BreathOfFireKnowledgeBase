@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.176 - 2027-01-01
+
+- Breath of Fire I: day and night, with a moving picture.
+- Breath of Fire V: moving pictures of D-Dash and D-Dive.
+- Dragnier's galleries of moving pictures of Breath of Fire I, IV and V are listed.
+
 ## 0.3.175 - 2027-01-01
 
 - Breath of Fire IV: sketches and drawings of Nina.

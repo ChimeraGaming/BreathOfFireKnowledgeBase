@@ -160774,5 +160774,98 @@
       "Stone Robot"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-gif-day-night",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12332",
+    "title": "Day and night",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/10/Breath-of-Fire-SNES-Day-Night-Cycle-Party-4X-PAR.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "width": 1170,
+    "height": 896,
+    "alt": "リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) stand by a waterfall on the world map while day turns into night and back. The picture moves.",
+    "caption": "リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) stand by a waterfall on the world map while day turns into night and back. The picture moves.",
+    "version": "Super Famicom or SNES version; the gallery does not say which",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "ニーナ",
+      "Nina",
+      "ギリアム",
+      "Bo",
+      "ダンク",
+      "Karn"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-gif-d-dash",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51232",
+    "title": "D-Dash",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-D-Dash-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) runs down a dark passage with D-ダッシュ (D-Dash), and the map at the lower right moves along. The picture moves.",
+    "caption": "リュウ (Ryu) runs down a dark passage with D-ダッシュ (D-Dash), and the map at the lower right moves along. The picture moves.",
+    "version": "PlayStation 2 version; region not stated",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "D-ダッシュ",
+      "D-Dash"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-gif-d-dive",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51235",
+    "title": "D-Dive",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Ryu-D-Dive-1-2-Smaller.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) turns into a dragon with D-Dive. The picture moves and ends in bright white.",
+    "caption": "リュウ (Ryu) turns into a dragon with D-Dive. The picture moves and ends in bright white.",
+    "version": "PlayStation 2 version; region not stated",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "D-Dive"
+    ],
+    "language": "none"
   }
 ]

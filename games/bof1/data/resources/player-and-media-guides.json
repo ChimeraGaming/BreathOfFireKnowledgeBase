@@ -3114,5 +3114,36 @@
     "evidence": [
       "https://www.honestgamers.com/8016/snes/breath-of-fire/review.html"
     ]
+  },
+  {
+    "id": "bof1-dragnier-gifs",
+    "name": "Breath of Fire GIFs",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "category": "Community reference",
+    "versions": [
+      "Super Famicom",
+      "SNES"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "A gallery of moving pictures made from the game, among them the title screen, the party on the map, battles, fishing and Nina in a waterfall.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The page lets everyone use the GIFs and asks for credit or a link back. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "limitations": [
+      "Two of the full pictures were opened. The contents are named from the titles in the gallery. The files are large, 8 MB and more."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/"
+    ]
   }
 ]

@@ -2151,5 +2151,35 @@
     "evidence": [
       "https://ameblo.jp/outi-asobi/entry-12766058784.html"
     ]
+  },
+  {
+    "id": "bof5-dragnier-gifs",
+    "name": "Breath of Fire V: Dragon Quarter GIFs",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "canonicalUrl": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "category": "Community reference",
+    "versions": [
+      "PlayStation 2"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A gallery of moving pictures made from the game, among them the title screen, D-Dive, D-Dash, D-Charge, the D-Counter at 100% and the sky outside LowSector.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The page lets everyone use the GIFs and asks for credit or a link back. Game images belong to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "limitations": [
+      "Two of the full pictures were opened. The contents are named from the titles in the gallery. The files are large, 8 MB and more."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/"
+    ]
   }
 ]
