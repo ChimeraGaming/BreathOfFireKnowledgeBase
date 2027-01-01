@@ -482,4 +482,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 They take her with them to ask for a ransom. リュウ breaks the door open and catches up with them on the stairs. In the playthrough he wins with the skill Influence, which makes サント (Sunder) attack his own brother. After the fight ニーナ joins. For the fight see [Bosses](../enemies/bosses.md). [diary day 4](https://labyrinthwalk.no-mania.com/Entry/751/), [diary part 1](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [playthrough part 7](https://lparchive.org/Breath-of-Fire-III/Update%2007/).
 
-[Part 1](journey.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

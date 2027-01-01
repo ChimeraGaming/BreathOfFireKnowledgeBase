@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.70 - 2027-01-01
+
+- Added the third part of the journey of III: the flight from Genmel, the lift of Mt. Boumore, Momo and the rocket in her tower, the Plant, the mutant and the naming of Peco.
+- It has 48 pictures, 24 scenes in Japanese and English each.
+- Corrected the Japanese name of Maekyss Gorge to メーカース峡谷, as on the map of the game.
+
 ## 0.3.69 - 2027-01-01
 
 - Added the second part of the journey of III: the break-in at McNeil Manor, the burning house, the brothers Balio and Sunder, Mt. Myrneg and the meeting with Nina in Wyndia.

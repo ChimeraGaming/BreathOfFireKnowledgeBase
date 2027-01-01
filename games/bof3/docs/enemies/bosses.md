@@ -323,9 +323,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-boss-stallion -->
 
 <!-- illustration:bof3-botaoka-boss-stallion -->
-![スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース渓谷 (Maekyss Gorge). ガーランド is down.](https://assets.st-note.com/img/1770534545-xsfciNdMIZRTHeAvCoBzlOb1.png?width=1200)
+![スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース峡谷 (Maekyss Gorge). ガーランド is down.](https://assets.st-note.com/img/1770534545-xsfciNdMIZRTHeAvCoBzlOb1.png?width=1200)
 
-*スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース渓谷 (Maekyss Gorge). ガーランド is down.*
+*スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース峡谷 (Maekyss Gorge). ガーランド is down.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-botaoka-boss-stallion -->
@@ -747,7 +747,7 @@ Source: [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.kyouteki.htm).
 | Wyndia | ウインディア |
 | Dump | ゴミ捨て場 |
 | Genmel | 闘都 |
-| Maekyss Gorge | メーカース渓谷 |
+| Maekyss Gorge | メーカース峡谷 |
 | Rhapala | ラパラ |
 | Lighthouse | 灯台 |
 | Faerie village | 妖精の村 |
