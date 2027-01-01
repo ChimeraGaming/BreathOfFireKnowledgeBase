@@ -1,5 +1,7 @@
 # [40300] Game Versions
 
+[How the Game Was Made](making-of.md) tells what the staff planned, changed and left out.
+
 [Official release history](history.md) distinguishes Japanese original dates from the GOG and Steam edition launches.
 
 PlayStation and Windows releases need separate records. A shared game title or save filename does not establish identical executables, assets or patch compatibility.

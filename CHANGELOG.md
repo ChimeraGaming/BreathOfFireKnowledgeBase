@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.164 - 2027-01-01
+
+- Breath of Fire IV: a page on how the game was made, from the staff interview in the official art book, with a sketch of リュウ (Ryu) by Tatsuya Yoshikawa.
+
 ## 0.3.163 - 2027-01-01
 
 - More official art: ten pieces for Breath of Fire IV, among them design sheets of リュウ (Ryu), ニーナ (Nina), the imperial soldiers and a dragon, and two for Breath of Fire V.

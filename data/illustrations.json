@@ -121306,6 +121306,342 @@
     "scene": "bof4-journey-scrap"
   },
   {
+    "id": "bof4-making-plains",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40335",
+    "title": "Ryu rides across the Golden Plains",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/51-Breath_of_Fire_IV_01002.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu rides the whelk across the Golden Plains.",
+    "caption": "Ryu rides the whelk across the Golden Plains.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Whelk",
+      "Golden Plains"
+    ],
+    "language": "english",
+    "scene": "bof4-making-plains"
+  },
+  {
+    "id": "bof4-making-plains-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40335",
+    "title": "リュウ rides across 黄金平野",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcFephZapyVwz8aYna8_8LNq7PspYQ2ozuWFlBfzD-tLm7Afdjy2pea1dVMnN3nrqsUQsiQg66Yh23pyUNeWksXowEmV8yihs2WcNlsIlfciansngQX2l4pjD2n5Vo_UW_lYpguc8tB439/s800/BoF4-057.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-11.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu) rides the オーム (whelk) across 黄金平野 (the Golden Plains).",
+    "caption": "リュウ (Ryu) rides the オーム (whelk) across 黄金平野 (the Golden Plains).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "オーム",
+      "黄金平野"
+    ],
+    "language": "japanese",
+    "scene": "bof4-making-plains"
+  },
+  {
+    "id": "bof4-making-joh",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40333",
+    "title": "Joh",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/64-Breath_of_Fire_IV_00337.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rasso calls Joh up around Nina in the tavern in Sarai.",
+    "caption": "Rasso calls Joh up around Nina in the tavern in Sarai.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Joh",
+      "Rasso",
+      "Nina",
+      "Sarai"
+    ],
+    "language": "english",
+    "scene": "bof4-making-joh"
+  },
+  {
+    "id": "bof4-making-joh-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40333",
+    "title": "ジョ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8E1mKD8CcjcqbfDBbfBMtqbyHvMUgdm1aYL2H7k5LwiPoH_xF0eV1GHajl0zi1dxgIlcNa3L-YYcYr-s1tPai9zBOOQeR9B-CJX5muzBvnlTll3_0jRrGQ9h9rz5RFP5_gwAIdc8cePYy/s800/BoF4-017.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-5.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラッソ (Rasso) tells ジョ (Joh) to capture ニーナ (Nina) in the tavern in サライの町 (Sarai).",
+    "caption": "ラッソ (Rasso) tells ジョ (Joh) to capture ニーナ (Nina) in the tavern in サライの町 (Sarai).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "ジョ",
+      "ラッソ",
+      "ニーナ",
+      "サライの町"
+    ],
+    "language": "japanese",
+    "scene": "bof4-making-joh"
+  },
+  {
+    "id": "bof4-making-fantam",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40333",
+    "title": "Fantam",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/32-Breath_of_Fire_IV_01075.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fantam drops into the clearing in the Land of Dreams after its sons are beaten.",
+    "caption": "Fantam drops into the clearing in the Land of Dreams after its sons are beaten.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Fantam",
+      "Land of Dreams",
+      "ムンマ"
+    ],
+    "language": "english",
+    "scene": "bof4-making-fantam"
+  },
+  {
+    "id": "bof4-making-fantam-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40333",
+    "title": "ムンマ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG2eZoSPwgiN7MObMJK-GUEkB4la_5aK1NOWLEUCtK0wIRxoEBltWqCGX9Oa_3n4fvPUV2k18ZGpeXgad39r6WgipYN6LmJ9Joc4Ofd4YRKxJxrBGpEOBNShjZcD8K-gPUqstUAfo-MYUh/s800/BoF4-063.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-11.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.",
+    "caption": "ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "ムンマ",
+      "マスター",
+      "ニーナ",
+      "リュウ",
+      "夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof4-making-fantam"
+  },
+  {
+    "id": "bof4-making-infini",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40332",
+    "title": "Infini",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2051/60-Breath_of_Fire_IV_02762.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2051/",
+    "width": 640,
+    "height": 480,
+    "alt": "Infini rises above the gate after Ryu and Fou-Lu become one.",
+    "caption": "Infini rises above the gate after Ryu and Fou-Lu become one.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Infini"
+    ],
+    "language": "english",
+    "scene": "bof4-making-infini"
+  },
+  {
+    "id": "bof4-making-infini-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40332",
+    "title": "アンフィニ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidIbxQn00NMG-x7CEuiplKLYwmzwcTv8nq8vjgfBZ5pfHCol6pslFeD-NtGMQ7ufo4IpWEE9ZMNu3AJSLmPh1wRd09LJ_s5P7y18Nyso-jKLIHH2TXiuKxHGS9BmcRGS_UyVy0Avo7E2Md/s800/BoF4-147.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-25.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The player controls アンフィニ (Infini), with 9999 HP and 999 AP. The enemies are ニーナ (Nina), クレイ (Cray), サイアス (Scias), アースラ (Ursula) and マスター (Ershin).",
+    "caption": "The player controls アンフィニ (Infini), with 9999 HP and 999 AP. The enemies are ニーナ (Nina), クレイ (Cray), サイアス (Scias), アースラ (Ursula) and マスター (Ershin).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "アンフィニ",
+      "ニーナ",
+      "クレイ",
+      "サイアス",
+      "アースラ",
+      "マスター"
+    ],
+    "language": "japanese",
+    "scene": "bof4-making-infini"
+  },
+  {
+    "id": "bof4-making-deis",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40332",
+    "title": "Deis is free",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/45-Breath_of_Fire_IV_01353.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/",
+    "width": 640,
+    "height": 480,
+    "alt": "The crystal around Deis breaks in front of Ryu, Nina and Cray, inside the mind of Ershin.",
+    "caption": "The crystal around Deis breaks in front of Ryu, Nina and Cray, inside the mind of Ershin.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Deis",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Crystal"
+    ],
+    "language": "english",
+    "scene": "bof4-making-deis"
+  },
+  {
+    "id": "bof4-making-deis-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40332",
+    "title": "ディース is free",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibEk0Kfos2oa1RnsnDN9oggCWFeQYqxbpOMLfr-3TEU4-6Ha7pNcnZBjv_HB0fVII_jwrYkGqXOO97RwAPR8JMStQ-KjfkqVEQ7IWtiuryNBWGhGvBhYZrflusuWdyhC33RD4FgNb8oP9d/s800/BoF4-075.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-14.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ディース (Deis) asks リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) to find a みこ (medium) for her, inside the mind of マスター (Ershin).",
+    "caption": "ディース (Deis) asks リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) to find a みこ (medium) for her, inside the mind of マスター (Ershin).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ディース",
+      "リュウ",
+      "ニーナ",
+      "クレイ",
+      "みこ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-making-deis"
+  },
+  {
+    "id": "bof4-making-ryu-sketch",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40330",
+    "title": "Sketch of Ryu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-Utsurowazaru-Mono-Development-Staff-Interview-Ryu-Sketch.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/",
+    "width": 325,
+    "height": 417,
+    "alt": "Sketch of リュウ (Ryu) by 吉川達哉 (Tatsuya Yoshikawa), from the staff interview in the official art book of 2000.",
+    "caption": "Sketch of リュウ (Ryu) by 吉川達哉 (Tatsuya Yoshikawa), from the staff interview in the official art book of 2000.",
+    "version": "Official art book, September 14, 2000",
+    "credit": "Capcom (game artwork); Tatsuya Yoshikawa (artist); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof4-level-abbess",
     "gameId": "bof4",
     "file": "games/bof4/docs/playing/index.md",
