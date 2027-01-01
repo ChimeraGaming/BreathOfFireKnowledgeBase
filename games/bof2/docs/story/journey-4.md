@@ -22,6 +22,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2065/).
 <!-- /illustration:bof2-journey-spoona -->
 
+<!-- illustration:bof2-kiroe-240929-2-japanese -->
+![A sign on the map after the valley of fog asks if the reader can see ガンツ (Guntz) in the east.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929174123.jpg)
+
+*A sign on the map after the valley of fog asks if the reader can see ガンツ (Guntz) in the east.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
+<!-- /illustration:bof2-kiroe-240929-2-japanese -->
+
 The fan translation calls it Heaven Tower. The party has three minutes under water there, and pockets of air start the time again. スプーナ made the fog because she had nothing better to do. She is one of the shamans who can join with the party in 共同体 (TownShip). [diary entry of 2024-09-29](https://kiroe.hatenablog.com/entry/2024/09/29/184401), [playthrough part 65](https://lparchive.org/Breath-of-Fire-II/Update%2065/), [playthrough part 66](https://lparchive.org/Breath-of-Fire-II/Update%2066/).
 
 ## [22452] ファマ村 (FarmTown)
@@ -139,6 +147,30 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2067/).
 <!-- /illustration:bof2-journey-sowing -->
+
+<!-- illustration:bof2-kiroe-240929-10-japanese -->
+![In 共同体 (TownShip), タペタ (Jean) wonders who is stronger, デイジイ or his own sister ペタペ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929175039.jpg)
+
+*In 共同体 (TownShip), タペタ (Jean) wonders who is stronger, デイジイ or his own sister ペタペ.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
+<!-- /illustration:bof2-kiroe-240929-10-japanese -->
+
+<!-- illustration:bof2-kiroe-240929-11-japanese -->
+![In 共同体 (TownShip), ボッシュ (Bow) says that he would not mind having a mother like デイジイ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929175033.jpg)
+
+*In 共同体 (TownShip), ボッシュ (Bow) says that he would not mind having a mother like デイジイ.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
+<!-- /illustration:bof2-kiroe-240929-11-japanese -->
+
+<!-- illustration:bof2-kiroe-240929-13-japanese -->
+![リンプー (Katt) remembers in 共同体 (TownShip) that リュウ (Ryu) had no mother either.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929175043.jpg)
+
+*リンプー (Katt) remembers in 共同体 (TownShip) that リュウ (Ryu) had no mother either.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
+<!-- /illustration:bof2-kiroe-240929-13-japanese -->
 
 She makes the party clear a field of weeds, stones and stumps. Each of them is a fight. They do nothing to the party, except one stone in the upper right corner, which is a real boss. [diary entry of 2024-09-29](https://kiroe.hatenablog.com/entry/2024/09/29/184401), [playthrough part 67](https://lparchive.org/Breath-of-Fire-II/Update%2067/).
 
@@ -629,6 +661,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2075/).
 <!-- /illustration:bof2-journey-nomoney -->
+
+<!-- illustration:bof2-kiroe-241215-10-japanese -->
+![リンプー (Katt) tells リュウ (Ryu) that she has now seen another フーレン for the first time. The other one is ティガ (Tiga).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155953.jpg)
+
+*リンプー (Katt) tells リュウ (Ryu) that she has now seen another フーレン for the first time. The other one is ティガ (Tiga).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
+<!-- /illustration:bof2-kiroe-241215-10-japanese -->
 
 They want to attack the 大教会 but have no money. Their sponsor went to the tomb of the thieves and has not come back, so the party goes to look. [diary entry of 2024-12-15](https://kiroe.hatenablog.com/entry/2024/12/15/164646), [playthrough part 75](https://lparchive.org/Breath-of-Fire-II/Update%2075/).
 

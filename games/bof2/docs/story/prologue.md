@@ -22,11 +22,35 @@ Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Ca
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 <!-- /illustration:bof2-prologue-village -->
 
+<!-- illustration:bof2-kiroe-240707-3-japanese -->
+![ガナー (Ganer) tells his son リュウ (Ryu) in the church of ゲイト村 (Gate) that ユア has gone off again. He wonders if she dislikes her nap.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205009.jpg)
+
+*ガナー (Ganer) tells his son リュウ (Ryu) in the church of ゲイト村 (Gate) that ユア has gone off again. He wonders if she dislikes her nap.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-3-japanese -->
+
+<!-- illustration:bof2-kiroe-240707-4-japanese -->
+![Somebody in a toilet of ゲイト村 (Gate) tells リュウ (Ryu) not to walk into the toilets of other people.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707204957.jpg)
+
+*Somebody in a toilet of ゲイト村 (Gate) tells リュウ (Ryu) not to walk into the toilets of other people.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-4-japanese -->
+
 ユア has run away from her nap, and ガナー sends リュウ to find her. The villagers say that she often plays at the mountain behind the village, near the big dragon. They also say that a dragon saved the village when monsters came a few years ago, and that リュウ lost his mother then. [diary of junkjunkgame, part 1](https://ameblo.jp/junkjunkgame/entry-12284011556.html), [playthrough part 1](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 
 ## [22413] The dragon behind the village
 
 ユア sleeps beside the dragon, and a monster comes out of the field.
+
+<!-- illustration:bof2-kiroe-240707-5-japanese -->
+![リュウ (Ryu) as a child on the path behind ゲイト村 (Gate), where the game takes on its colors.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205012.jpg)
+
+*リュウ (Ryu) as a child on the path behind ゲイト村 (Gate), where the game takes on its colors.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-5-japanese -->
 
 <!-- illustration:bof2-prologue-gonghead-japanese -->
 ![ガンヘッド (Gonghead) fights the child リュウ (Ryu) in the field behind ゲイト村 (Gate), until ガナー (Ganer) warns him.](https://stat.ameba.jp/user_images/20140923/13/pu2014/e6/c7/p/o0360024013075612449.png)
@@ -98,6 +122,14 @@ Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Ca
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 <!-- /illustration:bof2-prologue-stranger -->
 
+<!-- illustration:bof2-kiroe-240707-6-japanese -->
+![A man in ゲイト村 (Gate) does not know the child リュウ (Ryu) any more and asks where he has come from.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205017.jpg)
+
+*A man in ゲイト村 (Gate) does not know the child リュウ (Ryu) any more and asks where he has come from.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-6-japanese -->
+
 <!-- illustration:bof2-erio-01-22-japanese -->
 ![The new priest in the church of ゲイト村 (Gate) says that the church does not turn away a poor child like リュウ (Ryu), even if he should be a thief.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure022.jpg)
 
@@ -114,6 +146,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
 <!-- /illustration:bof2-erio-01-25-japanese -->
 
+<!-- illustration:bof2-kiroe-240707-7-japanese -->
+![ボッシュ (Bow) tells the child リュウ (Ryu) at night that the two of them should steal in some big town until they are rich. He calls him partner.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707204948.jpg)
+
+*ボッシュ (Bow) tells the child リュウ (Ryu) at night that the two of them should steal in some big town until they are rich. He calls him partner.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-7-japanese -->
+
 Another priest, ハルク, now leads the church and says that it is the church of エバ. He lets リュウ sleep there as an orphan. In the night リュウ meets ボッシュ (Bow), a young thief, and the two run away together. [diary of junkjunkgame, part 1](https://ameblo.jp/junkjunkgame/entry-12284011556.html), [playthrough part 1](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 
 ## [22415] The cave
@@ -127,6 +167,14 @@ Rain drives the two children into a cave, where they follow the tail of somethin
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
 <!-- /illustration:bof2-erio-01-26-japanese -->
+
+<!-- illustration:bof2-kiroe-240707-8-japanese -->
+![バルバロイ (Barubary) asks the child リュウ (Ryu) if he is the 使命の子, the words in the title of the game, and wants to see it for himself.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707204954.jpg)
+
+*バルバロイ (Barubary) asks the child リュウ (Ryu) if he is the 使命の子, the words in the title of the game, and wants to see it for himself.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-8-japanese -->
 
 <!-- illustration:bof2-prologue-cave-japanese -->
 ![バルバロイ (Barubary) fights the child リュウ (Ryu) in the イーの洞窟. The player named the hero じゃんく.](https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/b9/f7/j/o0854048013961376523.jpg)
@@ -151,6 +199,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
 <!-- /illustration:bof2-erio-01-33-japanese -->
+
+<!-- illustration:bof2-kiroe-240707-10-japanese -->
+![The title of the game appears after the scene in the cave. The story goes on ten years later.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205000.jpg)
+
+*The title of the game appears after the scene in the cave. The story goes on ten years later.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-10-japanese -->
 
 It belongs to the demon バルバロイ (Barubary). He throws ボッシュ (Bow) aside, calls リュウ (Ryu) the child of destiny and beats him. In the playthrough there is no way to win. He waits again [at the end of the story](journey-6.md). pu2014 calls the cave イーの洞窟. [diary of pu2014, part 2](https://ameblo.jp/pu2014/entry-11927929324.html), [diary of junkjunkgame, part 1](https://ameblo.jp/junkjunkgame/entry-12284011556.html), [playthrough part 1](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 

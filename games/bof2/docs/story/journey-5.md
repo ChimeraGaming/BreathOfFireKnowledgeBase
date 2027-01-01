@@ -322,6 +322,14 @@ Only the three eyes should be hit in this fight, because the old man can be save
 
 The villagers of ゲイト村 believe that the dragon behind the village kills the forest, and want to blow it up.
 
+<!-- illustration:bof2-kiroe-250721-4-japanese -->
+![ランド (Rand) says in 共同体 (TownShip) that by now he is ready for anything. ディース (Bleu) and アスパー (Spar) stand on the left.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170042.jpg)
+
+*ランド (Rand) says in 共同体 (TownShip) that by now he is ready for anything. ディース (Bleu) and アスパー (Spar) stand on the left.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
+<!-- /illustration:bof2-kiroe-250721-4-japanese -->
+
 <!-- illustration:bof2-journey-foretold-japanese -->
 ![A man at the claw of the dragon behind ゲイト村 (Gate) says that they are laying bombs because the priest told them to destroy it.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170021.jpg)
 
@@ -477,6 +485,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2086/).
 <!-- /illustration:bof2-journey-waitorfight -->
+
+<!-- illustration:bof2-kiroe-250721-14-japanese -->
+![アスパー (Spar) tells リュウ (Ryu) in 共同体 (TownShip) that he too will notice something after the last battle.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165940.jpg)
+
+*アスパー (Spar) tells リュウ (Ryu) in 共同体 (TownShip) that he too will notice something after the last battle.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
+<!-- /illustration:bof2-kiroe-250721-14-japanese -->
 
 Whoever waits sees the first ending: the evil god breaks out on his own, and the world is lost. The writer of the diary calls it nothing more than a game over. [diary entry of 2025-07-21](https://kiroe.hatenablog.com/entry/2025/07/21/172248), [playthrough part 86](https://lparchive.org/Breath-of-Fire-II/Update%2086/).
 

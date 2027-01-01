@@ -388,6 +388,14 @@ Picture of the Game Boy Advance version, shown in a playthrough. Capcom (artwork
 Picture of the Game Boy Advance version, shown in a playthrough. Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2097/).
 <!-- /illustration:bof2-art-gba-end-good -->
 
+<!-- illustration:bof2-kiroe-240707-1-japanese -->
+![Whoever waits at the title screen of the Game Boy Advance version sees a card for every hero but ディース (Bleu). This one says that リュウ (Ryu) is 16, was born on May 1 and is 167 cm tall.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205006.jpg)
+
+*Whoever waits at the title screen of the Game Boy Advance version sees a card for every hero but ディース (Bleu). This one says that リュウ (Ryu) is 16, was born on May 1 and is 167 cm tall.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-1-japanese -->
+
 The full pictures appear in the story, two of them at the end. Which one the player sees depends on the ending. See [The Journey, Part 6](../story/journey-6.md). [playthrough part 97](https://lparchive.org/Breath-of-Fire-II/Update%2097/).
 
 ## [21017] Larger pictures

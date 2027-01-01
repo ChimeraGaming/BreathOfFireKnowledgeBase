@@ -20,6 +20,14 @@ Japanese Super Famicom cartridge, photographed for a 2014 article. Capcom (game 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記01\_始める前に). [Source](https://ameblo.jp/pu2014/entry-11928931531.html).
 <!-- /illustration:bof2-pu2014-31531-00-japanese -->
 
+<!-- illustration:bof2-kiroe-240707-0-japanese -->
+![The Japanese Game Boy Advance cartridge of ブレス オブ ファイアII on a white handheld, next to two Japanese guide books.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205003.jpg)
+
+*The Japanese Game Boy Advance cartridge of ブレス オブ ファイアII on a white handheld, next to two Japanese guide books.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-0-japanese -->
+
 | Market and platform | Publisher-reported date |
 | --- | --- |
 | Japan, Super Famicom | 1994-12-02 |

@@ -322,6 +322,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
 <!-- /illustration:bof2-pu2014-89422-01-japanese -->
 
+<!-- illustration:bof2-kiroe-240815-8-japanese -->
+![パティ (Patty) gives her name as かいとうパティ, the phantom thief, and asks リュウ (Ryu) and ボッシュ (Bow) never to call her パー子.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163253.jpg)
+
+*パティ (Patty) gives her name as かいとうパティ, the phantom thief, and asks リュウ (Ryu) and ボッシュ (Bow) never to call her パー子.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
+<!-- /illustration:bof2-kiroe-240815-8-japanese -->
+
 The party fetches the ingredients from under the castle: a giant cockroach, a worm and the 金バエ (GoldFly). The head cook has been won over by the false prince, and in the end the party has to fight him. His real form is クワドラ (Kuwadora). He tries to blow up the castle, but タペタ explains that the self-destruct device was a lie to keep thieves away. Behind it stands the ソルブレイド (SoleSD). Then タペタ (Jean) joins again. For the contest itself see [料理勝負](index.md), and for the fights see [Bosses](../playing/bosses.md). [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [diary entry of 2024-08-15](https://kiroe.hatenablog.com/entry/2024/08/15/164633), [playthrough part 30](https://lparchive.org/Breath-of-Fire-II/Update%2030/), [playthrough part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [playthrough part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/), [playthrough part 33](https://lparchive.org/Breath-of-Fire-II/Update%2033/), [playthrough part 34](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 
 ## [22434] The house of トラウト (Trout)
@@ -335,6 +343,14 @@ The party brings パティ (Patty) to トラウト, and the name of ボッシュ
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記07\_真犯人確保). [Source](https://ameblo.jp/pu2014/entry-11930848489.html).
 <!-- /illustration:bof2-pu2014-48489-13-japanese -->
+
+<!-- illustration:bof2-kiroe-240818-1-japanese -->
+![ボッシュ (Bow) tells リュウ (Ryu) that he wants to be of use to him, before the two go to the house of トラウト (Trout).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164815.jpg)
+
+*ボッシュ (Bow) tells リュウ (Ryu) that he wants to be of use to him, before the two go to the house of トラウト (Trout).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-kiroe-240818-1-japanese -->
 
 <!-- illustration:bof2-journey-kilgore-japanese -->
 ![キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164829.jpg)
@@ -383,6 +399,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
 <!-- /illustration:bof2-journey-mansion -->
+
+<!-- illustration:bof2-kiroe-240818-2-japanese -->
+![The menu in the house of トラウト (Trout). Only リュウ (Ryu), at level 23, and ボッシュ (Bow), at level 14, are there.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164824.jpg)
+
+*The menu in the house of トラウト (Trout). Only リュウ (Ryu), at level 23, and ボッシュ (Bow), at level 14, are there.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-kiroe-240818-2-japanese -->
 
 <!-- illustration:bof2-journey-prisoner-japanese -->
 ![A prisoner under the house of トラウト (Trout) says that the man took his くじらまんじゅう from him and locked him up.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164807.jpg)

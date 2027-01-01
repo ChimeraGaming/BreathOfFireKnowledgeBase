@@ -213,6 +213,22 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
 <!-- /illustration:bof2-secret-35-050 -->
 
+<!-- illustration:bof2-kiroe-240915-0-japanese -->
+![In the castle of 音楽の国 (Tunlan), エル offers to guard 共同体 (TownShip). The answers are 頼む (yes, please) and おことわり (no).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164345.jpg)
+
+*In the castle of 音楽の国 (Tunlan), エル offers to guard 共同体 (TownShip). The answers are 頼む (yes, please) and おことわり (no).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/15/165841).
+<!-- /illustration:bof2-kiroe-240915-0-japanese -->
+
+<!-- illustration:bof2-kiroe-250907-0-japanese -->
+![ステン (Sten) wants to talk to エル alone and asks the others to wait outside.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154712.jpg)
+
+*ステン (Sten) wants to talk to エル alone and asks the others to wait outside.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
+<!-- /illustration:bof2-kiroe-250907-0-japanese -->
+
 | House | Who | Found in | What they do |
 | --- | --- | --- | --- |
 | 1 | ヘッケラー (Heckler) | House near the Ranger guild, モトの町 (HomeTown) | Fire weapons |

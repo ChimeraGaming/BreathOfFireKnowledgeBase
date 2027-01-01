@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.137 - 2027-01-01
+
+- Added 21 pictures of the Japanese Game Boy Advance version to Breath of Fire II, most of them from the opening and the talks in TownShip.
+
 ## 0.3.136 - 2027-01-01
 
 - Added 33 pictures of the Japanese PSP version to Breath of Fire III, among them its title screen.
