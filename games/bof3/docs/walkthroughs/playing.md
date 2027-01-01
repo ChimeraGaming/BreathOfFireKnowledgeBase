@@ -173,6 +173,38 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-26.html).
 <!-- /illustration:bof3-play-bais -->
 
+<!-- illustration:bof3-pu2014-64467-00-japanese -->
+![レイ (Rei) finds ラング (Lang) behind a grave in the royal tomb of ウインディア (Wyndia).](https://stat.ameba.jp/user_images/20140831/02/pu2014/46/23/j/t02200125_0480027213051613439.jpg)
+
+*レイ (Rei) finds ラング (Lang) behind a grave in the royal tomb of ウインディア (Wyndia).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-00-japanese -->
+
+<!-- illustration:bof3-pu2014-64467-02-japanese -->
+![レイ (Rei) and モモ (Momo) find バイス (Bais) in ダウナ鉱山 (Dauna Mine), past the place where the crane hit リュウ (Ryu) at the start of the game.](https://stat.ameba.jp/user_images/20140831/02/pu2014/16/61/j/t02200125_0480027213051613441.jpg)
+
+*レイ (Rei) and モモ (Momo) find バイス (Bais) in ダウナ鉱山 (Dauna Mine), past the place where the crane hit リュウ (Ryu) at the start of the game.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-02-japanese -->
+
+<!-- illustration:bof3-pu2014-64467-03-japanese -->
+![リー (Lee) has been found behind the wall at the 関所 (Checkpoint). リュウ (Ryu) stands there beside two guards.](https://stat.ameba.jp/user_images/20140831/02/pu2014/51/a8/j/t02200125_0480027213051613442.jpg)
+
+*リー (Lee) has been found behind the wall at the 関所 (Checkpoint). リュウ (Ryu) stands there beside two guards.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-03-japanese -->
+
+<!-- illustration:bof3-pu2014-64467-06-japanese -->
+![ウィン (Wynn) has been found behind a house in Junk Town, and says how exciting it was.](https://stat.ameba.jp/user_images/20140831/02/pu2014/85/aa/j/t02200125_0480027213051613541.jpg)
+
+*ウィン (Wynn) has been found behind a house in Junk Town, and says how exciting it was.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-06-japanese -->
+
 | Master | Hiding place | Source |
 | --- | --- | --- |
 | Lang (ラング) | Behind a gravestone in the small graveyard at the end of the Wyndia Catacombs | [part 26](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-26.html) |

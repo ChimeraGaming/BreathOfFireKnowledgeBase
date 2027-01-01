@@ -353,6 +353,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 <!-- /illustration:bof3-monster-13-101 -->
 
+<!-- illustration:bof3-pu2014-44187-00-japanese -->
+![ガーランド (Garr), リュウ (Ryu) and モモ (Momo) fight a ソウルハンター (Phantom) in 天使の塔 (Angel Tower). モモ has no HP left.](https://stat.ameba.jp/user_images/20160504/15/pu2014/0a/84/j/o0620035113636706625.jpg)
+
+*ガーランド (Garr), リュウ (Ryu) and モモ (Momo) fight a ソウルハンター (Phantom) in 天使の塔 (Angel Tower). モモ has no HP left.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止05). [Source](https://ameblo.jp/pu2014/entry-12156844187.html).
+<!-- /illustration:bof3-pu2014-44187-00-japanese -->
+
 | Japanese | English | Place | HP | EXP | Zenny | Weak to | Items | Skills |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |
 | トリックスター | Tricker | 天使の塔 (Angel Tower) | 100 | 70 | 120 |  | 宝石 (Gems), とうぞくのナイフ (ThievesKnife) | めつぶし (Blind), とびげり (Flying Kick) |

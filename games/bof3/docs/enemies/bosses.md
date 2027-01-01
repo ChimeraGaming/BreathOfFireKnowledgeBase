@@ -150,6 +150,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-botaoka-boss-amalgam -->
 
+<!-- illustration:bof3-pu2014-84063-02-japanese -->
+![ヒヨちゃん (Rocky) is hit by 必殺の炎 (Firecracker). Only ティーポ (Teepo) has more than 1 HP left. レイ (Rei) and リュウ (Ryu) are with him.](https://stat.ameba.jp/user_images/20160502/22/pu2014/a6/60/j/o0620035113635183988.jpg)
+
+*ヒヨちゃん (Rocky) is hit by 必殺の炎 (Firecracker). Only ティーポ (Teepo) has more than 1 HP left. レイ (Rei) and リュウ (Ryu) are with him.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止02). [Source](https://ameblo.jp/pu2014/entry-12156284063.html).
+<!-- /illustration:bof3-pu2014-84063-02-japanese -->
+
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nue (ぬえ) | Cabin on Mt. Glaus | 140 | 95 | 20 | Power Food |  |  | [part 4](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html) |

@@ -5039,6 +5039,30 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: アースラ (Ursula) at level 50 | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html) |
 | Breath of Fire IV: サイアス (Scias) frees アースラ (Ursula) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
 | Breath of Fire IV: The house in アスタナ (Astana) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html) |
+| Breath of Fire III: ラング (Lang) behind a grave | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html) |
+| Breath of Fire III: バイス (Bais) in ダウナ鉱山 (Dauna Mine) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html) |
+| Breath of Fire III: リー (Lee) at the 関所 (Checkpoint) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html) |
+| Breath of Fire III: ウィン (Wynn) in Junk Town | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html) |
+| Breath of Fire III: ゴーストバスター (Ghostbuster) from the faerie explorers | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html) |
+| Breath of Fire III: フレイムスピア (Flame Spear) after a battle | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html) |
+| Breath of Fire III: マグマのよろい (Magma Armor) after a battle | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html) |
+| Breath of Fire III: The way to the ジゲンハット (Artemis' Cap) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_竜変身禁止03). [Source](https://ameblo.jp/pu2014/entry-12156658411.html) |
+| Breath of Fire III: The room of the たくみのさお (Spanner) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html) |
+| Breath of Fire III: A しずく (Croc Tear) by the water | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記01\_幼年期ぬえ撃退まで). [Source](https://ameblo.jp/pu2014/entry-11912823601.html) |
+| Breath of Fire III: The チーズ (Cheese) in ウインディア城 (Wyndia Castle) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記04\_幼年期家出まで). [Source](https://ameblo.jp/pu2014/entry-11914738155.html) |
+| Breath of Fire III: The wallet and the egg | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html) |
+| Breath of Fire III: The merchant with the マニーロのチラシ (Flier) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_竜変身禁止03). [Source](https://ameblo.jp/pu2014/entry-12156658411.html) |
+| Breath of Fire III: The raft in タイドパレス (Tidal Caves) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_竜変身禁止07). [Source](https://ameblo.jp/pu2014/entry-12156998932.html) |
+| Breath of Fire III: 必殺の炎 (Firecracker) against ヒヨちゃん (Rocky) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_竜変身禁止02). [Source](https://ameblo.jp/pu2014/entry-12156284063.html) |
+| Breath of Fire III: ソウルハンター (Phantom) in 天使の塔 (Angel Tower) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_竜変身禁止05). [Source](https://ameblo.jp/pu2014/entry-12156844187.html) |
+| Breath of Fire III: ペコロス (Peco) reaches level 18 | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記05\_幼年期かんさい撃退まで). [Source](https://ameblo.jp/pu2014/entry-11917165131.html) |
+| Breath of Fire III: The result of the training with ベイト (Beyd) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記05\_幼年期かんさい撃退まで). [Source](https://ameblo.jp/pu2014/entry-11917165131.html) |
+| Breath of Fire III: Waiting for the lamp in マクニール邸 (McNeil Manor) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_竜変身禁止02). [Source](https://ameblo.jp/pu2014/entry-12156284063.html) |
+| Breath of Fire III: Past the guard without the wallet | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html) |
+| Breath of Fire III: レイ (Rei) comes back to the others | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html) |
+| Breath of Fire III: レイ (Rei) and リュウ (Ryu) at the old house | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記07\_青年期トラさん加入まで). [Source](https://ameblo.jp/pu2014/entry-11917429601.html) |
+| Breath of Fire III: The parts for モモ (Momo) | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記10\_青年期スシに満足まで). [Source](https://ameblo.jp/pu2014/entry-11918089868.html) |
+| Breath of Fire III: The parts that are left | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記10\_青年期スシに満足まで). [Source](https://ameblo.jp/pu2014/entry-11918089868.html) |
 <!-- illustrations:end -->
 
 ## Record details

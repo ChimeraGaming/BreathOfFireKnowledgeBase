@@ -135,6 +135,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記18\_�
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
 <!-- /illustration:bof3-training-58528-3 -->
 
+<!-- illustration:bof3-pu2014-65131-01-japanese -->
+![ペコロス (Peco) reaches level 18 as リュウ (Ryu) is still a child, and gains 62 HP, 20 AP, 25 attack and 31 defense. モモ (Momo) is with them.](https://stat.ameba.jp/user_images/20140830/00/pu2014/aa/c4/j/o0480027213050541254.jpg)
+
+*ペコロス (Peco) reaches level 18 as リュウ (Ryu) is still a child, and gains 62 HP, 20 AP, 25 attack and 31 defense. モモ (Momo) is with them.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記05\_幼年期かんさい撃退まで). [Source](https://ameblo.jp/pu2014/entry-11917165131.html).
+<!-- /illustration:bof3-pu2014-65131-01-japanese -->
+
 - **カザンガン (Vulcan)** on ズブロ火山 (Mt. Zublo) is the author's choice for most of the game. 夢氷撃 (Frost Strike) and weapons of ice make it easy.
 - **グミダイン (GooTitan)** near リヴェット山 (Mt. Levett) falls in one blow to レイ (Rei) as a ワータイガー (Weretiger), alone at the front.
 - **The two アンモナイカ** on the 黒い船 (Black Ship) give a lot of EXP for their strength. ペコロス (Peco) used そうどり (Monopolize) and the party threw リッチマード (Ivory Dice).

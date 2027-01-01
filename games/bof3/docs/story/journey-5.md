@@ -265,6 +265,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2012/).
 <!-- /illustration:bof3-journey-badge -->
 
+<!-- illustration:bof3-pu2014-65131-00-japanese -->
+![ベイト (Beyd) has guarded 28 times, so his defense rises by 28. His HP rise by 3 and his attack by 2.](https://stat.ameba.jp/user_images/20140830/00/pu2014/40/0c/j/o0480027213050541253.jpg)
+
+*ベイト (Beyd) has guarded 28 times, so his defense rises by 28. His HP rise by 3 and his attack by 2.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記05\_幼年期かんさい撃退まで). [Source](https://ameblo.jp/pu2014/entry-11917165131.html).
+<!-- /illustration:bof3-pu2014-65131-00-japanese -->
+
 Each training has 20 turns. HP grow with the damage that ベイト takes, attack with the damage he deals, and defense with the hits he takes while he guards. The sword and armor the party gives him come back later in a better version. In the duel the party can only heal him in secret, when ジグ (Zig) looks away. [diary day 8](https://labyrinthwalk.no-mania.com/Entry/763/), [diary entry of 2017-09-24](https://kiroe.hatenablog.com/entry/2017/09/24/170701), [diary part 1](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [playthrough part 12](https://lparchive.org/Breath-of-Fire-III/Update%2012/).
 
 ## [32484] 灯台 (Lighthouse)

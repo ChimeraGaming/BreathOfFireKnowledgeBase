@@ -108,6 +108,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_�
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 <!-- /illustration:bof3-gear-diana-dress-menu -->
 
+<!-- illustration:bof3-pu2014-64467-05-japanese -->
+![リュウ (Ryu) and レイ (Rei) get 450 zenny and a マグマのよろい (Magma Armor) from カザンガン (Vulcan) on ズブロ火山 (Mt. Zublo).](https://stat.ameba.jp/user_images/20140831/10/pu2014/2b/cb/j/o0480027213051786610.jpg)
+
+*リュウ (Ryu) and レイ (Rei) get 450 zenny and a マグマのよろい (Magma Armor) from カザンガン (Vulcan) on ズブロ火山 (Mt. Zublo).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-05-japanese -->
+
 | Japanese | English | Def | Wt | Who | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | もめんのふく | Clothing | 2 | 3 | all but Peco | 50 | 25 |  | Shops: Faerie Village. Found: Eygnock Road |
@@ -211,6 +219,14 @@ Only ペコロス (Peco) has little to choose from here.
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2022/).
 <!-- /illustration:bof3-gear-silver-tiara -->
+
+<!-- illustration:bof3-pu2014-58411-01-japanese -->
+![モモ (Momo), ニーナ (Nina) and リュウ (Ryu) at the cranes of the ゴミすて場 (Dump). With the cranes set like this, they can reach the ジゲンハット (Artemis' Cap).](https://stat.ameba.jp/user_images/20160503/23/pu2014/1b/75/j/o0620035113636189323.jpg)
+
+*モモ (Momo), ニーナ (Nina) and リュウ (Ryu) at the cranes of the ゴミすて場 (Dump). With the cranes set like this, they can reach the ジゲンハット (Artemis' Cap).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止03). [Source](https://ameblo.jp/pu2014/entry-12156658411.html).
+<!-- /illustration:bof3-pu2014-58411-01-japanese -->
 
 | Japanese | English | Def | Wt | Who | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -316,6 +332,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2004/).
 <!-- /illustration:bof3-gear-wooden-rod -->
+
+<!-- illustration:bof3-pu2014-92937-03-japanese -->
+![モモ (Momo), リュウ (Ryu) and ニーナ (Nina) in the room of 機械墓場 (Steel Grave) that holds the たくみのさお (Spanner). Only モモ (Momo) can open the way in.](https://stat.ameba.jp/user_images/20140906/23/pu2014/38/36/j/o0480027213058678996.jpg)
+
+*モモ (Momo), リュウ (Ryu) and ニーナ (Nina) in the room of 機械墓場 (Steel Grave) that holds the たくみのさお (Spanner). Only モモ (Momo) can open the way in.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-pu2014-92937-03-japanese -->
 
 | Japanese | English | Buy | Sell | Use | Where |
 | --- | --- | --- | --- | --- | --- |

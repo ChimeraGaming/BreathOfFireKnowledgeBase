@@ -114,6 +114,24 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2005/).
 <!-- /illustration:bof3-journey-decoy -->
 
+<!-- illustration:bof3-pu2014-84063-01-japanese -->
+![リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) wait at the foot of the stairs in the garden of マクニール邸 (McNeil Manor) until the lamp at the lower right goes out.](https://stat.ameba.jp/user_images/20160502/01/pu2014/e8/21/g/o0323018113634449081.gif)
+
+*リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) wait at the foot of the stairs in the garden of マクニール邸 (McNeil Manor) until the lamp at the lower right goes out.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止02). [Source](https://ameblo.jp/pu2014/entry-12156284063.html).
+<!-- /illustration:bof3-pu2014-84063-01-japanese -->
+
+<!-- illustration:bof3-pu2014-64531-00-japanese -->
+![レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) walk behind a guard in the garden of マクニール邸 (McNeil Manor). In this way they get through and can keep the wallet.](https://stat.ameba.jp/user_images/20140823/03/pu2014/c2/c8/j/o0480027213043427876.jpg)
+
+*レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) walk behind a guard in the garden of マクニール邸 (McNeil Manor). In this way they get through and can keep the wallet.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html).
+<!-- /illustration:bof3-pu2014-64531-00-japanese -->
+
+One guard lets the three pass if they give him back his wallet. pu2014 keeps it and sneaks through instead: wait at the foot of the stairs until the lamp at the lower right goes out, then walk to the right and do not run. ([diary of pu2014](https://ameblo.jp/pu2014/entry-12156284063.html), [diary of pu2014, part 2](https://ameblo.jp/pu2014/entry-11913864531.html))
+
 They climb in at night through a broken wall. Many guards do not take their work seriously: some take a bribe, and one wants the watchdog gone so that the dog gets the blame. In the chicken coop the three meet ヒヨちゃん (Rocky), a giant chicken, and the loose chickens keep the guards busy. [diary day 3](https://labyrinthwalk.no-mania.com/Entry/750/), [diary entry of 2017-08-17](https://kiroe.hatenablog.com/entry/2017/08/17/220940), [playthrough part 5](https://lparchive.org/Breath-of-Fire-III/Update%2005/).
 
 ## [32452] The ghosts of the マクニール (McNeil) family
@@ -199,6 +217,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
 <!-- /illustration:bof3-journey-amalgam -->
+
+<!-- illustration:bof3-pu2014-64531-02-japanese -->
+![レイ (Rei) jumps across the roof of マクニール邸 (McNeil Manor), and ティーポ (Teepo) is amazed to see him.](https://stat.ameba.jp/user_images/20140823/03/pu2014/a6/db/j/o0480027213043427875.jpg)
+
+*レイ (Rei) jumps across the roof of マクニール邸 (McNeil Manor), and ティーポ (Teepo) is amazed to see him.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html).
+<!-- /illustration:bof3-pu2014-64531-02-japanese -->
 
 Four dead heads of the family attack them: トラスト (Torast), カッセン (Kassen), カルテル (Galtel) and ドクセン (Doksen). On the roof レイ joins them again with a rope. In the bedroom the ghosts come together as コンガーマリト (Amalgam). For these fights see [Bosses](../enemies/bosses.md). [diary day 3](https://labyrinthwalk.no-mania.com/Entry/750/), [diary part 1](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [playthrough part 6](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
 

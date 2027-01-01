@@ -290,6 +290,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 <!-- /illustration:bof3-journey-it-hurts -->
 
+<!-- illustration:bof3-pu2014-29601-00-japanese -->
+![At the old house in シーダの森 (Cedar Woods), レイ (Rei) tells リュウ (Ryu) how it feels to know that he at least is alive and has become strong.](https://stat.ameba.jp/user_images/20140830/16/pu2014/4a/23/j/o0480027213051053703.jpg)
+
+*At the old house in シーダの森 (Cedar Woods), レイ (Rei) tells リュウ (Ryu) how it feels to know that he at least is alive and has become strong.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記07\_青年期トラさん加入まで). [Source](https://ameblo.jp/pu2014/entry-11917429601.html).
+<!-- /illustration:bof3-pu2014-29601-00-japanese -->
+
 There they hear that a wounded tiger has fled into シーダの森 (Cedar Woods). リュウ goes up to the old house alone and finds レイ (Rei). He is the tiger. He thought that リュウ and ティーポ (Teepo) were dead and has hunted the people of the organization ever since. He is glad, but he will not stop. Soon after, ズルスル (Loki) is found beaten up in the village. [diary day 12](https://labyrinthwalk.no-mania.com/Entry/778/), [diary entry of 2017-10-21](https://kiroe.hatenablog.com/entry/2017/10/21/191118), [diary entry of 2017-10-22](https://kiroe.hatenablog.com/entry/2017/10/22/173642), [playthrough part 14](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 
 ## [33115] ニーナ (Nina) has grown up

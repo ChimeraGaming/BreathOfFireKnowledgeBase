@@ -119,6 +119,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-find-16-149 -->
 
+<!-- illustration:bof3-pu2014-98932-00-japanese -->
+![リュウ (Ryu) on the raft in the lowest part of タイドパレス (Tidal Caves). It goes two ways, and this one leads to the 必殺の剣 (Deadly Blade).](https://stat.ameba.jp/user_images/20160505/10/pu2014/ce/55/j/o0620035113637429757.jpg)
+
+*リュウ (Ryu) on the raft in the lowest part of タイドパレス (Tidal Caves). It goes two ways, and this one leads to the 必殺の剣 (Deadly Blade).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止07). [Source](https://ameblo.jp/pu2014/entry-12156998932.html).
+<!-- /illustration:bof3-pu2014-98932-00-japanese -->
+
 | Place | Japanese | English | Where |
 | --- | --- | --- | --- |
 | Below the プラント (Plant) | スキルインク | Skill Ink | Bag in the shade of the silo inside the building. Fully hidden. |

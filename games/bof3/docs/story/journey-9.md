@@ -415,6 +415,22 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
 <!-- /illustration:bof3-journey-zig-captain -->
 
+<!-- illustration:bof3-pu2014-89868-00-japanese -->
+![The list of parts for モモ (Momo) in the broken ship: 16 pieces, from パーツA to パーツH.](https://stat.ameba.jp/user_images/20140831/22/pu2014/aa/39/j/o0480027213052577677.jpg)
+
+*The list of parts for モモ (Momo) in the broken ship: 16 pieces, from パーツA to パーツH.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記10\_青年期スシに満足まで). [Source](https://ameblo.jp/pu2014/entry-11918089868.html).
+<!-- /illustration:bof3-pu2014-89868-00-japanese -->
+
+<!-- illustration:bof3-pu2014-89868-01-japanese -->
+![When モモ (Momo) has all she needs, six parts are left over: two B, one E, one F and two G.](https://stat.ameba.jp/user_images/20140831/22/pu2014/b2/78/j/o0480027213052577676.jpg)
+
+*When モモ (Momo) has all she needs, six parts are left over: two B, one E, one F and two G.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記10\_青年期スシに満足まで). [Source](https://ameblo.jp/pu2014/entry-11918089868.html).
+<!-- /illustration:bof3-pu2014-89868-01-japanese -->
+
 With all of them モモ (Momo) gets the ship going. On the way to ラパラ (Rhapala) the sailors tell of a black ship, and then it passes by. ジグ (Zig) offers to be the captain. [diary day 17](https://labyrinthwalk.no-mania.com/Entry/809/), [playthrough part 18](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
 
 [Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Part 10](journey-10.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

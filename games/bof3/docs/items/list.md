@@ -28,6 +28,22 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/).
 <!-- /illustration:bof3-gear-water-jug -->
 
+<!-- illustration:bof3-pu2014-23601-00-japanese -->
+![リュウ (Ryu), still a child, gets a しずく (Croc Tear) at the water in シーダの森 (Cedar Woods).](https://stat.ameba.jp/user_images/20140821/00/pu2014/28/76/j/o0480027213041282288.jpg)
+
+*リュウ (Ryu), still a child, gets a しずく (Croc Tear) at the water in シーダの森 (Cedar Woods).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記01\_幼年期ぬえ撃退まで). [Source](https://ameblo.jp/pu2014/entry-11912823601.html).
+<!-- /illustration:bof3-pu2014-23601-00-japanese -->
+
+<!-- illustration:bof3-pu2014-38155-01-japanese -->
+![The message says that チーズ (Cheese) was received, beside the crates in ウインディア城 (Wyndia Castle).](https://stat.ameba.jp/user_images/20140824/23/pu2014/df/a3/j/o0480027213045497850.jpg)
+
+*The message says that チーズ (Cheese) was received, beside the crates in ウインディア城 (Wyndia Castle).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記04\_幼年期家出まで). [Source](https://ameblo.jp/pu2014/entry-11914738155.html).
+<!-- /illustration:bof3-pu2014-38155-01-japanese -->
+
 | Japanese | English | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- |
 | 木の実 | Berries | 5 | 2 | 5 HP | Shops: Faerie Village |
@@ -206,6 +222,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31377] Key items
 
 Key items are kept apart from the others and cannot be sold.
+
+<!-- illustration:bof3-pu2014-64531-01-japanese -->
+![The key items サイフ (Wallet) and たまご (Egg), both from マクニール邸 (McNeil Manor). レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) are in the party.](https://stat.ameba.jp/user_images/20140823/03/pu2014/e5/e5/j/o0480027213043429062.jpg)
+
+*The key items サイフ (Wallet) and たまご (Egg), both from マクニール邸 (McNeil Manor). レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) are in the party.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html).
+<!-- /illustration:bof3-pu2014-64531-01-japanese -->
 
 | Japanese | English | Use | Where |
 | --- | --- | --- | --- |

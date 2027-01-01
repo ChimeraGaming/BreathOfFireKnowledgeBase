@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.133 - 2027-01-01
+
+- Added 24 Japanese pictures to Breath of Fire III: the hide-and-seek masters, weapons, armor, healing items, McNeil Manor, the training of Beyd and the parts of the ship.
+- Added how to keep the wallet of the guard in McNeil Manor.
+
 ## 0.3.132 - 2027-01-01
 
 - Added 18 Japanese pictures to Breath of Fire IV: weapons, armor, key items, fishing spots, combos and two scenes.

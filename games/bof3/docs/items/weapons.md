@@ -199,6 +199,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
 <!-- /illustration:bof3-gear-ghostbuster -->
 
+<!-- illustration:bof3-pu2014-92937-02-japanese -->
+![A faerie has brought a ゴーストバスター (Ghostbuster) back from the last expedition and shows it to リュウ (Ryu).](https://stat.ameba.jp/user_images/20140906/23/pu2014/78/8d/j/o0480027213058678998.jpg)
+
+*A faerie has brought a ゴーストバスター (Ghostbuster) back from the last expedition and shows it to リュウ (Ryu).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-pu2014-92937-02-japanese -->
+
 | Japanese | English | Attack | Wt | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | フレイムゴースト | Flame Chrysm | 50 | 1 | 500 | 250 | fire | Shops: Rhapala, Junk Town, Faerie Village. Found: Tower, Lighthouse |
@@ -289,6 +297,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_�
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2022/).
 <!-- /illustration:bof3-gear-dragon-spear -->
+
+<!-- illustration:bof3-pu2014-64467-04-japanese -->
+![レイ (Rei) and モモ (Momo) get 210 zenny and a フレイムスピア (Flame Spear), which インセクター (Fly Man) drops in the プラント (Plant).](https://stat.ameba.jp/user_images/20140831/10/pu2014/35/74/j/o0480027213051786609.jpg)
+
+*レイ (Rei) and モモ (Momo) get 210 zenny and a フレイムスピア (Flame Spear), which インセクター (Fly Man) drops in the プラント (Plant).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-04-japanese -->
 
 | Japanese | English | Attack | Wt | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- | --- | --- |

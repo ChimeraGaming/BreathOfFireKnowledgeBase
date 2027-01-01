@@ -36,6 +36,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2010/).
 <!-- /illustration:bof3-gear-plant-shop -->
 
+<!-- illustration:bof3-pu2014-58411-00-japanese -->
+![ニーナ (Nina) and リュウ (Ryu) meet the merchant in 闘都 (Genmel) who has the マニーロのチラシ (Flier).](https://stat.ameba.jp/user_images/20160503/23/pu2014/df/ac/j/o0620035113636189317.jpg)
+
+*ニーナ (Nina) and リュウ (Ryu) meet the merchant in 闘都 (Genmel) who has the マニーロのチラシ (Flier).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止03). [Source](https://ameblo.jp/pu2014/entry-12156658411.html).
+<!-- /illustration:bof3-pu2014-58411-00-japanese -->
+
 | Place | Shop | Goods |
 | --- | --- | --- |
 | マクニール村 (McNeil) | 武具屋 (Weapons and armor) | ボロックナイフ (BallockKnife) 100, せいどうの剣 (Bronze Sword) 240, 皮よろい (LeatherArmor) 180, リストバンド (Bracers) 30, 皮の盾 (Cloth Shield) 150, バンダナ (Bandana) 30, はちがね (Brass Helm) 120 |
