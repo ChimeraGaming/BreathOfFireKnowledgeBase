@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.159 - 2027-01-01
+
+- Breath of Fire IV: how to get and use ヒュール (Shift), the quick travel, with a Japanese and an English picture.
+- Breath of Fire III: steps that are easy to miss, with 7 English pictures.
+
 ## 0.3.158 - 2027-01-01
 
 - Breath of Fire III: English pictures of the Warrior, Trygon, Behemoth and two hybrids, and six gene combinations with their AP, with 7 pictures.

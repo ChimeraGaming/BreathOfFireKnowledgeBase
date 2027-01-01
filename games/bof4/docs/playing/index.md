@@ -702,4 +702,30 @@ These orders of skills give special combos:
 
 Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry27.html).
 
+## [42309] Quick travel with ヒュール (Shift)
+
+ヒュール (Shift) takes the party at once to a place it has already been to.
+
+<!-- illustration:bof4-almar-shift -->
+![In Shyde, the girl with the puppet offers Ryu, Cray and Ursula to explain Shift.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/Shift%20World%20Map%20Fast%20Travel.png)
+
+*In Shyde, the girl with the puppet offers Ryu, Cray and Ursula to explain Shift.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/).
+<!-- /illustration:bof4-almar-shift -->
+
+<!-- illustration:bof4-pu2014-94115-01-japanese -->
+![In シェド (Shyde), the ventriloquist offers リュウ (Ryu) to explain ヒュール (Shift).](https://stat.ameba.jp/user_images/20161230/21/pu2014/66/d7/j/o0620041313833742621.jpg?caw=800)
+
+*In シェド (Shyde), the ventriloquist offers リュウ (Ryu) to explain ヒュール (Shift).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-01-japanese -->
+
+- **Where to get it:** in シェド (Shyde), after the party comes back there by raft. The girl with the puppet, who explains the game in other towns too, stands at the far side of the town, on top of a building. Nothing else is needed.
+- **How to use it:** press SELECT on the world map and choose a place with a red dot.
+- **Limits:** アスタナ (Astana) has no red dot at that time, so Shift does not lead to the Empire. A Japanese player writes that only places visited after learning it can be chosen.
+
+Sources: [Daeren's playthrough, part 32](https://lparchive.org/Breath-of-Fire-IV/Update%2032/), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/), [Japanese diary of pu2014](https://ameblo.jp/pu2014/entry-12233394115.html).
+
 [Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

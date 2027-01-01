@@ -264,4 +264,77 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 - After the fight with ティーポ (Teepo), Card Key A opens the last door in the room with the colored floor.
 - In the maze behind it, a white light over a door means that you have been there, and a red one that you have not.
 
+## [32564] Steps that are easy to miss
+
+These are not puzzles, but the story or a good item waits behind each of them.
+
+<!-- illustration:bof3-almar-path-to-mt-glaus -->
+![Ryu at the ? mark north of the house of Bunyan in the Yraall Region. The way to Mt. Glaus starts here.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Path%20to%20Mt%20Glaus.png)
+
+*Ryu at the ? mark north of the house of Bunyan in the Yraall Region. The way to Mt. Glaus starts here.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/).
+<!-- /illustration:bof3-almar-path-to-mt-glaus -->
+
+<!-- illustration:bof3-almar-hut-with-loki -->
+![Ryu, Teepo and Rei outside the hut by the farms of McNeil, where Loki waits.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Hut%20With%20Loki.png)
+
+*Ryu, Teepo and Rei outside the hut by the farms of McNeil, where Loki waits.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/).
+<!-- /illustration:bof3-almar-hut-with-loki -->
+
+<!-- illustration:bof3-almar-bed-in-mcneil-manor -->
+![A man in McNeil Manor who can never sleep offers his bed to Ryu and Teepo.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Bed%20in%20McNeil%20Manor.png)
+
+*A man in McNeil Manor who can never sleep offers his bed to Ryu and Teepo.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/).
+<!-- /illustration:bof3-almar-bed-in-mcneil-manor -->
+
+<!-- illustration:bof3-almar-mcneil-manor-grappling-hook -->
+![Teepo finds the grappling hook at the end of the roof of McNeil Manor. Ryu stands above.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/McNeil%20Manor%20Grappling%20Hook.png)
+
+*Teepo finds the grappling hook at the end of the roof of McNeil Manor. Ryu stands above.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/).
+<!-- /illustration:bof3-almar-mcneil-manor-grappling-hook -->
+
+<!-- illustration:bof3-almar-wyndia-prison -->
+![Ryu at the door of his cell in Wyndia, with the two choices.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Wyndia%20Prison.png)
+
+*Ryu at the door of his cell in Wyndia, with the two choices.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/).
+<!-- /illustration:bof3-almar-wyndia-prison -->
+
+<!-- illustration:bof3-almar-garrs-beast-spear -->
+![Ryu, Rei and Garr find the Beast Spear in the room of Gaist.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Garrs%20Beast%20Spear.png)
+
+*Ryu, Rei and Garr find the Beast Spear in the room of Gaist.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/).
+<!-- /illustration:bof3-almar-garrs-beast-spear -->
+
+<!-- illustration:bof3-almar-rock-to-kick-into-meryleeps-pond -->
+![Ryu, Nina and Peco beside the rock at the pond of Meryleep.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Rock%20to%20kick%20into%20Meryleeps%20Pond.png)
+
+*Ryu, Nina and Peco beside the rock at the pond of Meryleep.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/).
+<!-- /illustration:bof3-almar-rock-to-kick-into-meryleeps-pond -->
+
+| Place | What to do |
+| --- | --- |
+| The house of ババデル (Bunyan) | Put レイ (Rei) in front to pick the lock. The Beef Jerky is in the cabinet downstairs |
+| グラウス山 (Mt. Glaus) | Go north from the house of Bunyan to the ? mark |
+| マクニール村 (McNeil) | Leave by the south to the farms. ズルスル (Loki) is in the hut on the path to the right |
+| マクニール邸 (McNeil Manor), inside | There is a bed in the hall to the right of the main room |
+| マクニール邸 (McNeil Manor), roof | Go north as far as possible and search the end of the roof. With the grappling hook Rei comes back |
+| The prison of ウインディア (Wyndia) | Choose "Try to break the door" two times |
+| The room of ガイスト (Gaist) | Search his body for the Beast Spear before you leave. Later it is gone |
+| The pond of メルリープ (Meryleep) | First help the faeries against the dolphin. Then knock the rock into the pond with ペコロス (Peco) |
+
+Sources: [chapter 1](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/) and [chapter 3](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/) of the walkthrough, and [How to Unlock Meryleep as a Master](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/).
+
 [Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Training and rare items](training.md) | [Treasure](../items/treasure.md) | [Bosses](../enemies/bosses.md) | [Master index](../master-index.md)
