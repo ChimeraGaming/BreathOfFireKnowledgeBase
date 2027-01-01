@@ -46,6 +46,14 @@ Most of these can be worn by everybody but マスター (Ershin).
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2023/).
 <!-- /illustration:bof4-gear-fighting-robe -->
 
+<!-- illustration:bof4-gear-gideon-garb-japanese -->
+![After a battle the party gets 560 zenny and a ギデオンスーツ (Gideon'sGarb).](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/e5/04/j/o1080081015310848874.jpg?caw=800)
+
+*After a battle the party gets 560 zenny and a ギデオンスーツ (Gideon'sGarb).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-gear-gideon-garb-japanese -->
+
 Pictures from playthrough part [23](https://lparchive.org/Breath-of-Fire-IV/Update%2023/).
 
 | Japanese | English | Defense | Weight | Effect | Who can wear it |

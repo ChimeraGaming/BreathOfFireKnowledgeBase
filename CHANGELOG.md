@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.152 - 2027-01-01
+
+- Breath of Fire IV: a new section on a good place for long combos, with four English pictures and the Japanese data screen of モクジン (Trean).
+- Added a Japanese picture to the clothes of IV, which had only an English one, and the first picture to its battle items.
+
 ## 0.3.151 - 2027-01-01
 
 - Breath of Fire III: a new section on enemies that give more EXP, and how one guide writer beat the Berserkr and the ArchMage.

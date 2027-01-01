@@ -39,6 +39,14 @@ These give back HP and AP or cure status problems.
 
 Most of these work like a spell.
 
+<!-- illustration:bof4-item-list-battle-japanese -->
+![The item list in a battle near the end of the game, with デスおじや (Belladonna), 毒薬 (PoisonPowder), 真空玉 (Void Sphere), なまずのいかり (Dynamite) and くさったニク (Rotten Meat). The game says "がゆ‥‥ウマ‥" about the meat, and that it may serve as manure.](https://stat.ameba.jp/user_images/20230711/16/sfc-2020/ba/f7/j/o1080081015311010945.jpg?caw=800)
+
+*The item list in a battle near the end of the game, with デスおじや (Belladonna), 毒薬 (PoisonPowder), 真空玉 (Void Sphere), なまずのいかり (Dynamite) and くさったニク (Rotten Meat). The game says "がゆ‥‥ウマ‥" about the meat, and that it may serve as manure.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
+<!-- /illustration:bof4-item-list-battle-japanese -->
+
 | Japanese | English | Effect | Where to get it |
 | --- | --- | --- | --- |
 | 火薬玉 | Molotov | One enemy, like パダム (Flare) | Shop in キリア村 (Kyria) |

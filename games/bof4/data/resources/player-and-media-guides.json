@@ -4520,5 +4520,35 @@
     "evidence": [
       "http://tanpoko.s500.xrea.com/game/breath.html"
     ]
+  },
+  {
+    "id": "bof4-almar-ps1-high-combo",
+    "name": "Breath of Fire IV: High Combo Location",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A place with six enemies that heal every turn, for long combos and high combo damage, with five pictures.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/",
+    "limitations": [
+      "The combos were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/"
+    ]
   }
 ]

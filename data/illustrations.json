@@ -115909,6 +115909,35 @@
     "scene": "bof4-journey-results"
   },
   {
+    "id": "bof4-item-list-battle-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/consumables.md",
+    "section": "41472",
+    "title": "くさったニク",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/16/sfc-2020/ba/f7/j/o1080081015311010945.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811645315.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The item list in a battle near the end of the game, with デスおじや (Belladonna), 毒薬 (PoisonPowder), 真空玉 (Void Sphere), なまずのいかり (Dynamite) and くさったニク (Rotten Meat). The game says \"がゆ‥‥ウマ‥\" about the meat, and that it may serve as manure.",
+    "caption": "The item list in a battle near the end of the game, with デスおじや (Belladonna), 毒薬 (PoisonPowder), 真空玉 (Void Sphere), なまずのいかり (Dynamite) and くさったニク (Rotten Meat). The game says \"がゆ‥‥ウマ‥\" about the meat, and that it may serve as manure.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "真空玉",
+      "なまずのいかり",
+      "くさったニク"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-teepo-gift-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-4.md",
@@ -142500,6 +142529,32 @@
     "language": "english"
   },
   {
+    "id": "bof4-gear-gideon-garb-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/armor.md",
+    "section": "41422",
+    "title": "ギデオンスーツ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/e5/04/j/o1080081015310848874.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "After a battle the party gets 560 zenny and a ギデオンスーツ (Gideon'sGarb).",
+    "caption": "After a battle the party gets 560 zenny and a ギデオンスーツ (Gideon'sGarb).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ギデオンスーツ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-magic-nina-menu",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/magic.md",
@@ -146363,6 +146418,151 @@
       "Nina",
       "Cray",
       "Abandoned village"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-trean-data-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41288",
+    "title": "モクジン",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/3e/3b/j/o1080081015309524408.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of モクジン (Trean): 60,000 HP, 6,400 EXP and 1,000 zenny. The game says that it never moves and is best for practicing combos because of its high HP.",
+    "caption": "The data of モクジン (Trean): 60,000 HP, 6,400 EXP and 1,000 zenny. The game says that it never moves and is best for practicing combos because of its high HP.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "モクジン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-almar-combo-map",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41288",
+    "title": "Highlands",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/Best%20Spot%20to%20Level%20Combos%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/",
+    "width": 1277,
+    "height": 996,
+    "alt": "The place for the combos on the map of the Highlands. Ryu stands at a question mark.",
+    "caption": "The place for the combos on the map of the Highlands. Ryu stands at a question mark.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Highlands",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-trean-heal",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41288",
+    "title": "Trean heal",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/Combo%20Leveling%20Location%20Enemies%20Fully%20Healing.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/",
+    "width": 1279,
+    "height": 997,
+    "alt": "Six Trean get 30,000 HP back each. Nina and Ershin are knocked out, and Ursula has 1 HP.",
+    "caption": "Six Trean get 30,000 HP back each. Nina and Ershin are knocked out, and Ursula has 1 HP.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Trean",
+      "Nina",
+      "Ershin",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-combo-32",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41288",
+    "title": "32 hits on Trean",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/32%20Hit%20Combo.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/",
+    "width": 1276,
+    "height": 997,
+    "alt": "A combo of 32 hits on six Trean, for 17,654 damage. The game calls it Marvelous. Cray, Ursula and Ryu stand in front.",
+    "caption": "A combo of 32 hits on six Trean, for 17,654 damage. The game calls it Marvelous. Cray, Ursula and Ryu stand in front.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Trean",
+      "Cray",
+      "Ursula",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-almar-combo-damage",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41288",
+    "title": "26 hits on Trunked",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/High%20Combo%20Damage.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/",
+    "width": 1278,
+    "height": 996,
+    "alt": "A combo of 26 hits on six Trunked does 20,749 damage. Scias, Cray and Ryu stand in front.",
+    "caption": "A combo of 26 hits on six Trunked does 20,749 damage. Scias, Cray and Ryu stand in front.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Trunked",
+      "Scias",
+      "Cray",
+      "Ryu"
     ],
     "language": "english"
   },

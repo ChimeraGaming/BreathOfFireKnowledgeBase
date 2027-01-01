@@ -182,6 +182,57 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 羅刹 counts as an action. If it starts after 気合ため (Focus), the effect of 気合ため is lost, so 羅刹 has to come first. The モクジン were not beaten every time at level 37. ([diary part 5](https://ameblo.jp/pu2014/entry-12233394115.html), [diary part 11](https://ameblo.jp/pu2014/entry-12235814538.html), [diary part 12](https://ameblo.jp/pu2014/entry-12236022389.html))
 
+## [41288] A good place for combos
+
+Some masters ask for long combos or high combo damage. The game itself names モクジン (Trean) as the best enemy for practice. Almar's Guides shows a place in the Highlands where up to six of them, or six モクヅン (Trunked), appear together.
+
+<!-- illustration:bof4-monster-trean-data-japanese -->
+![The data of モクジン (Trean): 60,000 HP, 6,400 EXP and 1,000 zenny. The game says that it never moves and is best for practicing combos because of its high HP.](https://stat.ameba.jp/user_images/20230708/05/sfc-2020/3e/3b/j/o1080081015309524408.jpg?caw=800)
+
+*The data of モクジン (Trean): 60,000 HP, 6,400 EXP and 1,000 zenny. The game says that it never moves and is best for practicing combos because of its high HP.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811582599.html).
+<!-- /illustration:bof4-monster-trean-data-japanese -->
+
+<!-- illustration:bof4-almar-combo-map -->
+![The place for the combos on the map of the Highlands. Ryu stands at a question mark.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/Best%20Spot%20to%20Level%20Combos%20Map%20Location.png)
+
+*The place for the combos on the map of the Highlands. Ryu stands at a question mark.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/).
+<!-- /illustration:bof4-almar-combo-map -->
+
+<!-- illustration:bof4-almar-trean-heal -->
+![Six Trean get 30,000 HP back each. Nina and Ershin are knocked out, and Ursula has 1 HP.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/Combo%20Leveling%20Location%20Enemies%20Fully%20Healing.png)
+
+*Six Trean get 30,000 HP back each. Nina and Ershin are knocked out, and Ursula has 1 HP.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/).
+<!-- /illustration:bof4-almar-trean-heal -->
+
+<!-- illustration:bof4-almar-combo-32 -->
+![A combo of 32 hits on six Trean, for 17,654 damage. The game calls it Marvelous. Cray, Ursula and Ryu stand in front.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/32%20Hit%20Combo.png)
+
+*A combo of 32 hits on six Trean, for 17,654 damage. The game calls it Marvelous. Cray, Ursula and Ryu stand in front.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/).
+<!-- /illustration:bof4-almar-combo-32 -->
+
+<!-- illustration:bof4-almar-combo-damage -->
+![A combo of 26 hits on six Trunked does 20,749 damage. Scias, Cray and Ryu stand in front.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/Misc/High%20Combo%20Damage.png)
+
+*A combo of 26 hits on six Trunked does 20,749 damage. Scias, Cray and Ryu stand in front.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/).
+<!-- /illustration:bof4-almar-combo-damage -->
+
+- Attack them only with magic. The guide says that they strike back at normal attacks, mostly with a knockout.
+- They heal almost all damage at the end of a turn, so the practice can go on.
+- With six enemies the guide gets at least 18 hits. It passed 30 hits only with the help of dragon spells.
+- The dragon spell comes last and has to share an element with the combo. These worked: water and earth or wind and water with 大泥流 (Mud Flow), earth and fire or fire and wind with 大突撃 (Onslaught), water and wind with 大海流 (Flood Tide).
+
+We have not tried this ourselves. ([High Combo Location](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/))
+
 ## [41287] What one player measured with 羅刹覇王剣 (Render) and 散烈拳
 
 pu2014 tested both on モクジン (Trean) with サイアス (Scias) at level 70, after 800 battles and with attack raised to 999.
