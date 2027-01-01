@@ -10,6 +10,14 @@ This chapter brings together existing Fairy Village research, source code, save 
 Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-village-assignment -->
 
+<!-- illustration:bof3-labyrinth-village-board -->
+![The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235516)
+
+*The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build).*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
+<!-- /illustration:bof3-labyrinth-village-board -->
+
 <!-- illustration:bof3-rpgfan-village-menu -->
 ![The Japanese village menu shows 文化 7 at the top, with 狩り, 開拓 and 建築 at the right.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-045.jpg)
 

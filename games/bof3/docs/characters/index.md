@@ -30,6 +30,14 @@ The numerical tables below describe the US PlayStation reconstruction at `b88c9b
 English-language guide capture; platform, region and executable revision unidentified. Capcom (game imagery); KatanaSoul (guide author); Shaded Resolve / Blogger (publication and image host). Individual screenshot capturer not separately identified. [Source](https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html).
 <!-- /illustration:bof3-peco-yggdrasil -->
 
+<!-- illustration:bof3-labyrinth-sage-tree -->
+![ペコロス (Peco) stands with the forest animals under the 森の賢樹 in the woods near the プラント. The text calls it the lord of the forest that people have long relied on.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312037)
+
+*ペコロス (Peco) stands with the forest animals under the 森の賢樹 in the woods near the プラント. The text calls it the lord of the forest that people have long relied on.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+<!-- /illustration:bof3-labyrinth-sage-tree -->
+
 | Character | Useful strengths | Personal field action |
 | --- | --- | --- |
 | Ryu | Healing and flexible physical or dragon attacks | Swing a sword to cut or strike objects |

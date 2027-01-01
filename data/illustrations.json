@@ -2679,7 +2679,40 @@
       "Momo",
       "Yggdrasil"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-peco-yggdrasil"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-sage-tree",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31101",
+    "title": "ペコロス under the 森の賢樹",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312037",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 639,
+    "height": 441,
+    "alt": "ペコロス (Peco) stands with the forest animals under the 森の賢樹 in the woods near the プラント. The text calls it the lord of the forest that people have long relied on.",
+    "caption": "ペコロス (Peco) stands with the forest animals under the 森の賢樹 in the woods near the プラント. The text calls it the lord of the forest that people have long relied on.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "topics": [
+      "characters",
+      "masters",
+      "locations"
+    ],
+    "subjects": [
+      "ペコロス",
+      "Peco",
+      "森の賢樹",
+      "プラント"
+    ],
+    "language": "japanese",
+    "scene": "bof3-peco-yggdrasil"
   },
   {
     "id": "bof3-gameplay-00040",
@@ -3081,7 +3114,40 @@
       "Fairy Village",
       "Assignment board"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-village-assignment"
+  },
+  {
+    "id": "bof3-labyrinth-village-board",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/index.md",
+    "section": "31800",
+    "title": "妖精の村 work board",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235516",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 639,
+    "height": 402,
+    "alt": "The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build).",
+    "caption": "The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "妖精の村",
+      "Fairy Village",
+      "狩り",
+      "開拓",
+      "建築"
+    ],
+    "language": "japanese",
+    "scene": "bof3-village-assignment"
   },
   {
     "id": "bof3-gameplay-01086",
@@ -3485,7 +3551,38 @@
       "Caer Xhan",
       "Desert"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gameplay-00906"
+  },
+  {
+    "id": "bof3-labyrinth-ancient-city",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32403",
+    "title": "古の都 on the world map",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674357",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/842/",
+    "width": 640,
+    "height": 480,
+    "alt": "古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.",
+    "caption": "古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "古の都",
+      "Caer Xhan",
+      "World map"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-00906"
   },
   {
     "id": "bof3-gameplay-00759",
@@ -3517,7 +3614,42 @@
       "Vinegar",
       "Horseradish"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gameplay-00759"
+  },
+  {
+    "id": "bof3-sfc2020-shisu",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32404",
+    "title": "シース preparation menu",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201005/08/sfc-2020/5d/23/j/o1080060814830078830.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12629458832.html",
+    "width": 800,
+    "height": 450,
+    "alt": "The シース (Shisu) menu lists シオタ, シャーリィの実, スーの水 and サビ草 beside the にぎる (knead) and 終了 (end) controls. The player says this attempt failed, so its amounts are not a recipe.",
+    "caption": "The シース (Shisu) menu lists シオタ, シャーリィの実, スーの水 and サビ草 beside the にぎる (knead) and 終了 (end) controls. The player says this attempt failed, so its amounts are not a recipe.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 シースーで町長のご機嫌とり⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "シース",
+      "Shisu",
+      "シオタ",
+      "シャーリィの実",
+      "スーの水",
+      "サビ草"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-00759"
   },
   {
     "id": "bof3-rpgfan-items-menu",
@@ -3604,7 +3736,37 @@
     "subjects": [
       "Manillo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-manillo-catch"
+  },
+  {
+    "id": "bof3-labyrinth-barramundi",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31700",
+    "title": "バラムンディ catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992983",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 639,
+    "height": 404,
+    "alt": "Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.",
+    "caption": "Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "バラムンディ",
+      "Fishing",
+      "ダウナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-manillo-catch"
   },
   {
     "id": "bof3-rpgfan-dragon-egg-gang",
@@ -3699,7 +3861,44 @@
       "Nina",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-tankbot-multibot"
+  },
+  {
+    "id": "bof3-labyrinth-reflector-assassin",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "リフレクター and アサシン in 機械墓場",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895392",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/833/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リフレクター",
+      "アサシン",
+      "機械墓場",
+      "リュウ",
+      "Ryu",
+      "ニーナ",
+      "Nina",
+      "ガーランド",
+      "Garr"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-tankbot-multibot"
   },
   {
     "id": "bof3-rpgfan-skill-learned",
@@ -3843,7 +4042,42 @@
       "Goblin",
       "Teepo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-goblins"
+  },
+  {
+    "id": "bof3-labyrinth-metsutsuki",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "Battle with めつつき",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908645",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 640,
+    "height": 398,
+    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight two めつつき beside the trees. Question marks fill the enemy health bars.",
+    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight two めつつき beside the trees. Question marks fill the enemy health bars.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "めつつき",
+      "レイ",
+      "Rei",
+      "リュウ",
+      "Ryu",
+      "ティーポ",
+      "Teepo"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-goblins"
   },
   {
     "id": "bof3-rpgfan-bombers",
@@ -3873,7 +4107,42 @@
       "Garr",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-bombers"
+  },
+  {
+    "id": "bof3-labyrinth-ammonaika",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "Battle with two アンモナイカ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457406",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/828/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two アンモナイカ attack リュウ (Ryu), レイ (Rei) and ガーランド (Garr) at the front of the ship on the way to 彼の地.",
+    "caption": "Two アンモナイカ attack リュウ (Ryu), レイ (Rei) and ガーランド (Garr) at the front of the ship on the way to 彼の地.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "アンモナイカ",
+      "リュウ",
+      "Ryu",
+      "レイ",
+      "Rei",
+      "ガーランド",
+      "Garr"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-bombers"
   },
   {
     "id": "bof3-rpgfan-insector-dragnfly",
@@ -3932,7 +4201,42 @@
       "Scylla",
       "Mount Zublo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-gisshan-charyb-scylla"
+  },
+  {
+    "id": "bof3-labyrinth-zublo-old-man",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "ギシャボルゴ, アービィー and ルーファス at ズブロ火山",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803528",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/769/",
+    "width": 639,
+    "height": 399,
+    "alt": "The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.",
+    "caption": "The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ギシャボルゴ",
+      "Gisshan",
+      "アービィー",
+      "ルーファス",
+      "ズブロ火山",
+      "Mount Zublo"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-gisshan-charyb-scylla"
   },
   {
     "id": "bof3-rpgfan-coin-lure",

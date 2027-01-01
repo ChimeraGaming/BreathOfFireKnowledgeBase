@@ -145,6 +145,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Capcom (game imagery); pu2014 (BOF3_釣り攻略). | [ルアーテクニック page](https://ameblo.jp/pu2014/entry-11911414121.html) |
 | Capcom (game imagery); pu2014 (BOF4_03_第一章). | [シャドウウォーク from ぐんたいコウモリ](https://ameblo.jp/pu2014/entry-12233170170.html) |
 | Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named. | [Yorae battle display](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L533-L537), [Camp menu with bitmap lettering](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L541-L547) |
+| Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 シースーで町長のご機嫌とり⁉). | [シース preparation menu](https://ameblo.jp/sfc-2020/entry-12629458832.html) |
 | Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2). | [マニーロ屋 exchange list](https://siissfile.fc2.net/blog-entry-678.html) |
 | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). | [Battle with ババデル](https://kiroe.hatenablog.com/entry/2024/07/15/165457), [「勇者のぞう」 in 共同体](https://kiroe.hatenablog.com/entry/2024/09/07/170323) |
 | Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). | [Talk at camp](https://kiroe.hatenablog.com/entry/2017/10/29/190042) |
@@ -162,6 +163,14 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). | [Shrine in the forest](https://studiopoppo.jp/poppoblog/game-play/53582/) |
 | Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ). | [しにまね command of ステン](https://www.gesato.com/sfc/bof2/koneta.html) |
 | Capcom (game imagery); ピドリオ.com (map). | [Japanese world map guide](https://bof1.pidlio.com/wmap01.html) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). | [ギシャボルゴ, アービィー and ルーファス at ズブロ火山](https://labyrinthwalk.no-mania.com/Entry/769/) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). | [妖精の村 work board](https://labyrinthwalk.no-mania.com/Entry/774/) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). | [ペコロス under the 森の賢樹](https://labyrinthwalk.no-mania.com/Entry/784/) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). | [バラムンディ catch record](https://labyrinthwalk.no-mania.com/Entry/815/) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). | [Battle with two アンモナイカ](https://labyrinthwalk.no-mania.com/Entry/828/) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). | [リフレクター and アサシン in 機械墓場](https://labyrinthwalk.no-mania.com/Entry/833/) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). | [古の都 on the world map](https://labyrinthwalk.no-mania.com/Entry/842/) |
+| Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). | [Battle with めつつき](https://labyrinthwalk.no-mania.com/Entry/747/) |
 | Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named. | [Super Famicom cartridge](https://www.gamespark.jp/article/2014/10/09/52161.html), [Ryu fishing](https://www.gamespark.jp/article/2014/10/09/52161.html), [Kaiser Dragon against Ifrit](https://www.gamespark.jp/article/2014/10/09/52161.html), [Katt after a Shaman union](https://www.gamespark.jp/article/2014/10/09/52161.html), [Japanese title screen](https://www.gamespark.jp/article/2014/10/09/52161.html) |
 | Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named. Place identified by matching part 51 of the Breath of Fire II playthrough at the Let's Play Archive. | [Sten outside Highfort](https://www.gamespark.jp/article/2014/10/09/52161.html) |
 | Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. | [Fan-shaped attack warning](https://dengekionline.com/elem/000/001/228/1228366/), [Gilliam in a story scene](https://dengekionline.com/elem/000/001/228/1228366/), [Green healing area](https://dengekionline.com/elem/000/001/228/1228366/), [Peridot in a story scene](https://dengekionline.com/elem/000/001/228/1228366/), [Skill connect counter](https://dengekionline.com/elem/000/001/228/1228366/), [Town weapon shop](https://dengekionline.com/elem/000/001/228/1228366/) |

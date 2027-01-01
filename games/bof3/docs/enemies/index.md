@@ -10,6 +10,14 @@ An enemy's drop rows, family, resistance tiers and event rules can matter as muc
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-tankbot-multibot -->
 
+<!-- illustration:bof3-labyrinth-reflector-assassin -->
+![リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895392)
+
+*リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+<!-- /illustration:bof3-labyrinth-reflector-assassin -->
+
 <!-- illustration:bof3-rpgfan-goblins -->
 ![Ryu, Teepo and Rei face a BossGbln and two Goblins on a forest road. Question marks fill the enemy health bars.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-014.jpg)
 
@@ -18,6 +26,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-goblins -->
 
+<!-- illustration:bof3-labyrinth-metsutsuki -->
+![レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight two めつつき beside the trees. Question marks fill the enemy health bars.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908645)
+
+*レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight two めつつき beside the trees. Question marks fill the enemy health bars.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-labyrinth-metsutsuki -->
+
 <!-- illustration:bof3-rpgfan-bombers -->
 ![Two Bombers face Ryu, Garr and Rei on a wooden walkway above the water.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-021.jpg)
 
@@ -25,6 +41,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-bombers -->
+
+<!-- illustration:bof3-labyrinth-ammonaika -->
+![Two アンモナイカ attack リュウ (Ryu), レイ (Rei) and ガーランド (Garr) at the front of the ship on the way to 彼の地.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457406)
+
+*Two アンモナイカ attack リュウ (Ryu), レイ (Rei) and ガーランド (Garr) at the front of the ship on the way to 彼の地.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
+<!-- /illustration:bof3-labyrinth-ammonaika -->
 
 <!-- illustration:bof3-rpgfan-insector-dragnfly -->
 ![Insector and Dragnfly are listed at the top right during a battle with Ryu, Nina and Rei.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-029.jpg)
@@ -41,6 +65,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 13 of the Breath of Fire III playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-gisshan-charyb-scylla -->
+
+<!-- illustration:bof3-labyrinth-zublo-old-man -->
+![The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803528)
+
+*The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
+<!-- /illustration:bof3-labyrinth-zublo-old-man -->
 
 ## [31401] Finding the right reference
 

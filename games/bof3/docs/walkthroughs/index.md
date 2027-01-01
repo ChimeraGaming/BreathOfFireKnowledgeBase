@@ -79,6 +79,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記03\_�
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html).
 <!-- /illustration:bof3-gameplay-00906 -->
 
+<!-- illustration:bof3-labyrinth-ancient-city -->
+![古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674357)
+
+*古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). [Source](https://labyrinthwalk.no-mania.com/Entry/842/).
+<!-- /illustration:bof3-labyrinth-ancient-city -->
+
 ## [32404] Preparing Shisu
 
 <!-- illustration:bof3-gameplay-00759 -->
@@ -88,5 +96,13 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html).
 <!-- /illustration:bof3-gameplay-00759 -->
+
+<!-- illustration:bof3-sfc2020-shisu -->
+![The シース (Shisu) menu lists シオタ, シャーリィの実, スーの水 and サビ草 beside the にぎる (knead) and 終了 (end) controls. The player says this attempt failed, so its amounts are not a recipe.](https://stat.ameba.jp/user_images/20201005/08/sfc-2020/5d/23/j/o1080060814830078830.jpg?caw=800)
+
+*The シース (Shisu) menu lists シオタ, シャーリィの実, スーの水 and サビ草 beside the にぎる (knead) and 終了 (end) controls. The player says this attempt failed, so its amounts are not a recipe.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 シースーで町長のご機嫌とり⁉). [Source](https://ameblo.jp/sfc-2020/entry-12629458832.html).
+<!-- /illustration:bof3-sfc2020-shisu -->
 
 This side activity in Parch involves gathering ingredients and preparing Shisu with the mayor's assistant. SLTE's [walkthrough](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html) covers Kimiko's advice at Maekyss Gorge and the collection route. Ingredient amounts in the pictured batch are an example.
