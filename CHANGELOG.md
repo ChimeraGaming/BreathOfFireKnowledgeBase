@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.38 - 2027-01-01
+
+- Added the Japanese names, tactics and rewards of the bosses of IV, three more fights, five strong enemies and a list of place names in both languages.
+- Added 27 pages of two Japanese walkthroughs of IV as resources.
+- Corrected the entry on Infini. The player controls this dragon and fights the party.
+
 ## 0.3.37 - 2027-01-01
 
 - Added a page on the bosses of IV in story order, with places, events, 16 pictures, the dice moves of I and II and notes on The Rider.

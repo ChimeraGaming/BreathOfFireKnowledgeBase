@@ -2486,6 +2486,843 @@
     ]
   },
   {
+    "id": "bof4-daihouko-chart-2",
+    "name": "攻略チャート ～第2章～ (chapter 2 walkthrough)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku2.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku2.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese step by step route through chapter 2, from ルディア to 捨てられた村.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.kouryaku2.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.kouryaku2.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-chart-3",
+    "name": "攻略チャート ～第3章～ (chapter 3 walkthrough)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku3.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku3.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese step by step route through chapter 3, from チェクの村 to the base at アスタナ, with boss tactics.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.kouryaku3.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.kouryaku3.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-chart-4",
+    "name": "攻略チャート ～終章～ (last chapter walkthrough)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku4.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku4.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A short Japanese route from アスタナ to 帝都, with tactics for アーター. It leaves the last dungeon to the player.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.kouryaku4.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.kouryaku4.htm"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-chapter-1",
+    "name": "第１章　めざめしもの (chapter 1 walkthrough)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry1.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry1.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese route through chapter 1 with minigames, bosses and places where a 伝承師 can be met.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry1.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry1.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-chapter-2",
+    "name": "第２章　うつわざるもの (chapter 2 walkthrough)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry3.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry3.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese route through chapter 2, including the compass directions in 黄金平野.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry3.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry3.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-chapter-3",
+    "name": "第３章　ながれ (chapter 3 walkthrough)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry4.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry4.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese route through chapter 3 with lists of what can be done at each point.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry4.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry4.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-chapter-4",
+    "name": "第４章　うつろうもの (chapter 4 walkthrough)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry5.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry5.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese route from 帝都 to the last fights, with the answers that lead to each ending.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry5.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry5.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-castle-upper",
+    "name": "皇城マップ（５階～１階） (castle maps, floors 5 to 1)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry6.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry6.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese maps of 皇城 from floor 5 down to floor 1, with a short route beside them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry6.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry6.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-castle-lower",
+    "name": "皇城マップ（地下１階～地下４階） (castle maps, basement 1 to 4)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry7.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry7.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese maps of the four basement floors of 皇城, with a short route beside them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry7.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry7.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-castle-enemies",
+    "name": "皇城モンスターデータ (castle enemy data)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry8.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry8.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tables of HP, weak points, skills, EXP, zenny, items and floors for the enemies in 皇城.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry8.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry8.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-last-boss",
+    "name": "打倒！ラスボス (beating the last bosses)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry9.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry9.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese data and tactics for タイラント and スピリチュアル.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry9.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry9.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-chopam",
+    "name": "打倒！チョパムプレート (beating Chopam Plate)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry10.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry10.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese data, place and turn by turn behaviour of the enemy チョパムプレート.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry10.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry10.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-pale-rider",
+    "name": "打倒！ペイルライダー (beating the Rider)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry11.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry11.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese data, place and several winning methods for ペイルライダー.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry11.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry11.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-mantle",
+    "name": "打倒！マントル (beating マントル)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry12.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry12.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese data for マントル at ヨギ火山, with its HP and EXP after each fire attack.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry12.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry12.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-mokujin",
+    "name": "打倒！モクヅン＆モクジン (beating モクヅン and モクジン)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry13.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry13.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese data and tactics for モクヅン and モクジン at 捨てられた町.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry13.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry13.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-masters",
+    "name": "伝承師一覧 (list of masters)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry14.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry14.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of each 伝承師 with level up changes and the conditions for becoming a pupil.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry14.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry14.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-dragons",
+    "name": "竜変身・竜召喚 (dragon forms and summons)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry15.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry15.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of dragon forms, their 竜水晶 and where each is found.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry15.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry15.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-fish-tips",
+    "name": "打倒！お魚さん (catching the fish)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry18.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry18.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tips on where to cast for アケロン, いさな and other fish.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry18.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry18.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-fish-data",
+    "name": "「釣り」データベース (fishing data)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry19.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry19.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of each fish with lures, sizes, points and fishing spots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry19.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry19.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-fishing-technique",
+    "name": "釣りのワンポイントテクニックです (fishing technique)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry20.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry20.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tips on moving and changing the lure while fishing.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry20.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry20.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-manillo-trades",
+    "name": "マニーロ屋・トレード表 (Manillo trades)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry21.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry21.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of the fish that each マニーロ屋 takes for its goods.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry21.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry21.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-body-armor",
+    "name": "体防具一覧 (body armor list)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry22.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry22.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of body armor with defense, weight, effects and who can wear it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry22.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry22.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-explorers",
+    "name": "探検家お持ち帰り表 (what explorers bring back)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry2.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry2.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of the items that explorers of 妖精村 bring back, by difficulty and number of battles.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry2.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry2.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-faerie-village",
+    "name": "妖精村完全攻略！ (faerie village guide)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry23.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry23.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese guide to how 妖精村 grows, its shops and the work of the faeries.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry23.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry23.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-blacksmith",
+    "name": "パーツ組み合わせ一覧表 (blacksmith part combinations)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry24.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry24.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of parts and what the blacksmith makes from them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry24.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry24.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-skills",
+    "name": "スキル一覧表 (skill list)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry25.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry25.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of skills with AP, category, element, target, effect and the enemies they are learned from.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry25.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry25.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-special-combos",
+    "name": "特殊コンボ一覧 (special combo list)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/entry27.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry27.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of the order of skills that gives each special combo.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry27.html",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry27.html"
+    ]
+  },
+  {
     "id": "bof4-daihouko-fishing-spots",
     "name": "釣り場リスト (fishing spot list)",
     "author": "GAME大宝庫",
