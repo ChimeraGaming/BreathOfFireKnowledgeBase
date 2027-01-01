@@ -40923,6 +40923,735 @@
     "language": "english"
   },
   {
+    "id": "bof1-form-12-056",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "Choosing a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/27-021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu has three dragons to choose from in battle: SnoDr, FlmDr and ThrDr.",
+    "caption": "Ryu has three dragons to choose from in battle: SnoDr, FlmDr and ThrDr.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Choosing a dragon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-12-057",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "The change",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/28-022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Lightning strikes Ryu as he turns into a dragon beside Nina and Bo.",
+    "caption": "Lightning strikes Ryu as he turns into a dragon beside Nina and Bo.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "The change"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-12-058",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "SnoDr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/29-023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu as the SnoDr, the small ice dragon, with Nina and Bo.",
+    "caption": "Ryu as the SnoDr, the small ice dragon, with Nina and Bo.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "SnoDr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-12-059",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "FlmDr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/30-024.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu as the FlmDr, the small fire dragon.",
+    "caption": "Ryu as the FlmDr, the small fire dragon.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "FlmDr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-12-060",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "ThrDr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/31-025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu as the ThrDr, the small thunder dragon.",
+    "caption": "Ryu as the ThrDr, the small thunder dragon.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ThrDr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-53725-16",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "サンダーパピー against シーナイト",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/dba93214adeb8acc157f31a0fb4ce155.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53725/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.",
+    "caption": "Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "サンダーパピー against シーナイト"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-53776-12",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "サンダーパピー against テンタクルス",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/df9cb14629550a26865ae293415cb77e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu as サンダーパピー (ThrDr) hits テンタクルス (Octo) for 390 on the same ship.",
+    "caption": "Ryu as サンダーパピー (ThrDr) hits テンタクルス (Octo) for 390 on the same ship.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "サンダーパピー against テンタクルス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-54291-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11278",
+    "title": "Small dragon in the hidden fort",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/5d0e159554b36ae00c111d85511ec41a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54291/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu as a small dragon fights the general of the hidden fort beside ビルダー (Ox), ニーナ (Nina) and the fusion シャイアン (Shin).",
+    "caption": "Ryu as a small dragon fights the general of the hidden fort beside ビルダー (Ox), ニーナ (Nina) and the fusion シャイアン (Shin).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Small dragon in the hidden fort"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-26-064",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "Seven dragons",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/38-028.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "The menu lists the seven dragons that Ryu has after the second shrine.",
+    "caption": "The menu lists the seven dragons that Ryu has after the second shrine.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Seven dragons"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-26-065",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "IceDgn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/39-029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu as the IceDgn hits for 190.",
+    "caption": "Ryu as the IceDgn hits for 190.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "IceDgn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-26-066",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "FirDgn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/40-030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu as the FirDgn calls a serpent of fire.",
+    "caption": "Ryu as the FirDgn calls a serpent of fire.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "FirDgn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-26-067",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "BltDgn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/41-031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu as the BltDgn calls down lightning.",
+    "caption": "Ryu as the BltDgn calls down lightning.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "BltDgn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-26-068",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "GldDgn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/42-032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu as the GldDgn calls small angels.",
+    "caption": "Ryu as the GldDgn calls small angels.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "GldDgn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-55658-20",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "カイザードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/0ae794c90016d16d7efbc3f05c104ad8.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55658/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu as カイザードラゴン (Rudra) fights ミリア (Tyr), together with the fusion ぷかぎゅる (Puka), ニーナ (Nina) and ディース (Bleu).",
+    "caption": "Ryu as カイザードラゴン (Rudra) fights ミリア (Tyr), together with the fusion ぷかぎゅる (Puka), ニーナ (Nina) and ディース (Bleu).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "カイザードラゴン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-55504-17",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから cannot be chosen",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/f28e8c547abd34de0e10e3544d33ed91.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "さいごのちから is gray in the list while ダンク (Karn) is fused. The green one is ぷかぎゅる (Puka).",
+    "caption": "さいごのちから is gray in the list while ダンク (Karn) is fused. The green one is ぷかぎゅる (Puka).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "さいごのちから cannot be chosen"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-55504-18",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから can be chosen",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/fa0cc85a97626ec02a82eea4f81d00c4.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "With everyone apart, さいごのちから can be chosen for 60 AP.",
+    "caption": "With everyone apart, さいごのちから can be chosen for 60 AP.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "さいごのちから can be chosen"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-55504-19",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/a3f6c998b0ea83a5a1b653c9d0e759ca.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "All eight have become さいごのちから (Agni), with 999 HP.",
+    "caption": "All eight have become さいごのちから (Agni), with 999 HP.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "さいごのちから"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-55546-16",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから against ゾーゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/2c672a16021b2732363616dc36da1a5b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55546/",
+    "width": 256,
+    "height": 224,
+    "alt": "さいごのちから (Agni) fights ゾーゴン (Zog), the head of the 黒竜族 (Dark Dragons).",
+    "caption": "さいごのちから (Agni) fights ゾーゴン (Zog), the head of the 黒竜族 (Dark Dragons).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "さいごのちから against ゾーゴン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-55590-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから against シスタードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4852fc937b2ff199a43a52738724b0af.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55590/",
+    "width": 256,
+    "height": 224,
+    "alt": "シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55.",
+    "caption": "シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "さいごのちから against シスタードラゴン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-45-078",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "Agni",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2045/44-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2045/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party as Agni stands before Tyr, who has taken the shape of a girl.",
+    "caption": "The party as Agni stands before Tyr, who has taken the shape of a girl.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Agni"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-20-110",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "Shin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/57-048.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The fusion Shin, third from the left, in a battle under water with Ryu, Ox and Nina.",
+    "caption": "The fusion Shin, third from the left, in a battle under water with Ryu, Ox and Nina.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Shin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-54349-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "シャイアン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/b836b301f22e7a12fc30ed0526af72c3.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54349/",
+    "width": 256,
+    "height": 224,
+    "alt": "シャイアン (Shin) with the bow fights one of the three ガーディアン that guard ディース (Bleu) in 彷徨える町 (Wisdon).",
+    "caption": "シャイアン (Shin) with the bow fights one of the three ガーディアン that guard ディース (Bleu) in 彷徨える町 (Wisdon).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃18).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "シャイアン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-27-043",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "Debo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2027/34-025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2027/",
+    "width": 480,
+    "height": 320,
+    "alt": "The fusion Debo, in blue, fights two fish under water with Ryu, Nina and Bleu.",
+    "caption": "The fusion Debo, in blue, fights two fish under water with Ryu, Nina and Bleu.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Debo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-33-077",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "Doof",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/55-042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "The fusion Doof, with horns and long hair, beside Ryu, Nina and Bleu.",
+    "caption": "The fusion Doof, with horns and long hair, beside Ryu, Nina and Bleu.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Doof"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-55038-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "ランクル",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/df6d667c2b4cd475872b9275a91851f3.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "ランクル (Doof) leads the party at the dug up dragon mark.",
+    "caption": "ランクル (Doof) leads the party at the dug up dragon mark.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ランクル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-33-081",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "Puka",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/59-046.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "The fusion Puka, in green, flies beside Ryu, Nina and Bleu.",
+    "caption": "The fusion Puka, in green, flies beside Ryu, Nina and Bleu.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Puka"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-form-33-082",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "Puka at a dragon plate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/60-047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Puka leads the party to the dragon plate north of Auria.",
+    "caption": "Puka leads the party to the dragon plate north of Auria.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Puka at a dragon plate"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",

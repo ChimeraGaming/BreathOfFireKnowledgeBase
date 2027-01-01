@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.110 - 2027-01-01
+
+- Added a page for the nine dragons of Ryu and the four fusions of Karn in Breath of Fire I, with their strength, where and how to get them, and 27 pictures.
+
 ## 0.3.109 - 2027-01-01
 
 - Added two pages with the treasure of Breath of Fire II: 174 finds in 34 places in Japanese and English, with 64 pictures.
