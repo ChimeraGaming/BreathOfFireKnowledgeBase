@@ -94,6 +94,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Game engine](engine/index.md) | Tasks, event dispatch and GBA callback candidates |
 | [Maps](maps/index.md) | SNES layers/walk attributes and GBA map readers |
 | [Combat](combat/index.md) | Enemy records, HP and reward consumers |
+| [Bosses](combat/bosses.md) | Every boss with place, HP, Japanese name and advice, in Japanese and English pictures |
 | [Save data](save-data/index.md) | Separate SNES and GBA layouts |
 | [Modding](modding/index.md) | Patches and translations |
 | [Development tools](tools/index.md) | Editors and randomizers |

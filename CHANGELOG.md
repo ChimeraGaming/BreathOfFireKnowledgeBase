@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.44 - 2027-01-01
+
+- Added a page on the bosses of I: all 38 entries of the RPGClassics list with place, HP, attack, experience, gold, Japanese name and advice.
+- Added 79 pictures to it. 38 fights have both a Japanese and an English picture.
+
 ## 0.3.43 - 2027-01-01
 
 - Added a page on playing III: where to find all masters and all 18 dragon genes, how to make the dragon forms, and every shop with its prices.

@@ -150,4 +150,4 @@ The manual says that other things may happen in towns at night.
 
 The dragon people ruled in peace for thousands of years until the goddess ミリア (Myria) tempted them. They split in two and fought over her power. One hero of the dragon people and seven companions stood up against her. They could not defeat her, but sealed her with six keys. The 白竜族 then sealed their own power as a warning. Now the 黒竜族 are moving again.
 
-[Combat](../combat/index.md) | [Maps](../maps/index.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
+[Combat](../combat/index.md) | [Maps](../maps/index.md) | [Story scenes](../story/index.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)
