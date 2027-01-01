@@ -26529,6 +26529,2197 @@
     "scene": "bof1-journey-springgreen"
   },
   {
+    "id": "bof1-journey-dragonar-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "ドラゴンアーマー",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/1d3963fbd2506a035be7570b28b4ac71.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu fishes the ドラゴンアーマー (DragonAR) out of the pond next to the waterfall of 春の村 (Spring).",
+    "caption": "Ryu fishes the ドラゴンアーマー (DragonAR) out of the pond next to the waterfall of 春の村 (Spring).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ドラゴンアーマー",
+      "リュウ",
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-dragonar"
+  },
+  {
+    "id": "bof1-journey-dragonar",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "DragonAR",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/10-003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fishes the DragonAR out of the pond in Spring.",
+    "caption": "Ryu fishes the DragonAR out of the pond in Spring.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "DragonAR",
+      "Ryu",
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-dragonar"
+  },
+  {
+    "id": "bof1-journey-digspot-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "掘れる場所",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/dc87fa878a2dbcaf653f690974f2abd1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "モグ (Mogu) can dig in the patch of soil north of ナナイ王国 (Nanai).",
+    "caption": "モグ (Mogu) can dig in the patch of soil north of ナナイ王国 (Nanai).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "モグ",
+      "ナナイ王国"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-digspot"
+  },
+  {
+    "id": "bof1-journey-digspot",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The patch of soil",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/52-039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mogu has dug a hole in the patch of soil north of Nanai.",
+    "caption": "Mogu has dug a hole in the patch of soil north of Nanai.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Mogu",
+      "Nanai"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-digspot"
+  },
+  {
+    "id": "bof1-journey-doof-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "ランクル",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/b3e15e37267e5151f1ad895a82950b0a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) learns to fuse with ギリアム (Bo) and ビルダー (Ox) below the patch of soil. The fusion is called ランクル (Doof).",
+    "caption": "ダンク (Karn) learns to fuse with ギリアム (Bo) and ビルダー (Ox) below the patch of soil. The fusion is called ランクル (Doof).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ランクル",
+      "ダンク"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-doof"
+  },
+  {
+    "id": "bof1-journey-doof",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The fusion Doof",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/54-041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Karn learns to fuse with Bo and Ox below the patch of soil. The fusion is called Doof.",
+    "caption": "Karn learns to fuse with Bo and Ox below the patch of soil. The fusion is called Doof.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Doof",
+      "Karn"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-doof"
+  },
+  {
+    "id": "bof1-journey-bleakshelf-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "闇の町の棚",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/9bb6ab94c5abad30df32ebdbca2c5732.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "ランクル (Doof) moves the heavy shelf in a house in 闇の町 (Bleak).",
+    "caption": "ランクル (Doof) moves the heavy shelf in a house in 闇の町 (Bleak).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ランクル",
+      "闇の町"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-bleakshelf"
+  },
+  {
+    "id": "bof1-journey-bleakshelf",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The shelf in Bleak",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/56-043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Doof moves the heavy shelf in a house in Bleak.",
+    "caption": "Doof moves the heavy shelf in a house in Bleak.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Doof",
+      "Bleak"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-bleakshelf"
+  },
+  {
+    "id": "bof1-journey-puka-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "ぷかぎゅる",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/1eb09c4a329081554374392ef97cb48d.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) learns to fuse with ギリアム (Bo), マニーロ (Gobi) and ビルダー (Ox) below 闇の町 (Bleak). The fusion is called ぷかぎゅる (Puka).",
+    "caption": "ダンク (Karn) learns to fuse with ギリアム (Bo), マニーロ (Gobi) and ビルダー (Ox) below 闇の町 (Bleak). The fusion is called ぷかぎゅる (Puka).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ぷかぎゅる",
+      "ダンク",
+      "闇の町"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-puka"
+  },
+  {
+    "id": "bof1-journey-puka",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The fusion Puka",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/58-045.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Karn learns to fuse with Gobi, Ox and Bo below Bleak. The fusion is called Puka.",
+    "caption": "Karn learns to fuse with Gobi, Ox and Bo below Bleak. The fusion is called Puka.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Puka",
+      "Karn",
+      "Bleak"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-puka"
+  },
+  {
+    "id": "bof1-journey-dragonsd-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "ドラゴンブレード",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/c7a89612369ed51f41c11248971439c0.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu fishes the ドラゴンブレード (DragonSD) out of the old well west of パスラの浮島 (Agua).",
+    "caption": "Ryu fishes the ドラゴンブレード (DragonSD) out of the old well west of パスラの浮島 (Agua).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ドラゴンブレード",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-dragonsd"
+  },
+  {
+    "id": "bof1-journey-dragonsd",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "DragonSD",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/20-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fishes the DragonSD out of the old well.",
+    "caption": "Ryu fishes the DragonSD out of the old well.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "DragonSD",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-dragonsd"
+  },
+  {
+    "id": "bof1-journey-dragonht-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "ドラゴンヘルム",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/5ee5924e6ed693cbf0e2e2c3d1e135f4.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu fishes the ドラゴンヘルム (DragonHT) out of a well.",
+    "caption": "Ryu fishes the ドラゴンヘルム (DragonHT) out of a well.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ドラゴンヘルム",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-dragonht"
+  },
+  {
+    "id": "bof1-journey-dragonht",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "DragonHT",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2039/53-041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fishes the DragonHT out of the well east of Arad.",
+    "caption": "Ryu fishes the DragonHT out of the well east of Arad.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "DragonHT",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-dragonht"
+  },
+  {
+    "id": "bof1-journey-darkbr-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "光の町の北の扉",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/c9a80cc347520166cb49e218fdc865b2.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "ぷかぎゅる (Puka) opens the plate north of 光の町 (Auria). The よるのうでわ (DarkBR) for ダンク (Karn) lies inside.",
+    "caption": "ぷかぎゅる (Puka) opens the plate north of 光の町 (Auria). The よるのうでわ (DarkBR) for ダンク (Karn) lies inside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ぷかぎゅる",
+      "光の町",
+      "よるのうでわ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-darkbr"
+  },
+  {
+    "id": "bof1-journey-darkbr",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The plate north of Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/61-048.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Puka opens the plate near Auria. The DarkBR for Karn lies inside.",
+    "caption": "Puka opens the plate near Auria. The DarkBR for Karn lies inside.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Puka",
+      "Auria",
+      "DarkBR"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-darkbr"
+  },
+  {
+    "id": "bof1-journey-lovebr-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "海岸の扉",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/fa95333d9fae0405a697cd525eacc325.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "The あいのうでわ (LoveBR) for ニーナ (Nina) or ディース (Bleu) lies behind the plate on the coast near 風の村 (Gust).",
+    "caption": "The あいのうでわ (LoveBR) for ニーナ (Nina) or ディース (Bleu) lies behind the plate on the coast near 風の村 (Gust).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "風の村",
+      "あいのうでわ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-lovebr"
+  },
+  {
+    "id": "bof1-journey-lovebr",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The plate near Gust",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/62-049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "The LoveBR for Nina or Bleu lies behind the plate on the coast near Gust.",
+    "caption": "The LoveBR for Nina or Bleu lies behind the plate on the coast near Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Gust",
+      "LoveBR"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-lovebr"
+  },
+  {
+    "id": "bof1-journey-bainpriest-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "竜の神殿",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/78d0cdf99109b67825ec42f3864f0b33.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "The priest tells Ryu to take the trial of the shrine near ナバルの城 (Nabal Castle).",
+    "caption": "The priest tells Ryu to take the trial of the shrine near ナバルの城 (Nabal Castle).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "竜の神殿"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-bainpriest"
+  },
+  {
+    "id": "bof1-journey-bainpriest",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The second Dragon Shrine",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/27-019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "The priest receives Ryu in the shrine near Nabal.",
+    "caption": "The priest receives Ryu in the shrine near Nabal.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragon Shrine"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-bainpriest"
+  },
+  {
+    "id": "bof1-journey-windbr-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "風の腕輪の扉",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/2ab0c27131822689115624d925c384ac.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The かぜのうでわ (WindBR) lies behind the plate near チャム村 (Carmen).",
+    "caption": "The かぜのうでわ (WindBR) lies behind the plate near チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "チャム村",
+      "かぜのうでわ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-windbr"
+  },
+  {
+    "id": "bof1-journey-windbr",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12491",
+    "title": "The plate near Carmen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2039/48-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
+    "width": 480,
+    "height": 320,
+    "alt": "The WindBR lies behind the plate near Carmen.",
+    "caption": "The WindBR lies behind the plate near Carmen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Carmen",
+      "WindBR"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-windbr"
+  },
+  {
+    "id": "bof1-journey-behindfall-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "滝の裏",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/43db239fcaae72e4d6d7e22e03ebc2dd.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The waterfall of 春の村 (Spring) flows again, and the cave behind it is open.",
+    "caption": "The waterfall of 春の村 (Spring) flows again, and the cave behind it is open.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-behindfall"
+  },
+  {
+    "id": "bof1-journey-behindfall",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "Behind the waterfall",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/14-005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "The waterfall of Spring flows again, and the cave can be seen behind it.",
+    "caption": "The waterfall of Spring flows again, and the cave can be seen behind it.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-behindfall"
+  },
+  {
+    "id": "bof1-journey-fallcave-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "滝の裏の洞窟",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a43a03f2ae8b8806210fd60b08fc6d3f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party walks through the cave behind the waterfall of 春の村 (Spring).",
+    "caption": "The party walks through the cave behind the waterfall of 春の村 (Spring).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-fallcave"
+  },
+  {
+    "id": "bof1-journey-fallcave",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "The cave behind the waterfall",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/15-006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party walks through the cave behind the waterfall of Spring.",
+    "caption": "The party walks through the cave behind the waterfall of Spring.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-fallcave"
+  },
+  {
+    "id": "bof1-journey-southland-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "洞窟の出口",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c8622b8399bbf3b6a2ad36d1f691495a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The cave behind the waterfall comes out in the land of チャム村 (Carmen).",
+    "caption": "The cave behind the waterfall comes out in the land of チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-southland"
+  },
+  {
+    "id": "bof1-journey-southland",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "The land to the south",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/19-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "The cave behind the waterfall comes out in the land of Carmen.",
+    "caption": "The cave behind the waterfall comes out in the land of Carmen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-southland"
+  },
+  {
+    "id": "bof1-journey-carmenmap-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "チャム村の入り口",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/2daf28d1ae1a3573dbc2ea948de3e7da.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "チャム村 (Carmen) lies between the forest and the cliffs.",
+    "caption": "チャム村 (Carmen) lies between the forest and the cliffs.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-carmenmap"
+  },
+  {
+    "id": "bof1-journey-carmenmap",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "Carmen on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/21-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Carmen lies between the forest and the cliffs.",
+    "caption": "Carmen lies between the forest and the cliffs.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-carmenmap"
+  },
+  {
+    "id": "bof1-journey-frozentime-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "時がとまった村",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/c129ccb454e4cac279f8111b76161128.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "Nobody in チャム村 (Carmen) moves or answers.",
+    "caption": "Nobody in チャム村 (Carmen) moves or answers.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-frozentime"
+  },
+  {
+    "id": "bof1-journey-frozentime",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "Frozen in time",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/22-013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Nobody in Carmen moves or answers.",
+    "caption": "Nobody in Carmen moves or answers.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-frozentime"
+  },
+  {
+    "id": "bof1-journey-alan-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "エラン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/79ebd29fbfa46a9af2e0af1fc84008a8.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "エラン (Alan), the only one who can still move, says that this is チャム村 (Carmen).",
+    "caption": "エラン (Alan), the only one who can still move, says that this is チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "エラン",
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-alan"
+  },
+  {
+    "id": "bof1-journey-alan",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "Alan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/24-015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Alan, the only one who can still move, came back a few days ago and found time stopped.",
+    "caption": "Alan, the only one who can still move, came back a few days ago and found time stopped.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Alan",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-alan"
+  },
+  {
+    "id": "bof1-journey-holidaytree-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "海辺の木",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/3f2a571985ac0c580dceaeb922b31126.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "A lone tree stands by the ruins on the south coast.",
+    "caption": "A lone tree stands by the ruins on the south coast.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-holidaytree"
+  },
+  {
+    "id": "bof1-journey-holidaytree",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12492",
+    "title": "The tree by the sea",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/8-005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu stands at the lone tree by the ruins on the south coast.",
+    "caption": "Ryu stands at the lone tree by the ruins on the south coast.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Ryu",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-holidaytree"
+  },
+  {
+    "id": "bof1-journey-tock-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "時空の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/3a66b566eec82a117b74c22bd91df749.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "時空の塔 (Tock) stands in the woods just east of チャム村 (Carmen).",
+    "caption": "時空の塔 (Tock) stands in the woods just east of チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-tock"
+  },
+  {
+    "id": "bof1-journey-tock",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "Tock",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/28-018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Tock stands in the woods near Carmen.",
+    "caption": "Tock stands in the woods near Carmen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-tock"
+  },
+  {
+    "id": "bof1-journey-arrowring-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "矢印の床",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/9caa679f8a3bb328b5d6444be1006589.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The arrows on the floor of 時空の塔 (Tock) carry the party two steps the way they point.",
+    "caption": "The arrows on the floor of 時空の塔 (Tock) carry the party two steps the way they point.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-arrowring"
+  },
+  {
+    "id": "bof1-journey-arrowring",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "The arrows on the floor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/31-021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "The arrows on the floor of Tock carry the party two steps the way they point.",
+    "caption": "The arrows on the floor of Tock carry the party two steps the way they point.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-arrowring"
+  },
+  {
+    "id": "bof1-journey-arrowwalls-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "壁のむこうへ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/69c6734fb61ed9189ca3c66b5d373b81.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The arrows in 時空の塔 (Tock) carry the party through walls.",
+    "caption": "The arrows in 時空の塔 (Tock) carry the party through walls.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-arrowwalls"
+  },
+  {
+    "id": "bof1-journey-arrowwalls",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "Through the walls",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/35-025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "The arrows in Tock carry the party through walls.",
+    "caption": "The arrows in Tock carry the party through walls.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-arrowwalls"
+  },
+  {
+    "id": "bof1-journey-arrowmaze-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "矢印だらけの部屋",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/8bd858666153983736cd2f432619f731.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "Arrows cover the floor of this room in 時空の塔 (Tock).",
+    "caption": "Arrows cover the floor of this room in 時空の塔 (Tock).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-arrowmaze"
+  },
+  {
+    "id": "bof1-journey-arrowmaze",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "The maze of arrows",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/41-031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Arrows cover the floor of this room in Tock.",
+    "caption": "Arrows cover the floor of this room in Tock.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-arrowmaze"
+  },
+  {
+    "id": "bof1-journey-cerltock-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "四天王カーラ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/d56aef06811aac8613b0e9068db181be.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーラ (Cerl), one of the 四天王, greets Ryu at the top of 時空の塔 (Tock).",
+    "caption": "カーラ (Cerl), one of the 四天王, greets Ryu at the top of 時空の塔 (Tock).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カーラ",
+      "四天王",
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-cerltock"
+  },
+  {
+    "id": "bof1-journey-cerltock",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "Cerl in Tock",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/49-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Cerl tells the party at the top of Tock that it is over.",
+    "caption": "Cerl tells the party at the top of Tock that it is over.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Cerl",
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-cerltock"
+  },
+  {
+    "id": "bof1-journey-stoppedtown-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "とめられた村",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a8116820c600400950da41f98ed8c273.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーラ (Cerl) shows チャム村 (Carmen) and says that the whole world will soon be like this.",
+    "caption": "カーラ (Cerl) shows チャム村 (Carmen) and says that the whole world will soon be like this.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カーラ",
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-stoppedtown"
+  },
+  {
+    "id": "bof1-journey-stoppedtown",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "The stopped town",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/52-041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Cerl shows the party Carmen, where she has stopped time.",
+    "caption": "Cerl shows the party Carmen, where she has stopped time.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Cerl",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-stoppedtown"
+  },
+  {
+    "id": "bof1-journey-thatsalan-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "エラン？",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/4f523c79e2afacb3e92d68cbaf1f7d53.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーラ (Cerl) sees エラン (Alan) moving and cannot believe it.",
+    "caption": "カーラ (Cerl) sees エラン (Alan) moving and cannot believe it.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カーラ",
+      "エラン"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-thatsalan"
+  },
+  {
+    "id": "bof1-journey-thatsalan",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "Is that Alan?",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/54-043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Cerl sees somebody moving in Carmen and asks if it is Alan.",
+    "caption": "Cerl sees somebody moving in Carmen and asks if it is Alan.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Cerl",
+      "Alan"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-thatsalan"
+  },
+  {
+    "id": "bof1-journey-timehole-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "時空のゆがみ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/545e66f3bb00946e3a8c1745a7964488.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The hole in time and space swallows the party.",
+    "caption": "The hole in time and space swallows the party.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-timehole"
+  },
+  {
+    "id": "bof1-journey-timehole",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12493",
+    "title": "The distortion",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/57-046.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "The hole in time and space swallows the party.",
+    "caption": "The hole in time and space swallows the party.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-timehole"
+  },
+  {
+    "id": "bof1-journey-castout-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "飛ばされた仲間",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a0ac91d1748b67f45604e5ebc6914799.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The others land close to チャム村 (Carmen).",
+    "caption": "The others land close to チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-castout"
+  },
+  {
+    "id": "bof1-journey-castout",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "The others land",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/1-000.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "The others land close to Carmen.",
+    "caption": "The others land close to Carmen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-castout"
+  },
+  {
+    "id": "bof1-journey-ryualone-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "リュウひとり",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/bef19ab58c443b4f2a1752e184248593.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu lands alone at the ruins on the coast.",
+    "caption": "Ryu lands alone at the ruins on the coast.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-ryualone"
+  },
+  {
+    "id": "bof1-journey-ryualone",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "Ryu is alone",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/7-004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu finds himself alone at the ruins on the coast.",
+    "caption": "Ryu finds himself alone at the ruins on the coast.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-ryualone"
+  },
+  {
+    "id": "bof1-journey-walkback-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "チャム村へもどる",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/03a159a6d880c506e6481bcf709404b9.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu walks back to チャム村 (Carmen) alone.",
+    "caption": "Ryu walks back to チャム村 (Carmen) alone.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-walkback"
+  },
+  {
+    "id": "bof1-journey-walkback",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "Back to Carmen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/9-006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu walks back to Carmen alone.",
+    "caption": "Ryu walks back to Carmen alone.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-walkback"
+  },
+  {
+    "id": "bof1-journey-ninasafe-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "ぶじだったのね",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a33133c003da50232907170e69db2555.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) is glad that Ryu is safe. Everyone has come back to チャム村 (Carmen).",
+    "caption": "ニーナ (Nina) is glad that Ryu is safe. Everyone has come back to チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-ninasafe"
+  },
+  {
+    "id": "bof1-journey-ninasafe",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "Ryu, you're alive!",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/10-007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Nina is glad that Ryu is alive. Everyone is in Carmen.",
+    "caption": "Nina is glad that Ryu is alive. Everyone is in Carmen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-ninasafe"
+  },
+  {
+    "id": "bof1-journey-knoweachother-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "しりあい",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/67e229ebcca44d6d34cd4c51b95942d3.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party hears in a house in チャム村 (Carmen) that エラン (Alan) and カーラ (Cerl) seem to know each other.",
+    "caption": "The party hears in a house in チャム村 (Carmen) that エラン (Alan) and カーラ (Cerl) seem to know each other.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エラン",
+      "カーラ",
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-knoweachother"
+  },
+  {
+    "id": "bof1-journey-knoweachother",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12494",
+    "title": "They know each other",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/12-008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bo says in a house in Carmen that Alan and Cerl seem to know each other.",
+    "caption": "Bo says in a house in Carmen that Alan and Cerl seem to know each other.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bo",
+      "Alan",
+      "Cerl",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-knoweachother"
+  },
+  {
+    "id": "bof1-journey-afteralan-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "エランを追って",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/271b515fa80958e056298c1d905be908.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party follows エラン (Alan) to 時空の塔 (Tock).",
+    "caption": "The party follows エラン (Alan) to 時空の塔 (Tock).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エラン",
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-afteralan"
+  },
+  {
+    "id": "bof1-journey-afteralan",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "After Alan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/21-013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party follows Alan to Tock.",
+    "caption": "The party follows Alan to Tock.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Alan",
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-afteralan"
+  },
+  {
+    "id": "bof1-journey-itsyou-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "あのカーラなんだろ？",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/7d1ff97ee37d96035ac01ce03ed159c1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "エラン (Alan) asks カーラ (Cerl) if she is the one he knew.",
+    "caption": "エラン (Alan) asks カーラ (Cerl) if she is the one he knew.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エラン",
+      "カーラ",
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-itsyou"
+  },
+  {
+    "id": "bof1-journey-itsyou",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "Cerl, it's you",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/26-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Alan asks Cerl if it is her.",
+    "caption": "Alan asks Cerl if it is her.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Alan",
+      "Cerl",
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-itsyou"
+  },
+  {
+    "id": "bof1-journey-cerlbeaten-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "思ったよりやるね",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/7efb8f3fbee8f8709eda5c15b20e135d.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーラ (Cerl) admits after the fight that the party is better than she thought.",
+    "caption": "カーラ (Cerl) admits after the fight that the party is better than she thought.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カーラ",
+      "時空の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-cerlbeaten"
+  },
+  {
+    "id": "bof1-journey-cerlbeaten",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "Stronger than she thought",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/34-024.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Cerl admits after the fight that the party is stronger than she thought.",
+    "caption": "Cerl admits after the fight that the party is stronger than she thought.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cerl",
+      "Tock"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-cerlbeaten"
+  },
+  {
+    "id": "bof1-journey-hostages-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "人質",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/b8b990f390043b63348616b59c18fdb4.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーラ (Cerl) threatens to move time on until the people of チャム村 (Carmen) die.",
+    "caption": "カーラ (Cerl) threatens to move time on until the people of チャム村 (Carmen) die.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カーラ",
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-hostages"
+  },
+  {
+    "id": "bof1-journey-hostages",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "Carmen as hostage",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/38-028.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Cerl threatens to advance time until the people of Carmen are gone.",
+    "caption": "Cerl threatens to advance time until the people of Carmen are gone.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cerl",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-hostages"
+  },
+  {
+    "id": "bof1-journey-smartfish-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "ものわかりのいいさかな",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/e164c71bb281a42e249e40174afb339f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーラ (Cerl) praises マニーロ (Gobi), who wants to withdraw.",
+    "caption": "カーラ (Cerl) praises マニーロ (Gobi), who wants to withdraw.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カーラ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-smartfish"
+  },
+  {
+    "id": "bof1-journey-smartfish",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "Smart for a fish",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/39-029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Cerl says that Gobi is pretty smart for a fish.",
+    "caption": "Cerl says that Gobi is pretty smart for a fish.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cerl",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-smartfish"
+  },
+  {
+    "id": "bof1-journey-castagain-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "また飛ばされる",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a956e091c235855ab39fbef40f64a646.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "Most of the party lands near チャム村 (Carmen) again.",
+    "caption": "Most of the party lands near チャム村 (Carmen) again.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "チャム村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-castagain"
+  },
+  {
+    "id": "bof1-journey-castagain",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "Thrown out again",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/45-035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Most of the party lands near Carmen again.",
+    "caption": "Most of the party lands near Carmen again.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-castagain"
+  },
+  {
+    "id": "bof1-journey-cerlcastle-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "カーラの城",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/384cc38f18d8d99fd74f666162815e77.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーラ (Cerl) has brought Ryu along to her own castle by mistake.",
+    "caption": "カーラ (Cerl) has brought Ryu along to her own castle by mistake.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カーラ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-cerlcastle"
+  },
+  {
+    "id": "bof1-journey-cerlcastle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-9.md",
+    "section": "12495",
+    "title": "The castle of Cerl",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2037/48-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2037/",
+    "width": 480,
+    "height": 320,
+    "alt": "Cerl says that it was a mistake to let Ryu come to her castle.",
+    "caption": "Cerl says that it was a mistake to let Ryu come to her castle.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cerl",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-cerlcastle"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.56 - 2027-01-01
+
+- Added the ninth part of the journey of I: the last fusions, Carmen, Tock and Cerl.
+- Added 76 pictures to it, 38 scenes in Japanese and English each.
+
 ## 0.3.55 - 2027-01-01
 
 - Added the eighth part of the journey of I: Spring, Spyre and the nightmare of Mote.

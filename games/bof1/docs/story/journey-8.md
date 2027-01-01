@@ -672,4 +672,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 The てんのかぎ (SkyKey) stops the machine on the left, and the winter ends. [diary part 26](https://studiopoppo.jp/poppoblog/game-play/55006/), [playthrough part 35](https://lparchive.org/Breath-of-Fire/Update%2035/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 9](journey-9.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
