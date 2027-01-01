@@ -18,7 +18,7 @@ Official art book, September 14, 2000. Capcom (game artwork); Tatsuya Yoshikawa 
 | Hironobu Takeshita | Producer |
 | 吉川達哉 (Tatsuya Yoshikawa) | Character design |
 
-Contents: [plan](#40331), [what was left out](#40332), [names with a hidden meaning](#40333), [art](#40334), [battles and mini-games](#40335), [the way to the shops](#40336).
+Contents: [plan](#40331), [what was left out](#40332), [names with a hidden meaning](#40333), [art](#40334), [battles and mini-games](#40335), [the way to the shops](#40336), [the looks of Nina](#40337).
 
 ## [40331] The plan
 
@@ -188,5 +188,40 @@ In May 1999 a comment by Yoshiki Okamoto of Capcom was taken to mean a game for 
 The dates and the story of the shop are from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire-iv/).
 
 Source for the other parts of this page: [The Graphics of Breath of Fire IV, staff interview](https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/), translated by RJ Seitz and edited by Odjn Ryu. We did not compare it with the Japanese book.
+
+
+## [40337] The looks of Nina
+
+ニーナ (Nina) was meant to differ from the Nina of Breath of Fire III: gentle, slender and fragile.
+
+<!-- illustration:bof4-making-nina-sketches -->
+![Pencil sketches of ニーナ (Nina): her head and shoulders from several sides, with small wings and notes on her hair.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-IV-Utsurowazaru-Mono-PS1-Nina-Sketches-Dengeki-PlayStation-D30-SLPM-80547.png)
+
+*Pencil sketches of ニーナ (Nina): her head and shoulders from several sides, with small wings and notes on her hair.*
+
+Sketches from the disc D30 of 電撃PlayStation, named by Dragnier. Capcom (artwork); ravilesmana (source of the picture, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/).
+<!-- /illustration:bof4-making-nina-sketches -->
+
+<!-- illustration:bof4-making-nina-shield -->
+![ニーナ (Nina) with her wings spread and a thin staff, in front of a coat of arms with two birds.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-IV-Utsurowazaru-Mono-PS1-Nina-Character-Artwork-4.png)
+
+*ニーナ (Nina) with her wings spread and a thin staff, in front of a coat of arms with two birds.*
+
+Official artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/).
+<!-- /illustration:bof4-making-nina-shield -->
+
+<!-- illustration:bof4-making-nina-moon -->
+![ニーナ (Nina) with a staff that carries a crescent moon in a ring. Her wings hang down her back.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-IV-Utsurowazaru-Mono-PS1-Nina-Character-Artwork-2.png)
+
+*ニーナ (Nina) with a staff that carries a crescent moon in a ring. Her wings hang down her back.*
+
+Official artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/).
+<!-- /illustration:bof4-making-nina-moon -->
+
+- Her looks hardly changed on the way. Only her wings became smaller step by step.
+- The game does not give her age. The art book guesses about 16.
+- It is the design of this game that Tatsuya Yoshikawa likes best.
+
+The facts come from [Dragnier's page on Nina](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/).
 
 [Game versions](index.md) | [Scenes cut from the English version](../story/cut-scenes.md) | [Mini-games and puzzles](../playing/minigames.md) | [Master index](../master-index.md)

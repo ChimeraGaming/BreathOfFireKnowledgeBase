@@ -160006,7 +160006,8 @@
       "ディース",
       "モグ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof1-diff-gba-portraits"
   },
   {
     "id": "bof1-diff-gba-robot",
@@ -160601,6 +160602,176 @@
       "Nina",
       "パドラーム",
       "Fireball"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-making-nina-sketches",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40337",
+    "title": "Sketches of Nina",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-IV-Utsurowazaru-Mono-PS1-Nina-Sketches-Dengeki-PlayStation-D30-SLPM-80547.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/",
+    "width": 640,
+    "height": 480,
+    "alt": "Pencil sketches of ニーナ (Nina): her head and shoulders from several sides, with small wings and notes on her hair.",
+    "caption": "Pencil sketches of ニーナ (Nina): her head and shoulders from several sides, with small wings and notes on her hair.",
+    "version": "Sketches from the disc D30 of 電撃PlayStation, named by Dragnier",
+    "credit": "Capcom (artwork); ravilesmana (source of the picture, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-making-nina-shield",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40337",
+    "title": "Nina before a coat of arms",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-IV-Utsurowazaru-Mono-PS1-Nina-Character-Artwork-4.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/",
+    "width": 608,
+    "height": 1069,
+    "alt": "ニーナ (Nina) with her wings spread and a thin staff, in front of a coat of arms with two birds.",
+    "caption": "ニーナ (Nina) with her wings spread and a thin staff, in front of a coat of arms with two birds.",
+    "version": "Official artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-making-nina-moon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40337",
+    "title": "Nina with a moon staff",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-IV-Utsurowazaru-Mono-PS1-Nina-Character-Artwork-2.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/",
+    "width": 1053,
+    "height": 1593,
+    "alt": "ニーナ (Nina) with a staff that carries a crescent moon in a ring. Her wings hang down her back.",
+    "caption": "ニーナ (Nina) with a staff that carries a crescent moon in a ring. Her wings hang down her back.",
+    "version": "Official artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-nina-small",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Small drawing of Nina",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-II-Shimei-no-Ko-SFC-Nina-Chibi-Illustration-Instruction-Manual.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/",
+    "width": 1416,
+    "height": 1674,
+    "alt": "A small, round drawing of ニーナ (Nina) with her dark wings, from the Japanese manual.",
+    "caption": "A small, round drawing of ニーナ (Nina) with her dark wings, from the Japanese manual.",
+    "version": "Drawing from the Japanese Super Famicom manual, named by Dragnier",
+    "credit": "Capcom (artwork); unknown artist; Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-diff-gba-portraits-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10345",
+    "title": "The new portraits",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-GBA-8-Characters-Menu-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The new portraits in the American menu: Ryu, Nina, Bo and Karn on the left, Gobi, Ox, Bleu and Mogu on the right. Karn has a lighter skin than in the Japanese menu.",
+    "caption": "The new portraits in the American menu: Ryu, Nina, Bo and Karn on the left, Gobi, Ox, Bleu and Mogu on the right. Karn has a lighter skin than in the Japanese menu.",
+    "version": "American Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Karn",
+      "Gobi",
+      "Ox",
+      "Bleu",
+      "Mogu"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-gba-portraits"
+  },
+  {
+    "id": "bof1-diff-snes-robot",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10345",
+    "title": "The Stone Robot on the SNES",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-SNES-Stone-Robot-Cutscene-4-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "巨人 (the Stone Robot) fires its beam on the SNES, in front of plain black.",
+    "caption": "巨人 (the Stone Robot) fires its beam on the SNES, in front of plain black.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "巨人",
+      "Stone Robot"
     ],
     "language": "none"
   }

@@ -449,6 +449,14 @@ Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwo
 Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwork); unknown artist; Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/).
 <!-- /illustration:bof2-art-nina-manual -->
 
+<!-- illustration:bof2-art-nina-small -->
+![A small, round drawing of ニーナ (Nina) with her dark wings, from the Japanese manual.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-II-Shimei-no-Ko-SFC-Nina-Chibi-Illustration-Instruction-Manual.png)
+
+*A small, round drawing of ニーナ (Nina) with her dark wings, from the Japanese manual.*
+
+Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwork); unknown artist; Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/).
+<!-- /illustration:bof2-art-nina-small -->
+
 - リンプー (Katt) goes back in part to a girl in the manga ウルフガイ (WolfGuy) of 1970. The girl is called フースー and can turn into a tiger.
 - Katt learns three strong spells early but has too little AP for them. The writer Makoto Ikehara explained that Katt admires wisdom and wants to be like ニーナ (Nina).
 - The credits call her Rinpoo Chuan. The second word is a playful form of ちゃん.

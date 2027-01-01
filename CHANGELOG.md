@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.175 - 2027-01-01
+
+- Breath of Fire IV: sketches and drawings of Nina.
+- Breath of Fire I: the portraits of the American Game Boy Advance version, and the Stone Robot on the SNES.
+- Breath of Fire II: one more drawing from the Japanese manual.
+
 ## 0.3.174 - 2027-01-01
 
 - Breath of Fire V: four early designs of Nina.

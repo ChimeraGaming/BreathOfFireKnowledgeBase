@@ -220,6 +220,22 @@ Japanese Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dra
 American Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/).
 <!-- /illustration:bof1-diff-gba-robot -->
 
+<!-- illustration:bof1-diff-gba-portraits-english -->
+![The new portraits in the American menu: Ryu, Nina, Bo and Karn on the left, Gobi, Ox, Bleu and Mogu on the right. Karn has a lighter skin than in the Japanese menu.](https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-GBA-8-Characters-Menu-Color-Correction-4X.png)
+
+*The new portraits in the American menu: Ryu, Nina, Bo and Karn on the left, Gobi, Ox, Bleu and Mogu on the right. Karn has a lighter skin than in the Japanese menu.*
+
+American Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/).
+<!-- /illustration:bof1-diff-gba-portraits-english -->
+
+<!-- illustration:bof1-diff-snes-robot -->
+![巨人 (the Stone Robot) fires its beam on the SNES, in front of plain black.](https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-SNES-Stone-Robot-Cutscene-4-4X-DAR-BIL.png)
+
+*巨人 (the Stone Robot) fires its beam on the SNES, in front of plain black.*
+
+SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/).
+<!-- /illustration:bof1-diff-snes-robot -->
+
 The new scenes are the dragon at the beginning, which now moves, 巨人 (the Stone Robot), キュラ (Cort), the dragons カイザードラゴン (Rudra) and さいごのちから (Agni), セイラ (Sara) and the sunset of the true ending. The Stone Robot has a background now, and the screen flashes when it fires.
 
 ## [10346] Known editions
