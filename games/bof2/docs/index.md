@@ -73,6 +73,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Evidence and unfinished questions | [Research register](research/index.md) |
 | Menus, battle, fishing, hunting and Dragon's Tear colors | [Playing the game](playing/index.md) |
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire II](playing/bosses.md) |
+| Side trips: who can move into TownShip, cooking, treasure from the sea and hidden shops | [Side trips](playing/side-trips.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 | The journey, prologue: the village of Gate, the cave and the rangers | [Prologue](story/prologue.md) |
 | The journey, part 1: the lost pet, the Battle Show, Joker, Windia and the frog prince | [Part 1](story/journey.md) |

@@ -607,4 +607,4 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 | Barubary | バルバロイ | Barbaroi | 5,000 | 4,000 | 5,000 | Use the last dragon form, and W.Fruit to get AP back. He hits harder below half HP. ([part 93](https://lparchive.org/Breath-of-Fire-II/Update%2093/)) |
 | Deathevn | デスエバン | Deathevan | 10,000 | 0 | 0 | Drains HP and AP from everybody. Bring a healer with much AP, Nina for her magic, and Ryu and Katt to attack. ([part 94](https://lparchive.org/Breath-of-Fire-II/Update%2094/)) |
 
-[Playing](index.md) | [Official artwork](../assets/artwork.md) | [Combat](../combat/index.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
+[Playing](index.md) | [Side trips](side-trips.md) | [Official artwork](../assets/artwork.md) | [Combat](../combat/index.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.67 - 2027-01-01
+
+- Added a page of side trips to the guide of II with 21 pictures: the people of TownShip, cooking, treasure chests in the sea, the fish merchant, the lone weapon shop, hidden rooms and the music player.
+
 ## 0.3.66 - 2027-01-01
 
 - Added the prologue to the journey of II: the village of Gate, the cave, the rangers, hunting and the lost pet, with 22 pictures, 11 scenes in Japanese and English each.

@@ -282,4 +282,4 @@ Nintendo's [Wii U manual](https://www.nintendo.co.jp/data/software/manual/WUP-N-
 
 The game is saved by talking to the priest of a church (教会) or at a 竜神のほこら (dragon god shrine). With four or more characters in the party, the shrine can also swap members.
 
-[Combat](../combat/index.md) | [Maps](../maps/index.md) | [Bosses](bosses.md) | [Master index](../master-index.md)
+[Side trips](side-trips.md) | [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Bosses](bosses.md) | [Master index](../master-index.md)

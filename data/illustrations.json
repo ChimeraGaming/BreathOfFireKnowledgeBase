@@ -42287,6 +42287,607 @@
     "scene": "bof2-boss-deathevn"
   },
   {
+    "id": "bof2-side-houses",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "できたじゃ ねーか！！",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140926/21/pu2014/69/d2/p/o0360024013079143787.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930671062.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The carpenter stands in front of his house in 共同体 (TownShip) and says that the new houses are finished.",
+    "caption": "The carpenter stands in front of his house in 共同体 (TownShip) and says that the new houses are finished.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記06_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-heckler",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "Heckler wants a shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2035/37-Breath_of_Fire_II_%28USA%29036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
+    "width": 512,
+    "height": 448,
+    "alt": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
+    "caption": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "Heckler",
+      "HomeTown",
+      "TownShip",
+      "Jean"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-window",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "Another window color",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140926/21/pu2014/01/86/p/o0360024013079143788.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930671062.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The menu after ウイン has changed its color in 共同体 (TownShip). リュウ (Ryu), ステン (Sten), タペタ (Jean) and ランド (Rand) are in the party.",
+    "caption": "The menu after ウイン has changed its color in 共同体 (TownShip). リュウ (Ryu), ステン (Sten), タペタ (Jean) and ランド (Rand) are in the party.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記06_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "共同体",
+      "リュウ",
+      "ステン",
+      "タペタ",
+      "ランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-cookmenu",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22332",
+    "title": "What to cook",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2035/16-Breath_of_Fire_II_%28USA%29015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
+    "width": 512,
+    "height": 448,
+    "alt": "The cooking menu in TownShip asks for four things from the bag.",
+    "caption": "The cooking menu in TownShip asks for four things from the bag.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "TownShip",
+      "Cooking"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-cookdone",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22332",
+    "title": "The meal is ready",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2035/18-Breath_of_Fire_II_%28USA%29017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
+    "width": 512,
+    "height": 448,
+    "alt": "The cook in TownShip hands over one Ammonia, made from four Vitamins.",
+    "caption": "The cook in TownShip hands over one Ammonia, made from four Vitamins.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "TownShip",
+      "Cooking",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-sugar",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22332",
+    "title": "おうごんとう 6000ゼニー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/e0/3f/p/o0360024013087347969.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The party sells おうごんとう (golden sugar) in a shop and gets 6000 Zenny for each one.",
+    "caption": "The party sells おうごんとう (golden sugar) in a shop and gets 6000 Zenny for each one.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "おうごんとう",
+      "Cooking"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-spot-emperor-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "The water southeast of 共同体",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/7f/dc/p/o0360024013091783065.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) stands at the fishing spot southeast of 共同体 (TownShip) that only the great bird can reach. The chest here holds the こうていの剣.",
+    "caption": "リュウ (Ryu) stands at the fishing spot southeast of 共同体 (TownShip) that only the great bird can reach. The chest here holds the こうていの剣.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "リュウ",
+      "Fishing"
+    ],
+    "language": "japanese",
+    "scene": "bof2-side-spot-emperor"
+  },
+  {
+    "id": "bof2-side-spot-emperor",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "The water with the Emperor Edge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/8-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu stands at the fishing spot where the chest holds the Emperor Edge. It is evening.",
+    "caption": "Ryu stands at the fishing spot where the chest holds the Emperor Edge. It is evening.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fishing"
+    ],
+    "language": "english",
+    "scene": "bof2-side-spot-emperor"
+  },
+  {
+    "id": "bof2-side-emperor",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "The chest is open",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/15-Breath_of_Fire_II_%28USA%29014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu has pulled a chest out of the sea and finds the Emperor Edge, called so in this translation.",
+    "caption": "Ryu has pulled a chest out of the sea and finds the Emperor Edge, called so in this translation.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fishing",
+      "Emperor Edge"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-spot-life-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "The water near ゲイト村",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/57/ac/p/o0360024013091783063.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) and the party at the fishing spot northwest of ゲイト村 (Gate). The chest here holds the 命の鎧.",
+    "caption": "リュウ (Ryu) and the party at the fishing spot northwest of ゲイト村 (Gate). The chest here holds the 命の鎧.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "リュウ",
+      "Fishing",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-side-spot-life"
+  },
+  {
+    "id": "bof2-side-spot-life",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "The water near Gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/18-Breath_of_Fire_II_%28USA%29016.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu and the party at the fishing spot near Gate. The chest here holds the Life Armor.",
+    "caption": "Ryu and the party at the fishing spot near Gate. The chest here holds the Life Armor.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fishing",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-side-spot-life"
+  },
+  {
+    "id": "bof2-side-bracelet",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "てつのうでわ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/96/61/p/o0360024013087348970.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) finds the てつのうでわ (iron bracelet) in a chest from the sea north of 共同体 (TownShip).",
+    "caption": "リュウ (Ryu) finds the てつのうでわ (iron bracelet) in a chest from the sea north of 共同体 (TownShip).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "equipment"
+    ],
+    "subjects": [
+      "リュウ",
+      "Fishing",
+      "てつのうでわ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-swimmer",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22334",
+    "title": "The merchant in the water",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/21-Gobi.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "A fish merchant, whom this translation calls a Manillo, swims among the fish below Ryu.",
+    "caption": "A fish merchant, whom this translation calls a Manillo, swims among the fish below Ryu.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Ryu",
+      "Manillo",
+      "Fishing"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-maniro",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22334",
+    "title": "まいど！ 武器屋でおま",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/55/4d/p/o0360024013091783064.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The fish merchant マニーロ opens his weapon shop for リュウ (Ryu) at a fishing spot southwest of ファマ村 (FarmTown).",
+    "caption": "The fish merchant マニーロ opens his weapon shop for リュウ (Ryu) at a fishing spot southwest of ファマ村 (FarmTown).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "マニーロ",
+      "リュウ",
+      "Fishing"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-landing",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22335",
+    "title": "The landing without a beach",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/50/86/p/o0360024013087348972.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) lands from the whale on the island of the weapon shop. There is no beach here, and only the Game Boy Advance version allows it.",
+    "caption": "リュウ (Ryu) lands from the whale on the island of the weapon shop. There is no beach here, and only the Game Boy Advance version allows it.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "shops"
+    ],
+    "subjects": [
+      "リュウ",
+      "World map"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-island",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22335",
+    "title": "The island from the air",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/3-Breath_of_Fire_II_%28USA%29002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "The great bird flies over the island with the lone weapon shop.",
+    "caption": "The great bird flies over the island with the lone weapon shop.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "shops"
+    ],
+    "subjects": [
+      "World map",
+      "Great bird"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-stock",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22335",
+    "title": "The stock of the lone shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/4-Breath_of_Fire_II_%28USA%29003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "The list of the lone weapon shop, from the Sun Mask for 6800 Zenny to the Mother Robe for 28000 Zenny.",
+    "caption": "The list of the lone weapon shop, from the Sun Mask for 6800 Zenny to the Mother Robe for 28000 Zenny.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "Shop"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-book-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22336",
+    "title": "エバのしょ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/f1/92/p/o0360024013087348986.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ボッシュ (Bow) gets the エバのしょ in a church of エバ after many gifts of money.",
+    "caption": "ボッシュ (Bow) gets the エバのしょ in a church of エバ after many gifts of money.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "エバのしょ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-side-book"
+  },
+  {
+    "id": "bof2-side-book",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22336",
+    "title": "The Book of Eva",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/30-Breath_of_Fire_II_%28USA%29027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu gets the Book of Eva in a church after twenty gifts of money.",
+    "caption": "Ryu gets the Book of Eva in a church after twenty gifts of money.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "Ryu",
+      "Book of Eva"
+    ],
+    "language": "english",
+    "scene": "bof2-side-book"
+  },
+  {
+    "id": "bof2-side-star",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22337",
+    "title": "スターブリンガー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/be/ea/p/o0360024013091783915.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "locations"
+    ],
+    "subjects": [
+      "ニーナ",
+      "スターブリンガー",
+      "盗人の墓"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-sound",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22338",
+    "title": "15 ぼくたちのたびだち",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/00/d0/p/o0360024013091783062.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち.",
+    "caption": "サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "サマナー",
+      "共同体",
+      "Music"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-prologue-village-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/prologue.md",
