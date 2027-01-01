@@ -24262,6 +24262,2273 @@
     "scene": "bof1-journey-mogurises"
   },
   {
+    "id": "bof1-journey-southcave-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "南の洞窟",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/2fa90bfe7702ceed9259a9c6a42c71f1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "A cave opens in the mountains south of グラモール (Gramor).",
+    "caption": "A cave opens in the mountains south of グラモール (Gramor).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "グラモール",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-southcave"
+  },
+  {
+    "id": "bof1-journey-southcave",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "The cave to the south",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/4-001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "A cave opens in the mountains south of Gramor.",
+    "caption": "A cave opens in the mountains south of Gramor.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gramor",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-southcave"
+  },
+  {
+    "id": "bof1-journey-coldcave-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "トンネル",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e4faf8aadf487b3ed4cd122ba1e86747.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party walks through the cave to 春の村 (Spring).",
+    "caption": "The party walks through the cave to 春の村 (Spring).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-coldcave"
+  },
+  {
+    "id": "bof1-journey-coldcave",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "Through the cold cave",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/5-002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party walks through the cave to Spring.",
+    "caption": "The party walks through the cave to Spring.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-coldcave"
+  },
+  {
+    "id": "bof1-journey-snowland-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "雪の国",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/354a194bb794ffc1c0b551c62af9d6d6.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "Snow and ice lie around 春の村 (Spring).",
+    "caption": "Snow and ice lie around 春の村 (Spring).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-snowland"
+  },
+  {
+    "id": "bof1-journey-snowland",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "Land of snow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/13-008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Snow and ice lie around Spring.",
+    "caption": "Snow and ice lie around Spring.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-snowland"
+  },
+  {
+    "id": "bof1-journey-frozenspring-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "春の村",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/95a1c78846de540ecf431028a4b30582.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "A villager says that this place is called 春の村 (Spring), though nobody may believe it.",
+    "caption": "A villager says that this place is called 春の村 (Spring), though nobody may believe it.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-frozenspring"
+  },
+  {
+    "id": "bof1-journey-frozenspring",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "Spring in the snow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/14-009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party stands in the snow in Spring.",
+    "caption": "The party stands in the snow in Spring.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-frozenspring"
+  },
+  {
+    "id": "bof1-journey-frozenfall-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "凍った滝",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/512686f8a0061947fd92892dbd4c25a1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "The waterfall north of 春の村 (Spring) is frozen, so the way behind it is shut.",
+    "caption": "The waterfall north of 春の村 (Spring) is frozen, so the way behind it is shut.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-frozenfall"
+  },
+  {
+    "id": "bof1-journey-frozenfall",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "The frozen waterfall",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/17-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "The waterfall in Spring is frozen.",
+    "caption": "The waterfall in Spring is frozen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-frozenfall"
+  },
+  {
+    "id": "bof1-journey-spyre-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "天の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/615781c9ac68939a0ce7d88e8c448655.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "天の塔 (Spyre) stands in the frozen lake. The mark on the ground in front of it is a place where モグ (Mogu) can dig.",
+    "caption": "天の塔 (Spyre) stands in the frozen lake. The mark on the ground in front of it is a place where モグ (Mogu) can dig.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-spyre"
+  },
+  {
+    "id": "bof1-journey-spyre",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12481",
+    "title": "Spyre",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/21-014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Spyre stands in the frozen lake. Mogu can dig at the mark on the ground in front of it.",
+    "caption": "Spyre stands in the frozen lake. Mogu can dig at the mark on the ground in front of it.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spyre",
+      "Mogu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-spyre"
+  },
+  {
+    "id": "bof1-journey-underspyre-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "塔の地下",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e64b23536e5a9aa743ea6e828184be3e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "The hole of モグ (Mogu) leads under 天の塔 (Spyre).",
+    "caption": "The hole of モグ (Mogu) leads under 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-underspyre"
+  },
+  {
+    "id": "bof1-journey-underspyre",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "Below Spyre",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/23-016.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "The hole of Mogu leads under Spyre.",
+    "caption": "The hole of Mogu leads under Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-underspyre"
+  },
+  {
+    "id": "bof1-journey-golem-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "ゼリーゴーレム",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/50624aafdc2a070a1fa420d8330a063f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "A ゼリーゴーレム (Golem) fights the fused ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and Ryu.",
+    "caption": "A ゼリーゴーレム (Golem) fights the fused ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and Ryu.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ゼリーゴーレム",
+      "ダンク",
+      "ニーナ",
+      "ビルダー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-golem"
+  },
+  {
+    "id": "bof1-journey-golem",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "Golem",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/24-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Golem fights Ryu, the fused Karn, Nina and Bleu below Spyre.",
+    "caption": "A Golem fights Ryu, the fused Karn, Nina and Bleu below Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Golem",
+      "Ryu",
+      "Karn",
+      "Nina",
+      "Bleu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-golem"
+  },
+  {
+    "id": "bof1-journey-pillars-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "水の洞窟",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/90639f4e2a9fd56751fd14610c72e13e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "Pillars stand in the flooded cave below 天の塔 (Spyre).",
+    "caption": "Pillars stand in the flooded cave below 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-pillars"
+  },
+  {
+    "id": "bof1-journey-pillars",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "The pillars in the water",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/29-022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Pillars stand in the flooded cave below Spyre.",
+    "caption": "Pillars stand in the flooded cave below Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-pillars"
+  },
+  {
+    "id": "bof1-journey-meadow-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "草原の階",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/4a1a78867127d8dd0694bc551ebf05cb.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "Grass covers this floor of 天の塔 (Spyre).",
+    "caption": "Grass covers this floor of 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-meadow"
+  },
+  {
+    "id": "bof1-journey-meadow",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "The green floor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/31-023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Grass covers this floor of Spyre.",
+    "caption": "Grass covers this floor of Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-meadow"
+  },
+  {
+    "id": "bof1-journey-storm-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "嵐の階",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/47bc4ffb4e247497d9924f4106fd895a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "Rain and wind rage on this floor of 天の塔 (Spyre).",
+    "caption": "Rain and wind rage on this floor of 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-storm"
+  },
+  {
+    "id": "bof1-journey-storm",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "The stormy floor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/34-025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Rain and wind rage on this floor of Spyre.",
+    "caption": "Rain and wind rage on this floor of Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-storm"
+  },
+  {
+    "id": "bof1-journey-sandfloor-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "砂漠の階",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/2bc3d99cf3ac8366bf586bf775837e95.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "Sand covers this floor of 天の塔 (Spyre).",
+    "caption": "Sand covers this floor of 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-sandfloor"
+  },
+  {
+    "id": "bof1-journey-sandfloor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "The desert floor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/36-027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Sand covers this floor of Spyre.",
+    "caption": "Sand covers this floor of Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-sandfloor"
+  },
+  {
+    "id": "bof1-journey-icefloor-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "氷の階",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/56e5959c48e9054c96fd470a5913d2cb.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ice covers this floor of 天の塔 (Spyre).",
+    "caption": "Ice covers this floor of 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-icefloor"
+  },
+  {
+    "id": "bof1-journey-icefloor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "The icy floor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/38-029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ice covers this floor of Spyre.",
+    "caption": "Ice covers this floor of Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-icefloor"
+  },
+  {
+    "id": "bof1-journey-skyfloor-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "空の階",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a8c7d70b3737a179af3b45fb8618ce19.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party stands in the middle of the sky in 天の塔 (Spyre).",
+    "caption": "The party stands in the middle of the sky in 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-skyfloor"
+  },
+  {
+    "id": "bof1-journey-skyfloor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "The sky floor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/42-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party stands in the middle of the sky in Spyre.",
+    "caption": "The party stands in the middle of the sky in Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-skyfloor"
+  },
+  {
+    "id": "bof1-journey-starfloor-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "星空の最上階",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/15c23bc04f80e925cd440b1015c0fdfb.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "The top floor of 天の塔 (Spyre) lies among the stars.",
+    "caption": "The top floor of 天の塔 (Spyre) lies among the stars.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-starfloor"
+  },
+  {
+    "id": "bof1-journey-starfloor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "Among the stars",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/44-035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "The top floor of Spyre lies among the stars.",
+    "caption": "The top floor of Spyre lies among the stars.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-starfloor"
+  },
+  {
+    "id": "bof1-journey-mote-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "四天王ジグムト",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c36d70fd259f77e8d8b02dc96c30ea77.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "ジグムト (Mote), one of the 四天王, has been waiting for the party in 天の塔 (Spyre).",
+    "caption": "ジグムト (Mote), one of the 四天王, has been waiting for the party in 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムト",
+      "四天王",
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-mote"
+  },
+  {
+    "id": "bof1-journey-mote",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "Mote is waiting",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/48-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mote waits in the place of the Key at the top of Spyre.",
+    "caption": "Mote waits in the place of the Key at the top of Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote",
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-mote"
+  },
+  {
+    "id": "bof1-journey-invitation-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "夢の世界へご招待",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e779e7621c1d56e102c631cc7cb862ce.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "ジグムト (Mote) invites the party to the world of dreams.",
+    "caption": "ジグムト (Mote) invites the party to the world of dreams.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムト",
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-invitation"
+  },
+  {
+    "id": "bof1-journey-invitation",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12482",
+    "title": "Mote's surprise",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/49-039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mote has prepared a surprise for the party.",
+    "caption": "Mote has prepared a surprise for the party.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote",
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-invitation"
+  },
+  {
+    "id": "bof1-journey-nightmare-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "悪夢の世界の町",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c0fa70bcd8d3ee549c58b075dfb5fe79.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party wakes up in a town in the nightmare of ジグムト (Mote).",
+    "caption": "The party wakes up in a town in the nightmare of ジグムト (Mote).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-nightmare"
+  },
+  {
+    "id": "bof1-journey-nightmare",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "The town in the nightmare",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/2-001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party wakes up in a town in the dream world of Mote.",
+    "caption": "The party wakes up in a town in the dream world of Mote.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-nightmare"
+  },
+  {
+    "id": "bof1-journey-skyspirit-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "天の鍵の精霊",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/9112b1e6c9cc49a31b2299fb00fd1305.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The spirit who guards the てんのかぎ (SkyKey) has been locked in the nightmare too.",
+    "caption": "The spirit who guards the てんのかぎ (SkyKey) has been locked in the nightmare too.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "てんのかぎ",
+      "精霊"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-skyspirit"
+  },
+  {
+    "id": "bof1-journey-skyspirit",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "The spirit of the SkyKey",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/8-003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The spirit who protects the SkyKey has been locked in the dream too.",
+    "caption": "The spirit who protects the SkyKey has been locked in the dream too.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "SkyKey",
+      "Spirit"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-skyspirit"
+  },
+  {
+    "id": "bof1-journey-emptyland-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "悪夢の世界",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0e528f6945be527267cf74e10a6569d4.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "No enemies appear on the world map of the nightmare.",
+    "caption": "No enemies appear on the world map of the nightmare.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-emptyland"
+  },
+  {
+    "id": "bof1-journey-emptyland",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "The empty land",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/17-009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "No enemies appear on the world map of the dream.",
+    "caption": "No enemies appear on the world map of the dream.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-emptyland"
+  },
+  {
+    "id": "bof1-journey-nightcave-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "塔の前の洞窟",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/2a70026ccbea513fb76b831aead64bae.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The cave in the cliffs lies south of the tower of ジグムト (Mote).",
+    "caption": "The cave in the cliffs lies south of the tower of ジグムト (Mote).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-nightcave"
+  },
+  {
+    "id": "bof1-journey-nightcave",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "The cave below the tower",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/20-011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The cave in the cliffs lies south of the tower of Mote.",
+    "caption": "The cave in the cliffs lies south of the tower of Mote.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-nightcave"
+  },
+  {
+    "id": "bof1-journey-redcave-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "洞窟の入り口",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5a01d583cc607f49ca5d62e8fcbaa653.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party enters the cave in the nightmare of ジグムト (Mote).",
+    "caption": "The party enters the cave in the nightmare of ジグムト (Mote).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-redcave"
+  },
+  {
+    "id": "bof1-journey-redcave",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "Inside the cave",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/21-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party enters the cave in the dream of Mote.",
+    "caption": "The party enters the cave in the dream of Mote.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-redcave"
+  },
+  {
+    "id": "bof1-journey-fivechests-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "宝箱の部屋",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/568969b70ed2adb6b691d29c627fd495.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "One of the chests in this room shuts the way out.",
+    "caption": "One of the chests in this room shuts the way out.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-fivechests"
+  },
+  {
+    "id": "bof1-journey-fivechests",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "The room of chests",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/26-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "One of the chests in this room shuts the way out.",
+    "caption": "One of the chests in this room shuts the way out.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-fivechests"
+  },
+  {
+    "id": "bof1-journey-conscience-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "ジグムトの良心",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/b02e39a8c4418951b1f5896da1d485b6.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The conscience of ジグムト (Mote) greets the party in the cave.",
+    "caption": "The conscience of ジグムト (Mote) greets the party in the cave.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムトの良心"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-conscience"
+  },
+  {
+    "id": "bof1-journey-conscience",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "Mote's Conscience",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/33-022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mote's Conscience introduces himself in the cave.",
+    "caption": "Mote's Conscience introduces himself in the cave.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote's Conscience"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-conscience"
+  },
+  {
+    "id": "bof1-journey-healroom-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "回復の水",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/8c6d98b5080df624ecf7e0cdd6293b22.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The cave has water that heals and a place to save.",
+    "caption": "The cave has water that heals and a place to save.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-healroom"
+  },
+  {
+    "id": "bof1-journey-healroom",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "The resting place",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/37-026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The cave has two healing springs and a place to save.",
+    "caption": "The cave has two healing springs and a place to save.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-healroom"
+  },
+  {
+    "id": "bof1-journey-glassbridge-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "ガラスの道",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a7c9831b9d5a627c4e6fe84f0c4c51a5.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "A narrow path of glass crosses the darkness.",
+    "caption": "A narrow path of glass crosses the darkness.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-glassbridge"
+  },
+  {
+    "id": "bof1-journey-glassbridge",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "The glass bridge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/38-027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "A narrow bridge of glass crosses the darkness.",
+    "caption": "A narrow bridge of glass crosses the darkness.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-glassbridge"
+  },
+  {
+    "id": "bof1-journey-spinning-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "回る視界",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5b90e395316ec394ec78c0e068653026.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The view spins when the party steps on a switch on the glass path.",
+    "caption": "The view spins when the party steps on a switch on the glass path.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "悪夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-spinning"
+  },
+  {
+    "id": "bof1-journey-spinning",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12483",
+    "title": "Everything turns",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/41-030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The view spins when Ryu steps on a switch on the glass bridge.",
+    "caption": "The view spins when Ryu steps on a switch on the glass bridge.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "World of Dreams",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-spinning"
+  },
+  {
+    "id": "bof1-journey-towerhall-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "塔の中",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/f7dd0865f76c8da84e19a27140a003f6.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party enters the tower of ジグムト (Mote).",
+    "caption": "The party enters the tower of ジグムト (Mote).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムトの塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-towerhall"
+  },
+  {
+    "id": "bof1-journey-towerhall",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "Inside the tower of Mote",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/44-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party enters the tower of Mote.",
+    "caption": "The party enters the tower of Mote.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote's tower"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-towerhall"
+  },
+  {
+    "id": "bof1-journey-panels-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "二色の床",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5c85612f3da413e76890059b3dc4be48.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The yellow and pink panels on the floor hurt whoever steps on them.",
+    "caption": "The yellow and pink panels on the floor hurt whoever steps on them.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムトの塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-panels"
+  },
+  {
+    "id": "bof1-journey-panels",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "The colored panels",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/46-035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The yellow and pink panels on the floor hurt whoever steps on them.",
+    "caption": "The yellow and pink panels on the floor hurt whoever steps on them.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote's tower"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-panels"
+  },
+  {
+    "id": "bof1-journey-threeways-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "三つの階段",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/348e0c112d763f191cd02cb52b351e5c.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "Panels lie in front of all three stairs.",
+    "caption": "Panels lie in front of all three stairs.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムトの塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-threeways"
+  },
+  {
+    "id": "bof1-journey-threeways",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "Three ways",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/47-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "Panels lie in front of all three ways.",
+    "caption": "Panels lie in front of all three ways.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote's tower"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-threeways"
+  },
+  {
+    "id": "bof1-journey-karntrap-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "落とし穴をみつける",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e4028a95ed2f427d697c21efe46ddff9.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) finds a pit at the dead end. It is the way on.",
+    "caption": "ダンク (Karn) finds a pit at the dead end. It is the way on.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ダンク",
+      "落とし穴"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-karntrap"
+  },
+  {
+    "id": "bof1-journey-karntrap",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "Karn finds the pit",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/49-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "Karn finds a trap at the dead end. It is the way on.",
+    "caption": "Karn finds a trap at the dead end. It is the way on.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Karn",
+      "Trap"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-karntrap"
+  },
+  {
+    "id": "bof1-journey-rightstairs-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "正しい階段",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/6115374fb1622bc82f0c74abf7b42b41.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The red circle from the diary marks the right stairs, at the bottom right.",
+    "caption": "The red circle from the diary marks the right stairs, at the bottom right.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムトの塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-rightstairs"
+  },
+  {
+    "id": "bof1-journey-rightstairs",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "The right stairs",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/52-041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The stairs at the bottom right are the right ones.",
+    "caption": "The stairs at the bottom right are the right ones.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote's tower"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-rightstairs"
+  },
+  {
+    "id": "bof1-journey-moteface-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "ジグムトとの対面",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a8396daad14123bf49444a7c56561070.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "ジグムト (Mote) cannot believe that anyone picks a fight with him in his own dream.",
+    "caption": "ジグムト (Mote) cannot believe that anyone picks a fight with him in his own dream.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムト"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-moteface"
+  },
+  {
+    "id": "bof1-journey-moteface",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "Facing Mote",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/55-043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mote asks how the party dares to fight him in his own world.",
+    "caption": "Mote asks how the party dares to fight him in his own world.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-moteface"
+  },
+  {
+    "id": "bof1-journey-unhurt-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "きかんなー",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/181c2a802600e5cfb4bf4b764b102662.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "ジグムト (Mote) laughs, for the attacks do not hurt him at all.",
+    "caption": "ジグムト (Mote) laughs, for the attacks do not hurt him at all.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムト"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-unhurt"
+  },
+  {
+    "id": "bof1-journey-unhurt",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "Mote cannot be hurt",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/57-045.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mote laughs that the party cannot touch him.",
+    "caption": "Mote laughs that the party cannot touch him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-unhurt"
+  },
+  {
+    "id": "bof1-journey-blockpower-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "良心のたすけ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/8bda669d61ce93e0b739f16da6820372.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The conscience of ジグムト (Mote) seals his power.",
+    "caption": "The conscience of ジグムト (Mote) seals his power.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムトの良心",
+      "ジグムト"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-blockpower"
+  },
+  {
+    "id": "bof1-journey-blockpower",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "The Conscience helps",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/58-046.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Conscience blocks the power of Mote so that the party can attack.",
+    "caption": "The Conscience blocks the power of Mote so that the party can attack.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote's Conscience",
+      "Mote"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-blockpower"
+  },
+  {
+    "id": "bof1-journey-motefalls-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "ジグムトの最期",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/7b5560a2c2fd104ad757ea4bcbee09bb.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The beaten ジグムト (Mote) is surprised that he still had a conscience.",
+    "caption": "The beaten ジグムト (Mote) is surprised that he still had a conscience.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ジグムト"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-motefalls"
+  },
+  {
+    "id": "bof1-journey-motefalls",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12484",
+    "title": "The end of Mote",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/61-049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The beaten Mote does not feel so good.",
+    "caption": "The beaten Mote does not feel so good.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mote"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-motefalls"
+  },
+  {
+    "id": "bof1-journey-spiritback-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "精霊がもどる",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/dc31f5aab8c48c98a670d4e55e963fd1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The spirit of 天の塔 (Spyre) is glad to be back to normal.",
+    "caption": "The spirit of 天の塔 (Spyre) is glad to be back to normal.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "精霊",
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-spiritback"
+  },
+  {
+    "id": "bof1-journey-spiritback",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "The spirit is back",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/64-052.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The spirit is back in its place at the top of Spyre.",
+    "caption": "The spirit is back in its place at the top of Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spirit",
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-spiritback"
+  },
+  {
+    "id": "bof1-journey-skykey-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "てんのかぎ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/2f67fa302ee6cee3fb84904b81131250.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The てんのかぎ (SkyKey) lies on the pillar at the top of 天の塔 (Spyre).",
+    "caption": "The てんのかぎ (SkyKey) lies on the pillar at the top of 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "てんのかぎ",
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-skykey"
+  },
+  {
+    "id": "bof1-journey-skykey",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "SkyKey",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/65-053.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "The SkyKey lies on the pillar at the top of Spyre.",
+    "caption": "The SkyKey lies on the pillar at the top of Spyre.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "SkyKey",
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-skykey"
+  },
+  {
+    "id": "bof1-journey-spyregreen-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "雪どけ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0cca6511b83e035d1794da6f37217791.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "Grass grows around 天の塔 (Spyre) again.",
+    "caption": "Grass grows around 天の塔 (Spyre) again.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-spyregreen"
+  },
+  {
+    "id": "bof1-journey-spyregreen",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "The snow is gone",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/69-057.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "Grass grows around Spyre again.",
+    "caption": "Grass grows around Spyre again.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spyre"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-spyregreen"
+  },
+  {
+    "id": "bof1-journey-springgreen-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "春がきた村",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/ca827bf68241dbef4cbcec89885bdc73.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "春の村 (Spring) is warm and green again.",
+    "caption": "春の村 (Spring) is warm and green again.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "春の村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-springgreen"
+  },
+  {
+    "id": "bof1-journey-springgreen",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-8.md",
+    "section": "12485",
+    "title": "Spring in spring",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/1-000.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Spring is warm and green again.",
+    "caption": "Spring is warm and green again.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Spring"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-springgreen"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",

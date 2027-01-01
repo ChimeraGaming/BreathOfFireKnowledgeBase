@@ -109,5 +109,6 @@ The first survey inspected project source, build files, save-layout tables and p
 | [The journey, part 5](story/journey-5.md) | The fort, Nabal Castle, Wisdon, Bleu and the defense of Prima |
 | [The journey, part 6](story/journey-6.md) | Camlon, Tunlan, Gust, the Lab of Cort and Nicholie |
 | [The journey, part 7](story/journey-7.md) | The bridge, Gramor, the princess of Tunlan and the dream of Mogu |
+| [The journey, part 8](story/journey-8.md) | Spring, Spyre and the nightmare of Mote |
 
 [Search](search.md) | [Master index](master-index.md)

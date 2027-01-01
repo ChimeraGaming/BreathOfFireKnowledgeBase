@@ -726,4 +726,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Magic works best against ドリーマー, see [Bosses](../combat/bosses.md). After the dream モグ joins for good. He can dig in the odd patches of soil on the world map. Under one of them north of Nanai and in a hole in Bleak ダンク (Karn) learns his last two fusions, Doof and Puka. Puka can open the plates with the dragon's head. [diary part 24](https://studiopoppo.jp/poppoblog/game-play/54922/), [playthrough part 33](https://lparchive.org/Breath-of-Fire/Update%2033/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 8](journey-8.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.55 - 2027-01-01
+
+- Added the eighth part of the journey of I: Spring, Spyre and the nightmare of Mote.
+- Added 80 pictures to it, 40 scenes in Japanese and English each.
+
 ## 0.3.54 - 2027-01-01
 
 - Added the seventh part of the journey of I: the bridge, Gramor, the princess of Tunlan and the dream of Mogu.
