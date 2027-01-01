@@ -162,6 +162,14 @@ Ordinary attack application skips direct HP changes when enemy HP equals `65535`
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html).
 <!-- /illustration:bof3-gameplay-01027 -->
 
+<!-- illustration:bof3-pu2014-myria -->
+![ミリア (Myria) faces リュウ, ペコロス (Peco) and モモ (Momo) on the raised platform.](https://stat.ameba.jp/user_images/20140915/21/pu2014/a7/9d/j/o0480027213067869958.jpg)
+
+*ミリア (Myria) faces リュウ, ペコロス (Peco) and モモ (Momo) on the raised platform.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html).
+<!-- /illustration:bof3-pu2014-myria -->
+
 ## [31411] Remaining checks
 
 No original enemy block, save, battle trace or disc was loaded. Probabilities describe source comparisons under the stated uniform-roll assumption, not an independently tested RNG distribution. Complete enemy/encounter catalogues, boss endings, dynamic rewards, AI conditions and regional/PSP comparisons remain incomplete.

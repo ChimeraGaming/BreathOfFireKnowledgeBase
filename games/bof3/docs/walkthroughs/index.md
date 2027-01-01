@@ -63,6 +63,14 @@ Region maps identify places to enter and provide Guide and Camp controls. The ex
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html).
 <!-- /illustration:bof3-gameplay-00047 -->
 
+<!-- illustration:bof3-pu2014-windia-east -->
+![The ウインディア東部 map shows an unnamed place to enter and the 決定, ガイド and キャンプ controls.](https://stat.ameba.jp/user_images/20140823/22/pu2014/e4/53/j/o0480027213044269876.jpg)
+
+*The ウインディア東部 map shows an unnamed place to enter and the 決定, ガイド and キャンプ controls.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記03\_幼年期ペコロス加入まで). [Source](https://ameblo.jp/pu2014/entry-11914242917.html).
+<!-- /illustration:bof3-pu2014-windia-east -->
+
 <!-- illustration:bof3-gameplay-00906 -->
 ![Caer Xhan is selected as a world-map entrance in the Desert.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSw6M5ns-35xd0BXEzs-9y5rDIMLieFOwsCZuTT3gCwUSuejh8T_iZWIcl-ROXV25ScAFD0-7VHRfQmjwAX-YwICca46Lqz8_AMOXcGctJHhXOTtc72-gH5FSalEqBpaKaxbkJ2vaR15r0mcfVyE83NZACzDr-oqDGztRaiGKoxeCmqKhbHGDUBUnn/s1440/ULES00193_00906.jpg)
 

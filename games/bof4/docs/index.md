@@ -18,6 +18,14 @@ Official promotional artwork published August 13, 2015. Capcom (official game ar
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof4-capcom-scene-parts -->
 
+<!-- illustration:bof4-lp-sandflier-parts -->
+![Ryu and Nina ask about sandflier parts in the back room of the tavern in Sarai. The merchant says that sandfliers were designed as war machines.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/58-Breath_of_Fire_IV_00279.jpg)
+
+*Ryu and Nina ask about sandflier parts in the back room of the tavern in Sarai. The merchant says that sandfliers were designed as war machines.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-lp-sandflier-parts -->
+
 <!-- illustration:bof4-capcom-scene-senesta -->
 ![Capcom titles this scene セネスタの町で情報収集. The party listens to マーロック, whose portrait is beside the text.](https://www.4gamer.net/games/227/G022777/20150831057/SS/005.jpg)
 

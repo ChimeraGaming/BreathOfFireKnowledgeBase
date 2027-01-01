@@ -10,6 +10,14 @@ Selected USA SNES inventory, equipment and acquisition readers from rages4calm's
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Layout compared with the VGMaps maps of Nanai, Tantar/Tuntar and Spring. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-shop-counter -->
 
+<!-- illustration:bof1-poppo-shop-counter -->
+![The shopkeeper welcomes the hero to the ぶきや (weapon shop) in the town at ナナイ (Nanai).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/4a60a0739e2219222213912a634dfa63.png)
+
+*The shopkeeper welcomes the hero to the ぶきや (weapon shop) in the town at ナナイ (Nanai).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-poppo-shop-counter -->
+
 Contents: [packed words](#11301), [record lookup](#11302), [equipping](#11303), [shops](#11304), [containers](#11305), [hidden items](#11306), [existing options](#11307), [limits](#11308).
 
 ## [11301] An inventory entry is more than an item ID
@@ -62,6 +70,14 @@ shop_word reads a 16-bit stock pointer at $A7:F900 plus twice the shop number, t
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-shop-list -->
+
+<!-- illustration:bof1-poppo-shop-list -->
+![A Japanese buying list shows eight items with prices in Z, from やくそう at 13Z to きんののべぼう at 65000Z.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/87e4d8b940a522f2d460d23d8c844e42.png)
+
+*A Japanese buying list shows eight items with prices in Z, from やくそう at 13Z to きんののべぼう at 65000Z.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
+<!-- /illustration:bof1-poppo-shop-list -->
 
 The randomizer's stock reader checks 36 nine-byte stock blocks and scans at most eight entries per shop, stopping at a zero byte. Those checks describe the expected USA table layout. Randomized or Definitive stock can replace the highlighted byte before the menu comparison sees it. [shop_word](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_menuinfo.c#L235), [BofRandoShopWord and BofRandoShops](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_rando_gen.c#L256).
 
@@ -122,5 +138,13 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: original guide author. RetroMaggedon Gaming: publisher; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-rod5-find -->
+
+<!-- illustration:bof1-poppo-rod5-find -->
+![The message says たくみのさお is taken, in the same room in Tunlan (音楽の国). The English version calls it Rod5.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/7d4a9df39e6ff3813ac8bb50b28148fc.png)
+
+*The message says たくみのさお is taken, in the same room in Tunlan (音楽の国). The English version calls it Rod5.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-poppo-rod5-find -->
 
 [Weapon effects and attack consumers](../combat/attack-effects.md) | [Combat and rewards](../combat/index.md) | [Maps](../maps/index.md) | [Engine flags](../engine/index.md#10803) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

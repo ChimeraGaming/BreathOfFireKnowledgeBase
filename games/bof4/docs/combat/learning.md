@@ -10,6 +10,14 @@ Red Herring's annotated learning instructions and plaught-armor's US PlayStation
 RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: credited guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
 <!-- /illustration:bof4-original-enemy-skill-learning -->
 
+<!-- illustration:bof4-pu2014-shadow-walk -->
+![The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.](https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg)
+
+*The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_03\_第一章). [Source](https://ameblo.jp/pu2014/entry-12233170170.html).
+<!-- /illustration:bof4-pu2014-shadow-walk -->
+
 ## [41261] Learnability and candidate records
 
 In plaught-armor's US `SLUS_013.24` notes, a skill action calls `LEARN_CHECK` at RAM `0x801D8208` in the round overlay. Skill records begin at `0x8019ADD0`, with twelve bytes per ID. The low nibble of record byte `+2` gives learning level: zero is not learnable; levels one through eight select a difficulty divisor.
@@ -21,6 +29,14 @@ In plaught-armor's US `SLUS_013.24` notes, a skill action calls `LEARN_CHECK` at
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-scias-learns -->
+
+<!-- illustration:bof4-lp-nina-learns-snooze -->
+![The message says that Nina learned Snooze during a battle.](https://lparchive.org/Breath-of-Fire-IV/Update%2013/8-Breath_of_Fire_IV_00672.jpg)
+
+*The message says that Nina learned Snooze during a battle.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
+<!-- /illustration:bof4-lp-nina-learns-snooze -->
 
 The original path considers guarding party members in party order. Its return values are documented as zero for a non-learnable skill, one for a successful acquisition and `255` when nobody learns it. The learned action need not be an ordinary Attack: the action record distinguishes kind 1 Attack from kind 4 skill. [Battle notes, Enemy-skill learning][battle]; [skill-table note][skills].
 

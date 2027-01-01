@@ -10,6 +10,14 @@ Compare weight, element and special effects as well as Power or Defense. A stron
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-items-menu -->
 
+<!-- illustration:bof3-pu2014-items-menu -->
+![The アイテム menu shows リュウ, レイ (Rei) and ガーランド (Garr) with their levels, HP and AP below the same row of icons.](https://stat.ameba.jp/user_images/20160508/00/pu2014/0a/61/j/o0620035113640145721.jpg)
+
+*The アイテム menu shows リュウ, レイ (Rei) and ガーランド (Garr) with their levels, HP and AP below the same row of icons.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止08). [Source](https://ameblo.jp/pu2014/entry-12158054792.html).
+<!-- /illustration:bof3-pu2014-items-menu -->
+
 This is a selected reference for US PlayStation `SLUS-00422`, based on the source reconstruction at commit `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It is not a complete catalogue or a retail playthrough. PSP, Japanese and PAL data need separate checks.
 
 Read [stealing and battle drops](steal-and-drops.md) for immediate theft, Pilfer damage, Charm/event state, collected rewards and inventory insertion.

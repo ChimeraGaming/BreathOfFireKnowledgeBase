@@ -86,6 +86,14 @@ The recorded best catch for a species determines its contribution. Repeating a s
 Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html).
 <!-- /illustration:bof3-fish-record -->
 
+<!-- illustration:bof3-pu2014-lure-technique -->
+![The 説明 (Rule) page of the same fishing menu explains ルアーテクニック, with button rhythms from 2びょうし to 7びょうし.](https://stat.ameba.jp/user_images/20140817/23/pu2014/8e/d7/j/o0480027213038108187.jpg)
+
+*The 説明 (Rule) page of the same fishing menu explains ルアーテクニック, with button rhythms from 2びょうし to 7びょうし.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_釣り攻略). [Source](https://ameblo.jp/pu2014/entry-11911414121.html).
+<!-- /illustration:bof3-pu2014-lure-technique -->
+
 ```text
 if s >= L:
     species_score = M

@@ -50,6 +50,14 @@ Red Herring identifies eight-byte spell-table entries at file offset `0x1C32C` i
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-foulu-magic -->
 
+<!-- illustration:bof4-lp-foulu-waterspout -->
+![Fou-Lu, changed into a dragon form, has Waterspout selected. The text above calls it a water attack. The last entry is Revert Form.](https://lparchive.org/Breath-of-Fire-IV/Update%2031/22-Breath_of_Fire_IV_01614.jpg)
+
+*Fou-Lu, changed into a dragon form, has Waterspout selected. The text above calls it a water attack. The last entry is Revert Form.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+<!-- /illustration:bof4-lp-foulu-waterspout -->
+
 The note says that the first dragon spell is locked before Chapter 3. Its printed instructions show a chapter-flag byte reader, a bit-index mask of 7, extraction of one bit, and `sltiu ... ,1` producing one when the returned low byte is zero. That fragment does not include every caller argument or a complete spell-table layout; the broad chapter interpretation remains Red Herring's annotation. [Pre-Chapter 3 instructions][chapter].
 
 ## [41504] Japanese names and progression reports

@@ -22,6 +22,14 @@ The substitution cycle is fire, wind, water, earth, then fire again. Both spells
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-fire-combo -->
 
+<!-- illustration:bof4-lp-burn-combo -->
+![Fire magic hits an enemy in the South Desert. The combo counter reads 1 hit, with 105 damage and a fire mark.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/25-Breath_of_Fire_IV_00304.jpg)
+
+*Fire magic hits an enemy in the South Desert. The combo counter reads 1 hit, with 105 damage and a fire mark.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-lp-burn-combo -->
+
 <!-- illustration:bof4-rpgfan-wind-combo -->
 ![The 風 (wind) emblem appears at the lower left. The combo counter reads 5 hits, with 1185 damage.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0161.gif)
 

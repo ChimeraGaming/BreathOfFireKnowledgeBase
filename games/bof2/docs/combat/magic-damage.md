@@ -100,6 +100,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
 <!-- /illustration:bof2-gamespark-kaiser-dragon -->
 
+<!-- illustration:bof2-legends-ifeleet -->
+![A red dragon fights the enemy that the English version spells Ifeleet. It is イフリート in Japanese.](https://legendsoflocalization.com/media/reviews/bof2/naming/naming%20%2813%29.png)
+
+*A red dragon fights the enemy that the English version spells Ifeleet. It is イフリート in Japanese.*
+
+English Super NES version. Capcom (game imagery); Legends of Localization (Breath of Fire II (Super NES) Localization Review). [Source](https://legendsoflocalization.com/articles/bof2-localization-review/).
+<!-- /illustration:bof2-legends-ifeleet -->
+
 loc_024FDC reads caster current AP at +$4C, then immediately clears that word. Maximum AP comes from +$4E. Both inputs are halved with a right shift before the ratio calculation. For the domain `0 <= current_AP <= maximum_AP <= 511`, with `maximum_AP >= 2`, the selected arithmetic is:
 
     q = floor(256 * floor(current_AP / 2) / floor(maximum_AP / 2))

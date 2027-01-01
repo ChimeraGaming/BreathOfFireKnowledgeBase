@@ -10,6 +10,14 @@ This is a source-based description of the USA PlayStation `SLUS-00422` area form
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof3-field-layers -->
 
+<!-- illustration:bof3-lp-mine-flashback -->
+![The same wooden platform with its square lamps. The source shows it in the nightmare Ryu has at camp.](https://lparchive.org/Breath-of-Fire-III/Update%2014/56-SLUS_004.22_22012013_140023_0683.png)
+
+*The same wooden platform with its square lamps. The source shows it in the nightmare Ryu has at camp.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
+<!-- /illustration:bof3-lp-mine-flashback -->
+
 ## [30905] One area, several data blocks
 
 `BIN/WORLDnn/AREAnnn.EMI` contains several independently loaded entries. A block's load argument identifies its role more reliably than its row number. AREA layouts vary. [Source: upstream area-format inventory](https://github.com/raulcorreia7/bof3-wiki/blob/62ab18d2ca73e26d8ae1eb180e9e98f59124800c/src/content/docs/formats/area.md).

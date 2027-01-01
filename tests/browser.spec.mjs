@@ -10,6 +10,8 @@ const gameChapters=new Map(await Promise.all(games.map(async game=>[game.id,JSON
 const otherGames=JSON.parse(await fs.readFile(new URL('../data/other-games.json',import.meta.url),'utf8'));
 const artwork=JSON.parse(await fs.readFile(new URL('../data/artwork.json',import.meta.url),'utf8'));
 const illustrations=JSON.parse(await fs.readFile(new URL('../data/illustrations.json',import.meta.url),'utf8'));
+// An English picture with a Japanese partner is hidden until the visitor picks English.
+const shownByDefault=record=>!(record.scene&&record.language==='english');
 const illustrationRoute=record=>record.file==='docs/other-games.md'?'../other-games.html':'../'+record.file.replace(/^games\//,'').replace('/docs/','/').replace(/\.md$/,'.html');
 const pageErrors = new WeakMap();
 const imageFailures = new WeakMap();
@@ -25,7 +27,7 @@ async function failReferenceImage(page,image,reason){
 }
 test('guide images keep captions, source credits and proportions at narrow widths',async({page,baseURL})=>{
   test.setTimeout(60000);
-  const examples=games.map(game=>illustrations.find(record=>record.gameId===game.id));
+  const examples=games.map(game=>illustrations.find(record=>record.gameId===game.id&&shownByDefault(record)));
   examples.push(illustrations.find(record=>record.file==='docs/other-games.md'));
   for(const record of examples){
     expect(record).toBeTruthy();
@@ -56,7 +58,7 @@ test('guide images keep captions, source credits and proportions at narrow width
 });
 
 test('guide images describe themselves on hover and enlarge without leaving the page',async({page,baseURL,isMobile})=>{
-  const record=illustrations.find(record=>record.gameId==='bof3');
+  const record=illustrations.find(record=>record.gameId==='bof3'&&shownByDefault(record));
   await page.goto(new URL(illustrationRoute(record),baseURL).href);
   const address=page.url(),figure=page.locator(`#figure-${record.id}`),link=figure.locator('.guide-image'),dialog=page.locator('.image-zoom');
   await link.scrollIntoViewIfNeeded();
@@ -91,7 +93,7 @@ test('guide images describe themselves on hover and enlarge without leaving the 
 });
 
 test('unavailable guide images retain their explanation and working source link',async({page,baseURL})=>{
-  const record=illustrations.find(record=>record.gameId==='bof3');
+  const record=illustrations.find(record=>record.gameId==='bof3'&&shownByDefault(record));
   await page.goto(new URL(illustrationRoute(record),baseURL).href);
   const figure=page.locator(`#figure-${record.id}`);
   await figure.scrollIntoViewIfNeeded();

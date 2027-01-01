@@ -10,6 +10,14 @@ Selected USA SNES table consumers and GBA comparison points. These source notes 
 Guide image filed under SNES and labeled PAL; capture edition unverified. Capcom: game imagery. Delldongo: credited guide creator. RPG Soluce: publication; Ikoula: hosting credit. Individual screenshot capturer unstated. [Source](https://www.rpgsoluce.com/soluces/snes/bof/cheminement/chapitre-1.htm).
 <!-- /illustration:bof1-original-frog-battle -->
 
+<!-- illustration:bof1-poppo-frog-battle -->
+![The Frog is named ブリーブ on the Japanese battle screen.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0a85725251a17c435fc28bc933127020.png)
+
+*The Frog is named ブリーブ on the Japanese battle screen.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-poppo-frog-battle -->
+
 <!-- illustration:bof1-rpgfan-battle-commands -->
 ![Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of the hero, named Gdn.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-03.gif)
 
@@ -18,6 +26,14 @@ Guide image filed under SNES and labeled PAL; capture edition unverified. Capcom
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-battle-commands -->
 
+<!-- illustration:bof1-poppo-battle-commands -->
+![The six command icons use Japanese characters. ビルダー (Ox) is ready to act, beside the level, HP and AP.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/e38fa668bc708ed2c4ef3602c5d547c5.png)
+
+*The six command icons use Japanese characters. ビルダー (Ox) is ready to act, beside the level, HP and AP.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃18). [Source](https://studiopoppo.jp/poppoblog/game-play/54349/).
+<!-- /illustration:bof1-poppo-battle-commands -->
+
 <!-- illustration:bof1-rpgfan-underwater-battle -->
 ![Ryu, Ox, Bleu and Karn face three enemies on the sea floor. The enemy names are not shown.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-011.gif)
 
@@ -25,6 +41,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-underwater-battle -->
+
+<!-- illustration:bof1-poppo-underwater-battle -->
+![The party fights three enemies on the sea floor. ダンク (Karn) is ready to act.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/ff39135276f236b7426ed62f28749b08.png)
+
+*The party fights three enemies on the sea floor. ダンク (Karn) is ready to act.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
+<!-- /illustration:bof1-poppo-underwater-battle -->
 
 ## [11201] SNES enemy records
 
@@ -37,6 +61,14 @@ rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecom
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-warlock-bar -->
+
+<!-- illustration:bof1-poppo-warlock-bar -->
+![The bar shows the health of ガーディアン during a battle. ギリアム (Bo) is ready to act.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/368a3a287dda59dc6f291b36e0025715.png)
+
+*The bar shows the health of ガーディアン during a battle. ギリアム (Bo) is ready to act.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
+<!-- /illustration:bof1-poppo-warlock-bar -->
 
 | Offset | Reader interpretation |
 | --- | --- |

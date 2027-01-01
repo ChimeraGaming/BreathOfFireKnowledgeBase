@@ -10,6 +10,14 @@ A technical reference for Breath of Fire II, maintained by ChimeraGaming. This g
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof2-capcom-portal-009 -->
 
+<!-- illustration:bof2-legends-bow-church -->
+![Bow speaks to Ryu in the church at night, before the two join up. The source adds the Japanese lines of the scene at the left.](https://legendsoflocalization.com/media/reviews/bof2/magic.png)
+
+*Bow speaks to Ryu in the church at night, before the two join up. The source adds the Japanese lines of the scene at the left.*
+
+English Super NES version. Capcom (game imagery); Legends of Localization (Breath of Fire II (Super NES) Localization Review). [Source](https://legendsoflocalization.com/articles/bof2-localization-review/).
+<!-- /illustration:bof2-legends-bow-church -->
+
 <!-- illustration:bof2-capcom-scene-first-fusion -->
 ![Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.](https://www.4gamer.net/games/227/G022777/20150831057/SS/001.jpg)
 
@@ -17,14 +25,6 @@ Japanese promotional image published August 13, 2015; pictured platform and revi
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof2-capcom-scene-first-fusion -->
-
-<!-- illustration:bof2-capcom-scene-battle-show -->
-![Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.](https://www.4gamer.net/games/227/G022777/20150831057/SS/002.jpg)
-
-*Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.*
-
-Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
-<!-- /illustration:bof2-capcom-scene-battle-show -->
 
 <!-- illustration:bof2-capcom-art-print -->
 ![Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/012.jpg)

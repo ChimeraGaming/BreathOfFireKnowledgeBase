@@ -10,6 +10,14 @@ The Bozos' USA `SLUS-20499 v1.00` source identifies the live AP records and the 
 Japanese promotional image published February 17, 2016; capture build unidentified. Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named. [Source](https://blog.ja.playstation.com/2016/02/17/20160217-bof/).
 <!-- /illustration:bof5-ap-command-list -->
 
+<!-- illustration:bof5-lp-combo-list -->
+![The command list shows Fang and Lion Smash at 20 AP each after Snakebite, with a combo bonus of 10%.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/112-112.png)
+
+*The command list shows Fang and Lion Smash at 20 AP each after Snakebite, with a combo bonus of 10%.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-lp-combo-list -->
+
 <!-- illustration:bof5-rpgfan-combo-bonus -->
 ![The battle display shows テラ＝ブレイク with a combo bonus of 40%.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-017.jpg)
 

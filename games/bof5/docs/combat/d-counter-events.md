@@ -10,6 +10,14 @@ The [stored counter units](index.md#51201), a displayed percentage, and an actio
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof5-capcom-scene-dragon -->
 
+<!-- illustration:bof5-lp-dragon-ryu -->
+![Ryu changes into his dragon form during the battle with Bosch.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2007/101-092.png)
+
+*Ryu changes into his dragon form during the battle with Bosch.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2007/).
+<!-- /illustration:bof5-lp-dragon-ryu -->
+
 ## [51281] Activation and reported turn increments
 
 The port notes name story flag `0x3A`, or the deep dungeon, as the gate for `Dragon_counter_addition`. This names a flag selector, not a verified save-file byte or a complete account of every caller. [Counter commentary][counter].

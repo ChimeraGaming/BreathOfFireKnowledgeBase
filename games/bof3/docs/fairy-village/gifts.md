@@ -10,6 +10,14 @@ Gift rewards use each worker's saved battle anchor. These notes extend the [shor
 Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-village-reward -->
 
+<!-- illustration:bof3-pu2014-village-gift -->
+![The message says that スピリットリング was received, in the same room of the Faerie Village.](https://stat.ameba.jp/user_images/20140913/19/pu2014/d2/4a/j/o0480027213065420016.jpg)
+
+*The message says that スピリットリング was received, in the same room of the Faerie Village.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-pu2014-village-gift -->
+
 [Counting](#31804) | [Reward windows](#31805) | [Worker anchors](#31806) | [Inventory failure](#31807) | [Data and checks](#31808) | [Community comparison](#31809) | [Gaps](#31810)
 
 ## [31804] The counter advances on battle entry

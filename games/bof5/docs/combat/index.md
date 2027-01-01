@@ -18,6 +18,14 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-nina-padama -->
 
+<!-- illustration:bof5-lp-fireblast -->
+![Nina casts Fireblast and flames surround an enemy for 44 damage.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2015/119-118.png)
+
+*Nina casts Fireblast and flames surround an enemy for 44 damage.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2015/).
+<!-- /illustration:bof5-lp-fireblast -->
+
 <!-- illustration:bof5-archives-combo -->
 ![舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.](https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg)
 
@@ -26,6 +34,14 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
 <!-- /illustration:bof5-archives-combo -->
 
+<!-- illustration:bof5-lp-twin-wake -->
+![Bosch lands Twin Wake on a Death Cow with a combo bonus of 20%. DEF DOWN appears below the damage.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/113-113.png)
+
+*Bosch lands Twin Wake on a Death Cow with a combo bonus of 20%. DEF DOWN appears below the damage.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-lp-twin-wake -->
+
 <!-- illustration:bof5-archives-nina-battle -->
 ![Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.](https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg)
 
@@ -33,6 +49,14 @@ Japanese promotional image published February 17, 2016. Capcom (game imagery and
 
 Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. Identified by comparison with part 8 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
 <!-- /illustration:bof5-archives-nina-battle -->
+
+<!-- illustration:bof5-lp-nina-magic-circle -->
+![Nina stands beside a burning G-Flare magic circle and a Worker Ant. The menu lists LV1, LV2 and LV3 magic.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/25-025.png)
+
+*Nina stands beside a burning G-Flare magic circle and a Worker Ant. The menu lists LV1, LV2 and LV3 magic.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-lp-nina-magic-circle -->
 
 ## [51201] D-Counter units
 
@@ -45,6 +69,14 @@ Lucasifium's raw save table labels the stored counter in hundredths of one perce
 
 Japanese promotional image published February 17, 2016; capture build unidentified. Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named. [Source](https://blog.ja.playstation.com/2016/02/17/20160217-bof/).
 <!-- /illustration:bof5-battle-hud -->
+
+<!-- illustration:bof5-lp-jolt -->
+![Nina casts Jolt below the HP and AP displays of the party.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/8-008.png)
+
+*Nina casts Jolt below the HP and AP displays of the party.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/).
+<!-- /illustration:bof5-lp-jolt -->
 
 Director Makoto Ikehara describes ordinary walking as a small contribution and says the counter keeps rising during normal play. A native port's freeze/reset cheat is an added feature, not an original resource-recovery mechanic. [Developer interview][interview]; [port options][port].
 

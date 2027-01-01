@@ -10,6 +10,14 @@ Fairy merchants reveal a prefix of a fixed catalogue. Their saved room level con
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-gameplay-01086 -->
 
+<!-- illustration:bof3-pu2014-village-room -->
+![A faerie in the village room tells the party to sort its belongings and come back, because it is carrying too much.](https://stat.ameba.jp/user_images/20141116/07/pu2014/dd/02/j/o0480027213130498204.jpg)
+
+*A faerie in the village room tells the party to sort its belongings and come back, because it is carrying too much.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記18\_レベル上げとレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11952839257.html).
+<!-- /illustration:bof3-pu2014-village-room -->
+
 ## [31881] Six catalogues from two settings
 
 Merchant is room type 5. Its subtype selects Weapons, Items or Handyman, while style selects Speed or Ability. The management menu's text rows and option tables establish this ordering; these are separate saved bytes. [Menu labels and rows][labels], [option renderer][options], [room fields](state.md#31844).

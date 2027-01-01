@@ -10,6 +10,14 @@ Contents: [scene metadata](#20901), [layout and actors](#20902), [encounters](#2
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-shops -->
 
+<!-- illustration:bof2-kessaku-hometown -->
+![At the gate of HomeTown, below the same INN and SHOP, a man says that he saw a stranger near フタビ山 to the south.](https://rpgkessaku.com/wp-content/uploads/2020/06/2020052823593700-80F923768D742848D9C9A08632967120.jpg)
+
+*At the gate of HomeTown, below the same INN and SHOP, a man says that he saw a stranger near フタビ山 to the south.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress2.html).
+<!-- /illustration:bof2-kessaku-hometown -->
+
 <!-- illustration:bof2-rpgfan-world-map -->
 ![The party crosses the world map just south of Coursair, the round building on the raised area.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-09.gif)
 
@@ -17,6 +25,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: World (Start). [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-world-map -->
+
+<!-- illustration:bof2-pu2014-coursair-map -->
+![ランド (Rand) rolls across the world map in front of コルセア (Coursair), the round building on the raised area.](https://stat.ameba.jp/user_images/20140923/13/pu2014/10/25/p/o0360024013075612816.png)
+
+*ランド (Rand) rolls across the world map in front of コルセア (Coursair), the round building on the raised area.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
+<!-- /illustration:bof2-pu2014-coursair-map -->
 
 <!-- illustration:bof2-rpgfan-town-pub -->
 ![The party walks behind the PUB in Coursair. The INN is the next building.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif)
@@ -33,6 +49,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-arena-front -->
+
+<!-- illustration:bof2-capcom-scene-battle-show -->
+![Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.](https://www.4gamer.net/games/227/G022777/20150831057/SS/002.jpg)
+
+*Capcom titles this scene あやしげな女を追って. The dialogue says that a girl will appear in the battle show.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof2-capcom-scene-battle-show -->
 
 <!-- illustration:bof2-rpgfan-town-night -->
 ![Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif)

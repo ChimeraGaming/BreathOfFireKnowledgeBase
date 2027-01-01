@@ -18,6 +18,14 @@ USA SNES-based native project at 492eeec; added interface. Capcom (original game
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-inn -->
 
+<!-- illustration:bof1-poppo-town-inn -->
+![A woman in やみのまち, the Japanese name for Bleak, speaks to the party and asks for 200ゼニー.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/48be7911f653fdd8a7ce18714828e5a6.png)
+
+*A woman in やみのまち, the Japanese name for Bleak, speaks to the party and asks for 200ゼニー.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
+<!-- /illustration:bof1-poppo-town-inn -->
+
 <!-- illustration:bof1-rpgfan-sea-floor -->
 ![The party walks on the sea floor below the exit that leads up to the beach at Gust.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif)
 
@@ -25,6 +33,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Undersea. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-sea-floor -->
+
+<!-- illustration:bof1-poppo-sea-floor -->
+![The party walks on the sea floor below the same exit, which leads up to the land of 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/f191a2cc5a3ad25f0bb18fe248bb2cb7.png)
+
+*The party walks on the sea floor below the same exit, which leads up to the land of 風の村 (Gust).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-poppo-sea-floor -->
 
 <!-- illustration:bof1-rpgfan-desert-tents -->
 ![The party stands by the pond in Arad, the desert settlement of tents.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif)
@@ -34,6 +50,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Arad. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-desert-tents -->
 
+<!-- illustration:bof1-poppo-desert-tents -->
+![A person at the entrance says that this is the desert town ヂューン, the Japanese name for Arad.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9df0509a4e7f2aeafd98c92eacff0afe.png)
+
+*A person at the entrance says that this is the desert town ヂューン, the Japanese name for Arad.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
+<!-- /illustration:bof1-poppo-desert-tents -->
+
 <!-- illustration:bof1-rpgfan-town-bell -->
 ![A large bell stands in the garden at Camlon. VGMaps lists this view of the town as Camlon (After). The INN sign is to the right.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-016.gif)
 
@@ -41,6 +65,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Camlon (After). [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-bell -->
+
+<!-- illustration:bof1-poppo-town-bell -->
+![A festival is held at カンタベル, the Japanese name for Camlon. The two fountains stand below the garden.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/9706664bcf11e2852058b755a6977d81.png)
+
+*A festival is held at カンタベル, the Japanese name for Camlon. The two fountains stand below the garden.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-poppo-town-bell -->
 
 <!-- illustration:bof1-rpgfan-music-floor -->
 ![Music notes are marked on the floor in Tunlan, between the waterfalls and green stairs.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-012.gif)
@@ -50,6 +82,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Tunlan. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-music-floor -->
 
+<!-- illustration:bof1-poppo-music-floor -->
+![The party stands between the waterfalls in 音楽の国, the Japanese name for Tunlan.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/97df54dd244fe38230d58937132b942c.png)
+
+*The party stands between the waterfalls in 音楽の国, the Japanese name for Tunlan.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-poppo-music-floor -->
+
 <!-- illustration:bof1-rpgfan-forest-shrine -->
 ![Ryu stands at a Dragon Training Shrine, where he must fight a dragon spirit alone to gain new dragon forms. It is built like the Dragon Shrines where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-017.gif)
 
@@ -57,6 +97,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Dragon Palace 1 and Dragon Palace 2, which look the same from outside. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-forest-shrine -->
+
+<!-- illustration:bof1-poppo-forest-shrine -->
+![The party stands before a Dragon Training Shrine in the forest south of タタール (Tantar).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/8edae4ce0bf403bee160f4870c62acef.png)
+
+*The party stands before a Dragon Training Shrine in the forest south of タタール (Tantar).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
+<!-- /illustration:bof1-poppo-forest-shrine -->
 
 Contents: [SNES layers](#10901), [walk attributes](#10902), [doors and flags](#10903), [GBA tables](#10904), [GBA pickups](#10905), [live state](#10906).
 
@@ -154,6 +202,14 @@ tankMage's [SNES walkthrough](https://retromaggedon.com/index.php/breath-of-fire
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-big-fish-travel -->
 
+<!-- illustration:bof1-poppo-big-fish-travel -->
+![マニーロ (Gobi) travels along the sea floor in the Big Fish form.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5a816488f82c2ce7744503b47fc0f89b.png)
+
+*マニーロ (Gobi) travels along the sea floor in the Big Fish form.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-poppo-big-fish-travel -->
+
 <!-- illustration:bof1-original-bo-forest -->
 ![Bo leads the party through the forest on the world map, east of Agua and north of Romero.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg)
 
@@ -161,6 +217,14 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. Place identified by matching the VGMaps map: World. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-bo-forest -->
+
+<!-- illustration:bof1-poppo-bo-forest -->
+![ギリアム (Bo) leads the party through the same forest on the world map, east of the floating tower.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/da629b8b5572cd0937121a23588bf920.png)
+
+*ギリアム (Bo) leads the party through the same forest on the world map, east of the floating tower.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
+<!-- /illustration:bof1-poppo-bo-forest -->
 
 <!-- illustration:bof1-capcom25-bo-hunting -->
 ![Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/d945c8ba90ccf98383c2e5c8202fc06f.gif)
@@ -187,6 +251,14 @@ The Video Game Atlas has 70 maps for the SNES game. Paco and Tropicon made most 
 
 SNES version; exact region not stated. Capcom (game imagery); David Morris, Guard Master (map); VGMaps.com (host). [Source](https://www.vgmaps.com/Atlas/SuperNES/index.htm).
 <!-- /illustration:bof1-vgmaps-world -->
+
+<!-- illustration:bof1-pidlio-world-map -->
+![Numbers on the world map mark the places listed in Japanese on the source page.](https://bof1.pidlio.com/img/sfc/wmap01.png)
+
+*Numbers on the world map mark the places listed in Japanese on the source page.*
+
+Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap01.html).
+<!-- /illustration:bof1-pidlio-world-map -->
 
 ### World
 

@@ -96,6 +96,14 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: guide and screenshot publication; individual capturer not separately named. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/fishingrewards/).
 <!-- /illustration:bof2-original-lovebr-fishing -->
 
+<!-- illustration:bof2-kessaku-emperor-sword -->
+![The message says that the treasure chest was opened and こうていのけん was obtained. The English picture shows the same message with LoveBR.](https://rpgkessaku.com/wp-content/uploads/2020/06/2020062600552700-80F923768D742848D9C9A08632967120.jpg)
+
+*The message says that the treasure chest was opened and こうていのけん was obtained. The English picture shows the same message with LoveBR.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress.html).
+<!-- /illustration:bof2-kessaku-emperor-sword -->
+
 <!-- illustration:bof2-gamespark-fishing -->
 ![Ryu fishes at a coastal fishing spot. The bars show the rod, たくみのさお, and the fish, きす.](https://www.gamespark.jp/imgs/zoom/78149.jpg)
 
@@ -103,5 +111,13 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 
 Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
 <!-- /illustration:bof2-gamespark-fishing -->
+
+<!-- illustration:bof2-legends-fishing-menu -->
+![The menu at a fishing spot lists Casting, Equip lod/bait and Return to map. The spelling lod is the game's own.](https://legendsoflocalization.com/media/reviews/bof2/fishing/fishing%20%283%29.png)
+
+*The menu at a fishing spot lists Casting, Equip lod/bait and Return to map. The spelling lod is the game's own.*
+
+English Super NES version. Capcom (game imagery); Legends of Localization (Breath of Fire II (Super NES) Localization Review). [Source](https://legendsoflocalization.com/articles/bof2-localization-review/).
+<!-- /illustration:bof2-legends-fishing-menu -->
 
 [File formats](../file-formats/index.md) | [Combat](../combat/index.md) | [Union bonuses](../combat/shaman-union.md) | [Save data](../save-data/index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

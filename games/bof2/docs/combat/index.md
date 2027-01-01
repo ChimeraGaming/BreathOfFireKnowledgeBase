@@ -18,6 +18,14 @@ RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imag
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-battle-menu -->
 
+<!-- illustration:bof2-kessaku-battle-menu -->
+![The battle menu lists とつげき, たたかう, きあい, とくのう, アイテム and てったい beside each character's HP, AP and level. The hero is named せいじ here.](https://rpgkessaku.com/wp-content/uploads/2020/07/2020062611314200-80F923768D742848D9C9A08632967120.jpg)
+
+*The battle menu lists とつげき, たたかう, きあい, とくのう, アイテム and てったい beside each character's HP, AP and level. The hero is named せいじ here.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress2lvup.html).
+<!-- /illustration:bof2-kessaku-battle-menu -->
+
 <!-- illustration:bof2-rpgfan-bird-battle -->
 ![GDN, Bow, Sten and Spar face two large birds. Sten lies on the ground with 3 HP. The enemy names are not shown.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-06.gif)
 

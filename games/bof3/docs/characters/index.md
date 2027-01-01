@@ -10,6 +10,14 @@ Ryu, Nina, Rei, Momo, Garr and Peco form the main party. Up to three travel and 
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof3-party-dialogue -->
 
+<!-- illustration:bof3-lp-bunyan-ambush -->
+![Ryu goes alone toward Bunyan, at the lower right, while Rei and Teepo stay behind by the bush.](https://lparchive.org/Breath-of-Fire-III/Update%2002/46-SLUS_004.22_17122012_152717_0619.jpg)
+
+*Ryu goes alone toward Bunyan, at the lower right, while Rei and Teepo stay behind by the bush.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2002/).
+<!-- /illustration:bof3-lp-bunyan-ambush -->
+
 The numerical tables below describe the US PlayStation reconstruction at `b88c9bb`. Field actions come from the attributed Japanese player guide. These sources have not been compared with a retail run or PSP release.
 
 ## [31101] Party roles and field actions

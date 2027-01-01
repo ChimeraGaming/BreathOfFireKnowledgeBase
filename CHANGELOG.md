@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.22 - 2027-01-01
+
+- Paired 46 more scenes and screens in I to V that now have a Japanese and an English picture, from playthroughs, a world map and a localization review.
+- Put the two pictures of the Coursair arena entrance together on the II maps page.
+
 ## 0.3.21 - 2027-01-01
 
 - Added a picture language choice at the top of every page: Japanese, English (North America) or English (Europe). The site remembers it, and it changes both guide pictures and covers.
