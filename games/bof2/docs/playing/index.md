@@ -32,6 +32,14 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_04.html).
 <!-- /illustration:bof2-nintendo-item-shop -->
 
+<!-- illustration:bof2-play-nina-status -->
+![The status screen of Nina at level 8, with 48 HP and 30 of 50 AP. Below are her Ring, Wristband, Clothing and Bandana.](https://lparchive.org/Breath-of-Fire-II/Update%2013/48-Breath_of_Fire_II_%28USA%29038.png)
+
+*The status screen of Nina at level 8, with 48 HP and 30 of 50 AP. Below are her Ring, Wristband, Clothing and Bandana.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2013/).
+<!-- /illustration:bof2-play-nina-status -->
+
 ## [22302] Battle
 
 Each character gets one command per turn. とつげき makes the whole party attack until it is cancelled, and てったい tries to run away. If everyone falls, the party returns to the last save with half its money. Source: [battle page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html).
@@ -336,6 +344,14 @@ Nintendo's [Wii U manual](https://www.nintendo.co.jp/data/software/manual/WUP-N-
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話). [Source](https://eriomura.com/blog/5198).
 <!-- /illustration:bof2-erio-07-26-japanese -->
+
+<!-- illustration:bof2-magic-bow-list-in-22311-english -->
+![The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.](https://lparchive.org/Breath-of-Fire-II/Update%2098/16-Breath_of_Fire_II_%28USA%29007.png)
+
+*The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2098/).
+<!-- /illustration:bof2-magic-bow-list-in-22311-english -->
 
 | Magic | Effect |
 | --- | --- |

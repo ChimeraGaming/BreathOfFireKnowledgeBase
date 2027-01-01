@@ -101,6 +101,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記04\_西の大陸へ). [Source](https://ameblo.jp/pu2014/entry-11929787544.html).
 <!-- /illustration:bof2-pu2014-87544-03-japanese -->
 
+<!-- illustration:bof2-magic-bow-list -->
+![The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.](https://lparchive.org/Breath-of-Fire-II/Update%2098/16-Breath_of_Fire_II_%28USA%29007.png)
+
+*The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2098/).
+<!-- /illustration:bof2-magic-bow-list -->
+
 | Japanese | English | AP | Target | Effect | Who learns it, and at which level |
 | --- | --- | --- | --- | --- | --- |
 | リリフ | Cure 1 | 4 | One member | 40 HP | Ryu 7, Bow 2, Rand (from the start), Spar (from the start) |
@@ -204,6 +212,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
 <!-- /illustration:bof2-pu2014-91589-04-japanese -->
+
+<!-- illustration:bof2-magic-boombada -->
+![The black ball of Boombada comes down on a Goo Champion and four Bomb Seeds. This translation calls the spell Earth Chant.](https://lparchive.org/Breath-of-Fire-II/Update%2098/19-Breath_of_Fire_II_%28USA%29010.png)
+
+*The black ball of Boombada comes down on a Goo Champion and four Bomb Seeds. This translation calls the spell Earth Chant.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2098/).
+<!-- /illustration:bof2-magic-boombada -->
 
 | Japanese | English | AP | Effect | Who learns it, and where |
 | --- | --- | --- | --- | --- |

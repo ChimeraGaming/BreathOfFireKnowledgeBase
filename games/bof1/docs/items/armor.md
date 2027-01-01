@@ -220,6 +220,22 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27). [Source](https://studiopoppo.jp/poppoblog/game-play/55038/).
 <!-- /illustration:bof1-gear-love-bracelet -->
 
+<!-- illustration:bof1-journey-darkbr-in-11364-english -->
+![Puka opens the plate near Auria. The DarkBR for Karn lies inside.](https://lparchive.org/Breath-of-Fire/Update%2033/61-048.png)
+
+*Puka opens the plate near Auria. The DarkBR for Karn lies inside.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
+<!-- /illustration:bof1-journey-darkbr-in-11364-english -->
+
+<!-- illustration:bof1-journey-lovebr-in-11364-english -->
+![The LoveBR for Nina or Bleu lies behind the plate on the coast near Gust.](https://lparchive.org/Breath-of-Fire/Update%2033/62-049.png)
+
+*The LoveBR for Nina or Bleu lies behind the plate on the coast near Gust.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
+<!-- /illustration:bof1-journey-lovebr-in-11364-english -->
+
 | Japanese | English | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- |
 | ゆうしゃのゆびわ | Ring |  |  | Attack +10 | Ryu | Found in こはんのほこら (Lake Cave) |

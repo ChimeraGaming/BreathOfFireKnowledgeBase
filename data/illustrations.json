@@ -39294,7 +39294,8 @@
     "subjects": [
       "よるのうでわ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof1-journey-darkbr-in-11364-english"
   },
   {
     "id": "bof1-gear-love-bracelet",
@@ -39321,7 +39322,67 @@
     "subjects": [
       "あいのうでわ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof1-journey-lovebr-in-11364-english"
+  },
+  {
+    "id": "bof1-journey-darkbr-in-11364-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11364",
+    "title": "The plate north of Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/61-048.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Puka opens the plate near Auria. The DarkBR for Karn lies inside.",
+    "caption": "Puka opens the plate near Auria. The DarkBR for Karn lies inside.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Puka",
+      "Auria",
+      "DarkBR"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-darkbr-in-11364-english"
+  },
+  {
+    "id": "bof1-journey-lovebr-in-11364-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11364",
+    "title": "The plate near Gust",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/62-049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "The LoveBR for Nina or Bleu lies behind the plate on the coast near Gust.",
+    "caption": "The LoveBR for Nina or Bleu lies behind the plate on the coast near Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Gust",
+      "LoveBR"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-lovebr-in-11364-english"
   },
   {
     "id": "bof1-gear-melon-japanese",
@@ -47191,6 +47252,34 @@
       "リュウ"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-play-nina-status",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22301",
+    "title": "Status of Nina at level 8",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2013/48-Breath_of_Fire_II_%28USA%29038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2013/",
+    "width": 512,
+    "height": 448,
+    "alt": "The status screen of Nina at level 8, with 48 HP and 30 of 50 AP. Below are her Ring, Wristband, Clothing and Bandana.",
+    "caption": "The status screen of Nina at level 8, with 48 HP and 30 of 50 AP. Below are her Ring, Wristband, Clothing and Bandana.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Status"
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-nintendo-battle",
@@ -64756,7 +64845,8 @@
       "リュウ",
       "ソルブレイド"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-find-34-079"
   },
   {
     "id": "bof2-gear-starbringer",
@@ -64784,6 +64874,35 @@
       "スターブリンガー"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-find-34-079",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21311",
+    "title": "The Solblade under SimaFort",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2034/47-Breath_of_Fire_II_%28USA%29037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2034/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu has drawn the sword out of the stone under SimaFort. This translation calls the SoleSD Solblade.",
+    "caption": "Ryu has drawn the sword out of the stone under SimaFort. This translation calls the SoleSD Solblade.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "SoleSD",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-find-34-079"
   },
   {
     "gameId": "bof2",
@@ -65382,6 +65501,34 @@
       "ロース"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-prologue-hunting-in-21332-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21332",
+    "title": "Hunting",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/14-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "Bow and Ryu enter a hunting ground, where animals leave meat such as Roast. They hide between the hedges.",
+    "caption": "Bow and Ryu enter a hunting ground, where animals leave meat such as Roast. They hide between the hedges.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "minigames"
+    ],
+    "subjects": [
+      "Bow",
+      "Ryu"
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-gear-firerock",
@@ -143913,6 +144060,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-magic-bow-list-in-22311-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22311",
+    "title": "Healing spells of Bow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2098/16-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2098/",
+    "width": 512,
+    "height": 448,
+    "alt": "The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.",
+    "caption": "The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "abilities"
+    ],
+    "subjects": [
+      "Bow",
+      "Boombada"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -144216,6 +144391,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-magic-bow-list",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21269",
+    "title": "Healing spells of Bow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2098/16-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2098/",
+    "width": 512,
+    "height": 448,
+    "alt": "The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.",
+    "caption": "The spells of Bow, called Bosch here. Among them are Raise Dead, Remedy and Resurrect. Earth Chant at the bottom is Boombada and costs 20 AP.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Bow",
+      "Boombada"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof3",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -144299,6 +144502,33 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-find-93-013-in-21317-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21317",
+    "title": "Holy Rapier",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/13-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Holy Rapier in the lower part of Infinity. It is the ホーリーレイピア (HolyRP), for Jean.",
+    "caption": "Ryu picks up the Holy Rapier in the lower part of Infinity. It is the ホーリーレイピア (HolyRP), for Jean.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Holy Rapier"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -144351,6 +144581,33 @@
       "ナインテイル"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-find-88-056-in-21318-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21318",
+    "title": "Benadanti",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/44-Breath_of_Fire_II_%28USA%29037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Benadanti in Infinity. It is the ベナダンティ (NatureWP), for Spar.",
+    "caption": "Ryu picks up the Benadanti in Infinity. It is the ベナダンティ (NatureWP), for Spar.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Benadanti"
+    ],
+    "language": "english"
   },
   {
     "gameId": "bof2",
@@ -144597,6 +144854,33 @@
       "ステン"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-magic-boombada",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21279",
+    "title": "Boombada in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2098/19-Breath_of_Fire_II_%28USA%29010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2098/",
+    "width": 512,
+    "height": 448,
+    "alt": "The black ball of Boombada comes down on a Goo Champion and four Bomb Seeds. This translation calls the spell Earth Chant.",
+    "caption": "The black ball of Boombada comes down on a Goo Champion and four Bomb Seeds. This translation calls the spell Earth Chant.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Boombada"
+    ],
+    "language": "english"
   },
   {
     "gameId": "bof2",
@@ -145917,6 +146201,37 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-play-vital-items",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31377",
+    "title": "Key items before the Lighthouse",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2012/59-SLUS_004.22_19012013_230141_0394.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2012/",
+    "width": 512,
+    "height": 384,
+    "alt": "The key items, called Vital here: Wallet, Egg, Flier, Passport and Guild Badge. Peco, Ryu and Momo are in the party. Ryu is called Ken.",
+    "caption": "The key items, called Vital here: Wallet, Egg, Flier, Passport and Guild Badge. Peco, Ryu and Momo are in the party. Ryu is called Ken.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "Wallet",
+      "Egg",
+      "Flier",
+      "Passport",
+      "Guild Badge"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof3",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -146276,6 +146591,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-play-namanda-bells",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22368",
+    "title": "The bells of Namanda",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2098/13-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2098/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu stands at the bells of Namanda. The monk tells him to listen carefully and to press A and B to ring them.",
+    "caption": "Ryu stands at the bells of Namanda. The monk tells him to listen carefully and to press A and B to ring them.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "locations"
+    ],
+    "subjects": [
+      "Namanda",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -146382,7 +146725,37 @@
       "リュウ",
       "バルバロイ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-prologue-cave-in-22356-english"
+  },
+  {
+    "id": "bof2-prologue-cave-in-22356-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22356",
+    "title": "The demon in the cave",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/113-Breath_of_Fire_II_%28USA%29102.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.",
+    "caption": "Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Barubary",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-cave-in-22356-english"
   },
   {
     "gameId": "bof2",

@@ -255,6 +255,14 @@ Key items are kept apart from the others and cannot be sold.
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html).
 <!-- /illustration:bof3-pu2014-64531-01-japanese -->
 
+<!-- illustration:bof3-play-vital-items -->
+![The key items, called Vital here: Wallet, Egg, Flier, Passport and Guild Badge. Peco, Ryu and Momo are in the party. Ryu is called Ken.](https://lparchive.org/Breath-of-Fire-III/Update%2012/59-SLUS_004.22_19012013_230141_0394.png)
+
+*The key items, called Vital here: Wallet, Egg, Flier, Passport and Guild Badge. Peco, Ryu and Momo are in the party. Ryu is called Ken.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2012/).
+<!-- /illustration:bof3-play-vital-items -->
+
 | Japanese | English | Use | Where |
 | --- | --- | --- | --- |
 | さいふ | Wallet | lost by the guard of McNeil Manor | McNeil Manor |

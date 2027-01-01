@@ -30,6 +30,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
 <!-- /illustration:bof2-gear-starbringer -->
 
+<!-- illustration:bof2-find-34-079 -->
+![Ryu has drawn the sword out of the stone under SimaFort. This translation calls the SoleSD Solblade.](https://lparchive.org/Breath-of-Fire-II/Update%2034/47-Breath_of_Fire_II_%28USA%29037.png)
+
+*Ryu has drawn the sword out of the stone under SimaFort. This translation calls the SoleSD Solblade.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
+<!-- /illustration:bof2-find-34-079 -->
+
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | どうのけん | BronzeSD | 8 | 250 | 125 |  | Ryu | Shop in モトの町 (HomeTown), and elsewhere |
@@ -235,6 +243,14 @@ Japanese Virtual Console version; photo of the screen. Capcom (game imagery); �
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
 <!-- /illustration:bof2-pu2014-73743-06-japanese -->
 
+<!-- illustration:bof2-find-93-013-in-21317-english -->
+![Ryu picks up the Holy Rapier in the lower part of Infinity. It is the ホーリーレイピア (HolyRP), for Jean.](https://lparchive.org/Breath-of-Fire-II/Update%2093/13-Breath_of_Fire_II_%28USA%29012.png)
+
+*Ryu picks up the Holy Rapier in the lower part of Infinity. It is the ホーリーレイピア (HolyRP), for Jean.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
+<!-- /illustration:bof2-find-93-013-in-21317-english -->
+
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ショートレイピア | ShortRP | 16 |  | 425 |  | Jean | Worn from the start |
@@ -266,6 +282,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
 <!-- /illustration:bof2-pu2014-73743-02-japanese -->
+
+<!-- illustration:bof2-find-88-056-in-21318-english -->
+![Ryu picks up the Benadanti in Infinity. It is the ベナダンティ (NatureWP), for Spar.](https://lparchive.org/Breath-of-Fire-II/Update%2088/44-Breath_of_Fire_II_%28USA%29037.png)
+
+*Ryu picks up the Benadanti in Infinity. It is the ベナダンティ (NatureWP), for Spar.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
+<!-- /illustration:bof2-find-88-056-in-21318-english -->
 
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.147 - 2027-01-01
+
+- Added English pictures to twelve sections that had only Japanese ones: accessories in Breath of Fire I; swords, rapiers, whips, food, healing magic, special skills, the menu, magic, the opening fight and the bells of Namanda in II; and key items in III.
+
 ## 0.3.146 - 2027-01-01
 
 - Fifteen scenes that had a Japanese and an English picture next to each other now show only the one in the chosen language.

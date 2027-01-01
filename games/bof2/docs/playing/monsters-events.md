@@ -257,6 +257,14 @@ The source marks these with OP. They have other values than the enemies of the s
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
 <!-- /illustration:bof2-pu2014-29324-01-japanese -->
 
+<!-- illustration:bof2-prologue-cave-in-22356-english -->
+![Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.](https://lparchive.org/Breath-of-Fire-II/Update%2001/113-Breath_of_Fire_II_%28USA%29102.png)
+
+*Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
+<!-- /illustration:bof2-prologue-cave-in-22356-english -->
+
 | Japanese | English | Lv | HP / AP | Atk / Def / Agi / Mag | EXP | Zenny | Type | Drops |
 | --- | --- | ---: | --- | --- | ---: | ---: | --- | --- |
 | ハーピー | Harpy | 9 | 140 / 0 | 48 / 0 / 0 / 7 | 64 | 80 | Air | やくそう (Herb) 1/256 |

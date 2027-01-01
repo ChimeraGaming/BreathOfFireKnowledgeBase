@@ -405,6 +405,14 @@ After デイジイ has been taken away, the party can play a music game in ナ�
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
 <!-- /illustration:bof2-pu2014-32983-02-japanese -->
 
+<!-- illustration:bof2-play-namanda-bells -->
+![Ryu stands at the bells of Namanda. The monk tells him to listen carefully and to press A and B to ring them.](https://lparchive.org/Breath-of-Fire-II/Update%2098/13-Breath_of_Fire_II_%28USA%29004.png)
+
+*Ryu stands at the bells of Namanda. The monk tells him to listen carefully and to press A and B to ring them.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2098/).
+<!-- /illustration:bof2-play-namanda-bells -->
+
 The other side plays a part, and the player answers with A and B on the Game Boy Advance. pu2014 wrote down this order, in which * is the other side:
 
 `*-*-*-*-*A*B**-A*B*A**-B***B**AB****A--A`

@@ -48,6 +48,14 @@ Meat comes from hunting and fish from [fishing](../playing/index.md).
 Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす). [Source](https://ameblo.jp/junkjunkgame/entry-12284011556.html).
 <!-- /illustration:bof2-gear-roast -->
 
+<!-- illustration:bof2-prologue-hunting-in-21332-english -->
+![Bow and Ryu enter a hunting ground, where animals leave meat such as Roast. They hide between the hedges.](https://lparchive.org/Breath-of-Fire-II/Update%2003/14-Breath_of_Fire_II_%28USA%29013.png)
+
+*Bow and Ryu enter a hunting ground, where animals leave meat such as Roast. They hide between the hedges.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2003/).
+<!-- /illustration:bof2-prologue-hunting-in-21332-english -->
+
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |
 | すじにく | Beef |  | 100 | 40 HP for one member |  |
