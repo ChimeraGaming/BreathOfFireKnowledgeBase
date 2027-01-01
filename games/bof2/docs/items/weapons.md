@@ -171,6 +171,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Rapiers are for タペタ (Jean).
 
+<!-- illustration:bof2-diary-ms-4-japanese -->
+![タペタ (Jean) gets ノートゥング (NoTwinRP) after a battle.](https://cdn-ak.f.st-hatena.com/images/fotolife/M/Metasky762/20190304/20190304094153.jpg)
+
+*タペタ (Jean) gets ノートゥング (NoTwinRP) after a battle.*
+
+Japanese Virtual Console version; photo of the screen. Capcom (game imagery); すかいわーるど (ブレス オブ ファイア2 使命の子　雑記). [Source](https://metasky762.hatenablog.com/entry/2019/03/03/213442).
+<!-- /illustration:bof2-diary-ms-4-japanese -->
+
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ショートレイピア | ShortRP | 16 |  | 425 |  | Jean | Worn from the start |

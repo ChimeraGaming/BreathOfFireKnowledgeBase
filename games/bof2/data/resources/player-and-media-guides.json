@@ -2905,5 +2905,67 @@
     "evidence": [
       "https://shrines.rpgclassics.com/snes/bof2/enemies.shtml"
     ]
+  },
+  {
+    "id": "bof2-takuyo-clear",
+    "name": "ブレスオブファイア2をクリア",
+    "author": "たくよ",
+    "originalUrl": "https://takuyo.blog.jp/archives/11545971.html",
+    "canonicalUrl": "https://takuyo.blog.jp/archives/11545971.html",
+    "category": "Player guide",
+    "versions": [
+      "Japanese Super Famicom"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese article with advice for the whole game: what to buy and keep, who to invite to 共同体 (TownShip), the last fights and the final party.",
+    "verification": "verified",
+    "status": "Accessible article",
+    "lastUpdate": "2021-09-22",
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://takuyo.blog.jp/archives/11545971.html",
+    "limitations": [
+      "In Japanese.",
+      "One player's advice. It also names some tricks that only work on emulators."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://takuyo.blog.jp/archives/11545971.html"
+    ]
+  },
+  {
+    "id": "bof2-metasky-notes",
+    "name": "ブレス オブ ファイア2 使命の子　雑記",
+    "author": "Metasky762",
+    "originalUrl": "https://metasky762.hatenablog.com/entry/2019/03/03/213442",
+    "canonicalUrl": "https://metasky762.hatenablog.com/entry/2019/03/03/213442",
+    "category": "Player guide",
+    "versions": [
+      "Japanese Virtual Console"
+    ],
+    "platforms": [
+      "Virtual Console"
+    ],
+    "description": "Japanese impressions after finishing the Virtual Console version: the heroes, バルバロイ (Barubary), the good ending, and the balance of battles.",
+    "verification": "verified",
+    "status": "Accessible article",
+    "lastUpdate": "2019-03-03",
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://metasky762.hatenablog.com/entry/2019/03/03/213442",
+    "limitations": [
+      "In Japanese.",
+      "Impressions, not a guide. It tells the ending."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://metasky762.hatenablog.com/entry/2019/03/03/213442"
+    ]
   }
 ]

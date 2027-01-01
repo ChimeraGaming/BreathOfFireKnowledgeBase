@@ -48,6 +48,14 @@ The burned village of ドラグニール (Drogen) still has a weapon shop and an
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
 <!-- /illustration:bof1-gear-burned-shop -->
 
+<!-- illustration:bof1-diary-m21840041-3-japanese -->
+![The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.](https://livedoor.blogimg.jp/muuniel/imgs/0/4/047246ab.jpg)
+
+*The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html).
+<!-- /illustration:bof1-diary-m21840041-3-japanese -->
+
 ### ドラグニール (Drogen)
 
 | Shop | Price | Goods |

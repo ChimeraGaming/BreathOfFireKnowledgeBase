@@ -18,6 +18,14 @@ The castle of ウインディア (Winlan) has six chests behind a locked door, s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
 <!-- /illustration:bof1-find-01-016 -->
 
+<!-- illustration:bof1-diary-m22151754-11-japanese -->
+![リュウ (Ryu) finds せいどうのけん (BronzSD) in one of two chests in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/3/a/3ac6e03f.jpg)
+
+*リュウ (Ryu) finds せいどうのけん (BronzSD) in one of two chests in the castle of カンタベル (Camlon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
+<!-- /illustration:bof1-diary-m22151754-11-japanese -->
+
 <!-- illustration:bof1-find-02-043 -->
 ![Ryu at two chests in the basement of Camlon castle. They hold a BronzSD and a Herb.](https://lparchive.org/Breath-of-Fire/Update%2002/33-030.png)
 

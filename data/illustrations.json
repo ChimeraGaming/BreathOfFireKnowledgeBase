@@ -2028,6 +2028,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m24258131-5-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12306",
+    "title": "The dragon shrine after a lost fight",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/5/7/57ca96f0.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/24258131.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "After a lost fight リュウ (Ryu) is back in a dragon shrine. The voice tells him not to push himself until everyone falls.",
+    "caption": "After a lost fight リュウ (Ryu) is back in a dragon shrine. The voice tells him not to push himself until everyone falls.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ).",
+    "topics": [
+      "locations",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "竜の社"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-gif-chun-li-drogen",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/index.md",
@@ -2118,6 +2146,34 @@
     ],
     "language": "japanese",
     "scene": "bof1-boss-frog"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m24258131-1-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11211",
+    "title": "ブリーブ (Frog) attacks リュウ (Ryu)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/5/e/5e0869fe.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/24258131.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "ブリーブ (Frog) hits リュウ (Ryu) for 6 damage in the castle of カンタベル (Camlon).",
+    "caption": "ブリーブ (Frog) hits リュウ (Ryu) for 6 damage in the castle of カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ブリーブ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-boss-knight",
@@ -21603,6 +21659,34 @@
     "scene": "bof1-journey-tryagain"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-n10-4-japanese",
+    "file": "games/bof1/docs/story/journey-6.md",
+    "section": "12466",
+    "title": "ディース (Bleu) fails to turn ニコル (Nicholie) back",
+    "imageUrl": "https://assets.st-note.com/img/1680961610594-qtXyprJ0Zy.jpg",
+    "sourcePage": "https://note.com/kei_modanica449/n/nec0878858674",
+    "width": 814,
+    "height": 645,
+    "alt": "The first try of ディース (Bleu) to make ニコル (Nicholie) human again has failed, and she says so: しっぱいしちゃった!!",
+    "caption": "The first try of ディース (Bleu) to make ニコル (Nicholie) human again has failed, and she says so: しっぱいしちゃった!!",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); ケイ (#３「ブレスオブファイア 竜の戦士」(1993)).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "しっぱいしちゃった"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-tryagain",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-6.md",
@@ -38347,6 +38431,34 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21840041-3-japanese",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11370",
+    "title": "The item shop in ドラグニール (Drogen)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/0/4/047246ab.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21840041.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.",
+    "caption": "The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや).",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "まもりけむり"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-gear-warp-list",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/spells.md",
@@ -38430,6 +38542,35 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21840041-5-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Two Fleas near ドラグニール (Drogen)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/b/5/b5b5fcc6.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21840041.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.",
+    "caption": "リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "Flea"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-flea"
+  },
+  {
     "id": "bof1-monster-flea",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -38454,7 +38595,65 @@
     "subjects": [
       "Flea"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-flea"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21840041-9-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Two ビルブル (Bulla) near ドラグニール (Drogen)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/0/8/08333ca9.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21840041.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) fights two ビルブル (Bulla) near ドラグニール (Drogen).",
+    "caption": "リュウ (Ryu) fights two ビルブル (Bulla) near ドラグニール (Drogen).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ビルブル"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-bulla"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21840041-1-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "ビルブル (Bulla) hits リュウ (Ryu)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/6/7/6765a5d6.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21840041.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The battle screen names the ビルブル (Bulla) that hit リュウ (Ryu) for 16 damage. He has 1 HP left.",
+    "caption": "The battle screen names the ビルブル (Bulla) that hit リュウ (Ryu) for 16 damage. He has 1 HP left.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ダメージ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-monster-bulla",
@@ -38481,7 +38680,37 @@
     "subjects": [
       "Bulla"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-bulla"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m22151754-9-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "A Gloom in the castle of カンタベル (Camlon)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/7/e/7e5015eb.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/22151754.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) meets a Gloom in the castle of カンタベル (Camlon).",
+    "caption": "リュウ (Ryu) meets a Gloom in the castle of カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "Gloom"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-gloom"
   },
   {
     "id": "bof1-monster-gloom",
@@ -38508,7 +38737,37 @@
     "subjects": [
       "Gloom"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-gloom"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m22151754-8-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "マッドマン (Creep) in the castle of カンタベル (Camlon)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/4/b/4b4d4c3c.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/22151754.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) picks マッドマン (Creep) as his target in the castle of カンタベル (Camlon).",
+    "caption": "リュウ (Ryu) picks マッドマン (Creep) as his target in the castle of カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "マッドマン"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-creep"
   },
   {
     "id": "bof1-monster-creep",
@@ -38535,7 +38794,8 @@
     "subjects": [
       "Creep"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-creep"
   },
   {
     "id": "bof1-monster-beak",
@@ -38565,6 +38825,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m22151754-4-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "グラニッド (P.Bug) in the castle of カンタベル (Camlon)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/c/0/c0c082cf.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/22151754.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) is poisoned and picks グラニッド (P.Bug) as his target in the castle of カンタベル (Camlon).",
+    "caption": "リュウ (Ryu) is poisoned and picks グラニッド (P.Bug) as his target in the castle of カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "グラニッド"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-p-bug"
+  },
+  {
     "id": "bof1-monster-p-bug",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -38589,7 +38878,8 @@
     "subjects": [
       "P.Bug"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-p-bug"
   },
   {
     "id": "bof1-monster-spider-japanese",
@@ -40122,6 +40412,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m22151754-11-japanese",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "せいどうのけん (BronzSD) in the castle of カンタベル (Camlon)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/3/a/3ac6e03f.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/22151754.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) finds せいどうのけん (BronzSD) in one of two chests in the castle of カンタベル (Camlon).",
+    "caption": "リュウ (Ryu) finds せいどうのけん (BronzSD) in one of two chests in the castle of カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "せいどうのけん"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-bronze"
+  },
+  {
     "id": "bof1-find-02-043",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/treasure.md",
@@ -40146,7 +40465,8 @@
     "subjects": [
       "BronzSD and Herb"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-bronze"
   },
   {
     "id": "bof1-find-02-044",
@@ -45681,6 +46001,34 @@
     ],
     "language": "english",
     "scene": "bof2-nintendo-battle"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-diary-ms-1-japanese",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22302",
+    "title": "ボッシュ (Bow) with little HP left",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/M/Metasky762/20190303/20190303221154.jpg",
+    "sourcePage": "https://metasky762.hatenablog.com/entry/2019/03/03/213442",
+    "width": 1024,
+    "height": 746,
+    "alt": "ボッシュ (Bow) kneels because he has almost no HP left.",
+    "caption": "ボッシュ (Bow) kneels because he has almost no HP left.",
+    "version": "Japanese Virtual Console version; photo of the screen",
+    "credit": "Capcom (game imagery); すかいわーるど (ブレス オブ ファイア2 使命の子　雑記).",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-nintendo-night-english",
@@ -61363,6 +61711,34 @@
     ],
     "subjects": [
       "ムチ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-diary-ms-4-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21317",
+    "title": "ノートゥング (NoTwinRP) after a battle",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/M/Metasky762/20190304/20190304094153.jpg",
+    "sourcePage": "https://metasky762.hatenablog.com/entry/2019/03/03/213442",
+    "width": 1024,
+    "height": 781,
+    "alt": "タペタ (Jean) gets ノートゥング (NoTwinRP) after a battle.",
+    "caption": "タペタ (Jean) gets ノートゥング (NoTwinRP) after a battle.",
+    "version": "Japanese Virtual Console version; photo of the screen",
+    "credit": "Capcom (game imagery); すかいわーるど (ブレス オブ ファイア2 使命の子　雑記).",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "リュウ",
+      "ノートゥング"
     ],
     "language": "japanese"
   },

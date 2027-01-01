@@ -124,5 +124,72 @@
     "evidence": [
       "https://gesato.com/sfc/bof/koneta.html"
     ]
+  },
+  {
+    "id": "bof1-motley-notes-diary",
+    "name": "ブレス オブ ファイア 竜の戦士 プレイ日記",
+    "author": "ムニエル (motley notes)",
+    "originalUrl": "https://muuniel.livedoor.blog/archives/21777396.html",
+    "canonicalUrl": "https://muuniel.livedoor.blog/archives/21777396.html",
+    "category": "Player guide",
+    "versions": [
+      "Japanese version on Nintendo Switch"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Japanese play diary in six parts with many pictures, from the burning village to the fight with ブリーブ (Frog) in the castle of カンタベル (Camlon).",
+    "verification": "verified",
+    "status": "Accessible article",
+    "lastUpdate": "2020-11-12",
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://muuniel.livedoor.blog/archives/21777396.html",
+    "limitations": [
+      "In Japanese.",
+      "The sixth part is the last one in the category."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://muuniel.livedoor.blog/archives/21777396.html",
+      "https://muuniel.livedoor.blog/archives/21803473.html",
+      "https://muuniel.livedoor.blog/archives/21840041.html",
+      "https://muuniel.livedoor.blog/archives/22098917.html",
+      "https://muuniel.livedoor.blog/archives/22151754.html",
+      "https://muuniel.livedoor.blog/archives/24258131.html"
+    ]
+  },
+  {
+    "id": "bof1-kei-note",
+    "name": "#３「ブレスオブファイア 竜の戦士」(1993)",
+    "author": "ケイ",
+    "originalUrl": "https://note.com/kei_modanica449/n/nec0878858674",
+    "canonicalUrl": "https://note.com/kei_modanica449/n/nec0878858674",
+    "category": "Player guide",
+    "versions": [
+      "Japanese version on Nintendo Switch"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Japanese look back at the game after playing it on Nintendo Switch Online: the bosses that get up again, the heroes, and ぷかぎゅる (Puka).",
+    "verification": "verified",
+    "status": "Accessible article",
+    "lastUpdate": "2023-04-08",
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/kei_modanica449/n/nec0878858674",
+    "limitations": [
+      "In Japanese.",
+      "Memories and impressions, not a guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://note.com/kei_modanica449/n/nec0878858674"
+    ]
   }
 ]

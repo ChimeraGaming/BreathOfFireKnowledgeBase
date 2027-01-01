@@ -1052,6 +1052,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-tryagain-japanese -->
 
+<!-- illustration:bof1-diary-n10-4-japanese -->
+![The first try of ディース (Bleu) to make ニコル (Nicholie) human again has failed, and she says so: しっぱいしちゃった!!](https://assets.st-note.com/img/1680961610594-qtXyprJ0Zy.jpg)
+
+*The first try of ディース (Bleu) to make ニコル (Nicholie) human again has failed, and she says so: しっぱいしちゃった!!*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); ケイ (#３「ブレスオブファイア 竜の戦士」(1993)). [Source](https://note.com/kei_modanica449/n/nec0878858674).
+<!-- /illustration:bof1-diary-n10-4-japanese -->
+
 <!-- illustration:bof1-journey-tryagain -->
 ![Tina asks Bleu to try to make Nicholie normal again.](https://lparchive.org/Breath-of-Fire/Update%2029/51-039.png)
 

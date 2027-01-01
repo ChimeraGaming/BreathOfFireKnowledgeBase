@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.122 - 2027-01-01
+
+- Added 13 Japanese pictures to Breath of Fire I and II from three play diaries.
+- Added the Japanese names of Bulla, Creep and P.Bug in Breath of Fire, proven by pictures in both languages.
+- Added advice from a Japanese player to the tips of Breath of Fire II, and four Japanese articles to the resources.
+
 ## 0.3.121 - 2027-01-01
 
 - Added 15 new Japanese pictures, most of them to the treasure, shop, character and skill pages of Breath of Fire III.

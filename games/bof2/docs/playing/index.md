@@ -60,6 +60,14 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire II product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html).
 <!-- /illustration:bof2-nintendo-battle-english -->
 
+<!-- illustration:bof2-diary-ms-1-japanese -->
+![ボッシュ (Bow) kneels because he has almost no HP left.](https://cdn-ak.f.st-hatena.com/images/fotolife/M/Metasky762/20190303/20190303221154.jpg)
+
+*ボッシュ (Bow) kneels because he has almost no HP left.*
+
+Japanese Virtual Console version; photo of the screen. Capcom (game imagery); すかいわーるど (ブレス オブ ファイア2 使命の子　雑記). [Source](https://metasky762.hatenablog.com/entry/2019/03/03/213442).
+<!-- /illustration:bof2-diary-ms-1-japanese -->
+
 | Formation | What the guide says |
 | --- | --- |
 | ウォークアバウト | The most standard formation. |

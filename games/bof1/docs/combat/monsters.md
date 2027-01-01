@@ -22,6 +22,14 @@ The first enemies are weak, but リュウ (Ryu) starts alone.
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
 <!-- /illustration:bof1-monster-slime -->
 
+<!-- illustration:bof1-diary-m21840041-5-japanese -->
+![リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.](https://livedoor.blogimg.jp/muuniel/imgs/b/5/b5b5fcc6.jpg)
+
+*リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html).
+<!-- /illustration:bof1-diary-m21840041-5-japanese -->
+
 <!-- illustration:bof1-monster-flea -->
 ![Ryu fights two Fleas near Drogen.](https://lparchive.org/Breath-of-Fire/Update%2002/5-004.png)
 
@@ -29,6 +37,22 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
 <!-- /illustration:bof1-monster-flea -->
+
+<!-- illustration:bof1-diary-m21840041-9-japanese -->
+![リュウ (Ryu) fights two ビルブル (Bulla) near ドラグニール (Drogen).](https://livedoor.blogimg.jp/muuniel/imgs/0/8/08333ca9.jpg)
+
+*リュウ (Ryu) fights two ビルブル (Bulla) near ドラグニール (Drogen).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html).
+<!-- /illustration:bof1-diary-m21840041-9-japanese -->
+
+<!-- illustration:bof1-diary-m21840041-1-japanese -->
+![The battle screen names the ビルブル (Bulla) that hit リュウ (Ryu) for 16 damage. He has 1 HP left.](https://livedoor.blogimg.jp/muuniel/imgs/6/7/6765a5d6.jpg)
+
+*The battle screen names the ビルブル (Bulla) that hit リュウ (Ryu) for 16 damage. He has 1 HP left.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html).
+<!-- /illustration:bof1-diary-m21840041-1-japanese -->
 
 <!-- illustration:bof1-monster-bulla -->
 ![Ryu fights two Bullas near Drogen.](https://lparchive.org/Breath-of-Fire/Update%2002/8-007.png)
@@ -38,6 +62,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
 <!-- /illustration:bof1-monster-bulla -->
 
+<!-- illustration:bof1-diary-m22151754-9-japanese -->
+![リュウ (Ryu) meets a Gloom in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/7/e/7e5015eb.jpg)
+
+*リュウ (Ryu) meets a Gloom in the castle of カンタベル (Camlon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
+<!-- /illustration:bof1-diary-m22151754-9-japanese -->
+
 <!-- illustration:bof1-monster-gloom -->
 ![A Gloom in Camlon Castle.](https://lparchive.org/Breath-of-Fire/Update%2002/21-018.png)
 
@@ -45,6 +77,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
 <!-- /illustration:bof1-monster-gloom -->
+
+<!-- illustration:bof1-diary-m22151754-8-japanese -->
+![リュウ (Ryu) picks マッドマン (Creep) as his target in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/4/b/4b4d4c3c.jpg)
+
+*リュウ (Ryu) picks マッドマン (Creep) as his target in the castle of カンタベル (Camlon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
+<!-- /illustration:bof1-diary-m22151754-8-japanese -->
 
 <!-- illustration:bof1-monster-creep -->
 ![A Creep in Camlon Castle.](https://lparchive.org/Breath-of-Fire/Update%2002/22-019.png)
@@ -61,6 +101,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
 <!-- /illustration:bof1-monster-beak -->
+
+<!-- illustration:bof1-diary-m22151754-4-japanese -->
+![リュウ (Ryu) is poisoned and picks グラニッド (P.Bug) as his target in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/c/0/c0c082cf.jpg)
+
+*リュウ (Ryu) is poisoned and picks グラニッド (P.Bug) as his target in the castle of カンタベル (Camlon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
+<!-- /illustration:bof1-diary-m22151754-4-japanese -->
 
 <!-- illustration:bof1-monster-p-bug -->
 ![A P.Bug in Camlon Castle.](https://lparchive.org/Breath-of-Fire/Update%2002/24-021.png)
@@ -98,11 +146,11 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | スライム | Slime | 12 | 2 | 1 | 1 | 1 | 3 | Herb | Around Drogen |  |
 |  | Flea | 15 | 5 | 1 | 2 | 3 | 4 | Herb | Around Camlon | Often acts first |
-|  | Bulla | 20 | 8 | 1 | 4 | 3 | 4 | Herb | Around Drogen | More HP than the others around Drogen |
+| ビルブル | Bulla | 20 | 8 | 1 | 4 | 3 | 4 | Herb | Around Drogen | More HP than the others around Drogen |
 |  | Gloom | 12 | 18 | 13 | 9 | 5 |  | Herb | Camlon Castle | Casts T.Bolt |
-|  | Creep | 25 | 8 | 1 | 4 | 8 | 8 | Herb | Camlon Castle | No special attack |
+| マッドマン | Creep | 25 | 8 | 1 | 4 | 8 | 8 | Herb | Camlon Castle | No special attack |
 |  | Beak | 14 | 18 | 1 | 9 | 8 | 8 | Herb | Camlon Castle | Often acts first |
-|  | P.Bug | 8 | 5 | 14 | 2 | 5 | 12 | Herb | Camlon Castle | Slow and weak |
+| グラニッド | P.Bug | 8 | 5 | 14 | 2 | 5 | 12 | Herb | Camlon Castle | Slow and weak |
 | スパイダー | Spider | 40 | 40 | 12 | 20 | 10 | 12 | DK Kiss | Forest on the way to Karma | Often comes in pairs or with P.Bugs |
 |  | Zard | 35 | 55 | 1 | 27 | 60 | 45 | C.Stun, Life | Karma Tower | No special attack |
 
@@ -638,10 +686,10 @@ The numbers are the ones that ゲームの里 gives for its codes. 60 and 69 are
 | 04 | まほうつかい | Wizard | 43 | ジグムト | Mote |
 | 05 | リーパー |  | 44 | カーラ | Cerl |
 | 06 | セントクイナ | Avian | 45 | ドリーマー | Mothro |
-| 07 | マイコニッド |  | 46 | グラニッド |  |
+| 07 | マイコニッド |  | 46 | グラニッド | P.Bug |
 | 08 | サンダークライ |  | 47 | ワシヘビ |  |
 | 09 | ガンヘッド |  | 48 | ジェルニッド |  |
-| 0A | マッドマン |  | 49 | ヘルムナイト |  |
+| 0A | マッドマン | Creep | 49 | ヘルムナイト |  |
 | 0B | リザードマン |  | 4A | ゴキブリ | K.Roach or Roach |
 | 0C | てしたウゾー | Morte | 4B | フェニックス | Phoenix |
 | 0D | てしたムゾー | Mortea | 4C | しにがみ | Morteo |
@@ -660,7 +708,7 @@ The numbers are the ones that ゲームの里 gives for its codes. 60 and 69 are
 | 1A | ホムンクルス |  | 59 | センシノボウレイ |  |
 | 1B | オーク | WarHog | 5A | シャドウ | Shadow |
 | 1C | グリーンブロブ |  | 5B | ヘルランサー |  |
-| 1D | ビルブル |  | 5C | スパイダー | Spider |
+| 1D | ビルブル | Bulla | 5C | スパイダー | Spider |
 | 1E | ゴキブリ | K.Roach or Roach | 5D | バーニングアイ |  |
 | 1F | きんばえ | G.Fly | 5E | ゼリーゴーレム | Golem |
 | 20 | バックベアード | EyeSpy | 5F | ミミック |  |

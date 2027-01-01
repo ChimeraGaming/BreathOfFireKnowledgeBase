@@ -4,7 +4,7 @@ Tricks, small secrets and the finer rules of battle in Breath of Fire II, and wh
 
 The facts come from [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html) of ゲームの里, whose author took the Super Famicom version apart, and from the [playthrough on LP Archive](https://lparchive.org/Breath-of-Fire-II/), which uses a fan translation. We have not tried the tricks. The pictures show the names of that translation: Bosch is ボッシュ (Bow), Lin is リンプー (Katt).
 
-Contents: [Tricks in battle](#22361), [Formations and defending](#22362), [Secrets and shortcuts](#22363), [Who does what in TownShip](#22364), [Fights that cannot be won](#22365).
+Contents: [Tricks in battle](#22361), [Formations and defending](#22362), [Secrets and shortcuts](#22363), [Who does what in TownShip](#22364), [Fights that cannot be won](#22365), [Advice from a Japanese player](#22366).
 
 ## [22361] Tricks in battle
 
@@ -264,5 +264,19 @@ Several fights end by themselves. ゲームの里 used cheats to win them all th
 | デスエバン (Deathevn) before アンフィニ | アンフィニ has to be used | 65,535 HP. Beating him sets off the scene of アンフィニ |
 
 Source: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
+
+## [22366] Advice from a Japanese player
+
+The author of たくよのプリティー日記 finished the game in 2021 and lists what helped. It is one player's advice, and we have not tried it.
+
+- Nine ロース (Roast) are enough. Hunt for them early, because hunting gets harder from the middle of the game on.
+- Buy どくけし (Antdt) before ロッコ山 (Mt. Rocco).
+- Invite ベレッタ (Beretta) from ウインディア (Windia) and ヘッケラー (Heckler) from モトの町 (HomeTown) to 共同体 (TownShip) as soon as people can move in.
+- Keep some ちりょくのみ (WFruit) for リュウ (Ryu). The dragons do less damage when his AP is not full.
+- The scene of アンフィニ (Anfini) in 無限の塔 (Infinity) ends all unions. The author therefore beats バルバロイ (Barubary) first.
+- For the duel with バルバロイ (Barubary), the author gives リュウ (Ryu) マルスのたて (MedusaSH) and よみのうでわ (DreamBR), and heals with ロース (Roast).
+- The last team was リュウ (Ryu), ランド (Rand) with earth and holy, リンプー (Katt) with dark and water, and ステン (Sten) with fire and wind.
+
+Source: [ブレスオブファイア2をクリア](https://takuyo.blog.jp/archives/11545971.html).
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)
