@@ -9,9 +9,9 @@ The sources below cover five official Japanese mobile titles. Current download a
 A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003 through DoCoMo's i-mode, J-Phone's J-Sky and au's EZweb services. The contemporary report names endless and elimination modes. [Launch report by 北村孝和, GAME Watch](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
 
 <!-- illustration:mobile-daifugo-cards -->
-![Cards, opponent portraits and a turn message occupy the small Daifugō play screen.](https://game.watch.impress.co.jp/docs/20030804/cap03.gif)
+![A round of daifugō against マスター (Ershin), who has 10 cards left. The ace of diamonds lies on the table, and the text says that it is the turn of マスター. The ten cards of the player are at the bottom.](https://game.watch.impress.co.jp/docs/20030804/cap03.gif)
 
-*The play screen shows the hand, opponents and current turn message. The report identifies its screenshots as i-mode images.*
+*A round of daifugō against マスター (Ershin), who has 10 cards left. The ace of diamonds lies on the table, and the text says that it is the turn of マスター. The ten cards of the player are at the bottom.*
 
 Japanese i-mode image published August 4, 2003. Capcom (game image); 北村孝和 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
 <!-- /illustration:mobile-daifugo-cards -->
@@ -27,17 +27,17 @@ AppGet's i-appli entry `No.029338` gives April 17, 2006 for both its distributio
 滝沢修's October 13, 2004 report identifies a new EZアプリ **Java phase3** edition, with phase2 already available. It describes card exchange based on the previous result and an elimination mode ending when the player falls to second-last place or below. This is a documented runtime-family distinction, not a verified Java version string or a new game title. [GAME Watch's phase3 report](https://game.watch.impress.co.jp/docs/20041013/capk.htm).
 
 <!-- illustration:mobile-daifugo-phase3-dealing -->
-![Four character portraits surround the card-dealing screen in the later EZweb Java edition.](https://game.watch.impress.co.jp/docs/20041013/capk15.jpg)
+![The cards are dealt (カードを配ります) to the four players: リュウ (Ryu) and クレイ (Cray) at the top, ニーナ (Nina) and マスター (Ershin) at the bottom.](https://game.watch.impress.co.jp/docs/20041013/capk15.jpg)
 
-*Four character portraits surround the card-dealing screen in the later EZweb Java edition.*
+*The cards are dealt (カードを配ります) to the four players: リュウ (Ryu) and クレイ (Cray) at the top, ニーナ (Nina) and マスター (Ershin) at the bottom.*
 
 Japanese EZweb Java phase3 image, published October 13, 2004; client revision unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20041013/capk15.htm).
 <!-- /illustration:mobile-daifugo-phase3-dealing -->
 
 <!-- illustration:mobile-daifugo-phase3-hand -->
-![The play screen places the current cards and turn message above the player's hand.](https://game.watch.impress.co.jp/docs/20041013/capk16.jpg)
+![It is the turn of the player (あなたの番です). A pair of eights lies on the table, and the player has 11 cards left.](https://game.watch.impress.co.jp/docs/20041013/capk16.jpg)
 
-*The play screen places the current cards and turn message above the player's hand.*
+*It is the turn of the player (あなたの番です). A pair of eights lies on the table, and the player has 11 cards left.*
 
 Japanese EZweb Java phase3 image, published October 13, 2004; client revision unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20041013/capk16.htm).
 <!-- /illustration:mobile-daifugo-phase3-hand -->
@@ -123,9 +123,9 @@ The report also says assigning a companion can trigger events. Its separate sect
 A sequel to the mobile action RPG, adding fairy-town development alongside dungeon exploration. Capcom released it for i-mode on November 4, 2008, with FOMA 703i/903i-series and later compatibility subject to exclusions. GAME Watch's review identifies Capcom as developer and distributor. [Launch report by 滝沢修](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review by 日高文典](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
 
 <!-- illustration:mobile-yosei-village -->
-![Stone houses, trees and fences stand on grass in an isometric village, with one ground area highlighted in orange.](https://game.watch.impress.co.jp/docs/20081104/bof02.jpg)
+![The village that the player builds for the fairies: stone houses with red roofs, trees and broken fences. The orange square marks a place on the ground.](https://game.watch.impress.co.jp/docs/20081104/bof02.jpg)
 
-*The village view shows houses on open grass and a highlighted ground area. The image illustrates the town layout, without establishing the grid dimensions or building rules.*
+*The village that the player builds for the fairies: stone houses with red roofs, trees and broken fences. The orange square marks a place on the ground.*
 
 Japanese i-mode / FOMA image published November 4, 2008. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof02.htm).
 <!-- /illustration:mobile-yosei-village -->
@@ -137,17 +137,17 @@ The May 21, 2009 GAME Watch digest separately records its EZweb release. This la
 日高文典's December 2008 i-mode review reports these systems:
 
 <!-- illustration:mobile-yosei-fairy-roster -->
-![The fairy roster shows names, three ratings and a small view of fairies working at a wooden platform.](https://game.watch.impress.co.jp/docs/20081104/bof08.jpg)
+![The three fairies サンク, ディエチ and ティーン work on a wooden platform. Each has 3 stars in HP, IP and SP. リュウ (Ryu) is at level 5 and ニーナ (Nina) at level 6.](https://game.watch.impress.co.jp/docs/20081104/bof08.jpg)
 
-*The fairy roster shows names, three ratings and a small view of fairies working at a wooden platform.*
+*The three fairies サンク, ディエチ and ティーン work on a wooden platform. Each has 3 stars in HP, IP and SP. リュウ (Ryu) is at level 5 and ニーナ (Nina) at level 6.*
 
 Japanese i-mode / FOMA image published November 4, 2008; build unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof08.htm).
 <!-- /illustration:mobile-yosei-fairy-roster -->
 
 <!-- illustration:mobile-yosei-spell-combat -->
-![Whirlwind effects cover the field above the two-character HP/AP display.](https://game.watch.impress.co.jp/docs/20081104/bof03.jpg)
+![Two whirlwinds hit a group of enemies near リュウ (Ryu). The text at the top says that the party got a 魔力の結晶. リュウ and ニーナ (Nina) are at level 23.](https://game.watch.impress.co.jp/docs/20081104/bof03.jpg)
 
-*Whirlwind effects cover the field above the two-character HP/AP display.*
+*Two whirlwinds hit a group of enemies near リュウ (Ryu). The text at the top says that the party got a 魔力の結晶. リュウ and ニーナ (Nina) are at level 23.*
 
 Japanese i-mode / FOMA image published November 4, 2008; build unverified. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof03.htm).
 <!-- /illustration:mobile-yosei-spell-combat -->
@@ -173,9 +173,9 @@ The launch story summary refers to eight Fairy Stones; the review describes ten.
 Capcom's third IV mobile action RPG was announced for i-mode, with May 2, 2011 as its scheduled distribution date. The story concerns restoring a withered world tree by recovering its gems. [April 28 report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/news/443123.html), [April 29 report by D, Inside](https://www.inside-games.jp/article/2011/04/29/48837.html).
 
 <!-- illustration:mobile-kioku-equipment -->
-![An equipment ring appears beside Ryu, with before-and-after statistics and item effects below.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/20.jpg)
+![The ring menu of リュウ (Ryu) with the カイザーリング. It raises HP from 4788 to 6224 and 賢さ (wisdom) from 179 to 214, and it stops all bad states.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/20.jpg)
 
-*The equipment screen compares statistics while a ring is selected. The screenshot accompanies the announcement, not a verified capture of the later service.*
+*The ring menu of リュウ (Ryu) with the カイザーリング. It raises HP from 4788 to 6224 and 賢さ (wisdom) from 179 to 214, and it stops all bad states.*
 
 Japanese i-mode announcement image published April 28, 2011. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
 <!-- /illustration:mobile-kioku-equipment -->
@@ -189,17 +189,17 @@ The contemporary articles also cover other Capcom releases. Their Flash and thre
 ### Story and combat views
 
 <!-- illustration:mobile-kioku-field-attack -->
-![A sweeping attack crosses the field beneath the HP/AP, skill and map displays.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/19.jpg)
+![リュウ (Ryu) hits a すなサソリ of level 5 in the forest for 3730 damage. The skill オーガー斬り is chosen at the top left, and the map is at the top right.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/19.jpg)
 
-*A sweeping attack crosses the field beneath the HP/AP, skill and map displays.*
+*リュウ (Ryu) hits a すなサソリ of level 5 in the forest for 3730 damage. The skill オーガー斬り is chosen at the top left, and the map is at the top right.*
 
 Japanese i-mode announcement image published April 28, 2011; capture build unidentified. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
 <!-- /illustration:mobile-kioku-field-attack -->
 
 <!-- illustration:mobile-kioku-great-tree -->
-![Characters stand beneath the tree and its suspended gem.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/18.jpg)
+![リュウ (Ryu) and a fairy stand in front of the great tree of the title 記憶の大樹. A blue gem floats between its branches.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/18.jpg)
 
-*Characters stand beneath the tree and its suspended gem.*
+*リュウ (Ryu) and a fairy stand in front of the great tree of the title 記憶の大樹. A blue gem floats between its branches.*
 
 Japanese i-mode announcement image published April 28, 2011; capture build unidentified. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication and host). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
 <!-- /illustration:mobile-kioku-great-tree -->

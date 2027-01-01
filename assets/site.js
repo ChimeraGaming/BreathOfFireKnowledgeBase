@@ -102,6 +102,20 @@ function showPictureLanguage(region){
   if(changed)document.dispatchEvent(new Event('picturelanguagechange'));
 }
 function savedPictureLanguage(){try{return localStorage.getItem('bof3-picture-language');}catch{return document.documentElement.dataset.pictureRegion;}}
+// A link can lead to a picture in the other language. Show that one alone until the reader picks a language.
+function showLinkedPicture(){
+  document.querySelectorAll('.linked-twin,.link-done').forEach(figure=>figure.classList.remove('linked-twin','link-done'));
+  const linked=document.querySelector('.guide-figure[data-scene]:target');
+  if(linked)for(const figure of document.querySelectorAll('.guide-figure[data-scene]'))if(figure!==linked&&figure.dataset.scene===linked.dataset.scene)figure.classList.add('linked-twin');
+}
+showLinkedPicture();
+addEventListener('hashchange',showLinkedPicture);
+addEventListener('pageshow',showLinkedPicture);
+document.addEventListener('picturelanguagechange',()=>{
+  const linked=document.querySelector('.guide-figure[data-scene]:target');
+  document.querySelectorAll('.linked-twin').forEach(figure=>figure.classList.remove('linked-twin'));
+  if(linked)linked.classList.toggle('link-done',linked.dataset.language!==document.documentElement.dataset.pictureLanguage);
+});
 pictureChoice.disabled=false;
 showPictureLanguage(document.documentElement.dataset.pictureRegion);
 pictureChoice.addEventListener('change',()=>{

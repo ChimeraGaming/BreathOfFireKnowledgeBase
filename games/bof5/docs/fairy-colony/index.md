@@ -1,11 +1,11 @@
 # [51800] Ant Colony
 
-Dragon Quarter's colony uses its own systems. III's Fairy Village formulas, save offsets and job counters do not establish this game's behavior.
+共同体 (Fairy Colony) is a place where ants dig rooms and work in them. It works differently from the Fairy Village of Breath of Fire III, so the formulas and save data of III do not apply here.
 
 <!-- illustration:bof5-original-colony-field -->
-![Ryu and a small winged character stand beside a board in a rocky underground room.](https://game.watch.impress.co.jp/docs/20021129/drq14.jpg)
+![リュウ (Ryu) stands by a 妖精 (fairy) in 共同体 (Fairy Colony). The board hangs on the rock wall at the left, and the sign with an ant on it stands at the right.](https://game.watch.impress.co.jp/docs/20021129/drq14.jpg)
 
-*Ryu and a winged character beside a board in the colony area. This field view accompanies the review's discussion of assigning ants.*
+*リュウ (Ryu) stands by a 妖精 (fairy) in 共同体 (Fairy Colony). The board hangs on the rock wall at the left, and the sign with an ant on it stands at the right.*
 
 Japanese PlayStation 2 review published November 29, 2002; capture revision unidentified. Capcom Co., Ltd. (game imagery and stated image copyright); 勝田哲也 / Tetsuya Katsuta (reviewer); GAME Watch / Impress (publication and host). Screenshot capturer not separately identified. [Source](https://game.watch.impress.co.jp/docs/20021129/drq.htm).
 <!-- /illustration:bof5-original-colony-field -->

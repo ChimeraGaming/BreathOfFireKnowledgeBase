@@ -168,7 +168,8 @@ footer{border-top:1px solid var(--line);padding-block:20px;background:var(--pape
 .picture-language select{min-height:44px;padding:8px 12px;font-size:13px}
 .figure-language-missing{display:none}
 :root[data-picture-language=japanese] .guide-figure[data-language=english] .figure-language-missing,:root[data-picture-language=english] .guide-figure[data-language=japanese] .figure-language-missing{display:inline}
-/* A linked picture stays visible even when it is in the other language. */
+/* A linked picture stays visible even when it is in the other language. Its counterpart is hidden, so the same moment never shows twice. */
+.guide-figure.linked-twin,.guide-figure.link-done{display:none}
 :root[data-picture-language=japanese] .guide-figure[data-scene][data-language=english]:not(:target),:root[data-picture-language=english] .guide-figure[data-scene][data-language=japanese]:not(:target){display:none}
 #artwork-status{font-size:12px;line-height:1.5;margin:8px 0 16px}
 .game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0 0 28px;max-width:none}

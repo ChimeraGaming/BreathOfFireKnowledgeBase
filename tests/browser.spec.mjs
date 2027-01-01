@@ -251,7 +251,11 @@ test('picture language swaps paired pictures, persists across the site and keeps
   await expect(choice).toHaveValue('european');await other.close();
   await expect(page.locator('[data-game-card=bof1] [data-art-frame] img')).toHaveAttribute('data-artwork-region','european');
   await open('bof2/index.html#figure-'+japanese.id);
-  await expect(figure(japanese)).toBeVisible();
+  await expect(figure(japanese)).toBeVisible();await expect(figure(english)).toBeHidden();
+  await choice.selectOption('japanese');
+  await expect(figure(japanese)).toBeVisible();await expect(figure(english)).toBeHidden();
+  await choice.selectOption('north-american');
+  await expect(figure(english)).toBeVisible();await expect(figure(japanese)).toBeHidden();
   await page.setViewportSize({width:320,height:700});
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
@@ -478,7 +482,7 @@ test('documents and chapter links remain readable without JavaScript',async({bro
     await page.getByRole('navigation',{name:'Page navigation'}).getByRole('link',{name:'Back to master index'}).click();
     await expect(page.locator('main .master-index').first()).toBeVisible();
     await expect(page.locator('main .master-index > li')).toHaveCount(gameChapters.get('bof3').length);
-    await page.goto(new URL('guide.html',baseURL).href);
+    await page.goto(new URL('guide.html',baseURL).href,{waitUntil:'domcontentloaded'});
     await expect(page.locator('body')).toHaveClass(/complete-guide/);
     const completeContents=page.locator('nav#contents');
     const technical=completeContents.locator('a[href="#30600"]');

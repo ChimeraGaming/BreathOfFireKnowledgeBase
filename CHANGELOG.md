@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.144 - 2027-01-01
+
+- A link to a picture in the other language now shows only that picture, not both versions of the same moment.
+- Rewrote ten captions in Breath of Fire V and the phone games with the characters, places, items and enemies in them.
+
 ## 0.3.143 - 2027-01-01
 
 - Added early designs: early drawings of Ryu and Nina for Breath of Fire III from a magazine of 1996, seven design sheets of Breath of Fire IV, two more sheets of early sketches of Ryu and Lin for Breath of Fire V, and the official design book of V.
