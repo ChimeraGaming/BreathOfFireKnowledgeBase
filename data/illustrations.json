@@ -61626,7 +61626,8 @@
       "Nina",
       "Maekyss Gorge"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-frost"
   },
   {
     "id": "bof3-play-thunder",
@@ -62057,7 +62058,8 @@
       "Momo",
       "TankBot"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-whelp"
   },
   {
     "id": "bof3-play-dragon",
@@ -62089,7 +62091,8 @@
       "DeathBot",
       "Armor"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-dragon"
   },
   {
     "id": "bof3-play-behemoth",
@@ -62119,7 +62122,8 @@
       "Newt",
       "Hopper"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-behemoth"
   },
   {
     "id": "bof3-play-hybrid",
@@ -62151,7 +62155,8 @@
       "Armor",
       "Adept"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-hybrid"
   },
   {
     "id": "bof3-play-pygmy",
@@ -62183,7 +62188,8 @@
       "Armor",
       "Adept"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-pygmy"
   },
   {
     "id": "bof3-play-tiamat",
@@ -62213,7 +62219,8 @@
       "FoulWeed",
       "Plant42"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-tiamat"
   },
   {
     "id": "bof3-play-kaiser",
@@ -82493,6 +82500,876 @@
     ],
     "language": "english",
     "scene": "bof3-journey-fin"
+  },
+  {
+    "id": "bof3-labyrinth-play-frost",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32434",
+    "title": "アイス",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992976",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 640,
+    "height": 441,
+    "alt": "リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.",
+    "caption": "リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "アイス",
+      "リュウ",
+      "モモ",
+      "ニーナ",
+      "メーカース峡谷"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-frost"
+  },
+  {
+    "id": "bof3-labyrinth-play-whelp",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32436",
+    "title": "クイックシルバー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590393",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "クイックシルバー (Wildfire) looks the same as ドラゴンパピー (Whelp). モモ (Momo) and ガーランド (Garr) stand beside it.",
+    "caption": "クイックシルバー (Wildfire) looks the same as ドラゴンパピー (Whelp). モモ (Momo) and ガーランド (Garr) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "クイックシルバー",
+      "ドラゴンパピー",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-whelp"
+  },
+  {
+    "id": "bof3-labyrinth-play-dragon",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32436",
+    "title": "トライゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590371",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "トライゴン (Trygon) has the shape of the ordinary ドラゴン (Dragon) in another color. モモ (Momo) and ガーランド (Garr) stand beside it.",
+    "caption": "トライゴン (Trygon) has the shape of the ordinary ドラゴン (Dragon) in another color. モモ (Momo) and ガーランド (Garr) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "トライゴン",
+      "ドラゴン",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-dragon"
+  },
+  {
+    "id": "bof3-labyrinth-play-behemoth",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32436",
+    "title": "ベヒモス",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590375",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "ベヒモス (Behemoth) is so large that リュウ (Ryu) fights alone in this form.",
+    "caption": "ベヒモス (Behemoth) is so large that リュウ (Ryu) fights alone in this form.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ベヒモス",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-behemoth"
+  },
+  {
+    "id": "bof3-labyrinth-play-hybrid",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32436",
+    "title": "ハイブリッド with モモ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627839",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.",
+    "caption": "リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "フュージョン",
+      "モモ",
+      "ペコロス"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-hybrid"
+  },
+  {
+    "id": "bof3-labyrinth-play-pygmy",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32436",
+    "title": "ドラゴンヘンナー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590397",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as ドラゴンヘンナー (Pygmy), beside モモ (Momo) and ガーランド (Garr).",
+    "caption": "リュウ (Ryu) as ドラゴンヘンナー (Pygmy), beside モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ドラゴンヘンナー",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-pygmy"
+  },
+  {
+    "id": "bof3-labyrinth-play-tiamat",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32436",
+    "title": "ティアマト",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590388",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.",
+    "caption": "リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ティアマト",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-tiamat"
+  },
+  {
+    "id": "bof3-form-warrior-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "ウォリアドラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590379",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).",
+    "caption": "ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ウォリアドラゴン",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-form-myrmidon-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "ウォリアセカンド",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590383",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).",
+    "caption": "ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ウォリアセカンド",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-form-myrmidon"
+  },
+  {
+    "id": "bof3-form-myrmidon",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "Myrmidon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/30-SLUS_004.22_04022013_131855_0566.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu as the Myrmidon fights Sample 5 at the Orbital Station Myria beside Momo and Rei.",
+    "caption": "Ryu as the Myrmidon fights Sample 5 at the Orbital Station Myria beside Momo and Rei.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Myrmidon",
+      "Ryu",
+      "Momo",
+      "Rei"
+    ],
+    "language": "english",
+    "scene": "bof3-form-myrmidon"
+  },
+  {
+    "id": "bof3-form-behemoth-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "ベヒモス made with パワー and ワンダー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312058",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 640,
+    "height": 429,
+    "alt": "リュウ (Ryu) fights キノコルゲ as the ベヒモス (Behemoth) that comes from パワー (Force) and ワンダー (Miracle).",
+    "caption": "リュウ (Ryu) fights キノコルゲ as the ベヒモス (Behemoth) that comes from パワー (Force) and ワンダー (Miracle).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ベヒモス",
+      "キノコルゲ",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-form-kaiser-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "カイザードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590401",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.",
+    "caption": "As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "カイザードラゴン",
+      "リュウ",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-form-kaiser"
+  },
+  {
+    "id": "bof3-form-kaiser",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "Kaiser",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2021/60-SLUS_004.22_03022013_162002_0952.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2021/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu as the Kaiser keeps his own shape, and his hair turns golden. He fights an ArchMage with Momo and Rei in the Container Yard.",
+    "caption": "Ryu as the Kaiser keeps his own shape, and his hair turns golden. He fights an ArchMage with Momo and Rei in the Container Yard.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Kaiser",
+      "Ryu",
+      "Momo",
+      "Rei",
+      "ArchMage",
+      "Container Yard"
+    ],
+    "language": "english",
+    "scene": "bof3-form-kaiser"
+  },
+  {
+    "id": "bof3-form-kaiser-breath-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "カイザーブレス",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590405",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "For カイザーブレス (Kaiser Breath) the カイザードラゴン (Kaiser) shows its dragon shape.",
+    "caption": "For カイザーブレス (Kaiser Breath) the カイザードラゴン (Kaiser) shows its dragon shape.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "カイザードラゴン",
+      "カイザーブレス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-hybrid-rei-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The レイ hybrid",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627820",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "The hybrid of レイ (Rei) from フュージョン (Fusion) alone is yellow. Rei and モモ (Momo) stand beside it.",
+    "caption": "The hybrid of レイ (Rei) from フュージョン (Fusion) alone is yellow. Rei and モモ (Momo) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "レイ",
+      "モモ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-hybrid-rei-force-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The レイ hybrid with パワー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627824",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "With パワー (Force) the hybrid of レイ (Rei) is red. Rei and モモ (Momo) stand beside it.",
+    "caption": "With パワー (Force) the hybrid of レイ (Rei) is red. Rei and モモ (Momo) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "レイ",
+      "モモ",
+      "パワー"
+    ],
+    "language": "japanese",
+    "scene": "bof3-hybrid-rei-force"
+  },
+  {
+    "id": "bof3-hybrid-rei-force",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The Rei hybrid with Force",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/26-SLUS_004.22_04022013_131748_0213.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "With Force the Rei hybrid is red. It fights Sample 2 at the Orbital Station Myria beside Momo and Rei.",
+    "caption": "With Force the Rei hybrid is red. It fights Sample 2 at the Orbital Station Myria beside Momo and Rei.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Hybrid",
+      "Rei",
+      "Momo",
+      "Force"
+    ],
+    "language": "english",
+    "scene": "bof3-hybrid-rei-force"
+  },
+  {
+    "id": "bof3-hybrid-nina-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The ニーナ hybrid",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627828",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "The hybrid of ニーナ (Nina) from フュージョン (Fusion) alone is white. Nina and ペコロス (Peco) stand beside it.",
+    "caption": "The hybrid of ニーナ (Nina) from フュージョン (Fusion) alone is white. Nina and ペコロス (Peco) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "ニーナ",
+      "ペコロス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-hybrid-nina-eldritch-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The ニーナ hybrid with マジカル",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627831",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "With マジカル (Eldritch) the hybrid of ニーナ (Nina) is light blue. Nina and ペコロス (Peco) stand beside it.",
+    "caption": "With マジカル (Eldritch) the hybrid of ニーナ (Nina) is light blue. Nina and ペコロス (Peco) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "ニーナ",
+      "ペコロス",
+      "マジカル"
+    ],
+    "language": "japanese",
+    "scene": "bof3-hybrid-nina-eldritch"
+  },
+  {
+    "id": "bof3-hybrid-nina-eldritch",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The Nina hybrid with Eldritch",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/45-SLUS_004.22_04022013_132648_0452.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Nina hybrid with Eldritch fights Sample 7 at the Orbital Station Myria beside Peco and Nina.",
+    "caption": "The Nina hybrid with Eldritch fights Sample 7 at the Orbital Station Myria beside Peco and Nina.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Hybrid",
+      "Nina",
+      "Peco",
+      "Eldritch"
+    ],
+    "language": "english",
+    "scene": "bof3-hybrid-nina-eldritch"
+  },
+  {
+    "id": "bof3-hybrid-momo-unknown-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The モモ hybrid with ？？？",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627843",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "With ？？？ the hybrid of モモ (Momo) is golden. Momo and ペコロス (Peco) stand beside it.",
+    "caption": "With ？？？ the hybrid of モモ (Momo) is golden. Momo and ペコロス (Peco) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "モモ",
+      "ペコロス"
+    ],
+    "language": "japanese",
+    "scene": "bof3-hybrid-momo-unknown"
+  },
+  {
+    "id": "bof3-hybrid-momo-unknown",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The Momo hybrid with ???",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/35-SLUS_004.22_04022013_132017_0137.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Momo hybrid with ??? fights Sample 6 at the Orbital Station Myria beside Momo and Peco.",
+    "caption": "The Momo hybrid with ??? fights Sample 6 at the Orbital Station Myria beside Momo and Peco.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Hybrid",
+      "Momo",
+      "Peco"
+    ],
+    "language": "english",
+    "scene": "bof3-hybrid-momo-unknown"
+  },
+  {
+    "id": "bof3-hybrid-peco-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The ペコロス hybrid",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627847",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "The hybrid of ペコロス (Peco) from フュージョン (Fusion) alone is pink. Peco and ガーランド (Garr) stand beside it.",
+    "caption": "The hybrid of ペコロス (Peco) from フュージョン (Fusion) alone is pink. Peco and ガーランド (Garr) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "ペコロス",
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-hybrid-peco-shadow-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The ペコロス hybrid with ダーク",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627852",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "With ダーク (Shadow) the hybrid of ペコロス (Peco) is yellow. Peco and ガーランド (Garr) stand beside it.",
+    "caption": "With ダーク (Shadow) the hybrid of ペコロス (Peco) is yellow. Peco and ガーランド (Garr) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "ペコロス",
+      "ガーランド",
+      "ダーク"
+    ],
+    "language": "japanese",
+    "scene": "bof3-hybrid-peco-shadow"
+  },
+  {
+    "id": "bof3-hybrid-peco-shadow",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "The Peco hybrid with Shadow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/42-SLUS_004.22_04022013_132225_0165.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Peco hybrid with Shadow uses Gaea's Breath on Sample 4 at the Orbital Station Myria beside Rei and Peco.",
+    "caption": "The Peco hybrid with Shadow uses Gaea's Breath on Sample 4 at the Orbital Station Myria beside Rei and Peco.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Hybrid",
+      "Peco",
+      "Rei",
+      "Shadow",
+      "Gaea's Breath"
+    ],
+    "language": "english",
+    "scene": "bof3-hybrid-peco-shadow"
+  },
+  {
+    "id": "bof3-labyrinth-red-cat",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31702",
+    "title": "レッドキャット catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992986",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 640,
+    "height": 381,
+    "alt": "A レッドキャット of 65 cm is worth 320 points. The total of 4,120 points gives the rank rodmaster ++.",
+    "caption": "A レッドキャット of 65 cm is worth 320 points. The total of 4,120 points gives the rank rodmaster ++.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "レッドキャット",
+      "Fishing",
+      "Rodmaster ++"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-labyrinth-martian-squid",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31702",
+    "title": "火星ダコ catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992989",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 638,
+    "height": 373,
+    "alt": "A 火星ダコ (Martian Squid) of 65 cm is worth 480 points. The total rises to 4,680 points, still rodmaster ++.",
+    "caption": "A 火星ダコ (Martian Squid) of 65 cm is worth 480 points. The total rises to 4,680 points, still rodmaster ++.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "火星ダコ",
+      "Fishing"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-labyrinth-huge-mouth",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31702",
+    "title": "ヒュージマウス catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992993",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 640,
+    "height": 381,
+    "alt": "A ヒュージマウス of 71 cm is worth 490 points. With 5,170 points the rank becomes master of angling.",
+    "caption": "A ヒュージマウス of 71 cm is worth 490 points. With 5,170 points the rank becomes master of angling.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "ヒュージマウス",
+      "Fishing",
+      "Master of Angling"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-labyrinth-deluxe-rod",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31704",
+    "title": "さおデラックス",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992979",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 640,
+    "height": 471,
+    "alt": "リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.",
+    "caption": "リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "さおデラックス",
+      "リュウ",
+      "モモ",
+      "レイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-original-kham-battle",

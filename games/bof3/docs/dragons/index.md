@@ -134,3 +134,168 @@ The [form restoration and action-state reference](restoration.md) traces saved h
 Use [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/dragon.html) or the [PAL gene guide](https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/) for localized acquisition directions. They place optional genes across locations such as the gorge, lighthouse, crash site, colony and container yard. A release-specific, internally identified treasure/map database has not yet been established here.
 
 [Playing Breath of Fire III](../walkthroughs/playing.md#32434) shows where each gene lies. All 18 genes are relevant to [Ladon's recruitment](../masters/index.md#31604). For character development, keep master growth separate from transformation multipliers. The chapter has not been checked against original game files, save states or PSP behavior. See [versions](../releases/index.md), [maps](../maps/index.md) and [technical limitations](../limitations/index.md).
+
+## [31506] ウォリア and カイザー in pictures
+
+The Japanese pictures show the forms in the desert, and the English ones show them in later fights.
+
+<!-- illustration:bof3-form-warrior-japanese -->
+![ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590379)
+
+*ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-warrior-japanese -->
+
+<!-- illustration:bof3-form-myrmidon-japanese -->
+![ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590383)
+
+*ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-myrmidon-japanese -->
+
+<!-- illustration:bof3-form-myrmidon -->
+![Ryu as the Myrmidon fights Sample 5 at the Orbital Station Myria beside Momo and Rei.](https://lparchive.org/Breath-of-Fire-III/Update%2024/30-SLUS_004.22_04022013_131855_0566.png)
+
+*Ryu as the Myrmidon fights Sample 5 at the Orbital Station Myria beside Momo and Rei.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-form-myrmidon -->
+
+<!-- illustration:bof3-form-behemoth-japanese -->
+![リュウ (Ryu) fights キノコルゲ as the ベヒモス (Behemoth) that comes from パワー (Force) and ワンダー (Miracle).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312058)
+
+*リュウ (Ryu) fights キノコルゲ as the ベヒモス (Behemoth) that comes from パワー (Force) and ワンダー (Miracle).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+<!-- /illustration:bof3-form-behemoth-japanese -->
+
+<!-- illustration:bof3-form-kaiser-japanese -->
+![As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590401)
+
+*As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-kaiser-japanese -->
+
+<!-- illustration:bof3-form-kaiser -->
+![Ryu as the Kaiser keeps his own shape, and his hair turns golden. He fights an ArchMage with Momo and Rei in the Container Yard.](https://lparchive.org/Breath-of-Fire-III/Update%2021/60-SLUS_004.22_03022013_162002_0952.png)
+
+*Ryu as the Kaiser keeps his own shape, and his hair turns golden. He fights an ArchMage with Momo and Rei in the Container Yard.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/).
+<!-- /illustration:bof3-form-kaiser -->
+
+<!-- illustration:bof3-form-kaiser-breath-japanese -->
+![For カイザーブレス (Kaiser Breath) the カイザードラゴン (Kaiser) shows its dragon shape.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590405)
+
+*For カイザーブレス (Kaiser Breath) the カイザードラゴン (Kaiser) shows its dragon shape.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-kaiser-breath-japanese -->
+
+ウォリアセカンド (Myrmidon) has the attacks of every element without an element gene. The writer of the diary finds it the most useful form of all, and finds カイザードラゴン (Kaiser) too costly in AP for what it does. Kaiser keeps the weapon of リュウ (Ryu) and what the weapon can do. Sources: [diary day 23](https://labyrinthwalk.no-mania.com/Entry/841/), [playthrough part 21](https://lparchive.org/Breath-of-Fire-III/Update%2021/), [playthrough part 24](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+
+The other forms are pictured in [Playing Breath of Fire III](../walkthroughs/playing.md#32436).
+
+## [31507] The hybrids in pictures
+
+フュージョン (Fusion) makes a hybrid with one of the companions, and one more gene changes its color.
+
+<!-- illustration:bof3-hybrid-rei-japanese -->
+![The hybrid of レイ (Rei) from フュージョン (Fusion) alone is yellow. Rei and モモ (Momo) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627820)
+
+*The hybrid of レイ (Rei) from フュージョン (Fusion) alone is yellow. Rei and モモ (Momo) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-hybrid-rei-japanese -->
+
+<!-- illustration:bof3-hybrid-rei-force-japanese -->
+![With パワー (Force) the hybrid of レイ (Rei) is red. Rei and モモ (Momo) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627824)
+
+*With パワー (Force) the hybrid of レイ (Rei) is red. Rei and モモ (Momo) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-hybrid-rei-force-japanese -->
+
+<!-- illustration:bof3-hybrid-rei-force -->
+![With Force the Rei hybrid is red. It fights Sample 2 at the Orbital Station Myria beside Momo and Rei.](https://lparchive.org/Breath-of-Fire-III/Update%2024/26-SLUS_004.22_04022013_131748_0213.png)
+
+*With Force the Rei hybrid is red. It fights Sample 2 at the Orbital Station Myria beside Momo and Rei.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-hybrid-rei-force -->
+
+<!-- illustration:bof3-hybrid-nina-japanese -->
+![The hybrid of ニーナ (Nina) from フュージョン (Fusion) alone is white. Nina and ペコロス (Peco) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627828)
+
+*The hybrid of ニーナ (Nina) from フュージョン (Fusion) alone is white. Nina and ペコロス (Peco) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-hybrid-nina-japanese -->
+
+<!-- illustration:bof3-hybrid-nina-eldritch-japanese -->
+![With マジカル (Eldritch) the hybrid of ニーナ (Nina) is light blue. Nina and ペコロス (Peco) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627831)
+
+*With マジカル (Eldritch) the hybrid of ニーナ (Nina) is light blue. Nina and ペコロス (Peco) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-hybrid-nina-eldritch-japanese -->
+
+<!-- illustration:bof3-hybrid-nina-eldritch -->
+![The Nina hybrid with Eldritch fights Sample 7 at the Orbital Station Myria beside Peco and Nina.](https://lparchive.org/Breath-of-Fire-III/Update%2024/45-SLUS_004.22_04022013_132648_0452.png)
+
+*The Nina hybrid with Eldritch fights Sample 7 at the Orbital Station Myria beside Peco and Nina.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-hybrid-nina-eldritch -->
+
+<!-- illustration:bof3-hybrid-momo-unknown-japanese -->
+![With ？？？ the hybrid of モモ (Momo) is golden. Momo and ペコロス (Peco) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627843)
+
+*With ？？？ the hybrid of モモ (Momo) is golden. Momo and ペコロス (Peco) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-hybrid-momo-unknown-japanese -->
+
+<!-- illustration:bof3-hybrid-momo-unknown -->
+![The Momo hybrid with ??? fights Sample 6 at the Orbital Station Myria beside Momo and Peco.](https://lparchive.org/Breath-of-Fire-III/Update%2024/35-SLUS_004.22_04022013_132017_0137.png)
+
+*The Momo hybrid with ??? fights Sample 6 at the Orbital Station Myria beside Momo and Peco.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-hybrid-momo-unknown -->
+
+<!-- illustration:bof3-hybrid-peco-japanese -->
+![The hybrid of ペコロス (Peco) from フュージョン (Fusion) alone is pink. Peco and ガーランド (Garr) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627847)
+
+*The hybrid of ペコロス (Peco) from フュージョン (Fusion) alone is pink. Peco and ガーランド (Garr) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-hybrid-peco-japanese -->
+
+<!-- illustration:bof3-hybrid-peco-shadow-japanese -->
+![With ダーク (Shadow) the hybrid of ペコロス (Peco) is yellow. Peco and ガーランド (Garr) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627852)
+
+*With ダーク (Shadow) the hybrid of ペコロス (Peco) is yellow. Peco and ガーランド (Garr) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-hybrid-peco-shadow-japanese -->
+
+<!-- illustration:bof3-hybrid-peco-shadow -->
+![The Peco hybrid with Shadow uses Gaea's Breath on Sample 4 at the Orbital Station Myria beside Rei and Peco.](https://lparchive.org/Breath-of-Fire-III/Update%2024/42-SLUS_004.22_04022013_132225_0165.png)
+
+*The Peco hybrid with Shadow uses Gaea's Breath on Sample 4 at the Orbital Station Myria beside Rei and Peco.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-hybrid-peco-shadow -->
+
+| Companion | Extra gene | Color alone | Color with the gene |
+| --- | --- | --- | --- |
+| レイ (Rei) | パワー (Force) | yellow | red |
+| ニーナ (Nina) | マジカル (Eldritch) | white | light blue |
+| モモ (Momo) | ？？？ | silver | gold |
+| ペコロス (Peco) | ダーク (Shadow) | pink | yellow |
+
+The colors are the ones that the Japanese diary names. ガーランド (Garr) makes no hybrid of his own. Sources: [diary day 23](https://labyrinthwalk.no-mania.com/Entry/841/), [playthrough part 24](https://lparchive.org/Breath-of-Fire-III/Update%2024/). See [which party selects each hybrid](selection.md#31523).

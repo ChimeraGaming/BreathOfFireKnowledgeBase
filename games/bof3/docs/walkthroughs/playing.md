@@ -250,6 +250,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-miracle -->
 
+<!-- illustration:bof3-labyrinth-play-frost -->
+![リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992976)
+
+*リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-play-frost -->
+
 | Gene | AP | Where |
 | --- | ---: | --- |
 | Flame (フレイム) | 5 | In the fight with Balio and Sunder under Wyndia Castle |
@@ -429,6 +437,54 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-botaoka-play-kaiser -->
+
+<!-- illustration:bof3-labyrinth-play-whelp -->
+![クイックシルバー (Wildfire) looks the same as ドラゴンパピー (Whelp). モモ (Momo) and ガーランド (Garr) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590393)
+
+*クイックシルバー (Wildfire) looks the same as ドラゴンパピー (Whelp). モモ (Momo) and ガーランド (Garr) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-whelp -->
+
+<!-- illustration:bof3-labyrinth-play-dragon -->
+![トライゴン (Trygon) has the shape of the ordinary ドラゴン (Dragon) in another color. モモ (Momo) and ガーランド (Garr) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590371)
+
+*トライゴン (Trygon) has the shape of the ordinary ドラゴン (Dragon) in another color. モモ (Momo) and ガーランド (Garr) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-dragon -->
+
+<!-- illustration:bof3-labyrinth-play-behemoth -->
+![ベヒモス (Behemoth) is so large that リュウ (Ryu) fights alone in this form.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590375)
+
+*ベヒモス (Behemoth) is so large that リュウ (Ryu) fights alone in this form.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-behemoth -->
+
+<!-- illustration:bof3-labyrinth-play-hybrid -->
+![リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627839)
+
+*リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-hybrid -->
+
+<!-- illustration:bof3-labyrinth-play-pygmy -->
+![リュウ (Ryu) as ドラゴンヘンナー (Pygmy), beside モモ (Momo) and ガーランド (Garr).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590397)
+
+*リュウ (Ryu) as ドラゴンヘンナー (Pygmy), beside モモ (Momo) and ガーランド (Garr).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-pygmy -->
+
+<!-- illustration:bof3-labyrinth-play-tiamat -->
+![リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590388)
+
+*リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-tiamat -->
 
 | Form | Genes | Abilities | What to know |
 | --- | --- | --- | --- |

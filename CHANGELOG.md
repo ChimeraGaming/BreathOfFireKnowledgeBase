@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.82 - 2027-01-01
+
+- Added 29 pictures to III: the dragon forms and hybrids in Japanese and English, catch records for the fishing ranks and the Deluxe Rod.
+- Seven more pictures on the playing page now have a Japanese partner.
+- The slowest site tests have more time to finish.
+
 ## 0.3.81 - 2027-01-01
 
 - Added the fourteenth and last part of the journey of III: the samples, the goddess Myria, the choice and the ending.

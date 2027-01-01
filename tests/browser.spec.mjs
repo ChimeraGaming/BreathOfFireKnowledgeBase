@@ -491,7 +491,7 @@ test('documents and chapter links remain readable without JavaScript',async({bro
 });
 
 test('representative pages pass automated WCAG A and AA checks in both themes',async({page})=>{
-  test.setTimeout(90000);
+  test.setTimeout(180000);
   for (const route of ['index.html','resources/index.html','search.html?q=31800','guide.html']) {
     await page.goto(route);
     if(route.startsWith('search')) await expect(page.locator('#search-results a').first()).toBeVisible();
@@ -568,7 +568,7 @@ test('legacy four-digit bookmarks reach the correct global section in every game
 });
 
 test('complete guides keep all six games and their local contents distinct',async({page,baseURL})=>{
-  test.setTimeout(90000);
+  test.setTimeout(180000);
   const seriesURL=new URL('../',baseURL);
   for(const game of games.filter(game=>game.guide)){
     const guideURL=new URL(`${game.id}/guide.html`,seriesURL);

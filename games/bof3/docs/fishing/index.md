@@ -62,6 +62,30 @@ When a fish is hooked, keep the reeling cursor touching the fish's cursor while 
 
 The thresholds below are read from the US source's `g_FishingRankThresholds`. Rank labels follow the English labels recorded by the player guide. A threshold belongs to the new rank: 100 points reaches Novice +, and 9,500 reaches THE FISH.
 
+<!-- illustration:bof3-labyrinth-red-cat -->
+![A レッドキャット of 65 cm is worth 320 points. The total of 4,120 points gives the rank rodmaster ++.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992986)
+
+*A レッドキャット of 65 cm is worth 320 points. The total of 4,120 points gives the rank rodmaster ++.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-red-cat -->
+
+<!-- illustration:bof3-labyrinth-martian-squid -->
+![A 火星ダコ (Martian Squid) of 65 cm is worth 480 points. The total rises to 4,680 points, still rodmaster ++.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992989)
+
+*A 火星ダコ (Martian Squid) of 65 cm is worth 480 points. The total rises to 4,680 points, still rodmaster ++.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-martian-squid -->
+
+<!-- illustration:bof3-labyrinth-huge-mouth -->
+![A ヒュージマウス of 71 cm is worth 490 points. With 5,170 points the rank becomes master of angling.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992993)
+
+*A ヒュージマウス of 71 cm is worth 490 points. With 5,170 points the rank becomes master of angling.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-huge-mouth -->
+
 | Minimum score | Rank |
 | ---: | --- |
 | 0 | Novice |
@@ -119,6 +143,14 @@ This is stepped scoring. As a hypothetical arithmetic example, `L = 50`, `M = 20
 ## [31704] Gear and lure records
 
 The US source declares six rod records and 18 lure records. A rod record is 10 bytes, with casting speed/direction, distance, cursor size/movement and left/right snapping tension. Lure records are 20 bytes. These counts describe inspected tables, not proven universal expansion limits. [Fishing header](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/area/fishing.h), [gear data](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c).
+
+<!-- illustration:bof3-labyrinth-deluxe-rod -->
+![リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992979)
+
+*リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-deluxe-rod -->
 
 For practical species/lure and location tables, use the [Japanese guide](https://rrpg.jp/breath_of_fire_3/fishing.html) and [PAL regional fishing pages](https://www.rpgsoluce.com/soluces/ps1/bof3/peche/). RRPG explicitly says its listed maximum lengths are observed values and that its lure tests used the highest lure tiers. Do not convert that account into untested exact minimum-lure requirements or theoretical maximum lengths.
 
