@@ -812,4 +812,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 The しょうぐん (Knight) is in a cabin of the ship and turns into シーナイト (Squid), see [Bosses](../combat/bosses.md). He is weak to lightning. After the fight go back to 光の町 and fetch the captain. [diary part 13](https://studiopoppo.jp/poppoblog/game-play/53725/), [playthrough part 17](https://lparchive.org/Breath-of-Fire/Update%2017/).
 
-[The journey, part 1](journey.md) | [Part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[The journey, part 1](journey.md) | [Part 2](journey-2.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

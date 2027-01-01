@@ -12134,6 +12134,2362 @@
     "scene": "bof1-journey-brother"
   },
   {
+    "id": "bof1-journey-crew-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "四人の船員",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/de5be2f6bc5bc1ed7fb80d0158cc2634.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "The captain counts four hands for the ship: Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn).",
+    "caption": "The captain counts four hands for the ship: Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "船長",
+      "リュウ",
+      "ニーナ",
+      "ギリアム",
+      "ダンク"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-crew"
+  },
+  {
+    "id": "bof1-journey-crew",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "A crew of four",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/10-006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "The captain says that the crew has four members: Ryu, Nina, Bo and Karn.",
+    "caption": "The captain says that the crew has four members: Ryu, Nina, Bo and Karn.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Captain",
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Karn"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-crew"
+  },
+  {
+    "id": "bof1-journey-passenger-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "マニーロの頼み",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d51183a4ad993e281f09605cd3145acd.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) comes running and asks to be taken along.",
+    "caption": "マニーロ (Gobi) comes running and asks to be taken along.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-passenger"
+  },
+  {
+    "id": "bof1-journey-passenger",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "Gobi comes running",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/18-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi comes running and asks to be taken along.",
+    "caption": "Gobi comes running and asks to be taken along.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-passenger"
+  },
+  {
+    "id": "bof1-journey-sail-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "出航",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/a2f192d2ce6a1708628bf496c8b62233.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "The captured ship sails from 光の町 (Auria).",
+    "caption": "The captured ship sails from 光の町 (Auria).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "船"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-sail"
+  },
+  {
+    "id": "bof1-journey-sail",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "At sea",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/26-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "The captured ship sails from Auria.",
+    "caption": "The captured ship sails from Auria.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ship"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-sail"
+  },
+  {
+    "id": "bof1-journey-shells-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "砲撃",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/2dbe1b7bd4403aa1893229ea20cd0092.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "Shots from the ships of the 黒竜族 hit the water around the party's ship.",
+    "caption": "Shots from the ships of the 黒竜族 hit the water around the party's ship.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "船",
+      "黒竜族"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-shells"
+  },
+  {
+    "id": "bof1-journey-shells",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "Under fire",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/27-018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "Shots from the Dark Dragon ships hit the water around the party's ship.",
+    "caption": "Shots from the Dark Dragon ships hit the water around the party's ship.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ship",
+      "Dark Dragons"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-shells"
+  },
+  {
+    "id": "bof1-journey-revenge-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "将軍の弟",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/00ae26c2f4e6df8be3c807844c7ace1a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "The しょうぐん (Knight) who comes aboard is the brother of the one Ryu beat.",
+    "caption": "The しょうぐん (Knight) who comes aboard is the brother of the one Ryu beat.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "しょうぐん",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-revenge"
+  },
+  {
+    "id": "bof1-journey-revenge",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "The Knight's brother",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/36-026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Knight who comes aboard says that Ryu beat his brother.",
+    "caption": "The Knight who comes aboard says that Ryu beat his brother.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Knight",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-revenge"
+  },
+  {
+    "id": "bof1-journey-plan-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "マニーロの作戦",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4f61282c84cff46c8f8c31fc55ca854b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) wants to light the gunpowder and blow up the whole ship.",
+    "caption": "マニーロ (Gobi) wants to light the gunpowder and blow up the whole ship.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マニーロ",
+      "しょうぐん"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-plan"
+  },
+  {
+    "id": "bof1-journey-plan",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "Gobi's plan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/39-029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi wants to detonate the GnPwdr and escape.",
+    "caption": "Gobi wants to detonate the GnPwdr and escape.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Gobi",
+      "Knight"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-plan"
+  },
+  {
+    "id": "bof1-journey-archers-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "甲板の戦い",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/f95c1a87bfa9eb0128b5532c0bd9b398.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "Three soldiers of the 黒竜族 fight Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn) on deck.",
+    "caption": "Three soldiers of the 黒竜族 fight Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn) on deck.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "黒竜族",
+      "リュウ",
+      "ニーナ",
+      "ギリアム",
+      "ダンク"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-archers"
+  },
+  {
+    "id": "bof1-journey-archers",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "Fight on deck",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/43-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Archers and a Lancer fight Ryu, Nina, Bo and Karn on deck.",
+    "caption": "Two Archers and a Lancer fight Ryu, Nina, Bo and Karn on deck.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Archer",
+      "Lancer",
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Karn"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-archers"
+  },
+  {
+    "id": "bof1-journey-powder-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "火薬庫",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/aca22d468b6804caca684ab5a7e57b22.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "The しょうぐん (Knight) and his soldiers follow the party into the powder room.",
+    "caption": "The しょうぐん (Knight) and his soldiers follow the party into the powder room.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "しょうぐん",
+      "火薬庫"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-powder"
+  },
+  {
+    "id": "bof1-journey-powder",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "The powder room",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/47-037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Knight and his soldiers follow the party into the powder room.",
+    "caption": "The Knight and his soldiers follow the party into the powder room.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Knight",
+      "GnPwdr"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-powder"
+  },
+  {
+    "id": "bof1-journey-fuse-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "道連れ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/85c213a3d3488b2b3a78e7dbd490bc31.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "The beaten しょうぐん (Knight) does not want to die alone and lights the powder.",
+    "caption": "The beaten しょうぐん (Knight) does not want to die alone and lights the powder.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "しょうぐん"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-fuse"
+  },
+  {
+    "id": "bof1-journey-fuse",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "The last act",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2018/50-040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2018/",
+    "width": 480,
+    "height": 320,
+    "alt": "The beaten Knight wants to take the party down with him.",
+    "caption": "The beaten Knight wants to take the party down with him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Knight"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-fuse"
+  },
+  {
+    "id": "bof1-journey-swimmers-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "海の上",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/36d8f1301c79feede0883d917b334c74.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu, ニーナ, ギリアム (Bo), ダンク (Karn) and マニーロ (Gobi) swim away from the ship.",
+    "caption": "Ryu, ニーナ, ギリアム (Bo), ダンク (Karn) and マニーロ (Gobi) swim away from the ship.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "ギリアム",
+      "ダンク",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-swimmers"
+  },
+  {
+    "id": "bof1-journey-swimmers",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "In the water",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/1-000.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu, Nina, Bo, Karn and Gobi swim away from the ship.",
+    "caption": "Ryu, Nina, Bo, Karn and Gobi swim away from the ship.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Karn",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-swimmers"
+  },
+  {
+    "id": "bof1-journey-whirl-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "流される",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/38552dd68a7aa5bdfe6c211a746b002e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "The blast of the ships drives the five apart.",
+    "caption": "The blast of the ships drives the five apart.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "ギリアム",
+      "ダンク",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-whirl"
+  },
+  {
+    "id": "bof1-journey-whirl",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12441",
+    "title": "Swept apart",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/10-005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "The blast of the ships drives the five apart.",
+    "caption": "The blast of the ships drives the five apart.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Karn",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-whirl"
+  },
+  {
+    "id": "bof1-journey-lucky-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12442",
+    "title": "商都の近く",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/0573158208fa6c763f6dc9b9f1e0740d.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) says that the しょうと, the merchant city マッカ (Prima), is close to the island.",
+    "caption": "マニーロ (Gobi) says that the しょうと, the merchant city マッカ (Prima), is close to the island.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "マニーロ",
+      "マッカ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-lucky"
+  },
+  {
+    "id": "bof1-journey-lucky",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12442",
+    "title": "Close to Prima",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/17-011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi says that Prima is at the bottom of the sea near this island.",
+    "caption": "Gobi says that Prima is at the bottom of the sea near this island.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Gobi",
+      "Prima"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-lucky"
+  },
+  {
+    "id": "bof1-journey-loan-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12442",
+    "title": "借金",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/c8509ad2f5bba1aaf2a37d0cb66b08bd.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) takes all the money and wants the rest as a debt.",
+    "caption": "マニーロ (Gobi) takes all the money and wants the rest as a debt.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "マニーロ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-loan"
+  },
+  {
+    "id": "bof1-journey-loan",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12442",
+    "title": "The loan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/21-015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi takes all the money and wants to loan Ryu the rest.",
+    "caption": "Gobi takes all the money and wants to loan Ryu the rest.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Gobi",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-loan"
+  },
+  {
+    "id": "bof1-journey-islet-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12442",
+    "title": "無人島",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/a442c9eb59dd2b01ad93da15d3bade70.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) sets out alone from the island where the others wait.",
+    "caption": "マニーロ (Gobi) sets out alone from the island where the others wait.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-islet"
+  },
+  {
+    "id": "bof1-journey-islet",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12442",
+    "title": "The desert island",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/23-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi sets out alone from the island where the others wait.",
+    "caption": "Gobi sets out alone from the island where the others wait.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-islet"
+  },
+  {
+    "id": "bof1-journey-seabed-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "海底",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/ec07b9a7561ef17a2bde7038355a0059.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) walks on the sea floor below the island.",
+    "caption": "マニーロ (Gobi) walks on the sea floor below the island.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-seabed"
+  },
+  {
+    "id": "bof1-journey-seabed",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "On the sea floor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/24-018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi walks on the sea floor below the island.",
+    "caption": "Gobi walks on the sea floor below the island.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-seabed"
+  },
+  {
+    "id": "bof1-journey-crawler-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "海底の敵",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4284a574a753b675a1f3435f92f16eff.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) fights two green enemies (CrawlerX) alone on the sea floor.",
+    "caption": "マニーロ (Gobi) fights two green enemies (CrawlerX) alone on the sea floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-crawler"
+  },
+  {
+    "id": "bof1-journey-crawler",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "CrawlerX",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/41-035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi fights a CrawlerX alone on the sea floor.",
+    "caption": "Gobi fights a CrawlerX alone on the sea floor.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gobi",
+      "CrawlerX"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-crawler"
+  },
+  {
+    "id": "bof1-journey-primamap-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "海の底のマッカ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/ac35932552fda764acaaa18e2e15f948.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) next to マッカ (Prima) on the sea floor.",
+    "caption": "マニーロ (Gobi) next to マッカ (Prima) on the sea floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "マッカ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-primamap"
+  },
+  {
+    "id": "bof1-journey-primamap",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "Prima on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/26-020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi next to Prima on the sea floor.",
+    "caption": "Gobi next to Prima on the sea floor.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Prima",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-primamap"
+  },
+  {
+    "id": "bof1-journey-prima-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "マッカ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/8626dff958aba147b09dce28f7637612.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "A man greets マニーロ (Gobi) in マッカ (Prima), the merchant city.",
+    "caption": "A man greets マニーロ (Gobi) in マッカ (Prima), the merchant city.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "マッカ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-prima"
+  },
+  {
+    "id": "bof1-journey-prima",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "Prima",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/27-021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi stands at the entrance of Prima.",
+    "caption": "Gobi stands at the entrance of Prima.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Prima",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-prima"
+  },
+  {
+    "id": "bof1-journey-market-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "フリーマーケット",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.",
+    "caption": "マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "フリーマーケット",
+      "マニーロ",
+      "マッカ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-market"
+  },
+  {
+    "id": "bof1-journey-market",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "Flea Market",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/33-027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi stands behind his own counter at the Flea Market in Prima.",
+    "caption": "Gobi stands behind his own counter at the Flea Market in Prima.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Flea Market",
+      "Gobi",
+      "Prima"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-market"
+  },
+  {
+    "id": "bof1-journey-nogills-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "つけえら",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/225c7db377bf0430fff731631a15c660.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The head of the merchants in マッカ (Prima) has no つけえら (Gills) left.",
+    "caption": "The head of the merchants in マッカ (Prima) has no つけえら (Gills) left.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "つけえら",
+      "マッカ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-nogills"
+  },
+  {
+    "id": "bof1-journey-nogills",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12443",
+    "title": "Gills",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/38-032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Guild Owner of Prima has no Gills and sends Gobi to Gant.",
+    "caption": "The Guild Owner of Prima has no Gills and sends Gobi to Gant.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gills",
+      "Prima",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-nogills"
+  },
+  {
+    "id": "bof1-journey-shore-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "ガンツへの道",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/13a87d7e84471dcf02c6aa59a2e5dbeb.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) walks along the mountains to ガンツ (Gant).",
+    "caption": "マニーロ (Gobi) walks along the mountains to ガンツ (Gant).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "マニーロ",
+      "ガンツ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-shore"
+  },
+  {
+    "id": "bof1-journey-shore",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "The way to Gant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/44-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi walks through the valley to Gant.",
+    "caption": "Gobi walks through the valley to Gant.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gobi",
+      "Gant"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-shore"
+  },
+  {
+    "id": "bof1-journey-gantmap-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "山あいのガンツ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/127157b94082270763f1b043867202df.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "ガンツ (Gant) lies between the mountains.",
+    "caption": "ガンツ (Gant) lies between the mountains.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "ガンツ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-gantmap"
+  },
+  {
+    "id": "bof1-journey-gantmap",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "Gant on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/45-039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gant lies between the mountains.",
+    "caption": "Gant lies between the mountains.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gant",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-gantmap"
+  },
+  {
+    "id": "bof1-journey-gant-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "ガンツ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/1b8683c953fa3b13d852779f2428e01b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "No one is in the streets of ガンツ (Gant).",
+    "caption": "No one is in the streets of ガンツ (Gant).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "ガンツ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-gant"
+  },
+  {
+    "id": "bof1-journey-gant",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "Gant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/46-040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "No one is in the streets of Gant.",
+    "caption": "No one is in the streets of Gant.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gant",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-gant"
+  },
+  {
+    "id": "bof1-journey-taken-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "さらわれた若い衆",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/930a84836d3cb1fc7b1f52d700f39893.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "A man in ガンツ (Gant) says that the 黒竜族 have carried off all the young men.",
+    "caption": "A man in ガンツ (Gant) says that the 黒竜族 have carried off all the young men.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "ガンツ",
+      "黒竜族",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-taken"
+  },
+  {
+    "id": "bof1-journey-taken",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12444",
+    "title": "The young men are gone",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/50-044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "A man in Gant says that the Dark Dragons attacked and took the young men.",
+    "caption": "A man in Gant says that the Dark Dragons attacked and took the young men.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Gant",
+      "Dark Dragons",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-taken"
+  },
+  {
+    "id": "bof1-journey-goods-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "届いた品物",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/a3e7e129e49cee16fe87cfdf19b39e97.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The head of the merchants in マッカ (Prima) is glad about the goods from ガンツ (Gant).",
+    "caption": "The head of the merchants in マッカ (Prima) is glad about the goods from ガンツ (Gant).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マッカ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-goods"
+  },
+  {
+    "id": "bof1-journey-goods",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "The goods arrive",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/55-049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Guild Owner of Prima gives Gobi the Gills as thanks for the goods.",
+    "caption": "The Guild Owner of Prima gives Gobi the Gills as thanks for the goods.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Prima",
+      "Gobi",
+      "Gills"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-goods"
+  },
+  {
+    "id": "bof1-journey-lettergant-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "ガンツからの手紙",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4fcd56f5da8c550cf9f8b4c225447c27.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The head of the merchants in マッカ (Prima) learns that ガンツ (Gant) was attacked.",
+    "caption": "The head of the merchants in マッカ (Prima) learns that ガンツ (Gant) was attacked.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マッカ",
+      "ガンツ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-lettergant"
+  },
+  {
+    "id": "bof1-journey-lettergant",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "The letter from Gant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/56-050.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Guild Owner of Prima reads in a letter that Gant was attacked.",
+    "caption": "The Guild Owner of Prima reads in a letter that Gant was attacked.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Prima",
+      "Gant",
+      "Gobi"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-lettergant"
+  },
+  {
+    "id": "bof1-journey-boat-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "沈められた小舟",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9939a834ec19815232ad7c83a623dfa1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "A man in マッカ (Prima) reports that the 黒竜族 have attacked a small boat.",
+    "caption": "A man in マッカ (Prima) reports that the 黒竜族 have attacked a small boat.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マッカ",
+      "黒竜族"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-boat"
+  },
+  {
+    "id": "bof1-journey-boat",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "The small boat",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/1-000.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "A man in Prima reports that the Dark Dragons have attacked a small boat.",
+    "caption": "A man in Prima reports that the Dark Dragons have attacked a small boat.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Prima",
+      "Dark Dragons"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-boat"
+  },
+  {
+    "id": "bof1-journey-reaper-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "しにがみ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d1d81fd946df9373cc8d471267cefaaf.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) finds a しにがみ (Morteo) at the bed of the survivor in マッカ (Prima).",
+    "caption": "マニーロ (Gobi) finds a しにがみ (Morteo) at the bed of the survivor in マッカ (Prima).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "しにがみ",
+      "マニーロ",
+      "マッカ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-reaper"
+  },
+  {
+    "id": "bof1-journey-reaper",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "The ghost at the bed",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/6-004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi finds a ghost at the bed of the survivor in Prima.",
+    "caption": "Gobi finds a ghost at the bed of the survivor in Prima.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Morteo",
+      "Gobi",
+      "Prima"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-reaper"
+  },
+  {
+    "id": "bof1-journey-haggle-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "6000ゼニーの交渉",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/3ec1e956ee4a052995b0c9f119792538.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The head of the merchants offers マニーロ (Gobi) 6,000 ゼニー to get rid of the しにがみ (Morteo).",
+    "caption": "The head of the merchants offers マニーロ (Gobi) 6,000 ゼニー to get rid of the しにがみ (Morteo).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マニーロ",
+      "しにがみ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-haggle"
+  },
+  {
+    "id": "bof1-journey-haggle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "The price",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/12-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Guild Owner offers Gobi 5000 GP to get rid of the ghost.",
+    "caption": "The Guild Owner offers Gobi 5000 GP to get rid of the ghost.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Gobi",
+      "Morteo"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-haggle"
+  },
+  {
+    "id": "bof1-journey-late-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "マニーロが戻る",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/ef4b3178580e713653536fcdf12512b5.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) comes back to the island and says sorry for being late.",
+    "caption": "マニーロ (Gobi) comes back to the island and says sorry for being late.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マニーロ",
+      "リュウ",
+      "ニーナ",
+      "ギリアム",
+      "ダンク"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-late"
+  },
+  {
+    "id": "bof1-journey-late",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "Gobi is back",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/16-014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi comes back to the island and says sorry for being late.",
+    "caption": "Gobi comes back to the island and says sorry for being late.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Gobi",
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Karn"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-late"
+  },
+  {
+    "id": "bof1-journey-dare-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "しにがみとの対決",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/63c336b57f1edf79b27bc98bd44a0aea.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The しにがみ (Morteo) asks if Ryu wants to chase him away.",
+    "caption": "The しにがみ (Morteo) asks if Ryu wants to chase him away.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "しにがみ",
+      "リュウ",
+      "マッカ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-dare"
+  },
+  {
+    "id": "bof1-journey-dare",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "Facing the ghost",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/26-020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The ghost says that the party is powerless against him.",
+    "caption": "The ghost says that the party is powerless against him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Morteo",
+      "Ryu",
+      "Prima"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-dare"
+  },
+  {
+    "id": "bof1-journey-quota-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "ノルマ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4ec7880dea4a73dd54455fb2c2fdabb8.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The beaten しにがみ (Morteo) complains that he misses his quota again.",
+    "caption": "The beaten しにがみ (Morteo) complains that he misses his quota again.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "しにがみ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-quota"
+  },
+  {
+    "id": "bof1-journey-quota",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "The ghost gives up",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/29-023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The beaten ghost cannot believe it.",
+    "caption": "The beaten ghost cannot believe it.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Morteo",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-quota"
+  },
+  {
+    "id": "bof1-journey-builder-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "ビルダー",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/2c788b10b5b2c5da6ba7dc561deff342.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "ビルダー (Ox) says that he fled from the 黒竜族 to tell something.",
+    "caption": "ビルダー (Ox) says that he fled from the 黒竜族 to tell something.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ビルダー",
+      "マッカ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-builder"
+  },
+  {
+    "id": "bof1-journey-builder",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12445",
+    "title": "Ox",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/36-028.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ox says that he is one of the Metal Smiths.",
+    "caption": "Ox says that he is one of the Metal Smiths.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ox",
+      "Prima"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-builder"
+  },
+  {
+    "id": "bof1-journey-oldbrang-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "ふるいブーメラン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).",
+    "caption": "With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ふるいブーメラン",
+      "ビルダー",
+      "盗人の墓"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-oldbrang"
+  },
+  {
+    "id": "bof1-journey-oldbrang",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "B.Rang",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/44-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "With the rock gone Ryu takes the B.Rang in Krypt.",
+    "caption": "With the rock gone Ryu takes the B.Rang in Krypt.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "B.Rang",
+      "Ryu",
+      "Krypt"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-oldbrang"
+  },
+  {
+    "id": "bof1-journey-aguachests-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "浮島の宝箱",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/75ee61d447c330125875bd38dc034adf.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The four chests behind the cracked wall in パスラの浮島 (Agua). One holds 3,000 ゼニー.",
+    "caption": "The four chests behind the cracked wall in パスラの浮島 (Agua). One holds 3,000 ゼニー.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "パスラの浮島",
+      "ビルダー"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-aguachests"
+  },
+  {
+    "id": "bof1-journey-aguachests",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "The chests of Agua",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/46-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The four chests behind the cracked wall in Agua.",
+    "caption": "The four chests behind the cracked wall in Agua.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Agua",
+      "Ox"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-aguachests"
+  },
+  {
+    "id": "bof1-journey-hidden-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "かくし通路",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/f542a9f1bb80df66c5e1feb2f1e38851.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) finds a hidden way in the storeroom of ガンツ (Gant).",
+    "caption": "マニーロ (Gobi) finds a hidden way in the storeroom of ガンツ (Gant).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ガンツ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-hidden"
+  },
+  {
+    "id": "bof1-journey-hidden",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "The hidden way",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/49-041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party enters the hidden way in the storeroom of Gant.",
+    "caption": "The party enters the hidden way in the storeroom of Gant.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Gant"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-hidden"
+  },
+  {
+    "id": "bof1-journey-rocks-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "岩の向こうの老人",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/c96e59710edc45175291c908c9e9e39a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) is not strong enough to break the rocks in front of the old man in ガンツ (Gant).",
+    "caption": "マニーロ (Gobi) is not strong enough to break the rocks in front of the old man in ガンツ (Gant).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ガンツ",
+      "マニーロ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-rocks"
+  },
+  {
+    "id": "bof1-journey-rocks",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "The old man behind the rocks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/50-042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Rocks block the way to the old man in Gant.",
+    "caption": "Rocks block the way to the old man in Gant.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Gant"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-rocks"
+  },
+  {
+    "id": "bof1-journey-oldart-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "老人の技",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9957a94dbbe06d6a7e412341fafc623b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The old man in ガンツ (Gant) fears that his art will die with him.",
+    "caption": "The old man in ガンツ (Gant) fears that his art will die with him.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ガンツ",
+      "合体"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-oldart"
+  },
+  {
+    "id": "bof1-journey-oldart",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "The old man's art",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/53-044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The old man in Gant offers to teach Karn his spell.",
+    "caption": "The old man in Gant offers to teach Karn his spell.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Karn",
+      "Gant"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-oldart"
+  },
+  {
+    "id": "bof1-journey-fusion-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "合体",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/f5607ef1c6515cb5c4a0cf70c812f4ce.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) learns to fuse with others from the old man in ガンツ (Gant).",
+    "caption": "ダンク (Karn) learns to fuse with others from the old man in ガンツ (Gant).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ダンク",
+      "合体",
+      "ガンツ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-fusion"
+  },
+  {
+    "id": "bof1-journey-fusion",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "Fusion",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/55-046.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "The old man in Gant says that Karn is of his family line and gives him the spell.",
+    "caption": "The old man in Gant says that Karn is of his family line and gives him the spell.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Karn",
+      "Gant"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-fusion"
+  },
+  {
+    "id": "bof1-journey-shin-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "シャイアン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/2e7b0e0ff4819bd93d5bed649e715120.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) as シャイアン (Shin) leads the party in ガンツ (Gant).",
+    "caption": "ダンク (Karn) as シャイアン (Shin) leads the party in ガンツ (Gant).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "シャイアン",
+      "ダンク",
+      "ガンツ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-shin"
+  },
+  {
+    "id": "bof1-journey-shin",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12446",
+    "title": "Shin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/56-047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Karn as Shin leads the party in Gant.",
+    "caption": "Karn as Shin leads the party in Gant.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Shin",
+      "Karn",
+      "Gant"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-shin"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
