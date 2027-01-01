@@ -38,6 +38,8 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Each house takes one person. After that nobody else can move into it. These are people named in the two sources:
 
+Everyone who can move in, with the place where they wait, is under [tips and secrets](tips-and-secrets.md#22364).
+
 | House | People |
 | --- | --- |
 | 1 | ヘッケラー (Heckler), strong fire weapons, never new stock. Also Kay and Wastrel |

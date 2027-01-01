@@ -66434,6 +66434,292 @@
     "language": "english"
   },
   {
+    "id": "bof2-secret-03-008",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22361",
+    "title": "Guts",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/8-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.",
+    "caption": "Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Guts"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-18-084",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22362",
+    "title": "Normal formation",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2018/51-Breath_of_Fire_II_%28USA%29039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2018/",
+    "width": 512,
+    "height": 448,
+    "alt": "The Normal formation with Ryu, Rand, Nina and Sten.",
+    "caption": "The Normal formation with Ryu, Rand, Nina and Sten.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Normal formation"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-18-085",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22362",
+    "title": "Scatter formation",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2018/52-Breath_of_Fire_II_%28USA%29040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2018/",
+    "width": 512,
+    "height": 448,
+    "alt": "The Scatter formation with Ryu, Rand, Nina and Sten.",
+    "caption": "The Scatter formation with Ryu, Rand, Nina and Sten.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Scatter formation"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-18-087",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22362",
+    "title": "Parallel formation",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2018/54-Breath_of_Fire_II_%28USA%29042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2018/",
+    "width": 512,
+    "height": 448,
+    "alt": "The Parallel formation with Ryu, Rand, Nina and Sten.",
+    "caption": "The Parallel formation with Ryu, Rand, Nina and Sten.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Parallel formation"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-74-029",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "Thanks for the donations",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/29-Breath_of_Fire_II_%28USA%29026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.",
+    "caption": "The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Thanks for the donations"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-68-025",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "Donation at Namanda",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2068/19-Breath_of_Fire_II_%28USA%29015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2068/",
+    "width": 512,
+    "height": 448,
+    "alt": "A donation of 100 Zenny at the shrine in ナマンダ寺院 (Namanda).",
+    "caption": "A donation of 100 Zenny at the shrine in ナマンダ寺院 (Namanda).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Donation at Namanda"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-31-042",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "The mill room",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2031/26-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2031/",
+    "width": 512,
+    "height": 448,
+    "alt": "The mill room in the castle of the frogs, スイマー城 (SimaFort). Money is hidden in the wall.",
+    "caption": "The mill room in the castle of the frogs, スイマー城 (SimaFort). Money is hidden in the wall.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "The mill room"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-46-033",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "The price for Aspara",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/20-Breath_of_Fire_II_%28USA%29014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "The circus master wants an Uparupa in exchange for Aspara, アスパー (Spar), who sits in the cage.",
+    "caption": "The circus master wants an Uparupa in exchange for Aspara, アスパー (Spar), who sits in the cage.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "The price for Aspara"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-57-096",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "Gedd and Lin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2057/55-Breath_of_Fire_II_%28USA%29049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2057/",
+    "width": 512,
+    "height": 448,
+    "alt": "Gedd, ゲド, has had his fun with Lin, リンプー (Katt), and is ready to come along.",
+    "caption": "Gedd, ゲド, has had his fun with Lin, リンプー (Katt), and is ready to come along.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Gedd and Lin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-35-052",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22364",
+    "title": "More houses",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2035/52-Breath_of_Fire_II_%28USA%29051.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
+    "width": 512,
+    "height": 448,
+    "alt": "The carpenter offers to add more houses to Township.",
+    "caption": "The carpenter offers to add more houses to Township.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "More houses"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-secret-35-050",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22364",
+    "title": "Three residents",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2035/50-Breath_of_Fire_II_%28USA%29049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
+    "width": 512,
+    "height": 448,
+    "alt": "The party visits one of the first residents of Township, who stands behind a counter.",
+    "caption": "The party visits one of the first residents of Township, who stands behind a counter.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Three residents"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",

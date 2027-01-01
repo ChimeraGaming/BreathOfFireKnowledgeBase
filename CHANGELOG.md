@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.114 - 2027-01-01
+
+- Added tips and secrets of Breath of Fire II, with the 27 people who can live in TownShip and 11 pictures.
+
 ## 0.3.113 - 2027-01-01
 
 - Added the 75 unused items of Breath of Fire I.

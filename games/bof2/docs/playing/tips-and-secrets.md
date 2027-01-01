@@ -1,0 +1,204 @@
+# [22360] Tips and Secrets
+
+Tricks, small secrets and the finer rules of battle in Breath of Fire II, and what everyone who moves into 共同体 (TownShip) does there.
+
+The facts come from [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html) of ゲームの里, whose author took the Super Famicom version apart, and from the [playthrough on LP Archive](https://lparchive.org/Breath-of-Fire-II/), which uses a fan translation. We have not tried the tricks. The pictures show the names of that translation: Bosch is ボッシュ (Bow), Lin is リンプー (Katt).
+
+Contents: [Tricks in battle](#22361), [Formations and defending](#22362), [Secrets and shortcuts](#22363), [Who does what in TownShip](#22364), [Fights that cannot be won](#22365).
+
+## [22361] Tricks in battle
+
+<!-- illustration:bof2-secret-03-008 -->
+![Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.](https://lparchive.org/Breath-of-Fire-II/Update%2003/8-Breath_of_Fire_II_%28USA%29007.png)
+
+*Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2003/).
+<!-- /illustration:bof2-secret-03-008 -->
+
+- **Two attacks.** When the first in line is knocked out and the third uses とつげき, the second attacks twice. It works for one turn, so とつげき has to be chosen again each turn.
+- **No waiting.** Some fused characters store power for a turn before they strike. If ステン (Sten) swaps the enemies with すり替え after that, the stored attack comes at once in the next turn. He has to be the slower one, and it does not work on bosses.
+- **Hard shells.** Enemies such as チョールキン (Chorking) and グミチャンピオン (C.Sludge) have high defense and little HP. Items that cast magic when used ignore their defense.
+- **Weak points** double the damage of attacks and of magic. A critical hit doubles an attack again, and adds half to magic.
+- **調子, the condition,** makes critical hits more likely. Luck and the formation made no difference in the tests.
+- **Wisdom does not make magic stronger.** It only softens the magic that hits the character. At 255 it takes off 38%.
+- **Guts.** The higher the value, the better the chance to get up again with an eighth of HP. The flames on the status screen show it in steps.
+- **Keep the fusion.** To bring a fused character deep into the last dungeon, save there, leave with デルダン, fuse the character, leave them in TownShip, and then lose a battle. The party returns to the save, and the fused character can be swapped in.
+
+Source: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
+
+## [22362] Formations and defending
+
+The playthrough gives a share of the normal damage for each place. It counts for the damage dealt and for the damage taken:
+
+<!-- illustration:bof2-secret-18-084 -->
+![The Normal formation with Ryu, Rand, Nina and Sten.](https://lparchive.org/Breath-of-Fire-II/Update%2018/51-Breath_of_Fire_II_%28USA%29039.png)
+
+*The Normal formation with Ryu, Rand, Nina and Sten.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2018/).
+<!-- /illustration:bof2-secret-18-084 -->
+
+<!-- illustration:bof2-secret-18-085 -->
+![The Scatter formation with Ryu, Rand, Nina and Sten.](https://lparchive.org/Breath-of-Fire-II/Update%2018/52-Breath_of_Fire_II_%28USA%29040.png)
+
+*The Scatter formation with Ryu, Rand, Nina and Sten.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2018/).
+<!-- /illustration:bof2-secret-18-085 -->
+
+<!-- illustration:bof2-secret-18-087 -->
+![The Parallel formation with Ryu, Rand, Nina and Sten.](https://lparchive.org/Breath-of-Fire-II/Update%2018/54-Breath_of_Fire_II_%28USA%29042.png)
+
+*The Parallel formation with Ryu, Rand, Nina and Sten.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2018/).
+<!-- /illustration:bof2-secret-18-087 -->
+
+| Formation | Name in the translation | 1st | 2nd | 3rd | 4th |
+| --- | --- | ---: | ---: | ---: | ---: |
+| ウォークアバウト | Normal | 130% | 100% | 90% | 70% |
+| スクランブル | Scatter | 120% | 120% | 100% | 95% |
+| キープライフ | Defense | 100% | 83% | 83% | 75% |
+| パラレル | Parallel | 120% | 100% | 90% | 83% |
+
+ゲームの里 found that the formation changes only direct attacks, not magic, and that enemies aim mostly at the first in line in all four. Changing it during battle costs no turn, so キープライフ is the safe choice while the party only uses items and magic.
+
+Defending takes off 30 to 50% of a direct attack, but only 5 to 35% of magic.
+
+Sources: [part 18](https://lparchive.org/Breath-of-Fire-II/Update%2018/) of the playthrough and [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
+
+## [22363] Secrets and shortcuts
+
+<!-- illustration:bof2-secret-74-029 -->
+![The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.](https://lparchive.org/Breath-of-Fire-II/Update%2074/29-Breath_of_Fire_II_%28USA%29026.png)
+
+*The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
+<!-- /illustration:bof2-secret-74-029 -->
+
+<!-- illustration:bof2-secret-68-025 -->
+![A donation of 100 Zenny at the shrine in ナマンダ寺院 (Namanda).](https://lparchive.org/Breath-of-Fire-II/Update%2068/19-Breath_of_Fire_II_%28USA%29015.png)
+
+*A donation of 100 Zenny at the shrine in ナマンダ寺院 (Namanda).*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2068/).
+<!-- /illustration:bof2-secret-68-025 -->
+
+<!-- illustration:bof2-secret-31-042 -->
+![The mill room in the castle of the frogs, スイマー城 (SimaFort). Money is hidden in the wall.](https://lparchive.org/Breath-of-Fire-II/Update%2031/26-Breath_of_Fire_II_%28USA%29019.png)
+
+*The mill room in the castle of the frogs, スイマー城 (SimaFort). Money is hidden in the wall.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2031/).
+<!-- /illustration:bof2-secret-31-042 -->
+
+<!-- illustration:bof2-secret-46-033 -->
+![The circus master wants an Uparupa in exchange for Aspara, アスパー (Spar), who sits in the cage.](https://lparchive.org/Breath-of-Fire-II/Update%2046/20-Breath_of_Fire_II_%28USA%29014.png)
+
+*The circus master wants an Uparupa in exchange for Aspara, アスパー (Spar), who sits in the cage.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2046/).
+<!-- /illustration:bof2-secret-46-033 -->
+
+<!-- illustration:bof2-secret-57-096 -->
+![Gedd, ゲド, has had his fun with Lin, リンプー (Katt), and is ready to come along.](https://lparchive.org/Breath-of-Fire-II/Update%2057/55-Breath_of_Fire_II_%28USA%29049.png)
+
+*Gedd, ゲド, has had his fun with Lin, リンプー (Katt), and is ready to come along.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2057/).
+<!-- /illustration:bof2-secret-57-096 -->
+
+- **Ten ゼニー from the church.** Who wants to donate with 99 ゼニー or less gets 10 ゼニー instead.
+- **Twenty donations.** The playthrough gave twenty times at the church in コルセア (Coursair) and received a book. Another twenty at ナマンダ寺院 (Namanda) bring the Earth Shaman.
+- **The savings of タタ.** In the mill room of スイマー城 (SimaFort) money is hidden in three places in the wall. ゲームの里 counts 3,000 ゼニー in all, the playthrough 3,000 in each place.
+- **900,000 ゼニー.** The circus wants that much or an ウパルパ for アスパー (Spar). Who really brings the money can skip the hunt for the ウパルパ. The money is gone, and the fight with the circus master still comes.
+- **A young girl for ゲド.** He talks only to young women: リンプー (Katt) or ニーナ (Nina), but not ディース (Bleu). アスパー (Spar) also counts when fused into the shape of a girl, for which the Water Shaman alone is enough.
+- **Where is パティ (Patty)?** Near the end people send the party from place to place. She is in TownShip as soon as the party has asked about her in コットの砦 (Kotto), so the other stops can be skipped.
+- **Hunting quickly.** What an animal leaves behind changes with time, mostly for the worse. It blinks before it is gone.
+- **The name ニカノル.** The last boss calls the hero ニカノル. ゲームの里 tried the game with that name for the hero. Nothing changes.
+
+Sources: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html), [part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [part 46](https://lparchive.org/Breath-of-Fire-II/Update%2046/), [part 68](https://lparchive.org/Breath-of-Fire-II/Update%2068/), [part 74](https://lparchive.org/Breath-of-Fire-II/Update%2074/) and [part 86](https://lparchive.org/Breath-of-Fire-II/Update%2086/) of the playthrough.
+
+## [22364] Who does what in TownShip
+
+Twenty-seven people can be asked, and six can stay. Each belongs to one house, so only one of the people listed for a house can come, and nobody can be sent away. Once the first three houses are full, the carpenter builds three more. Some residents need time in the story before they give anything, so it pays to invite them early. The goods of those who sell are on the [shop page](../items/shops.md#21342), and the three styles of the town under [side trips](side-trips.md#22331).
+
+<!-- illustration:bof2-secret-35-052 -->
+![The carpenter offers to add more houses to Township.](https://lparchive.org/Breath-of-Fire-II/Update%2035/52-Breath_of_Fire_II_%28USA%29051.png)
+
+*The carpenter offers to add more houses to Township.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
+<!-- /illustration:bof2-secret-35-052 -->
+
+<!-- illustration:bof2-secret-35-050 -->
+![The party visits one of the first residents of Township, who stands behind a counter.](https://lparchive.org/Breath-of-Fire-II/Update%2035/50-Breath_of_Fire_II_%28USA%29049.png)
+
+*The party visits one of the first residents of Township, who stands behind a counter.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
+<!-- /illustration:bof2-secret-35-050 -->
+
+| House | Who | Found in | What they do |
+| --- | --- | --- | --- |
+| 1 | ヘッケラー (Heckler) | House near the Ranger guild, モトの町 (HomeTown) | Fire weapons |
+| 1 | ケイ | Church, upper floor, コルセア (Coursair) | Nobody can be poisoned until the next night at an inn |
+| 1 | プー | Pub, upper floor, コルセア (Coursair) | Much later in the story gives a つきのしずく (MoonDrop) |
+| 1 | パック | Weapon shop, ガンツ (Guntz) | 16 more defense in the next battle for the first in line |
+| 1 | ワッツ | Back of the circus tent | Riddles with six answers. The last one is where ディース (Bleu) is |
+| 2 | ウイン | ロッコ山 (Mt. Rocco) | Changes the color of the windows |
+| 2 | レミントン (Remington) | Inn, upper floor, カペタン村 (Capitan) | Weapons and armor for little money |
+| 2 | マクリーン (McLean) | Beach at くじら岬 (Whale Cape) | Takes the hero to a fishing spot with 7 たい and 7 ちぬ |
+| 2 | ボクデン | イーの洞窟 | Tells a pun, always the same one |
+| 2 | ペチリ | 盗人の墓 (Thieves' Tomb) | The money in storage disappears. Who trusts him gets it back |
+| 3 | ウーピ | Church, upper floor, モトの町 (HomeTown) | Tells fortunes |
+| 3 | マコティー | Toilet of the pub, コルセア (Coursair) | Nothing |
+| 3 | アズサ | Cave in the west of フタビ山 (Mt. Fubi) | Takes the party to a hunting ground with one of each animal |
+| 3 | ベレッタ (Beretta) | Weapon shop, ウインディア (Windia) | Weapon shop that grows with the story. Invite her early |
+| 3 | アッキー | House west of the great tree | A cat. More come as the story goes on, up to 12. The fused リンプー (Katt) can talk to them |
+| 4 | ラッカー | House beside the inn, カペタン村 (Capitan) | Paints the houses |
+| 4 | カラシニコフ | Building in the back, ガンツ (Guntz) | Weapon shop |
+| 4 | バロウズ (Burroughs) | The town in the heart of the boy | Teaches magic, see below |
+| 4 | ガーバー | Inn, upper floor, ファマ村 (FarmTown) | 16 more defense in the next battle for the first in line |
+| 5 | ハンズ (Hans) | House near the Ranger guild, モトの町 (HomeTown) | Item shop |
+| 5 | マーチン | Inn, 音楽の国 (Tunlan) | Borrows 3,000 ゼニー and is gone. Who says no and comes back later gets 5,000 |
+| 5 | エル | In front of the treasury, castle of 音楽の国 (Tunlan) | A scene with ステン (Sten) later in the story, if he comes unfused |
+| 5 | ヨウゾウ | ウインディア (Windia) castle | After 57 talks the first in line gets 16 more AP |
+| 6 | ダイエ (Daiye) | Inn, upper floor, ウインディア (Windia) | Sells fish |
+| 6 | サルバドル | Dungeon of スイマー城 (SimaFort) | Makes a statue of a hero who stays with him for about ten minutes |
+| 6 | サマナー | House in the west of the town, 音楽の国 (Tunlan) | Plays 35 pieces of music |
+| 6 | セーフィ | House north of コルセア (Coursair) | Storage for items and money, the same as in the towns |
+
+**The magic of バロウズ (Burroughs).** Put the character who shall learn first in line, with 1 HP and no more than 1 AP. Talk to him and say yes twice. What he teaches depends on how he feels, which the color of the ドラゴンズ・ティア shows:
+
+| Color | Magic |
+| --- | --- |
+| Black to red | バル |
+| Red to orange | レイギル |
+| Yellow to green | パダーマ |
+| Light blue to rainbow | ドメガ |
+
+Each talk makes him friendlier, and who refuses the magic can talk again, so ドメガ can be had for everyone who learns. He teaches four characters at most.
+
+Source: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
+
+## [22365] Fights that cannot be won
+
+Several fights end by themselves. ゲームの里 used cheats to win them all the same. The story goes on as if nothing had happened.
+
+| Fight | How it normally ends | What the cheat showed |
+| --- | --- | --- |
+| Gunhead (ガンヘッド) in childhood | The father arrives and defeats it | It has 50 HP, but normal attacks never bring it down. Attacks that ignore defense do |
+| バルバロイ (Barubary) in childhood | The hero loses | He is the same enemy as at the end of the game, with 5,000 HP, and can be beaten with the highest values |
+| きんバエ (GoldFly) in スイマー城 (SimaFort) | It flies away after some turns | It has 65,535 HP |
+| トゥルボー (Torubo) in ハイランド城 (Highfort), first fight | Ends after 110 damage or in turn 5 | It has 65,535 HP here, and 110 in the second fight |
+| ティガ (Tiga) | He cannot be beaten | 65,535 HP. The story treats the fight as lost |
+| レイ (Ray) | リュウ (Ryu) uses カイザードラゴン | 65,535 HP. カイザードラゴン is learned even if it was not used |
+| バルバロイ (Barubary), last fight | He offers a duel after 1,250 damage | The offer comes all the same |
+| デスエバン (Deathevn) before アンフィニ | アンフィニ has to be used | 65,535 HP. Beating him sets off the scene of アンフィニ |
+
+Source: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
+
+[Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)
