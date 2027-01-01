@@ -966,4 +966,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 They are カーラ (Cerl), ゴダ (Goda), キュラ (Cort) and ジグムト (Mote). Meanwhile マニーロ (Gobi) joins for good. With the しょうにんだま he can turn into a big fish and cross the deep trench under the sea. [diary part 19](https://studiopoppo.jp/poppoblog/game-play/54382/), [playthrough part 25](https://lparchive.org/Breath-of-Fire/Update%2025/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 6](journey-6.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

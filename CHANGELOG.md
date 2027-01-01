@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.53 - 2027-01-01
+
+- Added the sixth part of the journey of I: Camlon, Tunlan, Gust, the laboratory of Cort, Nicholie and the frogs.
+- Added 136 pictures to it, 68 scenes in Japanese and English each.
+
 ## 0.3.52 - 2027-01-01
 
 - Added the fifth part of the journey of I: the fort, Nabal Castle, Wisdon, Bleu, the sea volcano and the defense of Prima.
