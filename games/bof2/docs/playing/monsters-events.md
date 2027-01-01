@@ -19,7 +19,7 @@ Contents: [bosses and events](#22355), [opening](#22356).
 ティガ (Tiga) and きんバエ (GoldFly) in the first fight cannot be beaten, and the list gives them 65,535 HP.
 
 <!-- illustration:bof2-monster-jp28 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20140923/13/pu2014/d9/28/p/o0360024013075612817.png)
+![Six ゴキブリ (Pest) attack リュウ (Ryu) and ボッシュ (Bow).](https://stat.ameba.jp/user_images/20140923/13/pu2014/d9/28/p/o0360024013075612817.png)
 
 *Six ゴキブリ (Pest) attack リュウ (Ryu) and ボッシュ (Bow).*
 
@@ -27,7 +27,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp28 -->
 
 <!-- illustration:bof2-monster-jp30 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20140923/13/pu2014/27/de/p/o0360024013075612819.png)
+![The big ゴキブリ (Roach) after the small ones are beaten.](https://stat.ameba.jp/user_images/20140923/13/pu2014/27/de/p/o0360024013075612819.png)
 
 *The big ゴキブリ (Roach) after the small ones are beaten.*
 
@@ -35,7 +35,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp30 -->
 
 <!-- illustration:bof2-monster-04-041 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2004/25-Breath_of_Fire_II_%28USA%29019.png)
+![The big Roach after the small ones are beaten.](https://lparchive.org/Breath-of-Fire-II/Update%2004/25-Breath_of_Fire_II_%28USA%29019.png)
 
 *The big Roach after the small ones are beaten.*
 
@@ -43,7 +43,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-04-041 -->
 
 <!-- illustration:bof2-monster-jp38 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20140923/13/pu2014/1e/5c/p/o0360024013075613163.png)
+![じんじぶちょう (Dir.HR) asks リュウ (Ryu) about school, hobbies and skills while he attacks.](https://stat.ameba.jp/user_images/20140923/13/pu2014/1e/5c/p/o0360024013075613163.png)
 
 *じんじぶちょう (Dir.HR) asks リュウ (Ryu) about school, hobbies and skills while he attacks.*
 
@@ -51,7 +51,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp38 -->
 
 <!-- illustration:bof2-monster-08-076 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2008/52-Breath_of_Fire_II_%28USA%29047.png)
+![Dir.HR fights Ryu, who fights under the name of Baba.](https://lparchive.org/Breath-of-Fire-II/Update%2008/52-Breath_of_Fire_II_%28USA%29047.png)
 
 *Dir.HR fights Ryu, who fights under the name of Baba.*
 
@@ -59,7 +59,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-08-076 -->
 
 <!-- illustration:bof2-monster-11-076 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2011/48-Breath_of_Fire_II_%28USA%29042.png)
+![P.Spider and Hood stand one in front of the other in the hideout of Joker. Ryu is poisoned.](https://lparchive.org/Breath-of-Fire-II/Update%2011/48-Breath_of_Fire_II_%28USA%29042.png)
 
 *P.Spider and Hood stand one in front of the other in the hideout of Joker. Ryu is poisoned.*
 
@@ -67,7 +67,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-11-076 -->
 
 <!-- illustration:bof2-monster-jp42 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20140923/13/pu2014/ec/2d/p/o0360024013075612452.png)
+![アーガス (Augus) hits リンプー (Katt). ランド (Rand) stands behind her.](https://stat.ameba.jp/user_images/20140923/13/pu2014/ec/2d/p/o0360024013075612452.png)
 
 *アーガス (Augus) hits リンプー (Katt). ランド (Rand) stands behind her.*
 
@@ -75,7 +75,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp42 -->
 
 <!-- illustration:bof2-monster-32-009 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2032/9-Breath_of_Fire_II_%28USA%29005.png)
+![A B.Roach below SimaFort.](https://lparchive.org/Breath-of-Fire-II/Update%2032/9-Breath_of_Fire_II_%28USA%29005.png)
 
 *A B.Roach below SimaFort.*
 
@@ -83,7 +83,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-32-009 -->
 
 <!-- illustration:bof2-monster-jp90 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20141008/21/pu2014/45/ac/p/o0360024013091783917.png)
+![ネクロマンサー (Necroman) faces リュウ (Ryu) and the party.](https://stat.ameba.jp/user_images/20141008/21/pu2014/45/ac/p/o0360024013091783917.png)
 
 *ネクロマンサー (Necroman) faces リュウ (Ryu) and the party.*
 
@@ -91,7 +91,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp90 -->
 
 <!-- illustration:bof2-monster-jp62 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20140927/14/pu2014/29/05/p/o0360024013079795385.png)
+![ムンマー (Munmar) inside the whale puts the party to sleep.](https://stat.ameba.jp/user_images/20140927/14/pu2014/29/05/p/o0360024013079795385.png)
 
 *ムンマー (Munmar) inside the whale puts the party to sleep.*
 
@@ -99,7 +99,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp62 -->
 
 <!-- illustration:bof2-monster-43-041 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2043/25-Breath_of_Fire_II_%28USA%29019.png)
+![Munmar inside the whale.](https://lparchive.org/Breath-of-Fire-II/Update%2043/25-Breath_of_Fire_II_%28USA%29019.png)
 
 *Munmar inside the whale.*
 
@@ -107,7 +107,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-43-041 -->
 
 <!-- illustration:bof2-monster-jp74 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20141004/22/pu2014/ab/5e/p/o0360024013087593390.png)
+![アルジャーノン (Algernon) with his helpers ダエルニ (Danielle) and スイキ (Suiky).](https://stat.ameba.jp/user_images/20141004/22/pu2014/ab/5e/p/o0360024013087593390.png)
 
 *アルジャーノン (Algernon) with his helpers ダエルニ (Danielle) and スイキ (Suiky).*
 
@@ -115,7 +115,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp74 -->
 
 <!-- illustration:bof2-monster-46-082 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2046/46-Breath_of_Fire_II_%28USA%29038.png)
+![Algernon with his helpers Danielle and Suiky.](https://lparchive.org/Breath-of-Fire-II/Update%2046/46-Breath_of_Fire_II_%28USA%29038.png)
 
 *Algernon with his helpers Danielle and Suiky.*
 
@@ -123,7 +123,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-46-082 -->
 
 <!-- illustration:bof2-monster-jp78 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20141004/22/pu2014/a0/00/p/o0360024013087593389.png)
+![だんちょう (M.C.Tusk) in the circus.](https://stat.ameba.jp/user_images/20141004/22/pu2014/a0/00/p/o0360024013087593389.png)
 
 *だんちょう (M.C.Tusk) in the circus.*
 
@@ -131,7 +131,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp78 -->
 
 <!-- illustration:bof2-monster-jp76 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20141004/22/pu2014/d1/8b/p/o0360024013087593391.png)
+![ウパルパ (Uparupa) strikes back.](https://stat.ameba.jp/user_images/20141004/22/pu2014/d1/8b/p/o0360024013087593391.png)
 
 *ウパルパ (Uparupa) strikes back.*
 
@@ -139,7 +139,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp76 -->
 
 <!-- illustration:bof2-monster-47-038 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2047/33-Breath_of_Fire_II_%28USA%29027.png)
+![The Uparupa in its cave.](https://lparchive.org/Breath-of-Fire-II/Update%2047/33-Breath_of_Fire_II_%28USA%29027.png)
 
 *The Uparupa in its cave.*
 
@@ -147,7 +147,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-47-038 -->
 
 <!-- illustration:bof2-monster-83-012 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2083/12-Breath_of_Fire_II_%28USA%29007.png)
+![An Archer on the wall of St. Eva Church.](https://lparchive.org/Breath-of-Fire-II/Update%2083/12-Breath_of_Fire_II_%28USA%29007.png)
 
 *An Archer on the wall of St. Eva Church.*
 

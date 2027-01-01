@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.108 - 2027-01-01
+
+- Fixed the hover text of 115 enemy pictures of Breath of Fire II, which described another picture. The captions were right.
+- The checks now refuse the same hover text on pictures with different captions.
+
 ## 0.3.107 - 2027-01-01
 
 - Added two pages with the treasure of Breath of Fire I: 344 finds in 52 places in Japanese and English, with 37 pictures.

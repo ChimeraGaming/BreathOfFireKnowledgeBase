@@ -38,6 +38,7 @@ export function validateIllustrations(records,games){
     if(!main&&game&&record.section!==game.name)errors.push(`${label}: mobile section must identify its game`);
     if(record.subsection!==undefined&&(main||typeof record.subsection!=='string'||!record.subsection.trim()||/[\r\n<>]/.test(record.subsection)))errors.push(`${label}: a mobile subsection must be a single heading within its game`);
   }
+  for(const [alt,rows] of Map.groupBy(records.filter(record=>typeof record?.alt==='string'),record=>record.alt))if(new Set(rows.map(row=>row.caption)).size>1)errors.push(`illustrations ${rows.slice(0,3).map(row=>row.id).join(', ')}: the same hover text on pictures with different captions: ${alt.slice(0,60)}`);
   const scenes=Map.groupBy(records.filter(record=>record?.scene!==undefined),record=>record.scene);
   for(const [scene,rows] of scenes){
     if(rows.length!==2||!rows.some(row=>row.language==='japanese')||!rows.some(row=>row.language==='english'))errors.push(`scene/${scene}: one Japanese and one English picture required`);

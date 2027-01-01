@@ -17,7 +17,7 @@ Contents: [level 1 to 12](#22341), [level 13 to 21](#22342), [level 22 to 30](#2
 Most of these live around モトの町 (HomeTown) and コルセアの町 (Coursair), in フタビ山 (Mt. Fubi) and in タグジの森.
 
 <!-- illustration:bof2-monster-03-006 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2003/6-Breath_of_Fire_II_%28USA%29005.png)
+![An E.Sludge near HomeTown.](https://lparchive.org/Breath-of-Fire-II/Update%2003/6-Breath_of_Fire_II_%28USA%29005.png)
 
 *An E.Sludge near HomeTown.*
 
@@ -25,7 +25,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-03-006 -->
 
 <!-- illustration:bof2-monster-42-045 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2042/30-Breath_of_Fire_II_%28USA%29024.png)
+![Two Fastmen inside the whale. Their strong attack takes the HP down to 1 or 2.](https://lparchive.org/Breath-of-Fire-II/Update%2042/30-Breath_of_Fire_II_%28USA%29024.png)
 
 *Two Fastmen inside the whale. Their strong attack takes the HP down to 1 or 2.*
 
@@ -33,7 +33,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-42-045 -->
 
 <!-- illustration:bof2-monster-03-052 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2003/35-Breath_of_Fire_II_%28USA%29031.png)
+![Four Leeches inside Mt. Fubi.](https://lparchive.org/Breath-of-Fire-II/Update%2003/35-Breath_of_Fire_II_%28USA%29031.png)
 
 *Four Leeches inside Mt. Fubi.*
 
@@ -41,7 +41,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-03-052 -->
 
 <!-- illustration:bof2-monster-03-002 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2003/2-Breath_of_Fire_II_%28USA%29001.png)
+![A Gonghead near HomeTown, the first enemy that Ryu and Bow meet.](https://lparchive.org/Breath-of-Fire-II/Update%2003/2-Breath_of_Fire_II_%28USA%29001.png)
 
 *A Gonghead near HomeTown, the first enemy that Ryu and Bow meet.*
 
@@ -49,7 +49,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-03-002 -->
 
 <!-- illustration:bof2-monster-03-045 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2003/31-Breath_of_Fire_II_%28USA%29027.png)
+![Three S.Goblins on Mt. Fubi.](https://lparchive.org/Breath-of-Fire-II/Update%2003/31-Breath_of_Fire_II_%28USA%29027.png)
 
 *Three S.Goblins on Mt. Fubi.*
 
@@ -57,7 +57,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-03-045 -->
 
 <!-- illustration:bof2-monster-03-051 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2003/34-Breath_of_Fire_II_%28USA%29030.png)
+![Two Widows inside Mt. Fubi. They can poison a member.](https://lparchive.org/Breath-of-Fire-II/Update%2003/34-Breath_of_Fire_II_%28USA%29030.png)
 
 *Two Widows inside Mt. Fubi. They can poison a member.*
 
@@ -65,7 +65,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-03-051 -->
 
 <!-- illustration:bof2-monster-03-053 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2003/36-Breath_of_Fire_II_%28USA%29032.png)
+![Two Corpses inside Mt. Fubi. Each of their attacks is a critical hit or a miss.](https://lparchive.org/Breath-of-Fire-II/Update%2003/36-Breath_of_Fire_II_%28USA%29032.png)
 
 *Two Corpses inside Mt. Fubi. Each of their attacks is a critical hit or a miss.*
 
@@ -73,7 +73,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-03-053 -->
 
 <!-- illustration:bof2-monster-07-058 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2007/33-Breath_of_Fire_II_%28USA%29029.png)
+![Three Tsi.Flies on the way from HomeTown to Coursair.](https://lparchive.org/Breath-of-Fire-II/Update%2007/33-Breath_of_Fire_II_%28USA%29029.png)
 
 *Three Tsi.Flies on the way from HomeTown to Coursair.*
 
@@ -81,7 +81,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-07-058 -->
 
 <!-- illustration:bof2-monster-07-059 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2007/34-Breath_of_Fire_II_%28USA%29030.png)
+![Two Biruburus on the way from HomeTown to Coursair.](https://lparchive.org/Breath-of-Fire-II/Update%2007/34-Breath_of_Fire_II_%28USA%29030.png)
 
 *Two Biruburus on the way from HomeTown to Coursair.*
 
@@ -89,7 +89,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-07-059 -->
 
 <!-- illustration:bof2-monster-07-060 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2007/35-Breath_of_Fire_II_%28USA%29031.png)
+![Two Eatermen on the way from HomeTown to Coursair. Their breath puts the party to sleep.](https://lparchive.org/Breath-of-Fire-II/Update%2007/35-Breath_of_Fire_II_%28USA%29031.png)
 
 *Two Eatermen on the way from HomeTown to Coursair. Their breath puts the party to sleep.*
 
@@ -97,7 +97,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-07-060 -->
 
 <!-- illustration:bof2-monster-08-030 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2008/20-Breath_of_Fire_II_%28USA%29017.png)
+![A Harpy in the woods where Baba lives. She can heal herself.](https://lparchive.org/Breath-of-Fire-II/Update%2008/20-Breath_of_Fire_II_%28USA%29017.png)
 
 *A Harpy in the woods where Baba lives. She can heal herself.*
 
@@ -105,7 +105,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-08-030 -->
 
 <!-- illustration:bof2-monster-07-057 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2007/32-Breath_of_Fire_II_%28USA%29028.png)
+![A Devilkid on the way from HomeTown to Coursair.](https://lparchive.org/Breath-of-Fire-II/Update%2007/32-Breath_of_Fire_II_%28USA%29028.png)
 
 *A Devilkid on the way from HomeTown to Coursair.*
 
@@ -113,7 +113,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-07-057 -->
 
 <!-- illustration:bof2-monster-11-062 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2011/36-Breath_of_Fire_II_%28USA%29030.png)
+![A Bloodskr in the hideout of Joker.](https://lparchive.org/Breath-of-Fire-II/Update%2011/36-Breath_of_Fire_II_%28USA%29030.png)
 
 *A Bloodskr in the hideout of Joker.*
 
@@ -121,7 +121,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-11-062 -->
 
 <!-- illustration:bof2-monster-08-033 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2008/23-Breath_of_Fire_II_%28USA%29020.png)
+![A Docaden in the woods where Baba lives. The playthrough calls it a Trent.](https://lparchive.org/Breath-of-Fire-II/Update%2008/23-Breath_of_Fire_II_%28USA%29020.png)
 
 *A Docaden in the woods where Baba lives. The playthrough calls it a Trent.*
 
@@ -129,7 +129,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-08-033 -->
 
 <!-- illustration:bof2-monster-11-064 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2011/38-Breath_of_Fire_II_%28USA%29032.png)
+![Two Willowsps in the hideout of Joker.](https://lparchive.org/Breath-of-Fire-II/Update%2011/38-Breath_of_Fire_II_%28USA%29032.png)
 
 *Two Willowsps in the hideout of Joker.*
 
@@ -137,7 +137,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-11-064 -->
 
 <!-- illustration:bof2-monster-15-025 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2015/16-Breath_of_Fire_II_%28USA%29012.png)
+![Two K.Goblins near Windia.](https://lparchive.org/Breath-of-Fire-II/Update%2015/16-Breath_of_Fire_II_%28USA%29012.png)
 
 *Two K.Goblins near Windia.*
 
@@ -145,7 +145,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-15-025 -->
 
 <!-- illustration:bof2-monster-11-063 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2011/37-Breath_of_Fire_II_%28USA%29031.png)
+![Two Ghouls in the hideout of Joker.](https://lparchive.org/Breath-of-Fire-II/Update%2011/37-Breath_of_Fire_II_%28USA%29031.png)
 
 *Two Ghouls in the hideout of Joker.*
 
@@ -153,7 +153,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-11-063 -->
 
 <!-- illustration:bof2-monster-15-026 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2015/17-Breath_of_Fire_II_%28USA%29013.png)
+![A Dethpede near Windia. The playthrough calls it a Poison Mover.](https://lparchive.org/Breath-of-Fire-II/Update%2015/17-Breath_of_Fire_II_%28USA%29013.png)
 
 *A Dethpede near Windia. The playthrough calls it a Poison Mover.*
 
@@ -161,7 +161,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-15-026 -->
 
 <!-- illustration:bof2-monster-22-004 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2022/4-Breath_of_Fire_II_%28USA%29002.png)
+![An H.Fly on the way to the Witch's Tower. The playthrough calls it a Beelzebub.](https://lparchive.org/Breath-of-Fire-II/Update%2022/4-Breath_of_Fire_II_%28USA%29002.png)
 
 *An H.Fly on the way to the Witch's Tower. The playthrough calls it a Beelzebub.*
 
@@ -169,7 +169,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-22-004 -->
 
 <!-- illustration:bof2-monster-60-031 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2060/21-Breath_of_Fire_II_%28USA%29015.png)
+![Three Hemoglods inside the queen of Tunlan.](https://lparchive.org/Breath-of-Fire-II/Update%2060/21-Breath_of_Fire_II_%28USA%29015.png)
 
 *Three Hemoglods inside the queen of Tunlan.*
 
@@ -177,7 +177,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-60-031 -->
 
 <!-- illustration:bof2-monster-13-095 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2013/57-Breath_of_Fire_II_%28USA%29047.png)
+![Two D.Flies near Windia. They can attack twice in one turn.](https://lparchive.org/Breath-of-Fire-II/Update%2013/57-Breath_of_Fire_II_%28USA%29047.png)
 
 *Two D.Flies near Windia. They can attack twice in one turn.*
 
@@ -185,7 +185,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-13-095 -->
 
 <!-- illustration:bof2-monster-13-094 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2013/56-Breath_of_Fire_II_%28USA%29046.png)
+![Two W.Bears near Windia. The playthrough calls them Helbulls.](https://lparchive.org/Breath-of-Fire-II/Update%2013/56-Breath_of_Fire_II_%28USA%29046.png)
 
 *Two W.Bears near Windia. The playthrough calls them Helbulls.*
 
@@ -193,7 +193,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-13-094 -->
 
 <!-- illustration:bof2-monster-15-024 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2015/15-Breath_of_Fire_II_%28USA%29011.png)
+![Two Kimotos near Windia. The playthrough calls them Lizardmen.](https://lparchive.org/Breath-of-Fire-II/Update%2015/15-Breath_of_Fire_II_%28USA%29011.png)
 
 *Two Kimotos near Windia. The playthrough calls them Lizardmen.*
 
@@ -233,7 +233,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 Most of these appear around ウインディア (Windia), near the 魔女の塔 (Witch's Tower) and below スイマー城 (SimaFort).
 
 <!-- illustration:bof2-monster-22-027 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2022/22-Breath_of_Fire_II_%28USA%29016.png)
+![An M.Mummy in the Witch's Tower.](https://lparchive.org/Breath-of-Fire-II/Update%2022/22-Breath_of_Fire_II_%28USA%29016.png)
 
 *An M.Mummy in the Witch's Tower.*
 
@@ -241,7 +241,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-22-027 -->
 
 <!-- illustration:bof2-monster-22-041 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2022/29-Breath_of_Fire_II_%28USA%29023.png)
+![A Monoped in the Witch's Tower. The playthrough calls it a Fachen.](https://lparchive.org/Breath-of-Fire-II/Update%2022/29-Breath_of_Fire_II_%28USA%29023.png)
 
 *A Monoped in the Witch's Tower. The playthrough calls it a Fachen.*
 
@@ -249,7 +249,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-22-041 -->
 
 <!-- illustration:bof2-monster-13-096 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2013/58-Breath_of_Fire_II_%28USA%29048.png)
+![A Sniphead near Windia.](https://lparchive.org/Breath-of-Fire-II/Update%2013/58-Breath_of_Fire_II_%28USA%29048.png)
 
 *A Sniphead near Windia.*
 
@@ -257,7 +257,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-13-096 -->
 
 <!-- illustration:bof2-monster-22-040 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2022/28-Breath_of_Fire_II_%28USA%29022.png)
+![Two Ogres in the Witch's Tower.](https://lparchive.org/Breath-of-Fire-II/Update%2022/28-Breath_of_Fire_II_%28USA%29022.png)
 
 *Two Ogres in the Witch's Tower.*
 
@@ -265,7 +265,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-22-040 -->
 
 <!-- illustration:bof2-monster-08-031 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2008/21-Breath_of_Fire_II_%28USA%29018.png)
+![A Bugbear in the woods where Baba lives.](https://lparchive.org/Breath-of-Fire-II/Update%2008/21-Breath_of_Fire_II_%28USA%29018.png)
 
 *A Bugbear in the woods where Baba lives.*
 
@@ -273,7 +273,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-08-031 -->
 
 <!-- illustration:bof2-monster-31-076 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2031/45-Breath_of_Fire_II_%28USA%29038.png)
+![An Arachnod below SimaFort.](https://lparchive.org/Breath-of-Fire-II/Update%2031/45-Breath_of_Fire_II_%28USA%29038.png)
 
 *An Arachnod below SimaFort.*
 
@@ -281,7 +281,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-31-076 -->
 
 <!-- illustration:bof2-monster-22-006 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2022/6-Breath_of_Fire_II_%28USA%29004.png)
+![A Stamen on the way to the Witch's Tower.](https://lparchive.org/Breath-of-Fire-II/Update%2022/6-Breath_of_Fire_II_%28USA%29004.png)
 
 *A Stamen on the way to the Witch's Tower.*
 
@@ -289,7 +289,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-22-006 -->
 
 <!-- illustration:bof2-monster-41-031 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2041/17-Breath_of_Fire_II_%28USA%29012.png)
+![A J.Fish near Whale Cape.](https://lparchive.org/Breath-of-Fire-II/Update%2041/17-Breath_of_Fire_II_%28USA%29012.png)
 
 *A J.Fish near Whale Cape.*
 
@@ -297,7 +297,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-41-031 -->
 
 <!-- illustration:bof2-monster-22-070 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2022/51-Breath_of_Fire_II_%28USA%29045.png)
+![Six Seenates in the Witch's Tower. The playthrough calls them Acorn Knights.](https://lparchive.org/Breath-of-Fire-II/Update%2022/51-Breath_of_Fire_II_%28USA%29045.png)
 
 *Six Seenates in the Witch's Tower. The playthrough calls them Acorn Knights.*
 
@@ -305,7 +305,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-22-070 -->
 
 <!-- illustration:bof2-monster-32-034 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2032/27-Breath_of_Fire_II_%28USA%29020.png)
+![Two Poltrgsts below SimaFort. They can take AP away.](https://lparchive.org/Breath-of-Fire-II/Update%2032/27-Breath_of_Fire_II_%28USA%29020.png)
 
 *Two Poltrgsts below SimaFort. They can take AP away.*
 
@@ -313,7 +313,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-32-034 -->
 
 <!-- illustration:bof2-monster-31-075 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2031/44-Breath_of_Fire_II_%28USA%29037.png)
+![Three Mimics below SimaFort.](https://lparchive.org/Breath-of-Fire-II/Update%2031/44-Breath_of_Fire_II_%28USA%29037.png)
 
 *Three Mimics below SimaFort.*
 
@@ -321,7 +321,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-31-075 -->
 
 <!-- illustration:bof2-monster-42-046 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2042/31-Breath_of_Fire_II_%28USA%29025.png)
+![Two V.Heads inside the whale.](https://lparchive.org/Breath-of-Fire-II/Update%2042/31-Breath_of_Fire_II_%28USA%29025.png)
 
 *Two V.Heads inside the whale.*
 
@@ -329,7 +329,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-42-046 -->
 
 <!-- illustration:bof2-monster-51-010 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2051/8-Breath_of_Fire_II_%28USA%29005.png)
+![A C.Sludge among Pollens on the way to Highfort. It often runs away.](https://lparchive.org/Breath-of-Fire-II/Update%2051/8-Breath_of_Fire_II_%28USA%29005.png)
 
 *A C.Sludge among Pollens on the way to Highfort. It often runs away.*
 
@@ -358,7 +358,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 Many of these appear near くじら岬 (Whale Cape), inside the whale, in the cave of the ウパルパ (Uparupa) and in ハイランド城 (Highfort).
 
 <!-- illustration:bof2-monster-47-004 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2047/4-Breath_of_Fire_II_%28USA%29002.png)
+![Two Sireens in the cave of the Uparupas.](https://lparchive.org/Breath-of-Fire-II/Update%2047/4-Breath_of_Fire_II_%28USA%29002.png)
 
 *Two Sireens in the cave of the Uparupas.*
 
@@ -366,7 +366,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-47-004 -->
 
 <!-- illustration:bof2-monster-51-009 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2051/7-Breath_of_Fire_II_%28USA%29004.png)
+![A DinaFung and Pollens on the way to Highfort.](https://lparchive.org/Breath-of-Fire-II/Update%2051/7-Breath_of_Fire_II_%28USA%29004.png)
 
 *A DinaFung and Pollens on the way to Highfort.*
 
@@ -374,7 +374,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-51-009 -->
 
 <!-- illustration:bof2-monster-41-032 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2041/18-Breath_of_Fire_II_%28USA%29013.png)
+![Two Catfish near Whale Cape.](https://lparchive.org/Breath-of-Fire-II/Update%2041/18-Breath_of_Fire_II_%28USA%29013.png)
 
 *Two Catfish near Whale Cape.*
 
@@ -382,7 +382,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-41-032 -->
 
 <!-- illustration:bof2-monster-47-005 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2047/5-Breath_of_Fire_II_%28USA%29003.png)
+![A Stinger in the cave of the Uparupas.](https://lparchive.org/Breath-of-Fire-II/Update%2047/5-Breath_of_Fire_II_%28USA%29003.png)
 
 *A Stinger in the cave of the Uparupas.*
 
@@ -390,7 +390,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-47-005 -->
 
 <!-- illustration:bof2-monster-42-047 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2042/32-Breath_of_Fire_II_%28USA%29026.png)
+![A G.Shaker inside the whale.](https://lparchive.org/Breath-of-Fire-II/Update%2042/32-Breath_of_Fire_II_%28USA%29026.png)
 
 *A G.Shaker inside the whale.*
 
@@ -398,7 +398,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-42-047 -->
 
 <!-- illustration:bof2-monster-22-007 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2022/7-Breath_of_Fire_II_%28USA%29005.png)
+![A Pollen on the way to the Witch's Tower. The playthrough calls it a Bomb Seed.](https://lparchive.org/Breath-of-Fire-II/Update%2022/7-Breath_of_Fire_II_%28USA%29005.png)
 
 *A Pollen on the way to the Witch's Tower. The playthrough calls it a Bomb Seed.*
 
@@ -406,7 +406,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-22-007 -->
 
 <!-- illustration:bof2-monster-47-006 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2047/6-Breath_of_Fire_II_%28USA%29004.png)
+![Two Arubans in the cave of the Uparupas. The playthrough calls them Fallen Elves.](https://lparchive.org/Breath-of-Fire-II/Update%2047/6-Breath_of_Fire_II_%28USA%29004.png)
 
 *Two Arubans in the cave of the Uparupas. The playthrough calls them Fallen Elves.*
 
@@ -414,7 +414,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-47-006 -->
 
 <!-- illustration:bof2-monster-51-011 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2051/9-Breath_of_Fire_II_%28USA%29006.png)
+![Two Basilisks on the way to Highfort.](https://lparchive.org/Breath-of-Fire-II/Update%2051/9-Breath_of_Fire_II_%28USA%29006.png)
 
 *Two Basilisks on the way to Highfort.*
 
@@ -422,7 +422,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-51-011 -->
 
 <!-- illustration:bof2-monster-42-044 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2042/29-Breath_of_Fire_II_%28USA%29023.png)
+![Two Cuttlecbs inside the whale.](https://lparchive.org/Breath-of-Fire-II/Update%2042/29-Breath_of_Fire_II_%28USA%29023.png)
 
 *Two Cuttlecbs inside the whale.*
 
@@ -430,7 +430,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-42-044 -->
 
 <!-- illustration:bof2-monster-jp56 -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20140927/14/pu2014/1a/2e/p/o0360024013079794833.png)
+![Three シザーヘルム (H.Crab). The writer of this diary trains near くじら岬 (Whale Cape).](https://stat.ameba.jp/user_images/20140927/14/pu2014/1a/2e/p/o0360024013079794833.png)
 
 *Three シザーヘルム (H.Crab). The writer of this diary trains near くじら岬 (Whale Cape).*
 
@@ -438,7 +438,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp56 -->
 
 <!-- illustration:bof2-monster-41-030 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2041/16-Breath_of_Fire_II_%28USA%29011.png)
+![An H.Crab near Whale Cape.](https://lparchive.org/Breath-of-Fire-II/Update%2041/16-Breath_of_Fire_II_%28USA%29011.png)
 
 *An H.Crab near Whale Cape.*
 
@@ -446,7 +446,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-41-030 -->
 
 <!-- illustration:bof2-monster-53-016 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2053/15-Breath_of_Fire_II_%28USA%29013.png)
+![Sten, alone in Highfort, faces a Pharaoh.](https://lparchive.org/Breath-of-Fire-II/Update%2053/15-Breath_of_Fire_II_%28USA%29013.png)
 
 *Sten, alone in Highfort, faces a Pharaoh.*
 
@@ -454,7 +454,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-53-016 -->
 
 <!-- illustration:bof2-monster-60-026 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2060/16-Breath_of_Fire_II_%28USA%29010.png)
+![A Pepshun inside the queen of Tunlan.](https://lparchive.org/Breath-of-Fire-II/Update%2060/16-Breath_of_Fire_II_%28USA%29010.png)
 
 *A Pepshun inside the queen of Tunlan.*
 
@@ -462,7 +462,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-60-026 -->
 
 <!-- illustration:bof2-monster-71-003 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2071/3-Breath_of_Fire_II_%28USA%29002.png)
+![Two Barucudas below Windia Castle. The playthrough calls them Valkyries.](https://lparchive.org/Breath-of-Fire-II/Update%2071/3-Breath_of_Fire_II_%28USA%29002.png)
 
 *Two Barucudas below Windia Castle. The playthrough calls them Valkyries.*
 
@@ -470,7 +470,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-71-003 -->
 
 <!-- illustration:bof2-monster-57-055 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2057/36-Breath_of_Fire_II_%28USA%29031.png)
+![Two Venusflies on Mt. Maori.](https://lparchive.org/Breath-of-Fire-II/Update%2057/36-Breath_of_Fire_II_%28USA%29031.png)
 
 *Two Venusflies on Mt. Maori.*
 
@@ -478,7 +478,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-57-055 -->
 
 <!-- illustration:bof2-monster-50-027 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2050/27-Breath_of_Fire_II_%28USA%29026.png)
+![A C.Bear in the forest where Spar leads the party.](https://lparchive.org/Breath-of-Fire-II/Update%2050/27-Breath_of_Fire_II_%28USA%29026.png)
 
 *A C.Bear in the forest where Spar leads the party.*
 
@@ -486,7 +486,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-50-027 -->
 
 <!-- illustration:bof2-monster-57-054 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2057/35-Breath_of_Fire_II_%28USA%29030.png)
+![Two Gangas on Mt. Maori.](https://lparchive.org/Breath-of-Fire-II/Update%2057/35-Breath_of_Fire_II_%28USA%29030.png)
 
 *Two Gangas on Mt. Maori.*
 
@@ -494,7 +494,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-57-054 -->
 
 <!-- illustration:bof2-monster-60-027 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2060/17-Breath_of_Fire_II_%28USA%29011.png)
+![Three Ryusights and two Hemoglods inside the queen of Tunlan.](https://lparchive.org/Breath-of-Fire-II/Update%2060/17-Breath_of_Fire_II_%28USA%29011.png)
 
 *Three Ryusights and two Hemoglods inside the queen of Tunlan.*
 
@@ -502,7 +502,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-60-027 -->
 
 <!-- illustration:bof2-monster-57-056 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2057/37-Breath_of_Fire_II_%28USA%29032.png)
+![Three Banbhands on Mt. Maori. They can turn members into zombies.](https://lparchive.org/Breath-of-Fire-II/Update%2057/37-Breath_of_Fire_II_%28USA%29032.png)
 
 *Three Banbhands on Mt. Maori. They can turn members into zombies.*
 
@@ -510,7 +510,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-57-056 -->
 
 <!-- illustration:bof2-monster-71-004 -->
-![The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.](https://lparchive.org/Breath-of-Fire-II/Update%2071/4-Breath_of_Fire_II_%28USA%29003.png)
+![A Gargoyle below Windia Castle.](https://lparchive.org/Breath-of-Fire-II/Update%2071/4-Breath_of_Fire_II_%28USA%29003.png)
 
 *A Gargoyle below Windia Castle.*
 
