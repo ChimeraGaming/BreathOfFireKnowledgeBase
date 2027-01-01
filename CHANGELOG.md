@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.48 - 2027-01-01
+
+- Added the first part of the journey of I: the burning village, Camlon, Nanai, Winlan, Romero and Karma.
+- Added 74 pictures to it, 37 scenes in Japanese and English each.
+
 ## 0.3.47 - 2027-01-01
 
 - Added a page on playing V: saving, shops, bait and traps, combos, the three members, the D-Counter, SOL and the D-Ratio.

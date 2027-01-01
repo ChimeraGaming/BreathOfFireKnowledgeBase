@@ -162,4 +162,4 @@ Japanese picture from たびのきろく on the series site, published October 2
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
 <!-- /illustration:bof1-memory-mogu-english -->
 
-[Introduction](../index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)
+[The journey, part 1](journey.md) | [Introduction](../index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

@@ -1,0 +1,639 @@
+# [12410] The Journey, Part 1: From the Burning Village to Winlan
+
+The first part of the game, place by place. The Japanese pictures are from the Super Famicom play diary of ぽっぽブログ, and the English pictures are from Scintilla's playthrough. In the diary the hero is called あずさ. This page calls him Ryu. It has story spoilers.
+
+## [12411] The village burns
+
+Ryu wakes up in a burning house. His village belongs to the 白竜族 (Light Dragons), and the 黒竜族 (Dark Dragons) of ゾーゴン (Zog) have set it on fire.
+
+<!-- illustration:bof1-journey-wake-japanese -->
+![おばば tells Ryu to get up. The whole village is on fire.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/ed0b444edaa6ff8eb919803bdca3ada9.png)
+
+*おばば tells Ryu to get up. The whole village is on fire.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-wake-japanese -->
+
+<!-- illustration:bof1-journey-wake -->
+![The old woman stands at the bed of Ryu in the burning house.](https://lparchive.org/Breath-of-Fire/Update%2001/10-009.png)
+
+*The old woman stands at the bed of Ryu in the burning house.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-wake -->
+
+<!-- illustration:bof1-journey-fire-japanese -->
+![おばば puts out the fire in the way of Ryu with magic.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a61879c723f4e7308706e90d3e8142ca.png)
+
+*おばば puts out the fire in the way of Ryu with magic.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-fire-japanese -->
+
+<!-- illustration:bof1-journey-fire -->
+![The old woman casts a spell to put out the fire in the way of Ryu.](https://lparchive.org/Breath-of-Fire/Update%2001/16-013.png)
+
+*The old woman casts a spell to put out the fire in the way of Ryu.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-fire -->
+
+<!-- illustration:bof1-journey-stone-japanese -->
+![セイラ (Sara) turns the villagers to stone to protect them.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c71122e6f04bcf2ea4a0e8fe0599570e.png)
+
+*セイラ (Sara) turns the villagers to stone to protect them.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-stone-japanese -->
+
+<!-- illustration:bof1-journey-stone -->
+![Sara says goodbye to Ryu. He and the villagers are stone now.](https://lparchive.org/Breath-of-Fire/Update%2001/34-028.png)
+
+*Sara says goodbye to Ryu. He and the villagers are stone now.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-stone -->
+
+<!-- illustration:bof1-journey-captured-japanese -->
+![セイラ (Sara) lets the soldiers catch her and says that everyone has burned.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/15b77d1232bc3c9d8d8df4d4c7f205b5.png)
+
+*セイラ (Sara) lets the soldiers catch her and says that everyone has burned.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-captured-japanese -->
+
+<!-- illustration:bof1-journey-captured -->
+![Sara asks why the Dark Dragons set fire to the village.](https://lparchive.org/Breath-of-Fire/Update%2001/42-035.png)
+
+*Sara asks why the Dark Dragons set fire to the village.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-captured -->
+
+<!-- illustration:bof1-journey-jade-japanese -->
+![The fire of セイラ (Sara) does nothing to ジュダス (Jade).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/19c6c946177b3897afeada19e35e4012.png)
+
+*The fire of セイラ (Sara) does nothing to ジュダス (Jade).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-jade-japanese -->
+
+<!-- illustration:bof1-journey-jade -->
+![Jade stands in the fire of Sara and asks if that is all.](https://lparchive.org/Breath-of-Fire/Update%2001/60-052.png)
+
+*Jade stands in the fire of Sara and asks if that is all.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-jade -->
+
+<!-- illustration:bof1-journey-legend-japanese -->
+![The legend of the goddess ミリア (Tyr) appears over the burning village.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/d9e9c1f6703551f63de58505a93e45cc.png)
+
+*The legend of the goddess ミリア (Tyr) appears over the burning village.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-legend-japanese -->
+
+<!-- illustration:bof1-journey-legend -->
+![The legend of the goddess Tyr appears over the burning village.](https://lparchive.org/Breath-of-Fire/Update%2001/62-054.png)
+
+*The legend of the goddess Tyr appears over the burning village.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-legend -->
+
+おばば, an old woman with magic, helps Ryu out of the house. His sister セイラ (Sara) turns everyone to stone so that the fire and the soldiers cannot hurt them. Then she lets herself be caught and fights ジュダス (Jade), but he is far too strong. Next the game tells the legend of the goddess ミリア (Tyr). Two dragon clans fought over her until a dragon warrior and seven companions locked her away with six keys. [diary part 1](https://studiopoppo.jp/poppoblog/game-play/52832/), [playthrough part 1](https://lparchive.org/Breath-of-Fire/Update%2001/).
+
+## [12412] Ryu sets out
+
+The villagers turn back from stone. Ryu leaves with 300 ゼニー (GP) to fight the Dark Dragons.
+
+<!-- illustration:bof1-journey-money-japanese -->
+![Ryu takes 300 ゼニー from the chest of the elder.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/9305cce8a77c61320ce7f9f83f6d648e.png)
+
+*Ryu takes 300 ゼニー from the chest of the elder.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-money-japanese -->
+
+<!-- illustration:bof1-journey-money -->
+![Ryu takes 300 GP for his journey.](https://lparchive.org/Breath-of-Fire/Update%2001/74-066.png)
+
+*Ryu takes 300 GP for his journey.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-money -->
+
+<!-- illustration:bof1-journey-shop-japanese -->
+![A seller in the burned village offers the goods that are left.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/012b1c9fd23ad2ed804c8cc6e2b31e71.png)
+
+*A seller in the burned village offers the goods that are left.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-shop-japanese -->
+
+<!-- illustration:bof1-journey-shop -->
+![A seller in Drogen offers the few items that remain.](https://lparchive.org/Breath-of-Fire/Update%2001/76-068.png)
+
+*A seller in Drogen offers the few items that remain.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-shop -->
+
+<!-- illustration:bof1-journey-out-japanese -->
+![Ryu leaves the burned village for the world map.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/6de373686ec814ddd98c6d26949b4c50.png)
+
+*Ryu leaves the burned village for the world map.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-journey-out-japanese -->
+
+<!-- illustration:bof1-journey-out -->
+![Ryu leaves Drogen for the world map.](https://lparchive.org/Breath-of-Fire/Update%2002/1-000.png)
+
+*Ryu leaves Drogen for the world map.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
+<!-- /illustration:bof1-journey-out -->
+
+Two sellers still have a few goods in the ruined village, called Drogen in English. The next town is カンタベル (Camlon). [diary part 1](https://studiopoppo.jp/poppoblog/game-play/52832/), [playthrough part 1](https://lparchive.org/Breath-of-Fire/Update%2001/), [playthrough part 2](https://lparchive.org/Breath-of-Fire/Update%2002/).
+
+## [12413] カンタベル (Camlon)
+
+People who fled from ナナイ王国 (Nanai) live in this ruined town. Their king wants to repair the old castle, but monsters have moved in.
+
+<!-- illustration:bof1-journey-refugees-japanese -->
+![People who fled from ナナイ王国 (Nanai) stand at the entrance of カンタベル (Camlon).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/bb33815319424ddaf2f0b07db4309832.png)
+
+*People who fled from ナナイ王国 (Nanai) stand at the entrance of カンタベル (Camlon).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-refugees-japanese -->
+
+<!-- illustration:bof1-journey-refugees -->
+![A man in Camlon says that the Dark Dragons have taken Nanai.](https://lparchive.org/Breath-of-Fire/Update%2002/15-013.png)
+
+*A man in Camlon says that the Dark Dragons have taken Nanai.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
+<!-- /illustration:bof1-journey-refugees -->
+
+<!-- illustration:bof1-journey-king-japanese -->
+![The king of ナナイ王国 (Nanai) wants to repair the old castle of カンタベル (Camlon).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/2e43dff3713c982411d124296993839a.png)
+
+*The king of ナナイ王国 (Nanai) wants to repair the old castle of カンタベル (Camlon).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-king-japanese -->
+
+<!-- illustration:bof1-journey-king -->
+![The king of Nanai wants to rebuild in front of the old castle of Camlon.](https://lparchive.org/Breath-of-Fire/Update%2002/18-015.png)
+
+*The king of Nanai wants to rebuild in front of the old castle of Camlon.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
+<!-- /illustration:bof1-journey-king -->
+
+<!-- illustration:bof1-journey-spring-japanese -->
+![Clear, cold water in the old castle of カンタベル (Camlon). Drinking it gives HP and AP back.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3426e1ca33b126b153746d2ca9cccd05.png)
+
+*Clear, cold water in the old castle of カンタベル (Camlon). Drinking it gives HP and AP back.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-spring-japanese -->
+
+<!-- illustration:bof1-journey-spring -->
+![Ryu stands at a spring in the old castle of Camlon.](https://lparchive.org/Breath-of-Fire/Update%2002/26-023.png)
+
+*Ryu stands at a spring in the old castle of Camlon.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
+<!-- /illustration:bof1-journey-spring -->
+
+<!-- illustration:bof1-journey-frog-japanese -->
+![The frog ブリープ will not leave the castle of カンタベル (Camlon).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/682d2eb4a8f613df98c738390e08ba40.png)
+
+*The frog ブリープ will not leave the castle of カンタベル (Camlon).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-frog-japanese -->
+
+<!-- illustration:bof1-journey-frog -->
+![The Frog of Camlon will not leave the castle.](https://lparchive.org/Breath-of-Fire/Update%2002/48-043.png)
+
+*The Frog of Camlon will not leave the castle.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
+<!-- /illustration:bof1-journey-frog -->
+
+<!-- illustration:bof1-journey-thanks-japanese -->
+![The king is amazed that Ryu beat the monster alone.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c695b32194f21615717f461ae92f06c0.png)
+
+*The king is amazed that Ryu beat the monster alone.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-thanks-japanese -->
+
+<!-- illustration:bof1-journey-thanks -->
+![The king of Nanai asks who Ryu is after the fight.](https://lparchive.org/Breath-of-Fire/Update%2002/55-049.png)
+
+*The king of Nanai asks who Ryu is after the fight.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
+<!-- /illustration:bof1-journey-thanks -->
+
+The springs inside the castle give HP and AP back, so this is a good place to gain levels. The frog ブリープ waits at the end, see [Bosses](../combat/bosses.md). After the fight the ground shakes. The king fears that the Dark Dragons have found the machine hidden under ナナイ王国. [diary part 2](https://studiopoppo.jp/poppoblog/game-play/52875/), [playthrough part 2](https://lparchive.org/Breath-of-Fire/Update%2002/).
+
+## [12414] ナナイ王国 (Nanai)
+
+Go there at night, when the guard at the entrance sleeps. Soldiers who see Ryu throw him out.
+
+<!-- illustration:bof1-journey-guard-japanese -->
+![The guard at the entrance of ナナイ王国 (Nanai) sleeps at night.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/ffecee46441006ca4b4af38bea6e9701.png)
+
+*The guard at the entrance of ナナイ王国 (Nanai) sleeps at night.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-guard-japanese -->
+
+<!-- illustration:bof1-journey-guard -->
+![Ryu passes the sleeping guard at the entrance of Nanai.](https://lparchive.org/Breath-of-Fire/Update%2003/4-003.png)
+
+*Ryu passes the sleeping guard at the entrance of Nanai.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
+<!-- /illustration:bof1-journey-guard -->
+
+<!-- illustration:bof1-journey-castle-japanese -->
+![Ryu reaches the castle of ナナイ王国 (Nanai) at night.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5ebc7d4d840e23afd76c4f8250e63ddf.png)
+
+*Ryu reaches the castle of ナナイ王国 (Nanai) at night.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-castle-japanese -->
+
+<!-- illustration:bof1-journey-castle -->
+![Ryu stands at the castle door of Nanai at night.](https://lparchive.org/Breath-of-Fire/Update%2003/12-010.png)
+
+*Ryu stands at the castle door of Nanai at night.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
+<!-- /illustration:bof1-journey-castle -->
+
+<!-- illustration:bof1-journey-cave-japanese -->
+![The cave with red lakes under ナナイ王国 (Nanai).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/852b805cae8363967c9fec148889a5e8.png)
+
+*The cave with red lakes under ナナイ王国 (Nanai).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-cave-japanese -->
+
+<!-- illustration:bof1-journey-cave -->
+![Ryu walks through the cave with red lakes under Nanai.](https://lparchive.org/Breath-of-Fire/Update%2003/19-017.png)
+
+*Ryu walks through the cave with red lakes under Nanai.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
+<!-- /illustration:bof1-journey-cave -->
+
+<!-- illustration:bof1-journey-ruins-japanese -->
+![Only ruins are left of ナナイ王国 (Nanai) on the world map.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/44f78cbbf0309f83337a22e6277d1b7e.png)
+
+*Only ruins are left of ナナイ王国 (Nanai) on the world map.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-ruins-japanese -->
+
+<!-- illustration:bof1-journey-ruins -->
+![Ryu stands on the ruins of Nanai. Camlon is to the southwest.](https://lparchive.org/Breath-of-Fire/Update%2004/5-003.png)
+
+*Ryu stands on the ruins of Nanai. Camlon is to the southwest.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
+<!-- /illustration:bof1-journey-ruins -->
+
+<!-- illustration:bof1-journey-east-japanese -->
+![At カンタベル (Camlon) Ryu is told to go east to ウインディア (Winlan).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3b26f4fa37446553031afdb69c01f0ef.png)
+
+*At カンタベル (Camlon) Ryu is told to go east to ウインディア (Winlan).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-journey-east-japanese -->
+
+<!-- illustration:bof1-journey-east -->
+![At Camlon Ryu is told to travel east to Winlan.](https://lparchive.org/Breath-of-Fire/Update%2003/50-045.png)
+
+*At Camlon Ryu is told to travel east to Winlan.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
+<!-- /illustration:bof1-journey-east -->
+
+A cave under the castle leads to the だいちのしんでん (palace of the earth) and the Quake Control. Ryu beats the しょうぐん (Knight) there and takes the だいちのかぎ (E.Key). A strange voice tells him to run, and the whole town is destroyed. Back in カンタベル he is told to go east. [diary part 2](https://studiopoppo.jp/poppoblog/game-play/52875/), [playthrough part 3](https://lparchive.org/Breath-of-Fire/Update%2003/).
+
+## [12415] ウインディア (Winlan)
+
+The people here belong to the 飛翼族 (Wing Clan) and can turn into birds when they grow up. Ryu needs the king's leave to use the passage to the next land.
+
+<!-- illustration:bof1-journey-winlan-japanese -->
+![Ryu enters the castle of ウインディア (Winlan) by day.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/ae6e212d3867fae45741d2686a20735b.png)
+
+*Ryu enters the castle of ウインディア (Winlan) by day.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃3). [Source](https://studiopoppo.jp/poppoblog/game-play/53103/).
+<!-- /illustration:bof1-journey-winlan-japanese -->
+
+<!-- illustration:bof1-journey-winlan -->
+![Ryu enters the castle of Winlan at night.](https://lparchive.org/Breath-of-Fire/Update%2004/12-010.png)
+
+*Ryu enters the castle of Winlan at night.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
+<!-- /illustration:bof1-journey-winlan -->
+
+<!-- illustration:bof1-journey-nina-japanese -->
+![ニーナ says that she loves her father and her country.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/58c32f412530c358154ba4fcca95dbc9.png)
+
+*ニーナ says that she loves her father and her country.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃3). [Source](https://studiopoppo.jp/poppoblog/game-play/53103/).
+<!-- /illustration:bof1-journey-nina-japanese -->
+
+<!-- illustration:bof1-journey-nina -->
+![The room of Nina in the castle of Winlan.](https://lparchive.org/Breath-of-Fire/Update%2004/25-022.png)
+
+*The room of Nina in the castle of Winlan.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
+<!-- /illustration:bof1-journey-nina -->
+
+<!-- illustration:bof1-journey-letter-japanese -->
+![The king of ウインディア (Winlan) fell ill after he read a letter from ゾーゴン (Zog).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/98dfb546d1ae0db9140b80b1e89ff731.png)
+
+*The king of ウインディア (Winlan) fell ill after he read a letter from ゾーゴン (Zog).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃3). [Source](https://studiopoppo.jp/poppoblog/game-play/53103/).
+<!-- /illustration:bof1-journey-letter-japanese -->
+
+<!-- illustration:bof1-journey-letter -->
+![The king of Winlan became ill after he opened a letter from Zog.](https://lparchive.org/Breath-of-Fire/Update%2004/27-024.png)
+
+*The king of Winlan became ill after he opened a letter from Zog.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
+<!-- /illustration:bof1-journey-letter -->
+
+<!-- illustration:bof1-journey-escort-japanese -->
+![Two soldiers ask ニーナ to take them along in アウラの洞窟.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/640c432e9c00e57f538806b7061bf4e2.png)
+
+*Two soldiers ask ニーナ to take them along in アウラの洞窟.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃3). [Source](https://studiopoppo.jp/poppoblog/game-play/53103/).
+<!-- /illustration:bof1-journey-escort-japanese -->
+
+<!-- illustration:bof1-journey-escort -->
+![Two soldiers wait for Nina in the cave near Winlan.](https://lparchive.org/Breath-of-Fire/Update%2004/37-034.png)
+
+*Two soldiers wait for Nina in the cave near Winlan.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
+<!-- /illustration:bof1-journey-escort -->
+
+The king is ill. He fell ill after he opened a letter from ゾーゴン. While Ryu sleeps, the game switches to princess ニーナ, who sets out to get the medicine from the wizard of カーマの塔 (Karma). Two soldiers join her in アウラの洞窟, the cave near the city. [diary part 3](https://studiopoppo.jp/poppoblog/game-play/53103/), [playthrough part 4](https://lparchive.org/Breath-of-Fire/Update%2004/).
+
+## [12416] ロメロ村 (Romero) and カーマの塔 (Karma)
+
+ニーナ comes to a village where the dead walk at night. The wizard has spread a potion there, and the girls of the village have disappeared.
+
+<!-- illustration:bof1-journey-romero-japanese -->
+![ニーナ walks past the graves of ロメロ村 (Romero).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/b45f5da78734855ff82f4323a4358a55.png)
+
+*ニーナ walks past the graves of ロメロ村 (Romero).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-journey-romero-japanese -->
+
+<!-- illustration:bof1-journey-romero -->
+![A villager of Romero tells Nina that the Wizard turns the dead into zombies.](https://lparchive.org/Breath-of-Fire/Update%2005/3-001.png)
+
+*A villager of Romero tells Nina that the Wizard turns the dead into zombies.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
+<!-- /illustration:bof1-journey-romero -->
+
+<!-- illustration:bof1-journey-karma-japanese -->
+![カーマの塔 (Karma) stands in a lake in the forest.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cf9ebcf956c2bc985454a863c856eac7.png)
+
+*カーマの塔 (Karma) stands in a lake in the forest.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-journey-karma-japanese -->
+
+<!-- illustration:bof1-journey-karma -->
+![Karma stands in a lake in the forest.](https://lparchive.org/Breath-of-Fire/Update%2005/17-010.png)
+
+*Karma stands in a lake in the forest.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
+<!-- /illustration:bof1-journey-karma -->
+
+<!-- illustration:bof1-journey-girls-japanese -->
+![The girls in カーマの塔 (Karma) were to be used for a potion. ニーナ frees them.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/5b7997e8c0133f5810373852e92b4ba7.png)
+
+*The girls in カーマの塔 (Karma) were to be used for a potion. ニーナ frees them.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-journey-girls-japanese -->
+
+<!-- illustration:bof1-journey-girls -->
+![The girls in Karma tell Nina where to look for the Remedy.](https://lparchive.org/Breath-of-Fire/Update%2005/41-034.png)
+
+*The girls in Karma tell Nina where to look for the Remedy.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
+<!-- /illustration:bof1-journey-girls -->
+
+<!-- illustration:bof1-journey-wizard-japanese -->
+![まほうつかい (Wizard) finds ニーナ in his room in カーマの塔 (Karma).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/bcce0ec34d204477aaff3b0b58120ae0.png)
+
+*まほうつかい (Wizard) finds ニーナ in his room in カーマの塔 (Karma).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-journey-wizard-japanese -->
+
+<!-- illustration:bof1-journey-wizard -->
+![The Wizard of Karma finds Nina and her soldiers in his room.](https://lparchive.org/Breath-of-Fire/Update%2005/46-039.png)
+
+*The Wizard of Karma finds Nina and her soldiers in his room.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
+<!-- /illustration:bof1-journey-wizard -->
+
+<!-- illustration:bof1-journey-chase-japanese -->
+![Three dragons chase the soldier who escaped as a bird.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/6ae581d212f54743a896a8f243ad0a9a.png)
+
+*Three dragons chase the soldier who escaped as a bird.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-journey-chase-japanese -->
+
+<!-- illustration:bof1-journey-chase -->
+![Three dragons chase the soldier who escaped as a bird.](https://lparchive.org/Breath-of-Fire/Update%2005/66-058.png)
+
+*Three dragons chase the soldier who escaped as a bird.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
+<!-- /illustration:bof1-journey-chase -->
+
+The way leads west through the forest to カーマの塔. Two guards block the stairs, see [Bosses](../combat/bosses.md). ニーナ frees the girls, but the wizard lets out a gas that takes the strength of the Wing Clan. She is caught, and only one soldier gets away. [diary part 4](https://studiopoppo.jp/poppoblog/game-play/53241/), [playthrough part 5](https://lparchive.org/Breath-of-Fire/Update%2005/).
+
+## [12417] Ryu saves ニーナ
+
+Now Ryu is in the lead again. The soldiers of ウインディア fly him to the top of the tower, and the gas does nothing to him.
+
+<!-- illustration:bof1-journey-news-japanese -->
+![The soldier reports at ウインディア (Winlan) that ニーナ has been caught.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/255a2aaac991f2c0c27bb217834cb10d.png)
+
+*The soldier reports at ウインディア (Winlan) that ニーナ has been caught.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-journey-news-japanese -->
+
+<!-- illustration:bof1-journey-news -->
+![The guards of Winlan ask the hurt soldier what is going on.](https://lparchive.org/Breath-of-Fire/Update%2006/2-001.png)
+
+*The guards of Winlan ask the hurt soldier what is going on.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
+<!-- /illustration:bof1-journey-news -->
+
+<!-- illustration:bof1-journey-ride-japanese -->
+![A soldier of ウインディア (Winlan) offers to carry Ryu on his back.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/6876a2681d38f4ca746fe29f07e7b3c0.png)
+
+*A soldier of ウインディア (Winlan) offers to carry Ryu on his back.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-ride-japanese -->
+
+<!-- illustration:bof1-journey-ride -->
+![A soldier of Winlan offers to carry Ryu on his back.](https://lparchive.org/Breath-of-Fire/Update%2006/13-009.png)
+
+*A soldier of Winlan offers to carry Ryu on his back.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
+<!-- /illustration:bof1-journey-ride -->
+
+<!-- illustration:bof1-journey-air-japanese -->
+![The birds of ウインディア (Winlan) hold off the dragons near カーマの塔 (Karma).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/24a5c710b9eda563a1e181c1117bd804.png)
+
+*The birds of ウインディア (Winlan) hold off the dragons near カーマの塔 (Karma).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-air-japanese -->
+
+<!-- illustration:bof1-journey-air -->
+![The bird with Ryu flies to Karma while the others hold off the dragons.](https://lparchive.org/Breath-of-Fire/Update%2006/17-013.png)
+
+*The bird with Ryu flies to Karma while the others hold off the dragons.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
+<!-- /illustration:bof1-journey-air -->
+
+<!-- illustration:bof1-journey-gas-japanese -->
+![まほうつかい (Wizard) sees that the gas does not work on Ryu of the 竜のいちぞく.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cedd36c2f1430b9f67fc238872c0daa0.png)
+
+*まほうつかい (Wizard) sees that the gas does not work on Ryu of the 竜のいちぞく.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-gas-japanese -->
+
+<!-- illustration:bof1-journey-gas -->
+![The Wizard sees that the Xeon Gas does not work on Ryu of the Dragon clan.](https://lparchive.org/Breath-of-Fire/Update%2006/28-024.png)
+
+*The Wizard sees that the Xeon Gas does not work on Ryu of the Dragon clan.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
+<!-- /illustration:bof1-journey-gas -->
+
+<!-- illustration:bof1-journey-saved-japanese -->
+![ニーナ thanks Ryu in カーマの塔 (Karma).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/c724b00d305db9625026be32b06d6adc.png)
+
+*ニーナ thanks Ryu in カーマの塔 (Karma).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-saved-japanese -->
+
+<!-- illustration:bof1-journey-saved -->
+![Nina thanks Ryu in Karma.](https://lparchive.org/Breath-of-Fire/Update%2006/34-029.png)
+
+*Nina thanks Ryu in Karma.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
+<!-- /illustration:bof1-journey-saved -->
+
+<!-- illustration:bof1-journey-jump-japanese -->
+![The king of ウインディア (Winlan) jumps for joy behind his bed.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/7a364d7d1b3349d175304c485f70f940.png)
+
+*The king of ウインディア (Winlan) jumps for joy behind his bed.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-jump-japanese -->
+
+<!-- illustration:bof1-journey-jump -->
+![The king of Winlan jumps for joy behind his bed.](https://lparchive.org/Breath-of-Fire/Update%2006/47-041.png)
+
+*The king of Winlan jumps for joy behind his bed.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
+<!-- /illustration:bof1-journey-jump -->
+
+<!-- illustration:bof1-journey-join-japanese -->
+![ニーナ asks Ryu if she may come along.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/8c235a6bd2f954686fb1484a69671c73.png)
+
+*ニーナ asks Ryu if she may come along.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-join-japanese -->
+
+<!-- illustration:bof1-journey-join -->
+![The king of Winlan does not want Nina to go with Ryu.](https://lparchive.org/Breath-of-Fire/Update%2006/52-046.png)
+
+*The king of Winlan does not want Nina to go with Ryu.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
+<!-- /illustration:bof1-journey-join -->
+
+<!-- illustration:bof1-journey-tunnel-japanese -->
+![The guards under the castle of ウインディア (Winlan) let Ryu and ニーナ pass.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/12e0a8a3e2170ad40cca33a0ae5b5999.png)
+
+*The guards under the castle of ウインディア (Winlan) let Ryu and ニーナ pass.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-tunnel-japanese -->
+
+<!-- illustration:bof1-journey-tunnel -->
+![The guards under the castle of Winlan let Ryu and Nina pass.](https://lparchive.org/Breath-of-Fire/Update%2007/6-003.png)
+
+*The guards under the castle of Winlan let Ryu and Nina pass.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2007/).
+<!-- /illustration:bof1-journey-tunnel -->
+
+<!-- illustration:bof1-journey-bridge-japanese -->
+![Ryu and ニーナ cross the long bridge to the next land.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/3a68aded90a839671c4dee304873bda5.png)
+
+*Ryu and ニーナ cross the long bridge to the next land.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
+<!-- /illustration:bof1-journey-bridge-japanese -->
+
+<!-- illustration:bof1-journey-bridge -->
+![Ryu and Nina cross the long bridge to the next land.](https://lparchive.org/Breath-of-Fire/Update%2007/7-004.png)
+
+*Ryu and Nina cross the long bridge to the next land.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2007/).
+<!-- /illustration:bof1-journey-bridge -->
+
+He beats the まほうつかい (Wizard) and brings ニーナ and the medicine home. The king gets well and opens the secret passage, and ニーナ joins Ryu. [diary part 5](https://studiopoppo.jp/poppoblog/game-play/53375/), [playthrough part 6](https://lparchive.org/Breath-of-Fire/Update%2006/), [playthrough part 7](https://lparchive.org/Breath-of-Fire/Update%2007/).
+
+[Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Maps and world data](../maps/index.md) | [Master index](../master-index.md)
