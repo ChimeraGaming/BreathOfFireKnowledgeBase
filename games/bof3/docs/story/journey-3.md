@@ -436,4 +436,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 Its body attacks all the same. It heals itself every round until it has been hit with fire often enough. For this fight see [Bosses](../enemies/bosses.md). Afterwards the mutant asks to be destroyed, because it should never have been born. Out of the lava jumps a small creature, and ニーナ (Nina) names him ペコロス (Peco). [diary day 6](https://labyrinthwalk.no-mania.com/Entry/757/), [diary part 1](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [playthrough part 9](https://lparchive.org/Breath-of-Fire-III/Update%2009/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

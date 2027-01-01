@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.71 - 2027-01-01
+
+- Added the fourth part of the journey of III: the betrayal by Palet, the Contest of Champions, Garr, the fight with Stallion, the return to Wyndia and Nina running away from home.
+- It has 52 pictures, 26 scenes in Japanese and English each.
+
 ## 0.3.70 - 2027-01-01
 
 - Added the third part of the journey of III: the flight from Genmel, the lift of Mt. Boumore, Momo and the rocket in her tower, the Plant, the mutant and the naming of Peco.
