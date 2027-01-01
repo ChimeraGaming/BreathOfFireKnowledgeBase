@@ -120,6 +120,7 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 - **かいしんたん over かいしんせき.** The かいしんたん (Mrbl1) can be bought and always makes a critical hit. The かいしんせき (Mrbl2) exists only once and works in 1 of 4 cases.
 - **Keep the D.Hrt.** The ドラゴン・ソウル (D.Hrt) does more when it is not used on ゾーゴン (Zog). Saved for シスタードラゴン, the changed セイラ (Sara), it takes her HP down to 1.
 - **Endless AP.** Bring the AP of a character down to one digit, cast カトマナ (Wall) on that character and let an enemy spell hit. After the battle the AP goes beyond its limit and lasts until AP is restored. ニーナ (Nina) learns カトマナ only at level 41.
+- **An early ロングソード (LongSD).** It costs 2,250 in ナナイ王国 (Nanai). A white deer, rare on the world map, leaves a しろしかのつの (W.Ant) that sells for 1,500, which pays most of it. ([Dragnier](https://www.dragnier.net/breath-of-fire/breath-of-fire-guides/breath-of-fire-hints-tips/))
 - **Hunt without a bow.** A deer driven into a corner spins around and falls by itself after some seconds. A boar needs a real dead end.
 - **さいごのちから (Agni)** decides the ending: used in the last battle it leads to the true one. The player of ぽっぽブログ found that it works only with all eight together and nobody fused.
 

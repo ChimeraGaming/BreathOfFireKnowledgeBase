@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.177 - 2027-01-01
+
+- Breath of Fire IV: how to have 80 kinds of items for Stoll on the first visit, and which ones can be missed.
+- Breath of Fire II: advice for the first time.
+- Breath of Fire I: a way to pay for the early LongSD.
+
 ## 0.3.176 - 2027-01-01
 
 - Breath of Fire I: day and night, with a moving picture.

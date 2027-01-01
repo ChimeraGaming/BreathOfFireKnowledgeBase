@@ -4,7 +4,7 @@ Tricks, small secrets and the finer rules of battle in Breath of Fire II, and wh
 
 The facts come from [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html) of ゲームの里, whose author took the Super Famicom version apart, and from the [playthrough on LP Archive](https://lparchive.org/Breath-of-Fire-II/), which uses a fan translation. We have not tried the tricks. The pictures show the names of that translation: Bosch is ボッシュ (Bow), Lin is リンプー (Katt).
 
-Contents: [Tricks in battle](#22361), [Formations and defending](#22362), [Secrets and shortcuts](#22363), [Who does what in TownShip](#22364), [Fights that cannot be won](#22365), [Advice from a Japanese player](#22366).
+Contents: [Tricks in battle](#22361), [Formations and defending](#22362), [Secrets and shortcuts](#22363), [Who does what in TownShip](#22364), [Fights that cannot be won](#22365), [Advice from a Japanese player](#22366), [Advice for the first time](#22374).
 
 ## [22361] Tricks in battle
 
@@ -801,5 +801,21 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 If all six are saved, he teaches リバル (Renew), which brings a fallen friend back seven times out of ten. If not, he teaches アプリフ (Cure 2).
 
 ([How to get Renew from Ray](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/))
+
+
+## [22374] Advice for the first time
+
+[Dragnier](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-guides/breath-of-fire-ii-hints-tips/) gives tips for new players. These are not on the pages above.
+
+| Where | Tip |
+| --- | --- |
+| ゲイト村 (Gate) | If you leave all the dressers alone, money waits for you in the room of リュウ (Ryu) and ボッシュ (Bow) in モトの町 (HomeTown) |
+| モトの町 (HomeTown) | The bed of リュウ (Ryu) heals for free |
+| コルセアの町 (Coursair) | Take the 1,000 zenny from the chest in the dressing room, but do not open the door yet. Bring all your money to the bank first |
+| コルセアの町 (Coursair) | After the fight with リンプー (Katt), press Up at once to push her out of the way |
+| ウインディア (Windia) | Keep the level of ステン (Sten) up. It should be 20 or more for ハイランド城 (Highfort), where Sten is alone and there is no way out |
+| スイマー城 (SimaFort) | With タペタ (Jean) in the lead, Y at the docks leaves the castle at once |
+| The cave of the ウパルパ (Uparupa) | Only two of the eight can be caught. Let one go after the fight, and you win a prize. Go in again after that for a second one |
+| マオリ山 (Mt. Maori) | Bring リンプー (Katt) or ニーナ (Nina) to talk to the old man, and ステン (Sten) to cross the gaps. Take a photo of the mushroom you have to find |
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

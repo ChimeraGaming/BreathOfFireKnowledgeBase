@@ -141,7 +141,7 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 | Rwolf | A combo of 10 hits | お立ちだい |
 | Rwolf | A combo of 15 hits | マジックボール (Magic Ball) |
 | Rwolf | A combo of 20 hits | ほむらばしら (Flame Pillar) |
-| Stoll | 80 kinds of items held | ぬすむ |
+| Stoll | [80 kinds of items held](#42317) | ぬすむ |
 | Stoll | 120 kinds of items held | チキンアタック |
 | Una | A combo with 1,500 damage | ぶんどり (Pilfer) |
 | Una | A combo with 3,000 damage | スーパーコンボ |
@@ -791,5 +791,31 @@ pu2014 made this plan. It is the view of one player, who writes that everybody h
 pu2014 beat ペイルライダー (the Rider) with five heroes at level 32 or 33 and クレイ (Cray) at level 23.
 
 Sources: pu2014, [how to raise the heroes](https://ameblo.jp/pu2014/entry-12232298809.html), [how to play](https://ameblo.jp/pu2014/entry-12232690031.html) and [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html).
+
+
+## [42317] Eighty kinds of items for ストル (Stoll)
+
+ストル (Stoll) teaches ぬすむ (Steal) to those who carry 80 kinds of items. It can be done on the first visit to アジト (the hideout), but only just: [Dragnier](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/stoll-80-item-checklist/) counts 81 kinds that can be had by then.
+
+- Keep one of everything from the start: items, equipment, lures and fish.
+- Equipment counts only when nobody wears it. Taking it off adds to the count.
+- Spend the zenny on herbs before you pay Stoll, because Stoll takes all of it. The herbs can be sold again.
+- Learn ぬすむ before going on to さんばし (Sandflier Wharf). After that the party does not come back here for a long time.
+
+These can be missed:
+
+| Item | How to get it |
+| --- | --- |
+| 特攻薬 (Ginseng) | Pay the man who sells information in サライの町 (Sarai) exactly 123 zenny |
+| パワーフード (Power Food) | The shelf near the secret merchant in Sarai, once you have the password |
+| ツイスト (Twister) | Rare, from ツエツエバエ (ToxicFly) in the dream of リュウ (Ryu) |
+| ラプタークロー (Raptor Claws) | From リビングアーマー (Armor) in the dream. Another lies in the cellar in セネスタ (Synesta) |
+| キュイラス (Cuirass) | Rare, from リビングアーマー in the dream. Use magic, so that its armor does not break |
+| 竜のウロコ (Dragon Scale) | Rare, from ガンヘッド (Gonghead) in the dream, upstairs from the room with the diary |
+| ナザンワープラー (Warbler) | The wheel at the dam: stop it after the second "!" and before the "!?" |
+| つばめのす (Swallow Eye) | A chest at the dam |
+| せいどうのたて (BronzeShield) | From ハチ (BeeTroop) in the doghouse in キリア村 (Kyria). Use only wind and earth, so that the shield does not break |
+
+The source also lists the other kinds one by one, with the place of each.
 
 [Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)
