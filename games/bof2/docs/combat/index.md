@@ -10,6 +10,14 @@ This chapter records selected USA SNES battle-work fields and original-bug resea
 RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo: credited original guide author. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/snes/bof2/cheminement/chapitre-2.htm).
 <!-- /illustration:bof2-original-baba-battle -->
 
+<!-- illustration:bof2-kiroe-baba-battle -->
+![ババデル (Baba) raises his weapon against リュウ (Ryu) in the same woods.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240715/20240715152654.jpg)
+
+*ババデル (Baba) raises his weapon against リュウ (Ryu) in the same woods.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/15/165457).
+<!-- /illustration:bof2-kiroe-baba-battle -->
+
 <!-- illustration:bof2-rpgfan-battle-menu -->
 ![The battle menu lists Auto, Atc., Guts, Spl., Item and Run beside each character's HP, AP and level.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-014.gif)
 

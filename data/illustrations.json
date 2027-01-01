@@ -1353,7 +1353,41 @@
       "Baba",
       "TagWoods"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-original-baba-battle"
+  },
+  {
+    "id": "bof2-kiroe-baba-battle",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/index.md",
+    "section": "21200",
+    "title": "Battle with ババデル",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240715/20240715152654.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/15/165457",
+    "width": 1024,
+    "height": 768,
+    "alt": "ババデル (Baba) raises his weapon against リュウ (Ryu) in the same woods.",
+    "caption": "ババデル (Baba) raises his weapon against リュウ (Ryu) in the same woods.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ババデル",
+      "Baba",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese",
+    "scene": "bof2-original-baba-battle"
   },
   {
     "id": "bof2-capcom-portal-009",
@@ -1562,7 +1596,39 @@
       "Gap crossing",
       "Windia"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-original-sten-gap"
+  },
+  {
+    "id": "bof2-nintendo-sten-gap",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20980",
+    "title": "ステン crossing a gap",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_h.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 183,
+    "height": 137,
+    "alt": "ステン (Sten) stretches his arm between two posts to cross a gap on the field.",
+    "caption": "ステン (Sten) stretches his arm between two posts to cross a gap on the field.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ステン",
+      "Sten",
+      "Gap crossing"
+    ],
+    "language": "japanese",
+    "scene": "bof2-original-sten-gap"
   },
   {
     "id": "bof2-original-township-buildings",
@@ -1589,7 +1655,38 @@
     "subjects": [
       "TownShip"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-original-township-buildings"
+  },
+  {
+    "id": "bof2-kiroe-township",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20981",
+    "title": "「勇者のぞう」 in 共同体",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240907/20240907165027.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/07/170323",
+    "width": 1024,
+    "height": 768,
+    "alt": "The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.",
+    "caption": "The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "locations"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip",
+      "サルバドル"
+    ],
+    "language": "japanese",
+    "scene": "bof2-original-township-buildings"
   },
   {
     "id": "bof2-native-automap",
@@ -2162,7 +2259,41 @@
       "Sten",
       "Rip"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-rpgfan-sten-rip"
+  },
+  {
+    "id": "bof2-gesato-sten-shinimane",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/magic-damage.md",
+    "section": "21288",
+    "title": "しにまね command of ステン",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gesato.com/sfc/bof2/image/thurubo-1.PNG",
+    "sourcePage": "https://www.gesato.com/sfc/bof2/koneta.html",
+    "width": 256,
+    "height": 224,
+    "alt": "With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).",
+    "caption": "With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "ステン",
+      "Sten",
+      "しにまね",
+      "Rip",
+      "トゥルボー"
+    ],
+    "language": "japanese",
+    "scene": "bof2-rpgfan-sten-rip"
   },
   {
     "id": "bof2-capcom25-field-battle",
@@ -2307,7 +2438,39 @@
       "Katt",
       "Shaman union"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-gamespark-katt-union"
+  },
+  {
+    "id": "bof2-hg101-shaman-select",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/shaman-union.md",
+    "section": "21241",
+    "title": "Choosing the second Shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://hardcoregaming101.net/wp-content/uploads/2018/07/bof2snes1.png",
+    "sourcePage": "https://www.hardcoregaming101.net/breath-of-fire-ii/",
+    "width": 256,
+    "height": 223,
+    "alt": "Sana, the Fire Shaman, is already chosen for Spar. Shin, the Devil Shaman, is selected as the second.",
+    "caption": "Sana, the Fire Shaman, is already chosen for Spar. Shin, the Devil Shaman, is selected as the second.",
+    "version": "English Super NES version",
+    "credit": "Capcom (game imagery); Hardcore Gaming 101 (Breath of Fire II).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "Spar",
+      "Sana",
+      "Shin",
+      "Shaman union"
+    ],
+    "language": "english",
+    "scene": "bof2-gamespark-katt-union"
   },
   {
     "id": "bof2-gamespark-fishing",
@@ -2392,7 +2555,38 @@
       "Highfort",
       "Highland"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-gamespark-sten-highfort"
+  },
+  {
+    "id": "bof2-legends-torubo",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20980",
+    "title": "Sten against Torubo at Highfort",
+    "kind": "screenshot",
+    "imageUrl": "https://legendsoflocalization.com/media/reviews/bof2/naming/naming%20(9).png",
+    "sourcePage": "https://legendsoflocalization.com/articles/bof2-localization-review/",
+    "width": 256,
+    "height": 224,
+    "alt": "Sten faces Torubo on the bridge at Highfort.",
+    "caption": "Sten faces Torubo on the bridge at Highfort.",
+    "version": "English Super NES version",
+    "credit": "Capcom (game imagery); Legends of Localization (Breath of Fire II (Super NES) Localization Review).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Torubo",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-gamespark-sten-highfort"
   },
   {
     "id": "bof3-party-dialogue",
@@ -5023,7 +5217,39 @@
       "Wind",
       "風"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-rpgfan-wind-combo"
+  },
+  {
+    "id": "bof4-lp-firewind",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41282",
+    "title": "Sever turns into Firewind",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/26-Breath_of_Fire_IV_00305.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "Sever, a wind skill, follows Burn and becomes Firewind. Both names are on screen.",
+    "caption": "Sever, a wind skill, follows Burn and becomes Firewind. Both names are on screen.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Sever",
+      "Firewind",
+      "Combo",
+      "Wind magic"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-wind-combo"
   },
   {
     "id": "bof4-rpgfan-water-combo",
@@ -5052,7 +5278,40 @@
       "Water",
       "水"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-rpgfan-water-combo"
+  },
+  {
+    "id": "bof4-lp-tempest",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41282",
+    "title": "Tempest from ice and earth",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/19-Breath_of_Fire_IV_00904.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/",
+    "width": 640,
+    "height": 480,
+    "alt": "Tempest appears after ice magic from Scias is followed by earth magic. The combo counter reads 1 hit.",
+    "caption": "Tempest appears after ice magic from Scias is followed by earth magic. The combo counter reads 1 hit.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Tempest",
+      "Scias",
+      "Combo",
+      "Ice magic",
+      "Earth magic"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-water-combo"
   },
   {
     "id": "bof4-rpgfan-earth-combo",
@@ -5081,7 +5340,38 @@
       "Earth",
       "土"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-rpgfan-earth-combo"
+  },
+  {
+    "id": "bof4-lp-storm",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41282",
+    "title": "Storm combo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/26-Breath_of_Fire_IV_01122.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/",
+    "width": 640,
+    "height": 480,
+    "alt": "Storm appears during a battle in Castle Ludia. The source calls it the first level Earth and Water combo.",
+    "caption": "Storm appears during a battle in Castle Ludia. The source calls it the first level Earth and Water combo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Storm",
+      "Combo",
+      "Earth magic"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-earth-combo"
   },
   {
     "id": "bof4-rpgfan-foulu-magic",

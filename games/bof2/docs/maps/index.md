@@ -134,6 +134,14 @@ Almar's [SNES walkthrough](https://almarsguides.com/retro/walkthroughs/snes/game
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
 <!-- /illustration:bof2-original-sten-gap -->
 
+<!-- illustration:bof2-nintendo-sten-gap -->
+![ステン (Sten) stretches his arm between two posts to cross a gap on the field.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_h.gif)
+
+*ステン (Sten) stretches his arm between two posts to cross a gap on the field.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-sten-gap -->
+
 <!-- illustration:bof2-gamespark-sten-highfort -->
 ![Outside Highfort, the fortress in Highland, ステン (Sten) asks if they really have to go into the castle.](https://www.gamespark.jp/imgs/zoom/78151.jpg)
 
@@ -141,6 +149,14 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 
 Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. Place identified by matching part 51 of the Breath of Fire II playthrough at the Let's Play Archive. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
 <!-- /illustration:bof2-gamespark-sten-highfort -->
+
+<!-- illustration:bof2-legends-torubo -->
+![Sten faces Torubo on the bridge at Highfort.](https://legendsoflocalization.com/media/reviews/bof2/naming/naming%20%289%29.png)
+
+*Sten faces Torubo on the bridge at Highfort.*
+
+English Super NES version. Capcom (game imagery); Legends of Localization (Breath of Fire II (Super NES) Localization Review). [Source](https://legendsoflocalization.com/articles/bof2-localization-review/).
+<!-- /illustration:bof2-legends-torubo -->
 
 ## [20981] TownShip
 
@@ -153,6 +169,14 @@ The [TownShip guide](https://almarsguides.com/retro/walkthroughs/snes/games/brea
 
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide and screenshot presentation; individual capturer unstated. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/).
 <!-- /illustration:bof2-original-township-buildings -->
+
+<!-- illustration:bof2-kiroe-township -->
+![The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240907/20240907165027.jpg)
+
+*The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/07/170323).
+<!-- /illustration:bof2-kiroe-township -->
 
 ## [20985] Dragon statues, churches and saving
 

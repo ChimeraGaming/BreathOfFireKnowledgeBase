@@ -136,6 +136,14 @@ loc_024FDC calls code_024DCB once, then stores the result either to one selected
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-sten-rip -->
 
+<!-- illustration:bof2-gesato-sten-shinimane -->
+![With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).](https://www.gesato.com/sfc/bof2/image/thurubo-1.PNG)
+
+*With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).*
+
+Japanese Super Famicom version. Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ). [Source](https://www.gesato.com/sfc/bof2/koneta.html).
+<!-- /illustration:bof2-gesato-sten-shinimane -->
+
 KWhazit's [magic page](https://kwhazit.ucoz.net/trans/BoF2/magic.html) separately reports resistance and spell exceptions. Its source-coordinate convention remains the [documented unresolved difference](spell-records.md#21265); no regional formula equality is assumed.
 
 ## [21289] Remaining effect questions

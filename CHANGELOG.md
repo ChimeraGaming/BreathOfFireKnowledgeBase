@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.24 - 2027-01-01
+
+- Paired 9 more pictures in both languages: six in II, including the battle with Baba, TownShip and Sten, and three combo pictures in IV.
+
 ## 0.3.23 - 2027-01-01
 
 - Added 8 Japanese pictures that match English ones: seven in III, including メイガス, ぬえ and the gene screen, and the マニーロ屋 exchange list in IV.

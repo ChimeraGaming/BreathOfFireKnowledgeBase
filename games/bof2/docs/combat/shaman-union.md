@@ -16,6 +16,14 @@ ShamanUnite starts at file 0x3E2C8, CPU $C3:E2C8. It obtains one or two values f
 Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
 <!-- /illustration:bof2-gamespark-katt-union -->
 
+<!-- illustration:bof2-hg101-shaman-select -->
+![Sana, the Fire Shaman, is already chosen for Spar. Shin, the Devil Shaman, is selected as the second.](https://hardcoregaming101.net/wp-content/uploads/2018/07/bof2snes1.png)
+
+*Sana, the Fire Shaman, is already chosen for Spar. Shin, the Devil Shaman, is selected as the second.*
+
+English Super NES version. Capcom (game imagery); Hardcore Gaming 101 (Breath of Fire II). [Source](https://www.hardcoregaming101.net/breath-of-fire-ii/).
+<!-- /illustration:bof2-hg101-shaman-select -->
+
 For character index c and the resulting pair index p, it reads the combination byte at:
 
     0x58A61 + 21*c + p

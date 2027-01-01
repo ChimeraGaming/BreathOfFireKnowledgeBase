@@ -38,6 +38,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-wind-combo -->
 
+<!-- illustration:bof4-lp-firewind -->
+![Sever, a wind skill, follows Burn and becomes Firewind. Both names are on screen.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/26-Breath_of_Fire_IV_00305.jpg)
+
+*Sever, a wind skill, follows Burn and becomes Firewind. Both names are on screen.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-lp-firewind -->
+
 <!-- illustration:bof4-rpgfan-water-combo -->
 ![The 水 (water) emblem appears at the lower left. The combo counter reads 1 hit, with 305 damage.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0162.gif)
 
@@ -46,6 +54,14 @@ Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-water-combo -->
 
+<!-- illustration:bof4-lp-tempest -->
+![Tempest appears after ice magic from Scias is followed by earth magic. The combo counter reads 1 hit.](https://lparchive.org/Breath-of-Fire-IV/Update%2017/19-Breath_of_Fire_IV_00904.jpg)
+
+*Tempest appears after ice magic from Scias is followed by earth magic. The combo counter reads 1 hit.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
+<!-- /illustration:bof4-lp-tempest -->
+
 <!-- illustration:bof4-rpgfan-earth-combo -->
 ![The 土 (earth) emblem appears at the lower left. The combo counter reads 2 hits, with 314 damage.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0163.gif)
 
@@ -53,6 +69,14 @@ Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-earth-combo -->
+
+<!-- illustration:bof4-lp-storm -->
+![Storm appears during a battle in Castle Ludia. The source calls it the first level Earth and Water combo.](https://lparchive.org/Breath-of-Fire-IV/Update%2021/26-Breath_of_Fire_IV_01122.jpg)
+
+*Storm appears during a battle in Castle Ludia. The source calls it the first level Earth and Water combo.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2021/).
+<!-- /illustration:bof4-lp-storm -->
 
 | Earlier element | Following element | Result ID group |
 | --- | --- | --- |
