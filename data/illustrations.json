@@ -113332,6 +113332,118 @@
     "language": "none"
   },
   {
+    "id": "bof4-art-ryu-foulu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Ryu and Fou-Lu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-011.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.",
+    "caption": "リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "フォウル",
+      "Fou-Lu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-cray-woren",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Cray with other Woren",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-Artwork-001.webp",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 1024,
+    "height": 768,
+    "alt": "クレイ (Cray) sits between other armed フーレン (Woren) at dusk.",
+    "caption": "クレイ (Cray) sits between other armed フーレン (Woren) at dusk.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "クレイ",
+      "Cray",
+      "フーレン",
+      "Woren"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-scias-tower",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Scias at the windmill",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-scias2.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 297,
+    "height": 230,
+    "alt": "サイアス (Scias) looks at a tall tower with the sails of a windmill.",
+    "caption": "サイアス (Scias) looks at a tall tower with the sails of a windmill.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "サイアス",
+      "Scias"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-ershin-armor",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40003",
+    "title": "Ershin between suits of armor",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-master2.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 297,
+    "height": 230,
+    "alt": "マスター (Ershin) stands in the dark between other suits of armor.",
+    "caption": "マスター (Ershin) stands in the dark between other suits of armor.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "マスター",
+      "Ershin"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof4-artwork-forest",
     "gameId": "bof4",
     "file": "games/bof4/docs/index.md",
@@ -113567,6 +113679,60 @@
     ],
     "subjects": [
       "Town artwork"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-wind-dragon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "The wind dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-013.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 1024,
+    "height": 768,
+    "alt": "A dragon as large as a mountain, with trees on its back, looks at a small flying boat. RPGFan names another copy of this picture ラーウィ (larwi), the Japanese name of the wind dragon P'ung Ryong.",
+    "caption": "A dragon as large as a mountain, with trees on its back, looks at a small flying boat. RPGFan names another copy of this picture ラーウィ (larwi), the Japanese name of the wind dragon P'ung Ryong.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ラーウィ",
+      "P'ung Ryong"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-village-night",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40004",
+    "title": "Village in the moonlight",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-08.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 700,
+    "height": 517,
+    "alt": "Two houses, a well and a field of cabbages in the moonlight. The drawing has no title at RPGFan, so the village is not identified.",
+    "caption": "Two houses, a well and a field of cabbages in the moonlight. The drawing has no title at RPGFan, so the village is not identified.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Unidentified village"
     ],
     "language": "none"
   },
@@ -113836,6 +114002,116 @@
     ],
     "subjects": [
       "Woren"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-ryu-three-sides",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Ryu from three sides",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-09.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu) from the side, the front and the back, with his sword on his back.",
+    "caption": "リュウ (Ryu) from the side, the front and the back, with his sword on his back.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-nina-three-sides",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Nina from three sides",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-010.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 1024,
+    "height": 768,
+    "alt": "ニーナ (Nina) from the front, the side and the back, with her wings and her staff.",
+    "caption": "ニーナ (Nina) from the front, the side and the back, with her wings and her staff.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-imperial-soldiers",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "帝国兵",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-06.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 590,
+    "height": 572,
+    "alt": "Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up.",
+    "caption": "Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "enemies"
+    ],
+    "subjects": [
+      "帝国兵",
+      "Imperial soldiers"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-crater-dragon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "クレーターのドラゴン",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon2.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 476,
+    "height": 356,
+    "alt": "Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes, and smaller drawings of its eye, its head and its body.",
+    "caption": "Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes, and smaller drawings of its eye, its head and its body.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "クレーターのドラゴン",
+      "Dragon of the crater"
     ],
     "language": "none"
   },
@@ -143955,6 +144231,61 @@
     "subjects": [
       "Ryu",
       "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-ryu-before-dragon",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "Ryu before a dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-05.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/",
+    "width": 640,
+    "height": 799,
+    "alt": "A huge red and yellow dragon stands over リュウ (Ryu), who holds two shining blades. The source does not name the dragon.",
+    "caption": "A huge red and yellow dragon stands over リュウ (Ryu), who holds two shining blades. The source does not name the dragon.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "Dragon"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-pale-monster",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "A pale monster with a staff",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-01.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/",
+    "width": 640,
+    "height": 721,
+    "alt": "A pale monster with long ears crawls out of the dark with a staff that ends in a skull. The source does not name it.",
+    "caption": "A pale monster with long ears crawls out of the dark with a staff that ends in a skull. The source does not name it.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Unidentified monster"
     ],
     "language": "none"
   },

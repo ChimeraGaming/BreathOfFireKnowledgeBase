@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.163 - 2027-01-01
+
+- More official art: ten pieces for Breath of Fire IV, among them design sheets of リュウ (Ryu), ニーナ (Nina), the imperial soldiers and a dragon, and two for Breath of Fire V.
+
 ## 0.3.162 - 2027-01-01
 
 - Breath of Fire IV: how to make enemies use the skills that can be learned, a plan for raising each hero, and a test of にゃんにゃんぼう (Linked Pole), with 5 pictures.

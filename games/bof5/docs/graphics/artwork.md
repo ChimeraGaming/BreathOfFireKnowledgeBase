@@ -298,6 +298,22 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/).
 <!-- /illustration:bof5-art-standoff -->
 
+<!-- illustration:bof5-art-ryu-before-dragon -->
+![A huge red and yellow dragon stands over リュウ (Ryu), who holds two shining blades. The source does not name the dragon.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-05.jpg)
+
+*A huge red and yellow dragon stands over リュウ (Ryu), who holds two shining blades. The source does not name the dragon.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
+<!-- /illustration:bof5-art-ryu-before-dragon -->
+
+<!-- illustration:bof5-art-pale-monster -->
+![A pale monster with long ears crawls out of the dark with a staff that ends in a skull. The source does not name it.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-01.jpg)
+
+*A pale monster with long ears crawls out of the dark with a staff that ends in a skull. The source does not name it.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
+<!-- /illustration:bof5-art-pale-monster -->
+
 ドヴァー (Dover) is at the bottom of [ココン・ホレ (Kokon Horay)](../combat/kokon-horay.md). Pictures from playthrough parts [3](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2003/), [4](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2004/), [5](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/), [6](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/), [28](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2028/), [40](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2040/), [49](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2049/).
 
 ## [51065] Early sketches and unused places

@@ -201,6 +201,38 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-senesta -->
 
+<!-- illustration:bof4-art-ryu-foulu -->
+![リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-011.jpg)
+
+*リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-ryu-foulu -->
+
+<!-- illustration:bof4-art-cray-woren -->
+![クレイ (Cray) sits between other armed フーレン (Woren) at dusk.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-Artwork-001.webp)
+
+*クレイ (Cray) sits between other armed フーレン (Woren) at dusk.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-cray-woren -->
+
+<!-- illustration:bof4-art-scias-tower -->
+![サイアス (Scias) looks at a tall tower with the sails of a windmill.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-scias2.jpg)
+
+*サイアス (Scias) looks at a tall tower with the sails of a windmill.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-scias-tower -->
+
+<!-- illustration:bof4-art-ershin-armor -->
+![マスター (Ershin) stands in the dark between other suits of armor.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-master2.jpg)
+
+*マスター (Ershin) stands in the dark between other suits of armor.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-ershin-armor -->
+
 ## [40004] Creature and scenery artwork
 
 
@@ -293,6 +325,22 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-town-green -->
 
+<!-- illustration:bof4-art-wind-dragon -->
+![A dragon as large as a mountain, with trees on its back, looks at a small flying boat. RPGFan names another copy of this picture ラーウィ (larwi), the Japanese name of the wind dragon P'ung Ryong.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-013.jpg)
+
+*A dragon as large as a mountain, with trees on its back, looks at a small flying boat. RPGFan names another copy of this picture ラーウィ (larwi), the Japanese name of the wind dragon P'ung Ryong.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-wind-dragon -->
+
+<!-- illustration:bof4-art-village-night -->
+![Two houses, a well and a field of cabbages in the moonlight. The drawing has no title at RPGFan, so the village is not identified.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-08.jpg)
+
+*Two houses, a well and a field of cabbages in the moonlight. The drawing has no title at RPGFan, so the village is not identified.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-village-night -->
+
 ## [40005] Design sheets
 
 These sheets come from RPGFan's artwork gallery and show people of the towns. Some have handwritten notes in Japanese.
@@ -353,4 +401,38 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-design-08 -->
 
+<!-- illustration:bof4-art-ryu-three-sides -->
+![リュウ (Ryu) from the side, the front and the back, with his sword on his back.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-09.jpg)
+
+*リュウ (Ryu) from the side, the front and the back, with his sword on his back.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-ryu-three-sides -->
+
+<!-- illustration:bof4-art-nina-three-sides -->
+![ニーナ (Nina) from the front, the side and the back, with her wings and her staff.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-010.jpg)
+
+*ニーナ (Nina) from the front, the side and the back, with her wings and her staff.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-nina-three-sides -->
+
+<!-- illustration:bof4-art-imperial-soldiers -->
+![Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-06.jpg)
+
+*Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-imperial-soldiers -->
+
+<!-- illustration:bof4-art-crater-dragon -->
+![Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes, and smaller drawings of its eye, its head and its body.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon2.jpg)
+
+*Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes, and smaller drawings of its eye, its head and its body.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-crater-dragon -->
+
 RPGFan does not say when they were drawn, so we cannot tell how early they are. One note on the モグラ sheet says ちゅーんもモグラの亜種？にする, which means "make the ちゅーん a kind of mole too?". It is a question from the time when the people of the game were still being planned. The sheet with the heading セネスタ (Synesta) is under [character artwork](#40003).
+
+Two sheets name what they show. The one headed 帝国兵 has the note お面はいろいろある, which says that there are various masks. The one headed クレーターのドラゴン marks the ears (耳), the hole of the ear (耳の穴), the gills (エラ) and a larger drawing of the eye (目UP). RPGFan files it as a second sheet of オーラドラゴン, the dragon on [Dragon transformations](dragons/index.md).
