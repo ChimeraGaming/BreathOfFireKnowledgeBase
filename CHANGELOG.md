@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.104 - 2027-01-01
+
+- Added two pages with 103 ordinary enemies of Breath of Fire III: Japanese and English names, places, values, weaknesses, items and skills.
+- Added 76 battle pictures to them and 3 guide pages to the resource list.
+
 ## 0.3.103 - 2027-01-01
 
 - Added pages with all weapons, armor, accessories, fishing gear, items, shops, fish trades and magic of Breath of Fire III in Japanese and English.

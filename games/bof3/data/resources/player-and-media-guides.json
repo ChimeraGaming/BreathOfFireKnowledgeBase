@@ -3383,5 +3383,95 @@
     "evidence": [
       "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/armor-2/"
     ]
+  },
+  {
+    "id": "bof3-rrpg-learn",
+    "name": "スキル習得 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/learn.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/learn.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Every skill with the enemies and masters who teach it and the places where those enemies appear.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/learn.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/learn.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-skills",
+    "name": "スキル ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/skill.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/skill.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Every skill with AP and effect.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/skill.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/skill.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-masters",
+    "name": "師匠 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/master.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/master.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Every master with condition, changes of values and skills by level.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/master.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/master.html"
+    ]
   }
 ]

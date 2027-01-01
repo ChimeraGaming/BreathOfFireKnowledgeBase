@@ -82,6 +82,8 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
 <!-- /illustration:bof3-labyrinth-zublo-old-man -->
 
+The ordinary enemies with their Japanese and English names are on two pages: [enemies of the childhood](monsters.md) and [enemies of the adult years](monsters-adult.md). The [bosses](bosses.md) have their own page.
+
 ## [31401] Finding the right reference
 
 [RRPG's Japanese reward guide](https://rrpg.jp/breath_of_fire_3/drop.html) distinguishes stealable items from other drops and discusses special enemy conditions. Its localized names and tactics are attributed guide claims, not US runtime results established here. The [technical wiki][wiki] documents the area records. [Combat](../combat/index.md), [equipment](../items/index.md) and [masters](../masters/index.md) explain related player systems.
