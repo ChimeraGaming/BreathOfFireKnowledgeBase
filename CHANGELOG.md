@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.109 - 2027-01-01
+
+- Added two pages with the treasure of Breath of Fire II: 174 finds in 34 places in Japanese and English, with 64 pictures.
+
 ## 0.3.108 - 2027-01-01
 
 - Fixed the hover text of 115 enemy pictures of Breath of Fire II, which described another picture. The captions were right.

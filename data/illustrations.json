@@ -62909,6 +62909,1734 @@
     "language": "english"
   },
   {
+    "id": "bof2-find-01-026",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "Wooden Rod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/24-Breath_of_Fire_II_%28USA%29021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.",
+    "caption": "Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Wooden Rod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-02-053",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "Ammonia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2002/33-Breath_of_Fire_II_%28USA%29029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2002/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up an Ammonia from the shelf of the hunters' guild in HomeTown. It is the きつけやく (LifePl).",
+    "caption": "Ryu picks up an Ammonia from the shelf of the hunters' guild in HomeTown. It is the きつけやく (LifePl).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Ammonia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-37-039",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "Bunwhale",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2037/26-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2037/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest in the mansion of Trout in HomeTown holds only a Bunwhale, a くじらまんじゅう (Cake).",
+    "caption": "The chest in the mansion of Trout in HomeTown holds only a Bunwhale, a くじらまんじゅう (Cake).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Bunwhale"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-04-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "Headband",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2004/5-Breath_of_Fire_II_%28USA%29002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2004/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Headband in the cave of Mt. Fubi. It is the はちがね (SaladBwl).",
+    "caption": "Ryu picks up the Headband in the cave of Mt. Fubi. It is the はちがね (SaladBwl).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Headband"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-08-032",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "100 Zenny in the forest",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2008/22-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2008/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds 100 Zenny in a chest in タグジの森.",
+    "caption": "Ryu finds 100 Zenny in a chest in タグジの森.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "100 Zenny in the forest"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-08-035",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "Healing Herb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2008/25-Breath_of_Fire_II_%28USA%29022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2008/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds a Healing Herb in タグジの森. It is the やくそう (Herb).",
+    "caption": "Ryu finds a Healing Herb in タグジの森. It is the やくそう (Herb).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Healing Herb"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-13-088",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "1000 Zenny",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2013/52-Breath_of_Fire_II_%28USA%29042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2013/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest by the entrance of Mt. Rocco can be opened once the gang is gone. Ryu, Katt and Nina find 1000 Zenny.",
+    "caption": "The chest by the entrance of Mt. Rocco can be opened once the gang is gone. Ryu, Katt and Nina find 1000 Zenny.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "1000 Zenny"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-17-016",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "Vitalizer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2017/15-Breath_of_Fire_II_%28USA%29010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2017/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu and Katt at the chest on an island in the dry well of Capitan. It holds a Vitalizer, the リフラルエキス (Van.Ext).",
+    "caption": "Ryu and Katt at the chest on an island in the dry well of Capitan. It holds a Vitalizer, the リフラルエキス (Van.Ext).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Vitalizer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-17-021",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "Amulet",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2017/18-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2017/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Amulet in the dry well of Capitan. It is the おまもり (Charm).",
+    "caption": "Ryu picks up the Amulet in the dry well of Capitan. It is the おまもり (Charm).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Amulet"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-22-034",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "Chest with the Panacea",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/25-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "caption": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest with the Panacea"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-22-049",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "Room full of chests",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/35-Breath_of_Fire_II_%28USA%29029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu after the jump into the room with many chests in the Witch's Tower. Together they hold 1503 Zenny, and holes open in the floor.",
+    "caption": "Ryu after the jump into the room with many chests in the Witch's Tower. Together they hold 1503 Zenny, and holes open in the floor.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Room full of chests"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-22-064",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "Statue of the witch",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/45-Breath_of_Fire_II_%28USA%29039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The party at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).",
+    "caption": "The party at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Statue of the witch"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-22-069",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "Two opened chests",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/50-Breath_of_Fire_II_%28USA%29044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chests in the Witch's Tower held the Wisdom Brace, the ちえのわ (WiseHoop), and the Wisdom Fruit, the ちえのたま (WiseBL).",
+    "caption": "The chests in the Witch's Tower held the Wisdom Brace, the ちえのわ (WiseHoop), and the Wisdom Fruit, the ちえのたま (WiseBL).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Two opened chests"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-25-008",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "Room behind the waterfall",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2025/8-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2025/",
+    "width": 512,
+    "height": 448,
+    "alt": "Jean as a giant frog brought the party behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).",
+    "caption": "Jean as a giant frog brought the party behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Room behind the waterfall"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-31-039",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21384",
+    "title": "1000 Zenny in the castle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2031/23-Breath_of_Fire_II_%28USA%29016.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2031/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds 1000 Zenny in a small room of SimaFort.",
+    "caption": "Ryu finds 1000 Zenny in a small room of SimaFort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "1000 Zenny in the castle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-31-084",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21384",
+    "title": "Two chests under the castle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2031/51-Breath_of_Fire_II_%28USA%29044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2031/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu, Katt, Sten and Nina under SimaFort. The chests hold a Vitamin, the げんきだま (HelpBL), and a Guts Belt, the ガッツベルト (GutsBT).",
+    "caption": "Ryu, Katt, Sten and Nina under SimaFort. The chests hold a Vitamin, the げんきだま (HelpBL), and a Guts Belt, the ガッツベルト (GutsBT).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Two chests under the castle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-33-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21384",
+    "title": "Chest by the water",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2033/5-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2033/",
+    "width": 512,
+    "height": 448,
+    "alt": "This chest under SimaFort holds a Stamina Up, the スタミナのもと (Stamina).",
+    "caption": "This chest under SimaFort holds a Stamina Up, the スタミナのもと (Stamina).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest by the water"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-42-054",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21384",
+    "title": "100 Zenny inside the whale",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2042/39-Breath_of_Fire_II_%28USA%29033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2042/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds 100 Zenny on the left side of a room inside the whale.",
+    "caption": "Ryu finds 100 Zenny on the left side of a room inside the whale.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "100 Zenny inside the whale"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-42-059",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21384",
+    "title": "Power Food",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2042/44-Breath_of_Fire_II_%28USA%29038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2042/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up a Power Food inside the whale. It is the パワーフード (PwrFood).",
+    "caption": "Ryu picks up a Power Food inside the whale. It is the パワーフード (PwrFood).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Power Food"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-47-008",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Quarterstaff",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/8-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Quarterstaff in the cave of the ウパ. It is the クオータスタッフ (QuartrST), for Katt.",
+    "caption": "Ryu picks up the Quarterstaff in the cave of the ウパ. It is the クオータスタッフ (QuartrST), for Katt.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Quarterstaff"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-47-010",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Coin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/10-Breath_of_Fire_II_%28USA%29008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up a Coin on an island in the cave of the ウパ. It is the コイン (Gold).",
+    "caption": "Ryu picks up a Coin on an island in the cave of the ウパ. It is the コイン (Gold).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Coin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-47-048",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Defender",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/43-Breath_of_Fire_II_%28USA%29037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest of the ウパルパ held the Buster Sword. Later it is full again and holds the Defender, the まもりのたて (CharmSH).",
+    "caption": "The chest of the ウパルパ held the Buster Sword. Later it is full again and holds the Defender, the まもりのたて (CharmSH).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Defender"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-52-016",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Three chests for Sten",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2052/13-Breath_of_Fire_II_%28USA%29011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2052/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten, alone under Highfort. The chests hold a Restorative (トプリフエキス, Extract), a Speed Suit (はやてのふく, QuickCL) and a Papillon (バタフライナイフ, MothDR).",
+    "caption": "Sten, alone under Highfort. The chests hold a Restorative (トプリフエキス, Extract), a Speed Suit (はやてのふく, QuickCL) and a Papillon (バタフライナイフ, MothDR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Three chests for Sten"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-53-010",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Token",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/10-Breath_of_Fire_II_%28USA%29008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten picks up a Token in Highfort. It is the ビルメダル (Tolen).",
+    "caption": "Sten picks up a Token in Highfort. It is the ビルメダル (Tolen).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Token"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-53-012",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Dream Jewel",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/12-Breath_of_Fire_II_%28USA%29010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten picks up the Dream Jewel in Highfort. It is the ゆめのイヤリング (D.Earing).",
+    "caption": "Sten picks up the Dream Jewel in Highfort. It is the ゆめのイヤリング (D.Earing).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Dream Jewel"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-53-019",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "1000 Zenny in Highfort",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/18-Breath_of_Fire_II_%28USA%29016.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten finds 1000 Zenny in a side room of Highfort.",
+    "caption": "Sten finds 1000 Zenny in a side room of Highfort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "1000 Zenny in Highfort"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-53-034",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Assassin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/30-Breath_of_Fire_II_%28USA%29028.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten picks up the Assassin in Highfort. It is the アサシンダガー (NinjaDR).",
+    "caption": "Sten picks up the Assassin in Highfort. It is the アサシンダガー (NinjaDR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Assassin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-54-023",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Moon Mask",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2054/18-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2054/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Moon Mask in the room behind the teleporter in Highfort. It is the つきのマスク (MoonMask).",
+    "caption": "Ryu picks up the Moon Mask in the room behind the teleporter in Highfort. It is the つきのマスク (MoonMask).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Moon Mask"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-54-056",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "Two chests in the last passage",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2054/40-Breath_of_Fire_II_%28USA%29033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2054/",
+    "width": 512,
+    "height": 448,
+    "alt": "The last chests of Highfort hold a Bell Torque, the すずのくびわ (Collar), and a Token, the ビルメダル (Tolen).",
+    "caption": "The last chests of Highfort hold a Bell Torque, the すずのくびわ (Collar), and a Token, the ビルメダル (Tolen).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Two chests in the last passage"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-59-078",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "Black Ring",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2059/49-Breath_of_Fire_II_%28USA%29043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2059/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten takes the Black Ring from the ledge beside the waterfall of Mt. Maori. It is the しっこくのゆびわ (HushRG), for Nina.",
+    "caption": "Sten takes the Black Ring from the ledge beside the waterfall of Mt. Maori. It is the しっこくのゆびわ (HushRG), for Nina.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Black Ring"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-63-015",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "Chest with a Miso Stew",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/15-Breath_of_Fire_II_%28USA%29014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "Spar near a chest in the 記憶の塔. It holds a Miso Stew, the みそにこみ (MisoSoup).",
+    "caption": "Spar near a chest in the 記憶の塔. It holds a Miso Stew, the みそにこみ (MisoSoup).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest with a Miso Stew"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-63-020",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "Courage Belt",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/20-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "Spar picks up the Courage Belt in the 記憶の塔. It is the ゆうきのベルト (HeroBT).",
+    "caption": "Spar picks up the Courage Belt in the 記憶の塔. It is the ゆうきのベルト (HeroBT).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Courage Belt"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-63-021",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "Alloy Band",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/21-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "Spar picks up the Alloy Band in the 記憶の塔. It is the こんごうのこう (BlndedML).",
+    "caption": "Spar picks up the Alloy Band in the 記憶の塔. It is the こんごうのこう (BlndedML).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Alloy Band"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-65-044",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "1000 Zenny under water",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2065/35-Breath_of_Fire_II_%28USA%29027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2065/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds 1000 Zenny in the Sky Tower, which lies under water. The clock shows how long the air lasts.",
+    "caption": "Ryu finds 1000 Zenny in the Sky Tower, which lies under water. The clock shows how long the air lasts.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "1000 Zenny under water"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-65-048",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "Guts Pill",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2065/39-Breath_of_Fire_II_%28USA%29031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2065/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up a Guts Pill in the Sky Tower. It is the こんじょうだま (GutsBL).",
+    "caption": "Ryu picks up a Guts Pill in the Sky Tower. It is the こんじょうだま (GutsBL).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Guts Pill"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-65-081",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "Demon Sword",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2065/66-Breath_of_Fire_II_%28USA%29058.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2065/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Demon Sword in the Sky Tower. It is the あしゅらのけん (GoblinSD).",
+    "caption": "Ryu picks up the Demon Sword in the Sky Tower. It is the あしゅらのけん (GoblinSD).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Demon Sword"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-65-082",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "Spirit Robe",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2065/67-Breath_of_Fire_II_%28USA%29059.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2065/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Spirit Robe in the Sky Tower. It is the せいしんのころも (SpiritRB).",
+    "caption": "Ryu picks up the Spirit Robe in the Sky Tower. It is the せいしんのころも (SpiritRB).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Spirit Robe"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-71-007",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Storm Ring",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2071/7-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2071/",
+    "width": 512,
+    "height": 448,
+    "alt": "Nina picks up the Storm Ring in Windia castle. It is the ストームリング (StormRG).",
+    "caption": "Nina picks up the Storm Ring in Windia castle. It is the ストームリング (StormRG).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Storm Ring"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-74-023",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "The treasury of Windia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/23-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "The king lets the party into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.",
+    "caption": "The king lets the party into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The treasury of Windia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-74-007",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Angler Rod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/7-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds the Angler Rod in a dresser of 祈りの宿. It is the たくみのさお (CharmRod), the best fishing rod.",
+    "caption": "Ryu finds the Angler Rod in a dresser of 祈りの宿. It is the たくみのさお (CharmRod), the best fishing rod.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Angler Rod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-76-012",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Crimson Dirk",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/12-Breath_of_Fire_II_%28USA%29010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Crimson Dirk in the Thieves' Tomb. It is the ぐれんのナイフ (BananaDR).",
+    "caption": "Ryu picks up the Crimson Dirk in the Thieves' Tomb. It is the ぐれんのナイフ (BananaDR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Crimson Dirk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-76-013",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Double Whip",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/13-Breath_of_Fire_II_%28USA%29011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Double Whip in the Thieves' Tomb, where holes move over the floor. It is the ダブルウイップ (DoubleWP).",
+    "caption": "Ryu picks up the Double Whip in the Thieves' Tomb, where holes move over the floor. It is the ダブルウイップ (DoubleWP).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Double Whip"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-76-014",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Bolt Gloves",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/14-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Bolt Gloves in the Thieves' Tomb. They are the いかずちのこて (ThndrGL).",
+    "caption": "Ryu picks up the Bolt Gloves in the Thieves' Tomb. They are the いかずちのこて (ThndrGL).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Bolt Gloves"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-76-015",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Sun Mask",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/15-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Sun Mask in the Thieves' Tomb. It is the たいようのかめん (SunMask).",
+    "caption": "Ryu picks up the Sun Mask in the Thieves' Tomb. It is the たいようのかめん (SunMask).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Sun Mask"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-76-022",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Romero Brace",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/22-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Romero Brace one floor lower in the Thieves' Tomb. It is the ロメロのうでわ (KramerBR).",
+    "caption": "Ryu picks up the Romero Brace one floor lower in the Thieves' Tomb. It is the ロメロのうでわ (KramerBR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Romero Brace"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-77-109",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Snake Staff",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2077/56-Breath_of_Fire_II_%28USA%29048.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2077/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Snake Staff in Bando church, behind the door that can be moved along the wall. It is the スネークスタッフ (SnakeST), for Katt.",
+    "caption": "Ryu picks up the Snake Staff in Bando church, behind the door that can be moved along the wall. It is the スネークスタッフ (SnakeST), for Katt.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Snake Staff"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-82-023",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Two chests in St. Eva Church",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2082/19-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2082/",
+    "width": 512,
+    "height": 448,
+    "alt": "The party in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.",
+    "caption": "The party in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Two chests in St. Eva Church"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-83-002",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Blast Fist",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2083/2-Breath_of_Fire_II_%28USA%29001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2083/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Blast Fist in St. Eva Church. It is the ブラスナックル (BlastKN), for Rand.",
+    "caption": "Ryu picks up the Blast Fist in St. Eva Church. It is the ブラスナックル (BlastKN), for Rand.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Blast Fist"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-83-034",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Jewel Brace",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2083/29-Breath_of_Fire_II_%28USA%29023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2083/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Jewel Brace in the basement of St. Eva Church. It is the ダイアのうでわ (DmndBR).",
+    "caption": "Ryu picks up the Jewel Brace in the basement of St. Eva Church. It is the ダイアのうでわ (DmndBR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Jewel Brace"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-83-040",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "Crimson Cape",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2083/35-Breath_of_Fire_II_%28USA%29029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2083/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Crimson Cape beyond the moving floor of St. Eva Church. It is the クリムゾンガーブ (CrmsnCL).",
+    "caption": "Ryu picks up the Crimson Cape beyond the moving floor of St. Eva Church. It is the クリムゾンガーブ (CrmsnCL).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Crimson Cape"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-88-044",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Chest with the Light Brace",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/33-Breath_of_Fire_II_%28USA%29027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The party in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).",
+    "caption": "The party in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest with the Light Brace"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-88-053",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Buster Bow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/41-Breath_of_Fire_II_%28USA%29034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten picks up the Buster Bow in Infinity. Nobody else can reach it. It is the バスターボウ (BusterBW), for Bow.",
+    "caption": "Sten picks up the Buster Bow in Infinity. Nobody else can reach it. It is the バスターボウ (BusterBW), for Bow.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Buster Bow"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-88-056",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Benadanti",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/44-Breath_of_Fire_II_%28USA%29037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Benadanti in Infinity. It is the ベナダンティ (NatureWP), for Spar.",
+    "caption": "Ryu picks up the Benadanti in Infinity. It is the ベナダンティ (NatureWP), for Spar.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Benadanti"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-88-059",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Stamina Up",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/47-Breath_of_Fire_II_%28USA%29040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up a Stamina Up in Infinity. It is the スタミナのもと (Stamina).",
+    "caption": "Ryu picks up a Stamina Up in Infinity. It is the スタミナのもと (Stamina).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Stamina Up"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-88-068",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Soul Shield",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/56-Breath_of_Fire_II_%28USA%29049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Soul Shield in Infinity. It is the せいれいのたて (HolySH).",
+    "caption": "Ryu picks up the Soul Shield in Infinity. It is the せいれいのたて (HolySH).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Soul Shield"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-88-071",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Hell Brace",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/59-Breath_of_Fire_II_%28USA%29052.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Hell Brace in Infinity. It is the よみのうでわ (DreamBR).",
+    "caption": "Ryu picks up the Hell Brace in Infinity. It is the よみのうでわ (DreamBR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Hell Brace"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-88-072",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Final Blow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/60-Breath_of_Fire_II_%28USA%29053.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Final Blow in Infinity. It is the ファイナルブロー (FinalKN), for Rand.",
+    "caption": "Ryu picks up the Final Blow in Infinity. It is the ファイナルブロー (FinalKN), for Rand.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Final Blow"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-92-012",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Diana's Gown",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2092/12-Breath_of_Fire_II_%28USA%29011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2092/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up Diana's Gown in the lower part of Infinity. It is the ディアナのドレス (Noe'sRB).",
+    "caption": "Ryu picks up Diana's Gown in the lower part of Infinity. It is the ディアナのドレス (Noe'sRB).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Diana's Gown"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-93-013",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Holy Rapier",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/13-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Holy Rapier in the lower part of Infinity. It is the ホーリーレイピア (HolyRP), for Jean.",
+    "caption": "Ryu picks up the Holy Rapier in the lower part of Infinity. It is the ホーリーレイピア (HolyRP), for Jean.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Holy Rapier"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-93-018",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Draco Shield",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/18-Breath_of_Fire_II_%28USA%29017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Draco Shield. It is the ドラゴンシールド (DragonSH).",
+    "caption": "Ryu picks up the Draco Shield. It is the ドラゴンシールド (DragonSH).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Draco Shield"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-93-022",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Dragon Armor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/22-Breath_of_Fire_II_%28USA%29021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Dragon Armor. It is the ドラゴンアーマー (DragonAR).",
+    "caption": "Ryu picks up the Dragon Armor. It is the ドラゴンアーマー (DragonAR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Dragon Armor"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-93-025",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Dragon Blade",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/25-Breath_of_Fire_II_%28USA%29024.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Dragon Blade. It is the ドラゴンブレイド (DragonSD).",
+    "caption": "Ryu picks up the Dragon Blade. It is the ドラゴンブレイド (DragonSD).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Dragon Blade"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-93-030",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Dragon Helm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/30-Breath_of_Fire_II_%28USA%29029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Dragon Helm. It is the ドラゴンヘルム (DragonHT).",
+    "caption": "Ryu picks up the Dragon Helm. It is the ドラゴンヘルム (DragonHT).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Dragon Helm"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-93-080",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "Life Brace",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/65-Breath_of_Fire_II_%28USA%29059.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten picks up the Life Brace, which only he can reach. It is the いのちのうでわ (LifeBR).",
+    "caption": "Sten picks up the Life Brace, which only he can reach. It is the いのちのうでわ (LifeBR).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Life Brace"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",

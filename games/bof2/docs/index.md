@@ -75,6 +75,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire II](playing/bosses.md) |
 | Side trips: who can move into TownShip, cooking, treasure from the sea and hidden shops | [Side trips](playing/side-trips.md) |
 | All weapons, armor, items and shops in Japanese and English | [Weapons](items/weapons.md), [armor](items/armor.md), [items](items/list.md), [shops](items/shops.md) |
+| 174 finds in 34 places, in Japanese and English | Treasure of the [first half](items/treasure.md) and the [second half](items/treasure-2.md) |
 | All magic and special skills in Japanese and English | [Magic and skills](combat/spells.md) |
 | All 199 enemies in Japanese and English with values and drops | [Up to level 30](playing/monsters.md), [from level 31](playing/monsters-strong.md), [bosses and events](playing/monsters-events.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
