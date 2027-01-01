@@ -148749,6 +148749,66 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-almar-breath-of-fire-2-cooking",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22332",
+    "title": "Breath of Fire 2 Cooking",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Cooking.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/cooking/",
+    "width": 1076,
+    "height": 992,
+    "alt": "The kitchen in TownShip. The wife of the carpenter cooks for the party.",
+    "caption": "The kitchen in TownShip. The wife of the carpenter cooks for the party.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Katt",
+      "Nina",
+      "TownShip"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-guntz-item-shop",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22332",
+    "title": "Guntz Item Shop",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Guntz%20Item%20Shop.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/cooking/",
+    "width": 1133,
+    "height": 995,
+    "alt": "The item shop in Guntz sells F.Spice, ShaveIce and Frizbee for cooking, each for 100 Zenny.",
+    "caption": "The item shop in Guntz sells F.Spice, ShaveIce and Frizbee for cooking, each for 100 Zenny.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "Guntz",
+      "F.Spice",
+      "ShaveIce",
+      "Frizbee"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-almar-waterfall-location-with-hidden-dragon-powers",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -151034,6 +151094,504 @@
       "ステン"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-almar-villagers-in-well",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22373",
+    "title": "Villagers in well",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Villagers%20in%20well.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/",
+    "width": 1122,
+    "height": 981,
+    "alt": "Ryu and the party speak to one of the villagers in the dry well of Capitan.",
+    "caption": "Ryu and the party speak to one of the villagers in the dry well of Capitan.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Katt",
+      "Sten",
+      "Nina",
+      "Capitan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-save-villagers-in-well-chiroru",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22373",
+    "title": "Save Villagers in Well Chiroru",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Save%20Villagers%20in%20Well%20Chiroru.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/",
+    "width": 1214,
+    "height": 994,
+    "alt": "A villager and the Chiroru on his head in the well of Capitan, against Ryu, Katt, Sten and Nina. The mark is on the Chiroru.",
+    "caption": "A villager and the Chiroru on his head in the well of Capitan, against Ryu, Katt, Sten and Nina. The mark is on the Chiroru.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Chiroru",
+      "Ryu",
+      "Katt",
+      "Sten",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-c-sludge-fight",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22372",
+    "title": "C Sludge Fight",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/C%20Sludge%20Fight.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 742,
+    "height": 629,
+    "alt": "Two C.Sludges in the desert near Highfort fight Ryu, Jean, Spar and Katt.",
+    "caption": "Two C.Sludges in the desert near Highfort fight Ryu, Jean, Spar and Katt.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "C.Sludge",
+      "Ryu",
+      "Jean"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-dologany-final-dungeon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22372",
+    "title": "Dologany Final Dungeon",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Dologany%20Final%20Dungeon.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/",
+    "width": 742,
+    "height": 649,
+    "alt": "Dologany, the town of the dragon clan, halfway through the last dungeon.",
+    "caption": "Dologany, the town of the dragon clan, halfway through the last dungeon.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Dologany",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-infinity-fountain-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22372",
+    "title": "Infinity Fountain Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Infinity%20Fountain%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/",
+    "width": 741,
+    "height": 650,
+    "alt": "The second half of Infinity. The door at the upper right leads to the fountain that restores HP and AP.",
+    "caption": "The second half of Infinity. The door at the upper right leads to the fountain that restores HP and AP.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Jean",
+      "Spar",
+      "Infinity"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-tunlan-map-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22371",
+    "title": "Tunlan Map Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Tunlan%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 739,
+    "height": 647,
+    "alt": "The light spot is Tunlan. The Great Wise Tree, HomeTown, TownShip, the Uparupa cave and Highfort are marked too.",
+    "caption": "The light spot is Tunlan. The Great Wise Tree, HomeTown, TownShip, the Uparupa cave and Highfort are marked too.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Tunlan",
+      "Great Wise Tree",
+      "HomeTown",
+      "TownShip",
+      "Highfort"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-skytower-on-world-map",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22371",
+    "title": "SkyTower On World Map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/SkyTower%20On%20World%20Map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 742,
+    "height": 649,
+    "alt": "The whale Grandpa beside the SkyTower in the sea south of Capitan. The tower is very small.",
+    "caption": "The whale Grandpa beside the SkyTower in the sea south of Capitan. The tower is very small.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Grandpa",
+      "SkyTower"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-evrai-map-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22371",
+    "title": "Evrai Map Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Evrai%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/",
+    "width": 725,
+    "height": 628,
+    "alt": "The light spot is the island with Evrai, in the south of the world map.",
+    "caption": "The light spot is the island with Evrai, in the south of the world map.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Evrai"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-simafort-moving-painting",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "SimaFort Moving Painting",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/SimaFort%20Moving%20Painting.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 661,
+    "height": 649,
+    "alt": "A room in SimaFort. The arrow on the wall points at the lever that moves the painting of the frog aside.",
+    "caption": "A room in SimaFort. The arrow on the wall points at the lever that moves the painting of the frog aside.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "SimaFort"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-special-uparupa",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "Special Uparupa",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Special%20Uparupa.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 742,
+    "height": 650,
+    "alt": "The cave of the Uparupas. The guide marks the two holes with the special ones, at the far left and the far right.",
+    "caption": "The cave of the Uparupas. The guide marks the two holes with the special ones, at the far left and the far right.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Uparupa",
+      "Ryu",
+      "Jean",
+      "Katt"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-highfort-teleport-pads",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "Highfort Teleport Pads",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Highfort%20Teleport%20Pads.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 744,
+    "height": 649,
+    "alt": "Three pads in Highfort. The upper one leads deeper, the left one to the floor below and the right one back to Highfort.",
+    "caption": "Three pads in Highfort. The upper one leads deeper, the left one to the floor below and the right one back to Highfort.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Jean",
+      "Highfort"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-mt-maori-mushroom",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "Mt Maori Mushroom",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Mt%20Maori%20Mushroom.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 742,
+    "height": 650,
+    "alt": "The top of Mt. Maori. The right Mushroom stands alone at the right side of the small island.",
+    "caption": "The top of Mt. Maori. The right Mushroom stands alone at the right side of the small island.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Mushroom",
+      "Ryu",
+      "Sten",
+      "Mt. Maori"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-memory-tower-escort",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "Memory Tower Escort",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Memory%20Tower%20Escort.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
+    "width": 739,
+    "height": 648,
+    "alt": "An old man in the Memory Tower offers to lead the party for 100 coins.",
+    "caption": "An old man in the Memory Tower offers to lead the party for 100 coins.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Spar",
+      "Jean",
+      "Memory Tower"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-windia-statue-in-basement",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "Windia Statue In Basement",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Windia%20Statue%20In%20Basement.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/",
+    "width": 741,
+    "height": 649,
+    "alt": "A statue under the castle of Windia asks Nina if she wants to go forward.",
+    "caption": "A statue under the castle of Windia asks Nina if she wants to go forward.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Windia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-thieves-tomb-evidence",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "Thieves Tomb Evidence",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Thieves%20Tomb%20Evidence.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/",
+    "width": 739,
+    "height": 647,
+    "alt": "The chest in the last room of Thieves' Tomb holds the evidence. The player named Ryu Almr.",
+    "caption": "The chest in the last room of Thieves' Tomb holds the evidence. The player named Ryu Almr.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Ryu",
+      "Katt",
+      "Thieves' Tomb"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-st-eva-church-floor-tile-treasure",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "St Eva Church Floor Tile Treasure",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/St%20Eva%20Church%20Floor%20Tile%20Treasure.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/",
+    "width": 316,
+    "height": 381,
+    "alt": "The arrow floor in St. Eva Church. The red line is the way to the treasure chest.",
+    "caption": "The arrow floor in St. Eva Church. The red line is the way to the treasure chest.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "St. Eva Church",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-st-eva-church-floor-tile-puzzle",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "St Eva Church Floor Tile Puzzle",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/St%20Eva%20Church%20Floor%20Tile%20Puzzle.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/",
+    "width": 299,
+    "height": 393,
+    "alt": "The same arrow floor in St. Eva Church. This red line is the way to the stairs down.",
+    "caption": "The same arrow floor in St. Eva Church. This red line is the way to the stairs down.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "St. Eva Church",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-almar-breath-of-fire-2-sprites-in-township",

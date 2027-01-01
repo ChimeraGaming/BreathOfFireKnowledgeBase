@@ -612,4 +612,194 @@ Some cannot be asked forever. The guide found Watts, Poo, MacClean, Karashinokof
 
 ([All the TownShip Residents & how to get them](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/))
 
+## [22370] Places where the way is not clear
+
+Almar's Guides marks the right spot in its pictures of the English Super NES version. They are in the order of the story.
+
+<!-- illustration:bof2-almar-simafort-moving-painting -->
+![A room in SimaFort. The arrow on the wall points at the lever that moves the painting of the frog aside.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/SimaFort%20Moving%20Painting.png)
+
+*A room in SimaFort. The arrow on the wall points at the lever that moves the painting of the frog aside.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-simafort-moving-painting -->
+
+<!-- illustration:bof2-almar-special-uparupa -->
+![The cave of the Uparupas. The guide marks the two holes with the special ones, at the far left and the far right.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Special%20Uparupa.png)
+
+*The cave of the Uparupas. The guide marks the two holes with the special ones, at the far left and the far right.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-special-uparupa -->
+
+<!-- illustration:bof2-almar-highfort-teleport-pads -->
+![Three pads in Highfort. The upper one leads deeper, the left one to the floor below and the right one back to Highfort.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Highfort%20Teleport%20Pads.png)
+
+*Three pads in Highfort. The upper one leads deeper, the left one to the floor below and the right one back to Highfort.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-highfort-teleport-pads -->
+
+<!-- illustration:bof2-almar-mt-maori-mushroom -->
+![The top of Mt. Maori. The right Mushroom stands alone at the right side of the small island.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Mt%20Maori%20Mushroom.png)
+
+*The top of Mt. Maori. The right Mushroom stands alone at the right side of the small island.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-mt-maori-mushroom -->
+
+<!-- illustration:bof2-almar-memory-tower-escort -->
+![An old man in the Memory Tower offers to lead the party for 100 coins.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Memory%20Tower%20Escort.png)
+
+*An old man in the Memory Tower offers to lead the party for 100 coins.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-memory-tower-escort -->
+
+<!-- illustration:bof2-almar-windia-statue-in-basement -->
+![A statue under the castle of Windia asks Nina if she wants to go forward.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Windia%20Statue%20In%20Basement.png)
+
+*A statue under the castle of Windia asks Nina if she wants to go forward.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
+<!-- /illustration:bof2-almar-windia-statue-in-basement -->
+
+<!-- illustration:bof2-almar-thieves-tomb-evidence -->
+![The chest in the last room of Thieves' Tomb holds the evidence. The player named Ryu Almr.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Thieves%20Tomb%20Evidence.png)
+
+*The chest in the last room of Thieves' Tomb holds the evidence. The player named Ryu Almr.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
+<!-- /illustration:bof2-almar-thieves-tomb-evidence -->
+
+<!-- illustration:bof2-almar-st-eva-church-floor-tile-treasure -->
+![The arrow floor in St. Eva Church. The red line is the way to the treasure chest.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/St%20Eva%20Church%20Floor%20Tile%20Treasure.png)
+
+*The arrow floor in St. Eva Church. The red line is the way to the treasure chest.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
+<!-- /illustration:bof2-almar-st-eva-church-floor-tile-treasure -->
+
+<!-- illustration:bof2-almar-st-eva-church-floor-tile-puzzle -->
+![The same arrow floor in St. Eva Church. This red line is the way to the stairs down.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/St%20Eva%20Church%20Floor%20Tile%20Puzzle.png)
+
+*The same arrow floor in St. Eva Church. This red line is the way to the stairs down.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
+<!-- /illustration:bof2-almar-st-eva-church-floor-tile-puzzle -->
+
+| Place | What to do |
+| --- | --- |
+| スイマー城 (SimaFort) | From the throne room take the doorway on the right. Pull the lever under the arrow, and the painting moves away from two stairs |
+| Cave of the ウパルパ (Uparupa) | Catch one from the two holes marked Special. The others run away after the fight, and new feed is needed |
+| ハイランド城 (Highfort) | Take the upper pad. The other two go one way only and cost a lot of time |
+| マオリ山 (Mt. Maori) | Pick the Mushroom marked in the picture. Any pick takes the party down again, so a wrong one means another climb. Take the Mirror from the chest as well |
+| Memory Tower | Say yes to the old man at 100 coins. If asked again, he wants 1,000. There is no other way to the middle |
+| ウインディア (Windia), under the castle | Put ニーナ (Nina) in front and speak to the statue. She then fights alone for a while |
+| 盗人の墓 (Thieves' Tomb) | Step on the darker tiles before the cage, follow the girl, and look into her chest. The switch in it opens the room with the evidence |
+
+**The arrow floor in エバ大教会 (St. Eva Church).** Step on the panels with these arrows, one after the other:
+
+| To | Arrows |
+| --- | --- |
+| The chest with the クリムゾンガーブ (CrmsnCL) | Right, up, right, right, down, down, up |
+| The stairs down | Right, up, right, right, down, up |
+
+([Chapter 2](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/), [Chapter 3](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/))
+
+## [22371] Places that are hard to find on the world map
+
+<!-- illustration:bof2-almar-tunlan-map-location -->
+![The light spot is Tunlan. The Great Wise Tree, HomeTown, TownShip, the Uparupa cave and Highfort are marked too.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Tunlan%20Map%20Location.png)
+
+*The light spot is Tunlan. The Great Wise Tree, HomeTown, TownShip, the Uparupa cave and Highfort are marked too.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-tunlan-map-location -->
+
+<!-- illustration:bof2-almar-skytower-on-world-map -->
+![The whale Grandpa beside the SkyTower in the sea south of Capitan. The tower is very small.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/SkyTower%20On%20World%20Map.png)
+
+*The whale Grandpa beside the SkyTower in the sea south of Capitan. The tower is very small.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-skytower-on-world-map -->
+
+<!-- illustration:bof2-almar-evrai-map-location -->
+![The light spot is the island with Evrai, in the south of the world map.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Evrai%20Map%20Location.png)
+
+*The light spot is the island with Evrai, in the south of the world map.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
+<!-- /illustration:bof2-almar-evrai-map-location -->
+
+| Place | Where |
+| --- | --- |
+| 音楽の国 (Tunlan) | A small island southeast of the place where the whale was found |
+| Cave of the ウパルパ (Uparupa) | Northeast of Tunlan. The whale can swim straight in |
+| 天の塔 (Sky Tower) | In the sea a little south of the beach below カペタン村 (Capitan) |
+| エブライ (Evrai) | The island in the middle of the south. The whale cannot land there |
+
+([Chapter 2](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/), [Chapter 3](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/))
+
+## [22372] Places to gain levels
+
+<!-- illustration:bof2-almar-c-sludge-fight -->
+![Two C.Sludges in the desert near Highfort fight Ryu, Jean, Spar and Katt.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/C%20Sludge%20Fight.png)
+
+*Two C.Sludges in the desert near Highfort fight Ryu, Jean, Spar and Katt.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
+<!-- /illustration:bof2-almar-c-sludge-fight -->
+
+<!-- illustration:bof2-almar-dologany-final-dungeon -->
+![Dologany, the town of the dragon clan, halfway through the last dungeon.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Dologany%20Final%20Dungeon.png)
+
+*Dologany, the town of the dragon clan, halfway through the last dungeon.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
+<!-- /illustration:bof2-almar-dologany-final-dungeon -->
+
+<!-- illustration:bof2-almar-infinity-fountain-location -->
+![The second half of Infinity. The door at the upper right leads to the fountain that restores HP and AP.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Infinity%20Fountain%20Location.png)
+
+*The second half of Infinity. The door at the upper right leads to the fountain that restores HP and AP.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
+<!-- /illustration:bof2-almar-infinity-fountain-location -->
+
+- **Near ハイランド城 (Highfort).** グミチャンピオン (C.Sludge) gives 1,502 EXP and has only 7 HP. Its defense is 500, so the guide uses spells instead of blows. It often runs away.
+- **Second half of Infinity.** About halfway down, a door leads to a fountain that restores HP and AP. The enemies in the hall beside it rarely hit the whole party, and the writer of the guide went past level 60 there. Another place looks the same but has no fountain.
+- **Exit in the second half** leads only to ドラグニール (Dologany), not out of the dungeon.
+
+The numbers of グミチャンピオン are from our [list of monsters](monsters.md). ([Chapter 2](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/), [Chapter 3](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/))
+
+## [22373] Saving the six villagers in the well
+
+レイ (Ray) asks the party to save the people in the dry well of カペタン村 (Capitan) after the fight with ゴンチャロヴ (Terapin).
+
+<!-- illustration:bof2-almar-villagers-in-well -->
+![Ryu and the party speak to one of the villagers in the dry well of Capitan.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Villagers%20in%20well.png)
+
+*Ryu and the party speak to one of the villagers in the dry well of Capitan.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/).
+<!-- /illustration:bof2-almar-villagers-in-well -->
+
+<!-- illustration:bof2-almar-save-villagers-in-well-chiroru -->
+![A villager and the Chiroru on his head in the well of Capitan, against Ryu, Katt, Sten and Nina. The mark is on the Chiroru.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Save%20Villagers%20in%20Well%20Chiroru.png)
+
+*A villager and the Chiroru on his head in the well of Capitan, against Ryu, Katt, Sten and Nina. The mark is on the Chiroru.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/).
+<!-- /illustration:bof2-almar-save-villagers-in-well-chiroru -->
+
+1. Speak to each of the six. Most of them attack, with a チロル (Chiroru) on the head.
+2. Hit only the Chiroru. The villager stays on the screen and is gone when the party comes back into the room.
+3. The reward comes when Ray is in 共同体 (TownShip).
+
+If all six are saved, he teaches リバル (Renew), which brings a fallen friend back seven times out of ten. If not, he teaches アプリフ (Cure 2).
+
+([How to get Renew from Ray](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/))
+
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

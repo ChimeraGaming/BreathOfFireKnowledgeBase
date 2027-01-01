@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.155 - 2027-01-01
+
+- Breath of Fire II: the right way in nine pictures of puzzles, places that are hard to find on the world map, places to gain levels, and how to save the villagers in the well.
+- Breath of Fire II: the kitchen in TownShip and the item shop in Guntz on the page about cooking.
+
 ## 0.3.154 - 2027-01-01
 
 - Breath of Fire II: where the six shamans wait, the way to Bleu, and the dragon powers behind the waterfall, with English pictures.

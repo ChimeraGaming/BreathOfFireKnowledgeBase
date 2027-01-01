@@ -129,6 +129,22 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
 <!-- /illustration:bof2-side-sugar -->
 
+<!-- illustration:bof2-almar-breath-of-fire-2-cooking -->
+![The kitchen in TownShip. The wife of the carpenter cooks for the party.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Cooking.png)
+
+*The kitchen in TownShip. The wife of the carpenter cooks for the party.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/cooking/).
+<!-- /illustration:bof2-almar-breath-of-fire-2-cooking -->
+
+<!-- illustration:bof2-almar-guntz-item-shop -->
+![The item shop in Guntz sells F.Spice, ShaveIce and Frizbee for cooking, each for 100 Zenny.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Guntz%20Item%20Shop.png)
+
+*The item shop in Guntz sells F.Spice, ShaveIce and Frizbee for cooking, each for 100 Zenny.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/cooking/).
+<!-- /illustration:bof2-almar-guntz-item-shop -->
+
 A wrong mix gives charcoal. These mixes are in the two sources:
 
 | Mix | Result |
