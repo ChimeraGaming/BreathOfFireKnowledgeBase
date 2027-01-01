@@ -26,7 +26,7 @@ These boxes can be opened without a better D-Ratio, in the order in which the st
 | 公社ラボ4F (BioCorp Labs 4F) | バックパック | Backpack |
 | 氷結廃道1F (Frozen Road 1F) | あいさつがわりさ | Greetings |
 | 氷結廃道2F (Frozen Road 2F) | フェイント | Feint |
-| 氷結廃道3F (Frozen Road 3F) | プイリソース |  |
+| 氷結廃道3F (Frozen Road 3F) | プイリソース | Cleaner |
 | 氷結廃道4F (Frozen Road 4F) | レグボール | Fragball |
 | 第一工業区2F (First Industrial Sector 2F) | 乱れ舞え！！ | Let's dance! |
 | 第一工業区 (First Industrial Sector) | パムボール | Fireball |
@@ -50,8 +50,8 @@ In 中央省庁区 (Centre) the last three boxes depend on which of the メン�
 | --- | --- |
 | クピト (Cupid), then ジェズイット (Jezuit) | プリンセスガード+4, グレイゴル (Blizzard), ぶんどり (Snatch) |
 | クピト (Cupid), then ヴェクサシオン (Vexacion) | プリンセスガード+4, グレイゴル (Blizzard), ラグバルハラー (Lag Valhalla) |
-| オルテンシア (Hortensia), then ジェズイット (Jezuit) | エンジェルコート+4, パドラーム (Inferno), とどめだ！！ (Drop dead!) |
-| オルテンシア (Hortensia), then ヴェクサシオン (Vexacion) | エンジェルコート+4, パドラーム (Inferno), ハイパーキック (Hyper Kick) |
+| オルテンシア (Hortensia), then ジェズイット (Jezuit) | エンジェルコート+4 (Angel Coat+4), パドラーム (Inferno), とどめだ！！ (Drop dead!) |
+| オルテンシア (Hortensia), then ヴェクサシオン (Vexacion) | エンジェルコート+4 (Angel Coat+4), パドラーム (Inferno), ハイパーキック (Hyper Kick) |
 
 ## [51272] Doors that need a D-Ratio
 
@@ -102,4 +102,4 @@ The sources differ on the パンドラBOX (Pandora Box): for a win on the first 
 | ワンダーBOX (Wonder Box) | A treasure box from 工業区 (the Industrial Sector) to ライフライン (Lifeline) | An item that depends on its remaining HP when it blows itself up. With 51 to 250 HP left it is a ゴールドEXP (Gold XP) |
 | パンドラBOX (Pandora Box) | A container in 中央省庁区 (Centre) | An item that depends on the turn. On turn 1 it is a セブンスセンス (7th Sense) or a Save Token, on turn 2 a ゴールドEXP (Gold XP) |
 
-[Skills](skills.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)
+[Skills](skills.md) | [Equipment and items](equipment.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

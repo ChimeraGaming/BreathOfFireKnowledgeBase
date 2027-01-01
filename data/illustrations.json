@@ -105312,6 +105312,320 @@
     "language": "english"
   },
   {
+    "id": "bof5-gear-shop-endsector",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51295",
+    "title": "Arma's weapon shop in EndSector",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/28-022.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Arma's shop in EndSector sells Ranger Edge+2, Glacier+2, Pistol+2 and the first shields and suits.",
+    "caption": "Arma's shop in EndSector sells Ranger Edge+2, Glacier+2, Pistol+2 and the first shields and suits.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Arma",
+      "Ranger Edge",
+      "EndSector"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-shop-labs",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51295",
+    "title": "Arma's weapon shop after the BioCorp Labs",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/110-112.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/",
+    "width": 696,
+    "height": 524,
+    "alt": "Arma's shop with Plasma Maser+1, Antenna, Thor Hammer+4, ThunderRifle+2 and suits against ice.",
+    "caption": "Arma's shop with Plasma Maser+1, Antenna, Thor Hammer+4, ThunderRifle+2 and suits against ice.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Arma",
+      "Plasma Maser"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-shop-last",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51295",
+    "title": "Arma's last weapon shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/51-053.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Arma's last shop sells the Legend Blade, Wizard Wand+2, Stinger and Grenade, and the three Soul shields.",
+    "caption": "Arma's last shop sells the Legend Blade, Wizard Wand+2, Stinger and Grenade, and the three Soul shields.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Arma",
+      "Legend Blade",
+      "Wizard Wand"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-shop-colony",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51295",
+    "title": "The Holy Heart in the shop of the Fairy Colony",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2044/4-004.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2044/",
+    "width": 696,
+    "height": 524,
+    "alt": "The shop of the Fairy Colony sells the Holy Heart for 20,000 zenny. It holds the magic Kyrie.",
+    "caption": "The shop of the Fairy Colony sells the Holy Heart for 20,000 zenny. It holds the magic Kyrie.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Holy Heart",
+      "Fairy Colony"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-savequeen",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51296",
+    "title": "Jaju identifies the SaveQueen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/50-052.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jaju identifies the SaveQueen+4 of Lin, which stops all status problems.",
+    "caption": "Jaju identifies the SaveQueen+4 of Lin, which stops all status problems.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Jaju",
+      "SaveQueen",
+      "Lin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-bindproof",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51296",
+    "title": "Jaju identifies the Bindproof",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2013/112-113.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2013/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jaju identifies the Bindproof+2 of Lin in the Frozen Road. It stops binding attacks.",
+    "caption": "Jaju identifies the Bindproof+2 of Lin in the Frozen Road. It stops binding attacks.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Jaju",
+      "Bindproof",
+      "Lin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-astra-ribbon",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51297",
+    "title": "Jaju identifies the Astra Ribbon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/109-111.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jaju identifies the Astra Ribbon+1 of Lin, which cuts magic damage by 25%.",
+    "caption": "Jaju identifies the Astra Ribbon+1 of Lin, which cuts magic damage by 25%.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Jaju",
+      "Astra Ribbon",
+      "Lin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-nina-best-gear",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51297",
+    "title": "The best equipment of Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/90-090.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina with the Wizard Wand+9 and Solid Loop. Her lists also show the Platinum Arc, Demonscythe, Holy Heart and Divine Coat+4.",
+    "caption": "Nina with the Wizard Wand+9 and Solid Loop. Her lists also show the Platinum Arc, Demonscythe, Holy Heart and Divine Coat+4.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "Nina",
+      "Wizard Wand",
+      "Solid Loop"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-items-endsector",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51298",
+    "title": "Leo's item shop in EndSector",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/24-019.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Leo's shop in EndSector sells Fresh Meat, Dynamite, Bombs, Heal Kits, Aid Kits and medicine.",
+    "caption": "Leo's shop in EndSector sells Fresh Meat, Dynamite, Bombs, Heal Kits, Aid Kits and medicine.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "Leo",
+      "EndSector"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-items-midsector",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51298",
+    "title": "Leo's item shop in MidSector",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2017/4-004.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2017/",
+    "width": 696,
+    "height": 524,
+    "alt": "Leo's shop in MidSector also sells the Prox Bomb, Med Kit, Mega Aid Kit and Multimeds.",
+    "caption": "Leo's shop in MidSector also sells the Prox Bomb, Med Kit, Mega Aid Kit and Multimeds.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "Leo",
+      "MidSector"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gear-items-present",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51298",
+    "title": "The Present in the item list",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/35-035.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "The item list with Bind Bombs, Save Tokens, Gold XP, Fairy Drops and a Present, which makes enemies leave items more often.",
+    "caption": "The item list with Bind Bombs, Save Tokens, Gold XP, Fairy Drops and a Present, which makes enemies leave items more often.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "Present",
+      "Gold XP"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof6-test-costume-equipment",
     "gameId": "bof6",
     "file": "games/bof6/docs/combat/equipment-and-rewards.md",

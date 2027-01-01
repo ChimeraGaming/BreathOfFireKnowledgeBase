@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.89 - 2027-01-01
+
+- V now has tables of all weapons, suits, shields and items with prices and values, Japanese names and the English names found in the shops, with 11 pictures.
+- Filled in thirteen more English names of treasure in Kokon Horay and the Frozen Road.
+
 ## 0.3.88 - 2027-01-01
 
 - V now has tables of every skill of Ryu, Nina and Lin with Japanese and English names, Lin's combinations, the dragon form and the shield skills.

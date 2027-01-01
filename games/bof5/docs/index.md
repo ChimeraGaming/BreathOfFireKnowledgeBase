@@ -51,6 +51,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Saving, traps, combos, D-Counter, SOL and D-Ratio explained | [Playing Breath of Fire V](combat/playing.md) |
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire V](combat/bosses.md) |
 | Every skill of Ryu, Nina and Lin, combinations, dragon form and shields | [Skills](combat/skills.md) |
+| Weapons, suits, shields and items with prices | [Equipment and items](combat/equipment.md) |
 | Treasure boxes, D-Ratio doors and what bosses carry | [Treasure](combat/treasure.md) |
 | All fifty floors of Kokon Horay with their treasure | [Kokon Horay](combat/kokon-horay.md) |
 | Raw save offsets | [Save data](save-data/index.md) |

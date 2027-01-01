@@ -281,4 +281,4 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | ウェポン強化 | Weapon Boost | 5 | Attack rises by 1% for each attack taken |
 | シールド強化 | Shield Boost | 5 | Defense rises by 1% for each attack taken |
 
-[Treasure](treasure.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)
+[Equipment and items](equipment.md) | [Treasure](treasure.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)
