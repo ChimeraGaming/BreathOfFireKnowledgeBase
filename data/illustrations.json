@@ -41652,6 +41652,762 @@
     "language": "english"
   },
   {
+    "id": "bof1-hero-55038-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12311",
+    "title": "Fish south of ドラグニール",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a8e0435d2bd4c9530a43f705d6c4eec7.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "Fish show in the water south of ドラグニール (Drogen). The red circle was added by the writer of the diary.",
+    "caption": "Fish show in the water south of ドラグニール (Drogen). The red circle was added by the writer of the diary.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Fish south of ドラグニール"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-55038-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12311",
+    "title": "Fish south of カンタベル",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/68936309ca59f578c9d07b39adfb2281.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party at the water south of カンタベル (Camlon), where fish can be seen.",
+    "caption": "The party at the water south of カンタベル (Camlon), where fish can be seen.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Fish south of カンタベル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-55038-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12311",
+    "title": "かっちゅうふぐ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/097b7bc003dba4feb088080528a9c938.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu, here named あずさ, has caught a かっちゅうふぐ south of ウインディア (Winlan).",
+    "caption": "Ryu, here named あずさ, has caught a かっちゅうふぐ south of ウインディア (Winlan).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "かっちゅうふぐ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-55038-08",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12311",
+    "title": "こけむすせきばん",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/4b423d622a8873fca4817ede9b5055b0.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu fishes the こけむすせきばん (Slab) out of a well northwest of タタール村 (Tantar).",
+    "caption": "Ryu fishes the こけむすせきばん (Slab) out of a well northwest of タタール村 (Tantar).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "こけむすせきばん"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-26-032",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12311",
+    "title": "Fishing in a well",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/19-011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu sits at the old well and fishes with the Rod5, with Nina and Bo behind him.",
+    "caption": "Ryu sits at the old well and fishes with the Rod5, with Nina and Bo behind him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Fishing in a well"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-04-048",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12312",
+    "title": "The treasury of Winlan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2004/30-027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2004/",
+    "width": 480,
+    "height": 320,
+    "alt": "Nina in the treasury of Winlan, where she takes equipment for the way to Karma.",
+    "caption": "Nina in the treasury of Winlan, where she takes equipment for the way to Karma.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "The treasury of Winlan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-55504-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12312",
+    "title": "巨鳥 at 時空の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/51a0d7ebf8a029eb7ca7d1eed44c5ae5.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) flies to 時空の塔 (Tock).",
+    "caption": "ニーナ (Nina) flies to 時空の塔 (Tock).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "巨鳥 at 時空の塔"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-55504-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12312",
+    "title": "巨鳥 over an island",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/14299a6bc997bd89736e457d1837e89c.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) flies over the island north of ウインディア (Winlan). The dragon mark on it is a place for モグ (Mogu) to dig.",
+    "caption": "ニーナ (Nina) flies over the island north of ウインディア (Winlan). The dragon mark on it is a place for モグ (Mogu) to dig.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "巨鳥 over an island"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-08-055",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12313",
+    "title": "Bo at level 10",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2008/37-031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2008/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bo at level 10 with BronzBW, ArmPad and WolfHT. The bow needs both hands, so there is no shield.",
+    "caption": "Bo at level 10 with BronzBW, ArmPad and WolfHT. The bow needs both hands, so there is no shield.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Bo at level 10"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-08-053",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12313",
+    "title": "Through the forest",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2008/35-029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2008/",
+    "width": 480,
+    "height": 320,
+    "alt": "With Bo in front the party walks straight through a forest.",
+    "caption": "With Bo in front the party walks straight through a forest.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Through the forest"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-08-054",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12313",
+    "title": "Bo shoots",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2008/36-030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2008/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bo shoots an arrow on the world map, with Ryu and Nina behind him.",
+    "caption": "Bo shoots an arrow on the world map, with Ryu and Nina behind him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Bo shoots"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-53460-10",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12313",
+    "title": "Hunting a bird",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/8986a335b87984053a87b4906773025e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53460/",
+    "width": 256,
+    "height": 224,
+    "alt": "ギリアム (Bo) shoots at a bird from the edge of a forest, at night.",
+    "caption": "ギリアム (Bo) shoots at a bird from the edge of a forest, at night.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Hunting a bird"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-15-038",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12314",
+    "title": "Karn at level 12",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2015/19-014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2015/",
+    "width": 480,
+    "height": 320,
+    "alt": "Karn when he joins, at level 12. His agility of 69 is his highest value.",
+    "caption": "Karn when he joins, at level 12. His agility of 69 is his highest value.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Karn at level 12"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-53690-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12314",
+    "title": "Locked door in 盗人の墓",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/22f57648770aea1def10454e29969d58.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53690/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) before a locked door in 盗人の墓 (Krypt).",
+    "caption": "ダンク (Karn) before a locked door in 盗人の墓 (Krypt).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Locked door in 盗人の墓"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-15-047",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12314",
+    "title": "Karn in the lead",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2015/22-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2015/",
+    "width": 480,
+    "height": 320,
+    "alt": "Karn leads Ryu, Nina and Bo through Krypt, where he can open the locked doors.",
+    "caption": "Karn leads Ryu, Nina and Bo through Krypt, where he can open the locked doors.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Karn in the lead"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-25-066",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12315",
+    "title": "Big Fish",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2025/36-023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2025/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi as the Big Fish over the sea floor.",
+    "caption": "Gobi as the Big Fish over the sea floor.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Big Fish"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-54412-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12315",
+    "title": "しょうにんだま",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/151ba20cd537e5ab66e032b21ebbc6e5.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54412/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) holds up the しょうにんだま (Sphere) at the trench and gathers his strength.",
+    "caption": "マニーロ (Gobi) holds up the しょうにんだま (Sphere) at the trench and gathers his strength.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "しょうにんだま"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-27-044",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12315",
+    "title": "The flea market",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2027/35-026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2027/",
+    "width": 480,
+    "height": 320,
+    "alt": "What Gobi can buy in the flea market, from the Tri-DR for 4000 GP to the WorldML for 22000 GP.",
+    "caption": "What Gobi can buy in the flea market, from the Tri-DR for 4000 GP to the WorldML for 22000 GP.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "The flea market"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-20-075",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12316",
+    "title": "Ox at level 16",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/42-034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ox when he joins, at level 16. He has 168 HP and a strength of 73.",
+    "caption": "Ox when he joins, at level 16. He has 168 HP and a strength of 73.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Ox at level 16"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-20-076",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12316",
+    "title": "The rock in Krypt",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/43-035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ox has smashed the rock in Krypt, and the B.Rang comes free.",
+    "caption": "Ox has smashed the rock in Krypt, and the B.Rang comes free.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "The rock in Krypt"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-20-078",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12316",
+    "title": "Cracked wall in Agua",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/45-037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ox breaks the wall in Agua. Behind it are chests.",
+    "caption": "Ox breaks the wall in Agua. Behind it are chests.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Cracked wall in Agua"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-27-009",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12316",
+    "title": "Apples from a tree",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2027/8-006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2027/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ox punches a fruit tree near Gust, and an Apple falls.",
+    "caption": "Ox punches a fruit tree near Gust, and an Apple falls.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Apples from a tree"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-24-036",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12317",
+    "title": "Bleu at level 19",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2024/23-015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2024/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bleu when she joins, at level 19, with 159 AP.",
+    "caption": "Bleu when she joins, at level 19, with 159 AP.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Bleu at level 19"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-24-035",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12317",
+    "title": "The spells of Bleu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2024/22-014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2024/",
+    "width": 480,
+    "height": 320,
+    "alt": "The spells that Bleu has from the start. Exit gets the party out of a dungeon.",
+    "caption": "The spells that Bleu has from the start. Exit gets the party out of a dungeon.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "The spells of Bleu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-33-071",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12318",
+    "title": "Mogu joins",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/49-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mogu joins the party. Ryu stands beside a bed.",
+    "caption": "Mogu joins the party. Ryu stands beside a bed.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Mogu joins"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-33-073",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12318",
+    "title": "Mogu digs",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/51-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mogu digs at a dragon mark, with Nina, Ox and Ryu beside him.",
+    "caption": "Mogu digs at a dragon mark, with Nina, Ox and Ryu beside him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Mogu digs"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-54973-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12318",
+    "title": "あなほり near 天の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0229f9c4f43531e77c3f9d48fe870d0e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).",
+    "caption": "モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "あなほり near 天の塔"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-hero-55504-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12318",
+    "title": "Room below a dragon mark",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/69fbe3b890abf8666a12fcfc0f1a0e55.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "The room below the mark on the island north of ウインディア (Winlan), with chests and a spring.",
+    "caption": "The room below the mark on the island north of ウインディア (Winlan), with chests and a spring.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Room below a dragon mark"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
