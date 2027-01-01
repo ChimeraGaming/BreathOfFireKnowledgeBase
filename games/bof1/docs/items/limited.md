@@ -153,4 +153,4 @@ These raise a value for good or do more than what the shops sell. The リフラ�
 | ラッきのえだ (L.Ptn) | 8 | ロメロ村 (Romero); 光の町 (Auria); 光と闇の洞窟, the cave between 光の町 (Auria) and 闇の町 (Bleak); ガンツ (Gant); 四天王研究所, the laboratory; 悪夢の塔, the tower in the dream; dragon mark east of the 巨人 (Stone Robot); dragon mark southeast of 帝都 (Scande) |
 | かいしんせき (Mrbl2) | 1 | second Dragon Shrine |
 
-[Items](index.md) | [Treasure](treasure.md) | [All shops](shops.md) | [Tips and secrets](../playing/tips-and-secrets.md) | [Master index](../master-index.md)
+[Items](index.md) | [Unused items](unused.md) | [Treasure](treasure.md) | [All shops](shops.md) | [Tips and secrets](../playing/tips-and-secrets.md) | [Master index](../master-index.md)
