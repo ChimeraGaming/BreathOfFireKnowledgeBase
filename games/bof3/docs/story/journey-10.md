@@ -434,4 +434,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 The people there load scrap on the ships and do not know where the machines come from. [diary day 20](https://labyrinthwalk.no-mania.com/Entry/828/), [playthrough part 19](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Part 9](journey-9.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Part 9](journey-9.md) | [Part 11](journey-11.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

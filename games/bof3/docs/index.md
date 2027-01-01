@@ -35,6 +35,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [The journey, part 8](story/journey-8.md) | The lab under the Plant, Nina and Rei in Wyndia, Angel Tower and Deis |
 | [The journey, part 9](story/journey-9.md) | Gaist, Deis and the ship of Beyd with its missing parts |
 | [The journey, part 10](story/journey-10.md) | The outer sea, Parch, Shisu for the mayor, Kukuys and the Black Ship |
+| [The journey, part 11](story/journey-11.md) | The Colony, the portals, Dragnier and the power of Infinity |
 
 Use the search field to find a section number such as `31800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
 

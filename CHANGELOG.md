@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.78 - 2027-01-01
+
+- Added the eleventh part of the journey of III: the Steel Grave, the Colony, the portals, Dragnier, Jono and the Infinity Gene.
+- It has 40 pictures, 20 scenes in Japanese and English each.
+
 ## 0.3.77 - 2027-01-01
 
 - Added the tenth part of the journey of III: the outer sea, Parch, the recipe for Shisu, Kukuys, the Black Ship and Kombinat.
