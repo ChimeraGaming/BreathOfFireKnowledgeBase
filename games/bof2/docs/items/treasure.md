@@ -102,6 +102,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 The shelves of the houses in 共同体 (TownShip) depend on which type of building stands there.
 
+<!-- illustration:bof2-gap-i46-japanese -->
+![タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map.](https://stat.ameba.jp/user_images/20140926/21/pu2014/17/11/p/o0360024013079143790.png)
+
+*タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記06\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11930671062.html).
+<!-- /illustration:bof2-gap-i46-japanese -->
+
 <!-- illustration:bof2-find-17-016 -->
 ![Ryu and Katt at the chest on an island in the dry well of Capitan. It holds a Vitalizer, the リフラルエキス (Van.Ext).](https://lparchive.org/Breath-of-Fire-II/Update%2017/15-Breath_of_Fire_II_%28USA%29010.png)
 

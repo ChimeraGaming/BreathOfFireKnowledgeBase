@@ -720,6 +720,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Names are kept as the site writes them. ジーン are the genes that Ryu combines to turn into a dragon.
 
+<!-- illustration:bof3-gap-l15-8-japanese -->
+![リュウ (Ryu) in a dragon form fights ガイスト (Gaist) alone. One of the two torches, かがりび, burns beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694826)
+
+*リュウ (Ryu) in a dragon form fights ガイスト (Gaist) alone. One of the two torches, かがりび, burns beside him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
+<!-- /illustration:bof3-gap-l15-8-japanese -->
+
 | Boss | Weak point | Advice |
 | --- | --- | --- |
 | ぬえ | 炎 (fire) | Use パダム and メガ. At the second fight it has more HP and uses バル once. Only レイ should use normal attacks, because it often strikes back. |

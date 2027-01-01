@@ -28,6 +28,14 @@ Contents: [attack](#31209), [healing](#31219), [support](#31239).
 
 ニーナ (Nina) has most of these, and ガーランド (Garr) has the fire.
 
+<!-- illustration:bof3-gap-l10-14-japanese -->
+![The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503)
+
+*The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
+<!-- /illustration:bof3-gap-l10-14-japanese -->
+
 <!-- illustration:bof3-gear-jolt -->
 ![Jolt strikes an Orc. Nina and Ryu, named Ken by this player, are still standing, and Momo is knocked out.](https://lparchive.org/Breath-of-Fire-III/Update%2010/4-SLUS_004.22_08012013_180336_0594.png)
 

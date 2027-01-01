@@ -180,6 +180,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 These lie on the way of リュウ (Ryu) alone and then with ニーナ (Nina).
 
+<!-- illustration:bof3-gap-l6-7-japanese -->
+![リュウ (Ryu) at the gate of ウインディア (Wyndia) on the map of ウインディア中部.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359206874)
+
+*リュウ (Ryu) at the gate of ウインディア (Wyndia) on the map of ウインディア中部.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 7日目 「スタリオンは星に帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/762/).
+<!-- /illustration:bof3-gap-l6-7-japanese -->
+
 <!-- illustration:bof3-find-07-14 -->
 ![The Bat Amulet lies fully hidden on Mt. Myrneg, and not even Ryu can be seen here.](https://lparchive.org/Breath-of-Fire-III/Update%2007/14-SLUS_004.22_04012013_145954_0821.png)
 

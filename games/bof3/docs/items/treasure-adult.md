@@ -18,6 +18,14 @@ Contents: [Dauna Mine to the Checkpoint](#31393), [below the Plant to Tidal Cave
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
 <!-- /illustration:bof3-labyrinth-deluxe-rod-in-31393-japanese -->
 
+<!-- illustration:bof3-gap-458832-22-japanese -->
+![リュウ (Ryu) and ガーランド (Garr) get サビ草 (Horseradish) in the tall grass on オウガー街道 (Ogre Road).](https://stat.ameba.jp/user_images/20201005/08/sfc-2020/91/d9/j/o1080060814830078827.jpg)
+
+*リュウ (Ryu) and ガーランド (Garr) get サビ草 (Horseradish) in the tall grass on オウガー街道 (Ogre Road).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 シースーで町長のご機嫌とり⁉). [Source](https://ameblo.jp/sfc-2020/entry-12629458832.html).
+<!-- /illustration:bof3-gap-458832-22-japanese -->
+
 <!-- illustration:bof3-find-14-17 -->
 ![Ryu opens one of two chests in Dauna Mine and finds a Life Shard. Garr stands beside him.](https://lparchive.org/Breath-of-Fire-III/Update%2014/14-SLUS_004.22_21012013_233310_0120.png)
 
@@ -78,6 +86,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31394] Below the Plant to Tidal Caves
 
 レイ (Rei) opens locks, so some chests of earlier places can be opened now.
+
+<!-- illustration:bof3-gap-190042-00-japanese -->
+![レイ (Rei) and ニーナ (Nina) visit the prisoner マクニール (McNeil) in the cells under the castle of ウインディア (Wyndia). Guards stand on both sides.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184419.jpg)
+
+*レイ (Rei) and ニーナ (Nina) visit the prisoner マクニール (McNeil) in the cells under the castle of ウインディア (Wyndia). Guards stand on both sides.*
+
+Japanese version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/29/190042).
+<!-- /illustration:bof3-gap-190042-00-japanese -->
 
 <!-- illustration:bof3-find-15-118 -->
 ![Momo opens the chest with the Wisdom Ring below the Plant. Ryu and Peco stand behind her.](https://lparchive.org/Breath-of-Fire-III/Update%2015/88-SLUS_004.22_27012013_083056_0943.png)
@@ -296,6 +312,14 @@ In the Desert of Death the way is counted in nights.
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-platform-in-31397-japanese -->
+
+<!-- illustration:bof3-gap-l21-13-japanese -->
+![リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504813)
+
+*リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-gap-l21-13-japanese -->
 
 <!-- illustration:bof3-find-20-130 -->
 ![Momo opens the chest with the Homing Bomb in the Factory. Nina and Ryu stand behind her.](https://lparchive.org/Breath-of-Fire-III/Update%2020/114-SLUS_004.22_03022013_153921_0418.png)

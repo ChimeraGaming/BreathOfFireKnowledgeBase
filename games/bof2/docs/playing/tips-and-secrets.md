@@ -47,6 +47,14 @@ The playthrough gives a share of the normal damage for each place. It counts for
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html).
 <!-- /illustration:bof2-nintendo-formation-in-22362-japanese -->
 
+<!-- illustration:bof2-gap-i98-japanese -->
+![The formation (じんけい) screen with リュウ (Ryu), ボッシュ (Bow), アスパー (Spar) and ニーナ (Nina).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164337.jpg)
+
+*The formation (じんけい) screen with リュウ (Ryu), ボッシュ (Bow), アスパー (Spar) and ニーナ (Nina).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/15/165841).
+<!-- /illustration:bof2-gap-i98-japanese -->
+
 <!-- illustration:bof2-secret-18-084 -->
 ![The Normal formation with Ryu, Rand, Nina and Sten.](https://lparchive.org/Breath-of-Fire-II/Update%2018/51-Breath_of_Fire_II_%28USA%29039.png)
 

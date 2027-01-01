@@ -291,6 +291,14 @@ Sources: [SLTE](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthroug
 
 The first two come from the Dragon Zombie, and the last from the elder of Dragnier. The others lie in chrysm like before.
 
+<!-- illustration:bof3-gap-l16-4-japanese -->
+![The choice of genes in battle, with ミューテーション (Mutant) selected. The text says that abilities and element change.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524598)
+
+*The choice of genes in battle, with ミューテーション (Mutant) selected. The text says that abilities and element change.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」). [Source](https://labyrinthwalk.no-mania.com/Entry/809/).
+<!-- /illustration:bof3-gap-l16-4-japanese -->
+
 <!-- illustration:bof3-play-shadow -->
 ![Ryu holds up the Shadow Gene beside Garr on the rails in Dauna Mine, after the fight with Dragon Zombie.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzcT3D_9lSswOb5Ho57aJouW1MYIyHe2A8yUsIMzekSupiuF3QcgLwUhtXCHIjVzC_ZupK2VvW6cdSA8FUTEuZ_frvF9vb9Lz3FvVzhaf8rtuY33t-gi36l7BwqogXpRs94yxM-Ri6EqhNJ6KzL03U3wdJdQWF_3JV0z1JVE4QWPBgqXsEVpXirVFT/s1440/ULES00193_00549.jpg)
 

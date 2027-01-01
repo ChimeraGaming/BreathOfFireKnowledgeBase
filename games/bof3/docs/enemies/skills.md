@@ -161,6 +161,14 @@ Many of the spells here are also learned by a member at a certain level, as the 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html).
 <!-- /illustration:bof3-skill-frost-strike -->
 
+<!-- illustration:bof3-gap-l27-7-japanese -->
+![リュウ (Ryu) uses オーラスマッシュ (Aura) on ミリア (Myria) in the last fight. レイ (Rei) and モモ (Momo) fight beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368447544)
+
+*リュウ (Ryu) uses オーラスマッシュ (Aura) on ミリア (Myria) in the last fight. レイ (Rei) and モモ (Momo) fight beside him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 最終日 「自分の足で歩く未来」). [Source](https://labyrinthwalk.no-mania.com/Entry/851/).
+<!-- /illustration:bof3-gap-l27-7-japanese -->
+
 <!-- illustration:bof3-skill-13-35 -->
 ![The Vulcan on Mt. Zublo uses Lavaburst on Momo, Ryu and Peco.](https://lparchive.org/Breath-of-Fire-III/Update%2013/35-SLUS_004.22_21012013_182938_0968.png)
 

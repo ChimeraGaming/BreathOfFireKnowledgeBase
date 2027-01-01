@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.121 - 2027-01-01
+
+- Added 15 new Japanese pictures, most of them to the treasure, shop, character and skill pages of Breath of Fire III.
+
 ## 0.3.120 - 2027-01-01
 
 - Added 56 Japanese pictures to sections of all five games that showed only English ones, such as the shops, treasure and battle pages.

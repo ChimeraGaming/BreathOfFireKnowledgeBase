@@ -55,6 +55,22 @@ A low-level character can gain more future levels under a chosen [master](../mas
 
 These are the source's new-game character templates, before adding equipment and other derived effects. They are useful comparison inputs, not guaranteed status-screen values whenever a character rejoins.
 
+<!-- illustration:bof3-gap-l5-9-japanese -->
+![ペコロス (Peco) when he joins: level 1 with 40 HP, 8 AP, attack 18, defense 14, intelligence 4 and agility 3. He wears nothing.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816057)
+
+*ペコロス (Peco) when he joins: level 1 with 40 HP, 8 AP, attack 18, defense 14, intelligence 4 and agility 3. He wears nothing.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 6日目 「タマネギと漢羅狂烈大武会」). [Source](https://labyrinthwalk.no-mania.com/Entry/757/).
+<!-- /illustration:bof3-gap-l5-9-japanese -->
+
+<!-- illustration:bof3-gap-l6-5-japanese -->
+![ガーランド (Garr) when he joins: level 13 with 99 HP and 7 AP. With スピア, スケイルアーマー and 勇気のベルト he has attack 84 and defense 65.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359206867)
+
+*ガーランド (Garr) when he joins: level 13 with 99 HP and 7 AP. With スピア, スケイルアーマー and 勇気のベルト he has attack 84 and defense 65.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 7日目 「スタリオンは星に帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/762/).
+<!-- /illustration:bof3-gap-l6-5-japanese -->
+
 | Character | Template level | HP | AP | Pwr | Def | Agl | Int |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Ryu | 1 | 20 | 11 | 12 | 10 | 8 | 10 |

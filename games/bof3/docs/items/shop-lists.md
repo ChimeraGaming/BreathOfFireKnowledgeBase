@@ -59,6 +59,22 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 The merchant of ダウナ鉱山 (Dauna Mine) is in the hut outside, reached from B1.
 
+<!-- illustration:bof3-gap-l15-1-japanese -->
+![リュウ (Ryu) at ウルカン・タパ (Urkan Tapa) on the map. The text calls it the town of the ウルカン, who have a culture of their own.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694795)
+
+*リュウ (Ryu) at ウルカン・タパ (Urkan Tapa) on the map. The text calls it the town of the ウルカン, who have a culture of their own.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
+<!-- /illustration:bof3-gap-l15-1-japanese -->
+
+<!-- illustration:bof3-gap-l13-7-japanese -->
+![リュウ (Ryu) at ラパラ (Rhapala) on the map. The text calls it the town of the guild that carries freight, with a ship to the east.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748694)
+
+*リュウ (Ryu) at ラパラ (Rhapala) on the map. The text calls it the town of the guild that carries freight, with a ship to the east.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
+<!-- /illustration:bof3-gap-l13-7-japanese -->
+
 <!-- illustration:bof3-gear-junk-town-shop -->
 ![The item shop of Junk Town sells Titan Belt, High Boots, Wisdom Ring and Lion's Belt for 3,000 zenny each, and items for battle.](https://lparchive.org/Breath-of-Fire-III/Update%2013/66-SLUS_004.22_21012013_184752_0623.png)
 

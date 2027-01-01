@@ -378,6 +378,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
 <!-- /illustration:bof3-journey-the-course -->
 
+<!-- illustration:bof3-gap-l19-4-japanese -->
+![The six programs P1 to P6 for the conveyor belt in the 黒い船 (Black Ship).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457392)
+
+*The six programs P1 to P6 for the conveyor belt in the 黒い船 (Black Ship).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
+<!-- /illustration:bof3-gap-l19-4-japanese -->
+
 In one room a crane builds a bridge out of crates. Three are enough, and the fourth breaks and leaves a treasure chest. To start the ship, リュウ (Ryu) goes from the bridge to the counter one floor down and has to be back with モモ just when it reaches 100. On the way across the sea two アンモナイカ (Ammonites) attack the bow. For this fight see [Bosses](../enemies/bosses.md). [diary day 20](https://labyrinthwalk.no-mania.com/Entry/828/), [playthrough part 19](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
 
 ## [33146] The far shore

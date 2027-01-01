@@ -65601,6 +65601,33 @@
     "language": "english"
   },
   {
+    "id": "bof2-gap-i46-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "The giant frog at the waterfall",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140926/21/pu2014/17/11/p/o0360024013079143790.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930671062.html",
+    "width": 360,
+    "height": 240,
+    "alt": "タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map.",
+    "caption": "タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記06_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "タペタ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-find-17-016",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/treasure.md",
@@ -67274,6 +67301,33 @@
     "subjects": [
       "じんけい",
       "Formation"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-gap-i98-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22362",
+    "title": "A formation with four heroes",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164337.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/15/165841",
+    "width": 1024,
+    "height": 768,
+    "alt": "The formation (じんけい) screen with リュウ (Ryu), ボッシュ (Bow), アスパー (Spar) and ニーナ (Nina).",
+    "caption": "The formation (じんけい) screen with リュウ (Ryu), ボッシュ (Bow), アスパー (Spar) and ニーナ (Nina).",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "じんけい"
     ],
     "language": "japanese"
   },
@@ -70180,6 +70234,58 @@
       "Peco"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof3-gap-l5-9-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31102",
+    "title": "The first status of ペコロス (Peco)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816057",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/757/",
+    "width": 640,
+    "height": 411,
+    "alt": "ペコロス (Peco) when he joins: level 1 with 40 HP, 8 AP, attack 18, defense 14, intelligence 4 and agility 3. He wears nothing.",
+    "caption": "ペコロス (Peco) when he joins: level 1 with 40 HP, 8 AP, attack 18, defense 14, intelligence 4 and agility 3. He wears nothing.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 6日目 「タマネギと漢羅狂烈大武会」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ペコロス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gap-l6-5-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31102",
+    "title": "The first status of ガーランド (Garr)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359206867",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/762/",
+    "width": 640,
+    "height": 407,
+    "alt": "ガーランド (Garr) when he joins: level 13 with 99 HP and 7 AP. With スピア, スケイルアーマー and 勇気のベルト he has attack 84 and defense 65.",
+    "caption": "ガーランド (Garr) when he joins: level 13 with 99 HP and 7 AP. With スピア, スケイルアーマー and 勇気のベルト he has attack 84 and defense 65.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 7日目 「スタリオンは星に帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ガーランド"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-capcom25-camp",
@@ -73293,6 +73399,33 @@
     "language": "english"
   },
   {
+    "id": "bof3-gap-l15-8-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31428",
+    "title": "リュウ (Ryu) alone against ガイスト (Gaist)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694826",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/800/",
+    "width": 639,
+    "height": 426,
+    "alt": "リュウ (Ryu) in a dragon form fights ガイスト (Gaist) alone. One of the two torches, かがりび, burns beside him.",
+    "caption": "リュウ (Ryu) in a dragon form fights ガイスト (Gaist) alone. One of the two torches, かがりび, burns beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "abilities"
+    ],
+    "subjects": [
+      "ガイスト"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-play-bunyan",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -74088,6 +74221,33 @@
     ],
     "language": "english",
     "scene": "bof3-play-miracle"
+  },
+  {
+    "id": "bof3-gap-l16-4-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "The gene ミューテーション (Mutant)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524598",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/809/",
+    "width": 640,
+    "height": 412,
+    "alt": "The choice of genes in battle, with ミューテーション (Mutant) selected. The text says that abilities and element change.",
+    "caption": "The choice of genes in battle, with ミューテーション (Mutant) selected. The text says that abilities and element change.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "ミューテーション"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-play-shadow",
@@ -89609,6 +89769,33 @@
     "scene": "bof3-journey-the-course"
   },
   {
+    "id": "bof3-gap-l19-4-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-10.md",
+    "section": "33145",
+    "title": "The conveyor programs",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457392",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/828/",
+    "width": 640,
+    "height": 480,
+    "alt": "The six programs P1 to P6 for the conveyor belt in the 黒い船 (Black Ship).",
+    "caption": "The six programs P1 to P6 for the conveyor belt in the 黒い船 (Black Ship).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "黒い船"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-journey-we-made-it-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-10.md",
@@ -97534,6 +97721,60 @@
     "language": "english"
   },
   {
+    "id": "bof3-gap-l15-1-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31382",
+    "title": "ウルカン・タパ (Urkan Tapa) on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694795",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/800/",
+    "width": 640,
+    "height": 403,
+    "alt": "リュウ (Ryu) at ウルカン・タパ (Urkan Tapa) on the map. The text calls it the town of the ウルカン, who have a culture of their own.",
+    "caption": "リュウ (Ryu) at ウルカン・タパ (Urkan Tapa) on the map. The text calls it the town of the ウルカン, who have a culture of their own.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ウルカン・タパ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gap-l13-7-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31382",
+    "title": "ラパラ (Rhapala) on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748694",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/789/",
+    "width": 639,
+    "height": 434,
+    "alt": "リュウ (Ryu) at ラパラ (Rhapala) on the map. The text calls it the town of the guild that carries freight, with a ship to the east.",
+    "caption": "リュウ (Ryu) at ラパラ (Rhapala) on the map. The text calls it the town of the guild that carries freight, with a ship to the east.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ラパラ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gear-junk-town-shop",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/shop-lists.md",
@@ -97941,6 +98182,33 @@
       "Rei learns Jolt"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-gap-l10-14-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31209",
+    "title": "The skills of a dragon form",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 450,
+    "alt": "The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.",
+    "caption": "The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "パドラーマ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-gear-jolt",
@@ -100748,6 +101016,33 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-gap-l27-7-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31452",
+    "title": "オーラスマッシュ (Aura) against ミリア (Myria)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368447544",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/851/",
+    "width": 631,
+    "height": 386,
+    "alt": "リュウ (Ryu) uses オーラスマッシュ (Aura) on ミリア (Myria) in the last fight. レイ (Rei) and モモ (Momo) fight beside him.",
+    "caption": "リュウ (Ryu) uses オーラスマッシュ (Aura) on ミリア (Myria) in the last fight. レイ (Rei) and モモ (Momo) fight beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 最終日 「自分の足で歩く未来」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "abilities"
+    ],
+    "subjects": [
+      "オーラスマッシュ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-skill-13-35",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/skills.md",
@@ -101674,6 +101969,33 @@
     "language": "english"
   },
   {
+    "id": "bof3-gap-l6-7-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure.md",
+    "section": "31388",
+    "title": "ウインディア (Wyndia) on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359206874",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/762/",
+    "width": 639,
+    "height": 385,
+    "alt": "リュウ (Ryu) at the gate of ウインディア (Wyndia) on the map of ウインディア中部.",
+    "caption": "リュウ (Ryu) at the gate of ウインディア (Wyndia) on the map of ウインディア中部.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 7日目 「スタリオンは星に帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ウインディア"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-find-07-14",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/treasure.md",
@@ -102385,6 +102707,33 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-gap-458832-22-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31393",
+    "title": "サビ草 (Horseradish) on オウガー街道 (Ogre Road)",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201005/08/sfc-2020/91/d9/j/o1080060814830078827.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12629458832.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "リュウ (Ryu) and ガーランド (Garr) get サビ草 (Horseradish) in the tall grass on オウガー街道 (Ogre Road).",
+    "caption": "リュウ (Ryu) and ガーランド (Garr) get サビ草 (Horseradish) in the tall grass on オウガー街道 (Ogre Road).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 シースーで町長のご機嫌とり⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-find-14-17",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/treasure-adult.md",
@@ -102491,6 +102840,33 @@
       "Old Painting"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-gap-190042-00-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31394",
+    "title": "The cells under ウインディア (Wyndia)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184419.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/29/190042",
+    "width": 1024,
+    "height": 768,
+    "alt": "レイ (Rei) and ニーナ (Nina) visit the prisoner マクニール (McNeil) in the cells under the castle of ウインディア (Wyndia). Guards stand on both sides.",
+    "caption": "レイ (Rei) and ニーナ (Nina) visit the prisoner マクニール (McNeil) in the cells under the castle of ウインディア (Wyndia). Guards stand on both sides.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-find-15-118",
@@ -103004,6 +103380,33 @@
       "リュウ",
       "ガーランド",
       "古の都"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gap-l21-13-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31397",
+    "title": "命のよろい (Life Armor) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504813",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).",
+    "caption": "リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "命のよろい"
     ],
     "language": "japanese"
   },
