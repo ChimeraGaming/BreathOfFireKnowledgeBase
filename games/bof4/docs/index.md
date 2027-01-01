@@ -72,6 +72,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Existing extraction and editing tools | [Development tools](tools/index.md) |
 | Evidence and open questions | [Research](research/index.md) |
 | Masters, fish and treasure trades, faerie jobs, dragons and the smith | [Playing the Game](playing/index.md) |
+| Answers for the mini-games and puzzles, and what can be lost for good | [Mini-games and puzzles](playing/minigames.md) |
 | Profiles, starting values, Wills and magic of each member | [Characters](combat/characters.md) |
 | All magic with AP, effect and level | [Magic](combat/magic.md) |
 | All skills with AP, effect, masters and enemies | [Skills](combat/skills.md) |

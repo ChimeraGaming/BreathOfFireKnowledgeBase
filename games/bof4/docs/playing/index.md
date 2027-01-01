@@ -2,6 +2,8 @@
 
 These tables follow the Japanese player site bof4.kouryaku.red. Item, skill and fish names are kept as that site writes them. English names come from [Daeren's playthrough](https://lparchive.org/Breath-of-Fire-IV/) and are given where its pictures or text show them. The figures were not tested. The technical side is on the pages for [masters](../masters/index.md), [fishing](../fishing/index.md), the [fairy village](../fairy-village/index.md) and [items](../items/index.md).
 
+Answers for the mini-games and puzzles are on [Mini-games and puzzles](minigames.md).
+
 ## [42301] Masters
 
 A master changes what a pupil gains at each level up, gives a Will and teaches skills when a condition is met.

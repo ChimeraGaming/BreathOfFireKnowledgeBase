@@ -1,0 +1,225 @@
+# [42311] Mini-games and Puzzles
+
+Answers for the mini-games and puzzles of Breath of Fire IV, in the order of the story.
+
+They come from two Japanese players, pu2014 and bof4.kouryaku.red, and from the English playthrough by Daeren. Where they do not agree, both answers are given. We have not tried them ourselves.
+
+## [42312] Chapter 1
+
+From サライの町 (Sarai) to さんばし (Sandflier Wharf).
+
+<!-- illustration:bof4-mini-wharf -->
+![The man at the storeroom of さんばし (Sandflier Wharf) checks the work of リュウ (Ryu), クレイ (Cray) and マスター (Ershin).](https://lparchive.org/Breath-of-Fire-IV/Update%2015/23-Breath_of_Fire_IV_00793.jpg)
+
+*The man at the storeroom of さんばし (Sandflier Wharf) checks the work of リュウ (Ryu), クレイ (Cray) and マスター (Ershin).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
+<!-- /illustration:bof4-mini-wharf -->
+
+<!-- illustration:bof4-mini-hideout -->
+![クレイ (Cray) pushes a barrel into a narrow part of アジト (the hideout) near セネスタ (Synesta), to cut off the way of ストル (Stoll).](https://lparchive.org/Breath-of-Fire-IV/Update%2014/61-Breath_of_Fire_IV_00768.jpg)
+
+*クレイ (Cray) pushes a barrel into a narrow part of アジト (the hideout) near セネスタ (Synesta), to cut off the way of ストル (Stoll).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-mini-hideout -->
+
+<!-- illustration:bof4-mini-hide -->
+![ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) find a girl behind the broken wall inside the orphanage of セネスタ (Synesta).](https://lparchive.org/Breath-of-Fire-IV/Update%2013/50-Breath_of_Fire_IV_00709.jpg)
+
+*ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) find a girl behind the broken wall inside the orphanage of セネスタ (Synesta).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
+<!-- /illustration:bof4-mini-hide -->
+
+<!-- illustration:bof4-mini-parrot -->
+![The parrot in the house of the mayor in キリア村 (Kyria) asks マスター (Ershin) and リュウ (Ryu) whether they are playing or not.](https://lparchive.org/Breath-of-Fire-IV/Update%2011/39-Breath_of_Fire_IV_00591.jpg)
+
+*The parrot in the house of the mayor in キリア村 (Kyria) asks マスター (Ershin) and リュウ (Ryu) whether they are playing or not.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2011/).
+<!-- /illustration:bof4-mini-parrot -->
+
+<!-- illustration:bof4-mini-shovel -->
+![Nina rents a shovel and a dog in the hut at 砂船の谷 (Sandflier Valley), for 25 zenny each.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/40-Breath_of_Fire_IV_00318.jpg)
+
+*Nina rents a shovel and a dog in the hut at 砂船の谷 (Sandflier Valley), for 25 zenny each.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-mini-shovel -->
+
+<!-- illustration:bof4-mini-scrap-map-japanese -->
+![The scrap field in the valley where old sandfliers lie, with every buried item marked. パーツ is the part for the sandflier, and the four 鉄くず are scrap iron.](https://stat.ameba.jp/user_images/20170101/12/pu2014/f2/bb/j/o1080072013835233732.jpg?caw=800)
+
+*The scrap field in the valley where old sandfliers lie, with every buried item marked. パーツ is the part for the sandflier, and the four 鉄くず are scrap iron.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_03\_第一章). [Source](https://ameblo.jp/pu2014/entry-12233170170.html).
+<!-- /illustration:bof4-mini-scrap-map-japanese -->
+
+<!-- illustration:bof4-mini-informant -->
+![Nina asks the informant in front of the inn in サライの町 (Sarai) about sandflier parts.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/52-Breath_of_Fire_IV_00275.jpg)
+
+*Nina asks the informant in front of the inn in サライの町 (Sarai) about sandflier parts.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-mini-informant -->
+
+| Place | What to do |
+| --- | --- |
+| サライの町 (Sarai), the eating man in the bar | pu2014: choose こってり (rich food) and きつい (a strong drink) in turn, three times each. bof4.kouryaku.red: a light meal and a light drink in turn |
+| サライの町 (Sarai), the informant before the inn | Offer 123 zenny. The nearer the offer is to his price, the better. pu2014 received 特攻薬 for exactly 123 |
+| 砂船の谷 (Sandflier Valley), digging | Rent the dog too. It barks twice over the part for the sandflier and once over an item |
+| チャンバ (Chamba), the valley of the curse | Take マスター (Ershin) down the ladder and over the crates to the lower valve. リュウ (Ryu) and ニーナ (Nina) go to the upper one |
+| The dam, second water gate | Turn with full strength until the sweat shows, then press ○. When the dam breaks, tap ○ to lower the lift |
+| キリア村 (Kyria), the parrot | Talk with it. In the Japanese version, play しりとり (the word chain game) with it. It then says where the mayor is |
+| The woods near キリア村 (Kyria) | Put an apple on the stump and follow the tracks of the beast. マスター (Ershin) can knock more apples from the tree |
+| セネスタ (Synesta), hide and seek | Find seven children: see the list below. Each child that was found tells where another one is |
+| アジト (the hideout) | Let クレイ (Cray) push barrels into the two narrow places, so that ストル (Stoll) runs into a dead end |
+| さんばし (Sandflier Wharf), the storeroom | クレイ (Cray) pushes barrels and jars to their places. マスター (Ershin) can break old barrels for points, but an enemy may come out. One barrel and one vase in place are enough to pass |
+| さんばし (Sandflier Wharf), the crane | Load as much as possible in the time. マーロック (Marlok) gives a prize for the points |
+
+**The scrap field.** The items always lie in the same places, as the Japanese map above shows. The shovel lasts for four points. An item or an empty spot costs one point, and scrap iron costs two. Three pieces of 鉄くず (scrap iron) make ヘヴィメタル (Mithril Rig), an armor for マスター (Ershin).
+
+**The seven children:**
+
+1. Two inside the orphanage, in the room on the left.
+2. One under the walkway just east of the orphanage.
+3. One under the bridge at the west exit.
+4. One at the exit to the western outer wall.
+5. One upstairs in the inn in the northwest.
+6. One at the northeast end of the inner wall.
+
+Sources: [pu2014, chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html), bof4.kouryaku.red, [chapter 1](https://bof4.kouryaku.red/entry1.html), and the playthrough, [part 05](https://lparchive.org/Breath-of-Fire-IV/Update%2005/), [part 06](https://lparchive.org/Breath-of-Fire-IV/Update%2006/), [part 11](https://lparchive.org/Breath-of-Fire-IV/Update%2011/), [part 13](https://lparchive.org/Breath-of-Fire-IV/Update%2013/), [part 14](https://lparchive.org/Breath-of-Fire-IV/Update%2014/) and [part 15](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
+
+## [42313] Chapter 2
+
+From the woods of the faeries to アルカイの神殿, the temple of the wind dragon.
+
+<!-- illustration:bof4-mini-snowballs -->
+![Snowballs fill a gap on 大雪山 (the Ice Peak), so that クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) can go on.](https://lparchive.org/Breath-of-Fire-IV/Update%2024/60-Breath_of_Fire_IV_01314.jpg)
+
+*Snowballs fill a gap on 大雪山 (the Ice Peak), so that クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) can go on.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2024/).
+<!-- /illustration:bof4-mini-snowballs -->
+
+<!-- illustration:bof4-mini-logs -->
+![リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) before the floating logs of カスクの森 (Kasq Woods). The logs move when someone walks on them.](https://lparchive.org/Breath-of-Fire-IV/Update%2022/56-Breath_of_Fire_IV_01213.jpg)
+
+*リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) before the floating logs of カスクの森 (Kasq Woods). The logs move when someone walks on them.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2022/).
+<!-- /illustration:bof4-mini-logs -->
+
+<!-- illustration:bof4-mini-cutlery -->
+![A butler in a house in ウインディア (Wyndia) notices something that ニーナ (Nina) and the others carry. The young master will not eat without cutlery.](https://lparchive.org/Breath-of-Fire-IV/Update%2022/30-Breath_of_Fire_IV_01188.jpg)
+
+*A butler in a house in ウインディア (Wyndia) notices something that ニーナ (Nina) and the others carry. The young master will not eat without cutlery.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2022/).
+<!-- /illustration:bof4-mini-cutlery -->
+
+<!-- illustration:bof4-mini-beams -->
+![The yellow, green and red beams in ターボの神殿, the shrine behind the camp of ターボ (Tarhn), as the party finds them. クレイ (Cray) turns them with the levers.](https://lparchive.org/Breath-of-Fire-IV/Update%2021/50-Breath_of_Fire_IV_01142.jpg)
+
+*The yellow, green and red beams in ターボの神殿, the shrine behind the camp of ターボ (Tarhn), as the party finds them. クレイ (Cray) turns them with the levers.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2021/).
+<!-- /illustration:bof4-mini-beams -->
+
+| Place | What to do |
+| --- | --- |
+| パーウッズの森 (Wychwood) | To look for ニーナ (Nina), let マスター (Ershin) headbutt the tree at the back where a bird sings |
+| 黄金平野 (Golden Plains), to the camp of ターボ (Tarhn) | Go straight east to a rock, then northeast to the white smoke |
+| 黄金平野 (Golden Plains), to グーの火山 (Mt. Glom) | Go straight east to the rock, then due south |
+| ターボの神殿, the levers | Yellow, green, chest, red, green, red, chest. Each lever can be pushed in one direction only |
+| アムの沼 (Ahm Fen) | The mended planks, marked ×, move the snakes. The order is below |
+| ウインディア (Wyndia), the house with the butler | Bring a spoon, a fork, a toothpick and a straw. Daeren got Aurum for them |
+| カスクの森 (Kasq Woods) | Walk on the logs to move them. Hitting a log from the side opens the way to a chest |
+| The cave below ウインディア (Wyndia) castle | Wait in the hollows while the wind blows |
+| 風の塔 (the tower of the wind) | In the first windy room, leave by the exit at the height of the chest and go around by the stairs. In the next one, ride the wind up |
+| 大雪山 (the Ice Peak) | Put クレイ (Cray) in front and push snowballs into the gaps |
+| アルカイの神殿, the room of pillars | Touch the crest at the back. Cross the pillars before the hourglass runs out |
+
+**The way through アムの沼 (Ahm Fen)** as pu2014 wrote it down: plank, snake, plank, snake, plank, chest, four planks, snake, three planks, snake, three planks, chest, plank, snake, plank, next map.
+
+**The compass on the plains.** The red needle always points north. On the way northeast it points to the upper left.
+
+Sources: [pu2014, chapter 2](https://ameblo.jp/pu2014/entry-12233188856.html), bof4.kouryaku.red, [chapter 2](https://bof4.kouryaku.red/entry3.html), and the playthrough, [part 21](https://lparchive.org/Breath-of-Fire-IV/Update%2021/), [part 22](https://lparchive.org/Breath-of-Fire-IV/Update%2022/) and [part 24](https://lparchive.org/Breath-of-Fire-IV/Update%2024/).
+
+## [42314] Chapters 3 and 4
+
+From the raft to 皇城 (the Imperial Castle). How to get over the gate at 関所 (the checkpoint) is on [Bosses](../bosses/index.md#41310).
+
+<!-- illustration:bof4-mini-cubes -->
+![リュウ (Ryu) lights up a row of blocks from a crystal in 皇帝墓所 (the emperor's tomb). The まがたま (Bead) lies on the block in the middle.](https://lparchive.org/Breath-of-Fire-IV/Update%2044/13-Breath_of_Fire_IV_02340.jpg)
+
+*リュウ (Ryu) lights up a row of blocks from a crystal in 皇帝墓所 (the emperor's tomb). The まがたま (Bead) lies on the block in the middle.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
+<!-- /illustration:bof4-mini-cubes -->
+
+<!-- illustration:bof4-mini-canal -->
+![クレイ (Cray) stands before a crate that floats in 運河 (the canal) south of コウシア村 (Koshka). リュウ (Ryu) and ニーナ (Nina) are with him.](https://lparchive.org/Breath-of-Fire-IV/Update%2042/11-Breath_of_Fire_IV_02225.jpg)
+
+*クレイ (Cray) stands before a crate that floats in 運河 (the canal) south of コウシア村 (Koshka). リュウ (Ryu) and ニーナ (Nina) are with him.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/).
+<!-- /illustration:bof4-mini-canal -->
+
+<!-- illustration:bof4-mini-gondola -->
+![Help for the gondolas of シヤン川 (Shan River): the gondola moves while the button is held and stops when it is let go.](https://lparchive.org/Breath-of-Fire-IV/Update%2041/59-Breath_of_Fire_IV_02211.jpg)
+
+*Help for the gondolas of シヤン川 (Shan River): the gondola moves while the button is held and stops when it is let go.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
+<!-- /illustration:bof4-mini-gondola -->
+
+<!-- illustration:bof4-mini-wisp -->
+![The flame over the head of リュウ (Ryu) is red on the haunted ship: the boards right before him will break. ニーナ (Nina) and クレイ (Cray) follow.](https://lparchive.org/Breath-of-Fire-IV/Update%2037/5-Breath_of_Fire_IV_01941.jpg)
+
+*The flame over the head of リュウ (Ryu) is red on the haunted ship: the boards right before him will break. ニーナ (Nina) and クレイ (Cray) follow.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
+<!-- /illustration:bof4-mini-wisp -->
+
+| Place | What to do |
+| --- | --- |
+| The raft after チェクの村 (Chek) | After six hits the ride starts again |
+| The haunted ship | The flame over the head turns yellow two steps before a weak board and red one step before it |
+| The islands on the way to パブパブ (Pabpab) | Give food to the round furry creature. Four times is best |
+| シヤン川 (Shan River) | Press a switch to call a gondola, and hold the button to move it. A drifting log knocks the party off. Jump on the logs to reach items |
+| エン・ジュ (En Jhou) | マスター (Ershin) breaks the wall of the back room with a headbutt |
+| 運河 (the canal), the way through | Open the floodgate and cross. Close the gate on the other side. Push a crate east and another one west. Open the gate near the traveler |
+| 運河 (the canal), the chest under water | Daeren could reach it only after leaving the screen and coming back |
+| 皇帝墓所 (the emperor's tomb) | Stand beside a crystal to light up a row of blocks. In the English version, ○ moves the row away and × pulls it closer. Make a path to the まがたま (Bead) |
+| 皇城 (the Imperial Castle) | マスター (Ershin) knocks the key from the cabinet in the night duty room. The blue charm is near the place of ドラゴニュート (Dragonne) and runs the lift. The yellow one is on B2 and the red one on B3 |
+
+**The traveler at the canal** answers in different ways:
+
+| Talk about | Then | Result |
+| --- | --- | --- |
+| Dragons | Yes, all kinds, and grass | The way to the quarry of 岩竜 (the Nameless One) |
+| Travel | Across the ocean, then the Empire | パワーフード (Power Food) |
+| Travel | Yesterday | 知力の種 (Wisdom Seed) |
+
+Sources: [pu2014, chapter 3](https://ameblo.jp/pu2014/entry-12233816667.html), [chapter 4](https://ameblo.jp/pu2014/entry-12234159022.html), bof4.kouryaku.red, [chapter 3](https://bof4.kouryaku.red/entry4.html) and [chapter 4](https://bof4.kouryaku.red/entry5.html), and the playthrough, [part 37](https://lparchive.org/Breath-of-Fire-IV/Update%2037/), [part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/), [part 42](https://lparchive.org/Breath-of-Fire-IV/Update%2042/) and [part 44](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
+
+## [42315] What can be lost for good
+
+pu2014 kept a list of things that cannot be taken back. None of them stops the story.
+
+| What | Why |
+| --- | --- |
+| The man who trades treasures in 捨てられた村 (the abandoned village) after the end | He comes only if the trade in ルディア (Ludia) was missed |
+| タンのツボ (Jar) | フーマンチュ (Fu Chuman) keeps it, and there is no second one. Give him something else |
+| Digging at 砂船の谷 (Sandflier Valley) | The game ends for good when everything but the scrap iron is found. Leave 火薬玉 (Molotov), the least useful item |
+| ラメラーアーマー (AsbestosArmr) | Only チェクの村 (Chek) sells it, and the shop closes as the story goes on. One more lies on 大雪山 (the Ice Peak) |
+| Chests opened by フォウル (Fou-Lu) | What he collects is gone in the end. Leave them for リュウ (Ryu) |
+| Traps on the maps | Most of them do not come back after they were set off |
+| The first form of a dragon | After it has grown with game points, the earlier form probably cannot be used again |
+| The order of the key items | They stay in the order in which they were found and cannot be sorted |
+
+Sources: [pu2014, how to play](https://ameblo.jp/pu2014/entry-12232690031.html), [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html) and [chapter 2](https://ameblo.jp/pu2014/entry-12233188856.html).
+
+[Playing the Game](index.md) | [Fishing](../fishing/index.md) | [Key items](../items/key-items.md) | [Master index](../master-index.md)
