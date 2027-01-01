@@ -111726,5 +111726,1139 @@
       "Towers"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof4-monster-scorpion",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Scorpion in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/2-Breath_of_Fire_IV_00281.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "すなサソリ (Scorpion) in the 砂船の谷 (Sandflier Valley). The screen warns of its Blind attack.",
+    "caption": "すなサソリ (Scorpion) in the 砂船の谷 (Sandflier Valley). The screen warns of its Blind attack.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Scorpion"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-mage-goo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Mage Goo in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/7-Breath_of_Fire_IV_00286.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "A メイジグミ (Mage Goo) between two darker Goos in the 砂船の谷 (Sandflier Valley). Its skill Burn can be learned.",
+    "caption": "A メイジグミ (Mage Goo) between two darker Goos in the 砂船の谷 (Sandflier Valley). Its skill Burn can be learned.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Mage Goo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-gasser",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Gasser in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2008/5-Breath_of_Fire_IV_00396.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2008/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two ディープパープル (Gasser) in チャンバ (Chamba), fought by リュウ (Ryu), ニーナ (Nina) and マスター (Ershin). After two rounds they cover themselves with poison.",
+    "caption": "Two ディープパープル (Gasser) in チャンバ (Chamba), fought by リュウ (Ryu), ニーナ (Nina) and マスター (Ershin). After two rounds they cover themselves with poison.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Gasser"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-ghost",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Ghost in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2008/9-Breath_of_Fire_IV_00400.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2008/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two プチゴースト (Ghost) sleep at the start of the fight in チャンバ (Chamba).",
+    "caption": "Two プチゴースト (Ghost) sleep at the start of the fight in チャンバ (Chamba).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Ghost"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-red-cap",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Red Cap in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/50-Breath_of_Fire_IV_00480.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/",
+    "width": 640,
+    "height": 480,
+    "alt": "A レッドキャップ (Red Cap) gives orders to its flock. The screen shows 42 experience and 25 zenny, the same as the Japanese guide.",
+    "caption": "A レッドキャップ (Red Cap) gives orders to its flock. The screen shows 42 experience and 25 zenny, the same as the Japanese guide.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Red Cap"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-fungoid",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Fungoid in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/1-Breath_of_Fire_IV_00607.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/",
+    "width": 640,
+    "height": 480,
+    "alt": "A キノコイド (Fungoid) in the forest, with a second one and a Goo beside it.",
+    "caption": "A キノコイド (Fungoid) in the forest, with a second one and a Goo beside it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Fungoid"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-army-bat",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Army Bat in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2013/9-Breath_of_Fire_IV_00673.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2013/",
+    "width": 640,
+    "height": 480,
+    "alt": "A swarm of ぐんたいコウモリ (Army Bat) in the tunnel to セネスタ (Synesta).",
+    "caption": "A swarm of ぐんたいコウモリ (Army Bat) in the tunnel to セネスタ (Synesta).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Army Bat"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-puspool",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Puspool in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2010/10-Breath_of_Fire_IV_00492.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2010/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ドロロ (Puspool). Fire dries it out and makes it harder.",
+    "caption": "A ドロロ (Puspool). Fire dries it out and makes it harder.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Puspool"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-cadaver",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Cadaver in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2013/10-Breath_of_Fire_IV_00674.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2013/",
+    "width": 640,
+    "height": 480,
+    "alt": "Three ゾンビマインド (Cadaver) in the tunnel to セネスタ (Synesta).",
+    "caption": "Three ゾンビマインド (Cadaver) in the tunnel to セネスタ (Synesta).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Cadaver"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-bandit",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "Bandit in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/21-Breath_of_Fire_IV_00625.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/",
+    "width": 640,
+    "height": 480,
+    "alt": "A バンデット (Bandit) with his bag. He uses the items in it unless they are stolen first.",
+    "caption": "A バンデット (Bandit) with his bag. He uses the items in it unless they are stolen first.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Bandit"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-gonghead",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "Gonghead in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/58-Breath_of_Fire_IV_00817.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ガンヘッド (Gonghead) and a Bandit on the 大帝橋 (Causeway), fought by リュウ (Ryu), クレイ (Cray) and マスター (Ershin).",
+    "caption": "A ガンヘッド (Gonghead) and a Bandit on the 大帝橋 (Causeway), fought by リュウ (Ryu), クレイ (Cray) and マスター (Ershin).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Gonghead",
+      "Bandit"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-goocount",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "GooCount in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/15-Breath_of_Fire_IV_00852.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
+    "width": 640,
+    "height": 480,
+    "alt": "A カウントグミ (GooCount) at the aqueduct. It does nothing but watch.",
+    "caption": "A カウントグミ (GooCount) at the aqueduct. It does nothing but watch.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "GooCount"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-wyd",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "Wyd in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/12-Breath_of_Fire_IV_00897.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two ウド (Wyd) and a small ナッツファイター (NutTroop) with a sword in the forest.",
+    "caption": "Two ウド (Wyd) and a small ナッツファイター (NutTroop) with a sword in the forest.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Wyd",
+      "NutTroop"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-firewyd",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "Firewyd in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/14-Breath_of_Fire_IV_00899.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ウド (Wyd) catches fire and becomes a ファイアウド (Firewyd).",
+    "caption": "A ウド (Wyd) catches fire and becomes a ファイアウド (Firewyd).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Firewyd",
+      "Wyd"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-nut-mage",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "Nut Mage in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/56-Breath_of_Fire_IV_01007.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ナッツシャーマン (Nut Mage) on the 黄金平野 (Golden Plains).",
+    "caption": "A ナッツシャーマン (Nut Mage) on the 黄金平野 (Golden Plains).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Nut Mage"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-drake",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "Drake in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2019/30-Breath_of_Fire_IV_01039.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2019/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two ファイアドレイク (Drake) in グーの火山 (Mt. Glom).",
+    "caption": "Two ファイアドレイク (Drake) in グーの火山 (Mt. Glom).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Drake"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-patrol",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "Patrol in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/61-Breath_of_Fire_IV_01153.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/",
+    "width": 640,
+    "height": 480,
+    "alt": "A パトロール (Patrol) guards the アムの沼 (Ahm Fen).",
+    "caption": "A パトロール (Patrol) guards the アムの沼 (Ahm Fen).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Patrol"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-cracker",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "Cracker in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/62-Breath_of_Fire_IV_01154.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2021/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ヘッドクラッカー (Cracker) in the アムの沼 (Ahm Fen), with a second one above and a Nut Mage behind it.",
+    "caption": "A ヘッドクラッカー (Cracker) in the アムの沼 (Ahm Fen), with a second one above and a Nut Mage behind it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Cracker",
+      "Nut Mage"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-bilboa",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "Bilboa in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/54-Breath_of_Fire_IV_01211.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ビルボア (Bilboa), the boar on the left, and a bee soldier with a lance in the forest.",
+    "caption": "A ビルボア (Bilboa), the boar on the left, and a bee soldier with a lance in the forest.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Bilboa",
+      "BeeTroop"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-zombiedr",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "ZombieDr in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2023/27-Breath_of_Fire_IV_01238.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2023/",
+    "width": 640,
+    "height": 480,
+    "alt": "ゾンビドクター (ZombieDr), a famous doctor before his death, still tries to heal others.",
+    "caption": "ゾンビドクター (ZombieDr), a famous doctor before his death, still tries to heal others.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "ZombieDr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-icebeak",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "Icebeak in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/55-Breath_of_Fire_IV_01309.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two アイシクルピック (Icebeak) in the snow.",
+    "caption": "Two アイシクルピック (Icebeak) in the snow.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Icebeak"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-blue-cap",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "Blue Cap in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/56-Breath_of_Fire_IV_01310.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/",
+    "width": 640,
+    "height": 480,
+    "alt": "ブルーキャップ (Blue Cap) in the snow, with a bird with a red head behind them.",
+    "caption": "ブルーキャップ (Blue Cap) in the snow, with a bird with a red head behind them.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Blue Cap"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-bilbul",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "Bilbul in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/64-Breath_of_Fire_IV_01423.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/",
+    "width": 640,
+    "height": 480,
+    "alt": "Three ビルブル (Bilbul) on the way to the abandoned village.",
+    "caption": "Three ビルブル (Bilbul) on the way to the abandoned village.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Bilbul"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-yaen",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "Yaen in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2030/20-Breath_of_Fire_IV_01548.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2030/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ヤエン (Yaen) and two ポップンクローラ (Crawler) in the snow, fought by リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).",
+    "caption": "A ヤエン (Yaen) and two ポップンクローラ (Crawler) in the snow, fought by リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Yaen",
+      "Crawler"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-mud-pup",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41274",
+    "title": "Mud Pup in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/19-Breath_of_Fire_IV_01835.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two ドロシー (Mud Pup) and a バッドコイル (Bad Coil) at the shrine. The picture is partly covered in the source.",
+    "caption": "Two ドロシー (Mud Pup) and a バッドコイル (Bad Coil) at the shrine. The picture is partly covered in the source.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Mud Pup",
+      "Bad Coil"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-bollor",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41274",
+    "title": "Bollor in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/25-Breath_of_Fire_IV_01841.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/",
+    "width": 640,
+    "height": 480,
+    "alt": "ア (Bollor) and ウン (Rollob) at the shrine. Together they use combined magic. The picture is partly covered in the source.",
+    "caption": "ア (Bollor) and ウン (Rollob) at the shrine. Together they use combined magic. The picture is partly covered in the source.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Bollor",
+      "Rollob"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-istalk",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41274",
+    "title": "Istalk in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/7-Breath_of_Fire_IV_01943.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/",
+    "width": 640,
+    "height": 480,
+    "alt": "A めだまタンク (Istalk) gives AP to its companions.",
+    "caption": "A めだまタンク (Istalk) gives AP to its companions.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Istalk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-sepoy",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41274",
+    "title": "Sepoy in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/11-Breath_of_Fire_IV_01947.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/",
+    "width": 640,
+    "height": 480,
+    "alt": "An おちむしゃ (Sepoy) between ア (Bollor) and ウン (Rollob) on the wooden walkways.",
+    "caption": "An おちむしゃ (Sepoy) between ア (Bollor) and ウン (Rollob) on the wooden walkways.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Sepoy",
+      "Bollor",
+      "Rollob"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-krabby",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41274",
+    "title": "Krabby in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/42-Breath_of_Fire_IV_02081.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "A sleeping スイミングラブ (Krabby) on the beach. Its big claw can be knocked off.",
+    "caption": "A sleeping スイミングラブ (Krabby) on the beach. Its big claw can be knocked off.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Krabby"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-mask",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41275",
+    "title": "Mask in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/14-Breath_of_Fire_IV_02002.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two ソリッドシールド (Mask) and a マジックシールド (Mirror) near パブパブ (Pabpab). One answers blows, the other answers magic.",
+    "caption": "Two ソリッドシールド (Mask) and a マジックシールド (Mirror) near パブパブ (Pabpab). One answers blows, the other answers magic.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Mask",
+      "Mirror"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-tar-baby",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41275",
+    "title": "Tar Baby in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/19-Breath_of_Fire_IV_02007.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two マッドタール (Tar Baby) near パブパブ (Pabpab), fought by ニーナ (Nina), アースラ (Ursula) and マスター (Ershin).",
+    "caption": "Two マッドタール (Tar Baby) near パブパブ (Pabpab), fought by ニーナ (Nina), アースラ (Ursula) and マスター (Ershin).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Tar Baby"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-rafresia",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41275",
+    "title": "Rafresia in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/55-Breath_of_Fire_IV_02094.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ラフレシア (Rafresia) with a blinding breath on サルディン島 (Saldine), beside a フレグランス (Fragrans) and a Mirror.",
+    "caption": "A ラフレシア (Rafresia) with a blinding breath on サルディン島 (Saldine), beside a フレグランス (Fragrans) and a Mirror.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Rafresia",
+      "Fragrans",
+      "Mirror"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-mandraga",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41275",
+    "title": "Mandraga in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/56-Breath_of_Fire_IV_02095.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two マンドラゴラ (Mandraga) and two ソリッドシールド (Mask) on サルディン島 (Saldine).",
+    "caption": "Two マンドラゴラ (Mandraga) and two ソリッドシールド (Mask) on サルディン島 (Saldine).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Mandraga",
+      "Mask"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-generatr",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41275",
+    "title": "Generatr in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2041/57-Breath_of_Fire_IV_02209.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2041/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ジェネレータ (Generatr) and two どくキノコ (Sporeon) at the river.",
+    "caption": "A ジェネレータ (Generatr) and two どくキノコ (Sporeon) at the river.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Generatr",
+      "Sporeon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-morph",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "Morph in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/3-Breath_of_Fire_IV_02274.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "A クリエイター (Morph), the spirit of a smith, in front of a huge dinosaur. It leaves parts for armor when it is hit with magic.",
+    "caption": "A クリエイター (Morph), the spirit of a smith, in front of a huge dinosaur. It leaves parts for armor when it is hit with magic.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Morph"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-egg-gang",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "Egg Gang in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/6-Breath_of_Fire_IV_02277.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "A crowd of エッグカンパニー (Egg Gang).",
+    "caption": "A crowd of エッグカンパニー (Egg Gang).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Egg Gang"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-goldgang",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "GoldGang in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/7-Breath_of_Fire_IV_02278.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "The きんのたまご (GoldGang) hide in the crowd of the Egg Gang. A physical attack halves the money.",
+    "caption": "The きんのたまご (GoldGang) hide in the crowd of the Egg Gang. A physical attack halves the money.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "GoldGang",
+      "Egg Gang"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-chopam",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "Chopam in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/4-Breath_of_Fire_IV_02331.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "caption": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Chopam"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-guardian",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "Guardian in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/9-Breath_of_Fire_IV_02336.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "A ガーディアン (Guardian) in the tomb. The screen only says \"1...2...3...\".",
+    "caption": "A ガーディアン (Guardian) in the tomb. The screen only says \"1...2...3...\".",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Guardian"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-morphgoo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "MorphGoo in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/28-Breath_of_Fire_IV_02355.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "Four サイクルグミ (MorphGoo) in the tomb. Their look and skills change over time.",
+    "caption": "Four サイクルグミ (MorphGoo) in the tomb. Their look and skills change over time.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "MorphGoo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-cyclops",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "Cyclops in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/18-Breath_of_Fire_IV_01610.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/",
+    "width": 640,
+    "height": 480,
+    "alt": "A サイクロプス (Cyclops) with its club faces フォウル (Fou-Lu) alone.",
+    "caption": "A サイクロプス (Cyclops) with its club faces フォウル (Fou-Lu) alone.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Cyclops"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-blackgoo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "BlackGoo in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2027/38-Breath_of_Fire_IV_01461.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2027/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two ブラックグミ (BlackGoo). They choose their spells by the weak point of the opponent.",
+    "caption": "Two ブラックグミ (BlackGoo). They choose their spells by the weak point of the opponent.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "BlackGoo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-shadow",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "Shadow in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/26-Breath_of_Fire_IV_01618.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/",
+    "width": 640,
+    "height": 480,
+    "alt": "Three シャドウ (Shadow) in the forest, met by フォウル (Fou-Lu).",
+    "caption": "Three シャドウ (Shadow) in the forest, met by フォウル (Fou-Lu).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Shadow"
+    ],
+    "language": "english"
   }
 ]

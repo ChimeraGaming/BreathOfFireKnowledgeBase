@@ -3444,5 +3444,36 @@
     "evidence": [
       "https://sol-rappy.blogspot.com/2016/06/4-1.html"
     ]
+  },
+  {
+    "id": "bof4-daihouko-monsters",
+    "name": "モンスターデータ (monster data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.monster.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.monster.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese list of 120 entries of ordinary monsters with experience, money, weak points, two items, skills and the place where each one appears.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.monster.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.monster.htm"
+    ]
   }
 ]

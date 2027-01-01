@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.91 - 2027-01-01
+
+- IV now has a page with its ordinary monsters: experience, zenny, weak points, items, skills and places in Japanese, 93 English names and 43 pictures.
+
 ## 0.3.90 - 2027-01-01
 
 - V now has an artwork page with 46 official drawings, early sketches and unused places.
