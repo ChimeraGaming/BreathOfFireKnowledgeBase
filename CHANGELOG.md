@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.97 - 2027-01-01
+
+- Added a third story page for V, from Elyon to the ending, with 37 pictures in Japanese and English.
+- Added three Japanese guides for V and completed the record of the play diary by そるらっぴー.
+
 ## 0.3.96 - 2027-01-01
 
 - Added three moving pictures to the story pages: Ershin and the faerie in IV, and two lines of the opening and the awakening in V.

@@ -1,6 +1,6 @@
 # [52430] The Journey, Part 2: To 中央省庁区 (Centre)
 
-Scenes from the second half of Breath of Fire V: Dragon Quarter that show the same moment in Japanese and English. The Japanese pictures come from the play diary of そるらっぴー, and the English pictures from the playthrough by Scintilla. An SOL scene is an extra scene that appears only after the player has started again with SOL. It gives away the story, but it stops before the last fights and the ending.
+Scenes from the second half of Breath of Fire V: Dragon Quarter that show the same moment in Japanese and English. The Japanese pictures come from the play diary of そるらっぴー, and the English pictures from the playthrough by Scintilla. An SOL scene is an extra scene that appears only after the player has started again with SOL. It gives away the story. The last fights and the ending are in [part 3](journey-3.md).
 
 | Japanese | English |
 | --- | --- |
@@ -732,4 +732,4 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 He offers his key if リュウ (Ryu) can show that he is the right one. A few of the English pictures and the playthrough spell his name in other ways. For the fight see [Bosses](../combat/bosses.md#51215). [そるらっぴー, part 14](https://sol-rappy.blogspot.com/2015/08/5-14.html), [playthrough part 23](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/), [playthrough part 46](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2046/).
 
-[Part 1](journey.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../combat/playing.md) | [Introduction](../index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../combat/playing.md) | [Introduction](../index.md) | [Master index](../master-index.md)

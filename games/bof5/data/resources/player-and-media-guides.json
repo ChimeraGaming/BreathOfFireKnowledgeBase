@@ -1482,7 +1482,7 @@
   },
   {
     "id": "bof5-solrappy-diary",
-    "name": "ブレスオブファイア5 ドラゴンクォーター 1 (play diary, part 1 of 14)",
+    "name": "ブレスオブファイア5 ドラゴンクォーター 1 (play diary, part 1 of 17)",
     "author": "そるらっぴー; そるらっぴーのゲームとRTAブログ",
     "originalUrl": "https://sol-rappy.blogspot.com/2015/08/5-1.html",
     "canonicalUrl": "https://sol-rappy.blogspot.com/2015/08/5-1.html",
@@ -1493,7 +1493,7 @@
     "platforms": [
       "PlayStation 2"
     ],
-    "description": "A Japanese play diary of V in 14 parts with screenshots, and a closing post with the opinion of the author. It tells which scenes appeared only after starting again with SOL and how the bosses were beaten.",
+    "description": "A Japanese play diary of V in 17 parts with screenshots, and a closing post with the opinion of the author. It tells which scenes appeared only after starting again with SOL and how the bosses were beaten.",
     "verification": "partial",
     "status": "Accessible web page",
     "lastUpdate": null,
@@ -1502,14 +1502,14 @@
     "sourceCode": null,
     "documentation": "https://sol-rappy.blogspot.com/2015/08/5-1.html",
     "limitations": [
-      "The address places part 1 in August 2015. The exact day was not read.",
-      "The pictures stop in Centre, before the last fights."
+      "The address places part 1 in August 2015. The exact day was not read."
     ],
     "related": [],
     "verifiedOn": "2027-01-01",
     "evidence": [
       "https://sol-rappy.blogspot.com/2015/08/5-1.html",
-      "https://sol-rappy.blogspot.com/2015/09/5.html"
+      "https://sol-rappy.blogspot.com/2015/09/5.html",
+      "https://sol-rappy.blogspot.com/2015/09/5-17.html"
     ]
   },
   {
@@ -1876,6 +1876,96 @@
     "verifiedOn": "2027-01-01",
     "evidence": [
       "http://akiragoya.sakura.ne.jp/blog/archives/652"
+    ]
+  },
+  {
+    "id": "bof5-guendren-exploring",
+    "name": "ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（探索編）",
+    "author": "クロートー; とりとめのない記録 (Rakuten Blog)",
+    "originalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201103230000/",
+    "canonicalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201103230000/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Japanese advice on exploring in V: how to save item space, which rooms of 共同体 (the Fairy Colony) to build first, and how trading マカ at the bank makes money.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2011-03-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://plaza.rakuten.co.jp/guendren/diary/201103230000/",
+    "limitations": [
+      "The opinion of one player. It was not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://plaza.rakuten.co.jp/guendren/diary/201103230000/"
+    ]
+  },
+  {
+    "id": "bof5-guendren-fighting",
+    "name": "ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（戦闘編）",
+    "author": "クロートー; とりとめのない記録 (Rakuten Blog)",
+    "originalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201103240000/",
+    "canonicalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201103240000/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Japanese advice on fighting in V: the part of each character, who should start with the extra turn, weak points, and how to fill the weapon slots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2011-03-24",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://plaza.rakuten.co.jp/guendren/diary/201103240000/",
+    "limitations": [
+      "The opinion of one player. It was not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://plaza.rakuten.co.jp/guendren/diary/201103240000/"
+    ]
+  },
+  {
+    "id": "bof5-psmk2-strategy",
+    "name": "【PS2】ブレス オブ ファイア V ドラゴンクォーター / 攻略法",
+    "author": "Named contributors; psmk2.net (publication)",
+    "originalUrl": "http://www.psmk2.net/ps2/soft/rpg/breath5/koryaku.html",
+    "canonicalUrl": "http://www.psmk2.net/ps2/soft/rpg/breath5/koryaku.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Japanese reader tips on earning party experience around the fights with ゼノ (Zeno), on beating ドヴァー (Dover), and on the ドラゴンブレイド from the second game on.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://www.psmk2.net/ps2/soft/rpg/breath5/koryaku.html",
+    "limitations": [
+      "These are reader submissions and were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://www.psmk2.net/ps2/soft/rpg/breath5/koryaku.html"
     ]
   }
 ]

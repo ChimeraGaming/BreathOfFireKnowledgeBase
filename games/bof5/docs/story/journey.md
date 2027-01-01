@@ -564,4 +564,4 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 She was made to clean the air, and it is killing her. リュウ (Ryu) decides to take her up to the sky. [そるらっぴー, part 8](https://sol-rappy.blogspot.com/2015/08/5-8.html), [playthrough part 12](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/).
 
-[Part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../combat/playing.md) | [Introduction](../index.md) | [Master index](../master-index.md)
+[Part 2](journey-2.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../combat/playing.md) | [Introduction](../index.md) | [Master index](../master-index.md)

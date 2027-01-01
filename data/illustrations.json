@@ -104878,6 +104878,1077 @@
     "scene": "bof5-journey-jezuit-bet"
   },
   {
+    "id": "bof5-journey-show-nina-sky-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "ニーナに、空を見せてあげてほしい",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEF76hcUPqiLkV7tB_S4n8NmH477okXH-uMAY7ZV35WhtyvLWzPLoiA9HAlc3lLizQ0GzXpKY_alNkLah5-v1hHrXJHBQ1JV6JhC31J0180um2xTNJ_IRQDSFPYuYaRjleqmh3S6I26GfU/s512/BoF5-71.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) asks リン (Lin) on the lift to show ニーナ (Nina) the sky.",
+    "caption": "リュウ (Ryu) asks リン (Lin) on the lift to show ニーナ (Nina) the sky.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-show-nina-sky"
+  },
+  {
+    "id": "bof5-journey-show-nina-sky",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "Ryu asks Lin to show Nina the sky",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/75-077.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu asks Lin on the Geovator to show Nina the sky.",
+    "caption": "Ryu asks Lin on the Geovator to show Nina the sky.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-show-nina-sky"
+  },
+  {
+    "id": "bof5-journey-elyon-nina-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "エリュオン beside ニーナ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUdDxSpz5RCb3jZK5_b3PsEOOQ6EWK0c0QbQBz-IK_hnLQhQUFtUKogOo063Q7KdUhuhnenjXEJUZxXINJavziO0nBYnF4N84C1xcWymViKlFxN-ooIsWY_eynYm5gdneaErHiE1wj_5TS/s512/BoF5-72.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "エリュオン (Elyon) stands beside ニーナ (Nina) and speaks of people who gain wings and bring the sky back to the world.",
+    "caption": "エリュオン (Elyon) stands beside ニーナ (Nina) and speaks of people who gain wings and bring the sky back to the world.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-elyon-nina"
+  },
+  {
+    "id": "bof5-journey-elyon-nina",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "Elyon beside Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/91-095.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Elyon stands beside Nina on the Geovator. She holds her hands to her face.",
+    "caption": "Elyon stands beside Nina on the Geovator. She holds her hands to her face.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elyon",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-elyon-nina"
+  },
+  {
+    "id": "bof5-journey-elyon-name-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "始原の唯人たるこのエリュオンを",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-jc2eW8hIHKcUoBRKr4Ss1phxZKQFeiLqDsbGIWqP35y-4owYNgJkGaa-0ZoTAED_WRWzDFYWm9BpkD5FVHYMkgIAb7oQUEfzXMputGj50Gbwxd98JjX3Mkyn8SAL5kSFM38kr5wY1x5b/s512/BoF5-73.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "エリュオン (Elyon) gives his name to リュウ (Ryu). リン (Lin) aims her gun at him.",
+    "caption": "エリュオン (Elyon) gives his name to リュウ (Ryu). リン (Lin) aims her gun at him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン",
+      "リュウ",
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-elyon-name"
+  },
+  {
+    "id": "bof5-journey-elyon-name",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "Elyon gives his name",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/99-102.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Elyon gives his name to Ryu and says that he is the Origin. Lin aims her gun at him.",
+    "caption": "Elyon gives his name to Ryu and says that he is the Origin. Lin aims her gun at him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elyon",
+      "Ryu",
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-elyon-name"
+  },
+  {
+    "id": "bof5-journey-elyon-opposite-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "そして、お前は私と、対なすもの",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEip1rEnC1MetW5zgzkdTNH-ImIjZJD6Ml15Tqlp16E8P3QY7P17L6qYvnxs7kmdRPMDx8x2K4DzwG2hSOwPth99DI1fK3njtxWdSEO2YNdBzOoAKsaflpkdWMbw7LC2jdZdRZRP_JJ1EilH/s512/BoF5-74.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "エリュオン (Elyon) tells リュウ (Ryu) that he is his counterpart. Two of him stand around リュウ (Ryu).",
+    "caption": "エリュオン (Elyon) tells リュウ (Ryu) that he is his counterpart. Two of him stand around リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-elyon-opposite"
+  },
+  {
+    "id": "bof5-journey-elyon-opposite",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "Elyon and his opposite",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/102-104.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Elyon tells Ryu that he is his opposite. Two of him stand around Ryu.",
+    "caption": "Elyon tells Ryu that he is his opposite. Two of him stand around Ryu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elyon",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-elyon-opposite"
+  },
+  {
+    "id": "bof5-journey-elyon-old-friend-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "ふるき友よ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilZn7FWQcfN6OyDzvzyti4E6woe6BMM-s6OVoyK3BhMfzmaSPn-Vhgb6C8kORaByLzXntYPotblO4Hqc2nX8dUtfOHW4-foPrr1snq9ZxkjdofT1qugJjAuT5XLWhHk3F6jQXdBKMQGI3G/s512/BoF5-75.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "エリュオン (Elyon) calls アジーン (Odjn) his old friend and stands around リュウ (Ryu) in several copies. ニーナ (Nina) and リン (Lin) look on.",
+    "caption": "エリュオン (Elyon) calls アジーン (Odjn) his old friend and stands around リュウ (Ryu) in several copies. ニーナ (Nina) and リン (Lin) look on.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン",
+      "アジーン",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-elyon-old-friend"
+  },
+  {
+    "id": "bof5-journey-elyon-old-friend",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "Elyon speaks to Odjn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/106-108.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Elyon calls Odjn his old friend and stands around Ryu in several copies. Nina and Lin look on.",
+    "caption": "Elyon calls Odjn his old friend and stands around Ryu in several copies. Nina and Lin look on.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elyon",
+      "Odjn",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-elyon-old-friend"
+  },
+  {
+    "id": "bof5-journey-elyon-begins-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "さあ、始めようリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAfuAXmYyVBOzo1jcmThsH96a4YGlzzug4YMmApBJqlrEqwOu55POm_eBtlbU0ZfS0cocb0eqH4OvVW6rYBnSG2LMfmpGzHQ0aDS_yITesp_unkXoKLjMNKAl8WFEbFJ9Xi0aUDBJrAhfk/s512/BoF5-76.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "エリュオン (Elyon) glows red and tells リュウ (Ryu) that it is time to begin.",
+    "caption": "エリュオン (Elyon) glows red and tells リュウ (Ryu) that it is time to begin.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-elyon-begins"
+  },
+  {
+    "id": "bof5-journey-elyon-begins",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "Elyon starts the fight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/112-114.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "Elyon glows red just before the fight and asks Ryu about the little time that he has left.",
+    "caption": "Elyon glows red just before the fight and asks Ryu about the little time that he has left.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elyon"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-elyon-begins"
+  },
+  {
+    "id": "bof5-journey-elyon-beaten-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "あなたは、最初のアジーンの",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyquOBFBAMVXYmPpWgeQgZyvwG_R_o35svg4bRoEQBi0IDHid2NL8a01tPiwGSCS_J07SDr58pa0moegcTZWbSr2K7ZrWxOYZyTTOOMK2cHvNu5O4rgRvGDp2xwZN7eR0k_lweqNcfqCpN/s512/BoF5-77.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "After the fight リュウ (Ryu) understands that エリュオン (Elyon) was the first of アジーン (Odjn). リン (Lin) and ニーナ (Nina) stand behind リュウ (Ryu).",
+    "caption": "After the fight リュウ (Ryu) understands that エリュオン (Elyon) was the first of アジーン (Odjn). リン (Lin) and ニーナ (Nina) stand behind リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-elyon-beaten"
+  },
+  {
+    "id": "bof5-journey-elyon-beaten",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52445",
+    "title": "Elyon is beaten",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/155-157.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 696,
+    "height": 524,
+    "alt": "After the fight Ryu says that he knows Elyon. Lin and Nina stand behind Ryu.",
+    "caption": "After the fight Ryu says that he knows Elyon. Lin and Nina stand behind Ryu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elyon",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-elyon-beaten"
+  },
+  {
+    "id": "bof5-journey-main-gate-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "あの向こうが空",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic1P8gLwQF_85bKGZ5pJaJLC-qDKQ_z_SeG7h7rqUZbvwoQXiY-feGg8kJXxOrch4XQA2_RmvmK3auhYOiARTRil-ho8twAc-m5A77bgU3kzcVyqLEe2XvpSepQ_TQB-kZwfuPnoCgEadm/s512/BoF5-78.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The seal of メインゲート (the main gate) shines above the party. The sky is behind it.",
+    "caption": "The seal of メインゲート (the main gate) shines above the party. The sky is behind it.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "メインゲート"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-main-gate"
+  },
+  {
+    "id": "bof5-journey-main-gate",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "The seal of the main gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/22-019.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 696,
+    "height": 524,
+    "alt": "The seal of the main gate shines above the party. The sky is behind it.",
+    "caption": "The seal of the main gate shines above the party. The sky is behind it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Main gate"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-main-gate"
+  },
+  {
+    "id": "bof5-journey-bosch-returns-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "相棒",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRWWnAevCrXKxFzt0-TQTyohDkzHgmHLOppxvOtb731moXSkLxT3LgeM-KEgbicDdKPwSz_0_n7d4GuHZIkrg_RYu3zC1UNNk8OkM22OlS1aQfkHf9Wl0YXwxva_RSXuqPqlcK9BSUWAPO/s512/BoF5-79.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) comes to メインゲート (the main gate) and calls リュウ (Ryu) his partner.",
+    "caption": "ボッシュ (Bosch) comes to メインゲート (the main gate) and calls リュウ (Ryu) his partner.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "メインゲート"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-returns"
+  },
+  {
+    "id": "bof5-journey-bosch-returns",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "Bosch returns",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/31-028.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch comes to the main gate and calls Ryu his partner.",
+    "caption": "Bosch comes to the main gate and calls Ryu his partner.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Main gate"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-returns"
+  },
+  {
+    "id": "bof5-journey-bosch-ryu-clash-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "ぶつかり合うリュウとボッシュ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijlR6FJcb-YbWb-PWRmGZoKnWmrD5OjKsXFgYQkwjg1lmbvz_Ai0ywFv5nSJIMFp8gxiDiJYTVgPNbzM9E8dB3d3hSsCss8k7MJmonqkCSqKNnxyy0OcBGW84Gbq-PxUfpWrMQpDjjEiDB/s512/BoF5-80.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) and ボッシュ (Bosch) run into each other, each inside the glow of his dragon.",
+    "caption": "リュウ (Ryu) and ボッシュ (Bosch) run into each other, each inside the glow of his dragon.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-ryu-clash"
+  },
+  {
+    "id": "bof5-journey-bosch-ryu-clash",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "Ryu and Bosch clash",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/41-037.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu and Bosch run into each other, each inside the glow of his dragon.",
+    "caption": "Ryu and Bosch run into each other, each inside the glow of his dragon.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-ryu-clash"
+  },
+  {
+    "id": "bof5-journey-bosch-changed-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "さあ、始めようかリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGWQQ7ucSTzjjizdmPM97ftdEDEGRGybmPaiAiwy5XfOcV5JE9L3E2kXLHQrhdCzC8c2CmfPRvpLd2Th1wj9TXyEitTUFVxgRQe0Hm450TD_DfuEYoaFRUQ8ih2mq0tCa7N-vRFbmPJ8rq/s512/BoF5-81.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) has changed his form and calls リュウ (Ryu) to the second half of the fight.",
+    "caption": "ボッシュ (Bosch) has changed his form and calls リュウ (Ryu) to the second half of the fight.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-changed"
+  },
+  {
+    "id": "bof5-journey-bosch-changed",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "Bosch in his changed form",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/80-076.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch has changed his form and calls Ryu to the second half of the fight.",
+    "caption": "Bosch has changed his form and calls Ryu to the second half of the fight.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-changed"
+  },
+  {
+    "id": "bof5-journey-bosch-loses-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "俺は負けるのか、お前に",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqTFS4zQBQCYSYehZYMSYWyw7-OIQONbd18G70jOThffbrV2WcJ4va913hyphenhyphen44joUn8rtrFWvUGvRnBRxW9TfQlRv-FURQ2SBHn5PnnWrLWgCQanSnPYcwyEbiL9kABRmmwbbao3n_rdAnY/s512/BoF5-82.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) is beaten and cannot believe that he loses to リュウ (Ryu).",
+    "caption": "ボッシュ (Bosch) is beaten and cannot believe that he loses to リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-loses"
+  },
+  {
+    "id": "bof5-journey-bosch-loses",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "Bosch loses",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/114-109.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch is beaten and cannot believe that he loses to Ryu.",
+    "caption": "Bosch is beaten and cannot believe that he loses to Ryu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-loses"
+  },
+  {
+    "id": "bof5-journey-bosch-end-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "リュウの腕がボッシュの体を貫く",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg_GvQsJSn1Dap1MDuIhvy_5wbTum4XUmt80pX9W4I_hRMIYNjyM6rmLXcsQICTIOY7oPmqsI9-33TrSh9DWt4qi8rNGbqnwjf3SIfKB1XSvfOnh8r2HvV1gkPWgmTQn9sdOLgKQUiwHgT/s512/BoF5-83.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) in dragon form ends it. His arm goes through the body of ボッシュ (Bosch).",
+    "caption": "リュウ (Ryu) in dragon form ends it. His arm goes through the body of ボッシュ (Bosch).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-end"
+  },
+  {
+    "id": "bof5-journey-bosch-end",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52446",
+    "title": "Ryu ends the fight with Bosch",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/129-124.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu in dragon form ends it and holds Bosch.",
+    "caption": "Ryu in dragon form ends it and holds Bosch.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-end"
+  },
+  {
+    "id": "bof5-journey-chetyre-appears-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52447",
+    "title": "ボッシュの中のドラゴンが姿を現した",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioMY-XipGE0FPmmkSVRBmDG86DwDRCa4_Wj2aXvUJ5GSYbNZqRU3S8R-W5K4GZpTRf9Qa3eg1_94aM8iJfR_xUE7BG5oENmYuOARnnfixHGNsA7WjkeHD83tGjqGo9ElvzAC37cIiNvcMf/s512/BoF5-84.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "チェトレ (Chetyre) rises above リュウ (Ryu). リン (Lin) stands in front on the right.",
+    "caption": "チェトレ (Chetyre) rises above リュウ (Ryu). リン (Lin) stands in front on the right.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "チェトレ",
+      "リュウ",
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-chetyre-appears"
+  },
+  {
+    "id": "bof5-journey-chetyre-appears",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52447",
+    "title": "Chetyre appears",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/142-137.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 696,
+    "height": 524,
+    "alt": "Chetyre rises above Ryu. Lin stands in front on the right.",
+    "caption": "Chetyre rises above Ryu. Lin stands in front on the right.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Chetyre",
+      "Ryu",
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-chetyre-appears"
+  },
+  {
+    "id": "bof5-journey-chetyre-breath-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52447",
+    "title": "チェトレとぶつかり合うリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOK_eZ-liitzT6rlw733ezqyB47a1ZEBUNoGrla2nK2natsyaDhuf51-br4l7qi37EBUt8HmrjwE4jceRde4cjJwd3FuHa6PzHRFSUyvK9rNaK4l6qCQsVJNlECVjoC3NFy_S3bFIeWiAK/s512/BoF5-85.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-17.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.",
+    "caption": "The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "チェトレ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-chetyre-breath"
+  },
+  {
+    "id": "bof5-journey-chetyre-breath",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52447",
+    "title": "The breaths of Chetyre and Ryu meet",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/38-038.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/",
+    "width": 696,
+    "height": 524,
+    "alt": "The breath of Chetyre on the left meets the D-Breath of Ryu on the right. The D-Counter is above them.",
+    "caption": "The breath of Chetyre on the left meets the D-Breath of Ryu on the right. The D-Counter is above them.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Chetyre",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-chetyre-breath"
+  },
+  {
+    "id": "bof5-journey-take-nina-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52448",
+    "title": "ついに空へ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzEbYsdPCaor4hbNYIifvH0o-dTb2ivh1cewvxsn-bvm_5Q_20cbOi1NqNHJe95NgFFCat6EbD0lcOV0uuXXgUWcPgxmXsDr6jHirSi-FJmwvkUM1NIKMGxo08Q4xxITnIMKSWAR0y6Xse/s512/BoF5-86.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-17.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ニーナ (Nina) and リン (Lin) stand in front of リュウ (Ryu) in the light from the open gate.",
+    "caption": "ニーナ (Nina) and リン (Lin) stand in front of リュウ (Ryu) in the light from the open gate.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-take-nina"
+  },
+  {
+    "id": "bof5-journey-take-nina",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52448",
+    "title": "Ryu asks Lin to take Nina outside",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/58-058.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu asks Lin to take Nina outside. Light falls through the open gate.",
+    "caption": "Ryu asks Lin to take Nina outside. Light falls through the open gate.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Lin",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-take-nina"
+  },
+  {
+    "id": "bof5-journey-ryu-tired-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52448",
+    "title": "リュウ and ニーナ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc-Wl5yQa6YieyzgDdKlP5Y-evIaUSIS73ehWcAyfU49pQpoDtk5qxlQtsw3_T4RWYC2WwUt-zr9A6TwLaNkX-U8miaF6PG2HTu_wBrWAdVJ2VKP8zP9aMvtG0JBsL9UZP_RCpobvE_SOj/s512/BoF5-87.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-17.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) sits on the floor and talks to ニーナ (Nina).",
+    "caption": "リュウ (Ryu) sits on the floor and talks to ニーナ (Nina).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-tired"
+  },
+  {
+    "id": "bof5-journey-ryu-tired",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52448",
+    "title": "Ryu stays behind",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/59-059.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu sits on the floor and tells Nina that he is tired.",
+    "caption": "Ryu sits on the floor and tells Nina that he is tired.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-tired"
+  },
+  {
+    "id": "bof5-journey-nina-sky-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52448",
+    "title": "ニーナ under the sky",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWkZHcZ7F3aYc8Ao5N5Rmq4EXuPz5VXDGk9Fsr6E0Y4bxh39lgK9x1b2pVVfkUwYPtKeQdrn_2u10dVGWD75sgur7aUzhZsG_eS8KPf6-_llfOv52h7OXaa-7Db1vI-UtxxyTBxwTOTUO6/s512/BoF5-88.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-17.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ニーナ (Nina) stands on a green field under the open sky.",
+    "caption": "ニーナ (Nina) stands on a green field under the open sky.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-nina-sky"
+  },
+  {
+    "id": "bof5-journey-nina-sky",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52448",
+    "title": "Nina sees the sky",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/117-117.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina stands on a green field under the open sky.",
+    "caption": "Nina stands on a green field under the open sky.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-nina-sky"
+  },
+  {
+    "id": "bof5-journey-congratulations-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-3.md",
+    "section": "52448",
+    "title": "CONGRATULATIONS!",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNWPOxi9ELZXTdxx0OA11yWr1fUeDHW4w0EbQdMijMa-y_9zZ2pt_JjEy1qzMQZ8H767tQePNKEW_Z8DKdsJPtn5iLTF5puGWPZ52kvQazknkdtGifhm7PVAkFnfI0IHJojnfAT4rXF255/s512/BoF5-89.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-17.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The last picture of the diary, with CONGRATULATIONS! and THANK YOU FOR YOUR PLAYING over a dragon.",
+    "caption": "The last picture of the diary, with CONGRATULATIONS! and THANK YOU FOR YOUR PLAYING over a dragon.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ending"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-ryu-reversal",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/skills.md",
