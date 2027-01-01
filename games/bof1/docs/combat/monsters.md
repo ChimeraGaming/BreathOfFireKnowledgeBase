@@ -254,6 +254,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2007/).
 <!-- /illustration:bof1-monster-midget -->
 
+<!-- illustration:bof1-poppo-53618-04-japanese -->
+![ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green Ameblobs in a cave. It is the turn of ギリアム.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/e111bb60efae42bb7520b8e165dcf388.png)
+
+*ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green Ameblobs in a cave. It is the turn of ギリアム.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
+<!-- /illustration:bof1-poppo-53618-04-japanese -->
+
 <!-- illustration:bof1-monster-ameblob -->
 ![Ryu, Nina and Bo fight two Ameblobs in a cave.](https://lparchive.org/Breath-of-Fire/Update%2009/24-018.png)
 

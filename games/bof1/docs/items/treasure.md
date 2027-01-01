@@ -50,6 +50,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
 <!-- /illustration:bof1-find-02-044 -->
 
+<!-- illustration:bof1-poppo-52875-19-japanese -->
+![リュウ (Ryu) searches the dresser in the inn of ナナイ王国 (Nanai), which holds the ぶしんのたましい (S.Ptn).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/17d907b3366d978ba93ee1417de67215.png)
+
+*リュウ (Ryu) searches the dresser in the inn of ナナイ王国 (Nanai), which holds the ぶしんのたましい (S.Ptn).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-poppo-52875-19-japanese -->
+
 <!-- illustration:bof1-find-03-008 -->
 ![Ryu takes the S.Ptn from the dresser in the inn of Nanai, where nobody is left.](https://lparchive.org/Breath-of-Fire/Update%2003/8-006.png)
 
@@ -57,6 +65,22 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
 <!-- /illustration:bof1-find-03-008 -->
+
+<!-- illustration:bof1-poppo-52875-20-japanese -->
+![リュウ (Ryu) stands at two chests in a house in ナナイ王国 (Nanai) at night.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/49d81f050cc4161e064b06ce1034190f.png)
+
+*リュウ (Ryu) stands at two chests in a house in ナナイ王国 (Nanai) at night.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-poppo-52875-20-japanese -->
+
+<!-- illustration:bof1-poppo-52875-22-japanese -->
+![リュウ (Ryu) comes down the stairs into the cave with lava under ナナイ王国 (Nanai). A chest stands on the upper right.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/9c60813c7cd404dd16b398b7094bc64b.png)
+
+*リュウ (Ryu) comes down the stairs into the cave with lava under ナナイ王国 (Nanai). A chest stands on the upper right.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-poppo-52875-22-japanese -->
 
 <!-- illustration:bof1-find-03-025 -->
 ![Ryu takes a B.Stn from a chest amid the lava under Nanai.](https://lparchive.org/Breath-of-Fire/Update%2003/20-018.png)

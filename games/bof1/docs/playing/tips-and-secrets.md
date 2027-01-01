@@ -167,6 +167,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
 <!-- /illustration:bof1-secret-53618-22 -->
 
+<!-- illustration:bof1-poppo-52875-12-japanese -->
+![After the quake in カンタベル (Camlon) the king asks リュウ (Ryu) if the 黒竜族 (Dark Dragons) have woken the だいちのしんでん, the palace of the earth.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/7dd05f81388dc1afc62e6a32be7b2efd.png)
+
+*After the quake in カンタベル (Camlon) the king asks リュウ (Ryu) if the 黒竜族 (Dark Dragons) have woken the だいちのしんでん, the palace of the earth.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
+<!-- /illustration:bof1-poppo-52875-12-japanese -->
+
 <!-- illustration:bof1-secret-02-082 -->
 ![After the quake in Camlon, Ryu hears that the Dark Dragons must have the Quake control.](https://lparchive.org/Breath-of-Fire/Update%2002/56-050.png)
 

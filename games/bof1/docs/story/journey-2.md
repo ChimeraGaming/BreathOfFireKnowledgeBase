@@ -446,6 +446,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2010/).
 <!-- /illustration:bof1-journey-beat -->
 
+<!-- illustration:bof1-poppo-53528-08-japanese -->
+![The heart of the 巨人 (Stone Robot) beats, and the round plates beside ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) now carry them on.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/357b7f92e6e30f5ad40f9ad4120e8a93.png)
+
+*The heart of the 巨人 (Stone Robot) beats, and the round plates beside ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) now carry them on.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
+<!-- /illustration:bof1-poppo-53528-08-japanese -->
+
 <!-- illustration:bof1-journey-order-japanese -->
 ![ニーナ tells the 巨人 (Stone Robot) to take them to the lake.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/72f6bb75fede60ba26471f31af016824.png)
 

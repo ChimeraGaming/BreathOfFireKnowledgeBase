@@ -504,6 +504,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
 <!-- /illustration:bof1-journey-masterdigger -->
 
+<!-- illustration:bof1-poppo-55627-06-japanese -->
+![A merchant in マッカ (Prima) says that some old woman bought a strange claw he had found.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/1cd7e739985c85c32159d6f7ffb3b270.png)
+
+*A merchant in マッカ (Prima) says that some old woman bought a strange claw he had found.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
+<!-- /illustration:bof1-poppo-55627-06-japanese -->
+
 <!-- illustration:bof1-journey-weaponlady-japanese -->
 ![The old woman who collects weapons asks the party to find her somebody with the same hobby.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/32233f65792eeb3b1e44854db18206dd.png)
 
@@ -536,6 +544,38 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
 <!-- /illustration:bof1-journey-weaponman -->
 
+<!-- illustration:bof1-poppo-55627-08-japanese -->
+![The old man who loves weapons says that the list should be in one of the boxes in his house.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/9313d0a57856edf8f07ed156f5ba87c8.png)
+
+*The old man who loves weapons says that the list should be in one of the boxes in his house.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
+<!-- /illustration:bof1-poppo-55627-08-japanese -->
+
+<!-- illustration:bof1-poppo-55627-10-japanese -->
+![The old woman on the island asks the party to take something to the old man, because she wants to show it to him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/133b20a3f5f2dfb100a0ab6c4cc8389f.png)
+
+*The old woman on the island asks the party to take something to the old man, because she wants to show it to him.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
+<!-- /illustration:bof1-poppo-55627-10-japanese -->
+
+<!-- illustration:bof1-poppo-55627-14-japanese -->
+![The old woman is bored when she hears that the thing is no weapon but an item of the 土喰い族 (Mole People).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/04b658e2500b370f7af35b9ad8e13e25.png)
+
+*The old woman is bored when she hears that the thing is no weapon but an item of the 土喰い族 (Mole People).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
+<!-- /illustration:bof1-poppo-55627-14-japanese -->
+
+<!-- illustration:bof1-poppo-55627-16-japanese -->
+![The old man says at night that the thing was the はがんのつめ (I.Claw), an item of the 土喰い族 (Mole People).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4afb0b2f6782bfee7595edde104fc67f.png)
+
+*The old man says at night that the thing was the はがんのつめ (I.Claw), an item of the 土喰い族 (Mole People).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
+<!-- /illustration:bof1-poppo-55627-16-japanese -->
+
 <!-- illustration:bof1-journey-iclaw-japanese -->
 ![The master digger is glad to see the はがんのつめ (I.Claw).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4607d7375650f43da7357d7dabf50c57.png)
 
@@ -552,7 +592,26 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
 <!-- /illustration:bof1-journey-iclaw -->
 
+<!-- illustration:bof1-poppo-55627-22-japanese -->
+![The master digger of グラモール (Gramor) warns モグ (Mogu) that the はがんのつめ (I.Claw) has become very old.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/b5d63308c8d233823e1fd3b05c115031.png)
+
+*The master digger of グラモール (Gramor) warns モグ (Mogu) that the はがんのつめ (I.Claw) has become very old.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
+<!-- /illustration:bof1-poppo-55627-22-japanese -->
+
 The はがんのつめ (I.Claw) is the lost treasure of the 土喰い族 (Mole People). An old woman on a small island bought it. To get it, carry messages between her and the old man who loves weapons too. The claw is old and can be used only once. [diary part 33](https://studiopoppo.jp/poppoblog/game-play/55590/), [diary part 34](https://studiopoppo.jp/poppoblog/game-play/55627/), [playthrough part 44](https://lparchive.org/Breath-of-Fire/Update%2044/).
+
+The steps of the errand, as the diary tells them in part 34:
+
+1. Ask in マッカ (Prima). A merchant sold the strange claw to an old woman.
+2. Visit the old woman on the small island. She wants to meet somebody who loves weapons too.
+3. Go to the old man east of the southern beach of マッカ. The list of his collection is in one of the three boxes in his house. The other two hold やくそう (Herb).
+4. Bring her the list. She gives the party a strange thing for the old man to look at.
+5. He keeps the thing for now and writes her a letter.
+6. Bring her the letter. She loses interest in the thing, but she has a letter for him.
+7. Bring him that letter. He now knows that the thing is the はがんのつめ and gives it back.
+8. Put モグ (Mogu) first and talk to the master digger in グラモール (Gramor). He shows モグ how to use it.
 
 ## [12625] Inside 浮遊要塞 (Obelisk)
 
@@ -836,6 +895,22 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2045/).
 <!-- /illustration:bof1-journey-nowish -->
 
+<!-- illustration:bof1-poppo-55658-11-japanese -->
+![ミリア (Tyr) promises to do anything Ryu says and asks him not to hurt her any more.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/cd63f09794a8688a5884b693b2ab23dd.png)
+
+*ミリア (Tyr) promises to do anything Ryu says and asks him not to hurt her any more.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
+<!-- /illustration:bof1-poppo-55658-11-japanese -->
+
+<!-- illustration:bof1-poppo-55658-14-japanese -->
+![セイラ (Sara) appears behind ミリア (Tyr) and tells Ryu, called あずさ here, to use the さいごのちから (Agni).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/09425b1293c1fafe1358d705e6adf2cc.png)
+
+*セイラ (Sara) appears behind ミリア (Tyr) and tells Ryu, called あずさ here, to use the さいごのちから (Agni).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
+<!-- /illustration:bof1-poppo-55658-14-japanese -->
+
 <!-- illustration:bof1-journey-tyrrage-japanese -->
 ![The さいごのちから (Agni) has hit ミリア (Tyr), and she shows her rage.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/28b82e905cf11f1a35dab2e6ffe4841a.png)
 
@@ -900,7 +975,7 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2045/).
 <!-- /illustration:bof1-journey-birds -->
 
-Use the さいごのちから (Agni) in this fight, because it shows her true shape. Without it ミリア can be beaten too, but then a scene after the credits shows that she is still there. [diary part 35](https://studiopoppo.jp/poppoblog/game-play/55658/), [playthrough part 45](https://lparchive.org/Breath-of-Fire/Update%2045/).
+Use the さいごのちから (Agni) in this fight, because it shows her true shape. Without it ミリア can be beaten too, but then a scene after the credits shows that she is still there. In that case セイラ (Sara) does not say goodbye, and ディース (Bleu) has a line of her own after the fight. [diary part 35](https://studiopoppo.jp/poppoblog/game-play/55658/), [playthrough part 45](https://lparchive.org/Breath-of-Fire/Update%2045/).
 
 ## [12627] The ending
 
@@ -985,6 +1060,30 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2045/).
 <!-- /illustration:bof1-journey-credits -->
+
+<!-- illustration:bof1-poppo-55658-23-japanese -->
+![If ミリア (Tyr) is beaten without the さいごのちから (Agni), ディース (Bleu) says that she seemed stronger when they fought long ago.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/261ef0696a5b9af3e3b95923d4411074.png)
+
+*If ミリア (Tyr) is beaten without the さいごのちから (Agni), ディース (Bleu) says that she seemed stronger when they fought long ago.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
+<!-- /illustration:bof1-poppo-55658-23-japanese -->
+
+<!-- illustration:bof1-poppo-55658-25-japanese -->
+![ミリア (Tyr) is still there after the credits if she was beaten without the さいごのちから (Agni). She cries that scary people are hurting her.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/a978a679feca2dfd10f0f02aac5f6e56.png)
+
+*ミリア (Tyr) is still there after the credits if she was beaten without the さいごのちから (Agni). She cries that scary people are hurting her.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
+<!-- /illustration:bof1-poppo-55658-25-japanese -->
+
+<!-- illustration:bof1-poppo-55658-26-japanese -->
+![The word END appears beside ミリア (Tyr), who was beaten without the さいごのちから (Agni).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4a2bacd9174818de68e38cfd8d74f261.png)
+
+*The word END appears beside ミリア (Tyr), who was beaten without the さいごのちから (Agni).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
+<!-- /illustration:bof1-poppo-55658-26-japanese -->
 
 Then the friends fly home to mend what the war has broken, and part one by one. [diary part 35](https://studiopoppo.jp/poppoblog/game-play/55658/), [playthrough part 45](https://lparchive.org/Breath-of-Fire/Update%2045/).
 

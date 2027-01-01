@@ -8925,6 +8925,34 @@
     "scene": "bof1-journey-beat"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-53528-08-japanese",
+    "file": "games/bof1/docs/story/journey-2.md",
+    "section": "12425",
+    "title": "The way on in the 巨人 (Stone Robot)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/357b7f92e6e30f5ad40f9ad4120e8a93.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53528/",
+    "width": 256,
+    "height": 224,
+    "alt": "The heart of the 巨人 (Stone Robot) beats, and the round plates beside ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) now carry them on.",
+    "caption": "The heart of the 巨人 (Stone Robot) beats, and the round plates beside ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) now carry them on.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "巨人"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-order-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-2.md",
@@ -35514,6 +35542,33 @@
     "scene": "bof1-journey-masterdigger"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55627-06-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12624",
+    "title": "A merchant remembers the strange claw",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/1cd7e739985c85c32159d6f7ffb3b270.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55627/",
+    "width": 256,
+    "height": 224,
+    "alt": "A merchant in マッカ (Prima) says that some old woman bought a strange claw he had found.",
+    "caption": "A merchant in マッカ (Prima) says that some old woman bought a strange claw he had found.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "はがんのつめ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-weaponlady-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-12.md",
@@ -35626,6 +35681,114 @@
     "scene": "bof1-journey-weaponman"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55627-08-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12624",
+    "title": "The list of weapons is in a box",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/9313d0a57856edf8f07ed156f5ba87c8.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55627/",
+    "width": 256,
+    "height": 224,
+    "alt": "The old man who loves weapons says that the list should be in one of the boxes in his house.",
+    "caption": "The old man who loves weapons says that the list should be in one of the boxes in his house.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "はがんのつめ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55627-10-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12624",
+    "title": "The old woman wants something looked at",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/133b20a3f5f2dfb100a0ab6c4cc8389f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55627/",
+    "width": 256,
+    "height": 224,
+    "alt": "The old woman on the island asks the party to take something to the old man, because she wants to show it to him.",
+    "caption": "The old woman on the island asks the party to take something to the old man, because she wants to show it to him.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "はがんのつめ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55627-14-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12624",
+    "title": "The strange thing is not a weapon",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/04b658e2500b370f7af35b9ad8e13e25.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55627/",
+    "width": 256,
+    "height": 224,
+    "alt": "The old woman is bored when she hears that the thing is no weapon but an item of the 土喰い族 (Mole People).",
+    "caption": "The old woman is bored when she hears that the thing is no weapon but an item of the 土喰い族 (Mole People).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "はがんのつめ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55627-16-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12624",
+    "title": "The old man knows the はがんのつめ (I.Claw)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4afb0b2f6782bfee7595edde104fc67f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55627/",
+    "width": 256,
+    "height": 224,
+    "alt": "The old man says at night that the thing was the はがんのつめ (I.Claw), an item of the 土喰い族 (Mole People).",
+    "caption": "The old man says at night that the thing was the はがんのつめ (I.Claw), an item of the 土喰い族 (Mole People).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "はがんのつめ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-iclaw-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-12.md",
@@ -35682,6 +35845,33 @@
     ],
     "language": "english",
     "scene": "bof1-journey-iclaw"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55627-22-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12624",
+    "title": "The はがんのつめ (I.Claw) is old",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/b5d63308c8d233823e1fd3b05c115031.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55627/",
+    "width": 256,
+    "height": 224,
+    "alt": "The master digger of グラモール (Gramor) warns モグ (Mogu) that the はがんのつめ (I.Claw) has become very old.",
+    "caption": "The master digger of グラモール (Gramor) warns モグ (Mogu) that the はがんのつめ (I.Claw) has become very old.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "はがんのつめ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-digobelisk-japanese",
@@ -36663,6 +36853,60 @@
     "scene": "bof1-journey-nowish"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55658-11-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12626",
+    "title": "ミリア (Tyr) begs",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/cd63f09794a8688a5884b693b2ab23dd.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55658/",
+    "width": 256,
+    "height": 224,
+    "alt": "ミリア (Tyr) promises to do anything Ryu says and asks him not to hurt her any more.",
+    "caption": "ミリア (Tyr) promises to do anything Ryu says and asks him not to hurt her any more.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55658-14-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12626",
+    "title": "セイラ (Sara) warns Ryu",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/09425b1293c1fafe1358d705e6adf2cc.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55658/",
+    "width": 256,
+    "height": 224,
+    "alt": "セイラ (Sara) appears behind ミリア (Tyr) and tells Ryu, called あずさ here, to use the さいごのちから (Agni).",
+    "caption": "セイラ (Sara) appears behind ミリア (Tyr) and tells Ryu, called あずさ here, to use the さいごのちから (Agni).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "セイラ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-tyrrage-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-12.md",
@@ -37175,6 +37419,86 @@
     ],
     "language": "english",
     "scene": "bof1-journey-credits"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55658-23-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12627",
+    "title": "ディース (Bleu) after the fight without the さいごのちから (Agni)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/261ef0696a5b9af3e3b95923d4411074.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55658/",
+    "width": 256,
+    "height": 224,
+    "alt": "If ミリア (Tyr) is beaten without the さいごのちから (Agni), ディース (Bleu) says that she seemed stronger when they fought long ago.",
+    "caption": "If ミリア (Tyr) is beaten without the さいごのちから (Agni), ディース (Bleu) says that she seemed stronger when they fought long ago.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ディース"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55658-25-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12627",
+    "title": "ミリア (Tyr) after the credits",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/a978a679feca2dfd10f0f02aac5f6e56.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55658/",
+    "width": 256,
+    "height": 224,
+    "alt": "ミリア (Tyr) is still there after the credits if she was beaten without the さいごのちから (Agni). She cries that scary people are hurting her.",
+    "caption": "ミリア (Tyr) is still there after the credits if she was beaten without the さいごのちから (Agni). She cries that scary people are hurting her.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-55658-26-japanese",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12627",
+    "title": "The other END screen",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4a2bacd9174818de68e38cfd8d74f261.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55658/",
+    "width": 256,
+    "height": 224,
+    "alt": "The word END appears beside ミリア (Tyr), who was beaten without the さいごのちから (Agni).",
+    "caption": "The word END appears beside ミリア (Tyr), who was beaten without the さいごのちから (Agni).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-art-party",
@@ -39951,6 +40275,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-53618-04-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Three Ameblobs",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/e111bb60efae42bb7520b8e165dcf388.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53618/",
+    "width": 256,
+    "height": 224,
+    "alt": "ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green Ameblobs in a cave. It is the turn of ギリアム.",
+    "caption": "ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green Ameblobs in a cave. It is the turn of ギリアム.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ameblob"
+    ],
+    "language": "japanese",
+    "scene": "bof1-monster-ameblob"
+  },
+  {
     "id": "bof1-monster-ameblob",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -39975,7 +40328,8 @@
     "subjects": [
       "Ameblob"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-monster-ameblob"
   },
   {
     "id": "bof1-monster-mage",
@@ -41294,6 +41648,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-52875-19-japanese",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "The dresser in the inn of ナナイ王国 (Nanai)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/17d907b3366d978ba93ee1417de67215.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52875/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) searches the dresser in the inn of ナナイ王国 (Nanai), which holds the ぶしんのたましい (S.Ptn).",
+    "caption": "リュウ (Ryu) searches the dresser in the inn of ナナイ王国 (Nanai), which holds the ぶしんのたましい (S.Ptn).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ぶしんのたましい"
+    ],
+    "language": "japanese",
+    "scene": "bof1-find-03-008"
+  },
+  {
     "id": "bof1-find-03-008",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/treasure.md",
@@ -41318,7 +41701,64 @@
     "subjects": [
       "S.Ptn"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-find-03-008"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-52875-20-japanese",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "Two chests in a house in ナナイ王国 (Nanai)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/49d81f050cc4161e064b06ce1034190f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52875/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) stands at two chests in a house in ナナイ王国 (Nanai) at night.",
+    "caption": "リュウ (Ryu) stands at two chests in a house in ナナイ王国 (Nanai) at night.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ナナイ王国"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-52875-22-japanese",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "A chest beyond the lava under ナナイ王国 (Nanai)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/9c60813c7cd404dd16b398b7094bc64b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52875/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) comes down the stairs into the cave with lava under ナナイ王国 (Nanai). A chest stands on the upper right.",
+    "caption": "リュウ (Ryu) comes down the stairs into the cave with lava under ナナイ王国 (Nanai). A chest stands on the upper right.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ナナイ王国"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-find-03-025",
@@ -44271,6 +44711,35 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-52875-12-japanese",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12326",
+    "title": "The king after the quake in カンタベル (Camlon)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/7dd05f81388dc1afc62e6a32be7b2efd.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52875/",
+    "width": 256,
+    "height": 224,
+    "alt": "After the quake in カンタベル (Camlon) the king asks リュウ (Ryu) if the 黒竜族 (Dark Dragons) have woken the だいちのしんでん, the palace of the earth.",
+    "caption": "After the quake in カンタベル (Camlon) the king asks リュウ (Ryu) if the 黒竜族 (Dark Dragons) have woken the だいちのしんでん, the palace of the earth.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "カンタベル"
+    ],
+    "language": "japanese",
+    "scene": "bof1-secret-02-082"
+  },
+  {
     "id": "bof1-secret-02-082",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/tips-and-secrets.md",
@@ -44294,7 +44763,8 @@
     "subjects": [
       "The Quake control"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-secret-02-082"
   },
   {
     "id": "bof1-journey-market-in-11311-japanese",

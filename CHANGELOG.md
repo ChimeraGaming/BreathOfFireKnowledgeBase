@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.128 - 2027-01-01
+
+- Added 17 Japanese pictures to Breath of Fire: the errand for the I.Claw, the scene after the credits, Ameblobs and the chests of Nanai.
+- Added the steps of the errand for the I.Claw.
+
 ## 0.3.127 - 2027-01-01
 
 - Added 14 Japanese pictures to Breath of Fire: the burning village, the legend of the goddess, the menus and the values of Ryu.
