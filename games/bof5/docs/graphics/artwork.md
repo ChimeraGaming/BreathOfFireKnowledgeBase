@@ -2,7 +2,7 @@
 
 Official drawings and early sketches for Breath of Fire V: Dragon Quarter. Scintilla collected them as bonus art at the end of the playthrough parts at the Let's Play Archive. The source does not say in which book they were printed. Some pictures give away the story.
 
-Contents: [the party](#51061), [Rangers, トリニティ (Trinity) and others](#51062), [the Regents](#51063), [dragons and fights](#51064), [early sketches and unused places](#51065).
+Contents: [the party](#51061), [Rangers, トリニティ (Trinity) and others](#51062), [the Regents](#51063), [dragons and fights](#51064), [early sketches and unused places](#51065), [the early Nina](#51066).
 
 ## [51061] The party
 
@@ -437,5 +437,47 @@ Early designs of the characters were printed in the official design book, ブレ
 Dyyroth21 posted a color page of Lin's designs on the Reddit board r/breathoffire under the title "Lin early concept art in Dragon Quarter". The page has the heading "Chapter 1 CHARACTER" and the note リン初期設定画 (early designs of Lin). It shows her with long black hair, in a veil, with goggles and with a tail, and also her brooch and her gun. The post does not name the book in the part we saw, but the heading fits the first chapter of the design book.
 
 The playthrough adds three remarks: ボッシュ (Bosch) seems to have been planned as a dog-man, like ボッシュ (Bow) in [Breath of Fire II](../../../bof2/docs/index.md); リュウ (Ryu) was going to have an animal as a pet at some point; and the tall castle is probably from very early, before the game moved to a science fiction world. These are the remarks of the player, not statements by Capcom. Pictures from playthrough parts [9](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/), [19](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2019/), [20](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/), [23](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2023/), [31](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2031/), [35](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2035/), [36](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2036/), [38](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2038/), [39](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2039/), [41](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2041/), [42](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2042/).
+
+
+## [51066] The early Nina
+
+ニーナ (Nina) changed a lot before the game was done. [Dragnier](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/) shows some of the steps.
+
+<!-- illustration:bof5-art-nina-concept-red -->
+![An early ニーナ (Nina) with red wings, a dark collar, heavy rings on one wrist and one ankle, and bandages on an arm and a leg.](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-5.png)
+
+*An early ニーナ (Nina) with red wings, a dark collar, heavy rings on one wrist and one ankle, and bandages on an arm and a leg.*
+
+Concept artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/).
+<!-- /illustration:bof5-art-nina-concept-red -->
+
+<!-- illustration:bof5-art-nina-concept-pet -->
+![An early ニーナ (Nina) in a white dress, with dark red wings. A small orange animal sits on her head.](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-1.png)
+
+*An early ニーナ (Nina) in a white dress, with dark red wings. A small orange animal sits on her head.*
+
+Concept artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/).
+<!-- /illustration:bof5-art-nina-concept-pet -->
+
+<!-- illustration:bof5-art-nina-concept-black -->
+![An early ニーナ (Nina) with black wings and an orange dress with a pattern.](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-7.png)
+
+*An early ニーナ (Nina) with black wings and an orange dress with a pattern.*
+
+Concept artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/).
+<!-- /illustration:bof5-art-nina-concept-black -->
+
+<!-- illustration:bof5-art-nina-concept-black-above -->
+![The same early ニーナ (Nina) with black wings, seen from above.](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-6.png)
+
+*The same early ニーナ (Nina) with black wings, seen from above.*
+
+Concept artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/).
+<!-- /illustration:bof5-art-nina-concept-black-above -->
+
+- The first designs were close to the Nina of the older games: cheerful, lively and strong-willed.
+- As the story took shape, Nina became a frail girl.
+- At one point Nina had black wings, as in [Breath of Fire II](../../../bof2/docs/assets/artwork.md#21018).
+- Nina is usually the one who talks, and リュウ (Ryu) the one who is silent. In this game it is the other way round.
 
 [Graphics and model drawing](index.md) | [The journey](../story/journey.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

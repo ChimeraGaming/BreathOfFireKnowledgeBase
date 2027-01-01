@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.174 - 2027-01-01
+
+- Breath of Fire V: four early designs of Nina.
+- Breath of Fire II: an official sketch of Katt and drawings from the Japanese manual.
+
 ## 0.3.173 - 2027-01-01
 
 - Breath of Fire IV: a page on the differences between Japan and the West, PlayStation and PC, with pictures side by side.

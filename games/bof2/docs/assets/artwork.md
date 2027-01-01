@@ -2,7 +2,7 @@
 
 Drawings of the heroes, villains, dragons, shamans and monsters of Breath of Fire II, and the new pictures of the Game Boy Advance version. They were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The last pictures are story spoilers.
 
-Contents: [heroes](#21011), [other characters](#21012), [dragons](#21013), [shamans and joined forms](#21014), [monsters and bosses](#21015), [Game Boy Advance version](#21016), [larger pictures](#21017).
+Contents: [heroes](#21011), [other characters](#21012), [dragons](#21013), [shamans and joined forms](#21014), [monsters and bosses](#21015), [Game Boy Advance version](#21016), [larger pictures](#21017), [a sketch and drawings from the manual](#21018).
 
 ## [21011] The heroes
 
@@ -419,5 +419,40 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 <!-- /illustration:bof2-art-cover -->
 
 Covers and release dates are on [Game versions](../releases/index.md). [playthrough part 49](https://lparchive.org/Breath-of-Fire-II/Update%2049/).
+
+
+## [21018] A sketch and drawings from the manual
+
+Dragnier has an official sketch of [リンプー (Katt)](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/) and drawings from the Japanese manual.
+
+<!-- illustration:bof2-art-katt-sketch -->
+![A pencil sketch of リンプー (Katt) with her staff across her shoulders. It has the pose of the finished drawing.](https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Rinpoo-Character-Sketch.png)
+
+*A pencil sketch of リンプー (Katt) with her staff across her shoulders. It has the pose of the finished drawing.*
+
+Official sketch on Dragnier; the page does not say where it was first printed. Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/).
+<!-- /illustration:bof2-art-katt-sketch -->
+
+<!-- illustration:bof2-art-katt-manual -->
+![A small リンプー (Katt) breaks a rock with her staff, as she can on the map.](https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Instruction-Manual-Illustration.png)
+
+*A small リンプー (Katt) breaks a rock with her staff, as she can on the map.*
+
+Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwork); unknown artist; Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/).
+<!-- /illustration:bof2-art-katt-manual -->
+
+<!-- illustration:bof2-art-nina-manual -->
+![ニーナ (Nina) casts パドラーム (Fireball) at two monsters.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-II-Shimei-no-Ko-SFC-Nina-Padoraamu-Fireball-Illustration-Instruction-Manual.png)
+
+*ニーナ (Nina) casts パドラーム (Fireball) at two monsters.*
+
+Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwork); unknown artist; Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/).
+<!-- /illustration:bof2-art-nina-manual -->
+
+- リンプー (Katt) goes back in part to a girl in the manga ウルフガイ (WolfGuy) of 1970. The girl is called フースー and can turn into a tiger.
+- Katt learns three strong spells early but has too little AP for them. The writer Makoto Ikehara explained that Katt admires wisdom and wants to be like ニーナ (Nina).
+- The credits call her Rinpoo Chuan. The second word is a playful form of ちゃん.
+- This [ニーナ (Nina)](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/) is the first one that Tatsuya Yoshikawa designed from the start. Only the belt buckle, the boots and the sleeves changed much on the way.
+- Her wings are called black but are drawn purple.
 
 [Graphics and assets](index.md) | [Bosses](../playing/bosses.md) | [Shaman Union Calculations](../combat/shaman-union.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

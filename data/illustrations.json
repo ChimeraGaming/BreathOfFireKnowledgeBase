@@ -160412,5 +160412,196 @@
     ],
     "language": "english",
     "scene": "bof4-diff-launcher"
+  },
+  {
+    "id": "bof5-art-nina-concept-red",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51066",
+    "title": "Early Nina with red wings",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-5.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/",
+    "width": 705,
+    "height": 1155,
+    "alt": "An early ニーナ (Nina) with red wings, a dark collar, heavy rings on one wrist and one ankle, and bandages on an arm and a leg.",
+    "caption": "An early ニーナ (Nina) with red wings, a dark collar, heavy rings on one wrist and one ankle, and bandages on an arm and a leg.",
+    "version": "Concept artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-nina-concept-pet",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51066",
+    "title": "Early Nina with a small animal",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/",
+    "width": 857,
+    "height": 1200,
+    "alt": "An early ニーナ (Nina) in a white dress, with dark red wings. A small orange animal sits on her head.",
+    "caption": "An early ニーナ (Nina) in a white dress, with dark red wings. A small orange animal sits on her head.",
+    "version": "Concept artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-nina-concept-black",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51066",
+    "title": "Early Nina with black wings",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-7.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/",
+    "width": 971,
+    "height": 1336,
+    "alt": "An early ニーナ (Nina) with black wings and an orange dress with a pattern.",
+    "caption": "An early ニーナ (Nina) with black wings and an orange dress with a pattern.",
+    "version": "Concept artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-nina-concept-black-above",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51066",
+    "title": "Early Nina seen from above",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-V-Dragon-Quarter-PS2-Nina-Character-Concept-Artwork-6.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-characters/nina-breath-of-fire-v-dragon-quarter/",
+    "width": 857,
+    "height": 1200,
+    "alt": "The same early ニーナ (Nina) with black wings, seen from above.",
+    "caption": "The same early ニーナ (Nina) with black wings, seen from above.",
+    "version": "Concept artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-katt-sketch",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Sketch of Katt",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Rinpoo-Character-Sketch.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/",
+    "width": 1854,
+    "height": 2194,
+    "alt": "A pencil sketch of リンプー (Katt) with her staff across her shoulders. It has the pose of the finished drawing.",
+    "caption": "A pencil sketch of リンプー (Katt) with her staff across her shoulders. It has the pose of the finished drawing.",
+    "version": "Official sketch on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Tatsuya Yoshikawa (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リンプー",
+      "Katt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-katt-manual",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Katt breaks a rock",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Instruction-Manual-Illustration.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/",
+    "width": 198,
+    "height": 159,
+    "alt": "A small リンプー (Katt) breaks a rock with her staff, as she can on the map.",
+    "caption": "A small リンプー (Katt) breaks a rock with her staff, as she can on the map.",
+    "version": "Drawing from the Japanese Super Famicom manual, named by Dragnier",
+    "credit": "Capcom (artwork); unknown artist; Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リンプー",
+      "Katt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-nina-manual",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Nina casts Fireball",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-II-Shimei-no-Ko-SFC-Nina-Padoraamu-Fireball-Illustration-Instruction-Manual.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/",
+    "width": 978,
+    "height": 773,
+    "alt": "ニーナ (Nina) casts パドラーム (Fireball) at two monsters.",
+    "caption": "ニーナ (Nina) casts パドラーム (Fireball) at two monsters.",
+    "version": "Drawing from the Japanese Super Famicom manual, named by Dragnier",
+    "credit": "Capcom (artwork); unknown artist; Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina",
+      "パドラーム",
+      "Fireball"
+    ],
+    "language": "none"
   }
 ]
