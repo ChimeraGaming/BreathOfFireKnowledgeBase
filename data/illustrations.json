@@ -58789,6 +58789,3125 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-monster-03-006",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "E.Sludge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/6-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An E.Sludge near HomeTown.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "E.Sludge"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-42-045",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Fastman",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2042/30-Breath_of_Fire_II_%28USA%29024.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2042/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Fastmen inside the whale. Their strong attack takes the HP down to 1 or 2.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Fastman"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-03-052",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Leech",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/35-Breath_of_Fire_II_%28USA%29031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Four Leeches inside Mt. Fubi.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Leech"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-03-002",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Gonghead",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/2-Breath_of_Fire_II_%28USA%29001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Gonghead near HomeTown, the first enemy that Ryu and Bow meet.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gonghead"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-03-045",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "S.Goblin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/31-Breath_of_Fire_II_%28USA%29027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three S.Goblins on Mt. Fubi.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "S.Goblin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-03-051",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Widow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/34-Breath_of_Fire_II_%28USA%29030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Widows inside Mt. Fubi. They can poison a member.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Widow"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-03-053",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Corpse",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/36-Breath_of_Fire_II_%28USA%29032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Corpses inside Mt. Fubi. Each of their attacks is a critical hit or a miss.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Corpse"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-07-058",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Tsi.Fly",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2007/33-Breath_of_Fire_II_%28USA%29029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2007/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Tsi.Flies on the way from HomeTown to Coursair.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Tsi.Fly"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-07-059",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Biruburu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2007/34-Breath_of_Fire_II_%28USA%29030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2007/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Biruburus on the way from HomeTown to Coursair.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Biruburu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-07-060",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Eaterman",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2007/35-Breath_of_Fire_II_%28USA%29031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2007/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Eatermen on the way from HomeTown to Coursair. Their breath puts the party to sleep.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Eaterman"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-08-030",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Harpy",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2008/20-Breath_of_Fire_II_%28USA%29017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2008/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Harpy in the woods where Baba lives. She can heal herself.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Harpy"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-07-057",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Devilkid",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2007/32-Breath_of_Fire_II_%28USA%29028.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2007/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Devilkid on the way from HomeTown to Coursair.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Devilkid"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-11-062",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Bloodskr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2011/36-Breath_of_Fire_II_%28USA%29030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2011/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Bloodskr in the hideout of Joker.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Bloodskr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-08-033",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Docaden",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2008/23-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2008/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Docaden in the woods where Baba lives. The playthrough calls it a Trent.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Docaden"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-11-064",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Willowsp",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2011/38-Breath_of_Fire_II_%28USA%29032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2011/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Willowsps in the hideout of Joker.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Willowsp"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-15-025",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "K.Goblin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2015/16-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2015/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two K.Goblins near Windia.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "K.Goblin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-11-063",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Ghoul",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2011/37-Breath_of_Fire_II_%28USA%29031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2011/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Ghouls in the hideout of Joker.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ghoul"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-15-026",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Dethpede",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2015/17-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2015/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Dethpede near Windia. The playthrough calls it a Poison Mover.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Dethpede"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-004",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "H.Fly",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/4-Breath_of_Fire_II_%28USA%29002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An H.Fly on the way to the Witch's Tower. The playthrough calls it a Beelzebub.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "H.Fly"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-60-031",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Hemoglod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2060/21-Breath_of_Fire_II_%28USA%29015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2060/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Hemoglods inside the queen of Tunlan.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Hemoglod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-13-095",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "D.Fly",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2013/57-Breath_of_Fire_II_%28USA%29047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2013/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two D.Flies near Windia. They can attack twice in one turn.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "D.Fly"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-13-094",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "W.Bear",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2013/56-Breath_of_Fire_II_%28USA%29046.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2013/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two W.Bears near Windia. The playthrough calls them Helbulls.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "W.Bear"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-15-024",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Kimoto",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2015/15-Breath_of_Fire_II_%28USA%29011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2015/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Kimotos near Windia. The playthrough calls them Lizardmen.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Kimoto"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-027",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "M.Mummy",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/22-Breath_of_Fire_II_%28USA%29016.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An M.Mummy in the Witch's Tower.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "M.Mummy"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-041",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Monoped",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/29-Breath_of_Fire_II_%28USA%29023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Monoped in the Witch's Tower. The playthrough calls it a Fachen.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Monoped"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-13-096",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Sniphead",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2013/58-Breath_of_Fire_II_%28USA%29048.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2013/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Sniphead near Windia.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Sniphead"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-040",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Ogre",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/28-Breath_of_Fire_II_%28USA%29022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Ogres in the Witch's Tower.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ogre"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-08-031",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Bugbear",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2008/21-Breath_of_Fire_II_%28USA%29018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2008/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Bugbear in the woods where Baba lives.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Bugbear"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-31-076",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Arachnod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2031/45-Breath_of_Fire_II_%28USA%29038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2031/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An Arachnod below SimaFort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Arachnod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-006",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Stamen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/6-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Stamen on the way to the Witch's Tower.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Stamen"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-41-031",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "J.Fish",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2041/17-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2041/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A J.Fish near Whale Cape.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "J.Fish"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-070",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Seenates",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/51-Breath_of_Fire_II_%28USA%29045.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Six Seenates in the Witch's Tower. The playthrough calls them Acorn Knights.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Seenates"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-32-034",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Poltrgst",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2032/27-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2032/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Poltrgsts below SimaFort. They can take AP away.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Poltrgst"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-31-075",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "Mimic",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2031/44-Breath_of_Fire_II_%28USA%29037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2031/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Mimics below SimaFort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Mimic"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-42-046",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "V.Head",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2042/31-Breath_of_Fire_II_%28USA%29025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2042/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two V.Heads inside the whale.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "V.Head"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-51-010",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "C.Sludge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2051/8-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2051/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A C.Sludge among Pollens on the way to Highfort. It often runs away.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "C.Sludge"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-47-004",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Sireen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/4-Breath_of_Fire_II_%28USA%29002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Sireens in the cave of the Uparupas.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Sireen"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-51-009",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "DinaFung",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2051/7-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2051/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A DinaFung and Pollens on the way to Highfort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "DinaFung"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-41-032",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Catfish",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2041/18-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2041/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Catfish near Whale Cape.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Catfish"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-47-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Stinger",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/5-Breath_of_Fire_II_%28USA%29003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Stinger in the cave of the Uparupas.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Stinger"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-42-047",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "G.Shaker",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2042/32-Breath_of_Fire_II_%28USA%29026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2042/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A G.Shaker inside the whale.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "G.Shaker"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-007",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Pollen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/7-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Pollen on the way to the Witch's Tower. The playthrough calls it a Bomb Seed.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Pollen"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-47-006",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Aruban",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/6-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Arubans in the cave of the Uparupas. The playthrough calls them Fallen Elves.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Aruban"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-51-011",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Basilisk",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2051/9-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2051/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Basilisks on the way to Highfort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Basilisk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-42-044",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Cuttlecb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2042/29-Breath_of_Fire_II_%28USA%29023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2042/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Cuttlecbs inside the whale.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Cuttlecb"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-jp56",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "シザーヘルム",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/14/pu2014/1a/2e/p/o0360024013079794833.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930989422.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "Three シザーヘルム (H.Crab). The writer of this diary trains near くじら岬 (Whale Cape).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記08_くじらベルを鳴らしました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "シザーヘルム"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-hcrab"
+  },
+  {
+    "id": "bof2-monster-41-030",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "H.Crab",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2041/16-Breath_of_Fire_II_%28USA%29011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2041/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An H.Crab near Whale Cape.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "H.Crab"
+    ],
+    "language": "english",
+    "scene": "bof2-monster-hcrab"
+  },
+  {
+    "id": "bof2-monster-53-016",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Pharaoh",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/15-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Sten, alone in Highfort, faces a Pharaoh.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Pharaoh"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-60-026",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Pepshun",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2060/16-Breath_of_Fire_II_%28USA%29010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2060/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Pepshun inside the queen of Tunlan.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Pepshun"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-71-003",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Barucuda",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2071/3-Breath_of_Fire_II_%28USA%29002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2071/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Barucudas below Windia Castle. The playthrough calls them Valkyries.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Barucuda"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-57-055",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Venusfly",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2057/36-Breath_of_Fire_II_%28USA%29031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2057/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Venusflies on Mt. Maori.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Venusfly"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-50-027",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "C.Bear",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2050/27-Breath_of_Fire_II_%28USA%29026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2050/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A C.Bear in the forest where Spar leads the party.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "C.Bear"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-57-054",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Ganga",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2057/35-Breath_of_Fire_II_%28USA%29030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2057/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Gangas on Mt. Maori.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ganga"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-60-027",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Ryusight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2060/17-Breath_of_Fire_II_%28USA%29011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2060/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Ryusights and two Hemoglods inside the queen of Tunlan.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ryusight"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-57-056",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Banbhand",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2057/37-Breath_of_Fire_II_%28USA%29032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2057/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Banbhands on Mt. Maori. They can turn members into zombies.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Banbhand"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-71-004",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22343",
+    "title": "Gargoyle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2071/4-Breath_of_Fire_II_%28USA%29003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2071/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Gargoyle below Windia Castle.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gargoyle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-63-007",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Jacky",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/7-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Six Jackys in the tower in the memory of the tree. Physical attacks do little to them.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Jacky"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-62-015",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Rapider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2062/13-Breath_of_Fire_II_%28USA%29009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2062/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Rapiders in the memory of the tree.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Rapider"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-63-006",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "RoadSlug",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/6-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A RoadSlug in the tower in the memory of the tree.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "RoadSlug"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-22-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "S.Idol",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/5-Breath_of_Fire_II_%28USA%29003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An S.Idol on the way to the Witch's Tower. The playthrough calls it a Stone Face.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "S.Idol"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-63-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "P.Eater",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2063/5-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2063/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two P.Eaters in the tower in the memory of the tree.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "P.Eater"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-60-041",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Fatty",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2060/31-Breath_of_Fire_II_%28USA%29027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2060/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Fatties inside the queen of Tunlan. Each gives 1,600 experience.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Fatty"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-71-002",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "R.Guard",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2071/2-Breath_of_Fire_II_%28USA%29001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2071/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two R.Guards and a RoadSlug below Windia Castle.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "R.Guard"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-67-011",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Gallop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2067/9-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2067/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Gallop on the southern continent.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gallop"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-57-057",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Atlas",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2057/38-Breath_of_Fire_II_%28USA%29033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2057/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Atlases on Mt. Maori. Each of their hits is a critical hit.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Atlas"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-53-017",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "D.Brnger",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/16-Breath_of_Fire_II_%28USA%29014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Sten, alone in Highfort, faces a D.Brnger, a rider who appears seldom.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "D.Brnger"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-67-003",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "B.Ogre",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2067/3-Breath_of_Fire_II_%28USA%29002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2067/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two B.Ogres where the fog was, on the way to the southern continent.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "B.Ogre"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-76-008",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Anubus",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/8-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Anubuses in the Thieves' Tomb.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Anubus"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-76-010",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Sheef",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/10-Breath_of_Fire_II_%28USA%29008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Sheefs in the Thieves' Tomb. The playthrough calls them Zombie Thieves.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Sheef"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-jp68",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "アムドキャンサー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/6b/2a/p/o0360024013087347968.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "Three アムドキャンサー (Cancer) have beaten the party near the hideout of ディース (Bleu).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "アムドキャンサー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-monster-67-012",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Tri.eye",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2067/10-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2067/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Tri.eyes on the southern continent. They take HP away and heal themselves.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Tri.eye"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-75-061",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Titong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2075/28-Breath_of_Fire_II_%28USA%29022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2075/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Titongs in the caves below Evrai.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Titong"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-75-062",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "Dinabehm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2075/29-Breath_of_Fire_II_%28USA%29023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2075/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Dinabehms in the caves below Evrai.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Dinabehm"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-76-009",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "Kiyhood",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2076/9-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2076/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Kiyhoods in the Thieves' Tomb. The playthrough calls them Grubwyrms.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Kiyhood"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-67-013",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "M.Golem",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2067/11-Breath_of_Fire_II_%28USA%29008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2067/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An M.Golem on the southern continent.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "M.Golem"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-77-102",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "Maindstr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2077/51-Breath_of_Fire_II_%28USA%29043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2077/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Maindstr in the tunnel below Bando.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Maindstr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-82-003",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "Assasin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2082/3-Breath_of_Fire_II_%28USA%29002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2082/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Assasins in St. Eva Church.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Assasin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-82-004",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "D.Crsdr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2082/4-Breath_of_Fire_II_%28USA%29003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2082/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A D.Crsdr in St. Eva Church.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "D.Crsdr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-77-099",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "Lyverma",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2077/48-Breath_of_Fire_II_%28USA%29040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2077/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Lyverma and two D.Spirits in the tunnel below Bando.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Lyverma"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-50-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "Chorking",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2050/5-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2050/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Chorking on the island of giant monsters. Physical attacks do only 1 damage to it.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Chorking"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-jp109",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "アトミックグミ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241014/20241014184059.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/10/14/185810",
+    "width": 1024,
+    "height": 768,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "アトミックグミ (A.Sludge) on the island of giant monsters.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "アトミックグミ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-asludge"
+  },
+  {
+    "id": "bof2-monster-50-008",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "A.Sludge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2050/8-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2050/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An A.Sludge on the island of giant monsters.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "A.Sludge"
+    ],
+    "language": "english",
+    "scene": "bof2-monster-asludge"
+  },
+  {
+    "id": "bof2-monster-50-007",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "Gonghead",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2050/7-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2050/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A giant Gonghead on the island of giant monsters.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gonghead"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-88-039",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "Humus",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/28-Breath_of_Fire_II_%28USA%29022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Humus in Infinity. Two members are asleep.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Humus"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-88-040",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22352",
+    "title": "G.Rider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/29-Breath_of_Fire_II_%28USA%29023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A G.Rider in Infinity. Each of its hits is a critical hit.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "G.Rider"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-88-037",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Racegude",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/26-Breath_of_Fire_II_%28USA%29020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Racegudes in Infinity.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Racegude"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-93-006",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Magicmas",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/6-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Magicmas at the bottom of Infinity.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Magicmas"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-92-007",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Dragoon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2092/7-Breath_of_Fire_II_%28USA%29006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2092/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three Dragoons deep in Infinity.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Dragoon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-92-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Skeleton",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2092/5-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2092/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Skeletons deep in Infinity.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Skeleton"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-92-004",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Carm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2092/4-Breath_of_Fire_II_%28USA%29003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2092/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Carms deep in Infinity. They always come in pairs.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Carm"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-93-005",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Conch",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/5-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two Conches at the bottom of Infinity.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Conch"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-88-052",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "E.Dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/40-Breath_of_Fire_II_%28USA%29033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An E.Dragon in Infinity. It appears seldom.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "E.Dragon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-88-051",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Ifeleet",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/39-Breath_of_Fire_II_%28USA%29032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An Ifeleet in Infinity. It appears seldom.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ifeleet"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-88-038",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "BigHand",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/27-Breath_of_Fire_II_%28USA%29021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A BigHand in Infinity.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "BigHand"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-92-006",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Cyclops",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2092/6-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2092/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A Cyclops deep in Infinity. It always comes alone.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Cyclops"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-84-088",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "K.Sludge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2084/64-Breath_of_Fire_II_%28USA%29057.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2084/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Three K.Sludges on the island of giant monsters.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "K.Sludge"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-92-008",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Ganet",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2092/8-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2092/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Five Ganets deep in Infinity. They have 5 HP and very high defense.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ganet"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-84-075",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "N.Rider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2084/51-Breath_of_Fire_II_%28USA%29044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2084/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Two N.Riders at night on the island with the weapon shop.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "N.Rider"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-jp28",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "ゴキブリ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/d9/28/p/o0360024013075612817.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "Six ゴキブリ (Pest) attack リュウ (Ryu) and ボッシュ (Bow).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ゴキブリ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-monster-jp30",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "ゴキブリ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/27/de/p/o0360024013075612819.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "The big ゴキブリ (Roach) after the small ones are beaten.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ゴキブリ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-roach"
+  },
+  {
+    "id": "bof2-monster-04-041",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "Roach",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2004/25-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2004/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "The big Roach after the small ones are beaten.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Roach"
+    ],
+    "language": "english",
+    "scene": "bof2-monster-roach"
+  },
+  {
+    "id": "bof2-monster-jp38",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "じんじぶちょう",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/1e/5c/p/o0360024013075613163.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "じんじぶちょう (Dir.HR) asks リュウ (Ryu) about school, hobbies and skills while he attacks.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "じんじぶちょう"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-dirhr"
+  },
+  {
+    "id": "bof2-monster-08-076",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "Dir.HR",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2008/52-Breath_of_Fire_II_%28USA%29047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2008/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Dir.HR fights Ryu, who fights under the name of Baba.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Dir.HR"
+    ],
+    "language": "english",
+    "scene": "bof2-monster-dirhr"
+  },
+  {
+    "id": "bof2-monster-11-076",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "P.Spider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2011/48-Breath_of_Fire_II_%28USA%29042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2011/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "P.Spider and Hood stand one in front of the other in the hideout of Joker. Ryu is poisoned.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "P.Spider"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-jp42",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "アーガス",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/ec/2d/p/o0360024013075612452.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "アーガス (Augus) hits リンプー (Katt). ランド (Rand) stands behind her.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "アーガス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-monster-32-009",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "B.Roach",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2032/9-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2032/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "A B.Roach below SimaFort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "B.Roach"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-jp90",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "ネクロマンサー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/45/ac/p/o0360024013091783917.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "ネクロマンサー (Necroman) faces リュウ (Ryu) and the party.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ネクロマンサー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-monster-jp62",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "ムンマー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/14/pu2014/29/05/p/o0360024013079795385.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930989422.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "ムンマー (Munmar) inside the whale puts the party to sleep.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記08_くじらベルを鳴らしました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ムンマー"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-munmar"
+  },
+  {
+    "id": "bof2-monster-43-041",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "Munmar",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2043/25-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2043/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Munmar inside the whale.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Munmar"
+    ],
+    "language": "english",
+    "scene": "bof2-monster-munmar"
+  },
+  {
+    "id": "bof2-monster-jp74",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "アルジャーノン",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/22/pu2014/ab/5e/p/o0360024013087593390.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934489966.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "アルジャーノン (Algernon) with his helpers ダエルニ (Danielle) and スイキ (Suiky).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記10_名人の笛).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "アルジャーノン"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-algernon"
+  },
+  {
+    "id": "bof2-monster-46-082",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "Algernon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2046/46-Breath_of_Fire_II_%28USA%29038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2046/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "Algernon with his helpers Danielle and Suiky.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Algernon"
+    ],
+    "language": "english",
+    "scene": "bof2-monster-algernon"
+  },
+  {
+    "id": "bof2-monster-jp78",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "だんちょう",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/22/pu2014/a0/00/p/o0360024013087593389.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934489966.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "だんちょう (M.C.Tusk) in the circus.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記10_名人の笛).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "だんちょう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-monster-jp76",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "ウパルパ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/22/pu2014/d1/8b/p/o0360024013087593391.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934489966.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.",
+    "caption": "ウパルパ (Uparupa) strikes back.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記10_名人の笛).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ウパルパ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-uparupa"
+  },
+  {
+    "id": "bof2-monster-47-038",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "Uparupa",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2047/33-Breath_of_Fire_II_%28USA%29027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "The Uparupa in its cave.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Uparupa"
+    ],
+    "language": "english",
+    "scene": "bof2-monster-uparupa"
+  },
+  {
+    "id": "bof2-monster-83-012",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "Archer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2083/12-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2083/",
+    "width": 512,
+    "height": 448,
+    "alt": "The chest behind Manson holds the Road to Evrai. With it the party can enter and leave the town.",
+    "caption": "An Archer on the wall of St. Eva Church.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Archer"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",

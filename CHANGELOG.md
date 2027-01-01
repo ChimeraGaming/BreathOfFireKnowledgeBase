@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.102 - 2027-01-01
+
+- Added three pages with all 199 enemies of Breath of Fire II: Japanese and English names, values, types and drops.
+- Added 115 battle pictures to them and 2 guide pages to the resource list.
+- Corrected the coins of the Guardian on the boss page from 7,000 to 700.
+
 ## 0.3.101 - 2027-01-01
 
 - Added pages with all weapons, armor and accessories, items, shops, and magic and special skills of Breath of Fire II in Japanese and English.

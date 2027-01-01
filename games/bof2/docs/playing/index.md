@@ -2,6 +2,8 @@
 
 Nintendo published a Japanese guide to ブレス オブ ファイアII 使命の子 for the Wii Virtual Console. This page sums up what it says. Japanese names are from the guide, and the English meanings in the tables were translated for this page.
 
+All 199 enemies with their Japanese and English names, values and drops: [up to level 30](monsters.md), [from level 31](monsters-strong.md), [bosses and events](monsters-events.md).
+
 ## [22301] Menu, status and shops
 
 The menu (メニュー) has 道具 (items), 特能 (special abilities), 装備 (equipment), ステイタス (status), 隊形 (party order and formation), オプション (options) and エンド (end). The monster meter at the top shows how active the monsters in the area are. The livelier it moves, the easier it is to meet enemies. Source: [menu page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html) and [map page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_04.html).

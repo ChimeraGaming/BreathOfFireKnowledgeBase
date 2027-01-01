@@ -7,6 +7,8 @@ The bosses of the game in the order of the story. Names, HP, experience and coin
 - The list does not say where each fight takes place. The Jailer, the Paladin and the Roach and G-Roach were matched to the fights by name, place and order.
 - An empty field means that no source gives the number or name.
 
+All values of the bosses are on the page for [bosses in numbers](monsters-events.md), and the ordinary enemies are on [two pages](monsters.md) of their own.
+
 ## [22321] From Mt. Fubi to Joker
 
 Ryu and Bow start as a pair. Katt and Rand join for the fight with Augus, and Nina for the fight with Joker.
@@ -478,7 +480,7 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 | Aruhamel | アルハメル | Alzheimer | 1,600 | 3,200 | 1,000 | Makes the party forget its magic. Plain attacks win. ([part 63](https://lparchive.org/Breath-of-Fire-II/Update%2063/)) |
 | The stone in the field |  | Marl |  |  |  | Opens with Inferno for over 100 damage. Weak to ice. Optional. ([part 67](https://lparchive.org/Breath-of-Fire-II/Update%2067/)) |
 | Paladin | エバの使者 | Messenger | 496 | 1,000 | 800 | Let Rand attack, and heal when needed. ([part 68](https://lparchive.org/Breath-of-Fire-II/Update%2068/)) |
-| Guardian | ガーディアン | Guardian | 468 | 2,400 | 7,000 | Use the magic of Nina two or three times. ([part 71](https://lparchive.org/Breath-of-Fire-II/Update%2071/)) |
+| Guardian | ガーディアン | Guardian | 468 | 2,400 | 700 | Use the magic of Nina two or three times. ([part 71](https://lparchive.org/Breath-of-Fire-II/Update%2071/)) |
 
 ## [22325] From Tiga to Babaruku
 

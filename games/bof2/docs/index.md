@@ -76,6 +76,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Side trips: who can move into TownShip, cooking, treasure from the sea and hidden shops | [Side trips](playing/side-trips.md) |
 | All weapons, armor, items and shops in Japanese and English | [Weapons](items/weapons.md), [armor](items/armor.md), [items](items/list.md), [shops](items/shops.md) |
 | All magic and special skills in Japanese and English | [Magic and skills](combat/spells.md) |
+| All 199 enemies in Japanese and English with values and drops | [Up to level 30](playing/monsters.md), [from level 31](playing/monsters-strong.md), [bosses and events](playing/monsters-events.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 | The journey, prologue: the village of Gate, the cave and the rangers | [Prologue](story/prologue.md) |
 | The journey, part 1: the lost pet, the Battle Show, Joker, Windia and the frog prince | [Part 1](story/journey.md) |

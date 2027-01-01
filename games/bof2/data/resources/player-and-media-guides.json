@@ -2845,5 +2845,65 @@
     "evidence": [
       "https://rrpg.jp/breath_of_fire_2/fishing.html"
     ]
+  },
+  {
+    "id": "bof2-gesato-data",
+    "name": "ブレスオブファイア2 使命の子 データ",
+    "author": "拓 (ゲームの里)",
+    "originalUrl": "https://gesato.com/sfc/bof2/data.html",
+    "canonicalUrl": "https://gesato.com/sfc/bof2/data.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "All enemies with level, type, HP, AP, values, experience, zenny and drop chances, and the magic with who learns it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gesato.com/sfc/bof2/data.html",
+    "limitations": [
+      "The numbers were compared with an English list, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://gesato.com/sfc/bof2/data.html"
+    ]
+  },
+  {
+    "id": "bof2-shrine-enemies",
+    "name": "Breath of Fire 2 Enemies",
+    "author": "RPGClassics",
+    "originalUrl": "https://shrines.rpgclassics.com/snes/bof2/enemies.shtml",
+    "canonicalUrl": "https://shrines.rpgclassics.com/snes/bof2/enemies.shtml",
+    "category": "Player guides",
+    "versions": [
+      "English Super NES version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "English names, values and a small picture of each ordinary enemy.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://shrines.rpgclassics.com/snes/bof2/enemies.shtml",
+    "limitations": [
+      "Written for the English Super NES version."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://shrines.rpgclassics.com/snes/bof2/enemies.shtml"
+    ]
   }
 ]
