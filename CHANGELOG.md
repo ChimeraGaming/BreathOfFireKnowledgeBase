@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.65 - 2027-01-01
+
+- Added a page of official artwork to the guide of II, with 44 drawings of the heroes, other characters, dragons, shamans, joined forms and monsters, and the pictures of the Game Boy Advance version.
+- Added a table of the joined forms, with the shamans each one needs and its new command.
+
 ## 0.3.64 - 2027-01-01
 
 - Added the sixth and last part of the journey of II: the last gate, the town of the dragon people, the mother of Ryu, Deathevn and the endings.

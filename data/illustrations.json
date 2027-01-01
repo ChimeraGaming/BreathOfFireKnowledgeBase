@@ -52994,6 +52994,1211 @@
     "scene": "bof2-journey-newdragon"
   },
   {
+    "id": "bof2-art-ryu",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "リュウ (Ryu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2012/1-bof2-ryu.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2012/",
+    "width": 550,
+    "height": 580,
+    "alt": "Two drawings of リュウ (Ryu), the hero, with his sword.",
+    "caption": "Two drawings of リュウ (Ryu), the hero, with his sword.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-bow",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "ボッシュ (Bow)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2012/2-bof2-bow.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2012/",
+    "width": 560,
+    "height": 500,
+    "alt": "Two drawings of ボッシュ (Bow), the friend of リュウ (Ryu), with his crossbow.",
+    "caption": "Two drawings of ボッシュ (Bow), the friend of リュウ (Ryu), with his crossbow.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bow"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-katt",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "リンプー (Katt)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2012/3-bof2-katt.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2012/",
+    "width": 640,
+    "height": 520,
+    "alt": "Two drawings of リンプー (Katt), the fighter from the arena, with her staff.",
+    "caption": "Two drawings of リンプー (Katt), the fighter from the arena, with her staff.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Katt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-rand",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "ランド (Rand)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2012/4-bof2-rand.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2012/",
+    "width": 550,
+    "height": 540,
+    "alt": "Two drawings of ランド (Rand), the armored fighter from ファマ村 (FarmTown).",
+    "caption": "Two drawings of ランド (Rand), the armored fighter from ファマ村 (FarmTown).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Rand"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-nina",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "ニーナ (Nina)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2029/1-bof2-nina.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2029/",
+    "width": 640,
+    "height": 620,
+    "alt": "Two drawings of ニーナ (Nina), the princess of ウインディア (Windia) with the dark wings.",
+    "caption": "Two drawings of ニーナ (Nina), the princess of ウインディア (Windia) with the dark wings.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-sten",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "ステン (Sten)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2029/2-bof2-sten.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2029/",
+    "width": 520,
+    "height": 550,
+    "alt": "Two drawings of ステン (Sten), who can stretch his arms.",
+    "caption": "Two drawings of ステン (Sten), who can stretch his arms.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Sten"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-jean",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "タペタ (Jean)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2029/3-bof2-jean.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2029/",
+    "width": 660,
+    "height": 470,
+    "alt": "Two drawings of タペタ (Jean), the frog prince, with his sword.",
+    "caption": "Two drawings of タペタ (Jean), the frog prince, with his sword.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Jean"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-spar",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "アスパー (Spar)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2049/1-bof2-spar.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
+    "width": 460,
+    "height": 590,
+    "alt": "Two drawings of アスパー (Spar), the plant person.",
+    "caption": "Two drawings of アスパー (Spar), the plant person.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Spar"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-bleu",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21011",
+    "title": "ディース (Bleu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2049/2-bof2-bleu.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
+    "width": 340,
+    "height": 500,
+    "alt": "ディース (Bleu), the sorceress with the body of a snake, with her staff.",
+    "caption": "ディース (Bleu), the sorceress with the body of a snake, with her staff.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bleu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-ganer",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21012",
+    "title": "ガナー (Ganer)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2012/5-bof2-ganer.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2012/",
+    "width": 280,
+    "height": 610,
+    "alt": "ガナー (Ganer), the priest of ゲイト村 (Gate) and father of リュウ (Ryu).",
+    "caption": "ガナー (Ganer), the priest of ゲイト村 (Gate) and father of リュウ (Ryu).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Ganer"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-yua",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21012",
+    "title": "ユア",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2012/6-bof2-yua.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2012/",
+    "width": 300,
+    "height": 500,
+    "alt": "ユア, the little sister of リュウ (Ryu).",
+    "caption": "ユア, the little sister of リュウ (Ryu).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Yua"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-valerie",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21012",
+    "title": "バレリー",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/12-bof2-valerie.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 290,
+    "height": 540,
+    "alt": "バレリー, the winged mother of リュウ (Ryu) and ユア.",
+    "caption": "バレリー, the winged mother of リュウ (Ryu) and ユア.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Valerie"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-mina",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21012",
+    "title": "ミイナ (Mina)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2029/4-bof2-mina.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2029/",
+    "width": 300,
+    "height": 550,
+    "alt": "ミイナ (Mina), the younger sister of ニーナ (Nina), with white wings.",
+    "caption": "ミイナ (Mina), the younger sister of ニーナ (Nina), with white wings.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Mina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-ray",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21012",
+    "title": "レイ (Ray)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2029/5-bof2-ray.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2029/",
+    "width": 380,
+    "height": 600,
+    "alt": "レイ (Ray), who serves the エバ church.",
+    "caption": "レイ (Ray), who serves the エバ church.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Ray"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-patty",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21012",
+    "title": "パティ (Patty)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2049/5-bof2-patty.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
+    "width": 360,
+    "height": 520,
+    "alt": "パティ (Patty), the thief, whose hair looks like a wing in this drawing.",
+    "caption": "パティ (Patty), the thief, whose hair looks like a wing in this drawing.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "Patty"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-whelp",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21013",
+    "title": "The small dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2029/6-bof2-meta-dragon-puppy.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2029/",
+    "width": 400,
+    "height": 440,
+    "alt": "The small dragon, the first kind of dragon that リュウ (Ryu) can become.",
+    "caption": "The small dragon, the first kind of dragon that リュウ (Ryu) can become.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Dragons",
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-dragon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21013",
+    "title": "The grown dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2029/7-bof2-meta-dragon.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2029/",
+    "width": 600,
+    "height": 400,
+    "alt": "The grown dragon, the stronger kind that リュウ (Ryu) can become later.",
+    "caption": "The grown dragon, the stronger kind that リュウ (Ryu) can become later.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Dragons",
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-shamans",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "The six shamans",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/10-bof2-shaman.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 980,
+    "height": 470,
+    "alt": "All six shamans, who join with the heroes in 共同体 (TownShip).",
+    "caption": "All six shamans, who join with the heroes in 共同体 (TownShip).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Shamans"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-bow",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "ボッシュ (Bow), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/1-bof2-meta-bow.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 360,
+    "height": 500,
+    "alt": "ボッシュ (Bow) after joining with shamans: a knight in full armor with a cannon on one arm.",
+    "caption": "ボッシュ (Bow) after joining with shamans: a knight in full armor with a cannon on one arm.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Bow",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-rand",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "ランド (Rand), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/2-bof2-meta-rand.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 340,
+    "height": 470,
+    "alt": "ランド (Rand) after joining with shamans, with a long tail and horns.",
+    "caption": "ランド (Rand) after joining with shamans, with a long tail and horns.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Rand",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-katt",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "リンプー (Katt), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/3-bof2-meta-katt.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 400,
+    "height": 600,
+    "alt": "リンプー (Katt) after joining with shamans, with long blonde hair and no staff.",
+    "caption": "リンプー (Katt) after joining with shamans, with long blonde hair and no staff.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Katt",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-nina",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "ニーナ (Nina), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/4-bof2-meta-nina.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 350,
+    "height": 550,
+    "alt": "ニーナ (Nina) after joining with shamans, with larger wings and a ball gown.",
+    "caption": "ニーナ (Nina) after joining with shamans, with larger wings and a ball gown.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Nina",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-sten",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "ステン (Sten), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/5-bof2-meta-sten.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 440,
+    "height": 520,
+    "alt": "ステン (Sten) after joining with shamans. His hands float and his hair is fire.",
+    "caption": "ステン (Sten) after joining with shamans. His hands float and his hair is fire.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Sten",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-jean",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "タペタ (Jean), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/6-bof2-meta-jean.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 360,
+    "height": 610,
+    "alt": "タペタ (Jean) after joining with shamans: a slim knight with a large sword.",
+    "caption": "タペタ (Jean) after joining with shamans: a slim knight with a large sword.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Jean",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-spar-dragon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "アスパー (Spar), joined: dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/9-bof2-meta-spar2.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 400,
+    "height": 550,
+    "alt": "The first of three joined forms of アスパー (Spar): a dragon made of leaves.",
+    "caption": "The first of three joined forms of アスパー (Spar): a dragon made of leaves.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Spar",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-spar-mushroom",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "アスパー (Spar), joined: mushroom girl",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/8-bof2-meta-spar1.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 250,
+    "height": 510,
+    "alt": "The second joined form of アスパー (Spar): a girl with a mushroom as a hat.",
+    "caption": "The second joined form of アスパー (Spar): a girl with a mushroom as a hat.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Spar",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-spar-bulb",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21014",
+    "title": "アスパー (Spar), joined: bulb",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/7-bof2-meta-spar3.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 300,
+    "height": 320,
+    "alt": "The third joined form of アスパー (Spar): a bulb on two feet.",
+    "caption": "The third joined form of アスパー (Spar): a bulb on two feet.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Spar",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-monsters",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "Eight monsters",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2049/6-bof2-monster1.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
+    "width": 980,
+    "height": 460,
+    "alt": "Eight ordinary monsters. The source does not name them.",
+    "caption": "Eight ordinary monsters. The source does not name them.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Monsters"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-baba",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "ババデル (Baba)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2080/1-bof2-mob-baba.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2080/",
+    "width": 390,
+    "height": 450,
+    "alt": "ババデル (Baba) with his axe.",
+    "caption": "ババデル (Baba) with his axe.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Baba"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-augus",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "アーガス (Augus)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2080/2-bof2-mob-augus.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2080/",
+    "width": 400,
+    "height": 450,
+    "alt": "アーガス (Augus), the two-headed fighter of the arena, with his clubs.",
+    "caption": "アーガス (Augus), the two-headed fighter of the arena, with his clubs.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Augus"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-joker",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "ジョーカー (Joker)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2080/3-bof2-mob-joker.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2080/",
+    "width": 400,
+    "height": 430,
+    "alt": "ジョーカー (Joker) in his true form, with his long tongue.",
+    "caption": "ジョーカー (Joker) in his true form, with his long tongue.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Joker"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-kuwadora",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "クワドラ (Kuwadora)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2080/4-bof2-mob-kuwadora.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2080/",
+    "width": 480,
+    "height": 400,
+    "alt": "クワドラ (Kuwadora), with four arms and horns.",
+    "caption": "クワドラ (Kuwadora), with four arms and horns.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Kuwadora"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-uparupa",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "ウパルパ (Uparupa)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2080/5-bof2-mob-uparupa.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2080/",
+    "width": 500,
+    "height": 340,
+    "alt": "ウパルパ (Uparupa), with tiger stripes and pink frills.",
+    "caption": "ウパルパ (Uparupa), with tiger stripes and pink frills.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Uparupa"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-ifeleet",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "イフリート (Ifeleet)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/11-bof2-mob-ifreet.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 520,
+    "height": 360,
+    "alt": "イフリート (Ifeleet), the rare enemy of the last tower, rises from the burning ground.",
+    "caption": "イフリート (Ifeleet), the rare enemy of the last tower, rises from the burning ground.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "bosses"
+    ],
+    "subjects": [
+      "Ifeleet"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-heads",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "Portraits of the Game Boy Advance version",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/16-bof2-gba-character.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 640,
+    "height": 570,
+    "alt": "Twelve portraits. First row: リュウ (Ryu), リュウ as a child, ニーナ (Nina) and ディース (Bleu). Second row: リンプー (Katt), ステン (Sten), ランド (Rand) and タペタ (Jean). Third row: アスパー (Spar), ボッシュ (Bow), ユア and パティ (Patty).",
+    "caption": "Twelve portraits. First row: リュウ (Ryu), リュウ as a child, ニーナ (Nina) and ディース (Bleu). Second row: リンプー (Katt), ステン (Sten), ランド (Rand) and タペタ (Jean). Third row: アスパー (Spar), ボッシュ (Bow), ユア and パティ (Patty).",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bleu",
+      "Katt",
+      "Sten",
+      "Rand",
+      "Jean",
+      "Spar",
+      "Bow",
+      "Yua",
+      "Patty"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-fused",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "Portraits of the joined forms",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/17-bof2-gba-meta.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 750,
+    "height": 370,
+    "alt": "Nine portraits of the joined forms. First row: ボッシュ (Bow), ニーナ (Nina), ランド (Rand) and リンプー (Katt). タペタ (Jean) is at the right edge. Second row: ステン (Sten) and the three forms of アスパー (Spar).",
+    "caption": "Nine portraits of the joined forms. First row: ボッシュ (Bow), ニーナ (Nina), ランド (Rand) and リンプー (Katt). タペタ (Jean) is at the right edge. Second row: ステン (Sten) and the three forms of アスパー (Spar).",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Shaman fusion",
+      "Bow",
+      "Nina",
+      "Rand",
+      "Katt",
+      "Jean",
+      "Sten",
+      "Spar"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-shamans",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "The shamans, drawn again",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/19-bof2-gba-shaman.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 980,
+    "height": 550,
+    "alt": "The six shamans, drawn again for the Game Boy Advance version.",
+    "caption": "The six shamans, drawn again for the Game Boy Advance version.",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Shamans"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-valerie",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "バレリー, drawn again",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/18-bof2-gba-valerie.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 410,
+    "height": 600,
+    "alt": "バレリー, the mother of リュウ (Ryu), drawn again for the Game Boy Advance version.",
+    "caption": "バレリー, the mother of リュウ (Ryu), drawn again for the Game Boy Advance version.",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Valerie"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-mina",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "ミイナ (Mina), drawn again",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/20-bof2-gba-mina.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 410,
+    "height": 380,
+    "alt": "ミイナ (Mina) spreads her wings in a picture for the Game Boy Advance version.",
+    "caption": "ミイナ (Mina) spreads her wings in a picture for the Game Boy Advance version.",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Mina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-scene-valerie",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "The picture of the mother",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/13-BoF2J-11.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 240,
+    "height": 160,
+    "alt": "バレリー. This picture appears at the start of the Game Boy Advance version, when ガナー (Ganer) talks about her.",
+    "caption": "バレリー. This picture appears at the start of the Game Boy Advance version, when ガナー (Ganer) talks about her.",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Valerie"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-end-sad",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "THE END with ニーナ (Nina) and リンプー (Katt)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/14-2z9ilw2.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 240,
+    "height": 160,
+    "alt": "ニーナ (Nina) and リンプー (Katt) after the ending in which リュウ (Ryu) turns into a dragon, in the Game Boy Advance version.",
+    "caption": "ニーナ (Nina) and リンプー (Katt) after the ending in which リュウ (Ryu) turns into a dragon, in the Game Boy Advance version.",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Katt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-gba-end-good",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "THE END with パティ (Patty)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/15-gfs_44774_3_1.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 240,
+    "height": 160,
+    "alt": "パティ (Patty) waits for her brother after the good ending of the Game Boy Advance version.",
+    "caption": "パティ (Patty) waits for her brother after the good ending of the Game Boy Advance version.",
+    "version": "Picture of the Game Boy Advance version, shown in a playthrough",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Patty"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-four",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21017",
+    "title": "Four heroes",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2049/3-bof2-misc01.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
+    "width": 520,
+    "height": 700,
+    "alt": "ニーナ (Nina), リンプー (Katt), リュウ (Ryu) and the large ランド (Rand) among beaten monsters.",
+    "caption": "ニーナ (Nina), リンプー (Katt), リュウ (Ryu) and the large ランド (Rand) among beaten monsters.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Katt",
+      "Ryu",
+      "Rand"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-cover",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21017",
+    "title": "Picture for the box",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2049/4-bof2-boxart.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
+    "width": 570,
+    "height": 800,
+    "alt": "The picture for the box, with a red dragon behind the party. Only ディース (Bleu) is missing.",
+    "caption": "The picture for the box, with a red dragon behind the party. Only ディース (Bleu) is missing.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bow",
+      "Katt",
+      "Rand",
+      "Nina",
+      "Sten",
+      "Jean",
+      "Spar"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",
