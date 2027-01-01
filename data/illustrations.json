@@ -10518,6 +10518,490 @@
     "language": "english"
   },
   {
+    "id": "bof4-boss-skulfish",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "Skulfish",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2008/41-Breath_of_Fire_IV_00426.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2008/",
+    "width": 640,
+    "height": 480,
+    "alt": "A fin of Skulfish rises from the mist in the hexed north part of Chamba, in front of Nina, Ershin and Ryu.",
+    "caption": "A fin of Skulfish rises from the mist in the hexed north part of Chamba, in front of Nina, Ershin and Ryu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Skulfish",
+      "Chamba",
+      "Ryu",
+      "Nina",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-maman",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "Maman",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/43-Breath_of_Fire_IV_00646.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/",
+    "width": 640,
+    "height": 480,
+    "alt": "Maman appears above Ryu, Nina and Ershin in the woods near Kyria. The mayor of Kyria stands below.",
+    "caption": "Maman appears above Ryu, Nina and Ershin in the woods near Kyria. The mayor of Kyria stands below.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Maman",
+      "Woods near Kyria",
+      "Ryu",
+      "Nina",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-kahn-village",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Kahn after the second fight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/24-Breath_of_Fire_IV_00978.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kahn sits beaten beside Ryu, Nina and Scias in Worent, the village of the Woren.",
+    "caption": "Kahn sits beaten beside Ryu, Nina and Scias in Worent, the village of the Woren.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Kahn",
+      "Worent",
+      "Ryu",
+      "Nina",
+      "Scias"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-fantam",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Fantam",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/32-Breath_of_Fire_IV_01075.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fantam drops into the clearing in the Land of Dreams after its sons are beaten.",
+    "caption": "Fantam drops into the clearing in the Land of Dreams after its sons are beaten.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Fantam",
+      "Land of Dreams"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-rasso-armor",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Rasso and his armor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2030/49-Breath_of_Fire_IV_01569.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2030/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rasso calls a giant suit of armor in the abandoned village where he killed the people of Chek.",
+    "caption": "Rasso calls a giant suit of armor in the abandoned village where he killed the people of Chek.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Rasso",
+      "Abandoned village"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-kahn-shikk",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "Kahn in Shikk",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/42-Breath_of_Fire_IV_01855.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kahn stands on a roof in the port town of Shikk, now as a sailor.",
+    "caption": "Kahn stands on a roof in the port town of Shikk, now as a sailor.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Kahn",
+      "Shikk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-kahn-ship",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "Kahn on the ship",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/58-Breath_of_Fire_IV_01920.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kahn stands on the bowsprit of the ship, above Ryu, Cray and Nina.",
+    "caption": "Kahn stands on the bowsprit of the ship, above Ryu, Cray and Nina.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Kahn",
+      "Ship",
+      "Ryu",
+      "Cray",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-marl-glebe",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "Marl Glebe",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/19-Breath_of_Fire_IV_01955.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/",
+    "width": 640,
+    "height": 480,
+    "alt": "Marl Glebe asks Ryu, Nina and Ershin for a sacrifice, in the cave on the Island of Fire.",
+    "caption": "Marl Glebe asks Ryu, Nina and Ershin for a sacrifice, in the cave on the Island of Fire.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Marl Glebe",
+      "Island of Fire",
+      "Ryu",
+      "Nina",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-won-qu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "Won-Qu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/60-Breath_of_Fire_IV_02325.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "Won-Qu has grown to giant size before Nina, Ryu and Ursula at the entrance to the tomb of Fou-Lu.",
+    "caption": "Won-Qu has grown to giant size before Nina, Ryu and Ursula at the entrance to the tomb of Fou-Lu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Won-Qu",
+      "Tomb of Fou-Lu",
+      "Ryu",
+      "Nina",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-i-and-ii",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "I and II",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/31-Breath_of_Fire_IV_02358.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "The two dice I and II float before Ryu, Nina and Ursula in the tomb of Fou-Lu.",
+    "caption": "The two dice I and II float before Ryu, Nina and Ursula in the tomb of Fou-Lu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "I and II",
+      "Tomb of Fou-Lu",
+      "Ryu",
+      "Nina",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-a-tur",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "A-Tur",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/45-Breath_of_Fire_IV_02579.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "A-Tur stands on the stairs before Ryu, Ursula and Ershin in the ruins of Chedo.",
+    "caption": "A-Tur stands on the stairs before Ryu, Ursula and Ershin in the ruins of Chedo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "A-Tur",
+      "Chedo",
+      "Ryu",
+      "Ursula",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-dragonne",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "Dragonne",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/56-Breath_of_Fire_IV_02643.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/",
+    "width": 640,
+    "height": 480,
+    "alt": "Dragonne waits in front of its house in the Imperial Castle as Ryu, Ershin and Ursula come near.",
+    "caption": "Dragonne waits in front of its house in the Imperial Castle as Ryu, Ershin and Ursula come near.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Dragonne",
+      "Imperial Castle",
+      "Ryu",
+      "Ershin",
+      "Ursula"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-tyrant",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "Tyrant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/28-Breath_of_Fire_IV_02789.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.",
+    "caption": "Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Tyrant",
+      "Fou-Lu",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Ershin",
+      "Ursula",
+      "Scias"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-infini",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "Infini",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2051/60-Breath_of_Fire_IV_02762.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2051/",
+    "width": 640,
+    "height": 480,
+    "alt": "Infini rises above the gate after Ryu and Fou-Lu become one.",
+    "caption": "Infini rises above the gate after Ryu and Fou-Lu become one.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Infini"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-marl",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "Marl",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2027/45-Breath_of_Fire_IV_01467.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2027/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu stands before Marl in the last chamber of Mt. Yogy.",
+    "caption": "Fou-Lu stands before Marl in the last chamber of Mt. Yogy.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Marl",
+      "Mt. Yogy",
+      "Fou-Lu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-boss-yohm-castle",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "Yohm in the Imperial Castle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/66-Breath_of_Fire_IV_02151.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/",
+    "width": 640,
+    "height": 480,
+    "alt": "Yohm calls his spirits against Fou-Lu in the Imperial Castle in Chedo.",
+    "caption": "Yohm calls his spirits against Fou-Lu in the Imperial Castle in Chedo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Yohm",
+      "Kahbo",
+      "Kamyu",
+      "Imperial Castle",
+      "Fou-Lu"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof5-ap-command-list",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/ap-and-turns.md",

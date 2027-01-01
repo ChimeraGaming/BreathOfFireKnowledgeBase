@@ -54,6 +54,12 @@
     "status": "published"
   },
   {
+    "id": "41300",
+    "title": "Bosses",
+    "path": "bosses/index.md",
+    "status": "published"
+  },
+  {
     "id": "41400",
     "title": "Items and Crafting",
     "path": "items/index.md",

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.37 - 2027-01-01
+
+- Added a page on the bosses of IV in story order, with places, events, 16 pictures, the dice moves of I and II and notes on The Rider.
+
 ## 0.3.36 - 2027-01-01
 
 - Added 11 official PC pictures of IV with the place, enemies and characters in each, and a table of what happens there.
