@@ -49300,6 +49300,62 @@
     "scene": "bof2-prologue-gonghead"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-11-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22413",
+    "title": "ガナー (Ganer) strikes ガンヘッド with lightning",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure011.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "The lightning of ガナー (Ganer) hits ガンヘッド (Gonghead) in the field behind ゲイト村 (Gate) and saves the child リュウ (Ryu).",
+    "caption": "The lightning of ガナー (Ganer) hits ガンヘッド (Gonghead) in the field behind ゲイト村 (Gate) and saves the child リュウ (Ryu).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ガナー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-13-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22413",
+    "title": "ユア beside the sleeping dragon",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure013.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "ユア tells リュウ (Ryu) and ガナー (Ganer) beside the sleeping dragon that she wanted to meet her mother.",
+    "caption": "ユア tells リュウ (Ryu) and ガナー (Ganer) beside the sleeping dragon that she wanted to meet her mother.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ユア"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-prologue-praise-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/prologue.md",
@@ -49418,6 +49474,90 @@
     "scene": "bof2-prologue-stranger"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-22-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22414",
+    "title": "The new priest in the church of ゲイト村 (Gate)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure022.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "The new priest in the church of ゲイト村 (Gate) says that the church does not turn away a poor child like リュウ (Ryu), even if he should be a thief.",
+    "caption": "The new priest in the church of ゲイト村 (Gate) says that the church does not turn away a poor child like リュウ (Ryu), even if he should be a thief.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ゲイト村"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-25-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22414",
+    "title": "ボッシュ (Bow) joins リュウ (Ryu)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure025.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate).",
+    "caption": "ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-26-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22415",
+    "title": "リュウ (Ryu) and ボッシュ (Bow) in the rain",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure026.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter.",
+    "caption": "Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-prologue-cave-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/prologue.md",
@@ -49474,6 +49614,34 @@
     ],
     "language": "english",
     "scene": "bof2-prologue-cave"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-33-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22415",
+    "title": "バルバロイ (Barubary) after the fight",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure033.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "バルバロイ (Barubary) tells the beaten child リュウ (Ryu) in the cave to open the gate. Then he will learn the power of the god.",
+    "caption": "バルバロイ (Barubary) tells the beaten child リュウ (Ryu) in the cave to open the gate. Then he will learn the power of the god.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "バルバロイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-prologue-rangers-japanese",
@@ -49707,6 +49875,34 @@
     ],
     "language": "english",
     "scene": "bof2-prologue-hunting"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-02-03-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22418",
+    "title": "Three harpies on フタビ山 (Mt. Fubi)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/2/bure047.jpg",
+    "sourcePage": "https://eriomura.com/blog/3930",
+    "width": 435,
+    "height": 323,
+    "alt": "Three harpies attack リュウ (Ryu) and ボッシュ (Bow) on フタビ山 (Mt. Fubi). One says that she will take the tasty one.",
+    "caption": "Three harpies attack リュウ (Ryu) and ボッシュ (Bow) on フタビ山 (Mt. Fubi). One says that she will take the tasty one.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第二話).",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ハーピー"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-prologue-eaten-japanese",
@@ -50010,6 +50206,34 @@
     "scene": "bof2-journey-suzie"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-02-14-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22421",
+    "title": "ボッシュ (Bow) takes the job at night",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/2/bure058.jpg",
+    "sourcePage": "https://eriomura.com/blog/3930",
+    "width": 435,
+    "height": 323,
+    "alt": "While リュウ (Ryu) lies in bed, ボッシュ (Bow) promises a visitor to bring back his treasure, the ききみみずきん (M.Hood).",
+    "caption": "While リュウ (Ryu) lies in bed, ボッシュ (Bow) promises a visitor to bring back his treasure, the ききみみずきん (M.Hood).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第二話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-sleepryu-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey.md",
@@ -50066,6 +50290,33 @@
     ],
     "language": "english",
     "scene": "bof2-journey-sleepryu"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-02-17-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22421",
+    "title": "The thief with bat wings in the house of トラウト (Trout)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/2/bure061.jpg",
+    "sourcePage": "https://eriomura.com/blog/3930",
+    "width": 435,
+    "height": 323,
+    "alt": "ボッシュ (Bow) finds the girl with bat wings in the house of トラウト (Trout). She says あら、ごめんあそばせ and has been faster.",
+    "caption": "ボッシュ (Bow) finds the girl with bat wings in the house of トラウト (Trout). She says あら、ごめんあそばせ and has been faster.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第二話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "パティ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-garbage-japanese",
@@ -50617,6 +50868,33 @@
     "scene": "bof2-journey-seed"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-03-21-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22422",
+    "title": "レイ (Ray) has revived リンプー (Katt)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/3/bure084.jpg",
+    "sourcePage": "https://eriomura.com/blog/3934",
+    "width": 435,
+    "height": 323,
+    "alt": "レイ (Ray) says in the inn of コルセア (Coursair) that he revived リンプー (Katt) with a magic handed down in the faith of エバ.",
+    "caption": "レイ (Ray) says in the inn of コルセア (Coursair) that he revived リンプー (Katt) with a magic handed down in the faith of エバ.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-ninawarns-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey.md",
@@ -50674,6 +50952,33 @@
     ],
     "language": "english",
     "scene": "bof2-journey-ninawarns"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-04-08-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22423",
+    "title": "ニーナ (Nina) in the magic school",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure093.jpg",
+    "sourcePage": "https://eriomura.com/blog/4001",
+    "width": 435,
+    "height": 323,
+    "alt": "ニーナ (Nina) tells her teacher in the magic school of モトの町 (HomeTown) that she is sorry for using magic.",
+    "caption": "ニーナ (Nina) tells her teacher in the magic school of モトの町 (HomeTown) that she is sorry for using magic.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-lookout-japanese",
@@ -50796,6 +51101,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-lickboots"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-04-13-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22423",
+    "title": "ニーナ (Nina) thanks the party",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure098.jpg",
+    "sourcePage": "https://eriomura.com/blog/4001",
+    "width": 435,
+    "height": 323,
+    "alt": "ニーナ (Nina) thanks リュウ (Ryu) and リンプー (Katt) in the hideout of ジョーカー (Joker). Fallen rocks lie behind her, and ミイナ (Mina) stands on the left.",
+    "caption": "ニーナ (Nina) thanks リュウ (Ryu) and リンプー (Katt) in the hideout of ジョーカー (Joker). Fallen rocks lie behind her, and ミイナ (Mina) stands on the left.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-jokershape-japanese",
@@ -50983,6 +51316,34 @@
     "scene": "bof2-journey-blackwings"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-05-06-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22424",
+    "title": "The trick of ステン (Sten)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/5/bure108.jpg",
+    "sourcePage": "https://eriomura.com/blog/4018",
+    "width": 435,
+    "height": 323,
+    "alt": "ステン (Sten) tells the people in front of ウインディア (Windia) that リュウ (Ryu) has vanished into another dimension (いじげんくうかん).",
+    "caption": "ステン (Sten) tells the people in front of ウインディア (Windia) that リュウ (Ryu) has vanished into another dimension (いじげんくうかん).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第五話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-sten-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey.md",
@@ -51103,6 +51464,34 @@
     "scene": "bof2-journey-carpenter"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-06-16-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22425",
+    "title": "レイ (Ray) holds back the water",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/6/bure130.jpg",
+    "sourcePage": "https://eriomura.com/blog/4531",
+    "width": 435,
+    "height": 323,
+    "alt": "レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him.",
+    "caption": "レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第六話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-newhome-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey.md",
@@ -51217,6 +51606,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-whospell"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-07-14-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22425",
+    "title": "レイ (Ray) gives リュウ (Ryu) the magic リバル",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure151.jpg",
+    "sourcePage": "https://eriomura.com/blog/5198",
+    "width": 435,
+    "height": 323,
+    "alt": "レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house.",
+    "caption": "レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話).",
+    "topics": [
+      "story",
+      "abilities"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-fusiontest-japanese",
@@ -51459,6 +51876,33 @@
     ],
     "language": "english",
     "scene": "bof2-journey-frogpond"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-09-07-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22426",
+    "title": "The giant frog asks for help",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure197.jpg",
+    "sourcePage": "https://eriomura.com/blog/5426",
+    "width": 435,
+    "height": 323,
+    "alt": "The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.",
+    "caption": "The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "タペタ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-statue-japanese",
@@ -51996,6 +52440,34 @@
     "scene": "bof2-journey-carried"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-10-23-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22431",
+    "title": "The false prince of スイマー城 (SimaFort)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/10/bure237.jpg",
+    "sourcePage": "https://eriomura.com/blog/5433",
+    "width": 435,
+    "height": 323,
+    "alt": "The false prince of スイマー城 (SimaFort) tells リュウ (Ryu) and リンプー (Katt) that タペタ (Jean) only believes that he is the prince.",
+    "caption": "The false prince of スイマー城 (SimaFort) tells リュウ (Ryu) and リンプー (Katt) that タペタ (Jean) only believes that he is the prince.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第十話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "スイマー城"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-petape-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-2.md",
@@ -52054,6 +52526,33 @@
     ],
     "language": "english",
     "scene": "bof2-journey-petape"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-12-06-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22431",
+    "title": "ペタペ tells about the false prince",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure262.jpg",
+    "sourcePage": "https://eriomura.com/blog/5450",
+    "width": 435,
+    "height": 323,
+    "alt": "ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.",
+    "caption": "ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ペタペ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-worms-japanese",
@@ -52300,6 +52799,33 @@
     "scene": "bof2-journey-toilet"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-13-19-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22432",
+    "title": "The ring floats away",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure302.jpg",
+    "sourcePage": "https://eriomura.com/blog/5455",
+    "width": 435,
+    "height": 323,
+    "alt": "The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand.",
+    "caption": "The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "おうけのゆびわ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-nuts-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-2.md",
@@ -52419,6 +52945,60 @@
     ],
     "language": "english",
     "scene": "bof2-journey-badwords"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-14-12-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "ペタペ trusts her brother",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/14/bure323.jpg",
+    "sourcePage": "https://eriomura.com/blog/5466",
+    "width": 435,
+    "height": 323,
+    "alt": "ペタペ says in the throne room of スイマー城 (SimaFort) that her brother タペタ (Jean) cannot lose when it comes to cooking.",
+    "caption": "ペタペ says in the throne room of スイマー城 (SimaFort) that her brother タペタ (Jean) cannot lose when it comes to cooking.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第14話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ペタペ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-14-17-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "The rumor about the 金ばえ (GoldFly)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/14/bure328.jpg",
+    "sourcePage": "https://eriomura.com/blog/5466",
+    "width": 435,
+    "height": 323,
+    "alt": "The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.",
+    "caption": "The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第14話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "金ばえ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-menu-japanese",
@@ -52661,6 +53241,142 @@
     "scene": "bof2-journey-bigroach"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-15-12-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "The menu of the false prince",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/15/bure355.jpg",
+    "sourcePage": "https://eriomura.com/blog/6712",
+    "width": 435,
+    "height": 323,
+    "alt": "The false prince of スイマー城 (SimaFort) names his three dishes: みみずのペペロンチーニ, フライド・ゴキブリ and ハエのプディング.",
+    "caption": "The false prince of スイマー城 (SimaFort) names his three dishes: みみずのペペロンチーニ, フライド・ゴキブリ and ハエのプディング.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第15話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "スイマー城"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-15-18-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "The head cook judges the worms",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/15/bure361.jpg",
+    "sourcePage": "https://eriomura.com/blog/6712",
+    "width": 435,
+    "height": 323,
+    "alt": "The head cook of スイマー城 (SimaFort) finds fault with the dish of タペタ (Jean): when worms grow too big, their meat gets tough and loses its taste.",
+    "caption": "The head cook of スイマー城 (SimaFort) finds fault with the dish of タペタ (Jean): when worms grow too big, their meat gets tough and loses its taste.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第15話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "タペタ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-16-08-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "The king names the winner",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/16/bure377.jpg",
+    "sourcePage": "https://eriomura.com/blog/6717",
+    "width": 435,
+    "height": 323,
+    "alt": "The king of スイマー城 (SimaFort) turns his back and says that the winner is the タペタ on his left.",
+    "caption": "The king of スイマー城 (SimaFort) turns his back and says that the winner is the タペタ on his left.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第16話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "スイマー城"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-17-05-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "クワドラ (Kuwadora) gives his name",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure406.jpg",
+    "sourcePage": "https://eriomura.com/blog/6723",
+    "width": 435,
+    "height": 323,
+    "alt": "The false prince says under スイマー城 (SimaFort) that his name is クワドラ (Kuwadora). ペタペ lies on the floor.",
+    "caption": "The false prince says under スイマー城 (SimaFort) that his name is クワドラ (Kuwadora). ペタペ lies on the floor.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "クワドラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-17-16-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "The wall opens under スイマー城 (SimaFort)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure417.jpg",
+    "sourcePage": "https://eriomura.com/blog/6723",
+    "width": 435,
+    "height": 323,
+    "alt": "The wall under スイマー城 (SimaFort) opens in front of リュウ (Ryu). Behind it stands the ソルブレイド (SoleSD).",
+    "caption": "The wall under スイマー城 (SimaFort) opens in front of リュウ (Ryu). Behind it stands the ソルブレイド (SoleSD).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話).",
+    "topics": [
+      "story",
+      "equipment"
+    ],
+    "subjects": [
+      "リュウ",
+      "ソルブレイド"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-brother-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-2.md",
@@ -52781,6 +53497,60 @@
     ],
     "language": "english",
     "scene": "bof2-journey-kilgore"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-18-18-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22434",
+    "title": "パティ (Patty) accuses トラウト (Trout)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure450.jpg",
+    "sourcePage": "https://eriomura.com/blog/6730",
+    "width": 435,
+    "height": 323,
+    "alt": "パティ (Patty) says in the house of トラウト (Trout) that he makes many thieves work for him to grow richer.",
+    "caption": "パティ (Patty) says in the house of トラウト (Trout) that he makes many thieves work for him to grow richer.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "パティ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-18-26-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22434",
+    "title": "キルゴア is glad",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure458.jpg",
+    "sourcePage": "https://eriomura.com/blog/6730",
+    "width": 435,
+    "height": 323,
+    "alt": "キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught.",
+    "caption": "キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "キルゴア"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-mansion-japanese",
@@ -52965,6 +53735,61 @@
     "scene": "bof2-journey-trout"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-19-23-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22434",
+    "title": "ボッシュ (Bow) gets the ききみみずきん (M.Hood)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure482.jpg",
+    "sourcePage": "https://eriomura.com/blog/6756",
+    "width": 435,
+    "height": 323,
+    "alt": "ボッシュ (Bow) gets the ききみみずきん (M.Hood) in the cellar of トラウト (Trout), with リュウ (Ryu) and パティ (Patty).",
+    "caption": "ボッシュ (Bow) gets the ききみみずきん (M.Hood) in the cellar of トラウト (Trout), with リュウ (Ryu) and パティ (Patty).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "ききみみずきん"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-19-28-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22434",
+    "title": "キルゴア gives the hood away",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure487.jpg",
+    "sourcePage": "https://eriomura.com/blog/6756",
+    "width": 435,
+    "height": 323,
+    "alt": "キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.",
+    "caption": "キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "キルゴア"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-stirs-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-2.md",
@@ -53019,6 +53844,33 @@
     ],
     "language": "english",
     "scene": "bof2-journey-stirs"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-20-05-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22435",
+    "title": "The rangers report from ゲイト村 (Gate)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/20/bure503.jpg",
+    "sourcePage": "https://eriomura.com/blog/8660",
+    "width": 435,
+    "height": 323,
+    "alt": "A ranger tells in the guild that the trees in the forest of ゲイト村 (Gate) have suddenly withered.",
+    "caption": "A ranger tells in the guild that the trees in the forest of ゲイト村 (Gate) have suddenly withered.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第20話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ゲイト村"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-chief-japanese",
@@ -53076,6 +53928,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-chief"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-20-09-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22435",
+    "title": "The demon with three eyes",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/20/bure507.jpg",
+    "sourcePage": "https://eriomura.com/blog/8660",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu) and ボッシュ (Bow) hear in the guild that the demon has three eyes and a huge body covered by a hard shell.",
+    "caption": "リュウ (Ryu) and ボッシュ (Bow) hear in the guild that the demon has three eyes and a huge body covered by a hard shell.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第20話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-sylvia-japanese",
@@ -53138,6 +54018,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-sylvia"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-20-20-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22435",
+    "title": "The search for the 草の人",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/20/bure518.jpg",
+    "sourcePage": "https://eriomura.com/blog/8660",
+    "width": 435,
+    "height": 323,
+    "alt": "The chief of the rangers wants リュウ (Ryu) and ボッシュ (Bow) to get the help of the 草の人, to find out why the forest of ゲイト村 (Gate) withered.",
+    "caption": "The chief of the rangers wants リュウ (Ryu) and ボッシュ (Bow) to get the help of the 草の人, to find out why the forest of ゲイト村 (Gate) withered.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第20話).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "草の人"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-noheroes-japanese",
@@ -53560,6 +54468,33 @@
     "scene": "bof2-journey-dolphinride"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-21-10-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22436",
+    "title": "A web of skin inside the whale",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/21/bure531.jpg",
+    "sourcePage": "https://eriomura.com/blog/8673",
+    "width": 435,
+    "height": 323,
+    "alt": "A web of skin blocks the way inside the whale グランパ. The message says that it might open with a punch.",
+    "caption": "A web of skin blocks the way inside the whale グランパ. The message says that it might open with a punch.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第21話).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "グランパ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-uvula-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-2.md",
@@ -53793,6 +54728,33 @@
     ],
     "language": "english",
     "scene": "bof2-journey-cansleep"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-21-24-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22436",
+    "title": "グランパ offers a ride",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/21/bure545.jpg",
+    "sourcePage": "https://eriomura.com/blog/8673",
+    "width": 435,
+    "height": 323,
+    "alt": "グランパ thanks the party at the coast and offers to carry them across the sea on his back.",
+    "caption": "グランパ thanks the party at the coast and offers to carry them across the sea on his back.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第21話).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "グランパ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-whalebell-japanese",

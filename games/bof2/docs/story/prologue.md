@@ -1,6 +1,6 @@
 # [22411] The Journey, Prologue: ゲイト村 (Gate) and the Rangers
 
-How the story of Breath of Fire II begins, up to the lost pet. The Japanese pictures are from two play diaries: photos of the Super Famicom version by junkjunkgame, who named the hero じゃんく, and pictures of the Game Boy Advance version by pu2014. The English pictures are from Scintilla's playthrough, which uses a fan translation. A table of its names is in [part 1](journey.md), where the story goes on.
+How the story of Breath of Fire II begins, up to the lost pet. The Japanese pictures are from two play diaries: photos of the Super Famicom version by junkjunkgame, who named the hero じゃんく, and pictures of the Game Boy Advance version by pu2014. More Japanese pictures are from [the diary of eriomura.com](https://eriomura.com/blog/3513), played on Nintendo Switch Online. The English pictures are from Scintilla's playthrough, which uses a fan translation. A table of its names is in [part 1](journey.md), where the story goes on.
 
 ## [22412] The village without color
 
@@ -44,6 +44,22 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 <!-- /illustration:bof2-prologue-gonghead -->
 
+<!-- illustration:bof2-erio-01-11-japanese -->
+![The lightning of ガナー (Ganer) hits ガンヘッド (Gonghead) in the field behind ゲイト村 (Gate) and saves the child リュウ (Ryu).](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure011.jpg)
+
+*The lightning of ガナー (Ganer) hits ガンヘッド (Gonghead) in the field behind ゲイト村 (Gate) and saves the child リュウ (Ryu).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-11-japanese -->
+
+<!-- illustration:bof2-erio-01-13-japanese -->
+![ユア tells リュウ (Ryu) and ガナー (Ganer) beside the sleeping dragon that she wanted to meet her mother.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure013.jpg)
+
+*ユア tells リュウ (Ryu) and ガナー (Ganer) beside the sleeping dragon that she wanted to meet her mother.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-13-japanese -->
+
 <!-- illustration:bof2-prologue-praise-japanese -->
 ![ガナー (Ganer) praises リュウ (Ryu) because he fought to protect ユア. Behind them is the head of the sleeping dragon.](https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/4e/c5/j/o0854048013961376525.jpg)
 
@@ -82,11 +98,35 @@ Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Ca
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 <!-- /illustration:bof2-prologue-stranger -->
 
+<!-- illustration:bof2-erio-01-22-japanese -->
+![The new priest in the church of ゲイト村 (Gate) says that the church does not turn away a poor child like リュウ (Ryu), even if he should be a thief.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure022.jpg)
+
+*The new priest in the church of ゲイト村 (Gate) says that the church does not turn away a poor child like リュウ (Ryu), even if he should be a thief.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-22-japanese -->
+
+<!-- illustration:bof2-erio-01-25-japanese -->
+![ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate).](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure025.jpg)
+
+*ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-25-japanese -->
+
 Another priest, ハルク, now leads the church and says that it is the church of エバ. He lets リュウ sleep there as an orphan. In the night リュウ meets ボッシュ (Bow), a young thief, and the two run away together. [diary of junkjunkgame, part 1](https://ameblo.jp/junkjunkgame/entry-12284011556.html), [playthrough part 1](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 
 ## [22415] The cave
 
 Rain drives the two children into a cave, where they follow the tail of something large.
+
+<!-- illustration:bof2-erio-01-26-japanese -->
+![Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure026.jpg)
+
+*Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-26-japanese -->
 
 <!-- illustration:bof2-prologue-cave-japanese -->
 ![バルバロイ (Barubary) fights the child リュウ (Ryu) in the イーの洞窟. The player named the hero じゃんく.](https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/b9/f7/j/o0854048013961376523.jpg)
@@ -103,6 +143,14 @@ Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Ca
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 <!-- /illustration:bof2-prologue-cave -->
+
+<!-- illustration:bof2-erio-01-33-japanese -->
+![バルバロイ (Barubary) tells the beaten child リュウ (Ryu) in the cave to open the gate. Then he will learn the power of the god.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure033.jpg)
+
+*バルバロイ (Barubary) tells the beaten child リュウ (Ryu) in the cave to open the gate. Then he will learn the power of the god.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-33-japanese -->
 
 It belongs to the demon バルバロイ (Barubary). He throws ボッシュ (Bow) aside, calls リュウ (Ryu) the child of destiny and beats him. In the playthrough there is no way to win. He waits again [at the end of the story](journey-6.md). pu2014 calls the cave イーの洞窟. [diary of pu2014, part 2](https://ameblo.jp/pu2014/entry-11927929324.html), [diary of junkjunkgame, part 1](https://ameblo.jp/junkjunkgame/entry-12284011556.html), [playthrough part 1](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
 
@@ -185,6 +233,14 @@ The patch leads to a hunting ground. ボッシュ (Bow) shoots animals there wit
 ## [22418] The lost pet
 
 Three harpies on フタビ山 (Mt. Fubi) talk about eating cats and dogs.
+
+<!-- illustration:bof2-erio-02-03-japanese -->
+![Three harpies attack リュウ (Ryu) and ボッシュ (Bow) on フタビ山 (Mt. Fubi). One says that she will take the tasty one.](https://eriomura.sakura.ne.jp/images/games/burefai2/2/bure047.jpg)
+
+*Three harpies attack リュウ (Ryu) and ボッシュ (Bow) on フタビ山 (Mt. Fubi). One says that she will take the tasty one.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第二話). [Source](https://eriomura.com/blog/3930).
+<!-- /illustration:bof2-erio-02-03-japanese -->
 
 <!-- illustration:bof2-prologue-eaten-japanese -->
 ![ボッシュ (Bow) fears on フタビ山 (Mt. Fubi) that the harpies have eaten the lost pet スージー.](https://stat.ameba.jp/user_images/20170621/06/junkjunkgame/c8/26/j/o0854048013965411623.jpg)

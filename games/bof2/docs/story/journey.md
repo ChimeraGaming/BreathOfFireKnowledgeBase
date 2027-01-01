@@ -1,6 +1,6 @@
 # [22420] The Journey, Part 1: From フタビ山 (Mt. Fubi) to the Frog Prince
 
-The story of Breath of Fire II in scenes that show the same moment in Japanese and English. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. The English pictures are from Scintilla's playthrough, which uses a fan translation. The diary starts in the mountains, so this page does too. The [prologue](prologue.md) shows what happens before. It has story spoilers.
+The story of Breath of Fire II in scenes that show the same moment in Japanese and English. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. More Japanese pictures are from [the diary of eriomura.com](https://eriomura.com/blog/3513), played on Nintendo Switch Online. The English pictures are from Scintilla's playthrough, which uses a fan translation. The diary starts in the mountains, so this page does too. The [prologue](prologue.md) shows what happens before. It has story spoilers.
 
 The fan translation uses names of its own. This page uses the official English names.
 
@@ -67,6 +67,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2004/).
 <!-- /illustration:bof2-journey-suzie -->
 
+<!-- illustration:bof2-erio-02-14-japanese -->
+![While リュウ (Ryu) lies in bed, ボッシュ (Bow) promises a visitor to bring back his treasure, the ききみみずきん (M.Hood).](https://eriomura.sakura.ne.jp/images/games/burefai2/2/bure058.jpg)
+
+*While リュウ (Ryu) lies in bed, ボッシュ (Bow) promises a visitor to bring back his treasure, the ききみみずきん (M.Hood).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第二話). [Source](https://eriomura.com/blog/3930).
+<!-- /illustration:bof2-erio-02-14-japanese -->
+
 <!-- illustration:bof2-journey-sleepryu-japanese -->
 ![At night ボッシュ (Bow) leaves the sleeping リュウ (Ryu) behind. He says that he was always the better thief.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240713/20240713163013.jpg)
 
@@ -82,6 +90,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2005/).
 <!-- /illustration:bof2-journey-sleepryu -->
+
+<!-- illustration:bof2-erio-02-17-japanese -->
+![ボッシュ (Bow) finds the girl with bat wings in the house of トラウト (Trout). She says あら、ごめんあそばせ and has been faster.](https://eriomura.sakura.ne.jp/images/games/burefai2/2/bure061.jpg)
+
+*ボッシュ (Bow) finds the girl with bat wings in the house of トラウト (Trout). She says あら、ごめんあそばせ and has been faster.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第二話). [Source](https://eriomura.com/blog/3930).
+<!-- /illustration:bof2-erio-02-17-japanese -->
 
 <!-- illustration:bof2-journey-garbage-japanese -->
 ![The guard asks what リュウ (Ryu) is carrying. ボッシュ (Bow) hides in the garbage can.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240713/20240713163007.jpg)
@@ -233,7 +249,15 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2010/).
 <!-- /illustration:bof2-journey-seed -->
 
-The new woman in the show could be the thief. ランド (Rand), who works there, says that the tickets are sold out, so リュウ takes the place of ババデル (Baba). アーガス (Augus) wants to have the woman in the show, リンプー (Katt), shot with poison darts. リュウ takes the dart for her. If リンプー is hit, she cannot help in the fight with アーガス. [diary entry of 2024-07-15](https://kiroe.hatenablog.com/entry/2024/07/15/165457), [playthrough part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/), [playthrough part 8](https://lparchive.org/Breath-of-Fire-II/Update%2008/), [playthrough part 9](https://lparchive.org/Breath-of-Fire-II/Update%2009/), [playthrough part 10](https://lparchive.org/Breath-of-Fire-II/Update%2010/).
+<!-- illustration:bof2-erio-03-21-japanese -->
+![レイ (Ray) says in the inn of コルセア (Coursair) that he revived リンプー (Katt) with a magic handed down in the faith of エバ.](https://eriomura.sakura.ne.jp/images/games/burefai2/3/bure084.jpg)
+
+*レイ (Ray) says in the inn of コルセア (Coursair) that he revived リンプー (Katt) with a magic handed down in the faith of エバ.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話). [Source](https://eriomura.com/blog/3934).
+<!-- /illustration:bof2-erio-03-21-japanese -->
+
+The new woman in the show could be the thief. ランド (Rand), who works there, says that the tickets are sold out, so リュウ takes the place of ババデル (Baba). アーガス (Augus) wants to have the woman in the show, リンプー (Katt), shot with poison darts. リュウ takes the dart for her. If リンプー is hit, she cannot help in the fight with アーガス. In the diary of eriomura.com, リンプー stands in the inn after the fight, and レイ (Ray) says that he brought her back to life. [diary entry of 2024-07-15](https://kiroe.hatenablog.com/entry/2024/07/15/165457), [playthrough part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/), [playthrough part 8](https://lparchive.org/Breath-of-Fire-II/Update%2008/), [playthrough part 9](https://lparchive.org/Breath-of-Fire-II/Update%2009/), [playthrough part 10](https://lparchive.org/Breath-of-Fire-II/Update%2010/).
 
 ## [22423] ニーナ (Nina) and ジョーカー (Joker)
 
@@ -254,6 +278,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2010/).
 <!-- /illustration:bof2-journey-ninawarns -->
+
+<!-- illustration:bof2-erio-04-08-japanese -->
+![ニーナ (Nina) tells her teacher in the magic school of モトの町 (HomeTown) that she is sorry for using magic.](https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure093.jpg)
+
+*ニーナ (Nina) tells her teacher in the magic school of モトの町 (HomeTown) that she is sorry for using magic.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話). [Source](https://eriomura.com/blog/4001).
+<!-- /illustration:bof2-erio-04-08-japanese -->
 
 <!-- illustration:bof2-journey-lookout-japanese -->
 ![リンプー (Katt) tells the lookout in the hideout of ジョーカー (Joker) that he can take a rest now.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163659.jpg)
@@ -286,6 +318,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2013/).
 <!-- /illustration:bof2-journey-lickboots -->
+
+<!-- illustration:bof2-erio-04-13-japanese -->
+![ニーナ (Nina) thanks リュウ (Ryu) and リンプー (Katt) in the hideout of ジョーカー (Joker). Fallen rocks lie behind her, and ミイナ (Mina) stands on the left.](https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure098.jpg)
+
+*ニーナ (Nina) thanks リュウ (Ryu) and リンプー (Katt) in the hideout of ジョーカー (Joker). Fallen rocks lie behind her, and ミイナ (Mina) stands on the left.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話). [Source](https://eriomura.com/blog/4001).
+<!-- /illustration:bof2-erio-04-13-japanese -->
 
 <!-- illustration:bof2-journey-jokershape-japanese -->
 ![ジョーカー (Joker) has turned into a monster and orders ニーナ (Nina) to kneel.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163701.jpg)
@@ -341,6 +381,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2014/).
 <!-- /illustration:bof2-journey-blackwings -->
 
+<!-- illustration:bof2-erio-05-06-japanese -->
+![ステン (Sten) tells the people in front of ウインディア (Windia) that リュウ (Ryu) has vanished into another dimension (いじげんくうかん).](https://eriomura.sakura.ne.jp/images/games/burefai2/5/bure108.jpg)
+
+*ステン (Sten) tells the people in front of ウインディア (Windia) that リュウ (Ryu) has vanished into another dimension (いじげんくうかん).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第五話). [Source](https://eriomura.com/blog/4018).
+<!-- /illustration:bof2-erio-05-06-japanese -->
+
 <!-- illustration:bof2-journey-sten-japanese -->
 ![ステン (Sten) tries to calm the young lady in ウインディア (Windia) after his trick.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163704.jpg)
 
@@ -361,7 +409,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 ## [22425] カペタン村 (Capitan), the new home and the first fusion
 
-The people of カペタン村 are trapped in their dried-up well, and レイ (Ray) is already there.
+The people of カペタン村 are trapped in their dried-up well, and レイ (Ray) is already there. When the water comes back, he holds it back with a shield (シールド) while the party frees the villagers. Then he lets go, and everybody has to run.
 
 <!-- illustration:bof2-journey-carpenter-japanese -->
 ![A boy in the house of a carpenter in カペタン村 (Capitan) tells how the monsters came.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173513.jpg)
@@ -378,6 +426,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2021/).
 <!-- /illustration:bof2-journey-carpenter -->
+
+<!-- illustration:bof2-erio-06-16-japanese -->
+![レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him.](https://eriomura.sakura.ne.jp/images/games/burefai2/6/bure130.jpg)
+
+*レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第六話). [Source](https://eriomura.com/blog/4531).
+<!-- /illustration:bof2-erio-06-16-japanese -->
 
 <!-- illustration:bof2-journey-newhome-japanese -->
 ![ボッシュ (Bow) welcomes リュウ (Ryu) in front of the repaired house.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173506.jpg)
@@ -410,6 +466,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2018/).
 <!-- /illustration:bof2-journey-whospell -->
+
+<!-- illustration:bof2-erio-07-14-japanese -->
+![レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house.](https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure151.jpg)
+
+*レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話). [Source](https://eriomura.com/blog/5198).
+<!-- /illustration:bof2-erio-07-14-japanese -->
 
 <!-- illustration:bof2-journey-fusiontest-japanese -->
 ![サナモ tells リュウ (Ryu) that she and her grandmother are testing 合体 (fusion).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173528.jpg)
@@ -480,6 +544,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2021/).
 <!-- /illustration:bof2-journey-frogpond -->
+
+<!-- illustration:bof2-erio-09-07-japanese -->
+![The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.](https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure197.jpg)
+
+*The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話). [Source](https://eriomura.com/blog/5426).
+<!-- /illustration:bof2-erio-09-07-japanese -->
 
 <!-- illustration:bof2-journey-statue-japanese -->
 ![セソ, the shaman of water, had been turned to stone after she picked a fight with the witch.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163513.jpg)

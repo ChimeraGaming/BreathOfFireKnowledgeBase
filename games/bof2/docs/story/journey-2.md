@@ -1,6 +1,6 @@
 # [22430] The Journey, Part 2: スイマー城 (SimaFort), トラウト (Trout) and the Whale
 
-The story goes on with the prince who was a frog. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. The English pictures are from Scintilla's playthrough, which uses a fan translation. A table of its names is in [part 1](journey.md). This page has story spoilers.
+The story goes on with the prince who was a frog. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. More Japanese pictures are from [the diary of eriomura.com](https://eriomura.com/blog/3513), played on Nintendo Switch Online. The English pictures are from Scintilla's playthrough, which uses a fan translation. A table of its names is in [part 1](journey.md). This page has story spoilers.
 
 ## [22431] The false prince of スイマー城 (SimaFort)
 
@@ -22,6 +22,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2026/).
 <!-- /illustration:bof2-journey-carried -->
 
+<!-- illustration:bof2-erio-10-23-japanese -->
+![The false prince of スイマー城 (SimaFort) tells リュウ (Ryu) and リンプー (Katt) that タペタ (Jean) only believes that he is the prince.](https://eriomura.sakura.ne.jp/images/games/burefai2/10/bure237.jpg)
+
+*The false prince of スイマー城 (SimaFort) tells リュウ (Ryu) and リンプー (Katt) that タペタ (Jean) only believes that he is the prince.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第十話). [Source](https://eriomura.com/blog/5433).
+<!-- /illustration:bof2-erio-10-23-japanese -->
+
 <!-- illustration:bof2-journey-petape-japanese -->
 ![ペタペ, the sister of タペタ (Jean), pushes a heavy stone toward the water outside スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140059.jpg)
 
@@ -37,6 +45,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2026/).
 <!-- /illustration:bof2-journey-petape -->
+
+<!-- illustration:bof2-erio-12-06-japanese -->
+![ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure262.jpg)
+
+*ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話). [Source](https://eriomura.com/blog/5450).
+<!-- /illustration:bof2-erio-12-06-japanese -->
 
 <!-- illustration:bof2-journey-worms-japanese -->
 ![The party stands at a pen full of worms in the kitchens of スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140044.jpg)
@@ -108,6 +124,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2028/).
 <!-- /illustration:bof2-journey-toilet -->
 
+<!-- illustration:bof2-erio-13-19-japanese -->
+![The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand.](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure302.jpg)
+
+*The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話). [Source](https://eriomura.com/blog/5455).
+<!-- /illustration:bof2-erio-13-19-japanese -->
+
 <!-- illustration:bof2-journey-nuts-japanese -->
 ![ニムフ (Nimufu) finds it strange that anybody would jump into a toilet for such a thing.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140105.jpg)
 
@@ -145,6 +169,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2030/).
 <!-- /illustration:bof2-journey-badwords -->
+
+<!-- illustration:bof2-erio-14-12-japanese -->
+![ペタペ says in the throne room of スイマー城 (SimaFort) that her brother タペタ (Jean) cannot lose when it comes to cooking.](https://eriomura.sakura.ne.jp/images/games/burefai2/14/bure323.jpg)
+
+*ペタペ says in the throne room of スイマー城 (SimaFort) that her brother タペタ (Jean) cannot lose when it comes to cooking.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第14話). [Source](https://eriomura.com/blog/5466).
+<!-- /illustration:bof2-erio-14-12-japanese -->
+
+<!-- illustration:bof2-erio-14-17-japanese -->
+![The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.](https://eriomura.sakura.ne.jp/images/games/burefai2/14/bure328.jpg)
+
+*The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第14話). [Source](https://eriomura.com/blog/5466).
+<!-- /illustration:bof2-erio-14-17-japanese -->
 
 <!-- illustration:bof2-journey-menu-japanese -->
 ![The false prince comes into the kitchen of スイマー城 (SimaFort) and finds the menu tasty: cockroach, worm and goldfly.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140102.jpg)
@@ -210,6 +250,46 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2032/).
 <!-- /illustration:bof2-journey-bigroach -->
 
+<!-- illustration:bof2-erio-15-12-japanese -->
+![The false prince of スイマー城 (SimaFort) names his three dishes: みみずのペペロンチーニ, フライド・ゴキブリ and ハエのプディング.](https://eriomura.sakura.ne.jp/images/games/burefai2/15/bure355.jpg)
+
+*The false prince of スイマー城 (SimaFort) names his three dishes: みみずのペペロンチーニ, フライド・ゴキブリ and ハエのプディング.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第15話). [Source](https://eriomura.com/blog/6712).
+<!-- /illustration:bof2-erio-15-12-japanese -->
+
+<!-- illustration:bof2-erio-15-18-japanese -->
+![The head cook of スイマー城 (SimaFort) finds fault with the dish of タペタ (Jean): when worms grow too big, their meat gets tough and loses its taste.](https://eriomura.sakura.ne.jp/images/games/burefai2/15/bure361.jpg)
+
+*The head cook of スイマー城 (SimaFort) finds fault with the dish of タペタ (Jean): when worms grow too big, their meat gets tough and loses its taste.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第15話). [Source](https://eriomura.com/blog/6712).
+<!-- /illustration:bof2-erio-15-18-japanese -->
+
+<!-- illustration:bof2-erio-16-08-japanese -->
+![The king of スイマー城 (SimaFort) turns his back and says that the winner is the タペタ on his left.](https://eriomura.sakura.ne.jp/images/games/burefai2/16/bure377.jpg)
+
+*The king of スイマー城 (SimaFort) turns his back and says that the winner is the タペタ on his left.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第16話). [Source](https://eriomura.com/blog/6717).
+<!-- /illustration:bof2-erio-16-08-japanese -->
+
+<!-- illustration:bof2-erio-17-05-japanese -->
+![The false prince says under スイマー城 (SimaFort) that his name is クワドラ (Kuwadora). ペタペ lies on the floor.](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure406.jpg)
+
+*The false prince says under スイマー城 (SimaFort) that his name is クワドラ (Kuwadora). ペタペ lies on the floor.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話). [Source](https://eriomura.com/blog/6723).
+<!-- /illustration:bof2-erio-17-05-japanese -->
+
+<!-- illustration:bof2-erio-17-16-japanese -->
+![The wall under スイマー城 (SimaFort) opens in front of リュウ (Ryu). Behind it stands the ソルブレイド (SoleSD).](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure417.jpg)
+
+*The wall under スイマー城 (SimaFort) opens in front of リュウ (Ryu). Behind it stands the ソルブレイド (SoleSD).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話). [Source](https://eriomura.com/blog/6723).
+<!-- /illustration:bof2-erio-17-16-japanese -->
+
 <!-- illustration:bof2-journey-brother-japanese -->
 ![タペタ (Jean) is happy that his sister ペタペ is not angry any more.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163301.jpg)
 
@@ -226,7 +306,7 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 <!-- /illustration:bof2-journey-brother -->
 
-The party fetches the ingredients from under the castle: a giant cockroach, a worm and the 金バエ (GoldFly). The head cook has been won over by the false prince, and in the end the party has to fight him. His real form is クワドラ (Kuwadora). Then タペタ (Jean) joins again. For the contest itself see [料理勝負](index.md), and for the fights see [Bosses](../playing/bosses.md). [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [diary entry of 2024-08-15](https://kiroe.hatenablog.com/entry/2024/08/15/164633), [playthrough part 30](https://lparchive.org/Breath-of-Fire-II/Update%2030/), [playthrough part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [playthrough part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/), [playthrough part 33](https://lparchive.org/Breath-of-Fire-II/Update%2033/), [playthrough part 34](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
+The party fetches the ingredients from under the castle: a giant cockroach, a worm and the 金バエ (GoldFly). The head cook has been won over by the false prince, and in the end the party has to fight him. His real form is クワドラ (Kuwadora). He tries to blow up the castle, but タペタ explains that the self-destruct device was a lie to keep thieves away. Behind it stands the ソルブレイド (SoleSD). Then タペタ (Jean) joins again. For the contest itself see [料理勝負](index.md), and for the fights see [Bosses](../playing/bosses.md). [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [diary entry of 2024-08-15](https://kiroe.hatenablog.com/entry/2024/08/15/164633), [playthrough part 30](https://lparchive.org/Breath-of-Fire-II/Update%2030/), [playthrough part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [playthrough part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/), [playthrough part 33](https://lparchive.org/Breath-of-Fire-II/Update%2033/), [playthrough part 34](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 
 ## [22434] The house of トラウト (Trout)
 
@@ -247,6 +327,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2037/).
 <!-- /illustration:bof2-journey-kilgore -->
+
+<!-- illustration:bof2-erio-18-18-japanese -->
+![パティ (Patty) says in the house of トラウト (Trout) that he makes many thieves work for him to grow richer.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure450.jpg)
+
+*パティ (Patty) says in the house of トラウト (Trout) that he makes many thieves work for him to grow richer.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
+<!-- /illustration:bof2-erio-18-18-japanese -->
+
+<!-- illustration:bof2-erio-18-26-japanese -->
+![キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure458.jpg)
+
+*キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
+<!-- /illustration:bof2-erio-18-26-japanese -->
 
 <!-- illustration:bof2-journey-mansion-japanese -->
 ![リュウ (Ryu) and ボッシュ (Bow) search the house of トラウト (Trout) at night.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164827.jpg)
@@ -296,6 +392,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
 <!-- /illustration:bof2-journey-trout -->
 
+<!-- illustration:bof2-erio-19-23-japanese -->
+![ボッシュ (Bow) gets the ききみみずきん (M.Hood) in the cellar of トラウト (Trout), with リュウ (Ryu) and パティ (Patty).](https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure482.jpg)
+
+*ボッシュ (Bow) gets the ききみみずきん (M.Hood) in the cellar of トラウト (Trout), with リュウ (Ryu) and パティ (Patty).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話). [Source](https://eriomura.com/blog/6756).
+<!-- /illustration:bof2-erio-19-23-japanese -->
+
+<!-- illustration:bof2-erio-19-28-japanese -->
+![キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.](https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure487.jpg)
+
+*キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話). [Source](https://eriomura.com/blog/6756).
+<!-- /illustration:bof2-erio-19-28-japanese -->
+
 <!-- illustration:bof2-journey-stirs-japanese -->
 ![The forest around ゲイト村 (Gate) has withered. The text says that something evil has just stirred.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164804.jpg)
 
@@ -312,11 +424,19 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
 <!-- /illustration:bof2-journey-stirs -->
 
-キルゴア had sent ボッシュ into that house in the first place. He asks him to go in once more, because something is wrong with トラウト. リュウ (Ryu) and ボッシュ go alone, find a hidden cellar behind a mirror and free パティ. Far away, the forest around ゲイト村 (Gate) withers. [diary entry of 2024-08-18](https://kiroe.hatenablog.com/entry/2024/08/18/171118), [playthrough part 37](https://lparchive.org/Breath-of-Fire-II/Update%2037/), [playthrough part 38](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
+キルゴア had sent ボッシュ into that house in the first place. He asks him to go in once more, because something is wrong with トラウト. リュウ (Ryu) and ボッシュ go alone, find a hidden cellar behind a mirror and free パティ. ボッシュ gets the ききみみずきん (M.Hood) back, and キルゴア lets the party keep it. Far away, the forest around ゲイト村 (Gate) withers. [diary entry of 2024-08-18](https://kiroe.hatenablog.com/entry/2024/08/18/171118), [playthrough part 37](https://lparchive.org/Breath-of-Fire-II/Update%2037/), [playthrough part 38](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
 
 ## [22435] The rangers give up
 
 Four rangers went to ゲイト村 (Gate), met a demon and came back to say that this is no job for rangers.
+
+<!-- illustration:bof2-erio-20-05-japanese -->
+![A ranger tells in the guild that the trees in the forest of ゲイト村 (Gate) have suddenly withered.](https://eriomura.sakura.ne.jp/images/games/burefai2/20/bure503.jpg)
+
+*A ranger tells in the guild that the trees in the forest of ゲイト村 (Gate) have suddenly withered.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第20話). [Source](https://eriomura.com/blog/8660).
+<!-- /illustration:bof2-erio-20-05-japanese -->
 
 <!-- illustration:bof2-journey-chief-japanese -->
 ![The chief of the rangers tells ボッシュ (Bow) that they can only wait for a hero to appear.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164818.jpg)
@@ -334,6 +454,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2039/).
 <!-- /illustration:bof2-journey-chief -->
 
+<!-- illustration:bof2-erio-20-09-japanese -->
+![リュウ (Ryu) and ボッシュ (Bow) hear in the guild that the demon has three eyes and a huge body covered by a hard shell.](https://eriomura.sakura.ne.jp/images/games/burefai2/20/bure507.jpg)
+
+*リュウ (Ryu) and ボッシュ (Bow) hear in the guild that the demon has three eyes and a huge body covered by a hard shell.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第20話). [Source](https://eriomura.com/blog/8660).
+<!-- /illustration:bof2-erio-20-09-japanese -->
+
 <!-- illustration:bof2-journey-sylvia-japanese -->
 ![シルビア comes in with the news that the rich トラウト (Trout) was a monster.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164821.jpg)
 
@@ -349,6 +477,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2039/).
 <!-- /illustration:bof2-journey-sylvia -->
+
+<!-- illustration:bof2-erio-20-20-japanese -->
+![The chief of the rangers wants リュウ (Ryu) and ボッシュ (Bow) to get the help of the 草の人, to find out why the forest of ゲイト村 (Gate) withered.](https://eriomura.sakura.ne.jp/images/games/burefai2/20/bure518.jpg)
+
+*The chief of the rangers wants リュウ (Ryu) and ボッシュ (Bow) to get the help of the 草の人, to find out why the forest of ゲイト村 (Gate) withered.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第20話). [Source](https://eriomura.com/blog/8660).
+<!-- /illustration:bof2-erio-20-20-japanese -->
 
 <!-- illustration:bof2-journey-noheroes-japanese -->
 ![The chief tells リュウ (Ryu) and ボッシュ (Bow) not to try to be heroes, but to do their best at what they can do.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164810.jpg)
@@ -468,6 +604,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
 <!-- /illustration:bof2-journey-dolphinride -->
 
+<!-- illustration:bof2-erio-21-10-japanese -->
+![A web of skin blocks the way inside the whale グランパ. The message says that it might open with a punch.](https://eriomura.sakura.ne.jp/images/games/burefai2/21/bure531.jpg)
+
+*A web of skin blocks the way inside the whale グランパ. The message says that it might open with a punch.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第21話). [Source](https://eriomura.com/blog/8673).
+<!-- /illustration:bof2-erio-21-10-japanese -->
+
 <!-- illustration:bof2-journey-uvula-japanese -->
 ![リュウ (Ryu) finds the uvula of the whale グランパ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163427.jpg)
 
@@ -531,6 +675,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2043/).
 <!-- /illustration:bof2-journey-cansleep -->
+
+<!-- illustration:bof2-erio-21-24-japanese -->
+![グランパ thanks the party at the coast and offers to carry them across the sea on his back.](https://eriomura.sakura.ne.jp/images/games/burefai2/21/bure545.jpg)
+
+*グランパ thanks the party at the coast and offers to carry them across the sea on his back.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第21話). [Source](https://eriomura.com/blog/8673).
+<!-- /illustration:bof2-erio-21-24-japanese -->
 
 <!-- illustration:bof2-journey-whalebell-japanese -->
 ![マイヨール is happy in his cave that he can play with グランパ again.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163436.jpg)

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.125 - 2027-01-01
+
+- Added 35 Japanese pictures of story scenes that had none to the prologue and the first two parts of the journey in Breath of Fire II, with four facts for the text.
+
 ## 0.3.124 - 2027-01-01
 
 - Added 22 Japanese pictures to Breath of Fire II, most of them in sections that had none: weapons, shields, shops, key items, treasure, saving and status.
