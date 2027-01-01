@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.20 - 2026-12-31
+
+- Added 11 resources: podcasts from Retronauts and RPGFan, written opinions and a Japanese box art comparison for II.
+- Added 11 pictures for 6: the Ryu and Nina costumes based on the first five games and six フェロー drawings.
+- Added 5 Japanese pictures for II, including Kaiser Dragon, a Shaman union and Sten outside Highfort.
+
 ## 0.3.19 - 2026-12-31
 
 - Added 54 resources: player guides for I to IV from Deis' Discs, reviews and essays, Capcom USA articles and reports on the 2025 PC release of IV.

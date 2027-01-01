@@ -70,6 +70,54 @@ Japanese promotional image published April 12, 2016. Capcom (game imagery and an
 Japanese promotional image published April 12, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160412038/).
 <!-- /illustration:bof6-art-shigezane -->
 
+<!-- illustration:bof6-art-amilia -->
+![アミリア is a ★5 フェロー of the アルガル族 who attacks from a distance with spells.](https://www.4gamer.net/games/227/G022777/20160301084/SS/012.jpg)
+
+*アミリア is a ★5 フェロー of the アルガル族 who attacks from a distance with spells.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-art-amilia -->
+
+<!-- illustration:bof6-art-gilliam -->
+![ギリアム is a ★5 フェロー of the ウルバ族 who fights up close with fists.](https://www.4gamer.net/games/227/G022777/20160301084/SS/014.jpg)
+
+*ギリアム is a ★5 フェロー of the ウルバ族 who fights up close with fists.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-art-gilliam -->
+
+<!-- illustration:bof6-art-jubei -->
+![ジュウベエ, an older member of the カマイタチ族 with an eyepatch, is a ★5 フェロー who uses a bow.](https://www.4gamer.net/games/227/G022777/20160301084/SS/026.jpg)
+
+*ジュウベエ, an older member of the カマイタチ族 with an eyepatch, is a ★5 フェロー who uses a bow.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-art-jubei -->
+
+<!-- illustration:bof6-art-leto -->
+![レト is a general of インシディア帝国. Players could summon her as a フェロー after the mission 将軍レトの憂鬱.](https://www.4gamer.net/games/227/G022777/20160729060/SS/015.jpg)
+
+*レト is a general of インシディア帝国. Players could summon her as a フェロー after the mission 将軍レトの憂鬱.*
+
+Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
+<!-- /illustration:bof6-art-leto -->
+
+<!-- illustration:bof6-art-meryl -->
+![メリル is a ★5 フェロー, shown here as a ブレイドアデプト.](https://www.4gamer.net/games/227/G022777/20160729060/SS/008.jpg)
+
+*メリル is a ★5 フェロー, shown here as a ブレイドアデプト.*
+
+Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
+<!-- /illustration:bof6-art-meryl -->
+
+<!-- illustration:bof6-art-peridot -->
+![ペリドット is a ★5 フェロー, shown here as a 魔術師.](https://www.4gamer.net/games/227/G022777/20160729060/SS/005.jpg)
+
+*ペリドット is a ★5 フェロー, shown here as a 魔術師.*
+
+Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
+<!-- /illustration:bof6-art-peridot -->
+
 | Name | Published role |
 | --- | --- |
 | ニーナ, Nina | Winged-clan girl whose song connects to the dragon story |

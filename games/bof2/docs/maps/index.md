@@ -110,6 +110,14 @@ Almar's [SNES walkthrough](https://almarsguides.com/retro/walkthroughs/snes/game
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
 <!-- /illustration:bof2-original-sten-gap -->
 
+<!-- illustration:bof2-gamespark-sten-highfort -->
+![Outside Highfort, the fortress in Highland, ステン (Sten) asks if they really have to go into the castle.](https://www.gamespark.jp/imgs/zoom/78151.jpg)
+
+*Outside Highfort, the fortress in Highland, ステン (Sten) asks if they really have to go into the castle.*
+
+Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. Place identified by matching part 51 of the Breath of Fire II playthrough at the Let's Play Archive. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
+<!-- /illustration:bof2-gamespark-sten-highfort -->
+
 ## [20981] TownShip
 
 The [TownShip guide](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/) illustrates carpenter choices and village services. Its first-carpenter example shows the town's houses, paths and central fountain.

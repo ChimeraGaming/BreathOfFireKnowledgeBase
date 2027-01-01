@@ -96,4 +96,12 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: guide and screenshot publication; individual capturer not separately named. [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/fishingrewards/).
 <!-- /illustration:bof2-original-lovebr-fishing -->
 
+<!-- illustration:bof2-gamespark-fishing -->
+![Ryu fishes at a coastal fishing spot. The bars show the rod, たくみのさお, and the fish, きす.](https://www.gamespark.jp/imgs/zoom/78149.jpg)
+
+*Ryu fishes at a coastal fishing spot. The bars show the rod, たくみのさお, and the fish, きす.*
+
+Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
+<!-- /illustration:bof2-gamespark-fishing -->
+
 [File formats](../file-formats/index.md) | [Combat](../combat/index.md) | [Union bonuses](../combat/shaman-union.md) | [Save data](../save-data/index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

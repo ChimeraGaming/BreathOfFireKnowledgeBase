@@ -2470,5 +2470,67 @@
     "evidence": [
       "https://gameinformer.com/b/features/archive/2010/05/14/retrospective-opening-remarks"
     ]
+  },
+  {
+    "id": "bof1-retronauts-380",
+    "name": "Retronauts Episode 380: Breath of Fire I & II",
+    "author": "Jeremy Parish, Bob Mackey, Nadia Oxford and Alex Meyers; Retronauts",
+    "originalUrl": "https://retronauts.com/article/1746/retronauts-episode-380-breath-of-fire-i-ii",
+    "canonicalUrl": "https://retronauts.com/article/1746/retronauts-episode-380-breath-of-fire-i-ii",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "A podcast of 1 hour 42 minutes on the start of the series, mainly the first two games and their translations.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2021-05-31",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://retronauts.com/article/1746/retronauts-episode-380-breath-of-fire-i-ii",
+    "limitations": [
+      "The podcast page was read. The audio was not checked.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://retronauts.com/article/1746/retronauts-episode-380-breath-of-fire-i-ii"
+    ]
+  },
+  {
+    "id": "bof1-comicbook-proper-return",
+    "name": "Capcom’s Classic JRPG Series Needs a Proper Return After a Decade",
+    "author": "Justin Joy; ComicBook.com",
+    "originalUrl": "https://comicbook.com/gaming/feature/capcoms-classic-jrpg-series-needs-a-proper-return-after-a-decade/",
+    "canonicalUrl": "https://comicbook.com/gaming/feature/capcoms-classic-jrpg-series-needs-a-proper-return-after-a-decade/",
+    "category": "Series history",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "An opinion piece on the series and its long absence.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2025-10-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://comicbook.com/gaming/feature/capcoms-classic-jrpg-series-needs-a-proper-return-after-a-decade/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://comicbook.com/gaming/feature/capcoms-classic-jrpg-series-needs-a-proper-return-after-a-decade/"
+    ]
   }
 ]

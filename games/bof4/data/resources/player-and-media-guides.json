@@ -2297,5 +2297,67 @@
     "evidence": [
       "https://kotaku.com/breath-fire-4-ps5-gog-rpg-capcom-pc-port-1851777832"
     ]
+  },
+  {
+    "id": "bof4-retro-encounter-final-thoughts",
+    "name": "Episodes 114 & 116: Breath of Fire IV",
+    "author": "Michael Sollosi and others; RPGFan",
+    "originalUrl": "https://classic.rpgfan.com/features/Retro_Encounter_Final_Thoughts/116.html",
+    "canonicalUrl": "https://classic.rpgfan.com/features/Retro_Encounter_Final_Thoughts/116.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Written opinions from the Retro Encounter podcast panel after finishing the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://classic.rpgfan.com/features/Retro_Encounter_Final_Thoughts/116.html",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "No publication date was found."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://classic.rpgfan.com/features/Retro_Encounter_Final_Thoughts/116.html"
+    ]
+  },
+  {
+    "id": "bof4-gamingbolt-time-forgot",
+    "name": "Awesome Games That Time Forgot: Breath of Fire 4",
+    "author": "George Reith; GamingBolt",
+    "originalUrl": "https://gamingbolt.com/awesome-games-that-time-forgot-breath-of-fire-4",
+    "canonicalUrl": "https://gamingbolt.com/awesome-games-that-time-forgot-breath-of-fire-4",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A short look back at the game and why the writer liked it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2010-06-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gamingbolt.com/awesome-games-that-time-forgot-breath-of-fire-4",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://gamingbolt.com/awesome-games-that-time-forgot-breath-of-fire-4"
+    ]
   }
 ]

@@ -2028,5 +2028,130 @@
     "evidence": [
       "https://www.christcenteredgamer.com/reviews/handhelds/gameboy-advance/breath-of-fire-2-snes"
     ]
+  },
+  {
+    "id": "bof2-retro-encounter-464",
+    "name": "Retro Encounter 464 - Breath of Fire II Part I",
+    "author": "Zach Wilkerson, Matt Wardell, Mike Salbato and Paul Dennis; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/2025/07/17/retro-encounter-464-breath-of-fire-ii-part-i/",
+    "canonicalUrl": "https://www.rpgfan.com/2025/07/17/retro-encounter-464-breath-of-fire-ii-part-i/",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "The first of two podcast episodes on the Super Nintendo game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2025-07-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/2025/07/17/retro-encounter-464-breath-of-fire-ii-part-i/",
+    "limitations": [
+      "The podcast page was read. The audio was not checked.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/2025/07/17/retro-encounter-464-breath-of-fire-ii-part-i/"
+    ]
+  },
+  {
+    "id": "bof2-retro-encounter-465",
+    "name": "Retro Encounter 465 - Breath of Fire II Part II",
+    "author": "Zach Wilkerson, Matt Wardell, Mike Salbato and Paul Dennis; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/2025/07/31/retro-encounter-465-breath-of-fire-ii-part-ii/",
+    "canonicalUrl": "https://www.rpgfan.com/2025/07/31/retro-encounter-465-breath-of-fire-ii-part-ii/",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "The second podcast episode, about the later half of the story.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2025-07-31",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/2025/07/31/retro-encounter-465-breath-of-fire-ii-part-ii/",
+    "limitations": [
+      "The podcast page was read. The audio was not checked.",
+      "Contains story spoilers.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/2025/07/31/retro-encounter-465-breath-of-fire-ii-part-ii/"
+    ]
+  },
+  {
+    "id": "bof2-retro-encounter-final-thoughts",
+    "name": "Retro Encounter Final Thoughts: Breath of Fire II",
+    "author": "Zach Wilkerson, Matt Wardell and Mike Salbato; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-ii/",
+    "canonicalUrl": "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-ii/",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo"
+    ],
+    "description": "Three written opinions from the podcast panel after finishing the game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2025-08-07",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-ii/",
+    "limitations": [
+      "Opinions belong to the reviewer.",
+      "lastUpdate is the publication date. The page was read in part."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-ii/"
+    ]
+  },
+  {
+    "id": "bof2-gamespark-cover-art",
+    "name": "全然違ウ！海外版カバーアート『ブレスオブファイアII 使命の子』",
+    "author": "Miu; Game*Spark",
+    "originalUrl": "https://www.gamespark.jp/article/2007/04/06/11820.html",
+    "canonicalUrl": "https://www.gamespark.jp/article/2007/04/06/11820.html",
+    "category": "Community reference",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Nintendo"
+    ],
+    "description": "A Japanese article that compares the Japanese and overseas box art.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2007-04-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamespark.jp/article/2007/04/06/11820.html",
+    "limitations": [
+      "The article was read in part. Its claims were not checked separately.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.gamespark.jp/article/2007/04/06/11820.html"
+    ]
   }
 ]

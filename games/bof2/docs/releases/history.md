@@ -4,6 +4,14 @@ Commercial editions and official rereleases are separate from the [USA SNES inpu
 
 ## [20321] Original editions and GBA port
 
+<!-- illustration:bof2-gamespark-cartridge -->
+![The Japanese Super Famicom cartridge of ブレス オブ ファイアII 使命の子.](https://www.gamespark.jp/imgs/zoom/78143.jpg)
+
+*The Japanese Super Famicom cartridge of ブレス オブ ファイアII 使命の子.*
+
+Japanese Super Famicom cartridge, photographed for a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
+<!-- /illustration:bof2-gamespark-cartridge -->
+
 | Market and platform | Publisher-reported date |
 | --- | --- |
 | Japan, Super Famicom | 1994-12-02 |

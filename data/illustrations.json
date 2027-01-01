@@ -1354,6 +1354,141 @@
     ]
   },
   {
+    "id": "bof2-gamespark-cartridge",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/history.md",
+    "section": "20321",
+    "title": "Super Famicom cartridge",
+    "kind": "photograph",
+    "imageUrl": "https://www.gamespark.jp/imgs/zoom/78143.jpg",
+    "sourcePage": "https://www.gamespark.jp/article/2014/10/09/52161.html",
+    "width": 670,
+    "height": 447,
+    "alt": "The Japanese Super Famicom cartridge of ブレス オブ ファイアII 使命の子.",
+    "caption": "The Japanese Super Famicom cartridge of ブレス オブ ファイアII 使命の子.",
+    "version": "Japanese Super Famicom cartridge, photographed for a 2014 article",
+    "credit": "Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Super Famicom",
+      "Cartridge"
+    ]
+  },
+  {
+    "id": "bof2-gamespark-kaiser-dragon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/magic-damage.md",
+    "section": "21286",
+    "title": "Kaiser Dragon against Ifrit",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gamespark.jp/imgs/zoom/78144.jpg",
+    "sourcePage": "https://www.gamespark.jp/article/2014/10/09/52161.html",
+    "width": 670,
+    "height": 462,
+    "alt": "Ryu, changed into カイザードラゴン (Kaiser Dragon), fights イフリート (Ifrit).",
+    "caption": "Ryu, changed into カイザードラゴン (Kaiser Dragon), fights イフリート (Ifrit).",
+    "version": "Japanese Super Famicom version, pictured in a 2014 article",
+    "credit": "Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Kaiser Dragon",
+      "Ifrit"
+    ]
+  },
+  {
+    "id": "bof2-gamespark-katt-union",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/shaman-union.md",
+    "section": "21241",
+    "title": "Katt after a Shaman union",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gamespark.jp/imgs/zoom/78152.jpg",
+    "sourcePage": "https://www.gamespark.jp/article/2014/10/09/52161.html",
+    "width": 670,
+    "height": 409,
+    "alt": "リンプー (Katt) after joining with the 魔 Shaman. おばば reacts to the new form.",
+    "caption": "リンプー (Katt) after joining with the 魔 Shaman. おばば reacts to the new form.",
+    "version": "Japanese Super Famicom version, pictured in a 2014 article",
+    "credit": "Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "Katt",
+      "Shaman union"
+    ]
+  },
+  {
+    "id": "bof2-gamespark-fishing",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/index.md",
+    "section": "21380",
+    "title": "Ryu fishing",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gamespark.jp/imgs/zoom/78149.jpg",
+    "sourcePage": "https://www.gamespark.jp/article/2014/10/09/52161.html",
+    "width": 670,
+    "height": 464,
+    "alt": "Ryu fishes at a coastal fishing spot. The bars show the rod, たくみのさお, and the fish, きす.",
+    "caption": "Ryu fishes at a coastal fishing spot. The bars show the rod, たくみのさお, and the fish, きす.",
+    "version": "Japanese Super Famicom version, pictured in a 2014 article",
+    "credit": "Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fishing"
+    ]
+  },
+  {
+    "id": "bof2-gamespark-sten-highfort",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20980",
+    "title": "Sten outside Highfort",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gamespark.jp/imgs/zoom/78151.jpg",
+    "sourcePage": "https://www.gamespark.jp/article/2014/10/09/52161.html",
+    "width": 670,
+    "height": 467,
+    "alt": "Outside Highfort, the fortress in Highland, ステン (Sten) asks if they really have to go into the castle.",
+    "caption": "Outside Highfort, the fortress in Highland, ステン (Sten) asks if they really have to go into the castle.",
+    "version": "Japanese Super Famicom version, pictured in a 2014 article",
+    "credit": "Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named. Place identified by matching part 51 of the Breath of Fire II playthrough at the Let's Play Archive.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Sten",
+      "Highfort",
+      "Highland"
+    ]
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",
@@ -5771,6 +5906,307 @@
     "subjects": [
       "シゲザネ",
       "カマイタチ族"
+    ]
+  },
+  {
+    "id": "bof6-costume-bofi",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61221",
+    "title": "リュウの服（BOFI） and ニーナの服（BOFI）",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 978,
+    "height": 1063,
+    "alt": "リュウの服（BOFI） and ニーナの服（BOFI）, costumes based on Ryu and Nina from the first game.",
+    "caption": "リュウの服（BOFI） and ニーナの服（BOFI）, costumes based on Ryu and Nina from the first game.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "リュウの服",
+      "ニーナの服"
+    ]
+  },
+  {
+    "id": "bof6-costume-bofii",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61221",
+    "title": "リュウの服（BOFII） and ニーナの服（BOFII）",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 978,
+    "height": 1063,
+    "alt": "リュウの服（BOFII） and ニーナの服（BOFII）, costumes based on Ryu and Nina from II.",
+    "caption": "リュウの服（BOFII） and ニーナの服（BOFII）, costumes based on Ryu and Nina from II.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "リュウの服",
+      "ニーナの服"
+    ]
+  },
+  {
+    "id": "bof6-costume-bofiii",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61221",
+    "title": "リュウの服（BOFIII） and ニーナの服（BOFIII）",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 978,
+    "height": 1063,
+    "alt": "リュウの服（BOFIII） and ニーナの服（BOFIII）, costumes based on Ryu and Nina from III.",
+    "caption": "リュウの服（BOFIII） and ニーナの服（BOFIII）, costumes based on Ryu and Nina from III.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "リュウの服",
+      "ニーナの服"
+    ]
+  },
+  {
+    "id": "bof6-costume-bofiv",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61221",
+    "title": "リュウの服（BOFIV） and ニーナの服（BOFIV）",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 978,
+    "height": 1063,
+    "alt": "リュウの服（BOFIV） and ニーナの服（BOFIV）, costumes based on Ryu and Nina from IV.",
+    "caption": "リュウの服（BOFIV） and ニーナの服（BOFIV）, costumes based on Ryu and Nina from IV.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "リュウの服",
+      "ニーナの服"
+    ]
+  },
+  {
+    "id": "bof6-costume-bofv",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61221",
+    "title": "リュウの服（BOFV） and ニーナの服（BOFV）",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 978,
+    "height": 1063,
+    "alt": "リュウの服（BOFV） and ニーナの服（BOFV）, costumes based on Ryu and Nina from Dragon Quarter.",
+    "caption": "リュウの服（BOFV） and ニーナの服（BOFV）, costumes based on Ryu and Nina from Dragon Quarter.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "リュウの服",
+      "ニーナの服"
+    ]
+  },
+  {
+    "id": "bof6-art-amilia",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "アミリア",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/012.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 720,
+    "height": 720,
+    "alt": "アミリア is a ★5 フェロー of the アルガル族 who attacks from a distance with spells.",
+    "caption": "アミリア is a ★5 フェロー of the アルガル族 who attacks from a distance with spells.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "アミリア",
+      "アルガル族"
+    ]
+  },
+  {
+    "id": "bof6-art-gilliam",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "ギリアム",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/014.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 720,
+    "height": 720,
+    "alt": "ギリアム is a ★5 フェロー of the ウルバ族 who fights up close with fists.",
+    "caption": "ギリアム is a ★5 フェロー of the ウルバ族 who fights up close with fists.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ギリアム",
+      "ウルバ族"
+    ]
+  },
+  {
+    "id": "bof6-art-jubei",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "ジュウベエ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160301084/SS/026.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160301084/",
+    "width": 720,
+    "height": 720,
+    "alt": "ジュウベエ, an older member of the カマイタチ族 with an eyepatch, is a ★5 フェロー who uses a bow.",
+    "caption": "ジュウベエ, an older member of the カマイタチ族 with an eyepatch, is a ★5 フェロー who uses a bow.",
+    "version": "Japanese promotional image published March 1, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ジュウベエ",
+      "カマイタチ族"
+    ]
+  },
+  {
+    "id": "bof6-art-leto",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "将軍「レト」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160729060/SS/015.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "width": 781,
+    "height": 997,
+    "alt": "レト is a general of インシディア帝国. Players could summon her as a フェロー after the mission 将軍レトの憂鬱.",
+    "caption": "レト is a general of インシディア帝国. Players could summon her as a フェロー after the mission 将軍レトの憂鬱.",
+    "version": "Japanese promotional image published July 29, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "レト",
+      "インシディア帝国"
+    ]
+  },
+  {
+    "id": "bof6-art-meryl",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "メリル",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160729060/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "width": 600,
+    "height": 515,
+    "alt": "メリル is a ★5 フェロー, shown here as a ブレイドアデプト.",
+    "caption": "メリル is a ★5 フェロー, shown here as a ブレイドアデプト.",
+    "version": "Japanese promotional image published July 29, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "メリル",
+      "ブレイドアデプト"
+    ]
+  },
+  {
+    "id": "bof6-art-peridot",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "ペリドット",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160729060/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "width": 350,
+    "height": 450,
+    "alt": "ペリドット is a ★5 フェロー, shown here as a 魔術師.",
+    "caption": "ペリドット is a ★5 フェロー, shown here as a 魔術師.",
+    "version": "Japanese promotional image published July 29, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ペリドット",
+      "魔術師"
     ]
   },
   {

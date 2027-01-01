@@ -22,6 +22,46 @@ Japanese February 2016 prelaunch test; exact client and capture platform unident
 Japanese service image published March 3, 2016; capture platform not stated. Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. [Source](https://dengekionline.com/elem/000/001/228/1228366/).
 <!-- /illustration:bof6-dengeki-weapon-shop -->
 
+<!-- illustration:bof6-costume-bofi -->
+![リュウの服（BOFI） and ニーナの服（BOFI）, costumes based on Ryu and Nina from the first game.](https://www.4gamer.net/games/227/G022777/20160301084/SS/002.jpg)
+
+*リュウの服（BOFI） and ニーナの服（BOFI）, costumes based on Ryu and Nina from the first game.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-costume-bofi -->
+
+<!-- illustration:bof6-costume-bofii -->
+![リュウの服（BOFII） and ニーナの服（BOFII）, costumes based on Ryu and Nina from II.](https://www.4gamer.net/games/227/G022777/20160301084/SS/003.jpg)
+
+*リュウの服（BOFII） and ニーナの服（BOFII）, costumes based on Ryu and Nina from II.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-costume-bofii -->
+
+<!-- illustration:bof6-costume-bofiii -->
+![リュウの服（BOFIII） and ニーナの服（BOFIII）, costumes based on Ryu and Nina from III.](https://www.4gamer.net/games/227/G022777/20160301084/SS/004.jpg)
+
+*リュウの服（BOFIII） and ニーナの服（BOFIII）, costumes based on Ryu and Nina from III.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-costume-bofiii -->
+
+<!-- illustration:bof6-costume-bofiv -->
+![リュウの服（BOFIV） and ニーナの服（BOFIV）, costumes based on Ryu and Nina from IV.](https://www.4gamer.net/games/227/G022777/20160301084/SS/005.jpg)
+
+*リュウの服（BOFIV） and ニーナの服（BOFIV）, costumes based on Ryu and Nina from IV.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-costume-bofiv -->
+
+<!-- illustration:bof6-costume-bofv -->
+![リュウの服（BOFV） and ニーナの服（BOFV）, costumes based on Ryu and Nina from Dragon Quarter.](https://www.4gamer.net/games/227/G022777/20160301084/SS/006.jpg)
+
+*リュウの服（BOFV） and ニーナの服（BOFV）, costumes based on Ryu and Nina from Dragon Quarter.*
+
+Japanese promotional image published March 1, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160301084/).
+<!-- /illustration:bof6-costume-bofv -->
+
 ## [61222] Multiplayer has a different progression trade-off
 
 The February report describes automatic party formation from the town mission board. Its multiplayer caption says missions cost no stamina but award no experience, while supplying weapon crafting/evolution materials. This is the reported test behavior, not every later mission's reward policy. [Mission section and caption][play].

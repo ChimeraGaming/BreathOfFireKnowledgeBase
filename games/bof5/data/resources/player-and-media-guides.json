@@ -1084,5 +1084,67 @@
     "evidence": [
       "https://archive.rpgclassics.com/reviews/read/bofdq_sg.shtml"
     ]
+  },
+  {
+    "id": "bof5-retro-encounter-384",
+    "name": "Retro Encounter 384 - Breath of Fire: Dragon Quarter Part I",
+    "author": "Michael Sollosi, Aleks Franiczek and Stephanie Sybydlo; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/2023/09/21/retro-encounter-384-breath-of-fire-dragon-quarter-part-i/",
+    "canonicalUrl": "https://www.rpgfan.com/2023/09/21/retro-encounter-384-breath-of-fire-dragon-quarter-part-i/",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "The first of two podcast episodes on Dragon Quarter.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-09-21",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/2023/09/21/retro-encounter-384-breath-of-fire-dragon-quarter-part-i/",
+    "limitations": [
+      "The podcast page was read. The audio was not checked.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/2023/09/21/retro-encounter-384-breath-of-fire-dragon-quarter-part-i/"
+    ]
+  },
+  {
+    "id": "bof5-retro-encounter-385",
+    "name": "Retro Encounter 385 - Breath of Fire: Dragon Quarter Part II",
+    "author": "Michael Sollosi, Stephanie Sybydlo and Aleks Franiczek; RPGFan",
+    "originalUrl": "https://www.rpgfan.com/2023/09/28/retro-encounter-385-breath-of-fire-dragon-quarter-part-ii/",
+    "canonicalUrl": "https://www.rpgfan.com/2023/09/28/retro-encounter-385-breath-of-fire-dragon-quarter-part-ii/",
+    "category": "Player retrospective",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not platform-specific"
+    ],
+    "description": "The second podcast episode on Dragon Quarter.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2023-09-28",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/2023/09/28/retro-encounter-385-breath-of-fire-dragon-quarter-part-ii/",
+    "limitations": [
+      "The podcast page was read. The audio was not checked.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgfan.com/2023/09/28/retro-encounter-385-breath-of-fire-dragon-quarter-part-ii/"
+    ]
   }
 ]
