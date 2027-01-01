@@ -20,6 +20,70 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2012/).
 <!-- /illustration:bof4-boss-maman -->
 
+<!-- illustration:bof4-solrappy-boss-skulfish -->
+![The data of スカルフィッシュ (Skulfish) in チャンバ (Chamba). It warns of poison, confusion and other ailments.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr87f4eOQS8SSqS1cui-xGdafpvivRRsAHmXUL5zV3EkMtW-Xb5WDRWnM-dZN9IEhmmHqwC03Z70LgolX0oIwnPbZZyD_Qb2g6T0BdQRoGHoO3FzYZQAjmbgmyeqtEmfhQPYhiR9YulcKy/s800/BoF4-019.jpg)
+
+*The data of スカルフィッシュ (Skulfish) in チャンバ (Chamba). It warns of poison, confusion and other ailments.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5). [Source](https://sol-rappy.blogspot.com/2016/06/4-5.html).
+<!-- /illustration:bof4-solrappy-boss-skulfish -->
+
+<!-- illustration:bof4-solrappy-boss-maman -->
+![The data of ママン (Maman) in the woods near キリア村 (Kyria). It calls her a big boar that loves apples.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDVIYco-e2qBvADOpPK70RqiTlWd3LN_aA95TSYvSUARQHOo2w3KgtXiZD6HHFwEA8T49ZuO50AAkygaxUGu4ZLqZnfYPIFiXByK_UlKIZS-KqopQr_o7p_Tefl2XyA3ljcGv08GKlhlKK/s800/BoF4-028.jpg)
+
+*The data of ママン (Maman) in the woods near キリア村 (Kyria). It calls her a big boar that loves apples.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
+<!-- /illustration:bof4-solrappy-boss-maman -->
+
+<!-- illustration:bof4-solrappy-boss-joh -->
+![ラッソ (Rasso) tells ジョ (Joh) to capture ニーナ (Nina) in the tavern in サライの町 (Sarai).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8E1mKD8CcjcqbfDBbfBMtqbyHvMUgdm1aYL2H7k5LwiPoH_xF0eV1GHajl0zi1dxgIlcNa3L-YYcYr-s1tPai9zBOOQeR9B-CJX5muzBvnlTll3_0jRrGQ9h9rz5RFP5_gwAIdc8cePYy/s800/BoF4-017.jpg)
+
+*ラッソ (Rasso) tells ジョ (Joh) to capture ニーナ (Nina) in the tavern in サライの町 (Sarai).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5). [Source](https://sol-rappy.blogspot.com/2016/06/4-5.html).
+<!-- /illustration:bof4-solrappy-boss-joh -->
+
+<!-- illustration:bof4-boss-joh -->
+![Rasso calls Joh up around Nina in the tavern in Sarai.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/64-Breath_of_Fire_IV_00337.jpg)
+
+*Rasso calls Joh up around Nina in the tavern in Sarai.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-boss-joh -->
+
+<!-- illustration:bof4-solrappy-boss-kahn-synesta -->
+![カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiags2H_AZjzY90TDZvBsh6xPTQRWSz9E0uN3Bd6dok67Hp7vJJGzVZxxSVcVyn3yXyOzNXctF4dgSTfLymqcx6jONmq0k0sAzYfvftQW_8TyFWZP9z3GUgDBfSpO0k4aWrzuYTbVhv3p42/s800/BoF4-031.jpg)
+
+*カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
+<!-- /illustration:bof4-solrappy-boss-kahn-synesta -->
+
+<!-- illustration:bof4-boss-kahn-synesta -->
+![Kahn guards the house of Marlok in Synesta. Nina, Cray and Ryu stand before him.](https://lparchive.org/Breath-of-Fire-IV/Update%2013/31-Breath_of_Fire_IV_00691.jpg)
+
+*Kahn guards the house of Marlok in Synesta. Nina, Cray and Ryu stand before him.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
+<!-- /illustration:bof4-boss-kahn-synesta -->
+
+<!-- illustration:bof4-solrappy-boss-ymechaf -->
+![ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKEzN-KkxRrC4ZYa8M_ioCeBdQn-whJXnufbH2BVVVSCo00wjDYil1Q8jWaoW9WjFm5CKIjSP2DQ5GpuW6jvSYQEJNoBcBHt4BgaZmGsr3fSSDLOH_l9zZ7sNZ8WKuuangRo1982QRLFQg/s800/BoF4-046.jpg)
+
+*ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9). [Source](https://sol-rappy.blogspot.com/2016/06/4-9.html).
+<!-- /illustration:bof4-solrappy-boss-ymechaf -->
+
+<!-- illustration:bof4-boss-ymechaf -->
+![Rasso cannot believe that Ymechaf has lost to Ryu, Nina and Cray at the top of the Causeway.](https://lparchive.org/Breath-of-Fire-IV/Update%2015/72-Breath_of_Fire_IV_00830.jpg)
+
+*Rasso cannot believe that Ymechaf has lost to Ryu, Nina and Cray at the top of the Causeway.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
+<!-- /illustration:bof4-boss-ymechaf -->
+
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
 | Joh (ジョ) | Tavern in Sarai | Rasso calls this warrior spirit to capture Nina. Ryu joins her after the fight. | [part 6](https://lparchive.org/Breath-of-Fire-IV/Update%2006/) |
@@ -53,6 +117,62 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
 <!-- /illustration:bof4-boss-rasso-armor -->
+
+<!-- illustration:bof4-solrappy-boss-kahn-village -->
+![ウナ (Una) looks down from the walkway in フーレンの里 (Worent) and asks the party not to bully カーン (Kahn), who sits beaten beside ニーナ (Nina) and サイアス (Scias).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivoNb71SzM3wAV6PcAR9crFfVgWWGPCA_lTNHS4m-KMDoGWddF50OobqioEXQKFVY4M4CgfQTs5HcNrkM3gc1qnRkBwxsNZtlU2_iEhRVqZM9eM7NSi4OewJxCDgrEPiH475S8U3jXArvh/s800/BoF4-054.jpg)
+
+*ウナ (Una) looks down from the walkway in フーレンの里 (Worent) and asks the party not to bully カーン (Kahn), who sits beaten beside ニーナ (Nina) and サイアス (Scias).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10). [Source](https://sol-rappy.blogspot.com/2016/06/4-10.html).
+<!-- /illustration:bof4-solrappy-boss-kahn-village -->
+
+<!-- illustration:bof4-solrappy-boss-fantam -->
+![ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG2eZoSPwgiN7MObMJK-GUEkB4la_5aK1NOWLEUCtK0wIRxoEBltWqCGX9Oa_3n4fvPUV2k18ZGpeXgad39r6WgipYN6LmJ9Joc4Ofd4YRKxJxrBGpEOBNShjZcD8K-gPUqstUAfo-MYUh/s800/BoF4-063.jpg)
+
+*ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11). [Source](https://sol-rappy.blogspot.com/2016/06/4-11.html).
+<!-- /illustration:bof4-solrappy-boss-fantam -->
+
+<!-- illustration:bof4-solrappy-boss-rasso-armor -->
+![ラッソ (Rasso) says he does not like to keep losing, with アイトー (his armor) behind him in the abandoned village.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuNBGUskmXsQPPBz3wMKGRt8Wc0TjlcPirjaw3syscj6EST8siWoJnQRduS-RhkBTXXs0tocMkAlg01ITkroiKIKQnHcEAP-3uCJzsdjLEqSk5fqy8E83-aAyv0cgbEAshVDoImQ7BzTUY/s800/BoF4-090.jpg)
+
+*ラッソ (Rasso) says he does not like to keep losing, with アイトー (his armor) behind him in the abandoned village.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16). [Source](https://sol-rappy.blogspot.com/2016/06/4-16.html).
+<!-- /illustration:bof4-solrappy-boss-rasso-armor -->
+
+<!-- illustration:bof4-solrappy-boss-sparrow -->
+![ニーナ (Nina), made small by the faeries, greets the bird beside its nest in パーウッズの森.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhop7KuuKjSeFnLA2YRG6vhaeIJJqEb0vMDzyi9HquHgsRGylTtugfL8gZ_V2BOVYPnfleC8VJjlgHDHykzG65zOgwAvp1DAsk8gkjl1vjm6GEJ5nJJSmgnfOwWS0vXZ7dd8tB28soO9Lmf/s800/BoF4-052.jpg)
+
+*ニーナ (Nina), made small by the faeries, greets the bird beside its nest in パーウッズの森.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10). [Source](https://sol-rappy.blogspot.com/2016/06/4-10.html).
+<!-- /illustration:bof4-solrappy-boss-sparrow -->
+
+<!-- illustration:bof4-boss-sparrow -->
+![Nina, made small by the faeries, greets the bird beside its nest.](https://lparchive.org/Breath-of-Fire-IV/Update%2017/67-Breath_of_Fire_IV_00946.jpg)
+
+*Nina, made small by the faeries, greets the bird beside its nest.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
+<!-- /illustration:bof4-boss-sparrow -->
+
+<!-- illustration:bof4-solrappy-boss-grunts -->
+![The data of ゴロスキーA (Grunt A) at the top of 風の塔 (the Tower of Wind). It is one of three killers from ルディア (Ludia) who work together.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7qAruqb7wlTXXG-1NOZXt_4sRt3BXKfV8-8RlHtlKWNlmH5LrcUPApFfCxbK9luq39sy1XOWmO9r8LFo5dA3S3KK2NEiTP3nj5ANlVWByWuGmpPKfDowjvQsXHdgp8Ec3j_RB_x9Zi_er/s800/BoF4-071.jpg)
+
+*The data of ゴロスキーA (Grunt A) at the top of 風の塔 (the Tower of Wind). It is one of three killers from ルディア (Ludia) who work together.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14). [Source](https://sol-rappy.blogspot.com/2016/06/4-14.html).
+<!-- /illustration:bof4-solrappy-boss-grunts -->
+
+<!-- illustration:bof4-boss-grunts -->
+![The data of Grunt A at the top of the Tower of Wind. It is one of three assassins, and its attacks cause ailments.](https://lparchive.org/Breath-of-Fire-IV/Update%2024/9-Breath_of_Fire_IV_01269.jpg)
+
+*The data of Grunt A at the top of the Tower of Wind. It is one of three assassins, and its attacks cause ailments.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2024/).
+<!-- /illustration:bof4-boss-grunts -->
 
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
@@ -105,6 +225,46 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
 <!-- /illustration:bof4-boss-i-and-ii -->
+
+<!-- illustration:bof4-solrappy-boss-kahn-shikk -->
+![カーン (Kahn) stands above the houses of シューク (Shikk) and says he has trained here to be a man of the sea.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY88uxQNfQOtDSdpWw7AA30b5AudKXcC5mBRtsdz4xn3BqyXvGubk-P_-5_WuSqIJ5RCR-a3jqftaVBLVy4ggzjA0bvJEk7rqnJA84pKRHnIfFQ6AriSjls8Xb53Q7HyVq0ThZrsj0uJ4R/s800/BoF4-103.jpg)
+
+*カーン (Kahn) stands above the houses of シューク (Shikk) and says he has trained here to be a man of the sea.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19). [Source](https://sol-rappy.blogspot.com/2016/06/4-19.html).
+<!-- /illustration:bof4-solrappy-boss-kahn-shikk -->
+
+<!-- illustration:bof4-solrappy-boss-marl-glebe -->
+![セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2gmInoSBytFDkQVgV4I-FQlxEFolmEHZ9Bymn4S6Xhi1nx2kWfG3SVXuGx6w-IiBida96X-mK5aajQTM2uHaO-1ibJc7MD3zqWZlzjVhnLTfnjtpLfzhtGNK8EcpQxc4PxeM6g50ENxuO/s800/BoF4-110.jpg)
+
+*セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+<!-- /illustration:bof4-solrappy-boss-marl-glebe -->
+
+<!-- illustration:bof4-solrappy-boss-i-and-ii -->
+![The data of シャイ (I), one of the two dice in 皇帝墓所 (the tomb of Fou-Lu). It says that the total of the two dice decides the attack.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXXTX7815za4VRgd7cqmFDE7cimMW4d0PBffhCGRHAGB2Rg5r4Ven5ZQQVdJVlXg3nGeMR5gE4Tsyc5S8B1BU7EuMYgv4XGPTCEj9_iadHXa7zGqjS1AzqBjqrZsUUkHMFt9FbBrg2t-CF/s800/BoF4-129.jpg)
+
+*The data of シャイ (I), one of the two dice in 皇帝墓所 (the tomb of Fou-Lu). It says that the total of the two dice decides the attack.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 22). [Source](https://sol-rappy.blogspot.com/2016/06/4-22.html).
+<!-- /illustration:bof4-solrappy-boss-i-and-ii -->
+
+<!-- illustration:bof4-solrappy-boss-won-qu-gate -->
+![オンクー (Won-Qu) asks アースラ (Ursula), リュウ (Ryu) and ニーナ (Nina) who dares to enter the resting place of its master, at 皇帝墓所 (the tomb of Fou-Lu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFHIeBitOPZDk4_YsVbKrJikxA1YlzilUupf4DdU48QDCvtx_SGMMIxSkcHKjwovd40wKygXNHykVLGlqIndgO7DGoZBVnyNZplAO-pkcyZc7Al6zN34Dsara95HxCgqu6rTAD_dMo8am0/s800/BoF4-128.jpg)
+
+*オンクー (Won-Qu) asks アースラ (Ursula), リュウ (Ryu) and ニーナ (Nina) who dares to enter the resting place of its master, at 皇帝墓所 (the tomb of Fou-Lu).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 22). [Source](https://sol-rappy.blogspot.com/2016/06/4-22.html).
+<!-- /illustration:bof4-solrappy-boss-won-qu-gate -->
+
+<!-- illustration:bof4-boss-won-qu-gate -->
+![Won-Qu asks Nina, Ryu and Ursula who dares to enter the resting place of its master, at the tomb of Fou-Lu.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/59-Breath_of_Fire_IV_02324.jpg)
+
+*Won-Qu asks Nina, Ryu and Ursula who dares to enter the resting place of its master, at the tomb of Fou-Lu.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
+<!-- /illustration:bof4-boss-won-qu-gate -->
 
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
@@ -178,6 +338,46 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終�
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
 <!-- /illustration:bof4-sfc-boss-astral -->
 
+<!-- illustration:bof4-solrappy-boss-a-tur -->
+![The data of アーター (A-Tur) in 帝都 (Chedo). It calls it a divine beast that serves フォウル (Fou-Lu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOuqK0Ln3-jE-Id33LGvHRyCGrxFxJigYJOKUgEGejfzEOeETTnQ5slG2nuWgeNAGbSd38evPKTaXsQ6Ap9D6qrnINpqpLtPzEbTqOQKot2ak2LXHJMg9dHPhDjCRHx1YyYVa0QY0DpS1C/s800/BoF4-135.jpg)
+
+*The data of アーター (A-Tur) in 帝都 (Chedo). It calls it a divine beast that serves フォウル (Fou-Lu).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 24). [Source](https://sol-rappy.blogspot.com/2016/06/4-24.html).
+<!-- /illustration:bof4-solrappy-boss-a-tur -->
+
+<!-- illustration:bof4-solrappy-boss-dragonne -->
+![The data of ドラゴニュート (Dragonne) in 皇城 (the Imperial Castle). It is a prototype of a dragon made by people, and attacks marked ★ take away its power to heal.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjY-aD-5XQuCVniJpVKJQc79oZc_0hMKlfyAtyc2WXgcVwxtVhdUl7Nd82qKHKlrAx2mRf6M00zo3hXF2Iryhkv7d7RwMPJ7gh5ryT2eEw-iu0baex7MtKbQxjY2EjxMUjGiclHTTX2xpt/s800/BoF4-139.jpg)
+
+*The data of ドラゴニュート (Dragonne) in 皇城 (the Imperial Castle). It is a prototype of a dragon made by people, and attacks marked ★ take away its power to heal.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 24). [Source](https://sol-rappy.blogspot.com/2016/06/4-24.html).
+<!-- /illustration:bof4-solrappy-boss-dragonne -->
+
+<!-- illustration:bof4-solrappy-boss-infini -->
+![The player controls アンフィニ (Infini), with 9999 HP and 999 AP. The enemies are ニーナ (Nina), クレイ (Cray), サイアス (Scias), アースラ (Ursula) and マスター (Ershin).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidIbxQn00NMG-x7CEuiplKLYwmzwcTv8nq8vjgfBZ5pfHCol6pslFeD-NtGMQ7ufo4IpWEE9ZMNu3AJSLmPh1wRd09LJ_s5P7y18Nyso-jKLIHH2TXiuKxHGS9BmcRGS_UyVy0Avo7E2Md/s800/BoF4-147.jpg)
+
+*The player controls アンフィニ (Infini), with 9999 HP and 999 AP. The enemies are ニーナ (Nina), クレイ (Cray), サイアス (Scias), アースラ (Ursula) and マスター (Ershin).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 25). [Source](https://sol-rappy.blogspot.com/2016/06/4-25.html).
+<!-- /illustration:bof4-solrappy-boss-infini -->
+
+<!-- illustration:bof4-solrappy-boss-foulu -->
+![The data of フォウル (Fou-Lu) in the last part of the game. It calls him the first emperor of the フォウ帝国 (Fou Empire).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSWv9F4W7j0lDYcUXHzTTzdDOk5yxHFGvCpmyUdZniCdk3lS9PgWZtTMpeIBngUdBlMujtLEosfFOKAOa4tfTuPYBEv1kFKnsWjqKrrlJ6ZuHcV2V4TApV7n0EXRDLzPv_95Mo7yvUvnWb/s800/BoF4-142.jpg)
+
+*The data of フォウル (Fou-Lu) in the last part of the game. It calls him the first emperor of the フォウ帝国 (Fou Empire).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 25). [Source](https://sol-rappy.blogspot.com/2016/06/4-25.html).
+<!-- /illustration:bof4-solrappy-boss-foulu -->
+
+<!-- illustration:bof4-boss-foulu -->
+![Fou-Lu speaks to Ryu in the place past the throne room, before they fight.](https://lparchive.org/Breath-of-Fire-IV/Update%2051/30-Breath_of_Fire_IV_02736.jpg)
+
+*Fou-Lu speaks to Ryu in the place past the throne room, before they fight.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2051/).
+<!-- /illustration:bof4-boss-foulu -->
+
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
 | A-Tur (アーター) | Ruins of Chedo | Fou-Lu's other guardian has laid waste to the capital. General Rhun and his soldiers lie beaten beside it. | [part 48](https://lparchive.org/Breath-of-Fire-IV/Update%2048/) |
@@ -204,6 +404,94 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
 <!-- /illustration:bof4-boss-yohm-castle -->
 
+<!-- illustration:bof4-solrappy-boss-marl -->
+![フォウル (Fou-Lu) asks イワオカイン (Marl) if it is the one who claims to be a god, in ヨギ火山 (Mt. Yogy).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuEDgydDp5N5QMUW7ybF9I6Te0cGIJRHKJQXuhyGFBmM_xGq-iqgMsk4E3D0F5R1HhoLmHAaYvHCedWwGSfBQu8tgwzSOq1ObLaI04jcN7ezwokY_a_wEMgYuKo_ptmwokilYg9bnTKEOr/s800/BoF4-082.jpg)
+
+*フォウル (Fou-Lu) asks イワオカイン (Marl) if it is the one who claims to be a god, in ヨギ火山 (Mt. Yogy).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16). [Source](https://sol-rappy.blogspot.com/2016/06/4-16.html).
+<!-- /illustration:bof4-solrappy-boss-marl -->
+
+<!-- illustration:bof4-solrappy-boss-yohm-castle -->
+![ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTx2dC_LJI41LhpMOQdBhsvml3bVPEWb_16QlH1BuONvg2UsImJYjnDNnJp9JCLdxlAzlom2dyOroQ2ZEdi-y9P8Da-ALuZTggj29lpBbMZNVFAyydKJKtRxUaDCB53GPGRZKIdNRvdMF4/s800/BoF4-119.jpg)
+
+*ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
+<!-- /illustration:bof4-solrappy-boss-yohm-castle -->
+
+<!-- illustration:bof4-solrappy-boss-yohm-road -->
+![フォウル (Fou-Lu) asks ヨム (Yohm) how he found him, on the way down from the hut of ババデル (Bunyan).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJmXR4OWbfAeYOV8YMakb1CkstPTYmQqbxvF00z_kMQBW_NcJoOm8VlpzXbFEJu1t_v9jlqJRWGw5i1aMKBCmPJWye5uBXaVmCg9b6vz9SXJkQDV2iwDubkK9T0jxfR2NrObwpFqMZpAJX/s800/BoF4-040.jpg)
+
+*フォウル (Fou-Lu) asks ヨム (Yohm) how he found him, on the way down from the hut of ババデル (Bunyan).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-solrappy-boss-yohm-road -->
+
+<!-- illustration:bof4-boss-yohm-road -->
+![Fou-Lu asks Yohm how he found him, on the way down from the hut of Bunyan.](https://lparchive.org/Breath-of-Fire-IV/Update%2015/46-Breath_of_Fire_IV_00809.jpg)
+
+*Fou-Lu asks Yohm how he found him, on the way down from the hut of Bunyan.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
+<!-- /illustration:bof4-boss-yohm-road -->
+
+<!-- illustration:bof4-solrappy-boss-sorcerers -->
+![The data of オンミョウジ, one of the two robed figures who try to seal フォウル (Fou-Lu) in 皇城 (the Imperial Castle). It cannot be hurt until the ふういん (seal) is broken.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg923LSsFX0a8UcYumuyDir8nZmeMNpqb2MXzhLNE8iJBieOWC_vhIOFCeLWnQ6iaCAgdSJA_PBq9QFvo86esTs0phflN8Bo3Xai5YNGNHiHRSs3_oVRbgC24u539pUlzJI0xGXev-e9Wb8/s800/BoF4-124.jpg)
+
+*The data of オンミョウジ, one of the two robed figures who try to seal フォウル (Fou-Lu) in 皇城 (the Imperial Castle). It cannot be hurt until the ふういん (seal) is broken.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
+<!-- /illustration:bof4-solrappy-boss-sorcerers -->
+
+<!-- illustration:bof4-boss-sorcerers -->
+![The data of EliteTrp, one of the soldiers who try to seal Fou-Lu in the Imperial Castle. It cannot be hurt as long as the Barrier holds.](https://lparchive.org/Breath-of-Fire-IV/Update%2041/18-Breath_of_Fire_IV_02175.jpg)
+
+*The data of EliteTrp, one of the soldiers who try to seal Fou-Lu in the Imperial Castle. It cannot be hurt as long as the Barrier holds.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
+<!-- /illustration:bof4-boss-sorcerers -->
+
+<!-- illustration:bof4-solrappy-boss-kham -->
+![フォウル (Fou-Lu) fights カーム (Kham), which ヨム (Yohm) has called at night.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUyYiRmUYwxsyjWEBEW85t6D4WKaqand5SOQepGWLc9rDOLtfo0nzHyykcM4y5NEdxlsG5JxVrmFOx3eAy7IKVGPwO1YmIGiwWFR3E2Z04Ii4OePKGsT5zuXM7gsB4EfhZny2p7qQbreF8/s640/BoF4-012.jpg)
+
+*フォウル (Fou-Lu) fights カーム (Kham), which ヨム (Yohm) has called at night.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html).
+<!-- /illustration:bof4-solrappy-boss-kham -->
+
+<!-- illustration:bof4-solrappy-boss-khafu -->
+![The data of カフー (Khafu). It is a servant of ヨム (Yohm) and uses magic that joins fire and wind.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY20xlCquOGv2X67hYRwVneKHlI53tN2RZyeb3sFBco6_5Fc9HTyGKQKaUZMwHVoyoYwp2_rsrKmXS0dmr61fVsLijlTlfawD9RqCEydsRpWZXRVUsHQm1BOVdHKsbWcwRg5YjAnnff_98/s800/BoF4-041.jpg)
+
+*The data of カフー (Khafu). It is a servant of ヨム (Yohm) and uses magic that joins fire and wind.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-solrappy-boss-khafu -->
+
+<!-- illustration:bof4-solrappy-boss-papan -->
+![The data of パパン, the beast in the forest near ソン村 (Sonne). It calls it a big boar that has grown too large.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguDe5QjnsPA702tbcB34_mUxhZYChX5XT_McYmbAwQylsP_B42izn7QYyLA51v_lX_QhUibk9Z2BZIO1pIxo8UU5xSmT1mbgTiU68lSxeM6O0n69j6dw7pbm5C57_Q8gVpNCGn4HkQs5aO/s800/BoF4-078.jpg)
+
+*The data of パパン, the beast in the forest near ソン村 (Sonne). It calls it a big boar that has grown too large.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15). [Source](https://sol-rappy.blogspot.com/2016/06/4-15.html).
+<!-- /illustration:bof4-solrappy-boss-papan -->
+
+<!-- illustration:bof4-solrappy-boss-kahbo -->
+![The data of カーボ (Kahbo) in 皇城 (the Imperial Castle). It is a stronger カーム (Kham) and uses strong fire attacks.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOSlNTsK8diHm30oSl8nsnO392eA_72bd9LM9jASboNxIaVbRTd2em7MH8LSFKNrnZFjSzCwARBtGE76YXLNvgOGThv5Od8DGuoVtQA4FGfQ3j3r1XtLf06m6V7gz73qv_82y7oAIufVNI/s800/BoF4-120.jpg)
+
+*The data of カーボ (Kahbo) in 皇城 (the Imperial Castle). It is a stronger カーム (Kham) and uses strong fire attacks.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
+<!-- /illustration:bof4-solrappy-boss-kahbo -->
+
+<!-- illustration:bof4-solrappy-boss-kamyu -->
+![The data of カミュ (Kamyu) in 皇城 (the Imperial Castle). It is a stronger カフー (Khafu) and uses strong magic that joins fire and wind.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1o1IoscQS8PjgzVzE87ePMxoDo1DFd0yGfcqjIq_YoWWc_37zHP4pY5zQR820YAU_253XNg8CvT4c9Xq2tT8pQ2VVp2cVU4yNPvvS5zvsp8F1Wj4oUx1qKbN-zMQQfyzYX2EZXkCt91UW/s800/BoF4-121.jpg)
+
+*The data of カミュ (Kamyu) in 皇城 (the Imperial Castle). It is a stronger カフー (Khafu) and uses strong magic that joins fire and wind.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
+<!-- /illustration:bof4-solrappy-boss-kamyu -->
+
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
 | Kham (カーム) | Night road after the burning forest | General Yohm calls it. Yohm then knocks Fou-Lu off a bridge. | [part 4](https://lparchive.org/Breath-of-Fire-IV/Update%2004/) |
@@ -211,6 +499,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | The beast of Sonne (パパン) | Forest near Sonne | It becomes a normal animal after the fight. Fou-Lu thinks that his own power had changed it. | [part 26](https://lparchive.org/Breath-of-Fire-IV/Update%2026/) |
 | Marl (イワオカイン) | Mt. Yogy | It thinks it is the god of the mountain. Fou-Lu is weak to fire, and the enemies of the volcano are dangerous. | [part 27](https://lparchive.org/Breath-of-Fire-IV/Update%2027/) |
 | Kahbo (カーボ) and Kamyu (カミュ) | Imperial Castle in Chedo | The last fight against Yohm, who gives his life after it. | [part 40](https://lparchive.org/Breath-of-Fire-IV/Update%2040/) |
+| Yuna's guards (オンミョウジ and others) | Imperial Castle in Chedo | They try to seal Fou-Lu's power behind a barrier. The author changed into Tyrant to break it and won on the next turn. This fight comes after the one with Yohm. | [part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/), [そるらっぴー, part 21](https://sol-rappy.blogspot.com/2016/06/4-21.html) |
 
 ## [41306] The Rider (ペイルライダー)
 

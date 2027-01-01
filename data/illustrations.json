@@ -86300,7 +86300,8 @@
       "Ershin",
       "スカルフィッシュ"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-skulfish"
   },
   {
     "id": "bof4-boss-maman",
@@ -86332,7 +86333,8 @@
       "Ershin",
       "ママン"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-maman"
   },
   {
     "id": "bof4-boss-kahn-village",
@@ -86364,7 +86366,8 @@
       "Scias",
       "カーン"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-kahn-village"
   },
   {
     "id": "bof4-boss-fantam",
@@ -86393,7 +86396,8 @@
       "Land of Dreams",
       "ムンマ"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-fantam"
   },
   {
     "id": "bof4-boss-rasso-armor",
@@ -86422,7 +86426,8 @@
       "Abandoned village",
       "アイトー"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-rasso-armor"
   },
   {
     "id": "bof4-boss-kahn-shikk",
@@ -86451,7 +86456,8 @@
       "Shikk",
       "カーン"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-kahn-shikk"
   },
   {
     "id": "bof4-boss-kahn-ship",
@@ -86515,7 +86521,8 @@
       "Ershin",
       "セント"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-marl-glebe"
   },
   {
     "id": "bof4-boss-won-qu",
@@ -86580,7 +86587,8 @@
       "シャイ",
       "ツゥ"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-i-and-ii"
   },
   {
     "id": "bof4-boss-a-tur",
@@ -86612,7 +86620,8 @@
       "Ershin",
       "アーター"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-a-tur"
   },
   {
     "id": "bof4-boss-dragonne",
@@ -86644,7 +86653,8 @@
       "Ursula",
       "ドラゴニュート"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-dragonne"
   },
   {
     "id": "bof4-boss-tyrant",
@@ -86707,7 +86717,8 @@
     "subjects": [
       "Infini"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-infini"
   },
   {
     "id": "bof4-boss-marl",
@@ -86737,7 +86748,8 @@
       "Fou-Lu",
       "イワオカイン"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-marl"
   },
   {
     "id": "bof4-boss-yohm-castle",
@@ -86768,7 +86780,8 @@
       "Imperial Castle",
       "Fou-Lu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-yohm-castle"
   },
   {
     "id": "bof4-play-rwolf",
@@ -86829,7 +86842,8 @@
       "Cray",
       "Ershin"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-play-stoll"
   },
   {
     "id": "bof4-play-momo",
@@ -89866,6 +89880,1185 @@
       "リュウ"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof4-solrappy-boss-skulfish",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "スカルフィッシュ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr87f4eOQS8SSqS1cui-xGdafpvivRRsAHmXUL5zV3EkMtW-Xb5WDRWnM-dZN9IEhmmHqwC03Z70LgolX0oIwnPbZZyD_Qb2g6T0BdQRoGHoO3FzYZQAjmbgmyeqtEmfhQPYhiR9YulcKy/s800/BoF4-019.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-5.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of スカルフィッシュ (Skulfish) in チャンバ (Chamba). It warns of poison, confusion and other ailments.",
+    "caption": "The data of スカルフィッシュ (Skulfish) in チャンバ (Chamba). It warns of poison, confusion and other ailments.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "スカルフィッシュ",
+      "チャンバ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-skulfish"
+  },
+  {
+    "id": "bof4-solrappy-boss-maman",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "ママン",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDVIYco-e2qBvADOpPK70RqiTlWd3LN_aA95TSYvSUARQHOo2w3KgtXiZD6HHFwEA8T49ZuO50AAkygaxUGu4ZLqZnfYPIFiXByK_UlKIZS-KqopQr_o7p_Tefl2XyA3ljcGv08GKlhlKK/s800/BoF4-028.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-6.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of ママン (Maman) in the woods near キリア村 (Kyria). It calls her a big boar that loves apples.",
+    "caption": "The data of ママン (Maman) in the woods near キリア村 (Kyria). It calls her a big boar that loves apples.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "ママン",
+      "キリア村",
+      "リンゴ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-maman"
+  },
+  {
+    "id": "bof4-solrappy-boss-kahn-village",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "カーン after the second fight",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivoNb71SzM3wAV6PcAR9crFfVgWWGPCA_lTNHS4m-KMDoGWddF50OobqioEXQKFVY4M4CgfQTs5HcNrkM3gc1qnRkBwxsNZtlU2_iEhRVqZM9eM7NSi4OewJxCDgrEPiH475S8U3jXArvh/s800/BoF4-054.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-10.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ウナ (Una) looks down from the walkway in フーレンの里 (Worent) and asks the party not to bully カーン (Kahn), who sits beaten beside ニーナ (Nina) and サイアス (Scias).",
+    "caption": "ウナ (Una) looks down from the walkway in フーレンの里 (Worent) and asks the party not to bully カーン (Kahn), who sits beaten beside ニーナ (Nina) and サイアス (Scias).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "カーン",
+      "ウナ",
+      "ニーナ",
+      "サイアス",
+      "フーレンの里"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-kahn-village"
+  },
+  {
+    "id": "bof4-solrappy-boss-fantam",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "ムンマ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG2eZoSPwgiN7MObMJK-GUEkB4la_5aK1NOWLEUCtK0wIRxoEBltWqCGX9Oa_3n4fvPUV2k18ZGpeXgad39r6WgipYN6LmJ9Joc4Ofd4YRKxJxrBGpEOBNShjZcD8K-gPUqstUAfo-MYUh/s800/BoF4-063.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-11.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.",
+    "caption": "ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "ムンマ",
+      "マスター",
+      "ニーナ",
+      "リュウ",
+      "夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-fantam"
+  },
+  {
+    "id": "bof4-solrappy-boss-rasso-armor",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "ラッソ and アイトー",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuNBGUskmXsQPPBz3wMKGRt8Wc0TjlcPirjaw3syscj6EST8siWoJnQRduS-RhkBTXXs0tocMkAlg01ITkroiKIKQnHcEAP-3uCJzsdjLEqSk5fqy8E83-aAyv0cgbEAshVDoImQ7BzTUY/s800/BoF4-090.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-16.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラッソ (Rasso) says he does not like to keep losing, with アイトー (his armor) behind him in the abandoned village.",
+    "caption": "ラッソ (Rasso) says he does not like to keep losing, with アイトー (his armor) behind him in the abandoned village.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "ラッソ",
+      "アイトー",
+      "捨てられた村"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-rasso-armor"
+  },
+  {
+    "id": "bof4-solrappy-boss-kahn-shikk",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "カーン in シューク",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY88uxQNfQOtDSdpWw7AA30b5AudKXcC5mBRtsdz4xn3BqyXvGubk-P_-5_WuSqIJ5RCR-a3jqftaVBLVy4ggzjA0bvJEk7rqnJA84pKRHnIfFQ6AriSjls8Xb53Q7HyVq0ThZrsj0uJ4R/s800/BoF4-103.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-19.html",
+    "width": 800,
+    "height": 600,
+    "alt": "カーン (Kahn) stands above the houses of シューク (Shikk) and says he has trained here to be a man of the sea.",
+    "caption": "カーン (Kahn) stands above the houses of シューク (Shikk) and says he has trained here to be a man of the sea.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "カーン",
+      "シューク"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-kahn-shikk"
+  },
+  {
+    "id": "bof4-solrappy-boss-marl-glebe",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "セント",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2gmInoSBytFDkQVgV4I-FQlxEFolmEHZ9Bymn4S6Xhi1nx2kWfG3SVXuGx6w-IiBida96X-mK5aajQTM2uHaO-1ibJc7MD3zqWZlzjVhnLTfnjtpLfzhtGNK8EcpQxc4PxeM6g50ENxuO/s800/BoF4-110.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-20.html",
+    "width": 800,
+    "height": 600,
+    "alt": "セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).",
+    "caption": "セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "セント",
+      "リュウ",
+      "ニーナ",
+      "マスター",
+      "火の山島"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-marl-glebe"
+  },
+  {
+    "id": "bof4-solrappy-boss-i-and-ii",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "シャイ and ツゥ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXXTX7815za4VRgd7cqmFDE7cimMW4d0PBffhCGRHAGB2Rg5r4Ven5ZQQVdJVlXg3nGeMR5gE4Tsyc5S8B1BU7EuMYgv4XGPTCEj9_iadHXa7zGqjS1AzqBjqrZsUUkHMFt9FbBrg2t-CF/s800/BoF4-129.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-22.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of シャイ (I), one of the two dice in 皇帝墓所 (the tomb of Fou-Lu). It says that the total of the two dice decides the attack.",
+    "caption": "The data of シャイ (I), one of the two dice in 皇帝墓所 (the tomb of Fou-Lu). It says that the total of the two dice decides the attack.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 22).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "シャイ",
+      "ツゥ",
+      "皇帝墓所"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-i-and-ii"
+  },
+  {
+    "id": "bof4-solrappy-boss-a-tur",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "アーター",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOuqK0Ln3-jE-Id33LGvHRyCGrxFxJigYJOKUgEGejfzEOeETTnQ5slG2nuWgeNAGbSd38evPKTaXsQ6Ap9D6qrnINpqpLtPzEbTqOQKot2ak2LXHJMg9dHPhDjCRHx1YyYVa0QY0DpS1C/s800/BoF4-135.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-24.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of アーター (A-Tur) in 帝都 (Chedo). It calls it a divine beast that serves フォウル (Fou-Lu).",
+    "caption": "The data of アーター (A-Tur) in 帝都 (Chedo). It calls it a divine beast that serves フォウル (Fou-Lu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 24).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "アーター",
+      "帝都",
+      "フォウル"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-a-tur"
+  },
+  {
+    "id": "bof4-solrappy-boss-dragonne",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "ドラゴニュート",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjY-aD-5XQuCVniJpVKJQc79oZc_0hMKlfyAtyc2WXgcVwxtVhdUl7Nd82qKHKlrAx2mRf6M00zo3hXF2Iryhkv7d7RwMPJ7gh5ryT2eEw-iu0baex7MtKbQxjY2EjxMUjGiclHTTX2xpt/s800/BoF4-139.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-24.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of ドラゴニュート (Dragonne) in 皇城 (the Imperial Castle). It is a prototype of a dragon made by people, and attacks marked ★ take away its power to heal.",
+    "caption": "The data of ドラゴニュート (Dragonne) in 皇城 (the Imperial Castle). It is a prototype of a dragon made by people, and attacks marked ★ take away its power to heal.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 24).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "ドラゴニュート",
+      "皇城"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-dragonne"
+  },
+  {
+    "id": "bof4-solrappy-boss-infini",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "アンフィニ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidIbxQn00NMG-x7CEuiplKLYwmzwcTv8nq8vjgfBZ5pfHCol6pslFeD-NtGMQ7ufo4IpWEE9ZMNu3AJSLmPh1wRd09LJ_s5P7y18Nyso-jKLIHH2TXiuKxHGS9BmcRGS_UyVy0Avo7E2Md/s800/BoF4-147.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-25.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The player controls アンフィニ (Infini), with 9999 HP and 999 AP. The enemies are ニーナ (Nina), クレイ (Cray), サイアス (Scias), アースラ (Ursula) and マスター (Ershin).",
+    "caption": "The player controls アンフィニ (Infini), with 9999 HP and 999 AP. The enemies are ニーナ (Nina), クレイ (Cray), サイアス (Scias), アースラ (Ursula) and マスター (Ershin).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "アンフィニ",
+      "ニーナ",
+      "クレイ",
+      "サイアス",
+      "アースラ",
+      "マスター"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-infini"
+  },
+  {
+    "id": "bof4-solrappy-boss-marl",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "イワオカイン",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuEDgydDp5N5QMUW7ybF9I6Te0cGIJRHKJQXuhyGFBmM_xGq-iqgMsk4E3D0F5R1HhoLmHAaYvHCedWwGSfBQu8tgwzSOq1ObLaI04jcN7ezwokY_a_wEMgYuKo_ptmwokilYg9bnTKEOr/s800/BoF4-082.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-16.html",
+    "width": 800,
+    "height": 600,
+    "alt": "フォウル (Fou-Lu) asks イワオカイン (Marl) if it is the one who claims to be a god, in ヨギ火山 (Mt. Yogy).",
+    "caption": "フォウル (Fou-Lu) asks イワオカイン (Marl) if it is the one who claims to be a god, in ヨギ火山 (Mt. Yogy).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "イワオカイン",
+      "フォウル",
+      "ヨギ火山"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-marl"
+  },
+  {
+    "id": "bof4-solrappy-boss-yohm-castle",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "ヨム in 皇城",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTx2dC_LJI41LhpMOQdBhsvml3bVPEWb_16QlH1BuONvg2UsImJYjnDNnJp9JCLdxlAzlom2dyOroQ2ZEdi-y9P8Da-ALuZTggj29lpBbMZNVFAyydKJKtRxUaDCB53GPGRZKIdNRvdMF4/s800/BoF4-119.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-21.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle).",
+    "caption": "ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "ヨム",
+      "フォウル",
+      "皇城"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-yohm-castle"
+  },
+  {
+    "id": "bof4-solrappy-play-stoll",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "The thief in his hideout",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_i-hK8owlK4cVYicQhZnosYXiw4lEdZiUEwxSpUxSSWWyzNag6D6As3nQ-6RBCJlNXegz_SbZqXWS_trR6QWn-VBZQxHvZOeEr1JIDdurku8O7Kp1ywK3cohiZ-hE2cbjlkNCCImHR0z0/s800/BoF4-035.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-8.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The thief shouts that the goods are his own, in front of クレイ (Cray), リュウ (Ryu) and マスター (Ershin) in his hideout.",
+    "caption": "The thief shouts that the goods are his own, in front of クレイ (Cray), リュウ (Ryu) and マスター (Ershin) in his hideout.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "クレイ",
+      "リュウ",
+      "マスター",
+      "盗賊"
+    ],
+    "language": "japanese",
+    "scene": "bof4-play-stoll"
+  },
+  {
+    "id": "bof4-solrappy-boss-joh",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "ジョ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8E1mKD8CcjcqbfDBbfBMtqbyHvMUgdm1aYL2H7k5LwiPoH_xF0eV1GHajl0zi1dxgIlcNa3L-YYcYr-s1tPai9zBOOQeR9B-CJX5muzBvnlTll3_0jRrGQ9h9rz5RFP5_gwAIdc8cePYy/s800/BoF4-017.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-5.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラッソ (Rasso) tells ジョ (Joh) to capture ニーナ (Nina) in the tavern in サライの町 (Sarai).",
+    "caption": "ラッソ (Rasso) tells ジョ (Joh) to capture ニーナ (Nina) in the tavern in サライの町 (Sarai).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "ジョ",
+      "ラッソ",
+      "ニーナ",
+      "サライの町"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-joh"
+  },
+  {
+    "id": "bof4-boss-joh",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "Joh",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/64-Breath_of_Fire_IV_00337.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rasso calls Joh up around Nina in the tavern in Sarai.",
+    "caption": "Rasso calls Joh up around Nina in the tavern in Sarai.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Joh",
+      "Rasso",
+      "Nina",
+      "Sarai"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-joh"
+  },
+  {
+    "id": "bof4-solrappy-boss-kahn-synesta",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "カーン at the door of マーロック",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiags2H_AZjzY90TDZvBsh6xPTQRWSz9E0uN3Bd6dok67Hp7vJJGzVZxxSVcVyn3yXyOzNXctF4dgSTfLymqcx6jONmq0k0sAzYfvftQW_8TyFWZP9z3GUgDBfSpO0k4aWrzuYTbVhv3p42/s800/BoF4-031.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-7.html",
+    "width": 800,
+    "height": 600,
+    "alt": "カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta).",
+    "caption": "カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "カーン",
+      "クレイ",
+      "ニーナ",
+      "リュウ",
+      "セネスタ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-kahn-synesta"
+  },
+  {
+    "id": "bof4-boss-kahn-synesta",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "Kahn at the door of Marlok",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2013/31-Breath_of_Fire_IV_00691.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2013/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kahn guards the house of Marlok in Synesta. Nina, Cray and Ryu stand before him.",
+    "caption": "Kahn guards the house of Marlok in Synesta. Nina, Cray and Ryu stand before him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Kahn",
+      "Nina",
+      "Cray",
+      "Ryu",
+      "Synesta"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-kahn-synesta"
+  },
+  {
+    "id": "bof4-solrappy-boss-ymechaf",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "イメカフ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKEzN-KkxRrC4ZYa8M_ioCeBdQn-whJXnufbH2BVVVSCo00wjDYil1Q8jWaoW9WjFm5CKIjSP2DQ5GpuW6jvSYQEJNoBcBHt4BgaZmGsr3fSSDLOH_l9zZ7sNZ8WKuuangRo1982QRLFQg/s800/BoF4-046.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-9.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).",
+    "caption": "ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "イメカフ",
+      "ラッソ",
+      "リュウ",
+      "ニーナ",
+      "クレイ",
+      "大帝橋"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-ymechaf"
+  },
+  {
+    "id": "bof4-boss-ymechaf",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41301",
+    "title": "After the fight with Ymechaf",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/72-Breath_of_Fire_IV_00830.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rasso cannot believe that Ymechaf has lost to Ryu, Nina and Cray at the top of the Causeway.",
+    "caption": "Rasso cannot believe that Ymechaf has lost to Ryu, Nina and Cray at the top of the Causeway.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Ymechaf",
+      "Rasso",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Causeway"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-ymechaf"
+  },
+  {
+    "id": "bof4-solrappy-boss-sparrow",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "ニーナ and the bird",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhop7KuuKjSeFnLA2YRG6vhaeIJJqEb0vMDzyi9HquHgsRGylTtugfL8gZ_V2BOVYPnfleC8VJjlgHDHykzG65zOgwAvp1DAsk8gkjl1vjm6GEJ5nJJSmgnfOwWS0vXZ7dd8tB28soO9Lmf/s800/BoF4-052.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-10.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ニーナ (Nina), made small by the faeries, greets the bird beside its nest in パーウッズの森.",
+    "caption": "ニーナ (Nina), made small by the faeries, greets the bird beside its nest in パーウッズの森.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ちゅんサン",
+      "パーウッズの森"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-sparrow"
+  },
+  {
+    "id": "bof4-boss-sparrow",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Nina and the bird",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/67-Breath_of_Fire_IV_00946.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina, made small by the faeries, greets the bird beside its nest.",
+    "caption": "Nina, made small by the faeries, greets the bird beside its nest.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Nina",
+      "Sparrow"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-sparrow"
+  },
+  {
+    "id": "bof4-solrappy-boss-grunts",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "ゴロスキーA",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7qAruqb7wlTXXG-1NOZXt_4sRt3BXKfV8-8RlHtlKWNlmH5LrcUPApFfCxbK9luq39sy1XOWmO9r8LFo5dA3S3KK2NEiTP3nj5ANlVWByWuGmpPKfDowjvQsXHdgp8Ec3j_RB_x9Zi_er/s800/BoF4-071.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-14.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of ゴロスキーA (Grunt A) at the top of 風の塔 (the Tower of Wind). It is one of three killers from ルディア (Ludia) who work together.",
+    "caption": "The data of ゴロスキーA (Grunt A) at the top of 風の塔 (the Tower of Wind). It is one of three killers from ルディア (Ludia) who work together.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "ゴロスキーA",
+      "風の塔",
+      "ルディア"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-grunts"
+  },
+  {
+    "id": "bof4-boss-grunts",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Grunt A",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/9-Breath_of_Fire_IV_01269.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/",
+    "width": 640,
+    "height": 480,
+    "alt": "The data of Grunt A at the top of the Tower of Wind. It is one of three assassins, and its attacks cause ailments.",
+    "caption": "The data of Grunt A at the top of the Tower of Wind. It is one of three assassins, and its attacks cause ailments.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Grunt A",
+      "Tower of Wind"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-grunts"
+  },
+  {
+    "id": "bof4-solrappy-boss-won-qu-gate",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "オンクー at the tomb",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFHIeBitOPZDk4_YsVbKrJikxA1YlzilUupf4DdU48QDCvtx_SGMMIxSkcHKjwovd40wKygXNHykVLGlqIndgO7DGoZBVnyNZplAO-pkcyZc7Al6zN34Dsara95HxCgqu6rTAD_dMo8am0/s800/BoF4-128.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-22.html",
+    "width": 800,
+    "height": 600,
+    "alt": "オンクー (Won-Qu) asks アースラ (Ursula), リュウ (Ryu) and ニーナ (Nina) who dares to enter the resting place of its master, at 皇帝墓所 (the tomb of Fou-Lu).",
+    "caption": "オンクー (Won-Qu) asks アースラ (Ursula), リュウ (Ryu) and ニーナ (Nina) who dares to enter the resting place of its master, at 皇帝墓所 (the tomb of Fou-Lu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 22).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "オンクー",
+      "アースラ",
+      "リュウ",
+      "ニーナ",
+      "皇帝墓所"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-won-qu-gate"
+  },
+  {
+    "id": "bof4-boss-won-qu-gate",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "Won-Qu at the tomb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/59-Breath_of_Fire_IV_02324.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "Won-Qu asks Nina, Ryu and Ursula who dares to enter the resting place of its master, at the tomb of Fou-Lu.",
+    "caption": "Won-Qu asks Nina, Ryu and Ursula who dares to enter the resting place of its master, at the tomb of Fou-Lu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Won-Qu",
+      "Nina",
+      "Ryu",
+      "Ursula"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-won-qu-gate"
+  },
+  {
+    "id": "bof4-solrappy-boss-foulu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "フォウル",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSWv9F4W7j0lDYcUXHzTTzdDOk5yxHFGvCpmyUdZniCdk3lS9PgWZtTMpeIBngUdBlMujtLEosfFOKAOa4tfTuPYBEv1kFKnsWjqKrrlJ6ZuHcV2V4TApV7n0EXRDLzPv_95Mo7yvUvnWb/s800/BoF4-142.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-25.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of フォウル (Fou-Lu) in the last part of the game. It calls him the first emperor of the フォウ帝国 (Fou Empire).",
+    "caption": "The data of フォウル (Fou-Lu) in the last part of the game. It calls him the first emperor of the フォウ帝国 (Fou Empire).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "フォウル",
+      "フォウ帝国"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-foulu"
+  },
+  {
+    "id": "bof4-boss-foulu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "Fou-Lu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2051/30-Breath_of_Fire_IV_02736.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2051/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu speaks to Ryu in the place past the throne room, before they fight.",
+    "caption": "Fou-Lu speaks to Ryu in the place past the throne room, before they fight.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-foulu"
+  },
+  {
+    "id": "bof4-solrappy-boss-yohm-road",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "ヨム on the road",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJmXR4OWbfAeYOV8YMakb1CkstPTYmQqbxvF00z_kMQBW_NcJoOm8VlpzXbFEJu1t_v9jlqJRWGw5i1aMKBCmPJWye5uBXaVmCg9b6vz9SXJkQDV2iwDubkK9T0jxfR2NrObwpFqMZpAJX/s800/BoF4-040.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-8.html",
+    "width": 800,
+    "height": 600,
+    "alt": "フォウル (Fou-Lu) asks ヨム (Yohm) how he found him, on the way down from the hut of ババデル (Bunyan).",
+    "caption": "フォウル (Fou-Lu) asks ヨム (Yohm) how he found him, on the way down from the hut of ババデル (Bunyan).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "フォウル",
+      "ヨム"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-yohm-road"
+  },
+  {
+    "id": "bof4-boss-yohm-road",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "Yohm on the road",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/46-Breath_of_Fire_IV_00809.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu asks Yohm how he found him, on the way down from the hut of Bunyan.",
+    "caption": "Fou-Lu asks Yohm how he found him, on the way down from the hut of Bunyan.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "Yohm"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-yohm-road"
+  },
+  {
+    "id": "bof4-solrappy-boss-sorcerers",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "オンミョウジ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg923LSsFX0a8UcYumuyDir8nZmeMNpqb2MXzhLNE8iJBieOWC_vhIOFCeLWnQ6iaCAgdSJA_PBq9QFvo86esTs0phflN8Bo3Xai5YNGNHiHRSs3_oVRbgC24u539pUlzJI0xGXev-e9Wb8/s800/BoF4-124.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-21.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of オンミョウジ, one of the two robed figures who try to seal フォウル (Fou-Lu) in 皇城 (the Imperial Castle). It cannot be hurt until the ふういん (seal) is broken.",
+    "caption": "The data of オンミョウジ, one of the two robed figures who try to seal フォウル (Fou-Lu) in 皇城 (the Imperial Castle). It cannot be hurt until the ふういん (seal) is broken.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "オンミョウジ",
+      "フォウル",
+      "皇城"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-sorcerers"
+  },
+  {
+    "id": "bof4-boss-sorcerers",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "EliteTrp",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2041/18-Breath_of_Fire_IV_02175.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2041/",
+    "width": 640,
+    "height": 480,
+    "alt": "The data of EliteTrp, one of the soldiers who try to seal Fou-Lu in the Imperial Castle. It cannot be hurt as long as the Barrier holds.",
+    "caption": "The data of EliteTrp, one of the soldiers who try to seal Fou-Lu in the Imperial Castle. It cannot be hurt as long as the Barrier holds.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "EliteTrp",
+      "Fou-Lu",
+      "Barrier"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-sorcerers"
+  },
+  {
+    "id": "bof4-solrappy-boss-kham",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "カーム",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUyYiRmUYwxsyjWEBEW85t6D4WKaqand5SOQepGWLc9rDOLtfo0nzHyykcM4y5NEdxlsG5JxVrmFOx3eAy7IKVGPwO1YmIGiwWFR3E2Z04Ii4OePKGsT5zuXM7gsB4EfhZny2p7qQbreF8/s640/BoF4-012.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-3.html",
+    "width": 640,
+    "height": 480,
+    "alt": "フォウル (Fou-Lu) fights カーム (Kham), which ヨム (Yohm) has called at night.",
+    "caption": "フォウル (Fou-Lu) fights カーム (Kham), which ヨム (Yohm) has called at night.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "カーム",
+      "フォウル",
+      "ヨム"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-solrappy-boss-khafu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "カフー",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY20xlCquOGv2X67hYRwVneKHlI53tN2RZyeb3sFBco6_5Fc9HTyGKQKaUZMwHVoyoYwp2_rsrKmXS0dmr61fVsLijlTlfawD9RqCEydsRpWZXRVUsHQm1BOVdHKsbWcwRg5YjAnnff_98/s800/BoF4-041.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-8.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of カフー (Khafu). It is a servant of ヨム (Yohm) and uses magic that joins fire and wind.",
+    "caption": "The data of カフー (Khafu). It is a servant of ヨム (Yohm) and uses magic that joins fire and wind.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "カフー",
+      "ヨム"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-solrappy-boss-papan",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "パパン",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguDe5QjnsPA702tbcB34_mUxhZYChX5XT_McYmbAwQylsP_B42izn7QYyLA51v_lX_QhUibk9Z2BZIO1pIxo8UU5xSmT1mbgTiU68lSxeM6O0n69j6dw7pbm5C57_Q8gVpNCGn4HkQs5aO/s800/BoF4-078.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-15.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of パパン, the beast in the forest near ソン村 (Sonne). It calls it a big boar that has grown too large.",
+    "caption": "The data of パパン, the beast in the forest near ソン村 (Sonne). It calls it a big boar that has grown too large.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "パパン",
+      "ソン村"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-solrappy-boss-kahbo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "カーボ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOSlNTsK8diHm30oSl8nsnO392eA_72bd9LM9jASboNxIaVbRTd2em7MH8LSFKNrnZFjSzCwARBtGE76YXLNvgOGThv5Od8DGuoVtQA4FGfQ3j3r1XtLf06m6V7gz73qv_82y7oAIufVNI/s800/BoF4-120.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-21.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of カーボ (Kahbo) in 皇城 (the Imperial Castle). It is a stronger カーム (Kham) and uses strong fire attacks.",
+    "caption": "The data of カーボ (Kahbo) in 皇城 (the Imperial Castle). It is a stronger カーム (Kham) and uses strong fire attacks.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "カーボ",
+      "カーム",
+      "皇城"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-solrappy-boss-kamyu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41305",
+    "title": "カミュ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1o1IoscQS8PjgzVzE87ePMxoDo1DFd0yGfcqjIq_YoWWc_37zHP4pY5zQR820YAU_253XNg8CvT4c9Xq2tT8pQ2VVp2cVU4yNPvvS5zvsp8F1Wj4oUx1qKbN-zMQQfyzYX2EZXkCt91UW/s800/BoF4-121.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-21.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of カミュ (Kamyu) in 皇城 (the Imperial Castle). It is a stronger カフー (Khafu) and uses strong magic that joins fire and wind.",
+    "caption": "The data of カミュ (Kamyu) in 皇城 (the Imperial Castle). It is a stronger カフー (Khafu) and uses strong magic that joins fire and wind.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "カミュ",
+      "カフー",
+      "皇城"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-solrappy-play-pung-ryong",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "ラーウィ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Jcnb1i0vRonpHNscnp3QiRPC52CnLfiKAO9-0Dwxysgf6ZIo9lb0UvZ5EQ4jhS7jQVOXMCcQmcCnI7ij4NO5ZZORvIlrZwsBRQAyoaSjNZ3rqkQPpDZAASgwMnmaApnyReh3ByDUGzVz/s800/BoF4-073.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-14.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).",
+    "caption": "ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "characters"
+    ],
+    "subjects": [
+      "ラーウィ",
+      "リュウ",
+      "うつろわざるもの"
+    ],
+    "language": "japanese",
+    "scene": "bof4-play-pung-ryong"
+  },
+  {
+    "id": "bof4-play-pung-ryong",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "P'ung Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/46-Breath_of_Fire_IV_01300.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/",
+    "width": 640,
+    "height": 480,
+    "alt": "P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.",
+    "caption": "P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "characters"
+    ],
+    "subjects": [
+      "P'ung Ryong",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof4-play-pung-ryong"
   },
   {
     "id": "bof5-ap-command-list",

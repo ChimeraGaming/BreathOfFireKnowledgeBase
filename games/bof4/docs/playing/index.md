@@ -102,6 +102,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
 <!-- /illustration:bof4-sfc-play-momo -->
 
+<!-- illustration:bof4-solrappy-play-stoll -->
+![The thief shouts that the goods are his own, in front of クレイ (Cray), リュウ (Ryu) and マスター (Ershin) in his hideout.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_i-hK8owlK4cVYicQhZnosYXiw4lEdZiUEwxSpUxSSWWyzNag6D6As3nQ-6RBCJlNXegz_SbZqXWS_trR6QWn-VBZQxHvZOeEr1JIDdurku8O7Kp1ywK3cohiZ-hE2cbjlkNCCImHR0z0/s800/BoF4-035.jpg)
+
+*The thief shouts that the goods are his own, in front of クレイ (Cray), リュウ (Ryu) and マスター (Ershin) in his hideout.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-solrappy-play-stoll -->
+
 | Master | Place | Accepts you when | At each level up | Will |
 | --- | --- | --- | --- | --- |
 | Rwolf (ラウルフ) | クロクの谷 (Kurok) | No condition | AP +1, attack -1, wisdom +1 | Haste (さきがけ): acts before the enemy |
@@ -393,6 +401,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/).
 <!-- /illustration:bof4-play-nameless-one -->
+
+<!-- illustration:bof4-solrappy-play-pung-ryong -->
+![ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Jcnb1i0vRonpHNscnp3QiRPC52CnLfiKAO9-0Dwxysgf6ZIo9lb0UvZ5EQ4jhS7jQVOXMCcQmcCnI7ij4NO5ZZORvIlrZwsBRQAyoaSjNZ3rqkQPpDZAASgwMnmaApnyReh3ByDUGzVz/s800/BoF4-073.jpg)
+
+*ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14). [Source](https://sol-rappy.blogspot.com/2016/06/4-14.html).
+<!-- /illustration:bof4-solrappy-play-pung-ryong -->
+
+<!-- illustration:bof4-play-pung-ryong -->
+![P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.](https://lparchive.org/Breath-of-Fire-IV/Update%2024/46-Breath_of_Fire_IV_01300.jpg)
+
+*P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2024/).
+<!-- /illustration:bof4-play-pung-ryong -->
 
 | Dragon | Where | Teaches | Effect |
 | --- | --- | --- | --- |

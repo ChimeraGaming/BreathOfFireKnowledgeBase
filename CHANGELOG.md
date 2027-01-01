@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.84 - 2027-01-01
+
+- Added 39 pictures to the bosses and playing pages of IV. Nearly every boss now has a Japanese picture, and ten more bosses and the Wind Dragon are shown.
+- Added the fight with Yuna's guards and a Japanese play diary in 26 parts.
+
 ## 0.3.83 - 2027-01-01
 
 - Added the journey of IV in three parts: story scenes in Japanese and English each, from the cliff to the ending.

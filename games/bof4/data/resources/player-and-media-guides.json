@@ -3413,5 +3413,36 @@
     "evidence": [
       "https://www.rpgdl.org/ps/bof4.html"
     ]
+  },
+  {
+    "id": "bof4-solrappy-diary",
+    "name": "ブレスオブファイア4 うつろわざるもの 1 (play diary, part 1 of 26)",
+    "author": "そるらっぴー; そるらっぴーのゲームとRTAブログ",
+    "originalUrl": "https://sol-rappy.blogspot.com/2016/06/4-1.html",
+    "canonicalUrl": "https://sol-rappy.blogspot.com/2016/06/4-1.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "Not separately identified"
+    ],
+    "description": "A Japanese play diary of IV in 26 parts with many screenshots, from the opening to both endings. It names the fights, the places and the items traded along the way.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-06-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://sol-rappy.blogspot.com/2016/06/4-1.html",
+    "limitations": [
+      "The page names the PS2, the Archives release and a Windows version, but not which one was played.",
+      "lastUpdate is the publication date of part 1."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://sol-rappy.blogspot.com/2016/06/4-1.html"
+    ]
   }
 ]
