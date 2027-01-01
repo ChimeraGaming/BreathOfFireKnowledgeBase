@@ -74,6 +74,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Menus, battle, fishing, hunting and Dragon's Tear colors | [Playing the game](playing/index.md) |
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire II](playing/bosses.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
+| The journey, prologue: the village of Gate, the cave and the rangers | [Prologue](story/prologue.md) |
 | The journey, part 1: the lost pet, the Battle Show, Joker, Windia and the frog prince | [Part 1](story/journey.md) |
 | The journey, part 2: SimaFort, Trout, the whale and Bleu | [Part 2](story/journey-2.md) |
 | The journey, part 3: the circus, Highfort, Tunlan and the wise tree | [Part 3](story/journey-3.md) |

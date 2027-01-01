@@ -1,6 +1,6 @@
 # [22420] The Journey, Part 1: From フタビ山 (Mt. Fubi) to the Frog Prince
 
-The story of Breath of Fire II in scenes that show the same moment in Japanese and English. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. The English pictures are from Scintilla's playthrough, which uses a fan translation. The diary starts in the mountains, so this page does too. It has story spoilers.
+The story of Breath of Fire II in scenes that show the same moment in Japanese and English. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. The English pictures are from Scintilla's playthrough, which uses a fan translation. The diary starts in the mountains, so this page does too. The [prologue](prologue.md) shows what happens before. It has story spoilers.
 
 The fan translation uses names of its own. This page uses the official English names.
 
@@ -617,4 +617,4 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 At each sign the guests leave something behind or put something on, until they wear napkins and carry forks, and at last they salt themselves. The cook ヤマネコ (Wildcat) wants to eat them. In the playthrough the answer Rare at the last sign matters. Afterwards he teaches one of the party his skill せんぎり, called Slice in the translation. [diary entry of 2024-08-04](https://kiroe.hatenablog.com/entry/2024/08/04/164741), [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [playthrough part 25](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
 
-[Part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Prologue](prologue.md) | [Part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

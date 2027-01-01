@@ -41164,7 +41164,40 @@
       "Ryu",
       "Bow"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-boss-trout"
+  },
+  {
+    "id": "bof2-pu2014-boss-trout",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22323",
+    "title": "トラウト",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/14/pu2014/cb/fd/p/o0360024013079794832.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930989422.html",
+    "width": 360,
+    "height": 240,
+    "alt": "トラウト (Trout) fights リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.",
+    "caption": "トラウト (Trout) fights リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記08_くじらベルを鳴らしました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "トラウト",
+      "Trout",
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-boss-trout"
   },
   {
     "id": "bof2-boss-munmar",
@@ -41514,7 +41547,42 @@
       "Nina",
       "Highfort"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-boss-portal"
+  },
+  {
+    "id": "bof2-pu2014-boss-portal",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22324",
+    "title": "魔法のトビラ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/22/pu2014/c3/40/p/o0360024013087594745.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934489966.html",
+    "width": 360,
+    "height": 240,
+    "alt": "魔法のトビラ (Portal), the magic door of ハイランド城 (Highfort), fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ニーナ (Nina).",
+    "caption": "魔法のトビラ (Portal), the magic door of ハイランド城 (Highfort), fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ニーナ (Nina).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記10_名人の笛).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "魔法のトビラ",
+      "Portal",
+      "リュウ",
+      "ステン",
+      "タペタ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-boss-portal"
   },
   {
     "id": "bof2-boss-shupukay",
@@ -42217,6 +42285,651 @@
     ],
     "language": "japanese",
     "scene": "bof2-boss-deathevn"
+  },
+  {
+    "id": "bof2-prologue-village-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22412",
+    "title": "ゲイト村",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/87/ab/j/o0854048013961376527.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12284011556.html",
+    "width": 854,
+    "height": 480,
+    "alt": "リュウ (Ryu) as a child in front of the church of ゲイト村 (Gate). The village has no color yet.",
+    "caption": "リュウ (Ryu) as a child in front of the church of ゲイト村 (Gate). The village has no color yet.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-village"
+  },
+  {
+    "id": "bof2-prologue-village",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22412",
+    "title": "The village of Gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/29-Breath_of_Fire_II_%28USA%29025.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu as a child comes out of the church of Gate. The village has no color yet.",
+    "caption": "Ryu as a child comes out of the church of Gate. The village has no color yet.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Ryu",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-village"
+  },
+  {
+    "id": "bof2-prologue-gonghead-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22413",
+    "title": "リュウ あぶない",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/e6/c7/p/o0360024013075612449.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ガンヘッド (Gonghead) fights the child リュウ (Ryu) in the field behind ゲイト村 (Gate), until ガナー (Ganer) warns him.",
+    "caption": "ガンヘッド (Gonghead) fights the child リュウ (Ryu) in the field behind ゲイト村 (Gate), until ガナー (Ganer) warns him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "ガンヘッド",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-gonghead"
+  },
+  {
+    "id": "bof2-prologue-gonghead",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22413",
+    "title": "Stand back, Ryu!",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/47-Breath_of_Fire_II_%28USA%29043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "A Gonghead, called Gunhead in this translation, fights the child Ryu in the field behind Gate. Ganer tells him to stand back.",
+    "caption": "A Gonghead, called Gunhead in this translation, fights the child Ryu in the field behind Gate. Ganer tells him to stand back.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Gonghead",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-gonghead"
+  },
+  {
+    "id": "bof2-prologue-praise-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22413",
+    "title": "えらいぞ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/4e/c5/j/o0854048013961376525.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12284011556.html",
+    "width": 854,
+    "height": 480,
+    "alt": "ガナー (Ganer) praises リュウ (Ryu) because he fought to protect ユア. Behind them is the head of the sleeping dragon.",
+    "caption": "ガナー (Ganer) praises リュウ (Ryu) because he fought to protect ユア. Behind them is the head of the sleeping dragon.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "ガナー",
+      "ユア",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-praise"
+  },
+  {
+    "id": "bof2-prologue-praise",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22413",
+    "title": "Commendable behavior",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/51-Breath_of_Fire_II_%28USA%29047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ganer praises Ryu because he fought to protect Yua. Behind them is the head of the sleeping dragon.",
+    "caption": "Ganer praises Ryu because he fought to protect Yua. Behind them is the head of the sleeping dragon.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "Ganer",
+      "Yua",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-praise"
+  },
+  {
+    "id": "bof2-prologue-stranger-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22414",
+    "title": "何、言ってんだい？",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/8e/83/j/o0854048013961376524.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12284011556.html",
+    "width": 854,
+    "height": 480,
+    "alt": "A woman of ゲイト村 (Gate) has never heard of リュウ (Ryu), ユア or the priest ガナー (Ganer). The player named the hero じゃんく.",
+    "caption": "A woman of ゲイト村 (Gate) has never heard of リュウ (Ryu), ユア or the priest ガナー (Ganer). The player named the hero じゃんく.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-stranger"
+  },
+  {
+    "id": "bof2-prologue-stranger",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22414",
+    "title": "Nobody knows the name",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/73-Breath_of_Fire_II_%28USA%29068.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "A woman of Gate has never heard of Father Ganer.",
+    "caption": "A woman of Gate has never heard of Father Ganer.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Ryu",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-stranger"
+  },
+  {
+    "id": "bof2-prologue-cave-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22415",
+    "title": "イーの洞窟",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/b9/f7/j/o0854048013961376523.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12284011556.html",
+    "width": 854,
+    "height": 480,
+    "alt": "バルバロイ (Barubary) fights the child リュウ (Ryu) in the イーの洞窟. The player named the hero じゃんく.",
+    "caption": "バルバロイ (Barubary) fights the child リュウ (Ryu) in the イーの洞窟. The player named the hero じゃんく.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "バルバロイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-cave"
+  },
+  {
+    "id": "bof2-prologue-cave",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22415",
+    "title": "The demon in the cave",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/113-Breath_of_Fire_II_%28USA%29102.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.",
+    "caption": "Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Barubary",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-cave"
+  },
+  {
+    "id": "bof2-prologue-rangers-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22416",
+    "title": "仕事を下さい！",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/12/71/j/o0854048013961376111.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12284011556.html",
+    "width": 854,
+    "height": 480,
+    "alt": "ボッシュ (Bow) asks the chief of the rangers in モトの町 (HomeTown) for work. リュウ (Ryu) stands beside him.",
+    "caption": "ボッシュ (Bow) asks the chief of the rangers in モトの町 (HomeTown) for work. リュウ (Ryu) stands beside him.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ",
+      "モトの町"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-rangers"
+  },
+  {
+    "id": "bof2-prologue-rangers",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22416",
+    "title": "No job too small",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2002/14-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2002/",
+    "width": 512,
+    "height": 448,
+    "alt": "Bow tells the chief of the rangers in HomeTown that no job is too small. Ryu stands beside him.",
+    "caption": "Bow tells the chief of the rangers in HomeTown that no job is too small. Ryu stands beside him.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bow",
+      "Ryu",
+      "HomeTown"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-rangers"
+  },
+  {
+    "id": "bof2-prologue-savings-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22416",
+    "title": "100Z",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/a5/5e/p/o0360024013075613160.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).",
+    "caption": "リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ",
+      "モトの町"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-savings"
+  },
+  {
+    "id": "bof2-prologue-savings",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22416",
+    "title": "The savings",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2002/44-Breath_of_Fire_II_%28USA%29040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2002/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu finds 100 Zenny in the room that he rents with Bow in HomeTown.",
+    "caption": "Ryu finds 100 Zenny in the room that he rents with Bow in HomeTown.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bow",
+      "HomeTown"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-savings"
+  },
+  {
+    "id": "bof2-prologue-field-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22417",
+    "title": "A fight near モトの町",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/2a/23/j/o0854048013961376109.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12284011556.html",
+    "width": 854,
+    "height": 480,
+    "alt": "Two green slimes and a creature with a shell of blue bubbles fight リュウ (Ryu) and ボッシュ (Bow) near モトの町 (HomeTown).",
+    "caption": "Two green slimes and a creature with a shell of blue bubbles fight リュウ (Ryu) and ボッシュ (Bow) near モトの町 (HomeTown).",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-field"
+  },
+  {
+    "id": "bof2-prologue-field",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22417",
+    "title": "A fight near the town",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/11-Breath_of_Fire_II_%28USA%29010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "Two Green Goos and a Bubbleback, as this translation calls them, fight Ryu and Bow near HomeTown.",
+    "caption": "Two Green Goos and a Bubbleback, as this translation calls them, fight Ryu and Bow near HomeTown.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bow"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-field"
+  },
+  {
+    "id": "bof2-prologue-hunting-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22417",
+    "title": "狩り",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/c8/e9/j/o0854048013961376108.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12284011556.html",
+    "width": 854,
+    "height": 480,
+    "alt": "ボッシュ (Bow) hunts in a meadow. A deer and another animal stand on the left.",
+    "caption": "ボッシュ (Bow) hunts in a meadow. A deer and another animal stand on the left.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-hunting"
+  },
+  {
+    "id": "bof2-prologue-hunting",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22417",
+    "title": "Hunting",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/14-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "Bow and Ryu enter a hunting ground. The animals hide between the hedges.",
+    "caption": "Bow and Ryu enter a hunting ground. The animals hide between the hedges.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "Bow",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-hunting"
+  },
+  {
+    "id": "bof2-prologue-eaten-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22418",
+    "title": "たべられたんじゃぁ！",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170621/06/junkjunkgame/c8/26/j/o0854048013965411623.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12285680809.html",
+    "width": 854,
+    "height": 480,
+    "alt": "ボッシュ (Bow) fears on フタビ山 (Mt. Fubi) that the harpies have eaten the lost pet スージー.",
+    "caption": "ボッシュ (Bow) fears on フタビ山 (Mt. Fubi) that the harpies have eaten the lost pet スージー.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part2～蘇る記憶).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ",
+      "フタビ山"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-eaten"
+  },
+  {
+    "id": "bof2-prologue-eaten",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22418",
+    "title": "Did they eat the pet?",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/44-Breath_of_Fire_II_%28USA%29039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "Bow wonders on Mt. Fubi if the harpies have eaten the pet.",
+    "caption": "Bow wonders on Mt. Fubi if the harpies have eaten the pet.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bow",
+      "Ryu",
+      "Mt. Fubi"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-eaten"
+  },
+  {
+    "id": "bof2-prologue-collar-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22418",
+    "title": "じゃまな くびわ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170621/06/junkjunkgame/1d/b8/j/o0854048013965411620.jpg",
+    "sourcePage": "https://ameblo.jp/junkjunkgame/entry-12285680809.html",
+    "width": 854,
+    "height": 480,
+    "alt": "The old man ニロ wants to take the collar off a little pig at his cooking pot. リュウ (Ryu) and ボッシュ (Bow) watch.",
+    "caption": "The old man ニロ wants to take the collar off a little pig at his cooking pot. リュウ (Ryu) and ボッシュ (Bow) watch.",
+    "version": "Japanese Super Famicom version, played on a Retro Freak; photo of the screen",
+    "credit": "Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part2～蘇る記憶).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニロ",
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-prologue-collar"
+  },
+  {
+    "id": "bof2-prologue-collar",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22418",
+    "title": "The collar",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2004/32-Breath_of_Fire_II_%28USA%29026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2004/",
+    "width": 512,
+    "height": 448,
+    "alt": "The old man, called Nero in this translation, wants to take the collar off a little pig at his cooking pot. Ryu and Bow watch.",
+    "caption": "The old man, called Nero in this translation, wants to take the collar off a little pig at his cooking pot. Ryu and Bow watch.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nero",
+      "Ryu",
+      "Bow"
+    ],
+    "language": "english",
+    "scene": "bof2-prologue-collar"
   },
   {
     "id": "bof2-journey-spring-japanese",

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.66 - 2027-01-01
+
+- Added the prologue to the journey of II: the village of Gate, the cave, the rangers, hunting and the lost pet, with 22 pictures, 11 scenes in Japanese and English each.
+- Added Japanese pictures of the fights with Trout and the magic door of Highfort.
+
 ## 0.3.65 - 2027-01-01
 
 - Added a page of official artwork to the guide of II, with 44 drawings of the heroes, other characters, dragons, shamans, joined forms and monsters, and the pictures of the Game Boy Advance version.

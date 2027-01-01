@@ -280,6 +280,14 @@ Scintilla calls Algernon the hardest boss of the game.
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
 <!-- /illustration:bof2-boss-trout -->
 
+<!-- illustration:bof2-pu2014-boss-trout -->
+![トラウト (Trout) fights リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.](https://stat.ameba.jp/user_images/20140927/14/pu2014/cb/fd/p/o0360024013079794832.png)
+
+*トラウト (Trout) fights リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
+<!-- /illustration:bof2-pu2014-boss-trout -->
+
 <!-- illustration:bof2-boss-munmar -->
 ![Munmar fights Ryu, Katt, Bow and Nina inside Grandpa the whale.](https://lparchive.org/Breath-of-Fire-II/Update%2043/25-Breath_of_Fire_II_%28USA%29019.png)
 
@@ -381,6 +389,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2054/).
 <!-- /illustration:bof2-boss-portal -->
+
+<!-- illustration:bof2-pu2014-boss-portal -->
+![魔法のトビラ (Portal), the magic door of ハイランド城 (Highfort), fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ニーナ (Nina).](https://stat.ameba.jp/user_images/20141004/22/pu2014/c3/40/p/o0360024013087594745.png)
+
+*魔法のトビラ (Portal), the magic door of ハイランド城 (Highfort), fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ニーナ (Nina).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記10\_名人の笛). [Source](https://ameblo.jp/pu2014/entry-11934489966.html).
+<!-- /illustration:bof2-pu2014-boss-portal -->
 
 <!-- illustration:bof2-boss-shupukay -->
 ![Shupukay fights Ryu, Sten, Jean and Nina in Highfort.](https://lparchive.org/Breath-of-Fire-II/Update%2054/52-Breath_of_Fire_II_%28USA%29042.png)
