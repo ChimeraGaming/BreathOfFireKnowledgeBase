@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.100 - 2027-01-01
+
+- Added a page with 80 ordinary enemies of Breath of Fire I and the Japanese names of all 126 enemies.
+- Added 61 battle pictures to it.
+
 ## 0.3.99 - 2027-01-01
 
 - Added pages with all weapons, armor and accessories, items, shops, and magic and abilities of Breath of Fire I in Japanese and English.

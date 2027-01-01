@@ -121,7 +121,7 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 | Morte | てしたウゾー | Karma | 120 | 65 | 280 | 200 | High defense. Let Nina strengthen the guards. ([part 5](https://lparchive.org/Breath-of-Fire/Update%2005/)) |
 | Mortea | てしたムゾー | Karma | 230 | 90 | 280 | 200 | Like Morte, but stronger. Nina heals while the guards attack. ([part 5](https://lparchive.org/Breath-of-Fire/Update%2005/)) |
 | Wizard | まほうつかい | Karma | 180 | 40 | 1,000 | 700 | Low defense. Casts Freeze and T.Bolt, so remember to heal. ([part 6](https://lparchive.org/Breath-of-Fire/Update%2006/)) |
-| Pog |  | Forest of Despair | 280 | 80 | 1,400 | 800 | Low defense. Saying No to the false elder often enough skips this fight. ([part 8](https://lparchive.org/Breath-of-Fire/Update%2008/)) |
+| Pog | ぽち | Forest of Despair | 280 | 80 | 1,400 | 800 | Low defense. Saying No to the false elder often enough skips this fight. ([part 8](https://lparchive.org/Breath-of-Fire/Update%2008/)) |
 | General | しょうぐん | Forest of Despair | 250 | 110 | 1,200 | 300 | High attack. Bo joins for this fight, and his magic is very useful. ([part 8](https://lparchive.org/Breath-of-Fire/Update%2008/)) |
 
 ## [11212] From Agua to the Tower of Darkness

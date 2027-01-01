@@ -50,7 +50,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-poppo-underwater-battle -->
 
-All spells and abilities in Japanese and English are on the page for [magic and abilities](spells.md).
+All spells and abilities in Japanese and English are on the page for [magic and abilities](spells.md), and all ordinary enemies on the page for [monsters](monsters.md).
 
 ## [11201] SNES enemy records
 

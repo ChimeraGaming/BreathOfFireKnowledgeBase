@@ -95,6 +95,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Maps](maps/index.md) | SNES layers/walk attributes and GBA map readers |
 | [Combat](combat/index.md) | Enemy records, HP and reward consumers |
 | [Bosses](combat/bosses.md) | Every boss with place, HP, Japanese name and advice, in Japanese and English pictures |
+| [Monsters](combat/monsters.md) | 80 ordinary enemies with HP, experience, drops and place, and the Japanese names of all enemies |
 | [Save data](save-data/index.md) | Separate SNES and GBA layouts |
 | [Modding](modding/index.md) | Patches and translations |
 | [Development tools](tools/index.md) | Editors and randomizers |

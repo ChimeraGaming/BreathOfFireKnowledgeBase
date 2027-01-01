@@ -38261,6 +38261,1667 @@
     "language": "japanese"
   },
   {
+    "id": "bof1-monster-slime",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "スライム",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/d4f7a633912561349bc805bd0a7f9780.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52832/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) fights two スライム (Slime) near ドラグニール (Drogen), his first enemies.",
+    "caption": "リュウ (Ryu) fights two スライム (Slime) near ドラグニール (Drogen), his first enemies.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "スライム"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-monster-flea",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Flea",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/5-004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fights two Fleas near Drogen.",
+    "caption": "Ryu fights two Fleas near Drogen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Flea"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-bulla",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Bulla",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/8-007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fights two Bullas near Drogen.",
+    "caption": "Ryu fights two Bullas near Drogen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Bulla"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-gloom",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Gloom",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/21-018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Gloom in Camlon Castle.",
+    "caption": "A Gloom in Camlon Castle.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gloom"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-creep",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Creep",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/22-019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Creep in Camlon Castle.",
+    "caption": "A Creep in Camlon Castle.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Creep"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-beak",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Beak",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/23-020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Beak in Camlon Castle.",
+    "caption": "A Beak in Camlon Castle.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Beak"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-p-bug",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "P.Bug",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/24-021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "A P.Bug in Camlon Castle.",
+    "caption": "A P.Bug in Camlon Castle.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "P.Bug"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-spider-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "スパイダー",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/930675eebcdb681df2665394a926471b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53241/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) and her guards meet スパイダー (Spider) in the forest on the way to カーマのとう (Karma).",
+    "caption": "ニーナ (Nina) and her guards meet スパイダー (Spider) in the forest on the way to カーマのとう (Karma).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "スパイダー"
+    ],
+    "language": "japanese",
+    "scene": "bof1-monster-spider"
+  },
+  {
+    "id": "bof1-monster-spider",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Spider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2005/14-007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2005/",
+    "width": 480,
+    "height": 320,
+    "alt": "Nina and her guards meet a Spider in the forest on the way to Karma.",
+    "caption": "Nina and her guards meet a Spider in the forest on the way to Karma.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Spider"
+    ],
+    "language": "english",
+    "scene": "bof1-monster-spider"
+  },
+  {
+    "id": "bof1-monster-zard",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "Zard",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2006/25-021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2006/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fights a Zard below Karma.",
+    "caption": "Ryu fights a Zard below Karma.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Zard"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-zombie",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Zombie",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/12-009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu and Nina fight two Zombies on the way to Tantar and Tuntar.",
+    "caption": "Ryu and Nina fight two Zombies on the way to Tantar and Tuntar.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Zombie"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-blurb",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Blurb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/13-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Blurb on the way to Tantar and Tuntar.",
+    "caption": "A Blurb on the way to Tantar and Tuntar.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Blurb"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-warhog-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "オーク",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/4ebdd611112e20150bc6d05f1b3cb952.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53618/",
+    "width": 256,
+    "height": 224,
+    "alt": "Two オーク (WarHog) on the world map. They are good for experience.",
+    "caption": "Two オーク (WarHog) on the world map. They are good for experience.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "オーク"
+    ],
+    "language": "japanese",
+    "scene": "bof1-monster-warhog"
+  },
+  {
+    "id": "bof1-monster-warhog",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "WarHog",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/14-011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "A WarHog on the way to Tantar and Tuntar.",
+    "caption": "A WarHog on the way to Tantar and Tuntar.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "WarHog"
+    ],
+    "language": "english",
+    "scene": "bof1-monster-warhog"
+  },
+  {
+    "id": "bof1-monster-s-rider",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "S.Rider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/38-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "An S.Rider in the Forest of Despair.",
+    "caption": "An S.Rider in the Forest of Despair.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "S.Rider"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-g-knight",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "G.Knight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/39-034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "A G.Knight in the Forest of Despair.",
+    "caption": "A G.Knight in the Forest of Despair.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "G.Knight"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-stool",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Stool",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/40-035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Stool in the Forest of Despair has put Nina to sleep.",
+    "caption": "A Stool in the Forest of Despair has put Nina to sleep.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Stool"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-fort-guards-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "ボウマン、ランサー",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cfdc2a011ce47c9d513e6b0a925a20ba.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53415/",
+    "width": 256,
+    "height": 224,
+    "alt": "ボウマン (Bowman) and ランサー (Lancer) guard the fort in なげきのもり (Forest of Despair).",
+    "caption": "ボウマン (Bowman) and ランサー (Lancer) guard the fort in なげきのもり (Forest of Despair).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ボウマン",
+      "ランサー"
+    ],
+    "language": "japanese",
+    "scene": "bof1-monster-fort-guards"
+  },
+  {
+    "id": "bof1-monster-fort-guards",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Bowman and Lancer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/52-047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Bowman and a Lancer guard the fort in the Forest of Despair.",
+    "caption": "A Bowman and a Lancer guard the fort in the Forest of Despair.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Bowman",
+      "Lancer"
+    ],
+    "language": "english",
+    "scene": "bof1-monster-fort-guards"
+  },
+  {
+    "id": "bof1-monster-midget",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Midget",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/53-048.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Midget in the fort in the Forest of Despair.",
+    "caption": "A Midget in the fort in the Forest of Despair.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Midget"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-ameblob",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Ameblob",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2009/24-018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2009/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu, Nina and Bo fight two Ameblobs in a cave.",
+    "caption": "Ryu, Nina and Bo fight two Ameblobs in a cave.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ameblob"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-mage",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Mage",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2009/25-019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2009/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Mages in the same cave as the Ameblobs.",
+    "caption": "Two Mages in the same cave as the Ameblobs.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Mage"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-fungus",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Fungus",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/32-026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Fungus on the world map across the river.",
+    "caption": "A Fungus on the world map across the river.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Fungus"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-tronk",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Tronk",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/33-027.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Tronks on the world map across the river.",
+    "caption": "Two Tronks on the world map across the river.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Tronk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-shadow-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "シャドウ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/4e03996795a54bed85337cb5ace00849.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53618/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) meet three シャドウ (Shadow) in the cave before ひかりのまち (Auria).",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) meet three シャドウ (Shadow) in the cave before ひかりのまち (Auria).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "シャドウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-monster-shadow"
+  },
+  {
+    "id": "bof1-monster-shadow",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "Shadow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/37-031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu, Nina and Bo meet three Shadows in the cave before Auria.",
+    "caption": "Ryu, Nina and Bo meet three Shadows in the cave before Auria.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Shadow"
+    ],
+    "language": "english",
+    "scene": "bof1-monster-shadow"
+  },
+  {
+    "id": "bof1-monster-gold-slime",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "ゴールドスライム",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/7d28b51f347578caa7713f4fcf405e55.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53658/",
+    "width": 256,
+    "height": 224,
+    "alt": "ギリアム (Bo) aims at ゴールドスライム (G.Slime) on the world map.",
+    "caption": "ギリアム (Bo) aims at ゴールドスライム (G.Slime) on the world map.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ゴールドスライム"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-monster-sandclod-and-scorp",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "SandClod and Scorp",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2014/24-019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2014/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two SandClods with a Scorp between them in the desert of Arad.",
+    "caption": "Two SandClods with a Scorp between them in the desert of Arad.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "SandClod",
+      "Scorp"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-prickle-and-cactus",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "Prickle and Cactus",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2014/25-020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2014/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Prickles and a Cactus in the desert of Arad.",
+    "caption": "Two Prickles and a Cactus in the desert of Arad.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Prickle",
+      "Cactus"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-e-chest",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "E.Chest",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2014/42-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2014/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two E.Chests in the Krypt.",
+    "caption": "Two E.Chests in the Krypt.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "E.Chest"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-ship-archers",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "シーボウマン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/b450c174ee33fd1ca8c57bfc712f0cd8.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53725/",
+    "width": 256,
+    "height": 224,
+    "alt": "シーボウマン (Archer) on the deck of the Dark Dragon ship.",
+    "caption": "シーボウマン (Archer) on the deck of the Dark Dragon ship.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "シーボウマン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-monster-creonx",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "CreonX",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/39-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi, alone under the sea, meets a CreonX.",
+    "caption": "Gobi, alone under the sea, meets a CreonX.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "CreonX"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-fishy",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "Fishy",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/40-034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi meets a Fishy under the sea.",
+    "caption": "Gobi meets a Fishy under the sea.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Fishy"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-sorcerer",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11228",
+    "title": "Sorcerer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2021/12-007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2021/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Sorcerers in the fort near Nabal Castle.",
+    "caption": "Two Sorcerers in the fort near Nabal Castle.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Sorcerer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-chopper",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Chopper",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2023/14-007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2023/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Chopper in the tunnels below Wisdon.",
+    "caption": "A Chopper in the tunnels below Wisdon.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Chopper"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-dogfish",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "DogFish",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2024/3-002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2024/",
+    "width": 480,
+    "height": 320,
+    "alt": "A DogFish under the sea.",
+    "caption": "A DogFish under the sea.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "DogFish"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-tentacle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Tentacle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2024/4-003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2024/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Tentacles under the sea.",
+    "caption": "Two Tentacles under the sea.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Tentacle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-ameblobx",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "AmeblobX",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2024/5-004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2024/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two AmeblobX under the sea.",
+    "caption": "Two AmeblobX under the sea.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "AmeblobX"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-warlock",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Warlock",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2027/6-004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2027/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Warlock with two Zombies near Gust.",
+    "caption": "A Warlock with two Zombies near Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Warlock"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-buzzer",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Buzzer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2027/43-034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2027/",
+    "width": 480,
+    "height": 320,
+    "alt": "Three Buzzers in the laboratory in Gust.",
+    "caption": "Three Buzzers in the laboratory in Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Buzzer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-mimic",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Mimic",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2027/45-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2027/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Mimic in the laboratory in Gust.",
+    "caption": "A Mimic in the laboratory in Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Mimic"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-blaze",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Blaze",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2027/46-037.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2027/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Blaze in the laboratory in Gust.",
+    "caption": "A Blaze in the laboratory in Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Blaze"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-crab",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11229",
+    "title": "Crab",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2030/27-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2030/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Crab on the world map near Gust.",
+    "caption": "A Crab on the world map near Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Crab"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-wraithx",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "WraithX",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2032/32-019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2032/",
+    "width": 480,
+    "height": 320,
+    "alt": "Three WraithX on the world map in the dream of Mogu.",
+    "caption": "Three WraithX on the world map in the dream of Mogu.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "WraithX"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-zoom",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Zoom",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2032/37-024.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2032/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Zooms in the tower in the dream of Mogu.",
+    "caption": "Two Zooms in the tower in the dream of Mogu.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Zoom"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-warhogx",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "WarHogX",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2032/53-039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2032/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two WarHogX in the wilderness with the steam vents.",
+    "caption": "Two WarHogX in the wilderness with the steam vents.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "WarHogX"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-d-flea-and-m-flea",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "D.Flea and M.Flea",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/6-003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two D.Fleas and an M.Flea in the cave on the way to Spring.",
+    "caption": "Two D.Fleas and an M.Flea in the cave on the way to Spring.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "D.Flea",
+      "M.Flea"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-nautulis",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Nautulis",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/7-004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Nautulis in the cave on the way to Spring.",
+    "caption": "A Nautulis in the cave on the way to Spring.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Nautulis"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-phoenix",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Phoenix",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2034/41-032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2034/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Phoenixes on the floor of Spyre that looks like the sky.",
+    "caption": "Two Phoenixes on the floor of Spyre that looks like the sky.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Phoenix"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-blazex",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "BlazeX",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/45-034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "A BlazeX in Mote's tower.",
+    "caption": "A BlazeX in Mote's tower.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "BlazeX"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-firehead",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "FireHead",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/30-020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two FireHeads in Tock.",
+    "caption": "Two FireHeads in Tock.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "FireHead"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-d-rider",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "D.Rider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/42-032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "A D.Rider in Tock.",
+    "caption": "A D.Rider in Tock.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "D.Rider"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-widow",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Widow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/43-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Widow in Tock.",
+    "caption": "A Widow in Tock.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Widow"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-entity",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Entity",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2041/10-008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2041/",
+    "width": 480,
+    "height": 320,
+    "alt": "An Entity in Scande.",
+    "caption": "An Entity in Scande.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Entity"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-claw",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Claw",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2041/11-009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2041/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Claw in Scande.",
+    "caption": "A Claw in Scande.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Claw"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-soldier",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Soldier",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2041/12-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2041/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Soldier in Scande.",
+    "caption": "A Soldier in Scande.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Soldier"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-bowmanx-and-lancerx",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "BowManX and LancerX",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2041/13-011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2041/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two BowManX and a LancerX in Scande.",
+    "caption": "Two BowManX and a LancerX in Scande.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "BowManX",
+      "LancerX"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-icu",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "ICU",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2043/2-001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2043/",
+    "width": 480,
+    "height": 320,
+    "alt": "An ICU in Tyr's Tower.",
+    "caption": "An ICU in Tyr's Tower.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ICU"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-ghoul",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Ghoul",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2043/3-002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2043/",
+    "width": 480,
+    "height": 320,
+    "alt": "Three Ghouls in Tyr's Tower.",
+    "caption": "Three Ghouls in Tyr's Tower.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ghoul"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-ruga",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Ruga",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2045/9-006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2045/",
+    "width": 480,
+    "height": 320,
+    "alt": "A Ruga in Obelisk. It looks like the Gremlin in the stone robot.",
+    "caption": "A Ruga in Obelisk. It looks like the Gremlin in the stone robot.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ruga"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-monster-gargoyle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Gargoyle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2045/10-007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2045/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two Gargoyles in Obelisk.",
+    "caption": "Two Gargoyles in Obelisk.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gargoyle"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",

@@ -62,5 +62,36 @@
       "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/",
       "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/"
     ]
+  },
+  {
+    "id": "bof1-gesato-codes",
+    "name": "ブレスオブファイア 竜の戦士 / 改造コード",
+    "author": "ゲームの里",
+    "originalUrl": "https://gesato.com/sfc/bof/code.html",
+    "canonicalUrl": "https://gesato.com/sfc/bof/code.html",
+    "category": "Player guide",
+    "versions": [
+      "Japanese Super Famicom"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese page of cheat codes for the Super Famicom version. Its tables name all 126 enemies in the order of the game data and list items that are in the data but not in the game.",
+    "verification": "verified",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gesato.com/sfc/bof/code.html",
+    "limitations": [
+      "In Japanese. The page does not give HP, experience or English names.",
+      "The codes were not tried."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://gesato.com/sfc/bof/code.html"
+    ]
   }
 ]
