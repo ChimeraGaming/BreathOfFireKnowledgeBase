@@ -99,6 +99,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Development tools](tools/index.md) | Editors and randomizers |
 | [Research](research/index.md) | Evidence and remaining gaps |
 | [Credits](credits/index.md) | Researchers, creators and rights |
+| [Playing the game](playing/index.md) | Menus, battle, ailments, field skills and characters |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 
 [Search](search.md) | [Master index](master-index.md)

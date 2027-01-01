@@ -2928,5 +2928,35 @@
     "evidence": [
       "https://www.4gamer.net/games/227/G022777/20151021044/"
     ]
+  },
+  {
+    "id": "bof1-nintendo-wii-u-manual",
+    "name": "ブレス オブ ファイア 竜の戦士 (Wii U 電子説明書)",
+    "author": "Nintendo; Capcom (game)",
+    "originalUrl": "https://www.nintendo.co.jp/data/software/manual/man_JCVJ_00.pdf",
+    "canonicalUrl": "https://www.nintendo.co.jp/data/software/manual/man_JCVJ_00.pdf",
+    "category": "Official documentation",
+    "versions": [
+      "Japanese Wii U Virtual Console version"
+    ],
+    "platforms": [
+      "Wii U"
+    ],
+    "description": "Official Japanese manual with the story, characters, commands, ailments, field skills and magic.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendo.co.jp/data/software/manual/man_JCVJ_00.pdf",
+    "limitations": [
+      "The manual gives no publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.nintendo.co.jp/data/software/manual/man_JCVJ_00.pdf"
+    ]
   }
 ]

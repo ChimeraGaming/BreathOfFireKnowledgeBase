@@ -1788,6 +1788,158 @@
     "scene": "bof1-memory-mogu"
   },
   {
+    "id": "bof1-nintendo-knight",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12302",
+    "title": "Knight",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_02.jpg",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "F.Stn hits a Knight with fire while Ryu fights alone.",
+    "caption": "F.Stn hits a Knight with fire while Ryu fights alone.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Knight",
+      "Ryu",
+      "F.Stn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-nintendo-gremlin",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12302",
+    "title": "Gremlin",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_04.jpg",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "T.Bolt strikes a Gremlin. Ryu, Bo and Nina are in the battle.",
+    "caption": "T.Bolt strikes a Gremlin. Ryu, Bo and Nina are in the battle.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Gremlin",
+      "T.Bolt",
+      "Ryu",
+      "Bo",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-nintendo-midget",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12302",
+    "title": "Midget",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_07.jpg",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "Ryu, Bo and Nina fight two Midgets. One of them takes 13 damage.",
+    "caption": "Ryu, Bo and Nina fight two Midgets. One of them takes 13 damage.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Midget",
+      "Ryu",
+      "Bo",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-nintendo-zombie",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12305",
+    "title": "Zombie",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_05.jpg",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "Ryu, changed into a dragon, strikes a Zombie with lightning beside Bo and Nina.",
+    "caption": "Ryu, changed into a dragon, strikes a Zombie with lightning beside Bo and Nina.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "transformations",
+      "enemies"
+    ],
+    "subjects": [
+      "Zombie",
+      "Ryu",
+      "Dragon",
+      "Bo",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-nintendo-lava-field",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12304",
+    "title": "Lava on the world map",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_06.jpg",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "Bo, Nina and Ryu stand at a bridge over the lava that flows from a volcano on the world map.",
+    "caption": "Bo, Nina and Ryu stand at a bridge over the lava that flows from a volcano on the world map.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Volcano",
+      "Bo",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
@@ -3828,7 +3980,8 @@
       "Battle screen",
       "Battle commands"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-nintendo-battle"
   },
   {
     "id": "bof2-nintendo-formation",
@@ -4177,7 +4330,8 @@
     "subjects": [
       "Day and night"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-nintendo-day-night"
   },
   {
     "id": "bof2-nintendo-dragons-tear",
@@ -4237,6 +4391,128 @@
       "ステン"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-battle-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22302",
+    "title": "The battle screen in English",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_02.bmp",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "Bow faces two winged enemies. The commands are Auto, Atc., Shot, Spl., Item and Run.",
+    "caption": "Bow faces two winged enemies. The commands are Auto, Atc., Shot, Spl., Item and Run.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire II product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Battle screen",
+      "Battle commands",
+      "Bow"
+    ],
+    "language": "english",
+    "scene": "bof2-nintendo-battle"
+  },
+  {
+    "id": "bof2-nintendo-night-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22307",
+    "title": "The field at night",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_05.bmp",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "Ryu, Katt and Rand walk over the field at night.",
+    "caption": "Ryu, Katt and Rand walk over the field at night.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire II product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Night",
+      "Ryu",
+      "Katt",
+      "Rand"
+    ],
+    "language": "english",
+    "scene": "bof2-nintendo-day-night"
+  },
+  {
+    "id": "bof2-nintendo-prologue",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22310",
+    "title": "The start of the story",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_02/02_ph.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_02.html",
+    "width": 540,
+    "height": 168,
+    "alt": "Three scenes from the start of the game around ゲイト (Gate): a clearing in the grass, the sleeping dragon at the cliff, and the village church.",
+    "caption": "Three scenes from the start of the game around ゲイト (Gate): a clearing in the grass, the sleeping dragon at the cliff, and the village church.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ゲイト",
+      "Gate",
+      "Dragon"
+    ],
+    "language": "japanese",
+    "scene": "bof2-nintendo-prologue"
+  },
+  {
+    "id": "bof2-nintendo-prologue-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22310",
+    "title": "Ganer at the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_06.bmp",
+    "sourcePage": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "Ganer, Ryu's father, stands with a child in front of the dragon near Gate and says to go home before it gets dark.",
+    "caption": "Ganer, Ryu's father, stands with a child in front of the dragon near Gate and says to go home before it gets dark.",
+    "version": "European Wii U Virtual Console version, which is the US version of the game",
+    "credit": "Capcom (game imagery); Nintendo UK (Breath of Fire II product page).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Ganer",
+      "Gate",
+      "Dragon"
+    ],
+    "language": "english",
+    "scene": "bof2-nintendo-prologue"
   },
   {
     "id": "bof3-party-dialogue",

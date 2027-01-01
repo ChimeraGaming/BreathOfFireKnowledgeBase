@@ -2,6 +2,13 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.35 - 2027-01-01
+
+- Added a page on playing I, based on Nintendo's Japanese manual, with tables of commands, ailments, field skills, magic and characters.
+- Added 9 official pictures of I and II, most of them in English.
+- Added the field actions of Jean and Spar, magic, saving and the start of the story for II.
+- Added the two official Wii U manuals as resources.
+
 ## 0.3.34 - 2027-01-01
 
 - Added a page on playing II, based on Nintendo's Japanese guide, with 18 pictures and tables of formations, ailments, field actions and Dragon's Tear colors.

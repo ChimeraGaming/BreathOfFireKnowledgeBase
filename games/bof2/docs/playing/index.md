@@ -50,6 +50,14 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html).
 <!-- /illustration:bof2-nintendo-formation -->
 
+<!-- illustration:bof2-nintendo-battle-english -->
+![Bow faces two winged enemies. The commands are Auto, Atc., Shot, Spl., Item and Run.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_02.bmp)
+
+*Bow faces two winged enemies. The commands are Auto, Atc., Shot, Spl., Item and Run.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire II product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html).
+<!-- /illustration:bof2-nintendo-battle-english -->
+
 | Formation | What the guide says |
 | --- | --- |
 | ウォークアバウト | The most standard formation. |
@@ -139,8 +147,10 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 | リンプー (Katt) | Breaks rocks in front of her. |
 | ランド (Rand) | Rolls over the field at double speed without meeting enemies, and stops when he hits something. |
 | ステン (Sten) | Stretches his arm over cliffs at certain places. |
+| タペタ (Jean) | Turns into a frog, jumps over steps and cliffs, and swims in rivers. |
+| アスパー (Spar) | Walks through forests. |
 
-A picture of ステン is in [Sten's field ability](../maps/index.md#20980). Source: [page on 遊び](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+The last two are from Nintendo's [Wii U manual](https://www.nintendo.co.jp/data/software/manual/WUP-N-JBEJ-JPN.pdf). A picture of ステン is in [Sten's field ability](../maps/index.md#20980). Source: [page on 遊び](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
 
 ## [22306] TownShip and unions
 
@@ -183,6 +193,14 @@ Time passes while the party walks on the field, and towns and dungeons change wi
 
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html).
 <!-- /illustration:bof2-nintendo-day-night -->
+
+<!-- illustration:bof2-nintendo-night-english -->
+![Ryu, Katt and Rand walk over the field at night.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_05.bmp)
+
+*Ryu, Katt and Rand walk over the field at night.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire II product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html).
+<!-- /illustration:bof2-nintendo-night-english -->
 
 ## [22308] Dragon's Tear colors
 
@@ -228,5 +246,40 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 | ステン (Sten) | A young man of the ハイランダー. He was an elite soldier of the royal guard and now travels as a magician. |
 
 Source: [character page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_10.html).
+
+## [22310] The start of the story
+
+It is 500 years after リュウ, the warrior of the 白竜族, and his companions stopped the goddess ミリア (Myria). The dragon people have gone into hiding and the heroes are a legend. In the remote village of ゲイト (Gate) a boy named リュウ (Ryu) lives with his father and sister. Source: [story page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_02.html).
+
+<!-- illustration:bof2-nintendo-prologue -->
+![Three scenes from the start of the game around ゲイト (Gate): a clearing in the grass, the sleeping dragon at the cliff, and the village church.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_02/02_ph.gif)
+
+*Three scenes from the start of the game around ゲイト (Gate): a clearing in the grass, the sleeping dragon at the cliff, and the village church.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_02.html).
+<!-- /illustration:bof2-nintendo-prologue -->
+
+<!-- illustration:bof2-nintendo-prologue-english -->
+![Ganer, Ryu's father, stands with a child in front of the dragon near Gate and says to go home before it gets dark.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_06.bmp)
+
+*Ganer, Ryu's father, stands with a child in front of the dragon near Gate and says to go home before it gets dark.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire II product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html).
+<!-- /illustration:bof2-nintendo-prologue-english -->
+
+## [22311] Magic and saving
+
+Nintendo's [Wii U manual](https://www.nintendo.co.jp/data/software/manual/WUP-N-JBEJ-JPN.pdf) lists six spells as examples.
+
+| Magic | Effect |
+| --- | --- |
+| リリフ | Restores some HP of one character. |
+| ヤクリ | Heals 毒 and ゾンビ of one character. |
+| カテクト | Raises the defense of one character a little. |
+| ナシバリ | Stops one enemy for several turns. |
+| パダム | Attacks one enemy with fire. |
+| ラーク | Makes enemies appear less often. |
+
+The game is saved by talking to the priest of a church (教会) or at a 竜神のほこら (dragon god shrine). With four or more characters in the party, the shrine can also swap members.
 
 [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Master index](../master-index.md)

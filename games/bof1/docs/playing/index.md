@@ -1,0 +1,153 @@
+# [12300] Playing the Game
+
+Nintendo published a Japanese [electronic manual](https://www.nintendo.co.jp/data/software/manual/man_JCVJ_00.pdf) for the Wii U Virtual Console version of ブレス オブ ファイア 竜の戦士. This page sums up what it says. Japanese names are from the manual, and the English meanings in the tables were translated for this page. The pictures are from [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html) and show the English version.
+
+## [12301] Command menu
+
+| Command | What it does |
+| --- | --- |
+| 道 | Use, explain, move or throw away items. Important items cannot be thrown away. |
+| 装 | Equip weapons and armor. Dark text means the character cannot equip it. |
+| 能 | Shows special abilities. Dark text means it cannot be used now. |
+| ST | Shows the status of a character. |
+| 隊 | Changes the rows. |
+| 替 | Swaps the characters who take part in battle. |
+| OP | Changes the game settings. |
+| END | Closes the menu. |
+
+## [12302] Battle
+
+The party wins when all enemies are beaten and gets experience, zenny and sometimes an item. If everyone falls, the party keeps three quarters of its money and returns to the last 竜の社 (dragon shrine) where the game was saved.
+
+<!-- illustration:bof1-nintendo-knight -->
+![F.Stn hits a Knight with fire while Ryu fights alone.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_02.jpg)
+
+*F.Stn hits a Knight with fire while Ryu fights alone.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html).
+<!-- /illustration:bof1-nintendo-knight -->
+
+<!-- illustration:bof1-nintendo-gremlin -->
+![T.Bolt strikes a Gremlin. Ryu, Bo and Nina are in the battle.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_04.jpg)
+
+*T.Bolt strikes a Gremlin. Ryu, Bo and Nina are in the battle.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html).
+<!-- /illustration:bof1-nintendo-gremlin -->
+
+<!-- illustration:bof1-nintendo-midget -->
+![Ryu, Bo and Nina fight two Midgets. One of them takes 13 damage.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_07.jpg)
+
+*Ryu, Bo and Nina fight two Midgets. One of them takes 13 damage.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html).
+<!-- /illustration:bof1-nintendo-midget -->
+
+| Command | What it does |
+| --- | --- |
+| 戦 | 攻 attacks, 防 defends, 能 uses a special ability and 道 uses an item. |
+| 総 | Everyone keeps attacking with weapons until it is cancelled. |
+| 逃 | Runs away. This can fail. |
+| ST | Shows the status of a character. |
+| 隊 | Changes the rows. |
+| 替 | Swaps in a character who is not fighting. |
+
+| Ailment | Effect |
+| --- | --- |
+| 毒 (poison) | HP falls while walking. |
+| 呪い (curse) | Luck falls, which hurts attacks and dodging. |
+| マヒ (paralysis) | Cannot act for several turns. Being hit or passing turns can heal it. |
+| 沈黙 (silence) | No special abilities for one turn. |
+| ゾンビ (zombie) | Attack and defense become 1. |
+| ストップ (stop) | Cannot act for 1 to 4 turns. |
+| 戦闘不能 (knocked out) | Cannot do anything until healed. |
+
+An inn, certain items and certain magic heal ailments. Some also end with the battle.
+
+## [12303] Party and rows
+
+The party grows to as many as eight characters, and four of them take part in battle. Those in the front row are attacked more often, but swords and hammers work better from there. The manual advises putting characters who use magic or bows in the back row.
+
+## [12304] Field skills
+
+A field skill works when the character is first in the party. Some must be unlocked by an event. ディース (Bleu) has none.
+
+<!-- illustration:bof1-nintendo-lava-field -->
+![Bo, Nina and Ryu stand at a bridge over the lava that flows from a volcano on the world map.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_06.jpg)
+
+*Bo, Nina and Ryu stand at a bridge over the lava that flows from a volcano on the world map.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html).
+<!-- /illustration:bof1-nintendo-lava-field -->
+
+| Character | Skill | What it does |
+| --- | --- | --- |
+| 主人公 (Ryu) | 釣り | Fishes at certain places with a rod and bait equipped. |
+| ニーナ (Nina) | 変身 | Turns into a giant bird and flies over seas and mountains. She cannot land on them. |
+| ギリアム (Bo) | 森歩き | Walks through forests. |
+| ギリアム (Bo) | 狩り | Shoots animals on the field with arrows to get items. |
+| ダンク (Karn) | 鍵開け | Opens locked doors. |
+| ダンク (Karn) | トラップ解除 | Disarms traps on treasure chests. |
+| ダンク (Karn) | 落とし穴回避 | Finds hidden pits before the party falls in. |
+| マニーロ (Gobi) | 変身 | Turns into a giant fish under the sea, crosses trenches and meets no enemies. |
+| マニーロ (Gobi) | フリーマーケット | Opens a market in an empty shop. The goods change during the story. |
+| ビルダー (Ox) | ぶん殴り | Breaks rocks and cracked walls. |
+| モグ (Mogu) | 穴掘り | Digs to find hidden places and items. |
+
+## [12305] Special abilities and magic
+
+<!-- illustration:bof1-nintendo-zombie -->
+![Ryu, changed into a dragon, strikes a Zombie with lightning beside Bo and Nina.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_05.jpg)
+
+*Ryu, changed into a dragon, strikes a Zombie with lightning beside Bo and Nina.*
+
+European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html).
+<!-- /illustration:bof1-nintendo-zombie -->
+
+| Ability | Character | What it does |
+| --- | --- | --- |
+| 変身 | 主人公 (Ryu) | Turns into a dragon and attacks with breath. Unlocked by an event. |
+| 合体 | ダンク (Karn) | Fuses with others, such as ギリアム (Bo) and マニーロ (Gobi). Unlocked by an event. |
+| 穴掘り | モグ (Mogu) | Escapes from battles, except against bosses or on hard ground. |
+
+ニーナ (Nina), ギリアム (Bo), マニーロ (Gobi), ビルダー (Ox) and ディース (Bleu) use magic. ニーナ, マニーロ and ディース learn more by gaining levels. The manual lists these examples:
+
+| Magic | Effect |
+| --- | --- |
+| リリフ | Restores 50 HP. |
+| カテクト | Raises defense by 20. |
+| ヤクリ | Heals ailments other than 戦闘不能. |
+| パダム | Deals 20 fire damage to one enemy. |
+| ヒュール | Warps to a town or village visited before. |
+| デルダン | Leaves a dungeon. |
+
+## [12306] Towns and saving
+
+| Place | What it does |
+| --- | --- |
+| 宿屋 (inn) | Restores all HP and AP and heals ailments. |
+| 武器屋 (weapon shop) | Buys and sells equipment. With 下, old equipment is traded in and the new piece is equipped at once. |
+| 道具屋 (item shop) | Sells items such as herbs and antidotes. |
+| 預かり屋 (storage) | Keeps money and items. |
+| 竜の社 (dragon shrine) | Saves the game. |
+
+The manual says that other things may happen in towns at night.
+
+## [12307] Characters in the manual
+
+| Character | What the manual says |
+| --- | --- |
+| リュウ (Ryu) | A warrior of the 白竜族 who can become a dragon. He lost his parents early and lives with his sister, who serves the dragon god. His hobby is fishing. |
+| ニーナ (Nina) | From the land of the 飛翼人. Her people avoid war. She once ran away from home because she hated studying, but her healing magic is now useful. |
+| ディース (Bleu) | Calls herself a beautiful great sorceress. She slept in an ancient ruin for so long that she forgot most of her magic. |
+| マニーロ (Gobi) | A merchant of the 海人. He is so greedy that his guild expelled him and sealed his power to become a giant fish. |
+| モグ (Mogu) | A warrior of the 土喰族, who live underground. He is timid and quiet, but has a strong sense of duty. |
+| ビルダー (Ox) | One of the 鉄鬼衆, who make weapons and tools. He can break walls but also does fine work, and made a golden hair ornament when he proposed to his wife. |
+| ギリアム (Bo) | A hunter of the forest people and a fine archer. His people had to leave the southern forest after fighting the 黒竜族. He is calm and reliable. |
+| ダンク (Karn) | Raised by the head of the thieves' guild in 闇の町. He knows nothing about his real parents and only cares about becoming a better thief. |
+
+## [12308] The story before the game
+
+The dragon people ruled in peace for thousands of years until the goddess ミリア (Myria) tempted them. They split in two and fought over her power. One hero of the dragon people and seven companions stood up against her. They could not defeat her, but sealed her with six keys. The 白竜族 then sealed their own power as a warning. Now the 黒竜族 are moving again.
+
+[Combat](../combat/index.md) | [Maps](../maps/index.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
