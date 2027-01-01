@@ -163,8 +163,8 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 | Kryrik | A combo of 50 hits | せんぎり |
 | Kryrik | A combo of 70 hits | 滅殺 |
 | Gyosil | 4,000 fishing points | 水のゆびわ |
-| Gyosil | 6,000 fishing points | たくみのさお |
-| Gyosil | 9,000 fishing points | きわめのさお |
+| Gyosil | 6,000 fishing points | たくみのさお (Spanner) |
+| Gyosil | 9,500 fishing points ([9,000 in the Japanese guide](../fishing/rods-and-lures.md#41724)) | きわめのさお (Master's Rod) |
 | Lyta | Ryu at level 20 | おいのり (Supplication) |
 | Lyta | Ryu at level 25 | 神撃 |
 | Lyta | Ryu at level 30 | 大防御 |

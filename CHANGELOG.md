@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.119 - 2027-01-01
+
+- Added a page on the rods, lures and fishing ranks of Breath of Fire IV with 22 pictures.
+- Corrected the points for the last prize of Gyosil to 9,500 and added the Japanese name of the King Frog.
+
 ## 0.3.118 - 2027-01-01
 
 - Added a page on the key items of Breath of Fire IV with their Japanese names and 17 pictures.

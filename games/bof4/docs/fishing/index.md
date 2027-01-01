@@ -18,7 +18,7 @@ The existing USA [master tracker](../masters/index.md#41603) sums 30 saved point
 
 ## [41702] Casting and lure depth
 
-In the PAL guide, X sets casting direction/distance and reels in; directional input steers the lure. Its right-side gauge shows depth. Topper and Frogger remain at the surface; Spinner sinks while moving and rises while stationary. A lost equipped lure must be replaced before another cast. These are guide descriptions, without frame timings or measured attraction probabilities. [Controls and equipment][controls].
+In the PAL guide, X sets casting direction/distance and reels in; directional input steers the lure. Its right-side gauge shows depth. Topper and Frogger remain at the surface; Spinner sinks while moving and rises while stationary. A lost equipped lure must be replaced before another cast. All rods and lures, the four rhythms and the ranks are on [Rods, lures and ranks](rods-and-lures.md). These are guide descriptions, without frame timings or measured attraction probabilities. [Controls and equipment][controls].
 
 <!-- illustration:bof4-fishing-first-spot-japanese -->
 ![The help text of the first fishing spot says that in this game リュウ (Ryu) can walk freely on a map made for fishing.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj32QNK780eAtu5x6YDmNDgNFZMV9aKvpWrwH2Fvw1FhobkslK7KCtPSpAc6lQN6tkhq-CTtqRZIgcB7rhM4DzghZd98w5XZ0Uc2Vtts0hJtDHeF7UVT_tfh-NDhrCqV12tVlXYlzg7xLcU/s640/BoF4-015.jpg)

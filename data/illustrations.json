@@ -136386,5 +136386,600 @@
       "The wrong name"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-rods-18-6",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41721",
+    "title": "The Bamboo Rod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/6-Breath_of_Fire_IV_00964.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Bamboo Rod is equipped with the Deep Diver. The guide says: good range, but hard to handle, power level 2.",
+    "caption": "The Bamboo Rod is equipped with the Deep Diver. The guide says: good range, but hard to handle, power level 2.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The Bamboo Rod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-40-46",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41721",
+    "title": "The Deluxe Rod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/33-Breath_of_Fire_IV_02126.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Deluxe Rod from Saldine on the list. The guide says: good balance, easy to handle, power level 2.",
+    "caption": "The Deluxe Rod from Saldine on the list. The guide says: good balance, easy to handle, power level 2.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The Deluxe Rod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-47-54",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41721",
+    "title": "Gyosil gives the Spanner",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/48-Breath_of_Fire_IV_02526.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Gyosil, fishing from a pier in Lyp, gives the Spanner to Ursula and Ershin for 6,000 fishing points.",
+    "caption": "Gyosil, fishing from a pier in Lyp, gives the Spanner to Ursula and Ershin for 6,000 fishing points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Gyosil gives the Spanner"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-47-58",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41721",
+    "title": "The Angling Rod at the Manillo shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/52-Breath_of_Fire_IV_02530.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Manillo shop in Lyp asks for 2 Salmon, 2 Dorado and 2 MartianSquid for the Angling Rod.",
+    "caption": "The Manillo shop in Lyp asks for 2 Salmon, 2 Dorado and 2 MartianSquid for the Angling Rod.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The Angling Rod at the Manillo shop"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-53-56",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41721",
+    "title": "The Master's Rod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/51-Breath_of_Fire_IV_02885.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "The list of all six rods with the Master's Rod chosen. The guide says: can be used to catch anything, power level MAX.",
+    "caption": "The list of all six rods with the Master's Rod chosen. The guide says: can be used to catch anything, power level MAX.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The Master's Rod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-05-12",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41722",
+    "title": "The Baby Frog",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/12-Breath_of_Fire_IV_00241.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Baby Frog is equipped as the lure. The guide says: LV 1 Frogger, does not sink even if moved.",
+    "caption": "The Baby Frog is equipped as the lure. The guide says: LV 1 Frogger, does not sink even if moved.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The Baby Frog"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-40-45",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41722",
+    "title": "The lure list",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/32-Breath_of_Fire_IV_02125.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/",
+    "width": 640,
+    "height": 480,
+    "alt": "The list of lures with the Crab chosen, a LV 3 Worm that is good for catching bottomdwellers.",
+    "caption": "The list of lures with the Crab chosen, a LV 3 Worm that is good for catching bottomdwellers.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The lure list"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-first-spot-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "The fishing help",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj32QNK780eAtu5x6YDmNDgNFZMV9aKvpWrwH2Fvw1FhobkslK7KCtPSpAc6lQN6tkhq-CTtqRZIgcB7rhM4DzghZd98w5XZ0Uc2Vtts0hJtDHeF7UVT_tfh-NDhrCqV12tVlXYlzg7xLcU/s640/BoF4-015.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-4.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The help text of the first fishing spot says that in this game リュウ (Ryu) can walk freely on a map made for fishing.",
+    "caption": "The help text of the first fishing spot says that in this game リュウ (Ryu) can walk freely on a map made for fishing.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "Fishing help"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-rods-05-14",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "The power bar",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/14-Breath_of_Fire_IV_00243.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu casts below the waterfall at River Spot 1. The green bar at the bottom sets how far the lure flies.",
+    "caption": "Ryu casts below the waterfall at River Spot 1. The green bar at the bottom sets how far the lure flies.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The power bar"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-05-15",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "Tec.1",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/15-Breath_of_Fire_IV_00244.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "The rhythm of Tec.1 in the lesson at River Spot 1.",
+    "caption": "The rhythm of Tec.1 in the lesson at River Spot 1.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Tec.1"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-05-16",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "Tec.2",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/16-Breath_of_Fire_IV_00245.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "The rhythm of Tec.2 in the lesson at River Spot 1.",
+    "caption": "The rhythm of Tec.2 in the lesson at River Spot 1.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Tec.2"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-05-17",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "Tec.3",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/17-Breath_of_Fire_IV_00246.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "The rhythm of Tec.3 in the lesson at River Spot 1.",
+    "caption": "The rhythm of Tec.3 in the lesson at River Spot 1.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Tec.3"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-05-18",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "Tec.4",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/18-Breath_of_Fire_IV_00247.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "The rhythm of Tec.4 in the lesson at River Spot 1, the one that draws the most fish.",
+    "caption": "The rhythm of Tec.4 in the lesson at River Spot 1, the one that draws the most fish.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Tec.4"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-05-19",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "The tension of the line",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/19-Breath_of_Fire_IV_00248.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "A fish is on the hook at River Spot 1. The green bar has to stay inside the yellow box.",
+    "caption": "A fish is on the hook at River Spot 1. The green bar has to stay inside the yellow box.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The tension of the line"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-47-60",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "A long cast",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/54-Breath_of_Fire_IV_02532.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has cast 32.6 m out to sea with the Angling Rod. The gauge at the lower right shows the depth.",
+    "caption": "Ryu has cast 32.6 m out to sea with the Angling Rod. The gauge at the lower right shows the depth.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "A long cast"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-47-48",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "An Angler",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/42-Breath_of_Fire_IV_02521.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has caught an Angler of 84 cm at Ocean Spot 3, worth 270 points.",
+    "caption": "Ryu has caught an Angler of 84 cm at Ocean Spot 3, worth 270 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "An Angler"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-47-64",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "A Barandy",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/57-Breath_of_Fire_IV_02535.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has caught a Barandy of 190 cm from the pier of Lake Spot 3, worth 630 points.",
+    "caption": "Ryu has caught a Barandy of 190 cm from the pier of Lake Spot 3, worth 630 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "A Barandy"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-05-22",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41724",
+    "title": "Beginner",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/22-Breath_of_Fire_IV_00251.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu holds up a Sweetfish of 25 cm at River Spot 1. His rank is Beginner with 150 points.",
+    "caption": "Ryu holds up a Sweetfish of 25 cm at River Spot 1. His rank is Beginner with 150 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Beginner"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-17-31",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41724",
+    "title": "Rodman",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/27-Breath_of_Fire_IV_00912.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has caught a Sea Bream of 59 cm at Ocean Spot 1. His rank is Rodman with 1,390 points.",
+    "caption": "Ryu has caught a Sea Bream of 59 cm at Ocean Spot 1. His rank is Rodman with 1,390 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Rodman"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-47-49",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41724",
+    "title": "Rodmaster",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/43-Breath_of_Fire_IV_02522.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has caught a Flatfish of 51 cm at Ocean Spot 3. His rank is Rodmaster with 5,105 points.",
+    "caption": "Ryu has caught a Flatfish of 51 cm at Ocean Spot 3. His rank is Rodmaster with 5,105 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Rodmaster"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-53-53",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41724",
+    "title": "The Fish",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/48-Breath_of_Fire_IV_02883.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has caught a Blue Gill of 51 cm. His rank is The Fish with 9,506 points.",
+    "caption": "Ryu has caught a Blue Gill of 51 cm. His rank is The Fish with 9,506 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The Fish"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-53-54",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41724",
+    "title": "The last prize of Gyosil",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/49-Breath_of_Fire_IV_02884.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "Gyosil gives the Master's Rod to Ryu, Nina and Ershin on the pier in Lyp.",
+    "caption": "Gyosil gives the Master's Rod to Ryu, Nina and Ershin on the pier in Lyp.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The last prize of Gyosil"
+    ],
+    "language": "english"
   }
 ]

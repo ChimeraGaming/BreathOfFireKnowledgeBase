@@ -423,7 +423,7 @@ Pictures from playthrough part [53](https://lparchive.org/Breath-of-Fire-IV/Upda
 | --- | --- | --- | --- |
 | Shop | アタリヤのよろい | Midas' Armor | 5,000 |
 | Shop | メダリオン | Medallion | 888 |
-| Shop |  | King Frog | 800 |
+| Shop | とのさまがえる | King Frog | 800 |
 | Shop | つまようじ | Toothpick | 20 |
 | Shop | おハシ | Chopsticks | 40 |
 | Shop | ストロー | Straw | 20 |

@@ -76,6 +76,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | All magic with AP, effect and level | [Magic](combat/magic.md) |
 | All skills with AP, effect, masters and enemies | [Skills](combat/skills.md) |
 | All 30 fish and the fishing places | [Fish](fishing/fish.md) |
+| Fishing rods, lures, the four Tecs and the ranks | [Rods, lures and ranks](fishing/rods-and-lures.md) |
 | All weapons with attack, weight, effect and place | [Weapons](items/weapons.md) |
 | All body armor with defense, weight and effect | [Body armor](items/armor.md) |
 | Helmets, shields, boots and accessories | [Accessories](items/accessories.md) |

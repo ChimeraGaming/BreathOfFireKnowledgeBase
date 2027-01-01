@@ -61,4 +61,4 @@ Most places appear on the world map only after the right step.
 
 サルディン (Saldine) and チャンバ (Chamba) are fishing places too. The guide does not say how they appear.
 
-[Fishing](index.md) | [Masters and trades](../playing/index.md) | [Master index](../master-index.md)
+[Fishing](index.md) | [Rods, lures and ranks](rods-and-lures.md) | [Masters and trades](../playing/index.md) | [Master index](../master-index.md)
