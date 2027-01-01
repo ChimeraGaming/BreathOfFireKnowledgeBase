@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.98 - 2027-01-01
+
+- Added a page on the four scenes of IV that were cut from the English version.
+- Added 24 pictures to the story pages of IV, among them the start in the desert and the flight of Fou-Lu.
+
 ## 0.3.97 - 2027-01-01
 
 - Added a third story page for V, from Elyon to the ending, with 37 pictures in Japanese and English.

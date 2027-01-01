@@ -323,7 +323,7 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2036/).
 <!-- /illustration:bof4-journey-hold -->
 
-They meet ghosts, rats and sea lice. [そるらっぴー, part 19](https://sol-rappy.blogspot.com/2016/06/4-19.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [playthrough part 36](https://lparchive.org/Breath-of-Fire-IV/Update%2036/).
+They meet ghosts, rats and sea lice. The Japanese version has [one more test](cut-scenes.md#42494) after this night. [そるらっぴー, part 19](https://sol-rappy.blogspot.com/2016/06/4-19.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [playthrough part 36](https://lparchive.org/Breath-of-Fire-IV/Update%2036/).
 
 ## [42435] カーン (Kahn) at sea
 
@@ -709,6 +709,6 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
 <!-- /illustration:bof4-journey-soniel -->
 
-He stabs フォウル (Fou-Lu) with the 神鉄の剣 (Dragonslayer), which is said to kill gods. It does not help him, and フォウル (Fou-Lu) takes the throne. In the English version the picture goes black after the stab, and the Japanese version shows more. [そるらっぴー, part 21](https://sol-rappy.blogspot.com/2016/06/4-21.html), [playthrough part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
+He stabs フォウル (Fou-Lu) with the 神鉄の剣 (Dragonslayer), which is said to kill gods. It does not help him, and フォウル (Fou-Lu) takes the throne. In the English version the picture goes black after the stab, and the Japanese version [shows more](cut-scenes.md#42496). [そるらっぴー, part 21](https://sol-rappy.blogspot.com/2016/06/4-21.html), [playthrough part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
 
 [Part 1](journey.md) | [Part 2](journey-2.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../bosses/index.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

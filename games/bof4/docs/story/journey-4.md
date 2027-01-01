@@ -159,6 +159,22 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終�
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
 <!-- /illustration:bof4-journey-elina-farewell -->
 
+<!-- illustration:bof4-journey-cray-cries-japanese -->
+![クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF8lck7Khhq4frJZZv6EYcv0KFkKS3JhB97XgCYRQMPsi5iVYTtpDGtTSa9X-ls4c2PmcaFqMSzQh5hmN6hbRAZhnTC3NqB8pKI_vSncMon6BVIk6F_GrSOMLbOH7AemPKEHDRUxajQkY6/s640/BoF4-134.jpg)
+
+*クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 23). [Source](https://sol-rappy.blogspot.com/2016/06/4-23.html).
+<!-- /illustration:bof4-journey-cray-cries-japanese -->
+
+<!-- illustration:bof4-journey-cray-cries -->
+![Cray cries out beside the bed of Elina after he has done what she asked. The Dragonslayer lies on the blanket.](https://lparchive.org/Breath-of-Fire-IV/Update%2046/65-Breath_of_Fire_IV_02473.jpg)
+
+*Cray cries out beside the bed of Elina after he has done what she asked. The Dragonslayer lies on the blanket.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
+<!-- /illustration:bof4-journey-cray-cries -->
+
 ユンナ (Yuna) has changed her body so that she cannot die. She asks クレイ (Cray) to end it, and the others wait outside. [CAITO GAME INCEPTION](https://www.caito-game-inception.com/bof4/), [sfc-2020, part 4](https://ameblo.jp/sfc-2020/entry-12811490222.html), [playthrough part 46](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
 
 ## [42453] The last chapter

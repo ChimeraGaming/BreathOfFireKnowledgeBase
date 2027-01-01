@@ -95,6 +95,22 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
 <!-- /illustration:bof4-journey-nina-falls -->
 
+<!-- illustration:bof4-journey-nina-gone-japanese -->
+![リュウ (Ryu) and マスター (Ershin) turn around in パーウッズの森 and ニーナ (Nina) is gone.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQub-5iK6TOMVTtngoAjcdARR5-YkCKjqXkleI7_wB7m-gio0BbBscFNlxRECithgt6KNIwc81l07YgvWjnz7biUlqVF72JAsxjWB5PeFMDrcOoWgTolP6cPFMSomBZKxx72ahv46NuANV/s640/BoF4-049.jpg)
+
+*リュウ (Ryu) and マスター (Ershin) turn around in パーウッズの森 and ニーナ (Nina) is gone.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10). [Source](https://sol-rappy.blogspot.com/2016/06/4-10.html).
+<!-- /illustration:bof4-journey-nina-gone-japanese -->
+
+<!-- illustration:bof4-journey-nina-gone -->
+![Ryu and Ershin turn around in the forest and Nina is gone.](https://lparchive.org/Breath-of-Fire-IV/Update%2017/36-Breath_of_Fire_IV_00920.jpg)
+
+*Ryu and Ershin turn around in the forest and Nina is gone.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
+<!-- /illustration:bof4-journey-nina-gone -->
+
 A bird carries her off to its nest. She gets away and is big again when she falls from the tree. For the bird see [Bosses](../bosses/index.md). [そるらっぴー, part 10](https://sol-rappy.blogspot.com/2016/06/4-10.html), [playthrough part 17](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
 
 ## [42465] オーム (the whelk)
@@ -567,6 +583,22 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2026/).
 <!-- /illustration:bof4-journey-dream-answer -->
 
+<!-- illustration:bof4-journey-dream-wakes-japanese -->
+![ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0I8Z61D26oznir2_7hyphenhyphenQ4GsUKpBl8b89Wvz8ikoq1KYY1gs-aBbRRO91DQf35e_JFrNHNu2lIktt2fCIKV0dCVYFT03ZwUb9dE-tNyveIkHxvJO20zGOAaEZa8hjdTAY5euz5hn2wdgCX/s640/BoF4-079.jpg)
+
+*ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15). [Source](https://sol-rappy.blogspot.com/2016/06/4-15.html).
+<!-- /illustration:bof4-journey-dream-wakes-japanese -->
+
+<!-- illustration:bof4-journey-dream-wakes -->
+![Deis is annoyed that Nina, Cray and Ryu show up in her good dream.](https://lparchive.org/Breath-of-Fire-IV/Update%2026/40-Breath_of_Fire_IV_01410.jpg)
+
+*Deis is annoyed that Nina, Cray and Ryu show up in her good dream.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2026/).
+<!-- /illustration:bof4-journey-dream-wakes -->
+
 She is not pleased to be woken. She complains that people always come to a goddess when they cannot find the answer themselves. [pu2014, BOF4_04_第二章](https://ameblo.jp/pu2014/entry-12233188856.html), [playthrough part 26](https://lparchive.org/Breath-of-Fire-IV/Update%2026/).
 
 ## [42472] The dragons of this world
@@ -664,6 +696,22 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
 <!-- /illustration:bof4-journey-armor-thanks -->
+
+<!-- illustration:bof4-journey-armor-follows-japanese -->
+![The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicj8CirRi8vpVTdLFxd4HPsf_VdBcH6Z2tTLxWcjoVa1FsIR7ujStt9Q0gQInzHk4I3QhYw-zp4LZ9BzRxx3u17-GCl2ZiaCcGcL1X1hJU_s9MKf9txGdyOxU62iuo4F6I844TFmKL1ZQH/s640/BoF4-081.jpg)
+
+*The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15). [Source](https://sol-rappy.blogspot.com/2016/06/4-15.html).
+<!-- /illustration:bof4-journey-armor-follows-japanese -->
+
+<!-- illustration:bof4-journey-armor-follows -->
+![The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.](https://lparchive.org/Breath-of-Fire-IV/Update%2026/57-Breath_of_Fire_IV_01420.jpg)
+
+*The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2026/).
+<!-- /illustration:bof4-journey-armor-follows -->
 
 ラッソ (Rasso) comes to look for the dragon and breaks it. Later ディース (Deis) goes back into the armor, and it travels with the party again. [そるらっぴー, part 16](https://sol-rappy.blogspot.com/2016/06/4-16.html), [そるらっぴー, part 17](https://sol-rappy.blogspot.com/2016/06/4-17.html), [playthrough part 28](https://lparchive.org/Breath-of-Fire-IV/Update%2028/), [playthrough part 30](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
 

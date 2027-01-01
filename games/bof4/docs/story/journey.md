@@ -13,6 +13,60 @@ Scenes from the first chapter of Breath of Fire IV that show the same place or m
 | うつろわざるもの | Endless |
 | ゴキ | Roach |
 
+## [42490] The sandflier
+
+ニーナ (Nina) and クレイ (Cray) cross the desert in a 砂船 (sandflier) to look for her sister エリーナ (Elina).
+
+<!-- illustration:bof4-journey-desert-sandflier-japanese -->
+![ニーナ (Nina) and クレイ (Cray) cross 大砂漠 (the desert) in their 砂船 (sandflier).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXUbPaZeq77WXxu8JvwCckEKDPsCS-F5QwnlEpmMZ0MmzRa2YYSMSth07aXqPTBxj6-ZA5eDsG10u9ewsK6OyjxddMIRmOGfPt_sGT7PAdo4s8RAnVK16F2HEvTXHXEDlwbkkEjTH46kNm/s640/BoF4-003.jpg)
+
+*ニーナ (Nina) and クレイ (Cray) cross 大砂漠 (the desert) in their 砂船 (sandflier).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 1). [Source](https://sol-rappy.blogspot.com/2016/06/4-1.html).
+<!-- /illustration:bof4-journey-desert-sandflier-japanese -->
+
+<!-- illustration:bof4-journey-desert-sandflier -->
+![Nina and Cray cross the desert in their sandflier.](https://lparchive.org/Breath-of-Fire-IV/Update%2001/20-Breath_of_Fire_IV_00022.jpg)
+
+*Nina and Cray cross the desert in their sandflier.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2001/).
+<!-- /illustration:bof4-journey-desert-sandflier -->
+
+<!-- illustration:bof4-journey-desert-dragon-japanese -->
+![The dragon of the desert flies over the 砂船 (sandflier). ニーナ (Nina) cannot believe that a dragon attacks people.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEATa-A4WPjmWk59NtU64Jj2IglV9n2bElUfC74o_EfThBw0_uDGz7k-APPVN6HiLCfOPeLcCxwg4lQphuTUwFZsr_s9vzSBL5mp_fScczt-Z9cETk2fRRO-w2ang1Np99HpMzJQcjUG-c/s640/BoF4-004.jpg)
+
+*The dragon of the desert flies over the 砂船 (sandflier). ニーナ (Nina) cannot believe that a dragon attacks people.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html).
+<!-- /illustration:bof4-journey-desert-dragon-japanese -->
+
+<!-- illustration:bof4-journey-desert-dragon -->
+![The dragon of the desert flies over the sandflier. Nina has never heard of a dragon that attacks people.](https://lparchive.org/Breath-of-Fire-IV/Update%2001/35-Breath_of_Fire_IV_00033.jpg)
+
+*The dragon of the desert flies over the sandflier. Nina has never heard of a dragon that attacks people.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2001/).
+<!-- /illustration:bof4-journey-desert-dragon -->
+
+<!-- illustration:bof4-journey-north-desert-map-japanese -->
+![The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_F9Db6NMqUuiTAsXCNc8lncEOzQCSEyW6zsB7P-vt_TgauNAQBGhp8mcAnkLMIdJInhlO9ZyEYVP5u7JSakynjsDd2QK6FCK1DQNubXJ9F-D7juNNz_4LSSgrlBPCyAPCuOkDN_UjhnTZ/s640/BoF4-005.jpg)
+
+*The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html).
+<!-- /illustration:bof4-journey-north-desert-map-japanese -->
+
+<!-- illustration:bof4-journey-north-desert-map -->
+![The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.](https://lparchive.org/Breath-of-Fire-IV/Update%2001/60-Breath_of_Fire_IV_00060.jpg)
+
+*The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2001/).
+<!-- /illustration:bof4-journey-north-desert-map -->
+
+A dragon attacks them and the sandflier breaks. クレイ (Cray) stays with it, and ニーナ (Nina) goes to サライの町 (Sarai) alone to buy parts. [そるらっぴー, part 1](https://sol-rappy.blogspot.com/2016/06/4-1.html), [そるらっぴー, part 2](https://sol-rappy.blogspot.com/2016/06/4-2.html), [playthrough part 01](https://lparchive.org/Breath-of-Fire-IV/Update%2001/).
+
 ## [42412] The dragon in the crater
 
 ニーナ (Nina) climbs into a crater to look at a wrecked wagon, and something hidden growls behind her.
@@ -108,6 +162,22 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
 <!-- /illustration:bof4-journey-bridge -->
+
+<!-- illustration:bof4-journey-foulu-menu-japanese -->
+![The menu when フォウル (Fou-Lu) walks alone. He starts at level 64 with 3,381 HP and 364 AP.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtJpj_d-d0A2Oo4lr36332QNcNyX23jrAFllHV-x31SdG3SIz46MMUkT0n9Rg_9eLiJwOqV6UpcpuIPFmWAAcxzTpIvKUR5piBcUWg2H7pSXHd0HaDXiQPETZtMGow2_tY9FXLwabhSrfY/s640/BoF4-009.jpg)
+
+*The menu when フォウル (Fou-Lu) walks alone. He starts at level 64 with 3,381 HP and 364 AP.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html).
+<!-- /illustration:bof4-journey-foulu-menu-japanese -->
+
+<!-- illustration:bof4-journey-foulu-menu -->
+![The menu when Fou-Lu walks alone. He starts at level 64 with 3,381 HP and 364 AP.](https://lparchive.org/Breath-of-Fire-IV/Update%2003/51-Breath_of_Fire_IV_00185.jpg)
+
+*The menu when Fou-Lu walks alone. He starts at level 64 with 3,381 HP and 364 AP.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
+<!-- /illustration:bof4-journey-foulu-menu -->
 
 The soldiers sent against him have no chance. Then ヨム (Yohm) comes, calls カーム (Kham) and sets the forest on fire. Water is the element of フォウル (Fou-Lu), and his power has not fully come back. Then he is knocked off a rope bridge. [そるらっぴー, part 3](https://sol-rappy.blogspot.com/2016/06/4-3.html), [playthrough part 04](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
 
@@ -485,7 +555,53 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
 <!-- /illustration:bof4-journey-thief-oasis -->
 
+<!-- illustration:bof4-journey-marlok-shoulders-japanese -->
+![ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw4VcQiN2vqNR3grJfxfcb6Nq5XoRP3Q7uGrWr_XYbHI0eiv3GzSFbbybLEZae5Bekt9j-HLj_bdpKNWy8AhRphSf0ERcUihb3L0Q0yGkb4gSjXch__wVXlocMbFyuNzwspMkSBivkgpdV/s640/BoF4-036.jpg)
+
+*ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-journey-marlok-shoulders-japanese -->
+
+<!-- illustration:bof4-journey-marlok-shoulders -->
+![Marlok thinks about the next job for Nina in his house in Synesta. He then asks her to rub his shoulders.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/56-Breath_of_Fire_IV_00763.jpg)
+
+*Marlok thinks about the next job for Nina in his house in Synesta. He then asks her to rub his shoulders.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-journey-marlok-shoulders -->
+
 The party has to catch a thief while ニーナ (Nina) works in his house. The goods turn out to have belonged to the thief, who had to sell them for almost nothing. [そるらっぴー, part 7](https://sol-rappy.blogspot.com/2016/06/4-7.html), [そるらっぴー, part 8](https://sol-rappy.blogspot.com/2016/06/4-8.html), [playthrough part 14](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+
+## [42491] The flight of フォウル (Fou-Lu)
+
+ヨム (Yohm) finds フォウル (Fou-Lu) again on the way down from the hut of ババデル (Bunyan) and calls カフー (Khafu).
+
+<!-- illustration:bof4-journey-foulu-changes-japanese -->
+![フォウル (Fou-Lu) in the scene that plays when he changes form in battle.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh0Fmai8H8kEyzc1JnCaGxdo5K-HALMkCUuncSTuHacF7Rpt0bzQVlVgRl-LqrwQ8njRh9m1XXfLwyLdcxkwBm8Cy7YFy1XDJzHnrtUTjBdjFcO44CDeU50gNEvYI6k9xar45DIT3bBXbo/s640/BoF4-042.jpg)
+
+*フォウル (Fou-Lu) in the scene that plays when he changes form in battle.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-journey-foulu-changes-japanese -->
+
+<!-- illustration:bof4-journey-foulu-flies-japanese -->
+![フォウル (Fou-Lu) as a dragon on the left, with the カフー (Khafu) behind him in the sky.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFN5Fx7K4ZpBd1EV1uM3FuE6CWCHa7ouO0KYIimrpGpBGi8TahGeG9Au6AdnJxZSnVLQU1GeFNdnUdWNredxGTGuFeWTcAeKsNuLHO65iCMQH1MoL37D_XhKrW90jqdR2C7b4mDgEwIxjR/s640/BoF4-045.jpg)
+
+*フォウル (Fou-Lu) as a dragon on the left, with the カフー (Khafu) behind him in the sky.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-journey-foulu-flies-japanese -->
+
+<!-- illustration:bof4-journey-foulu-falls-japanese -->
+![フォウル (Fou-Lu) as a dragon falls toward the forest after the カフー (Khafu) has hit him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdW9nMcwrlXr_HY1tguwAy4RiHfn77DX1bntDtLGlXLAGXuZI48pKpFGboxDyl2Wwqd_TocAH4KLuAUFYNFDihzxkn-OYtMIZSY_dxzkfsZWQZMguT_hrgoypLx1xJ-qpb3Md2qmlqhmwm/s640/BoF4-044.jpg)
+
+*フォウル (Fou-Lu) as a dragon falls toward the forest after the カフー (Khafu) has hit him.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-journey-foulu-falls-japanese -->
+
+After the fight ヨム (Yohm) threatens to go after リュウ (Ryu) instead. フォウル (Fou-Lu) changes into a dragon and flies off, and a second カフー (Khafu) brings him down in a forest. The English playthrough tells this in words, without pictures. [そるらっぴー, part 8](https://sol-rappy.blogspot.com/2016/06/4-8.html), [playthrough part 15](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
 
 ## [42460] Across the desert
 

@@ -88,6 +88,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Scias, the faeries, Tarhn, Momo, Chek, Deis, Mami and the end of Rasso | [The journey, part 2](story/journey-2.md) |
 | The Carronade, Marlok, Hae Ryong, Kahn at sea, Beyd, the island, Yohm and Soniel | [The journey, part 3](story/journey-3.md) |
 | Astana, Elina, the last chapter, Fou-Lu, both endings, and Rei and Teepo | [The journey, part 4](story/journey-4.md) |
+| The four scenes that only the Japanese version has | [Scenes cut from the English version](story/cut-scenes.md) |
 
 ## [40002] Coverage
 

@@ -2,7 +2,7 @@
 
 In 2015 Capcom showed scenes from the series in たびのきろく (travel record) on its Japanese series site. This page lists 10 of them for Breath of Fire IV in story order, with the title that Capcom gave each scene. The text follows the published reports. No English picture was found for the trial. This page has story spoilers.
 
-For more scenes in both languages, see the journey: [part 1](journey.md) | [part 2](journey-2.md) | [part 3](journey-3.md) | [part 4](journey-4.md)
+For more scenes in both languages, see the journey: [part 1](journey.md) | [part 2](journey-2.md) | [part 3](journey-3.md) | [part 4](journey-4.md) | [scenes cut from the English version](cut-scenes.md)
 
 ## [42401] クレイが仲間に
 

@@ -88948,6 +88948,66 @@
     "scene": "bof4-journey-elina-farewell"
   },
   {
+    "id": "bof4-journey-cray-cries-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-4.md",
+    "section": "42452",
+    "title": "クレイ cries out",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF8lck7Khhq4frJZZv6EYcv0KFkKS3JhB97XgCYRQMPsi5iVYTtpDGtTSa9X-ls4c2PmcaFqMSzQh5hmN6hbRAZhnTC3NqB8pKI_vSncMon6BVIk6F_GrSOMLbOH7AemPKEHDRUxajQkY6/s640/BoF4-134.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-23.html",
+    "width": 640,
+    "height": 480,
+    "alt": "クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket.",
+    "caption": "クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 23).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クレイ",
+      "エリーナ",
+      "神鉄の剣"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-cray-cries"
+  },
+  {
+    "id": "bof4-journey-cray-cries",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-4.md",
+    "section": "42452",
+    "title": "Cray cries out",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/65-Breath_of_Fire_IV_02473.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "Cray cries out beside the bed of Elina after he has done what she asked. The Dragonslayer lies on the blanket.",
+    "caption": "Cray cries out beside the bed of Elina after he has done what she asked. The Dragonslayer lies on the blanket.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cray",
+      "Elina",
+      "Dragonslayer"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-cray-cries"
+  },
+  {
     "id": "bof4-journey-last-chapter-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-4.md",
@@ -90786,6 +90846,266 @@
     "scene": "bof4-journey-crater"
   },
   {
+    "id": "bof4-journey-foulu-changes-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42491",
+    "title": "フォウル changes",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh0Fmai8H8kEyzc1JnCaGxdo5K-HALMkCUuncSTuHacF7Rpt0bzQVlVgRl-LqrwQ8njRh9m1XXfLwyLdcxkwBm8Cy7YFy1XDJzHnrtUTjBdjFcO44CDeU50gNEvYI6k9xar45DIT3bBXbo/s640/BoF4-042.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-8.html",
+    "width": 640,
+    "height": 480,
+    "alt": "フォウル (Fou-Lu) in the scene that plays when he changes form in battle.",
+    "caption": "フォウル (Fou-Lu) in the scene that plays when he changes form in battle.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-foulu-flies-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42491",
+    "title": "フォウル flies away",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFN5Fx7K4ZpBd1EV1uM3FuE6CWCHa7ouO0KYIimrpGpBGi8TahGeG9Au6AdnJxZSnVLQU1GeFNdnUdWNredxGTGuFeWTcAeKsNuLHO65iCMQH1MoL37D_XhKrW90jqdR2C7b4mDgEwIxjR/s640/BoF4-045.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-8.html",
+    "width": 640,
+    "height": 480,
+    "alt": "フォウル (Fou-Lu) as a dragon on the left, with the カフー (Khafu) behind him in the sky.",
+    "caption": "フォウル (Fou-Lu) as a dragon on the left, with the カフー (Khafu) behind him in the sky.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル",
+      "カフー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-foulu-falls-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42491",
+    "title": "フォウル falls",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdW9nMcwrlXr_HY1tguwAy4RiHfn77DX1bntDtLGlXLAGXuZI48pKpFGboxDyl2Wwqd_TocAH4KLuAUFYNFDihzxkn-OYtMIZSY_dxzkfsZWQZMguT_hrgoypLx1xJ-qpb3Md2qmlqhmwm/s640/BoF4-044.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-8.html",
+    "width": 640,
+    "height": 480,
+    "alt": "フォウル (Fou-Lu) as a dragon falls toward the forest after the カフー (Khafu) has hit him.",
+    "caption": "フォウル (Fou-Lu) as a dragon falls toward the forest after the カフー (Khafu) has hit him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-desert-sandflier-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42490",
+    "title": "Crossing the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXUbPaZeq77WXxu8JvwCckEKDPsCS-F5QwnlEpmMZ0MmzRa2YYSMSth07aXqPTBxj6-ZA5eDsG10u9ewsK6OyjxddMIRmOGfPt_sGT7PAdo4s8RAnVK16F2HEvTXHXEDlwbkkEjTH46kNm/s640/BoF4-003.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-1.html",
+    "width": 640,
+    "height": 480,
+    "alt": "ニーナ (Nina) and クレイ (Cray) cross 大砂漠 (the desert) in their 砂船 (sandflier).",
+    "caption": "ニーナ (Nina) and クレイ (Cray) cross 大砂漠 (the desert) in their 砂船 (sandflier).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "クレイ",
+      "砂船"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-desert-sandflier"
+  },
+  {
+    "id": "bof4-journey-desert-sandflier",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42490",
+    "title": "Crossing the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/20-Breath_of_Fire_IV_00022.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina and Cray cross the desert in their sandflier.",
+    "caption": "Nina and Cray cross the desert in their sandflier.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Cray",
+      "Sandflier"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-desert-sandflier"
+  },
+  {
+    "id": "bof4-journey-desert-dragon-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42490",
+    "title": "竜が、人をおそうなんて",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEATa-A4WPjmWk59NtU64Jj2IglV9n2bElUfC74o_EfThBw0_uDGz7k-APPVN6HiLCfOPeLcCxwg4lQphuTUwFZsr_s9vzSBL5mp_fScczt-Z9cETk2fRRO-w2ang1Np99HpMzJQcjUG-c/s640/BoF4-004.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-2.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The dragon of the desert flies over the 砂船 (sandflier). ニーナ (Nina) cannot believe that a dragon attacks people.",
+    "caption": "The dragon of the desert flies over the 砂船 (sandflier). ニーナ (Nina) cannot believe that a dragon attacks people.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "クレイ",
+      "砂船"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-desert-dragon"
+  },
+  {
+    "id": "bof4-journey-desert-dragon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42490",
+    "title": "The dragon attacks the sandflier",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/35-Breath_of_Fire_IV_00033.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/",
+    "width": 640,
+    "height": 480,
+    "alt": "The dragon of the desert flies over the sandflier. Nina has never heard of a dragon that attacks people.",
+    "caption": "The dragon of the desert flies over the sandflier. Nina has never heard of a dragon that attacks people.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Cray",
+      "Sandflier"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-desert-dragon"
+  },
+  {
+    "id": "bof4-journey-north-desert-map-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42490",
+    "title": "大砂漠北部",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_F9Db6NMqUuiTAsXCNc8lncEOzQCSEyW6zsB7P-vt_TgauNAQBGhp8mcAnkLMIdJInhlO9ZyEYVP5u7JSakynjsDd2QK6FCK1DQNubXJ9F-D7juNNz_4LSSgrlBPCyAPCuOkDN_UjhnTZ/s640/BoF4-005.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-2.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).",
+    "caption": "The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "大砂漠北部",
+      "がけ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-north-desert-map"
+  },
+  {
+    "id": "bof4-journey-north-desert-map",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42490",
+    "title": "North Desert on the world map",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/60-Breath_of_Fire_IV_00060.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/",
+    "width": 640,
+    "height": 480,
+    "alt": "The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.",
+    "caption": "The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "North Desert",
+      "Cliff"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-north-desert-map"
+  },
+  {
     "id": "bof4-journey-crater",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey.md",
@@ -91049,6 +91369,62 @@
     ],
     "language": "english",
     "scene": "bof4-journey-bridge"
+  },
+  {
+    "id": "bof4-journey-foulu-menu-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42413",
+    "title": "フォウル in the menu",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtJpj_d-d0A2Oo4lr36332QNcNyX23jrAFllHV-x31SdG3SIz46MMUkT0n9Rg_9eLiJwOqV6UpcpuIPFmWAAcxzTpIvKUR5piBcUWg2H7pSXHd0HaDXiQPETZtMGow2_tY9FXLwabhSrfY/s640/BoF4-009.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-3.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The menu when フォウル (Fou-Lu) walks alone. He starts at level 64 with 3,381 HP and 364 AP.",
+    "caption": "The menu when フォウル (Fou-Lu) walks alone. He starts at level 64 with 3,381 HP and 364 AP.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "フォウル"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-foulu-menu"
+  },
+  {
+    "id": "bof4-journey-foulu-menu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42413",
+    "title": "Fou-Lu in the menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/51-Breath_of_Fire_IV_00185.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/",
+    "width": 640,
+    "height": 480,
+    "alt": "The menu when Fou-Lu walks alone. He starts at level 64 with 3,381 HP and 364 AP.",
+    "caption": "The menu when Fou-Lu walks alone. He starts at level 64 with 3,381 HP and 364 AP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "Fou-Lu"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-foulu-menu"
   },
   {
     "id": "bof4-journey-sarai-japanese",
@@ -92140,6 +92516,64 @@
     "scene": "bof4-journey-thief-oasis"
   },
   {
+    "id": "bof4-journey-marlok-shoulders-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42459",
+    "title": "マーロック rests",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw4VcQiN2vqNR3grJfxfcb6Nq5XoRP3Q7uGrWr_XYbHI0eiv3GzSFbbybLEZae5Bekt9j-HLj_bdpKNWy8AhRphSf0ERcUihb3L0Q0yGkb4gSjXch__wVXlocMbFyuNzwspMkSBivkgpdV/s640/BoF4-036.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-8.html",
+    "width": 640,
+    "height": 480,
+    "alt": "ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it.",
+    "caption": "ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マーロック",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-marlok-shoulders"
+  },
+  {
+    "id": "bof4-journey-marlok-shoulders",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42459",
+    "title": "Marlok gives Nina work",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/56-Breath_of_Fire_IV_00763.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/",
+    "width": 640,
+    "height": 480,
+    "alt": "Marlok thinks about the next job for Nina in his house in Synesta. He then asks her to rub his shoulders.",
+    "caption": "Marlok thinks about the next job for Nina in his house in Synesta. He then asks her to rub his shoulders.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Marlok",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-marlok-shoulders"
+  },
+  {
     "id": "bof4-journey-crates-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey.md",
@@ -92597,6 +93031,64 @@
     ],
     "language": "english",
     "scene": "bof4-journey-nina-falls"
+  },
+  {
+    "id": "bof4-journey-nina-gone-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42464",
+    "title": "ニーナ is gone",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQub-5iK6TOMVTtngoAjcdARR5-YkCKjqXkleI7_wB7m-gio0BbBscFNlxRECithgt6KNIwc81l07YgvWjnz7biUlqVF72JAsxjWB5PeFMDrcOoWgTolP6cPFMSomBZKxx72ahv46NuANV/s640/BoF4-049.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-10.html",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) and マスター (Ershin) turn around in パーウッズの森 and ニーナ (Nina) is gone.",
+    "caption": "リュウ (Ryu) and マスター (Ershin) turn around in パーウッズの森 and ニーナ (Nina) is gone.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "マスター"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-nina-gone"
+  },
+  {
+    "id": "bof4-journey-nina-gone",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42464",
+    "title": "Nina is gone",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/36-Breath_of_Fire_IV_00920.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu and Ershin turn around in the forest and Nina is gone.",
+    "caption": "Ryu and Ershin turn around in the forest and Nina is gone.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Ershin"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-nina-gone"
   },
   {
     "id": "bof4-journey-whelk-japanese",
@@ -94020,6 +94512,68 @@
     "scene": "bof4-journey-dream-answer"
   },
   {
+    "id": "bof4-journey-dream-wakes-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42427",
+    "title": "ディース wakes up",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0I8Z61D26oznir2_7hyphenhyphenQ4GsUKpBl8b89Wvz8ikoq1KYY1gs-aBbRRO91DQf35e_JFrNHNu2lIktt2fCIKV0dCVYFT03ZwUb9dE-tNyveIkHxvJO20zGOAaEZa8hjdTAY5euz5hn2wdgCX/s640/BoF4-079.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-15.html",
+    "width": 640,
+    "height": 480,
+    "alt": "ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream.",
+    "caption": "ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ディース",
+      "ニーナ",
+      "クレイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-dream-wakes"
+  },
+  {
+    "id": "bof4-journey-dream-wakes",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42427",
+    "title": "Deis wakes up",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/40-Breath_of_Fire_IV_01410.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/",
+    "width": 640,
+    "height": 480,
+    "alt": "Deis is annoyed that Nina, Cray and Ryu show up in her good dream.",
+    "caption": "Deis is annoyed that Nina, Cray and Ryu show up in her good dream.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Deis",
+      "Nina",
+      "Cray",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-dream-wakes"
+  },
+  {
     "id": "bof4-journey-dragons-called-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-2.md",
@@ -94386,6 +94940,66 @@
     ],
     "language": "english",
     "scene": "bof4-journey-armor-thanks"
+  },
+  {
+    "id": "bof4-journey-armor-follows-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42474",
+    "title": "マスターを置いてどこへ行きますか",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicj8CirRi8vpVTdLFxd4HPsf_VdBcH6Z2tTLxWcjoVa1FsIR7ujStt9Q0gQInzHk4I3QhYw-zp4LZ9BzRxx3u17-GCl2ZiaCcGcL1X1hJU_s9MKf9txGdyOxU62iuo4F6I844TFmKL1ZQH/s640/BoF4-081.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-15.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.",
+    "caption": "The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マスター",
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-armor-follows"
+  },
+  {
+    "id": "bof4-journey-armor-follows",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42474",
+    "title": "Ershin follows the party",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/57-Breath_of_Fire_IV_01420.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/",
+    "width": 640,
+    "height": 480,
+    "alt": "The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.",
+    "caption": "The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ershin",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-armor-follows"
   },
   {
     "id": "bof4-journey-ursula-japanese",
@@ -96670,6 +97284,92 @@
     ],
     "language": "english",
     "scene": "bof4-journey-ursula-leaves"
+  },
+  {
+    "id": "bof4-journey-zig-gives-in-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/cut-scenes.md",
+    "section": "42494",
+    "title": "ジグ gives in",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL9HybLACMzTeP5VKMGXbj-6shBkqFK9Q6wgx-AewwYJZH2Dpdh7Ptj_Ca3vv9OoPueVAp0rQgfLXWGk4N_f5XoOxhJzo-JckNqCv6mSkFUtwUJKJf6_LNntRxvWJURDbl7Y2InrCFkP7v/s640/BoF4-107.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-19.html",
+    "width": 640,
+    "height": 480,
+    "alt": "ジグ (Zig) gives in to アースラ (Ursula) at the harbor of シューク (Shikk). ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand behind her.",
+    "caption": "ジグ (Zig) gives in to アースラ (Ursula) at the harbor of シューク (Shikk). ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand behind her.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ジグ",
+      "アースラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-soniel-steps-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/cut-scenes.md",
+    "section": "42496",
+    "title": "フォウル goes to the throne",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBHDPXa28veAukka8LryHK9aREyFzSb_fL32BI7OQQarqLxz9VFJxMSYbxL6yV7dk1va_Zy60ogqUgEB04Yq-BmET8jvejSirFKLpOds-I6qydbvlknaOi5BR6EccJyxHMIGXDCz2xmPHf/s640/BoF4-126.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-21.html",
+    "width": 640,
+    "height": 480,
+    "alt": "フォウル (Fou-Lu) climbs the steps to the throne in 皇城 (the Imperial Castle). ソーニル (Soniel) lies on the steps, and ユンナ (Yuna) stands at the bottom beside the sword.",
+    "caption": "フォウル (Fou-Lu) climbs the steps to the throne in 皇城 (the Imperial Castle). ソーニル (Soniel) lies on the steps, and ユンナ (Yuna) stands at the bottom beside the sword.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル",
+      "ソーニル",
+      "ユンナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-pool-watch-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/cut-scenes.md",
+    "section": "42495",
+    "title": "ニーナ sends リュウ away",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS5gEc6gWSUEQbjmrgtFmdQVgC4MRDK-zXGlnXmUX5cHwPDOm-VPZ9DWBzDrItUGw9bSSdCx0PaC9nB_-_q-2MvHv45nnuNQrRg3YntPZCc31YAFvl5E7mTLzOO_Z1vxQZFeLxzf56lvPa/s640/BoF4-115.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-21.html",
+    "width": 640,
+    "height": 480,
+    "alt": "ニーナ (Nina) asks リュウ (Ryu) to go away from the pool on the island, because she and アースラ (Ursula) want to bathe.",
+    "caption": "ニーナ (Nina) asks リュウ (Ryu) to go away from the pool on the island, because she and アースラ (Ursula) want to bathe.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "アースラ",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-fishing-first-spot-japanese",
