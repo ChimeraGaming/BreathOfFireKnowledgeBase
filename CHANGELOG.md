@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.143 - 2027-01-01
+
+- Added early designs: early drawings of Ryu and Nina for Breath of Fire III from a magazine of 1996, seven design sheets of Breath of Fire IV, two more sheets of early sketches of Ryu and Lin for Breath of Fire V, and the official design book of V.
+
 ## 0.3.142 - 2027-01-01
 
 - Added a page to Breath of Fire I about DrWarp, the item that jumps to any place by number: how players get it, the places that cannot be reached in the normal game, the Pixel Navigator patch, and where the numbers from 000 to 1F4 lead.

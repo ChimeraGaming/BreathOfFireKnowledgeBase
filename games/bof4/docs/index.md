@@ -202,6 +202,24 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 
 ## [40004] Creature and scenery artwork
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RPGFan does not title these drawings. Where a drawing also appears in the [Creative Uncut gallery](https://www.creativeuncut.com/art_breath-of-fire-4_b.html), the caption uses the title given there.
+
 <!-- illustration:bof4-artwork-forest -->
 ![Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg)
 
@@ -274,4 +292,64 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-town-green -->
 
-RPGFan does not title these drawings. Where a drawing also appears in the [Creative Uncut gallery](https://www.creativeuncut.com/art_breath-of-fire-4_b.html), the caption uses the title given there.
+## [40005] Design sheets
+
+These sheets come from RPGFan's artwork gallery and show people of the towns. Some have handwritten notes in Japanese.
+
+<!-- illustration:bof4-design-01 -->
+![Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch01.jpg)
+
+*Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-design-01 -->
+
+<!-- illustration:bof4-design-02 -->
+![Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon).](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch02.jpg)
+
+*Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon).*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-design-02 -->
+
+<!-- illustration:bof4-design-04 -->
+![Design sheet of two women who carry jars on their heads. It has no heading.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch04.jpg)
+
+*Design sheet of two women who carry jars on their heads. It has no heading.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-design-04 -->
+
+<!-- illustration:bof4-design-05 -->
+![Design sheet with a maid in a purple dress, soldiers, a large man with a tattoo and people who look like dogs. It has no heading.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch05.jpg)
+
+*Design sheet with a maid in a purple dress, soldiers, a large man with a tattoo and people who look like dogs. It has no heading.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-design-05 -->
+
+<!-- illustration:bof4-design-06 -->
+![Design sheet with two knights in full figure and two heads in mail hoods. It has no heading.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch06.jpg)
+
+*Design sheet with two knights in full figure and two heads in mail hoods. It has no heading.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-design-06 -->
+
+<!-- illustration:bof4-design-07 -->
+![Design sheet with the heading フーレンの里 (Worent): a guard with a spear, villagers, old people and the three elders (三長老).](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch07.jpg)
+
+*Design sheet with the heading フーレンの里 (Worent): a guard with a spear, villagers, old people and the three elders (三長老).*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-design-07 -->
+
+<!-- illustration:bof4-design-08 -->
+![Design sheet with the heading フーレン (Woren): a Woren with a horse, and heads and figures of other Woren with fur on their ears.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch08.jpg)
+
+*Design sheet with the heading フーレン (Woren): a Woren with a horse, and heads and figures of other Woren with fur on their ears.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-design-08 -->
+
+RPGFan does not say when they were drawn, so we cannot tell how early they are. One note on the モグラ sheet says ちゅーんもモグラの亜種？にする, which means "make the ちゅーん a kind of mole too?". It is a question from the time when the people of the game were still being planned. The sheet with the heading セネスタ (Synesta) is under [character artwork](#40003).

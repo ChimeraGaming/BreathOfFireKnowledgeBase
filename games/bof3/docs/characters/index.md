@@ -236,4 +236,19 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-artwork/).
 <!-- /illustration:bof3-artwork-peco -->
 
+## [31108] Early designs and monster sketches
+
+The American magazine Electronic Gaming Monthly showed early drawings of this game in issue 83, from June 1996. It calls them "preliminary character art". At that time the game was planned for the third quarter of 1996. [Unseen64](https://www.unseen64.net/2010/10/20/breath-of-fire-3-psx-concept/) has the page, with the final designs below it.
+
+| Drawing | What it shows |
+| --- | --- |
+| Ryu, with the name リュウ next to him | A grown man with wild hair, a scarf, a long coat and a sword behind his back |
+| Nina | Her head and shoulders, with long loose hair and a jacket with large buttons |
+
+Unseen64 finds the style closer to Breath of Fire II. It also writes that Tatsuya Yoshikawa drew many designs for each character, and that the final ones came after many of the sprites and portraits were done. This is why some characters look different in the game and in the official art, such as Ryu as a child.
+
+Creative Uncut has twelve ink sketches of monsters in its [gallery](https://www.creativeuncut.com/art_breath-of-fire-3_a.html). It names ten of them: Behemoth Dragon, Nue, Amalgam, Angler, Shroom, Manmo, Elder Dragon, Chimera, Dragon Zombie and Myria. It does not say when they were drawn.
+
+Neither site lets other websites show its pictures, so please open the links to see them.
+
 [Combat](../combat/index.md) | [Masters](../masters/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

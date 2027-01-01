@@ -111501,6 +111501,189 @@
     "language": "none"
   },
   {
+    "id": "bof4-design-01",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "モグラ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch01.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 520,
+    "height": 375,
+    "alt": "Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe.",
+    "caption": "Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Mole workers"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-design-02",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "修理屋 サルのモンじい",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch02.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 520,
+    "height": 375,
+    "alt": "Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon).",
+    "caption": "Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon).",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Monkey repairman"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-design-04",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Women with water jars",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch04.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 375,
+    "height": 520,
+    "alt": "Design sheet of two women who carry jars on their heads. It has no heading.",
+    "caption": "Design sheet of two women who carry jars on their heads. It has no heading.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Women with jars"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-design-05",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Maid and townspeople",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch05.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 520,
+    "height": 375,
+    "alt": "Design sheet with a maid in a purple dress, soldiers, a large man with a tattoo and people who look like dogs. It has no heading.",
+    "caption": "Design sheet with a maid in a purple dress, soldiers, a large man with a tattoo and people who look like dogs. It has no heading.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Maid",
+      "Townspeople"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-design-06",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Knights",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch06.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 520,
+    "height": 375,
+    "alt": "Design sheet with two knights in full figure and two heads in mail hoods. It has no heading.",
+    "caption": "Design sheet with two knights in full figure and two heads in mail hoods. It has no heading.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Knights"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-design-07",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "フーレンの里",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch07.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 520,
+    "height": 375,
+    "alt": "Design sheet with the heading フーレンの里 (Worent): a guard with a spear, villagers, old people and the three elders (三長老).",
+    "caption": "Design sheet with the heading フーレンの里 (Worent): a guard with a spear, villagers, old people and the three elders (三長老).",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "People of Worent"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-design-08",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "フーレン",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch08.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 520,
+    "height": 375,
+    "alt": "Design sheet with the heading フーレン (Woren): a Woren with a horse, and heads and figures of other Woren with fur on their ears.",
+    "caption": "Design sheet with the heading フーレン (Woren): a Woren with a horse, and heads and figures of other Woren with fur on their ears.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Woren"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof4-memory-cray-joins",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/index.md",
@@ -140216,6 +140399,32 @@
     "language": "none"
   },
   {
+    "id": "bof5-art-sketch-ryu-1",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Early sketches of リュウ (Ryu), 1",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/160-bof5-sketch-ryu1.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/",
+    "width": 970,
+    "height": 800,
+    "alt": "Early sketches of リュウ (Ryu) with a headband and a high collar, crouching figures, and a boy with goggles next to a small animal with a big tail.",
+    "caption": "Early sketches of リュウ (Ryu) with a headband and a high collar, crouching figures, and a boy with goggles next to a small animal with a big tail.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof5-art-sketch-ryu",
     "gameId": "bof5",
     "file": "games/bof5/docs/graphics/artwork.md",
@@ -140306,6 +140515,32 @@
     "height": 740,
     "alt": "Early sketches of リン (Lin) with a pistol and a long gun.",
     "caption": "Early sketches of リン (Lin) with a pistol and a long gun.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-lin-2",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Early sketches of リン (Lin), 2",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/138-bof5-sketch-lin2.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/",
+    "width": 870,
+    "height": 700,
+    "alt": "More early sketches of リン (Lin): with long hair, with a tail and a long skirt, with a sword and a pistol, and in desert clothes with a jewel on the forehead.",
+    "caption": "More early sketches of リン (Lin): with long hair, with a tail and a long skirt, with a sword and a pistol, and in desert clothes with a jewel on the forehead.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",

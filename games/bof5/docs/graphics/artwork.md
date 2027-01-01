@@ -304,6 +304,14 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 
 These drawings show ideas that were changed or left out.
 
+<!-- illustration:bof5-art-sketch-ryu-1 -->
+![Early sketches of リュウ (Ryu) with a headband and a high collar, crouching figures, and a boy with goggles next to a small animal with a big tail.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/160-bof5-sketch-ryu1.gif)
+
+*Early sketches of リュウ (Ryu) with a headband and a high collar, crouching figures, and a boy with goggles next to a small animal with a big tail.*
+
+Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/).
+<!-- /illustration:bof5-art-sketch-ryu-1 -->
+
 <!-- illustration:bof5-art-sketch-ryu -->
 ![Early sketches of リュウ (Ryu): a boy with a backpack and a small flying animal, and older versions with swords.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/161-bof5-sketch-ryu2.gif)
 
@@ -335,6 +343,14 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/).
 <!-- /illustration:bof5-art-sketch-lin -->
+
+<!-- illustration:bof5-art-sketch-lin-2 -->
+![More early sketches of リン (Lin): with long hair, with a tail and a long skirt, with a sword and a pistol, and in desert clothes with a jewel on the forehead.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/138-bof5-sketch-lin2.gif)
+
+*More early sketches of リン (Lin): with long hair, with a tail and a long skirt, with a sword and a pistol, and in desert clothes with a jewel on the forehead.*
+
+Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/).
+<!-- /illustration:bof5-art-sketch-lin-2 -->
 
 <!-- illustration:bof5-art-sketch-nina -->
 ![Four early sketches of ニーナ (Nina) with a collar, a bandaged leg and different wings.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2023/95-bof5-sketch-nina1.gif)
@@ -399,6 +415,10 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2042/).
 <!-- /illustration:bof5-art-unused-towers -->
+
+Early designs of the characters were printed in the official design book, ブレス オブ ファイア V ドラゴンクォーター公式設定資料集 (Capcom, 2003, printed again in 2018). [The page of the new edition](https://www.fukkan.com/fk/CartSearchDetail?i_no=68326427) says that it shows the characters from the first designs to the final ones. Its first chapter has parts on リュウ (Ryu), ニーナ (Nina), リン (Lin) and ボッシュ (Bosch), and one on character designs that were dropped.
+
+Dyyroth21 posted a color page of Lin's designs on the Reddit board r/breathoffire under the title "Lin early concept art in Dragon Quarter". The page has the heading "Chapter 1 CHARACTER" and the note リン初期設定画 (early designs of Lin). It shows her with long black hair, in a veil, with goggles and with a tail, and also her brooch and her gun. The post does not name the book in the part we saw, but the heading fits the first chapter of the design book.
 
 The playthrough adds three remarks: ボッシュ (Bosch) seems to have been planned as a dog-man, like ボッシュ (Bow) in [Breath of Fire II](../../../bof2/docs/index.md); リュウ (Ryu) was going to have an animal as a pet at some point; and the tall castle is probably from very early, before the game moved to a science fiction world. These are the remarks of the player, not statements by Capcom. Pictures from playthrough parts [9](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/), [19](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2019/), [20](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/), [23](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2023/), [31](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2031/), [35](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2035/), [36](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2036/), [38](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2038/), [39](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2039/), [41](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2041/), [42](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2042/).
 

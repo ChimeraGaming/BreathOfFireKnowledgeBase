@@ -2088,5 +2088,36 @@
     "evidence": [
       "https://ameblo.jp/ryointothesky/entry-12882877164.html"
     ]
+  },
+  {
+    "id": "bof5-design-book-fukkan",
+    "name": "ブレス オブ ファイア V ドラゴンクォーター公式設定資料集",
+    "author": "Capcom; 復刊ドットコム (new edition)",
+    "originalUrl": "https://www.fukkan.com/fk/CartSearchDetail?i_no=68326427",
+    "canonicalUrl": "https://www.fukkan.com/fk/CartSearchDetail?i_no=68326427",
+    "category": "Community reference",
+    "versions": [
+      "Japanese PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "The shop page of the official design book, with its list of contents: designs of the characters from first to final, designs that were dropped, the world, interviews, storyboards and a development diary. The book is from 2003, and the new edition is from 2018.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The book and its pictures keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.fukkan.com/fk/CartSearchDetail?i_no=68326427",
+    "limitations": [
+      "The page shows the cover and the contents, not the inside pages.",
+      "The new edition leaves out the pictures on film that the first one had."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.fukkan.com/fk/CartSearchDetail?i_no=68326427"
+    ]
   }
 ]
