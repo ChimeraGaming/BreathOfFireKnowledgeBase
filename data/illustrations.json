@@ -104796,6 +104796,522 @@
     "scene": "bof5-journey-jezuit-bet"
   },
   {
+    "id": "bof5-ryu-reversal",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51251",
+    "title": "Reversal in the skill list of Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2045/41-041.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2045/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu's skill list at level 2 with Discharge, Crimson Raid, Reversal and Skullsplit. Reversal changes its damage with the HP that is left.",
+    "caption": "Ryu's skill list at level 2 with Discharge, Crimson Raid, Reversal and Skullsplit. Reversal changes its damage with the HP that is left.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Reversal"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-ryu-deathcleaver",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51251",
+    "title": "Deathcleaver in the skill list of Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/68-068.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu's level 3 skills: Roundsaber, Deathcleaver, Terabreak, Crossviper, Circle Stage and Deathbringer. Deathcleaver has an attack power of 200%.",
+    "caption": "Ryu's level 3 skills: Roundsaber, Deathcleaver, Terabreak, Crossviper, Circle Stage and Deathbringer. Deathcleaver has an attack power of 200%.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Deathcleaver"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-ryu-legend-blade",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51251",
+    "title": "The Legend Blade of Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/81-081.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "The Legend Blade+9 of Ryu holds the skill Great Smash. Below it are his shields Solid Shell+7, ChobhamPlate+2 and Riot Guard+7.",
+    "caption": "The Legend Blade+9 of Ryu holds the skill Great Smash. Below it are his shields Solid Shell+7, ChobhamPlate+2 and Riot Guard+7.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Legend Blade",
+      "Great Smash"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-nina-valhalla",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51252",
+    "title": "Valhalla in the skill list of Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/73-073.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina's level 3 magic: Inferno, G-Inferno, Blizzard, Valhalla, Lag Valhalla and Shazam. Valhalla is electric magic in a circle.",
+    "caption": "Nina's level 3 magic: Inferno, G-Inferno, Blizzard, Valhalla, Lag Valhalla and Shazam. Valhalla is electric magic in a circle.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Nina",
+      "Valhalla"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-nina-teleport",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51252",
+    "title": "Teleport in the skill list of Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/39-039.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina's level 2 magic: Fireblast, Fireball, Iceblast, Fragball, Lightning and Teleport. Teleport switches her position with a companion.",
+    "caption": "Nina's level 2 magic: Fireblast, Fireball, Iceblast, Fragball, Lightning and Teleport. Teleport switches her position with a companion.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Nina",
+      "Teleport"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-nina-ragnarok",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51252",
+    "title": "Ragnarok in the skill list of Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/55-055.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ragnarok and Mirage Blast in Nina's level 3 list. Ragnarok needs 3 turns, and she cannot move for that time.",
+    "caption": "Ragnarok and Mirage Blast in Nina's level 3 list. Ragnarok needs 3 turns, and she cannot move for that time.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Nina",
+      "Ragnarok",
+      "Mirage Blast"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lin-too-slow",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51253",
+    "title": "Too slow!! in the skill list of Lin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/85-079.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin's level 1 skills: Greetings, Too slow!!, Hey, hey!, There! and C'mere!. Too slow!! is a shot with more accuracy.",
+    "caption": "Lin's level 1 skills: Greetings, Too slow!!, Hey, hey!, There! and C'mere!. Too slow!! is a shot with more accuracy.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Lin",
+      "Too slow!!"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lin-a-present",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51253",
+    "title": "A Present! in the skill list of Lin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/54-054.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin's level 3 skills: A Present!, Blow up!, Shatter!, Let's dance! and Drop dead!. A Present! copies the attack before it.",
+    "caption": "Lin's level 3 skills: A Present!, Blow up!, Shatter!, Let's dance! and Drop dead!. A Present! copies the attack before it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Lin",
+      "A Present!"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lin-kidding",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51254",
+    "title": "Kidding! in the skill list of Lin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2045/49-049.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2045/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin's level 2 skills with Kidding! chosen. Used alone it misses, and after another skill it has the reverse effect.",
+    "caption": "Lin's level 2 skills with Kidding! chosen. Used alone it misses, and after another skill it has the reverse effect.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Lin",
+      "Kidding!"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lin-steals-dragon-tear",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51254",
+    "title": "Lin steals the Dragon Tear from Dover",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/48-048.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin snatches the Dragon Tear from Dover with C'mere! on floor fifty of Kokon Horay.",
+    "caption": "Lin snatches the Dragon Tear from Dover with C'mere! on floor fifty of Kokon Horay.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Lin",
+      "Dover",
+      "Dragon Tear"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-hurricane-goo-kings",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51255",
+    "title": "Hurricane on floor 35 of Kokon Horay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/63-063.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu in dragon form hits the Goo Kings and Crushedhearts on floor 35 of Kokon Horay with Hurricane for more than 2,000 damage each.",
+    "caption": "Ryu in dragon form hits the Goo Kings and Crushedhearts on floor 35 of Kokon Horay with Hurricane for more than 2,000 damage each.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Hurricane",
+      "Goo King"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-shield-duststorm",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51256",
+    "title": "Duststorm in the shield of Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/44-044.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Duststorm in Ryu's Riot Guard+2. The list shows the shield skills Snatch, Anger, Explosion, Duststorm, Weapon Boost and Shield Boost.",
+    "caption": "Duststorm in Ryu's Riot Guard+2. The list shows the shield skills Snatch, Anger, Explosion, Duststorm, Weapon Boost and Shield Boost.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Duststorm",
+      "Riot Guard"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-kokon-fairy",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/kokon-horay.md",
+    "section": "51291",
+    "title": "A fairy in Kokon Horay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/32-032.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "A fairy asks Ryu in Kokon Horay whether he wants to go back to the surface or go on.",
+    "caption": "A fairy asks Ryu in Kokon Horay whether he wants to go back to the surface or go on.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fairy",
+      "Kokon Horay"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-kokon-present",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/kokon-horay.md",
+    "section": "51292",
+    "title": "The treasure of the first floor of Kokon Horay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/34-034.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu opens the treasure box on the first floor of Kokon Horay and finds a Present.",
+    "caption": "Ryu opens the treasure box on the first floor of Kokon Horay and finds a Present.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Ryu",
+      "Present",
+      "Kokon Horay"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-kokon-armstrongs",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/kokon-horay.md",
+    "section": "51292",
+    "title": "Three small Armstrongs in Kokon Horay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/27-027.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu, Lin and Nina against three small Armstrongs on a floor of Kokon Horay.",
+    "caption": "Ryu, Lin and Nina against three small Armstrongs on a floor of Kokon Horay.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Lin",
+      "Nina",
+      "Armstrong"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-kokon-tracker",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/kokon-horay.md",
+    "section": "51293",
+    "title": "The Tracker from floor 38 of Kokon Horay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/65-065.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "The Tracker from floor 38 of Kokon Horay in the item list. It shows all enemies on the small map.",
+    "caption": "The Tracker from floor 38 of Kokon Horay in the item list. It shows all enemies on the small map.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Tracker",
+      "Kokon Horay"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-kokon-pantagruel",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/kokon-horay.md",
+    "section": "51293",
+    "title": "Floor 45 of Kokon Horay with Pantagruel",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/71-071.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu faces Pantagruel, two Duke Knights and two Duke Lords on floor 45 of Kokon Horay.",
+    "caption": "Ryu faces Pantagruel, two Duke Knights and two Duke Lords on floor 45 of Kokon Horay.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Pantagruel",
+      "Duke Knight",
+      "Duke Lord"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-kokon-dover-rises",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/kokon-horay.md",
+    "section": "51293",
+    "title": "Dover on floor 50 of Kokon Horay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/5-005.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu stands before Dover on floor 50 of Kokon Horay. Weapons stick in the back of the dragon, and the treasure box is behind it.",
+    "caption": "Ryu stands before Dover on floor 50 of Kokon Horay. Weapons stick in the back of the dragon, and the treasure box is behind it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dover",
+      "Kokon Horay"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof6-test-costume-equipment",
     "gameId": "bof6",
     "file": "games/bof6/docs/combat/equipment-and-rewards.md",

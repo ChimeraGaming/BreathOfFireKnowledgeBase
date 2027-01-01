@@ -1511,5 +1511,101 @@
       "https://sol-rappy.blogspot.com/2015/08/5-1.html",
       "https://sol-rappy.blogspot.com/2015/09/5.html"
     ]
+  },
+  {
+    "id": "bof5-gin-no-ishi-guide",
+    "name": "銀の意思流攻略 ブレスオブファイア５ ドラゴンクォーター",
+    "author": "銀の意思",
+    "originalUrl": "https://www.silver-intention.com/Game/BOF5/",
+    "canonicalUrl": "https://www.silver-intention.com/Game/BOF5/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A Japanese guide to V with a walkthrough by chapter, tables of weapons, suits, shields, items and skills, and all fifty floors of ココン・ホレ (Kokon Horay).",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.silver-intention.com/Game/BOF5/",
+    "limitations": [
+      "The site does not allow copying, so only facts are used here, with links.",
+      "A few names are misspelled in its tables and were compared with other sources."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.silver-intention.com/Game/BOF5/",
+      "https://www.silver-intention.com/Game/BOF5/Skill-1.php",
+      "https://www.silver-intention.com/Game/BOF5/Kokohore.php"
+    ]
+  },
+  {
+    "id": "bof5-pnt-quarter-rta",
+    "name": "ドラクォ1/4RTAテキスト",
+    "author": "pnt.",
+    "originalUrl": "http://crp.littlestar.jp/xx/dqqta/?page=0a",
+    "canonicalUrl": "http://crp.littlestar.jp/xx/dqqta/?page=0a",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Japanese notes for reaching a D-Ratio of 1/4 as fast as possible. They cover the score, money, experience, the Fairy Colony, treasure boxes, bombs, enemies whose items change, and every floor of ココン・ホレ (Kokon Horay).",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://crp.littlestar.jp/xx/dqqta/?page=0a",
+    "limitations": [
+      "The author says that some of the tests are not finished.",
+      "The page is served over http only."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://crp.littlestar.jp/xx/dqqta/?page=0a",
+      "http://crp.littlestar.jp/xx/dqqta/?page=3b",
+      "http://crp.littlestar.jp/xx/dqqta/?page=3e"
+    ]
+  },
+  {
+    "id": "bof5-ayakashiya-diary",
+    "name": "ブレス オブ ファイア５ 再・攻略日記",
+    "author": "あやかし屋備忘録",
+    "originalUrl": "http://paralyze.cocolog-nifty.com/library/2008/02/post-ea31.html",
+    "canonicalUrl": "http://paralyze.cocolog-nifty.com/library/2008/02/post-ea31.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A Japanese play diary of V in 21 parts, with an index page.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://paralyze.cocolog-nifty.com/library/2008/02/post-ea31.html",
+    "limitations": [
+      "Text only, without pictures of the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://paralyze.cocolog-nifty.com/library/2008/02/post-ea31.html"
+    ]
   }
 ]

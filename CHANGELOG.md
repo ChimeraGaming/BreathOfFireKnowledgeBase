@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.88 - 2027-01-01
+
+- V now has tables of every skill of Ryu, Nina and Lin with Japanese and English names, Lin's combinations, the dragon form and the shield skills.
+- Added the treasure boxes, the D-Ratio doors, what the bosses carry, and all fifty floors of Kokon Horay, with 18 pictures.
+- Added three Japanese guides to V.
+
 ## 0.3.87 - 2027-01-01
 
 - V now has a journey in two parts, with 69 scenes in Japanese and English from the title screen to the Regents in Centre.
