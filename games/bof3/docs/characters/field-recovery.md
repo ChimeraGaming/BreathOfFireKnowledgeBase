@@ -14,6 +14,14 @@ Camp recovery, paid inn recovery, scripted rests and field spells have separate 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-camp -->
 
+<!-- illustration:bof3-kiroe-camp -->
+![ニーナ (Nina), リュウ (Ryu), レイ (Rei) and モモ (Momo) sit around the campfire. The line says that ティーポ (Teepo) used to want to go there too.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184256.jpg)
+
+*ニーナ (Nina), リュウ (Ryu), レイ (Rei) and モモ (Momo) sit around the campfire. The line says that ティーポ (Teepo) used to want to go there too.*
+
+Japanese version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/29/190042).
+<!-- /illustration:bof3-kiroe-camp -->
+
 <!-- illustration:bof3-capcom25-camp -->
 ![Peco, Nina, Rei, Ryu, Momo and Garr rest around the campfire. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/7f2f917ea845abdee575b21884c90958.gif)
 

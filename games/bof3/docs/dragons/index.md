@@ -10,6 +10,14 @@ Ryu uses Accession to combine genes and select a dragon form. This chapter separ
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-dragon-egg-gang -->
 
+<!-- illustration:bof3-botaoka-egg-company -->
+![A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.](https://assets.st-note.com/img/1771827552-TCMPsL4nR097EzFlZY8wtBug.png?width=1200)
+
+*A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-egg-company -->
+
 <!-- illustration:bof3-rpgfan-dragon-tankbot -->
 ![Ryu fights TankBot and two Thrashers in dragon form. Only Ryu is listed in the party display.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-036.jpg)
 
@@ -17,6 +25,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-dragon-tankbot -->
+
+<!-- illustration:bof3-botaoka-dolphin-battle -->
+![The hero fights かんさいイルカ in a blue dragon form, beside ニーナ (Nina) and モモ (Momo).](https://assets.st-note.com/img/1771827549-tvHVspS4yDOlXC1amcbxUj7P.png?width=1200)
+
+*The hero fights かんさいイルカ in a blue dragon form, beside ニーナ (Nina) and モモ (Momo).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-dolphin-battle -->
 
 ## [31501] Using Accession
 
@@ -29,6 +45,14 @@ Select up to three acquired genes. The chosen genes determine the initial AP cos
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-gameplay-01049 -->
+
+<!-- illustration:bof3-botaoka-gene-select -->
+![フレイム (Flame) is selected on the same gene grid. The text says that it adds the fire attribute.](https://assets.st-note.com/img/1771827552-MZrRAoCYXefP0bnTp8KsghN7.png?width=1200)
+
+*フレイム (Flame) is selected on the same gene grid. The text says that it adds the fire attribute.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-gene-select -->
 
 For the inspected US source, the menu has three selection slots and adds the chosen genes' cost-table entries. Special recipes are checked before the ordinary affinity-based forms. [Source: `battle_gene_menu.c`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_gene_menu.c).
 
@@ -70,6 +94,14 @@ These recipe labels come from the inspected US `DragonForm` definitions. They id
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-gameplay-01058 -->
+
+<!-- illustration:bof3-botaoka-warrior-form -->
+![The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.](https://assets.st-note.com/img/1771827550-ms7qPUd8LDIovhCZliJu312p.png?width=1200)
+
+*The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-warrior-form -->
 
 | Required genes | Named form |
 | --- | --- |

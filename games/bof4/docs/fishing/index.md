@@ -44,6 +44,14 @@ RPG Soluce distinguishes blue Manillo's fish barter from orange Manillo's Zenny 
 RPG Soluce PAL guide image; exact capture build unidentified. Capcom (game image); Delldongo and Tennee (guide); RPG Soluce (publication), Ikoula (hosting credit). Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm).
 <!-- /illustration:bof4-manillo-stamp-card -->
 
+<!-- illustration:bof4-siis-manillo-exchange -->
+![The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.](https://blog-imgs-142.fc2.com/s/i/i/siisfail/2020-11-02_16-26-42.png)
+
+*The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.*
+
+Japanese version on PlayStation Vita. Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2). [Source](https://siissfile.fc2.net/blog-entry-678.html).
+<!-- /illustration:bof4-siis-manillo-exchange -->
+
 The same page suggests GOG stamp awards may differ, without naming a build or comparison method. Keep that as an unresolved guide claim. No regional stamp change or current Windows behavior is established here.
 
 ## [41705] Remaining technical gaps

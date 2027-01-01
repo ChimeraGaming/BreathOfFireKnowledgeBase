@@ -2518,7 +2518,42 @@
       "Ripper",
       "Battle commands"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gameplay-00040"
+  },
+  {
+    "id": "bof3-botaoka-nue-battle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/index.md",
+    "section": "31200",
+    "title": "Battle with ぬえ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-15r4KvHDoZf9acpYSONLVFnC.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "The hero, ティーポ (Teepo) and レイ (Rei) face ぬえ (Nue). The same command cross has 攻撃 selected.",
+    "caption": "The hero, ティーポ (Teepo) and レイ (Rei) face ぬえ (Nue). The same command cross has 攻撃 selected.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "enemies",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "ぬえ",
+      "Nue",
+      "ティーポ",
+      "レイ",
+      "Command cross"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-00040"
   },
   {
     "id": "bof3-gameplay-00050",
@@ -2579,7 +2614,39 @@
       "Accession",
       "Dragon genes"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gameplay-01049"
+  },
+  {
+    "id": "bof3-botaoka-gene-select",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31501",
+    "title": "Gene screen with フレイム",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-MZrRAoCYXefP0bnTp8KsghN7.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "フレイム (Flame) is selected on the same gene grid. The text says that it adds the fire attribute.",
+    "caption": "フレイム (Flame) is selected on the same gene grid. The text says that it adds the fire attribute.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "フレイム",
+      "Genes",
+      "Accession"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-01049"
   },
   {
     "id": "bof3-gameplay-01058",
@@ -2609,7 +2676,39 @@
       "Garr",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gameplay-01058"
+  },
+  {
+    "id": "bof3-botaoka-warrior-form",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31503",
+    "title": "Winged dragon form against キノコルグ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-ms7qPUd8LDIovhCZliJu312p.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.",
+    "caption": "The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "キノコルグ",
+      "Dragon form",
+      "ペコロス",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-01058"
   },
   {
     "id": "bof3-gameplay-00905",
@@ -3073,7 +3172,39 @@
     "subjects": [
       "Mygas"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gameplay-00099"
+  },
+  {
+    "id": "bof3-botaoka-mygas",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/masters/index.md",
+    "section": "31604",
+    "title": "メイガス introduces himself",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-rdA7940LbsSch8tUfXQ6TxYE.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "メイガス (Mygas) introduces himself as a great magician beside the same stump in his woodland clearing.",
+    "caption": "メイガス (Mygas) introduces himself as a great magician beside the same stump in his woodland clearing.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "masters",
+      "locations"
+    ],
+    "subjects": [
+      "メイガス",
+      "Mygas",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-00099"
   },
   {
     "id": "bof3-gameplay-00047",
@@ -3309,7 +3440,41 @@
       "Magic Ball",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-dragon-egg-gang"
+  },
+  {
+    "id": "bof3-botaoka-egg-company",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31500",
+    "title": "エッグカンパニー uses マジックボール",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-TCMPsL4nR097EzFlZY8wtBug.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.",
+    "caption": "A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "エッグカンパニー",
+      "Egg Gang",
+      "マジックボール",
+      "ニーナ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-dragon-egg-gang"
   },
   {
     "id": "bof3-rpgfan-tankbot-multibot",
@@ -3684,7 +3849,40 @@
       "Ryu",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-camp"
+  },
+  {
+    "id": "bof3-kiroe-camp",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/field-recovery.md",
+    "section": "31121",
+    "title": "Talk at camp",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184256.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/29/190042",
+    "width": 1024,
+    "height": 768,
+    "alt": "ニーナ (Nina), リュウ (Ryu), レイ (Rei) and モモ (Momo) sit around the campfire. The line says that ティーポ (Teepo) used to want to go there too.",
+    "caption": "ニーナ (Nina), リュウ (Ryu), レイ (Rei) and モモ (Momo) sit around the campfire. The line says that ティーポ (Teepo) used to want to go there too.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Camp",
+      "ニーナ",
+      "リュウ",
+      "レイ",
+      "モモ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-camp"
   },
   {
     "id": "bof3-rpgfan-dragon-tankbot",
@@ -3714,7 +3912,40 @@
       "TankBot",
       "Thrasher"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-dragon-tankbot"
+  },
+  {
+    "id": "bof3-botaoka-dolphin-battle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31500",
+    "title": "Blue dragon against かんさいイルカ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-tvHVspS4yDOlXC1amcbxUj7P.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "The hero fights かんさいイルカ in a blue dragon form, beside ニーナ (Nina) and モモ (Momo).",
+    "caption": "The hero fights かんさいイルカ in a blue dragon form, beside ニーナ (Nina) and モモ (Momo).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "かんさいイルカ",
+      "Dragon form",
+      "ニーナ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-dragon-tankbot"
   },
   {
     "id": "bof3-rpgfan-japanese-equipment",
@@ -4390,7 +4621,39 @@
     "subjects": [
       "Manillo stamp card"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-manillo-stamp-card"
+  },
+  {
+    "id": "bof4-siis-manillo-exchange",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/index.md",
+    "section": "41704",
+    "title": "マニーロ屋 exchange list",
+    "kind": "screenshot",
+    "imageUrl": "https://blog-imgs-142.fc2.com/s/i/i/siisfail/2020-11-02_16-26-42.png",
+    "sourcePage": "https://siissfile.fc2.net/blog-entry-678.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.",
+    "caption": "The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.",
+    "version": "Japanese version on PlayStation Vita",
+    "credit": "Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "マニーロ屋",
+      "Manillo Shop",
+      "羅刹覇王剣",
+      "Stamp card"
+    ],
+    "language": "japanese",
+    "scene": "bof4-manillo-stamp-card"
   },
   {
     "id": "bof4-official-ryu-foulu-art",

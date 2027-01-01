@@ -143,6 +143,10 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Capcom (game imagery); pu2014 (BOF3_釣り攻略). | [ルアーテクニック page](https://ameblo.jp/pu2014/entry-11911414121.html) |
 | Capcom (game imagery); pu2014 (BOF4_03_第一章). | [シャドウウォーク from ぐんたいコウモリ](https://ameblo.jp/pu2014/entry-12233170170.html) |
 | Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named. | [Yorae battle display](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L533-L537), [Camp menu with bitmap lettering](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L541-L547) |
+| Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2). | [マニーロ屋 exchange list](https://siissfile.fc2.net/blog-entry-678.html) |
+| Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). | [Talk at camp](https://kiroe.hatenablog.com/entry/2017/10/29/190042) |
+| Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). | [メイガス introduces himself](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [Battle with ぬえ](https://note.com/quirky_mimosa779/n/nca9926c3a42a) |
+| Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). | [Blue dragon against かんさいイルカ](https://note.com/quirky_mimosa779/n/n3fede5319a16), [エッグカンパニー uses マジックボール](https://note.com/quirky_mimosa779/n/n3fede5319a16), [Gene screen with フレイム](https://note.com/quirky_mimosa779/n/n3fede5319a16), [Winged dragon form against キノコルグ](https://note.com/quirky_mimosa779/n/n3fede5319a16) |
 | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). | [Japanese title screen](https://studiopoppo.jp/poppoblog/game-play/52832/) |
 | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). | [Japanese shop list](https://studiopoppo.jp/poppoblog/game-play/53618/) |
 | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). | [Entrance to ヂューン](https://studiopoppo.jp/poppoblog/game-play/53658/), [やみのまち](https://studiopoppo.jp/poppoblog/game-play/53658/) |

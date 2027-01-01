@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.23 - 2027-01-01
+
+- Added 8 Japanese pictures that match English ones: seven in III, including メイガス, ぬえ and the gene screen, and the マニーロ屋 exchange list in IV.
+
 ## 0.3.22 - 2027-01-01
 
 - Paired 46 more scenes and screens in I to V that now have a Japanese and an English picture, from playthroughs, a world map and a localization review.
