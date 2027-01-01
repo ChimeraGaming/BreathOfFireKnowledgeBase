@@ -4,6 +4,8 @@ Examine's eligibility check, its random roll, the selected learner and the later
 
 These notes credit Raúl Correia (raulcorreia7) and contributors' USA PlayStation `SLUS-00422` source at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. They describe inspected code, without a retail, regional or PSP test. [Source project][project].
 
+All skills in Japanese and English, with the enemies and masters who teach them, are on the page for [skills](../enemies/skills.md).
+
 ## [31281] Eligibility and record fields
 
 Confirming Examine sets `BATTLER_DAMAGE_EXAMINING` on the chosen party member. `Battle_RollLearn` then requires an occupied, non-KO learner, that flag, an Examine target equal to the active ability user, an unset party learned bit and a zero entry among the learner's ten Skill slots. [Examine confirmation][examine], [eligibility and capacity checks][roll].

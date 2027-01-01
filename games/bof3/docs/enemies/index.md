@@ -82,7 +82,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
 <!-- /illustration:bof3-labyrinth-zublo-old-man -->
 
-The ordinary enemies with their Japanese and English names are on two pages: [enemies of the childhood](monsters.md) and [enemies of the adult years](monsters-adult.md). The [bosses](bosses.md) have their own page.
+The ordinary enemies with their Japanese and English names are on two pages: [enemies of the childhood](monsters.md) and [enemies of the adult years](monsters-adult.md). The [bosses](bosses.md) have their own page, and so do [all skills](skills.md) with the enemies and masters who teach them.
 
 ## [31401] Finding the right reference
 

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.105 - 2027-01-01
+
+- Added a page with all 80 skills of Breath of Fire III in Japanese and English: AP, effect, and the enemies and masters who teach them, with 25 pictures.
+- Added the English names of two skills to the enemy pages.
+
 ## 0.3.104 - 2027-01-01
 
 - Added two pages with 103 ordinary enemies of Breath of Fire III: Japanese and English names, places, values, weaknesses, items and skills.

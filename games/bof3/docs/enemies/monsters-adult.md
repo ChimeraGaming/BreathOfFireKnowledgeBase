@@ -4,7 +4,7 @@ The 59 ordinary enemies of the second half of Breath of Fire III in Japanese and
 
 The Japanese names, places, weaknesses, items and skills come from [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.syutugenmonsu.htm), and the English names, HP, EXP and zenny from Almar's Guides ([part 1](https://almarsguides.com/retro/walkthroughs/psp/games/breathoffire3/misc/lists/enemies-part-1/), [part 2](https://almarsguides.com/retro/walkthroughs/psp/games/breathoffire3/misc/lists/enemies-part-2/), [part 3](https://almarsguides.com/retro/walkthroughs/psp/games/breathoffire3/misc/lists/enemies-part-3/)), which took them from the game's files. Neither shows both names. They were joined because experience and zenny are the same, and the others by the notes below, by weakness or by what they do. Skill names were matched by the master who teaches them or the AP, and by what the [English playthrough](https://lparchive.org/Breath-of-Fire-III/) shows.
 
-An enemy can drop both items after a fight, and the first one is the one that can be stolen. An empty field means that the source names none. A skill is only used under certain conditions, and most can be learned with Examine. Many enemies appear in more places than the one named here. For those with a skill RRPG has a [list with all places](https://rrpg.jp/breath_of_fire_3/learn.html). Chances of drops are on the page for [stealing and drops](../items/index.md).
+An enemy can drop both items after a fight, and the first one is the one that can be stolen. An empty field means that the source names none. A skill is only used under certain conditions, and most can be learned with Examine. Many enemies appear in more places than the one named here. All places of those with a skill are on the page for [skills](skills.md). Chances of drops are on the page for [stealing and drops](../items/index.md).
 
 In the English pictures the player named Ryu Ken.
 
@@ -530,7 +530,7 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 | Japanese | English | Place | HP | EXP | Zenny | Weak to | Items | Skills |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |
-| ドゥエルガル | Revenant | 隔壁 (below Station Myria) | 290 | 1,500 | 500 | fire | デスおじや (Belladonna), ディアナのドレス (Diana'sDress) | れいき, みだれうち (Multistrike) |
+| ドゥエルガル | Revenant | 隔壁 (below Station Myria) | 290 | 1,500 | 500 | fire | デスおじや (Belladonna), ディアナのドレス (Diana'sDress) | れいき (Chill), みだれうち (Multistrike) |
 | ナイトロード | Vampire | 隔壁 (below Station Myria) | 1,000 | 12,000 | 1,000 |  | 闇しょうぞく (Burglar Garb), ライフスティール (Lifestealer) | イーブルアイ (Evil Eye), 3連撃 (Triple Blow) |
 | ナイトバット | NightBat | 隔壁 (below Station Myria) | 75 | 350 | 58 | fire | パワーフード (Power Food), プロテイン (Protein) | 邪気 (Gloom) |
 | ミストアーマー | Mist Man | 隔壁 (below Station Myria) | 450 | 5,200 | 400 |  | ふはいの剣 (SeekingSword), ミストアーマー (Mist Armor) | 雷鳴撃 (Thunder Strike) |

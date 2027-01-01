@@ -4,7 +4,7 @@ The 44 ordinary enemies of the first half of Breath of Fire III in Japanese and 
 
 The Japanese names, places, weaknesses, items and skills come from [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.syutugenmonsu.htm), and the English names, HP, EXP and zenny from Almar's Guides ([part 1](https://almarsguides.com/retro/walkthroughs/psp/games/breathoffire3/misc/lists/enemies-part-1/), [part 2](https://almarsguides.com/retro/walkthroughs/psp/games/breathoffire3/misc/lists/enemies-part-2/), [part 3](https://almarsguides.com/retro/walkthroughs/psp/games/breathoffire3/misc/lists/enemies-part-3/)), which took them from the game's files. Neither shows both names. They were joined because experience and zenny are the same, and the others by the notes below, by weakness or by what they do. Skill names were matched by the master who teaches them or the AP, and by what the [English playthrough](https://lparchive.org/Breath-of-Fire-III/) shows.
 
-An enemy can drop both items after a fight, and the first one is the one that can be stolen. An empty field means that the source names none. A skill is only used under certain conditions, and most can be learned with Examine. Many enemies appear in more places than the one named here. For those with a skill RRPG has a [list with all places](https://rrpg.jp/breath_of_fire_3/learn.html). Chances of drops are on the page for [stealing and drops](../items/index.md).
+An enemy can drop both items after a fight, and the first one is the one that can be stolen. An empty field means that the source names none. A skill is only used under certain conditions, and most can be learned with Examine. Many enemies appear in more places than the one named here. All places of those with a skill are on the page for [skills](skills.md). Chances of drops are on the page for [stealing and drops](../items/index.md).
 
 In the English pictures the player named Ryu Ken.
 
@@ -239,9 +239,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-monster-09-81 -->
 
 <!-- illustration:bof3-monster-p05270-5 -->
-![リュウ (Ryu) learns 黒の炎 from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.](https://stat.ameba.jp/user_images/20141117/23/pu2014/87/da/j/o0480027213132498247.jpg)
+![リュウ (Ryu) learns 黒の炎 (Ebonfire) from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.](https://stat.ameba.jp/user_images/20141117/23/pu2014/87/da/j/o0480027213132498247.jpg)
 
-*リュウ (Ryu) learns 黒の炎 from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.*
+*リュウ (Ryu) learns 黒の炎 (Ebonfire) from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記19\_レアアイテム). [Source](https://ameblo.jp/pu2014/entry-11953705270.html).
 <!-- /illustration:bof3-monster-p05270-5 -->
@@ -267,12 +267,12 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 | まだらひる | Slug | ゴミ処理場 (Dump) | 47 | 35 | 20 | ice |  |  |
 | ヒルオウ | FireSlug | ゴミ処理場 (Dump) | 61 | 94 | 50 | ice | ばんのう薬 (Panacea), すごいもぐさ (Moxa) |  |
 | フライングボム | Bomber | ゴミ処理場 (Dump) | 100 | 102 | 45 |  | げんきだま (Vitamin), リッチマード (Ivory Dice) | エアレイド (Air Raid) |
-| ヌイグルミ | Gooey | 妖精の泉 (faerie spring) | 48 | 9 | 4 |  | トンボだま (Marbles) | 黒の炎 |
+| ヌイグルミ | Gooey | 妖精の泉 (faerie spring) | 48 | 9 | 4 |  | トンボだま (Marbles) | 黒の炎 (Ebonfire) |
 | グミダイン | GooTitan | 妖精の泉 (faerie spring) | 350 | 660 | 200 |  | 命のかけら (Life Shard), 守りの小手 (Protectors) | パム (Burn), あいうち (Timed Blow) |
 
 - ポチプロトタイプ (ProtoBot) attacks friend and foe.
 - ベヘリット and ベヘソット give the same experience and zenny. By GAME大宝庫 the first is weak to all elements and the second resists magic. The [English playthrough](https://lparchive.org/Breath-of-Fire-III/Update%2009/) says that PainWeed absorbs elemental magic and RankWeed has high defense, so they were joined that way.
-- ヌイグルミ (Gooey) does nothing until リュウ (Ryu) is above level 50. Then it uses 黒の炎, which can be learned.
+- ヌイグルミ (Gooey) does nothing until リュウ (Ryu) is above level 50. Then it uses 黒の炎 (Ebonfire), which can be learned.
 - グミダイン (GooTitan) has a strong パム (Burn) and uses あいうち (Timed Blow) when its HP is low. It gives 220 zenny on GAME大宝庫 and 200 on the English list.
 
 ## [31435] Rhapala and Mt. Zublo

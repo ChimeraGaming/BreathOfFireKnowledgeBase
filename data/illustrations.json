@@ -92396,8 +92396,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
     "width": 480,
     "height": 272,
-    "alt": "リュウ (Ryu) learns 黒の炎 from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.",
-    "caption": "リュウ (Ryu) learns 黒の炎 from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.",
+    "alt": "リュウ (Ryu) learns 黒の炎 (Ebonfire) from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.",
+    "caption": "リュウ (Ryu) learns 黒の炎 (Ebonfire) from ヌイグルミ (Gooey). ガーランド (Garr) and モモ (Momo) are with him.",
     "version": "Japanese PSP version",
     "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -93848,6 +93848,681 @@
     ],
     "language": "english",
     "scene": "bof3-monster-gooking"
+  },
+  {
+    "id": "bof3-skill-05-66",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31450",
+    "title": "You can't learn this ability",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/41-SLUS_004.22_29122012_103009_0127.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "\"You can't learn this ability...\" Rei, Ryu and Teepo examine Rocky in the chicken coop of McNeil Manor, but this attack cannot be learned. Rei has been turned into an egg.",
+    "caption": "\"You can't learn this ability...\" Rei, Ryu and Teepo examine Rocky in the chicken coop of McNeil Manor, but this attack cannot be learned. Rei has been turned into an egg.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "You can't learn this ability"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-05-67",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Teepo learns Jump",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/42-SLUS_004.22_29122012_103015_0961.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo learns Jump from Rocky in the chicken coop of McNeil Manor.",
+    "caption": "Teepo learns Jump from Rocky in the chicken coop of McNeil Manor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Teepo learns Jump"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-10-82",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Spirit Blast",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2010/67-SLUS_004.22_11012013_125506_0872.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
+    "width": 512,
+    "height": 384,
+    "alt": "A Golem uses Spirit Blast. Emitai fights Ryu, Momo and Nina with his two Golems in the Contest of Champions.",
+    "caption": "A Golem uses Spirit Blast. Emitai fights Ryu, Momo and Nina with his two Golems in the Contest of Champions.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Spirit Blast"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-12-144",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Momo learns Tsunami",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2012/122-SLUS_004.22_19012013_232123_0412.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2012/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo learns Tsunami from the Dolphin on the shore of the Faerie Village. Ryu and Nina are with her.",
+    "caption": "Momo learns Tsunami from the Dolphin on the shore of the Faerie Village. Ryu and Nina are with her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Momo learns Tsunami"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-12-145",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Tsunami in the skill list",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2012/123-SLUS_004.22_19012013_232341_0017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2012/",
+    "width": 512,
+    "height": 384,
+    "alt": "The skill list of Momo in the same fight: Tsunami costs 8 AP and \"Reduces all targets' HP by half\".",
+    "caption": "The skill list of Momo in the same fight: Tsunami costs 8 AP and \"Reduces all targets' HP by half\".",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Tsunami in the skill list"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-19-102",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Tsunami of the Ammonites",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/84-SLUS_004.22_03022013_101748_0458.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "The two Ammonites flood Rei, Ryu and Momo with Tsunami on the deck of the Black Ship.",
+    "caption": "The two Ammonites flood Rei, Ryu and Momo with Tsunami on the deck of the Black Ship.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Tsunami of the Ammonites"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-15-144",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Super Combo begins",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2015/111-SLUS_004.22_27012013_083807_0278.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2015/",
+    "width": 512,
+    "height": 384,
+    "alt": "Peco begins Super Combo against Shroom in the Plant. Momo and Ryu, in dragon form, stand beside him.",
+    "caption": "Peco begins Super Combo against Shroom in the Plant. Momo and Ryu, in dragon form, stand beside him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Super Combo begins"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-15-146",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Super Combo hits",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2015/113-SLUS_004.22_27012013_083852_0772.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2015/",
+    "width": 512,
+    "height": 384,
+    "alt": "The same Super Combo does 764 damage to Shroom. Peco had used Focus twice before.",
+    "caption": "The same Super Combo does 764 damage to Shroom. Peco had used Focus twice before.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Super Combo hits"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-20-92",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Shadowwalk",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2020/77-SLUS_004.22_03022013_151624_0062.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2020/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo hits Elder for 1,081 with Shadowwalk under Dragnier. Nina and Ryu are knocked out.",
+    "caption": "Momo hits Elder for 1,081 with Shadowwalk under Dragnier. Nina and Ryu are knocked out.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Shadowwalk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-frost-strike",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31452",
+    "title": "夢氷撃",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141114/00/pu2014/63/5c/p/o0384021813128369514.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11952062531.html",
+    "width": 384,
+    "height": 218,
+    "alt": "ニーナ (Nina) learns 夢氷撃 (Frost Strike) from パトリオ (Patrio) in the 闘技場 (Arena). Two ドダイ (Dodai) carry the fighters over the lava.",
+    "caption": "ニーナ (Nina) learns 夢氷撃 (Frost Strike) from パトリオ (Patrio) in the 闘技場 (Arena). Two ドダイ (Dodai) carry the fighters over the lava.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記17_まさかの2周目).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "夢氷撃"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-skill-13-35",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31452",
+    "title": "Lavaburst",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/35-SLUS_004.22_21012013_182938_0968.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Vulcan on Mt. Zublo uses Lavaburst on Momo, Ryu and Peco.",
+    "caption": "The Vulcan on Mt. Zublo uses Lavaburst on Momo, Ryu and Peco.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Lavaburst"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-13-58",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31452",
+    "title": "Wall of Fire",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/58-SLUS_004.22_21012013_184124_0911.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Wall of Fire burns Momo on Mt. Zublo, in the fight against Gisshan, Charyb and Scylla. Ryu stands on the left.",
+    "caption": "Wall of Fire burns Momo on Mt. Zublo, in the fight against Gisshan, Charyb and Scylla. Ryu stands on the left.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Wall of Fire"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-18-34",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31452",
+    "title": "Thunder Clap",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/34-SLUS_004.22_29012013_114133_0184.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Angler strikes Garr with Thunder Clap on Steel Beach. Rei and Ryu are with him.",
+    "caption": "The Angler strikes Garr with Thunder Clap on Steel Beach. Rei and Ryu are with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Thunder Clap"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-15-109",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31452",
+    "title": "Aura",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2015/79-SLUS_004.22_27012013_082758_0992.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2015/",
+    "width": 512,
+    "height": 384,
+    "alt": "Aura hits HugeSlug for 876 below the Plant. Ryu, in dragon form, fights with Momo and Peco.",
+    "caption": "Aura hits HugeSlug for 876 below the Plant. Ryu, in dragon form, fights with Momo and Peco.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Aura"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-13-2",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31454",
+    "title": "Steal from D'lonzo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/2-SLUS_004.22_20012013_204441_0870.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "D'lonzo teaches Steal on the hill by the Coffee Shop. Ryu, Nina and Momo have come to see her.",
+    "caption": "D'lonzo teaches Steal on the hill by the Coffee Shop. Ryu, Nina and Momo have come to see her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Steal from D'lonzo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-14-182",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31455",
+    "title": "Influence on the Weretiger",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/135-SLUS_004.22_22012013_142235_0797.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "\"Yes Sir!\" With Influence, Rei as a Weretiger attacks Mikba instead of his friends. Nina and Ryu stand below him.",
+    "caption": "\"Yes Sir!\" With Influence, Rei as a Weretiger attacks Mikba instead of his friends. Nina and Ryu stand below him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Influence on the Weretiger"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-13-88",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31455",
+    "title": "Monopolize",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/85-SLUS_004.22_21012013_185739_0988.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr uses Monopolize against a Cerebus. He will get all the experience of the fight.",
+    "caption": "Garr uses Monopolize against a Cerebus. He will get all the experience of the fight.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Monopolize"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-13-6",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "View master's profile",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/6-SLUS_004.22_20012013_204610_0899.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "The list of masters in the tent. A star stands before Bunyan, Mygas, Yggdrasil, D'lonzo and Durandal, who have nothing more to teach, and none before Giotto.",
+    "caption": "The list of masters in the tent. A star stands before Bunyan, Mygas, Yggdrasil, D'lonzo and Durandal, who have nothing more to teach, and none before Giotto.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "View master's profile"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-06-129",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Typhoon from Mygas",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/85-SLUS_004.22_29122012_145939_0128.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu learns Typhoon, the last skill of Mygas, in the forest west of McNeil.",
+    "caption": "Ryu learns Typhoon, the last skill of Mygas, in the forest west of McNeil.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Typhoon from Mygas"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-10-165",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Backhand from Durandal",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2010/126-SLUS_004.22_11012013_141532_0124.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu learns Backhand in the hut of Durandal near Wyndia. Garr and Nina are with him.",
+    "caption": "Ryu learns Backhand in the hut of Durandal near Wyndia. Garr and Nina are with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Backhand from Durandal"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-13-5",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Disembowel from Bunyan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/5-SLUS_004.22_20012013_204538_0973.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Peco learns Disembowel, the last skill of Bunyan, at the house in Cedar Woods. Ryu and Momo are there.",
+    "caption": "Peco learns Disembowel, the last skill of Bunyan, at the house in Cedar Woods. Ryu and Momo are there.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Disembowel from Bunyan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-13-93",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Kyrie from Hondara",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/90-SLUS_004.22_21012013_190333_0205.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr learns Kyrie from Hondara in the Hall of Prayer in Urkan Tapa. Ryu stands before Hondara.",
+    "caption": "Garr learns Kyrie from Hondara in the Hall of Prayer in Urkan Tapa. Ryu stands before Hondara.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Kyrie from Hondara"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-18-154",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Benediction from Hondara",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/135-SLUS_004.22_30012013_145712_0300.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr learns Benediction, the last skill of Hondara, in Urkan Tapa. Rei stands before Hondara.",
+    "caption": "Garr learns Benediction, the last skill of Hondara, in Urkan Tapa. Rei stands before Hondara.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Benediction from Hondara"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-18-145",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Mind Sword from Emitai",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/126-SLUS_004.22_30012013_141730_0536.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "Emitai teaches Mind Sword in his hut near Dauna Mine. Momo, Rei and Ryu have come to him.",
+    "caption": "Emitai teaches Mind Sword in his hut near Dauna Mine. Momo, Rei and Ryu have come to him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Mind Sword from Emitai"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-skill-18-144",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Shadowwalk from Meryleep",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/125-SLUS_004.22_30012013_141645_0659.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei learns Shadowwalk from Meryleep at the faerie spring. Ryu and Peco are with him.",
+    "caption": "Rei learns Shadowwalk from Meryleep at the faerie spring. Ryu and Peco are with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Shadowwalk from Meryleep"
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-original-kham-battle",
