@@ -110497,5 +110497,1234 @@
     ],
     "subsection": "Story and combat views",
     "language": "japanese"
+  },
+  {
+    "id": "bof5-art-ryu",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "リュウ (Ryu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/155-bof5-ryu1.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 580,
+    "height": 800,
+    "alt": "リュウ (Ryu), the hero and a Ranger, with his sword, and smaller drawings of his head.",
+    "caption": "リュウ (Ryu), the hero and a Ranger, with his sword, and smaller drawings of his head.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-ryu-dragon",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "リュウ (Ryu) and the dragon form",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2007/178-bof5-ryu2.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 630,
+    "height": 800,
+    "alt": "Heads of リュウ (Ryu), five standing drawings and, at the bottom right, an early idea for his dragon form.",
+    "caption": "Heads of リュウ (Ryu), five standing drawings and, at the bottom right, an early idea for his dragon form.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragon form"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-lin",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "リン (Lin)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/142-bof5-lin.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 650,
+    "height": 800,
+    "alt": "リン (Lin), the gunner of トリニティ (Trinity), with her pistol, and smaller drawings of her head.",
+    "caption": "リン (Lin), the gunner of トリニティ (Trinity), with her pistol, and smaller drawings of her head.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-lin-cyclops-ride",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "リン (Lin) on a サイクロプス (Cyclops)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2008/139-bof5-misc07.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2008/",
+    "width": 495,
+    "height": 700,
+    "alt": "リン (Lin) rides on a サイクロプス (Cyclops) with a gun in her hand.",
+    "caption": "リン (Lin) rides on a サイクロプス (Cyclops) with a gun in her hand.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Cyclops"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-party",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "The party",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2032/56-bof5-misc02.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2032/",
+    "width": 485,
+    "height": 700,
+    "alt": "リン (Lin), ニーナ (Nina) and リュウ (Ryu) stand between broken cables and red rock.",
+    "caption": "リン (Lin), ニーナ (Nina) and リュウ (Ryu) stand between broken cables and red rock.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-ryu-nina",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "リュウ (Ryu) and ニーナ (Nina)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2037/64-bof5-misc01.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2037/",
+    "width": 520,
+    "height": 700,
+    "alt": "リュウ (Ryu) points his sword upward in a shaft of pipes, with ニーナ (Nina) behind him in front of a bright light.",
+    "caption": "リュウ (Ryu) points his sword upward in a shaft of pipes, with ニーナ (Nina) behind him in front of a bright light.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-box",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "Japanese box art",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2029/52-bof5-boxart.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2029/",
+    "width": 500,
+    "height": 700,
+    "alt": "The picture for the Japanese box: リュウ (Ryu) stretches out his hand beside ニーナ (Nina), with other characters around them.",
+    "caption": "The picture for the Japanese box: リュウ (Ryu) stretches out his hand beside ニーナ (Nina), with other characters around them.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Box art"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-bosch",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "ボッシュ (Bosch)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/135-bof5-bosch.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 580,
+    "height": 800,
+    "alt": "ボッシュ (Bosch), the partner of リュウ (Ryu), with his thin sword, and smaller drawings of his head.",
+    "caption": "ボッシュ (Bosch), the partner of リュウ (Ryu), with his thin sword, and smaller drawings of his head.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-bosch-hybrid",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "ボッシュ (Bosch) as a dragon hybrid",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2027/146-bof5-bosch.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2027/",
+    "width": 386,
+    "height": 379,
+    "alt": "Two drawings of ボッシュ (Bosch) after he has become part dragon, one in color and one sketch with wings.",
+    "caption": "Two drawings of ボッシュ (Bosch) after he has become part dragon, one in color and one sketch with wings.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Dragon hybrid"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-zeno",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "ゼノ (Zeno)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2014/170-bof5-zeno.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2014/",
+    "width": 360,
+    "height": 630,
+    "alt": "ゼノ (Zeno), the captain of the Rangers, in her green jacket, with two smaller drawings in other clothes.",
+    "caption": "ゼノ (Zeno), the captain of the Rangers, in her green jacket, with two smaller drawings in other clothes.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Zeno"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-zeno-rangers",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "ゼノ (Zeno) and Rangers",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2014/171-bof5-misc09.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2014/",
+    "width": 510,
+    "height": 700,
+    "alt": "ゼノ (Zeno) salutes with her swords at her sides, in front of a row of Rangers.",
+    "caption": "ゼノ (Zeno) salutes with her swords at her sides, in front of a row of Rangers.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Zeno",
+      "Rangers"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-rangers",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "Rangers",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/156-bof5-rangers.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 520,
+    "height": 600,
+    "alt": "Nine drawings of Rangers in different uniforms.",
+    "caption": "Nine drawings of Rangers in different uniforms.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Rangers"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-mebeth",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "メベト (Mebeth)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2018/164-bof5-mebeth.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 220,
+    "height": 520,
+    "alt": "メベト (Mebeth), the leader of トリニティ (Trinity), in his white coat.",
+    "caption": "メベト (Mebeth), the leader of トリニティ (Trinity), in his white coat.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Mebeth"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-mebeth-desk",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "メベト (Mebeth) at his desk",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2030/44-bof5-misc08.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2030/",
+    "width": 620,
+    "height": 500,
+    "alt": "メベト (Mebeth) sits in a chair with his feet beside a large desk.",
+    "caption": "メベト (Mebeth) sits in a chair with his feet beside a large desk.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Mebeth"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-trinity",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "Soldiers of トリニティ (Trinity)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2018/165-bof5-trinity.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 470,
+    "height": 520,
+    "alt": "Seven fighters of トリニティ (Trinity), three men above and four women below.",
+    "caption": "Seven fighters of トリニティ (Trinity), three men above and four women below.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Trinity soldiers"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-tantra",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "タントラ (Tantra)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2016/173-bof5-tantra.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 230,
+    "height": 640,
+    "alt": "タントラ (Tantra), one of the ネガティブ (Dark Rangers), with a round mask over his face.",
+    "caption": "タントラ (Tantra), one of the ネガティブ (Dark Rangers), with a round mask over his face.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Tantra"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-deegon",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "ディゴン (Deegon)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2016/174-bof5-deegon.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 300,
+    "height": 530,
+    "alt": "ディゴン (Deegon), one of the ネガティブ (Dark Rangers), a huge blue body with red lines.",
+    "caption": "ディゴン (Deegon), one of the ネガティブ (Dark Rangers), a huge blue body with red lines.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Deegon"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-geegagis",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "ギーガギス (Geegagis)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2016/175-bof5-geegagis.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 440,
+    "height": 460,
+    "alt": "ギーガギス (Geegagis), one of the ネガティブ (Dark Rangers), with plates on his back and details of his armor.",
+    "caption": "ギーガギス (Geegagis), one of the ネガティブ (Dark Rangers), with plates on his back and details of his armor.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Geegagis"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-vendors",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51062",
+    "title": "Vendors",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2017/122-bof5-misc13.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2017/",
+    "width": 525,
+    "height": 700,
+    "alt": "Two vendors in a dark street: a girl with a striped cap and a hooded trader with a glowing ball.",
+    "caption": "Two vendors in a dark street: a girl with a striped cap and a hooded trader with a glowing ball.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Vendors"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-regents",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51063",
+    "title": "The 統治者 (Regents)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2047/72-bof5-misc11.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2047/",
+    "width": 460,
+    "height": 700,
+    "alt": "The 統治者 (Regents) together in a red light. メベト (Mebeth) stands at the lower left.",
+    "caption": "The 統治者 (Regents) together in a red light. メベト (Mebeth) stands at the lower left.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses"
+    ],
+    "subjects": [
+      "Regents",
+      "Mebeth"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-deamoned",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51063",
+    "title": "デモネド (Deamoned)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2021/123-bof5-deamoned.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2021/",
+    "width": 430,
+    "height": 660,
+    "alt": "デモネド (Deamoned) with an eye patch and a blue cloth around his neck.",
+    "caption": "デモネド (Deamoned) with an eye patch and a blue cloth around his neck.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses"
+    ],
+    "subjects": [
+      "Deamoned"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-cupid",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51063",
+    "title": "クピト (Cupid)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2022/150-bof5-cupid.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2022/",
+    "width": 500,
+    "height": 520,
+    "alt": "クピト (Cupid) with the long sleeves and the staff, and two other ideas for the clothes.",
+    "caption": "クピト (Cupid) with the long sleeves and the staff, and two other ideas for the clothes.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses"
+    ],
+    "subjects": [
+      "Cupid"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-hortensia",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51063",
+    "title": "オルテンシア (Hortensia)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2024/103-bof5-hortensia.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2024/",
+    "width": 380,
+    "height": 580,
+    "alt": "Two drawings of オルテンシア (Hortensia) with her eyes closed.",
+    "caption": "Two drawings of オルテンシア (Hortensia) with her eyes closed.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses"
+    ],
+    "subjects": [
+      "Hortensia"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-vexacion",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51063",
+    "title": "ヴェクサシオン (Vexacion)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2025/115-bof5-vexacion.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2025/",
+    "width": 400,
+    "height": 570,
+    "alt": "ヴェクサシオン (Vexacion) in red armor with a long sword, and a drawing of his face with an eye patch.",
+    "caption": "ヴェクサシオン (Vexacion) in red armor with a long sword, and a drawing of his face with an eye patch.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses"
+    ],
+    "subjects": [
+      "Vexacion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-nalaka",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51063",
+    "title": "リケド (Ryked) or ナラカ (Nalaka)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2025/116-bof5-nalaka.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2025/",
+    "width": 300,
+    "height": 560,
+    "alt": "A swordsman with long ears. The source names him リケド (Ryked) / ナラカ (Nalaka).",
+    "caption": "A swordsman with long ears. The source names him リケド (Ryked) / ナラカ (Nalaka).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses"
+    ],
+    "subjects": [
+      "Ryked",
+      "Nalaka"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-elyon",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51063",
+    "title": "エリュオン (Elyon)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2026/159-bof5-elyon.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2026/",
+    "width": 370,
+    "height": 680,
+    "alt": "Two drawings of エリュオン (Elyon), the 最高統治者 (Origin), tall on the left and smaller on the right.",
+    "caption": "Two drawings of エリュオン (Elyon), the 最高統治者 (Origin), tall on the left and smaller on the right.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "bosses"
+    ],
+    "subjects": [
+      "Elyon"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-odjn",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "アジーン (Odjn)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2028/157-bof5-dragon-odjn.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2028/",
+    "width": 750,
+    "height": 600,
+    "alt": "The dragon アジーン (Odjn) with orange wings.",
+    "caption": "The dragon アジーン (Odjn) with orange wings.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Odjn"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-odjn-elyon",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "アジーン (Odjn) and エリュオン (Elyon)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2040/51-bof5-misc12.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2040/",
+    "width": 505,
+    "height": 700,
+    "alt": "The dragon アジーン (Odjn) rises in a dark hall above the small figure of エリュオン (Elyon).",
+    "caption": "The dragon アジーン (Odjn) rises in a dark hall above the small figure of エリュオン (Elyon).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Odjn",
+      "Elyon"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-chetyre",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "チェトレ (Chetyre)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2028/156-bof5-dragon-chetyre.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2028/",
+    "width": 570,
+    "height": 600,
+    "alt": "The dragon チェトレ (Chetyre), dark blue and red with curled horns.",
+    "caption": "The dragon チェトレ (Chetyre), dark blue and red with curled horns.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Chetyre"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-dover",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "ドヴァー (Dover), early drawing",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2049/69-bof5-dragon-dover.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2049/",
+    "width": 560,
+    "height": 600,
+    "alt": "An early drawing of the dragon ドヴァー (Dover), pinned to a block by thick stakes, with a tiny person in front of its head.",
+    "caption": "An early drawing of the dragon ドヴァー (Dover), pinned to a block by thick stakes, with a tiny person in front of its head.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Dover"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-dragon-corpse",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "The dragon corpse",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2003/148-bof5-misc10.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 520,
+    "height": 700,
+    "alt": "The dead dragon held up by metal beams, with one small figure in a blue light below it.",
+    "caption": "The dead dragon held up by metal beams, with one small figure in a blue light below it.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Dragon corpse"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-cyclops",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "サイクロプス (Cyclops) and リン (Lin)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/133-bof5-misc16.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/",
+    "width": 750,
+    "height": 550,
+    "alt": "A サイクロプス (Cyclops) from the front, and リン (Lin) riding on one.",
+    "caption": "A サイクロプス (Cyclops) from the front, and リン (Lin) riding on one.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Cyclops",
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-ryu-cyclops",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "リュウ (Ryu) against a サイクロプス (Cyclops)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2004/160-bof5-misc04.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 510,
+    "height": 700,
+    "alt": "リュウ (Ryu), seen from behind, faces a サイクロプス (Cyclops) between heaps of scrap.",
+    "caption": "リュウ (Ryu), seen from behind, faces a サイクロプス (Cyclops) between heaps of scrap.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Cyclops"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-standoff",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51064",
+    "title": "リュウ (Ryu) and リン (Lin) face each other",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/143-bof5-misc06.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 485,
+    "height": 700,
+    "alt": "リン (Lin) stands over リュウ (Ryu), who lies on the floor with his sword raised.",
+    "caption": "リン (Lin) stands over リュウ (Ryu), who lies on the floor with his sword raised.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-ryu",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Early sketches of リュウ (Ryu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/161-bof5-sketch-ryu2.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/",
+    "width": 970,
+    "height": 700,
+    "alt": "Early sketches of リュウ (Ryu): a boy with a backpack and a small flying animal, and older versions with swords.",
+    "caption": "Early sketches of リュウ (Ryu): a boy with a backpack and a small flying animal, and older versions with swords.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-bosch-1",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Early sketches of ボッシュ (Bosch), 1",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2019/139-bof5-sketch-bosch1.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2019/",
+    "width": 970,
+    "height": 790,
+    "alt": "Four early sketches of ボッシュ (Bosch) with heavy armor and a broad sword.",
+    "caption": "Four early sketches of ボッシュ (Bosch) with heavy armor and a broad sword.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-bosch-2",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Early sketches of ボッシュ (Bosch), 2",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2019/140-bof5-sketch-bosch2.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2019/",
+    "width": 970,
+    "height": 760,
+    "alt": "More early sketches of ボッシュ (Bosch). In some of them he has the head of a dog.",
+    "caption": "More early sketches of ボッシュ (Bosch). In some of them he has the head of a dog.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-lin",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Early sketches of リン (Lin)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/137-bof5-sketch-lin1.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/",
+    "width": 970,
+    "height": 740,
+    "alt": "Early sketches of リン (Lin) with a pistol and a long gun.",
+    "caption": "Early sketches of リン (Lin) with a pistol and a long gun.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-nina",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Early sketches of ニーナ (Nina)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2023/95-bof5-sketch-nina1.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2023/",
+    "width": 970,
+    "height": 850,
+    "alt": "Four early sketches of ニーナ (Nina) with a collar, a bandaged leg and different wings.",
+    "caption": "Four early sketches of ニーナ (Nina) with a collar, a bandaged leg and different wings.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-people-1",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Concept designs",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2035/41-bof5-sketch-misc1.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2035/",
+    "width": 890,
+    "height": 500,
+    "alt": "Sketches of a woman with long ears, a man with an eye patch and a long sword, and a person with short hair. The source does not name them.",
+    "caption": "Sketches of a woman with long ears, a man with an eye patch and a long sword, and a person with short hair. The source does not name them.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Concept designs"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-people-2",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Concept art",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2036/49-bof5-sketch-misc3.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2036/",
+    "width": 970,
+    "height": 530,
+    "alt": "Sketches of a woman with a flying cap, a cart with a walking machine, and a fighter leaning on a large sword. The source does not name them.",
+    "caption": "Sketches of a woman with a flying cap, a cart with a walking machine, and a fighter leaning on a large sword. The source does not name them.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Concept designs"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-people-3",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Character concepts",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2038/46-bof5-sketch-misc4.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2038/",
+    "width": 970,
+    "height": 720,
+    "alt": "Eight groups of character sketches, among them fighters, a man with an eye patch and a mechanic. The source does not name them.",
+    "caption": "Eight groups of character sketches, among them fighters, a man with an eye patch and a mechanic. The source does not name them.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Concept designs"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-people-4",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Miscellaneous concept art",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2031/52-bof5-sketch-misc2.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2031/",
+    "width": 970,
+    "height": 750,
+    "alt": "Sketches of two robots, people in tall hats, a small fighter riding an animal and a person in a wide hat. The source does not name them.",
+    "caption": "Sketches of two robots, people in tall hats, a small fighter riding an animal and a person in a wide hat. The source does not name them.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Concept designs"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-tower",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Fantasy building",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2039/54-bof5-sketch-misc5.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2039/",
+    "width": 490,
+    "height": 900,
+    "alt": "A tall stone castle with many towers and wooden houses at its foot.",
+    "caption": "A tall stone castle with many towers and wooden houses at its foot.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Concept designs",
+      "Building"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-sketch-hall",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Unused location, sketch",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2041/55-bof5-sketch-misc6.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2041/",
+    "width": 670,
+    "height": 900,
+    "alt": "A long cracked bridge between huge pillars, with one small person on it. The source calls it an unused location.",
+    "caption": "A long cracked bridge between huge pillars, with one small person on it. The source calls it an unused location.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Unused location",
+      "Bridge"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-unused-towers",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51065",
+    "title": "Unused location, painting",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2042/51-bof5-misc15.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2042/",
+    "width": 500,
+    "height": 700,
+    "alt": "Huge stone towers under a dark sky. The source calls it an unused location.",
+    "caption": "Huge stone towers under a dark sky. The source calls it an unused location.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Unused location",
+      "Towers"
+    ],
+    "language": "none"
   }
 ]

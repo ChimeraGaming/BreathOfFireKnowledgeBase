@@ -44,6 +44,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Existing native port | [Recompilation research](native-ports/index.md) |
 | Code and rendering | [Technical reference](technical/index.md) |
 | Archives and text | [File formats](file-formats/index.md) |
+| Official drawings and early sketches | [Official artwork](graphics/artwork.md) |
 | Model drawing and texture state | [Graphics](graphics/index.md) |
 | Area transitions and story words | [Events and runtime state](scripting/index.md) |
 | Colony entrance and evidence | [Ant Colony](fairy-colony/index.md) |
@@ -95,4 +96,4 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
 <!-- /illustration:bof5-artwork-nina -->
 
-These drawings come from RPGFan's artwork gallery.
+These drawings come from RPGFan's artwork gallery. Many more are on [Official artwork](graphics/artwork.md).

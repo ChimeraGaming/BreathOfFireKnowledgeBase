@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.90 - 2027-01-01
+
+- V now has an artwork page with 46 official drawings, early sketches and unused places.
+
 ## 0.3.89 - 2027-01-01
 
 - V now has tables of all weapons, suits, shields and items with prices and values, Japanese names and the English names found in the shops, with 11 pictures.

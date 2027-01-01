@@ -44,4 +44,4 @@ Still missing here: a versioned model/container specification, mesh and skeleton
 
 No model, texture, palette, font, screenshot or protected audio was downloaded or reconstructed for this chapter.
 
-[Archive formats](../file-formats/index.md) | [Events and runtime state](../scripting/index.md) | [Master index](../master-index.md)
+[Official artwork](artwork.md) | [Archive formats](../file-formats/index.md) | [Events and runtime state](../scripting/index.md) | [Master index](../master-index.md)
