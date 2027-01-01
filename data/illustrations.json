@@ -1306,8 +1306,8 @@
     "sourcePage": "https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years",
     "width": 500,
     "height": 448,
-    "alt": "Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.",
-    "caption": "Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.",
+    "alt": "Bo hunts a deer with his bow, and Ryu, Karn and Nina follow him. The picture moves.",
+    "caption": "Bo hunts a deer with his bow, and Ryu, Karn and Nina follow him. The picture moves.",
     "version": "Capcom USA article image; platform and revision not stated",
     "credit": "Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -1320,7 +1320,9 @@
     "subjects": [
       "Bo",
       "Hunting",
-      "Ryu"
+      "Ryu",
+      "Karn",
+      "Nina"
     ],
     "language": "none"
   },
@@ -14663,6 +14665,395 @@
     ],
     "language": "english",
     "scene": "bof5-memory-sky"
+  },
+  {
+    "id": "bof5-gif-first-strike",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Bosch kicks a Duke to start a battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/22-022.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch walks up to a Duke on the freight line to BioCorp and kicks it, which starts the battle. The picture moves.",
+    "caption": "Bosch walks up to a Duke on the freight line to BioCorp and kicks it, which starts the battle. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "First attack"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-bait-strike",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Ryu strikes a Duke at the bait",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/41-041.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu hits a Duke that went for the Fresh Meat on the freight line to BioCorp. The battle starts. The picture moves.",
+    "caption": "Ryu hits a Duke that went for the Fresh Meat on the freight line to BioCorp. The battle starts. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Duke",
+      "Fresh Meat"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-snakebite",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Snakebite",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/27-027.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch uses Snakebite on a Duke and poisons it. The picture moves.",
+    "caption": "Bosch uses Snakebite on a Duke and poisons it. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Snakebite"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-twin-wake",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Twin Wake",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/30-030.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch follows Snakebite with Lion Smash, and the two become the combo Twin Wake against a Duke. The picture moves.",
+    "caption": "Bosch follows Snakebite with Lion Smash, and the two become the combo Twin Wake against a Duke. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Twin Wake"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-thrust",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Thrust",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/57-058.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch uses Thrust on a Duke for 22 damage. The picture moves.",
+    "caption": "Bosch uses Thrust on a Duke for 22 damage. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Thrust"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-fang",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Fang",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/58-059.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch uses Fang on a Duke for 36 damage. The picture moves.",
+    "caption": "Bosch uses Fang on a Duke for 36 damage. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Fang"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-slice",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Slice",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/45-045.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu uses Slice on a Duke. The next choices of the combo open at the lower right. The picture moves.",
+    "caption": "Ryu uses Slice on a Duke. The next choices of the combo open at the lower right. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Duke",
+      "Slice"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-vert-slash",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Vert Slash",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/46-046.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu follows with Vert Slash on a Duke for 17 damage. The picture moves.",
+    "caption": "Ryu follows with Vert Slash on a Duke for 17 damage. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Duke",
+      "Vert Slash"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-deathbringer",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Deathbringer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/54-055.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu ends his combo on a Duke with Deathbringer for 40 damage. The picture moves.",
+    "caption": "Ryu ends his combo on a Duke with Deathbringer for 40 damage. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Duke",
+      "Deathbringer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-side-slash",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Side Slash",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/21-022.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu swings Side Slash at three Nuggets, and misses are shown over them. The picture moves.",
+    "caption": "Ryu swings Side Slash at three Nuggets, and misses are shown over them. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nugget",
+      "Side Slash"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-ogre-slice",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Ogre Slice",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/51-051.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "A Duke hits Ryu with Ogre Slice for 60 damage, half of his HP. The picture moves.",
+    "caption": "A Duke hits Ryu with Ogre Slice for 60 damage, half of his HP. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Duke",
+      "Ryu",
+      "Ogre Slice"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-death-cow-push",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Push",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/114-114.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.",
+    "caption": "A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Death Cow",
+      "Push",
+      "Steal"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-cyclops-kick",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Kick against the Cyclops",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/127-126.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu kicks the Cyclops, the first boss, at the end of a combo for 17 damage. The picture moves.",
+    "caption": "Ryu kicks the Cyclops, the first boss, at the end of a combo for 17 damage. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Cyclops",
+      "Ryu",
+      "Kick"
+    ],
+    "language": "english"
   },
   {
     "id": "bof6-test-costume-equipment",

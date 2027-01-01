@@ -227,9 +227,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-bo-forest -->
 
 <!-- illustration:bof1-capcom25-bo-hunting -->
-![Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/d945c8ba90ccf98383c2e5c8202fc06f.gif)
+![Bo hunts a deer with his bow, and Ryu, Karn and Nina follow him. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/d945c8ba90ccf98383c2e5c8202fc06f.gif)
 
-*Bo hunts a deer with his bow on the world map, with Ryu behind him. The picture moves.*
+*Bo hunts a deer with his bow, and Ryu, Karn and Nina follow him. The picture moves.*
 
 Capcom USA article image; platform and revision not stated. Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. [Source](https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years).
 <!-- /illustration:bof1-capcom25-bo-hunting -->

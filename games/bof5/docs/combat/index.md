@@ -228,6 +228,131 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 The Japanese names and effects come from the [October 2002 report](https://game.watch.impress.co.jp/docs/20021011/dra.htm). In the [playthrough](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/), R2 is the button for the D-Dash and for gathering items. After Ryu first takes dragon form, the D-Dash raises the D-Counter by about 1% each second, as [update 8](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/) says.
 
+## [51208] Battles in motion
+
+These moving pictures are from Scintilla's playthrough, and the effects below are as it gives them.
+
+<!-- illustration:bof5-gif-first-strike -->
+![Bosch walks up to a Duke on the freight line to BioCorp and kicks it, which starts the battle. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/22-022.gif)
+
+*Bosch walks up to a Duke on the freight line to BioCorp and kicks it, which starts the battle. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-first-strike -->
+
+<!-- illustration:bof5-gif-bait-strike -->
+![Ryu hits a Duke that went for the Fresh Meat on the freight line to BioCorp. The battle starts. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/41-041.gif)
+
+*Ryu hits a Duke that went for the Fresh Meat on the freight line to BioCorp. The battle starts. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-bait-strike -->
+
+<!-- illustration:bof5-gif-snakebite -->
+![Bosch uses Snakebite on a Duke and poisons it. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/27-027.gif)
+
+*Bosch uses Snakebite on a Duke and poisons it. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-snakebite -->
+
+<!-- illustration:bof5-gif-twin-wake -->
+![Bosch follows Snakebite with Lion Smash, and the two become the combo Twin Wake against a Duke. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/30-030.gif)
+
+*Bosch follows Snakebite with Lion Smash, and the two become the combo Twin Wake against a Duke. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-twin-wake -->
+
+<!-- illustration:bof5-gif-thrust -->
+![Bosch uses Thrust on a Duke for 22 damage. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/57-058.gif)
+
+*Bosch uses Thrust on a Duke for 22 damage. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-thrust -->
+
+<!-- illustration:bof5-gif-fang -->
+![Bosch uses Fang on a Duke for 36 damage. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/58-059.gif)
+
+*Bosch uses Fang on a Duke for 36 damage. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-fang -->
+
+<!-- illustration:bof5-gif-slice -->
+![Ryu uses Slice on a Duke. The next choices of the combo open at the lower right. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/45-045.gif)
+
+*Ryu uses Slice on a Duke. The next choices of the combo open at the lower right. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-slice -->
+
+<!-- illustration:bof5-gif-vert-slash -->
+![Ryu follows with Vert Slash on a Duke for 17 damage. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/46-046.gif)
+
+*Ryu follows with Vert Slash on a Duke for 17 damage. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-vert-slash -->
+
+<!-- illustration:bof5-gif-deathbringer -->
+![Ryu ends his combo on a Duke with Deathbringer for 40 damage. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/54-055.gif)
+
+*Ryu ends his combo on a Duke with Deathbringer for 40 damage. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-deathbringer -->
+
+<!-- illustration:bof5-gif-side-slash -->
+![Ryu swings Side Slash at three Nuggets, and misses are shown over them. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/21-022.gif)
+
+*Ryu swings Side Slash at three Nuggets, and misses are shown over them. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/).
+<!-- /illustration:bof5-gif-side-slash -->
+
+<!-- illustration:bof5-gif-ogre-slice -->
+![A Duke hits Ryu with Ogre Slice for 60 damage, half of his HP. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/51-051.gif)
+
+*A Duke hits Ryu with Ogre Slice for 60 damage, half of his HP. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-ogre-slice -->
+
+<!-- illustration:bof5-gif-death-cow-push -->
+![A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/114-114.gif)
+
+*A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-death-cow-push -->
+
+<!-- illustration:bof5-gif-cyclops-kick -->
+![Ryu kicks the Cyclops, the first boss, at the end of a combo for 17 damage. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/127-126.gif)
+
+*Ryu kicks the Cyclops, the first boss, at the end of a combo for 17 damage. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/).
+<!-- /illustration:bof5-gif-cyclops-kick -->
+
+| Skill | Used by | What it does |
+| --- | --- | --- |
+| Snakebite | Bosch | Level 1, 10 AP. May poison. |
+| Thrust | Bosch | Level 1, 10 AP. A weak attack that ignores defense. |
+| Lion Smash | Bosch | Level 2, 20 AP. Lowers defense. After Snakebite it becomes Twin Wake, with one more thrust. |
+| Fang | Bosch | Level 2, 20 AP. Ignores defense and is stronger than Thrust. |
+| Slice | Ryu | Level 1, 10 AP. No added effect. |
+| Vert Slash | Ryu | Level 2, 20 AP. 130% power, but 20% less accuracy. |
+| Deathbringer | Ryu | Level 3, 30 AP. 125% power, and always a critical hit if it lands. |
+| Side Slash | Ryu | Hits several enemies in an area. |
+| Ogre Slice | Duke | 50% less accuracy, but a 75% chance of a critical hit if it lands. |
+| Push | Death Cow | Moves party members around the field. |
+
+Kicking the Cyclops with the AP left at the end of a combo makes it use up more of its own AP.
+
+Sources: [part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/), [part 3](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/) and [part 4](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/).
+
 [table]: https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt
 [cheats]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp
 [interview]: https://shmuplations.com/dragonquarter/

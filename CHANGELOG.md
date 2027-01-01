@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.41 - 2027-01-01
+
+- Added 13 moving pictures of battles in V, with what each skill does.
+- Named Karn and Nina in the moving picture of Bo hunting in I.
+
 ## 0.3.40 - 2027-01-01
 
 - Added a page on the bosses of III in story order with places, HP, rewards, Japanese names and tactics, and 38 pictures.
