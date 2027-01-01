@@ -2,13 +2,13 @@
 
 These references combine Sigre's Japanese-language data and the PAL guide credited to Delldongo and Tennee at RPG Soluce. They describe player-visible rules; neither supplies the original fishing program or a complete scoring formula. [Sigre's table][sigre]; [PAL scope and credits][pal].
 
-<!-- illustration:bof4-original-first-fishing-location -->
-![The world map labels a Fish Spot in the South Desert.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/06.jpg)
+<!-- illustration:bof4-fishing-south-desert-map -->
+![Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/7-Breath_of_Fire_IV_00236.jpg)
 
-*The world map labels a Fish Spot in the South Desert.*
+*Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.*
 
-RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: original guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
-<!-- /illustration:bof4-original-first-fishing-location -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-fishing-south-desert-map -->
 
 ## [41701] Records and fishing points
 
@@ -52,13 +52,13 @@ These are the guide's Japanese names and values, not internal IDs or binary offs
 
 RPG Soluce distinguishes blue Manillo's fish barter from orange Manillo's Zenny shops. Barter awards stamps; twenty fill a card. Completed cards buy separate rewards, such as Magic Shard for three cards or Render for 99, with 99 cards the stated possession limit. These units are separate from fish-record points. [Manillo guide][manillo].
 
-<!-- illustration:bof4-manillo-stamp-card -->
-![A Manillo Shop card has twenty numbered stamp spaces, with a stamp in the first position.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/manillo2.jpg)
+<!-- illustration:bof4-manillo-full-card -->
+![The first stamp card of the Manillo Shop is full, with all twenty stamps.](https://lparchive.org/Breath-of-Fire-IV/Update%2042/5-Breath_of_Fire_IV_02220.jpg)
 
-*The stamp card has twenty numbered spaces. Stamps and completed cards use different units from fish-record points.*
+*The first stamp card of the Manillo Shop is full, with all twenty stamps.*
 
-RPG Soluce PAL guide image; exact capture build unidentified. Capcom (game image); Delldongo and Tennee (guide); RPG Soluce (publication), Ikoula (hosting credit). Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm).
-<!-- /illustration:bof4-manillo-stamp-card -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/).
+<!-- /illustration:bof4-manillo-full-card -->
 
 <!-- illustration:bof4-siis-manillo-exchange -->
 ![The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.](https://blog-imgs-142.fc2.com/s/i/i/siisfail/2020-11-02_16-26-42.png)

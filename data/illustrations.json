@@ -1,31 +1,30 @@
 [
   {
-    "id": "bof1-original-frog-battle",
+    "id": "bof1-boss-frog-in-11200-english",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/index.md",
     "section": "11200",
-    "title": "Frog boss encounter in Camlon",
+    "title": "Frog",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/snes/bof/images/03.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/snes/bof/cheminement/chapitre-1.htm",
-    "width": 889,
-    "height": 681,
-    "alt": "The Frog encounter as illustrated in the Camlon walkthrough.",
-    "caption": "The Frog encounter as illustrated in the Camlon walkthrough.",
-    "version": "Guide image filed under SNES and labeled PAL; capture edition unverified",
-    "credit": "Capcom: game imagery. Delldongo: credited guide creator. RPG Soluce: publication; Ikoula: hosting credit. Individual screenshot capturer unstated.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/49-044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Frog fights Ryu in Camlon Castle.",
+    "caption": "The Frog fights Ryu in Camlon Castle.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
-      "characters",
       "bosses",
       "enemies",
       "combat"
     ],
     "subjects": [
-      "Ryu",
       "Frog",
+      "Ryu",
       "Camlon"
     ],
     "language": "english",
@@ -45120,33 +45119,32 @@
     "language": "english"
   },
   {
-    "id": "bof2-original-baba-battle",
+    "id": "bof2-boss-baba-in-21200-english",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
     "section": "21200",
-    "title": "Baba encounter in TagWoods",
+    "title": "Baba",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/snes/bof2/images/09.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/snes/bof2/cheminement/chapitre-2.htm",
-    "width": 889,
-    "height": 681,
-    "alt": "Ryu faces Baba in TagWoods.",
-    "caption": "Ryu faces Baba in TagWoods.",
-    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
-    "credit": "Capcom: game imagery. Delldongo: credited original guide author. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2008/36-Breath_of_Fire_II_(USA)032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2008/",
+    "width": 512,
+    "height": 448,
+    "alt": "Baba fights Ryu in the woods near Coursair.",
+    "caption": "Baba fights Ryu in the woods near Coursair.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
-      "characters",
       "bosses",
       "enemies",
       "combat"
     ],
     "subjects": [
-      "Ryu",
       "Baba",
-      "TagWoods"
+      "Ryu",
+      "Coursair"
     ],
     "language": "english",
     "scene": "bof2-original-baba-battle"
@@ -48166,37 +48164,6 @@
     "scene": "bof2-boss-katt"
   },
   {
-    "id": "bof2-kiroe-boss-katt",
-    "gameId": "bof2",
-    "file": "games/bof2/docs/playing/bosses.md",
-    "section": "22321",
-    "title": "リンプー",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240715/20240715152646.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/15/165457",
-    "width": 1024,
-    "height": 768,
-    "alt": "リンプー (Katt) fights リュウ (Ryu) on the stage in コルセア (Coursair).",
-    "caption": "リンプー (Katt) fights リュウ (Ryu) on the stage in コルセア (Coursair).",
-    "version": "Japanese Game Boy Advance version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "enemies",
-      "combat"
-    ],
-    "subjects": [
-      "リンプー",
-      "リュウ",
-      "コルセア"
-    ],
-    "language": "japanese",
-    "scene": "bof2-boss-katt"
-  },
-  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48222,7 +48189,8 @@
       "リュウ",
       "リンプー"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-boss-katt"
   },
   {
     "id": "bof2-boss-augus",
@@ -48323,38 +48291,6 @@
     "scene": "bof2-boss-joker"
   },
   {
-    "id": "bof2-kiroe-boss-joker",
-    "gameId": "bof2",
-    "file": "games/bof2/docs/playing/bosses.md",
-    "section": "22321",
-    "title": "ジョーカー",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163707.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/21/165010",
-    "width": 1024,
-    "height": 768,
-    "alt": "ジョーカー (Joker) fights リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) in the hideout of his gang.",
-    "caption": "ジョーカー (Joker) fights リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) in the hideout of his gang.",
-    "version": "Japanese Game Boy Advance version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "enemies",
-      "combat"
-    ],
-    "subjects": [
-      "ジョーカー",
-      "リュウ",
-      "リンプー",
-      "ニーナ"
-    ],
-    "language": "japanese",
-    "scene": "bof2-boss-joker"
-  },
-  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48380,7 +48316,8 @@
       "リュウ",
       "ジョーカー"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-boss-joker"
   },
   {
     "id": "bof2-boss-terapin",
@@ -48417,40 +48354,6 @@
     "scene": "bof2-boss-terapin"
   },
   {
-    "id": "bof2-kiroe-boss-terapin",
-    "gameId": "bof2",
-    "file": "games/bof2/docs/playing/bosses.md",
-    "section": "22322",
-    "title": "ゴンチャロヴ",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173508.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/28/174732",
-    "width": 1024,
-    "height": 768,
-    "alt": "ゴンチャロヴ (Terapin) fights リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well of カペタン村 (Capitan).",
-    "caption": "ゴンチャロヴ (Terapin) fights リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well of カペタン村 (Capitan).",
-    "version": "Japanese Game Boy Advance version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "enemies",
-      "combat"
-    ],
-    "subjects": [
-      "ゴンチャロヴ",
-      "リュウ",
-      "リンプー",
-      "ステン",
-      "ニーナ",
-      "カペタン村"
-    ],
-    "language": "japanese",
-    "scene": "bof2-boss-terapin"
-  },
-  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48476,7 +48379,8 @@
       "リュウ",
       "ゴンチャロヴ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-boss-terapin"
   },
   {
     "id": "bof2-boss-chiroru",
@@ -48800,37 +48704,6 @@
     "scene": "bof2-boss-jworm"
   },
   {
-    "id": "bof2-kiroe-boss-jworm",
-    "gameId": "bof2",
-    "file": "games/bof2/docs/playing/bosses.md",
-    "section": "22322",
-    "title": "大ミミズ",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163256.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/15/164633",
-    "width": 1024,
-    "height": 768,
-    "alt": "大ミミズ (J-Worm) rises from the water under スイマー城 (SimaFort).",
-    "caption": "大ミミズ (J-Worm) rises from the water under スイマー城 (SimaFort).",
-    "version": "Japanese Game Boy Advance version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "enemies",
-      "combat"
-    ],
-    "subjects": [
-      "大ミミズ",
-      "リュウ",
-      "スイマー城"
-    ],
-    "language": "japanese",
-    "scene": "bof2-boss-jworm"
-  },
-  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48856,7 +48729,8 @@
       "リュウ",
       "大ミミズ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-boss-jworm"
   },
   {
     "id": "bof2-boss-groach",
@@ -48893,37 +48767,6 @@
     "scene": "bof2-boss-groach"
   },
   {
-    "id": "bof2-kiroe-boss-groach",
-    "gameId": "bof2",
-    "file": "games/bof2/docs/playing/bosses.md",
-    "section": "22322",
-    "title": "G-Roach",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163243.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/15/164633",
-    "width": 1024,
-    "height": 768,
-    "alt": "The G-Roach fights the party under スイマー城 (SimaFort).",
-    "caption": "The G-Roach fights the party under スイマー城 (SimaFort).",
-    "version": "Japanese Game Boy Advance version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "enemies",
-      "combat"
-    ],
-    "subjects": [
-      "G-Roach",
-      "リュウ",
-      "スイマー城"
-    ],
-    "language": "japanese",
-    "scene": "bof2-boss-groach"
-  },
-  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48949,7 +48792,8 @@
       "リュウ",
       "おおごきぶり"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-boss-groach"
   },
   {
     "id": "bof2-boss-goldfly",
@@ -49051,37 +48895,6 @@
     "scene": "bof2-boss-kuwadora"
   },
   {
-    "id": "bof2-kiroe-boss-kuwadora",
-    "gameId": "bof2",
-    "file": "games/bof2/docs/playing/bosses.md",
-    "section": "22322",
-    "title": "クワドラ",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163259.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/15/164633",
-    "width": 1024,
-    "height": 768,
-    "alt": "クワドラ (Kuwadora), the false prince, fights the party in スイマー城 (SimaFort).",
-    "caption": "クワドラ (Kuwadora), the false prince, fights the party in スイマー城 (SimaFort).",
-    "version": "Japanese Game Boy Advance version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "enemies",
-      "combat"
-    ],
-    "subjects": [
-      "クワドラ",
-      "リュウ",
-      "スイマー城"
-    ],
-    "language": "japanese",
-    "scene": "bof2-boss-kuwadora"
-  },
-  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -49107,7 +48920,8 @@
       "リュウ",
       "クワドラ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-boss-kuwadora"
   },
   {
     "id": "bof2-boss-trout",
@@ -50278,37 +50092,6 @@
     "scene": "bof2-boss-barubary"
   },
   {
-    "id": "bof2-kiroe-boss-barubary",
-    "gameId": "bof2",
-    "file": "games/bof2/docs/playing/bosses.md",
-    "section": "22326",
-    "title": "バルバロイ",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171515.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/11/30/215704",
-    "width": 1024,
-    "height": 768,
-    "alt": "バルバロイ (Barubary) fights リュウ (Ryu) and his friends in 無限の塔.",
-    "caption": "バルバロイ (Barubary) fights リュウ (Ryu) and his friends in 無限の塔.",
-    "version": "Japanese Game Boy Advance version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "enemies",
-      "combat"
-    ],
-    "subjects": [
-      "バルバロイ",
-      "リュウ",
-      "無限の塔"
-    ],
-    "language": "japanese",
-    "scene": "bof2-boss-barubary"
-  },
-  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -50334,7 +50117,8 @@
       "リュウ",
       "バルバロイ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-boss-barubary"
   },
   {
     "id": "bof2-boss-deathevn",
@@ -76739,32 +76523,6 @@
     "scene": "bof3-boss-gisshan"
   },
   {
-    "id": "bof3-chihaya-b1-japanese",
-    "gameId": "bof3",
-    "file": "games/bof3/docs/enemies/bosses.md",
-    "section": "31423",
-    "title": "ギシャボルゴ (Gisshan) on the PSP",
-    "kind": "screenshot",
-    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/8d/98/j/o1080081014967706849.jpg",
-    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
-    "width": 1080,
-    "height": 810,
-    "alt": "ギシャボルゴ (Gisshan), ルーファス and アービィ face the hero, ニーナ (Nina) and モモ (Momo) in the lava of ズブロ火山 (Mt. Zublo), on the PSP.",
-    "caption": "ギシャボルゴ (Gisshan), ルーファス and アービィ face the hero, ニーナ (Nina) and モモ (Momo) in the lava of ズブロ火山 (Mt. Zublo), on the PSP.",
-    "version": "Japanese PSP version; photo of the screen",
-    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses"
-    ],
-    "subjects": [
-      "ギシャボルゴ"
-    ],
-    "language": "japanese"
-  },
-  {
     "id": "bof3-boss-garr-tower",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/bosses.md",
@@ -76886,32 +76644,6 @@
     ],
     "language": "japanese",
     "scene": "bof3-boss-dragon-zombie"
-  },
-  {
-    "id": "bof3-chihaya-b2-japanese",
-    "gameId": "bof3",
-    "file": "games/bof3/docs/enemies/bosses.md",
-    "section": "31424",
-    "title": "ドラゴンゾンビ (Dragon Zombie) on the PSP",
-    "kind": "screenshot",
-    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/d3/4a/j/o1080081014967706852.jpg",
-    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
-    "width": 1080,
-    "height": 810,
-    "alt": "The hero and ガーランド (Garr) have to fight ドラゴンゾンビ (Dragon Zombie) in ダウナ鉱山 (Dauna Mine) alone, without a healer.",
-    "caption": "The hero and ガーランド (Garr) have to fight ドラゴンゾンビ (Dragon Zombie) in ダウナ鉱山 (Dauna Mine) alone, without a healer.",
-    "version": "Japanese PSP version; photo of the screen",
-    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses"
-    ],
-    "subjects": [
-      "ドラゴンゾンビ"
-    ],
-    "language": "japanese"
   },
   {
     "id": "bof3-boss-weretiger",
@@ -77676,32 +77408,6 @@
     ],
     "language": "japanese",
     "scene": "bof3-boss-dragon-lord"
-  },
-  {
-    "id": "bof3-chihaya-b4-japanese",
-    "gameId": "bof3",
-    "file": "games/bof3/docs/enemies/bosses.md",
-    "section": "31426",
-    "title": "ドラゴンロード (Dragon Lord) on the PSP",
-    "kind": "screenshot",
-    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/c7/cd/j/o1080081014967706862.jpg",
-    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
-    "width": 1080,
-    "height": 810,
-    "alt": "ドラゴンロード (Dragon Lord) in エデン (Eden) faces ガーランド (Garr), the hero and モモ (Momo), on the PSP.",
-    "caption": "ドラゴンロード (Dragon Lord) in エデン (Eden) faces ガーランド (Garr), the hero and モモ (Momo), on the PSP.",
-    "version": "Japanese PSP version; photo of the screen",
-    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses"
-    ],
-    "subjects": [
-      "ドラゴンロード"
-    ],
-    "language": "japanese"
   },
   {
     "id": "bof3-monster-p58528-7-in-31427-japanese",
@@ -98385,33 +98091,6 @@
     "scene": "bof3-journey-rei-and-teepo"
   },
   {
-    "id": "bof3-kiroe-180610-7-japanese",
-    "gameId": "bof3",
-    "file": "games/bof3/docs/story/journey-13.md",
-    "section": "33174",
-    "title": "レイ (Rei) tries to laugh",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160617.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/06/10/162057",
-    "width": 1024,
-    "height": 768,
-    "alt": "レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.",
-    "caption": "レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.",
-    "version": "Japanese PSP version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "story",
-      "characters"
-    ],
-    "subjects": [
-      "レイ"
-    ],
-    "language": "japanese"
-  },
-  {
     "id": "bof3-journey-card-a-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-13.md",
@@ -107672,7 +107351,8 @@
     "subjects": [
       "ガーランド"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-find-14-90"
   },
   {
     "id": "bof3-find-14-17",
@@ -107726,7 +107406,8 @@
     "subjects": [
       "Horseradish"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-find-14-90"
   },
   {
     "id": "bof3-find-14-91",
@@ -109463,30 +109144,30 @@
     "language": "japanese"
   },
   {
-    "id": "bof4-original-kham-battle",
+    "id": "bof4-foulu-zaurus-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",
     "section": "41200",
-    "title": "Fou-Lu's Kham encounter",
+    "title": "Fou-Lu against a Zaurus",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/b-01.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
-    "width": 1394,
-    "height": 1074,
-    "alt": "Kham is the selected enemy in Fou-Lu's early encounter.",
-    "caption": "Kham is the selected enemy in Fou-Lu's early encounter.",
-    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
-    "credit": "Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2004/4-Breath_of_Fire_IV_00193.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2004/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu hits a Zaurus for 2669 damage in the forest outside his tomb. He has 3381 HP and 364 AP.",
+    "caption": "Fou-Lu hits a Zaurus for 2669 damage in the forest outside his tomb. He has 3381 HP and 364 AP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
       "enemies",
       "combat"
     ],
     "subjects": [
       "Fou-Lu",
-      "Kham"
+      "Zaurus"
     ],
     "language": "english",
     "scene": "bof4-original-kham-battle"
@@ -109523,33 +109204,30 @@
     "scene": "bof4-original-kham-battle"
   },
   {
-    "id": "bof4-original-enemy-skill-learning",
+    "id": "bof4-skill-muffle-in-41260-english",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/learning.md",
     "section": "41260",
-    "title": "Early enemy-skill learning opportunity",
+    "title": "Muffle is learned",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/02.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
-    "width": 1394,
-    "height": 1074,
-    "alt": "An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.",
-    "caption": "An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.",
-    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
-    "credit": "Capcom: game imagery. Delldongo and Tennee: credited guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/42-Breath_of_Fire_IV_01792.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) learns マスキング (Muffle) from a サルガシラ (Saruga) on the way to シューク (Shikk).",
+    "caption": "リュウ (Ryu) learns マスキング (Muffle) from a サルガシラ (Saruga) on the way to シューク (Shikk).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
-      "enemies",
-      "abilities",
-      "combat"
+      "abilities"
     ],
     "subjects": [
-      "Eye Goo",
-      "Rest",
       "Ryu",
-      "Nina"
+      "Muffle",
+      "Saruga"
     ],
     "language": "english",
     "scene": "bof4-original-enemy-skill-learning"
@@ -109586,23 +109264,23 @@
     "scene": "bof4-original-enemy-skill-learning"
   },
   {
-    "id": "bof4-original-first-fishing-location",
+    "id": "bof4-fishing-south-desert-map",
     "gameId": "bof4",
     "file": "games/bof4/docs/fishing/index.md",
     "section": "41700",
-    "title": "South Desert fishing location",
+    "title": "South Desert with a Fish Spot",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/06.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
-    "width": 1394,
-    "height": 1074,
-    "alt": "The world map labels a Fish Spot in the South Desert.",
-    "caption": "The world map labels a Fish Spot in the South Desert.",
-    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
-    "credit": "Capcom: game imagery. Delldongo and Tennee: original guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/7-Breath_of_Fire_IV_00236.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.",
+    "caption": "Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
       "fishing",
       "world-maps",
@@ -109610,28 +109288,29 @@
     ],
     "subjects": [
       "South Desert",
-      "Fish Spot"
+      "Fish Spot",
+      "Ryu"
     ],
     "language": "english"
   },
   {
-    "id": "bof4-manillo-stamp-card",
+    "id": "bof4-manillo-full-card",
     "gameId": "bof4",
     "file": "games/bof4/docs/fishing/index.md",
     "section": "41704",
-    "title": "Manillo stamp card",
+    "title": "Full Manillo stamp card",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/manillo2.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/peche/manillo.htm",
-    "width": 300,
-    "height": 152,
-    "alt": "A Manillo Shop card has twenty numbered stamp spaces, with a stamp in the first position.",
-    "caption": "The stamp card has twenty numbered spaces. Stamps and completed cards use different units from fish-record points.",
-    "version": "RPG Soluce PAL guide image; exact capture build unidentified",
-    "credit": "Capcom (game image); Delldongo and Tennee (guide); RPG Soluce (publication), Ikoula (hosting credit). Capturer not named.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/5-Breath_of_Fire_IV_02220.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/",
+    "width": 640,
+    "height": 480,
+    "alt": "The first stamp card of the Manillo Shop is full, with all twenty stamps.",
+    "caption": "The first stamp card of the Manillo Shop is full, with all twenty stamps.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
       "fishing",
       "shops"
@@ -109701,32 +109380,34 @@
     "language": "none"
   },
   {
-    "id": "bof4-original-ammonia-pickup",
+    "id": "bof4-find-ammonia-cliff",
     "gameId": "bof4",
     "file": "games/bof4/docs/items/index.md",
     "section": "41400",
-    "title": "Ammonia bag pickup near Cliff",
+    "title": "Ammonia at Cliff",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/03.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
-    "width": 1394,
-    "height": 1074,
-    "alt": "The guide identifies this bag pickup near Cliff as Ammonia.",
-    "caption": "The guide identifies this bag pickup near Cliff as Ammonia.",
-    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
-    "credit": "Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/8-Breath_of_Fire_IV_00139.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu and Nina find Ammonia in a bag on a ledge at Cliff. It revives a fallen member.",
+    "caption": "Ryu and Nina find Ammonia in a bag on a ledge at Cliff. It revives a fallen member.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
       "items",
       "locations"
     ],
     "subjects": [
       "Ammonia",
-      "Cliff"
+      "Cliff",
+      "Ryu",
+      "Nina"
     ],
-    "language": "none"
+    "language": "english"
   },
   {
     "id": "bof4-journey-north-desert-map-in-40990-japanese",
@@ -109755,64 +109436,37 @@
       "大砂漠北部",
       "がけ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-north-desert-map-in-40990"
   },
   {
-    "id": "bof4-original-foulu-introduction",
+    "id": "bof4-journey-north-desert-map-in-40990-english",
     "gameId": "bof4",
     "file": "games/bof4/docs/maps/index.md",
     "section": "40990",
-    "title": "Fou-Lu at the Tomb entrance",
+    "title": "North Desert on the world map",
     "kind": "screenshot",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/04.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm",
-    "width": 1394,
-    "height": 1074,
-    "alt": "Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.",
-    "caption": "Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.",
-    "version": "RPG Soluce PAL guide image; exact capture revision unverified",
-    "credit": "Capcom: game imagery. Delldongo and Tennee: guide creators. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named.",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/60-Breath_of_Fire_IV_00060.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2001/",
+    "width": 640,
+    "height": 480,
+    "alt": "The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.",
+    "caption": "The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
+    "verifiedOn": "2027-01-01",
     "topics": [
-      "characters",
-      "world-maps",
-      "locations"
+      "story",
+      "characters"
     ],
     "subjects": [
-      "Fou-Lu",
-      "Tomb",
-      "Zhinga Mts."
+      "North Desert",
+      "Cliff"
     ],
-    "language": "english"
-  },
-  {
-    "id": "bof4-player-world-map",
-    "gameId": "bof4",
-    "file": "games/bof4/docs/maps/index.md",
-    "section": "40990",
-    "title": "World routes and places",
-    "kind": "guide-map",
-    "imageUrl": "https://www.rpgsoluce.com/soluces/ps1/bof4/images/map.jpg",
-    "sourcePage": "https://www.rpgsoluce.com/soluces/ps1/bof4/carte/",
-    "width": 2718,
-    "height": 2924,
-    "alt": "A player guide map labels places, routes and points of interest across the world.",
-    "caption": "The guide map brings places and connecting routes together. Open the full image to read the small labels.",
-    "version": "RPG Soluce PAL guide context; individual map revision unidentified",
-    "credit": "Capcom (game map imagery); Delldongo and Tennee (guide); RPG Soluce (publication). Individual map assembly and annotation credit not identified.",
-    "topics": [
-      "world-maps",
-      "locations"
-    ],
-    "subjects": [
-      "World routes"
-    ],
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-north-desert-map-in-40990"
   },
   {
     "id": "bof4-yorae-battle-hud",

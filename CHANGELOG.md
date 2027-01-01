@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.145 - 2027-01-01
+
+- Replaced eight pictures from RPG Soluce with pictures of the same subjects from other sources. Its large world map of Breath of Fire IV is now a link.
+- Removed eleven pictures that showed the same scene twice in the same language, in the boss lists of II and III and in the story of III. The clearer picture stays.
+
 ## 0.3.144 - 2027-01-01
 
 - A link to a picture in the other language now shows only that picture, not both versions of the same moment.

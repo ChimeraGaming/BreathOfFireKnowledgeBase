@@ -2,13 +2,13 @@
 
 This chapter records selected USA SNES battle-work fields and original-bug research, plus a separately scoped European GBA mod. It is not a complete damage, AI or status reference.
 
-<!-- illustration:bof2-original-baba-battle -->
-![Ryu faces Baba in TagWoods.](https://www.rpgsoluce.com/soluces/snes/bof2/images/09.jpg)
+<!-- illustration:bof2-boss-baba-in-21200-english -->
+![Baba fights Ryu in the woods near Coursair.](https://lparchive.org/Breath-of-Fire-II/Update%2008/36-Breath_of_Fire_II_%28USA%29032.png)
 
-*Ryu faces Baba in TagWoods.*
+*Baba fights Ryu in the woods near Coursair.*
 
-RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo: credited original guide author. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/snes/bof2/cheminement/chapitre-2.htm).
-<!-- /illustration:bof2-original-baba-battle -->
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2008/).
+<!-- /illustration:bof2-boss-baba-in-21200-english -->
 
 <!-- illustration:bof2-kiroe-baba-battle -->
 ![ババデル (Baba) raises his weapon against リュウ (Ryu) in the same woods.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240715/20240715152654.jpg)

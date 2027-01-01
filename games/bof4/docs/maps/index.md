@@ -78,7 +78,7 @@ The editing implementation is inherited from plaught-armor. It is not a separate
 
 ## [40990] World-map views
 
-The PAL player guide includes a [world map](https://www.rpgsoluce.com/soluces/ps1/bof4/carte/) with named places and connecting routes. Its opening walkthrough also shows Fou-Lu selecting the Tomb entrance in Zhinga Mts. These views help locate the places discussed in the guide.
+The PAL player guide has a large [world map](https://www.rpgsoluce.com/soluces/ps1/bof4/carte/) with the names of the places and the roads between them. Open the link to see it. Its [opening walkthrough](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm) also shows Fou-Lu at the Tomb on the map of Zhinga Mts.
 
 <!-- illustration:bof4-journey-north-desert-map-in-40990-japanese -->
 ![The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_F9Db6NMqUuiTAsXCNc8lncEOzQCSEyW6zsB7P-vt_TgauNAQBGhp8mcAnkLMIdJInhlO9ZyEYVP5u7JSakynjsDd2QK6FCK1DQNubXJ9F-D7juNNz_4LSSgrlBPCyAPCuOkDN_UjhnTZ/s640/BoF4-005.jpg)
@@ -88,21 +88,13 @@ The PAL player guide includes a [world map](https://www.rpgsoluce.com/soluces/ps
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html).
 <!-- /illustration:bof4-journey-north-desert-map-in-40990-japanese -->
 
-<!-- illustration:bof4-original-foulu-introduction -->
-![Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/04.jpg)
+<!-- illustration:bof4-journey-north-desert-map-in-40990-english -->
+![The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.](https://lparchive.org/Breath-of-Fire-IV/Update%2001/60-Breath_of_Fire_IV_00060.jpg)
 
-*Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.*
+*The world map of North Desert at the start. Nina stands at the crash, and the road leads to Cliff.*
 
-RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide creators. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
-<!-- /illustration:bof4-original-foulu-introduction -->
-
-<!-- illustration:bof4-player-world-map -->
-![A player guide map labels places, routes and points of interest across the world.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/map.jpg)
-
-*The guide map brings places and connecting routes together. Open the full image to read the small labels.*
-
-RPG Soluce PAL guide context; individual map revision unidentified. Capcom (game map imagery); Delldongo and Tennee (guide); RPG Soluce (publication). Individual map assembly and annotation credit not identified. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/carte/).
-<!-- /illustration:bof4-player-world-map -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2001/).
+<!-- /illustration:bof4-journey-north-desert-map-in-40990-english -->
 
 <!-- illustration:bof4-rpgfan-pier-compass -->
 ![Ryu stands on a wooden pier with Ershin and Scias. The compass is marked 360°. The gallery does not name the place.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0240.jpg)

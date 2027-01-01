@@ -77,14 +77,6 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2009/).
 <!-- /illustration:bof2-boss-katt -->
 
-<!-- illustration:bof2-kiroe-boss-katt -->
-![リンプー (Katt) fights リュウ (Ryu) on the stage in コルセア (Coursair).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240715/20240715152646.jpg)
-
-*リンプー (Katt) fights リュウ (Ryu) on the stage in コルセア (Coursair).*
-
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/15/165457).
-<!-- /illustration:bof2-kiroe-boss-katt -->
-
 <!-- illustration:bof2-pu2014-29324-10-japanese -->
 ![リンプー (Katt) strikes a つうこん (critical hit) at リュウ (Ryu) on the stage in コルセア (Coursair).](https://stat.ameba.jp/user_images/20140923/13/pu2014/34/9e/p/o0360024013075613162.png)
 
@@ -117,14 +109,6 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2013/).
 <!-- /illustration:bof2-boss-joker -->
 
-<!-- illustration:bof2-kiroe-boss-joker -->
-![ジョーカー (Joker) fights リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) in the hideout of his gang.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163707.jpg)
-
-*ジョーカー (Joker) fights リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) in the hideout of his gang.*
-
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/21/165010).
-<!-- /illustration:bof2-kiroe-boss-joker -->
-
 <!-- illustration:bof2-pu2014-21219-04-japanese -->
 ![The battle calls him ジョーカーさま, "Lord Joker". リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) fight him in his hideout.](https://stat.ameba.jp/user_images/20140923/16/pu2014/cb/ab/p/o0360024013075774934.png)
 
@@ -153,14 +137,6 @@ Two of these fights limit the party. Wildcat takes away the equipment, and the v
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2017/).
 <!-- /illustration:bof2-boss-terapin -->
-
-<!-- illustration:bof2-kiroe-boss-terapin -->
-![ゴンチャロヴ (Terapin) fights リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well of カペタン村 (Capitan).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173508.jpg)
-
-*ゴンチャロヴ (Terapin) fights リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well of カペタン村 (Capitan).*
-
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/28/174732).
-<!-- /illustration:bof2-kiroe-boss-terapin -->
 
 <!-- illustration:bof2-pu2014-87544-00-japanese -->
 ![ゴンチャロヴ (Terapin) uses ほのおのいき (fire breath) in the well of カペタン村 (Capitan) on リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina).](https://stat.ameba.jp/user_images/20140923/16/pu2014/00/c0/p/o0360024013075776261.png)
@@ -250,14 +226,6 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2032/).
 <!-- /illustration:bof2-boss-jworm -->
 
-<!-- illustration:bof2-kiroe-boss-jworm -->
-![大ミミズ (J-Worm) rises from the water under スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163256.jpg)
-
-*大ミミズ (J-Worm) rises from the water under スイマー城 (SimaFort).*
-
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
-<!-- /illustration:bof2-kiroe-boss-jworm -->
-
 <!-- illustration:bof2-pu2014-48489-05-japanese -->
 ![大ミミズ (J-Worm) has put ランド (Rand) to sleep and beaten ステン (Sten) under スイマー城 (SimaFort). リュウ (Ryu) uses a やくそう (Herb).](https://stat.ameba.jp/user_images/20140927/08/pu2014/71/d5/p/o0360024013079520232.png)
 
@@ -273,14 +241,6 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2032/).
 <!-- /illustration:bof2-boss-groach -->
-
-<!-- illustration:bof2-kiroe-boss-groach -->
-![The G-Roach fights the party under スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163243.jpg)
-
-*The G-Roach fights the party under スイマー城 (SimaFort).*
-
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
-<!-- /illustration:bof2-kiroe-boss-groach -->
 
 <!-- illustration:bof2-pu2014-48489-07-japanese -->
 ![A hit with a fire weapon takes 224 HP from the G-Roach under スイマー城 (SimaFort). リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) fight it.](https://stat.ameba.jp/user_images/20140927/08/pu2014/0c/3c/p/o0360024013079520231.png)
@@ -313,14 +273,6 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 <!-- /illustration:bof2-boss-kuwadora -->
-
-<!-- illustration:bof2-kiroe-boss-kuwadora -->
-![クワドラ (Kuwadora), the false prince, fights the party in スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163259.jpg)
-
-*クワドラ (Kuwadora), the false prince, fights the party in スイマー城 (SimaFort).*
-
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
-<!-- /illustration:bof2-kiroe-boss-kuwadora -->
 
 <!-- illustration:bof2-pu2014-48489-12-japanese -->
 ![クワドラ (Kuwadora) breathes at リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) under スイマー城 (SimaFort).](https://stat.ameba.jp/user_images/20140927/08/pu2014/64/e0/p/o0360024013079522391.png)
@@ -683,14 +635,6 @@ Barubary can be fought together or by Ryu alone. Alone, Ryu starts with full HP 
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
 <!-- /illustration:bof2-boss-barubary -->
-
-<!-- illustration:bof2-kiroe-boss-barubary -->
-![バルバロイ (Barubary) fights リュウ (Ryu) and his friends in 無限の塔.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171515.jpg)
-
-*バルバロイ (Barubary) fights リュウ (Ryu) and his friends in 無限の塔.*
-
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/11/30/215704).
-<!-- /illustration:bof2-kiroe-boss-barubary -->
 
 <!-- illustration:bof2-pu2014-49200-04-japanese -->
 ![Thunder hits ボッシュ (Bow) in the fight against バルバロイ (Barubary). リュウ (Ryu), アスパー (Spar) and ニーナ (Nina) fight beside him.](https://stat.ameba.jp/user_images/20141011/15/pu2014/2e/71/p/o0360024013094409683.png)

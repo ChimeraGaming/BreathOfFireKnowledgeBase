@@ -2,13 +2,13 @@
 
 All ordinary monsters are listed on [Monsters](monsters.md) all skills on [All skills](skills.md), all magic on [All magic](magic.md) and the members on [Characters](characters.md). This overview covers existing US PlayStation combo research. Further references cover [Guard and KO recovery](recovery.md), [skill learning](learning.md), [combo state and substitution](combos.md), [healing amounts and dragon state](healing.md), [accuracy, dodge and critical hits](hits-and-criticals.md), [battle state and enemy decisions](decisions.md), and [dragon HP records and selection](../dragons/index.md).
 
-<!-- illustration:bof4-original-kham-battle -->
-![Kham is the selected enemy in Fou-Lu's early encounter.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/b-01.jpg)
+<!-- illustration:bof4-foulu-zaurus-battle -->
+![Fou-Lu hits a Zaurus for 2669 damage in the forest outside his tomb. He has 3381 HP and 364 AP.](https://lparchive.org/Breath-of-Fire-IV/Update%2004/4-Breath_of_Fire_IV_00193.jpg)
 
-*Kham is the selected enemy in Fou-Lu's early encounter.*
+*Fou-Lu hits a Zaurus for 2669 damage in the forest outside his tomb. He has 3381 HP and 364 AP.*
 
-RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
-<!-- /illustration:bof4-original-kham-battle -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
+<!-- /illustration:bof4-foulu-zaurus-battle -->
 
 <!-- illustration:bof4-pu2014-foulu-battle -->
 ![リュウ (Ryu) faces フォウル (Fou-Lu) alone. The source calls it the first battle, which ends after his エバーホワイト in the fifth turn.](https://stat.ameba.jp/user_images/20170103/15/pu2014/23/83/g/o0624035213836898334.gif)

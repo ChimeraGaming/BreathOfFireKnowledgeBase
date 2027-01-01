@@ -322,14 +322,6 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2023/).
 <!-- /illustration:bof3-journey-rei-and-teepo -->
 
-<!-- illustration:bof3-kiroe-180610-7-japanese -->
-![レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160617.jpg)
-
-*レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.*
-
-Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/06/10/162057).
-<!-- /illustration:bof3-kiroe-180610-7-japanese -->
-
 <!-- illustration:bof3-journey-card-a-japanese -->
 ![In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325)
 

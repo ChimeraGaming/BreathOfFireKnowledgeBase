@@ -410,14 +410,6 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-botaoka-boss-gisshan -->
 
-<!-- illustration:bof3-chihaya-b1-japanese -->
-![ギシャボルゴ (Gisshan), ルーファス and アービィ face the hero, ニーナ (Nina) and モモ (Momo) in the lava of ズブロ火山 (Mt. Zublo), on the PSP.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/8d/98/j/o1080081014967706849.jpg)
-
-*ギシャボルゴ (Gisshan), ルーファス and アービィ face the hero, ニーナ (Nina) and モモ (Momo) in the lava of ズブロ火山 (Mt. Zublo), on the PSP.*
-
-Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
-<!-- /illustration:bof3-chihaya-b1-japanese -->
-
 <!-- illustration:bof3-boss-garr-tower -->
 ![Garr attacks Ryu, who has turned into a dragon, beside the stone monuments under Angel Tower.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt5PagXVwyBCxIE27RN2KhAS4sXlEsixBJhPcVEISw3OWzjHgia-EASuf4I_ixGbduXLKDw2Rb-gkTeIjH72QK-hp8y8d1jfYREPfWJpV7VOWSw-MVeufWElA7GZ6smm5OZRkplLD_HAaQvfXiWEMxDjLUmE4HdcMX3X0BVqLDzB_NZNZPD5JeJKxj/s1440/ULES00193_00523.jpg)
 
@@ -465,14 +457,6 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-botaoka-boss-dragon-zombie -->
-
-<!-- illustration:bof3-chihaya-b2-japanese -->
-![The hero and ガーランド (Garr) have to fight ドラゴンゾンビ (Dragon Zombie) in ダウナ鉱山 (Dauna Mine) alone, without a healer.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/d3/4a/j/o1080081014967706852.jpg)
-
-*The hero and ガーランド (Garr) have to fight ドラゴンゾンビ (Dragon Zombie) in ダウナ鉱山 (Dauna Mine) alone, without a healer.*
-
-Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
-<!-- /illustration:bof3-chihaya-b2-japanese -->
 
 <!-- illustration:bof3-boss-weretiger -->
 ![The Weretiger stands before Ryu and Garr on Ogre Road.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKlaBOOYtjjlClWA57yxraHSk41Bv7iBCoN-HRyDVPRJA8tuqxIHhgxfY1cNm-hMAY9R6fefT397wWQgQJH7NPGZiDKixSSfNxW2BnWYR2NSfEJmbge3xj3C6D0EWWNgsIInpj3mZQtGoqop-ZshIW7HCkuuFt19o-bz9jOyE6Ray1JijhtVjGHZj4/s1440/ULES00193_00572.jpg)
@@ -693,14 +677,6 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-botaoka-boss-dragon-lord -->
-
-<!-- illustration:bof3-chihaya-b4-japanese -->
-![ドラゴンロード (Dragon Lord) in エデン (Eden) faces ガーランド (Garr), the hero and モモ (Momo), on the PSP.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/c7/cd/j/o1080081014967706862.jpg)
-
-*ドラゴンロード (Dragon Lord) in エデン (Eden) faces ガーランド (Garr), the hero and モモ (Momo), on the PSP.*
-
-Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
-<!-- /illustration:bof3-chihaya-b4-japanese -->
 
 <!-- illustration:bof3-chihaya-b11-japanese -->
 ![ミリア (Myria), the last boss, stretches out her wings over モモ (Momo), the hero and ガーランド (Garr), on the PSP.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/b1/31/j/o1080081014967706897.jpg)

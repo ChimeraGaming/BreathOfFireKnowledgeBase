@@ -2,13 +2,13 @@
 
 Red Herring's annotated learning instructions and plaught-armor's US PlayStation research describe the roll, its record fields and the shared skill pool. They also disagree about a full learner's slots. The arithmetic below preserves those boundaries rather than treating the optional port enhancement as retail behavior.
 
-<!-- illustration:bof4-original-enemy-skill-learning -->
-![An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/02.jpg)
+<!-- illustration:bof4-skill-muffle-in-41260-english -->
+![リュウ (Ryu) learns マスキング (Muffle) from a サルガシラ (Saruga) on the way to シューク (Shikk).](https://lparchive.org/Breath-of-Fire-IV/Update%2034/42-Breath_of_Fire_IV_01792.jpg)
 
-*An Eye Goo uses Rest in the opening route. The guide discusses enemy-skill learning here.*
+*リュウ (Ryu) learns マスキング (Muffle) from a サルガシラ (Saruga) on the way to シューク (Shikk).*
 
-RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: credited guide creators. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
-<!-- /illustration:bof4-original-enemy-skill-learning -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-skill-muffle-in-41260-english -->
 
 <!-- illustration:bof4-pu2014-shadow-walk -->
 ![The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.](https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg)

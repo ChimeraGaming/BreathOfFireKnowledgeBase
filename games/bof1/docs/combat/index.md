@@ -2,13 +2,13 @@
 
 Selected USA SNES table consumers and GBA comparison points. These source notes explain how existing projects read enemy data; they do not replace a complete combat or damage guide.
 
-<!-- illustration:bof1-original-frog-battle -->
-![The Frog encounter as illustrated in the Camlon walkthrough.](https://www.rpgsoluce.com/soluces/snes/bof/images/03.jpg)
+<!-- illustration:bof1-boss-frog-in-11200-english -->
+![The Frog fights Ryu in Camlon Castle.](https://lparchive.org/Breath-of-Fire/Update%2002/49-044.png)
 
-*The Frog encounter as illustrated in the Camlon walkthrough.*
+*The Frog fights Ryu in Camlon Castle.*
 
-Guide image filed under SNES and labeled PAL; capture edition unverified. Capcom: game imagery. Delldongo: credited guide creator. RPG Soluce: publication; Ikoula: hosting credit. Individual screenshot capturer unstated. [Source](https://www.rpgsoluce.com/soluces/snes/bof/cheminement/chapitre-1.htm).
-<!-- /illustration:bof1-original-frog-battle -->
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
+<!-- /illustration:bof1-boss-frog-in-11200-english -->
 
 <!-- illustration:bof1-poppo-frog-battle -->
 ![The Frog is named ブリーブ on the Japanese battle screen.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0a85725251a17c435fc28bc933127020.png)

@@ -2,13 +2,13 @@
 
 plaught-armor's USA PlayStation notes at `8906ac0` trace the junk smith's input, recipe and delivery routines. Red Herring's separate USA notes locate two armor-trigger consumers. These are source references, not a tested recipe or regional compatibility list.
 
-<!-- illustration:bof4-original-ammonia-pickup -->
-![The guide identifies this bag pickup near Cliff as Ammonia.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/03.jpg)
+<!-- illustration:bof4-find-ammonia-cliff -->
+![Ryu and Nina find Ammonia in a bag on a ledge at Cliff. It revives a fallen member.](https://lparchive.org/Breath-of-Fire-IV/Update%2003/8-Breath_of_Fire_IV_00139.jpg)
 
-*The guide identifies this bag pickup near Cliff as Ammonia.*
+*Ryu and Nina find Ammonia in a bag on a ledge at Cliff. It revives a fallen member.*
 
-RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Capturer not named. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
-<!-- /illustration:bof4-original-ammonia-pickup -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
+<!-- /illustration:bof4-find-ammonia-cliff -->
 
 <!-- illustration:bof4-rpgfan-battle-equip -->
 ![Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif)
