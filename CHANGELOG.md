@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.72 - 2027-01-01
+
+- Added the fifth part of the journey of III: the Checkpoint, Rhapala, the training and the duel of Beyd, Gazer in the Lighthouse, the faeries and the Dolphin.
+- It has 54 pictures, 27 scenes in Japanese and English each.
+
 ## 0.3.71 - 2027-01-01
 
 - Added the fourth part of the journey of III: the betrayal by Palet, the Contest of Champions, Garr, the fight with Stallion, the return to Wyndia and Nina running away from home.

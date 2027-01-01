@@ -468,4 +468,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 At 関所 (Checkpoint) the guards recognize her, but ガーランド calls her his daughter. On the long bridge he says why he let her come: リュウ has used his power to protect her. ニーナ wants to become strong enough that he does not have to. The way leads on to ラパラ (Rhapala). [diary day 7](https://labyrinthwalk.no-mania.com/Entry/762/), [diary entry of 2017-09-20](https://kiroe.hatenablog.com/entry/2017/09/20/150833), [diary part 1](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [playthrough part 11](https://lparchive.org/Breath-of-Fire-III/Update%2011/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 5](journey-5.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

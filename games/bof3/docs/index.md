@@ -29,6 +29,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [The journey, part 2](story/journey-2.md) | McNeil Manor, the burning house, Mt. Myrneg, Wyndia and Nina |
 | [The journey, part 3](story/journey-3.md) | The flight from Genmel, the lift of Mt. Boumore, Momo and her tower, the Plant and Peco |
 | [The journey, part 4](story/journey-4.md) | The Contest of Champions, Garr, Stallion, the return to Wyndia and Nina running away |
+| [The journey, part 5](story/journey-5.md) | The Checkpoint, Rhapala, the training of Beyd, the Lighthouse and the Dolphin |
 
 Use the search field to find a section number such as `31800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
 
