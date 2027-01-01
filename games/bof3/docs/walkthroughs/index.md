@@ -45,6 +45,7 @@ Guide scope matters: confirm platform, localization, optional-content coverage, 
 | Subject | Available reference |
 | --- | --- |
 | Masters, genes, dragon forms and shops | [Playing Breath of Fire III](playing.md): where to find each one, with pictures |
+| Puzzles, passwords and hidden ways | [Puzzles and hidden ways](puzzles.md): solutions in the order of the story, with pictures |
 | Training, quick levels and rare items | [Training and rare items](training.md): a plan of masters for each hero, with pictures |
 | Character growth and lessons | [Masters](../masters/index.md): growth modifiers, lesson levels, recruitment checkpoints and source conflicts |
 | Ryu's transformations | [Dragon transformations](../dragons/index.md): gene identifiers, attributed AP costs and named combinations |

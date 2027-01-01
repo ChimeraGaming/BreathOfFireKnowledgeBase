@@ -79710,6 +79710,614 @@
     "scene": "bof3-play-infinity"
   },
   {
+    "id": "bof3-almar-colony-window-to-jump-through",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Colony Window To Jump Through",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Colony%20Window%20To%20Jump%20Through.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 974,
+    "height": 729,
+    "alt": "Ryu, Garr and Momo above the round window of the Colony.",
+    "caption": "Ryu, Garr and Momo above the round window of the Colony.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Ryu",
+      "Garr",
+      "Momo",
+      "Colony"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-relay-point-a-platform-puzzle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Relay Point A Platform Puzzle",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Relay%20Point%20A%20Platform%20Puzzle.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 974,
+    "height": 728,
+    "alt": "The platforms in Relay Point A. The red arrows show where to push the first two.",
+    "caption": "The platforms in Relay Point A. The red arrows show where to push the first two.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Momo",
+      "Nina",
+      "Ryu",
+      "Relay Point A"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-factory-3-switchs-room",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Factory 3 Switchs Room",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Factory%203%20Switchs%20Room.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 974,
+    "height": 733,
+    "alt": "The room with three switches in the Factory, with Garr and Nina. Current runs through the lines on the floor.",
+    "caption": "The room with three switches in the Factory, with Garr and Nina. Current runs through the lines on the floor.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Garr",
+      "Nina",
+      "Factory"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-factory-workbot-puzzle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Factory Workbot Puzzle",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Factory%20Workbot%20Puzzle.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 974,
+    "height": 729,
+    "alt": "Ryu at the control panel in the Factory. The round Workbot at the top left moves with him.",
+    "caption": "Ryu at the control panel in the Factory. The round Workbot at the top left moves with him.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Ryu",
+      "Workbot",
+      "Factory"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-desert-navigation",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Desert Navigation",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Desert%20Navigation.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 970,
+    "height": 728,
+    "alt": "Ryu in the Desert of Death at night, between the North Star on the left and the Fake North Star on the right.",
+    "caption": "Ryu in the Desert of Death at night, between the North Star on the left and the Fake North Star on the right.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Ryu",
+      "Desert of Death"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-caer-xhan-emergency-mode",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Caer Xhan Emergency Mode",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Caer%20Xhan%20Emergency%20Mode.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 975,
+    "height": 728,
+    "alt": "Garr, Ryu and Nina at the computer in Caer Xhan that turns off the emergency mode.",
+    "caption": "Garr, Ryu and Nina at the computer in Caer Xhan that turns off the emergency mode.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Nina",
+      "Caer Xhan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-myria-station-laboratory",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Myria Station Laboratory",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Myria%20Station%20Laboratory.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 974,
+    "height": 728,
+    "alt": "Garr, Ryu and Nina beside the room with the electric floor in the Laboratory of Station Myria.",
+    "caption": "Garr, Ryu and Nina beside the room with the electric floor in the Laboratory of Station Myria.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Nina",
+      "Station Myria"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-myria-orbital-station-door-to-final-boss",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "Myria Orbital Station Door To Final Boss",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Myria%20Orbital%20Station%20Door%20To%20Final%20Boss.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/",
+    "width": 973,
+    "height": 727,
+    "alt": "Ryu and Rei at the door with security level A in Station Myria. It opens with Card Key A.",
+    "caption": "Ryu and Rei at the door with security level A in Station Myria. It opens with Card Key A.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Ryu",
+      "Rei",
+      "Station Myria"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-dauna-mine-switches",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32562",
+    "title": "Dauna Mine Switches",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Dauna%20Mine%20Switches.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/",
+    "width": 973,
+    "height": 730,
+    "alt": "Garr and Ryu between the two switches beside the rails of Dauna Mine.",
+    "caption": "Garr and Ryu between the two switches beside the rails of Dauna Mine.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Dauna Mine"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-underground-lab-entrance",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32562",
+    "title": "Underground Lab Entrance",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Underground%20Lab%20Entrance.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/",
+    "width": 974,
+    "height": 730,
+    "alt": "The furnace of the Plant with the hole that Momo has shot into it. She wants to look inside.",
+    "caption": "The furnace of the Plant with the hole that Momo has shot into it. She wants to look inside.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Momo",
+      "Garr",
+      "Plant"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-computer-3-password",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32562",
+    "title": "Computer 3 Password",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Computer%203%20Password.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/",
+    "width": 975,
+    "height": 730,
+    "alt": "The note behind the duct under the Plant names Project AA, the password for computer 3.",
+    "caption": "The note behind the duct under the Plant names Project AA, the password for computer 3.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Plant",
+      "Project AA"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-steel-beach-rope-pulling",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32562",
+    "title": "Steel Beach Rope Pulling",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Steel%20Beach%20Rope%20Pulling.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/",
+    "width": 975,
+    "height": 732,
+    "alt": "At Steel Beach the foreman tells Garr to pull the rope together with him.",
+    "caption": "At Steel Beach the foreman tells Garr to pull the rope together with him.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "characters"
+    ],
+    "subjects": [
+      "Garr",
+      "Foreman",
+      "Steel Beach"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-legendary-mariner-location",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32562",
+    "title": "Legendary Mariner Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Legendary%20Mariner%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/",
+    "width": 974,
+    "height": 729,
+    "alt": "The ship at the ? mark near two small islands and a lone house, east of Parch.",
+    "caption": "The ship at the ? mark near two small islands and a lone house, east of Parch.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Legendary Mariner",
+      "Ship"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-the-black-ship-crane-crate-puzzle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32562",
+    "title": "The Black Ship Crane Crate Puzzle",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/The%20Black%20Ship%20Crane%20Crate%20Puzzle.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/",
+    "width": 974,
+    "height": 730,
+    "alt": "Three crates form a bridge in the Black Ship. Garr, Ryu and Nina stand at its end.",
+    "caption": "Three crates form a bridge in the Black Ship. Garr, Ryu and Nina stand at its end.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Nina",
+      "Black Ship"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-wyndia-catacombs-tombstone",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Wyndia Catacombs Tombstone",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Wyndia%20Catacombs%20Tombstone.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/",
+    "width": 974,
+    "height": 727,
+    "alt": "Nina and Ryu at the gravestone in the Wyndia Catacombs where the words are entered.",
+    "caption": "Nina and Ryu at the gravestone in the Wyndia Catacombs where the words are entered.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Wyndia Catacombs"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-momo-tower-block-puzzle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Momo Tower Block Puzzle",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Momo%20Tower%20Block%20Puzzle.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/",
+    "width": 948,
+    "height": 670,
+    "alt": "The room with the colored blocks in the Tower of Momo. The guide marks the second and the fourth block.",
+    "caption": "The room with the colored blocks in the Tower of Momo. The guide marks the second and the fourth block.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Momo",
+      "Nina",
+      "Momo's Tower"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-plant-conveyor-belt-switch",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Plant Conveyor Belt Switch",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Plant%20Conveyor%20Belt%20Switch.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/",
+    "width": 976,
+    "height": 727,
+    "alt": "The switch at the Plant that turns the conveyor belt around. Ryu, Nina and Momo stand beside it.",
+    "caption": "The switch at the Plant that turns the conveyor belt around. Ryu, Nina and Momo stand beside it.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Momo",
+      "Plant"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-honey-in-wyndia-castle-basement",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Honey In Wyndia Castle Basement",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Honey%20In%20Wyndia%20Castle%20Basement.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/",
+    "width": 974,
+    "height": 728,
+    "alt": "Nina in the cellar under the kitchen of Wyndia Castle. Honey hides beside the crates at the right.",
+    "caption": "Nina in the cellar under the kitchen of Wyndia Castle. Honey hides beside the crates at the right.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Honey",
+      "Wyndia Castle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-lighthouse-timing-puzzle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Lighthouse Timing Puzzle",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Lighthouse%20Timing%20Puzzle.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/",
+    "width": 973,
+    "height": 730,
+    "alt": "The main valve in the Lighthouse. The guide circles the mark at the top of the green screen.",
+    "caption": "The main valve in the Lighthouse. The guide circles the mark at the top of the green screen.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "Ryu",
+      "Garr",
+      "Lighthouse"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-momo-destroyable-wall",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Momo Destroyable Wall",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Momo%20Destroyable%20Wall.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/",
+    "width": 225,
+    "height": 310,
+    "alt": "The cracked wall in Angel Tower before Momo shoots at it.",
+    "caption": "The cracked wall in Angel Tower before Momo shoots at it.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Angel Tower"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-momo-destroyed-wall",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Momo Destroyed Wall",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Momo%20Destroyed%20Wall.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/",
+    "width": 270,
+    "height": 325,
+    "alt": "The same wall in Angel Tower after the shot. Momo stands beside the hole.",
+    "caption": "The same wall in Angel Tower after the shot. Momo stands beside the hole.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Momo",
+      "Angel Tower"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof3-almar-reverse-gene-eastern-wyndia-map-location",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",

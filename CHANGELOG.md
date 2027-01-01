@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.157 - 2027-01-01
+
+- Breath of Fire III: a new page with solutions for the puzzles in the order of the story, from the tombstones under Wyndia to the last door of Station Myria, with 21 English pictures.
+
 ## 0.3.156 - 2027-01-01
 
 - Breath of Fire: where to go on the world map in the first part of the game, with thirteen English pictures, and three things that are easy to miss early on.
