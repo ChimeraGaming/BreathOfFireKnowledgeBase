@@ -2214,5 +2214,162 @@
     "evidence": [
       "https://retronauts.com/article/1772/retronauts-episode-395-breath-of-fire-iii-iv"
     ]
+  },
+  {
+    "id": "bof3-labyrinth-diary",
+    "name": "ブレスオブファイアⅢを今更プレイ 1日目 「この物語を竜に捧ぐ」 (play diary, day 1 of 28)",
+    "author": "SNG; 今日も迷宮を往く",
+    "originalUrl": "https://labyrinthwalk.no-mania.com/Entry/742/",
+    "canonicalUrl": "https://labyrinthwalk.no-mania.com/Entry/742/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "A Japanese play diary in 28 parts, from the opening to the ending, with photos of the screen. It names treasure, genes and boss tactics along the way.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2013-01-07",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://labyrinthwalk.no-mania.com/Entry/742/",
+    "limitations": [
+      "Parts of the diary were read while matching pictures, not every entry in full.",
+      "lastUpdate is the publication date of day 1."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://labyrinthwalk.no-mania.com/Entry/742/"
+    ]
+  },
+  {
+    "id": "bof3-kiroe-diary",
+    "name": "ブレスオブファイア3プレイ日記 (play diary)",
+    "author": "kiroe; きろえつれづれ",
+    "originalUrl": "https://kiroe.hatenablog.com/entry/2017/07/23/213809",
+    "canonicalUrl": "https://kiroe.hatenablog.com/entry/2017/07/23/213809",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "The first entry of a Japanese play diary. It is a short personal account of starting the game again.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2017-07-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kiroe.hatenablog.com/entry/2017/07/23/213809",
+    "limitations": [
+      "Only the first entry was read.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://kiroe.hatenablog.com/entry/2017/07/23/213809"
+    ]
+  },
+  {
+    "id": "bof3-pu2014-fishing",
+    "name": "BOF3_釣り攻略 (fishing guide)",
+    "author": "ぷ (blog author)",
+    "originalUrl": "https://ameblo.jp/pu2014/entry-11911414121.html",
+    "canonicalUrl": "https://ameblo.jp/pu2014/entry-11911414121.html",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "A Japanese guide to catching only the fish you need. It plans for ギョド, ハオチー and the マニーロ trades, area by area.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-08-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/pu2014/entry-11911414121.html",
+    "limitations": [
+      "The advice is the player's own and was not tested.",
+      "The page text read here does not name the platform.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ameblo.jp/pu2014/entry-11911414121.html"
+    ]
+  },
+  {
+    "id": "bof3-sfc2020-shisu",
+    "name": "ブレスオブファイアⅢ 攻略 シースーで町長のご機嫌とり⁉ (Shisu walkthrough)",
+    "author": "新スーパーファミ男 (blog author)",
+    "originalUrl": "https://ameblo.jp/sfc-2020/entry-12629458832.html",
+    "canonicalUrl": "https://ameblo.jp/sfc-2020/entry-12629458832.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese account of making シースー (Shisu) for the village chief of パーチ, with photos of the screen.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2020-10-05",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/sfc-2020/entry-12629458832.html",
+    "limitations": [
+      "The player found the working recipe through other sites and says so.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ameblo.jp/sfc-2020/entry-12629458832.html"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-fishing",
+    "name": "ブレスオブファイア3 釣りデータ (fishing data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.turi.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.turi.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese lists of fishing rods and where to get them, lure types and fish.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.turi.htm",
+    "limitations": [
+      "The figures were not checked against the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.turi.htm"
+    ]
   }
 ]

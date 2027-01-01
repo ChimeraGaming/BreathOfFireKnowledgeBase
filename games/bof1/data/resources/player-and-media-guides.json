@@ -2532,5 +2532,68 @@
     "evidence": [
       "https://comicbook.com/gaming/feature/capcoms-classic-jrpg-series-needs-a-proper-return-after-a-decade/"
     ]
+  },
+  {
+    "id": "bof1-poppo-diary",
+    "name": "ブレスオブファイア：スーパーファミコンのプレイ日記＃1 (Super Famicom play diary, part 1)",
+    "author": "伊達あずさ; Studio POPPO (ぽっぽブログ)",
+    "originalUrl": "https://studiopoppo.jp/poppoblog/game-play/52832/",
+    "canonicalUrl": "https://studiopoppo.jp/poppoblog/game-play/52832/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Super Famicom version"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "The first part of a long Japanese play diary with many screenshots. It starts with the fire in Ryu's village.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2019-02-20",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://studiopoppo.jp/poppoblog/game-play/52832/",
+    "limitations": [
+      "The opening of part 1 was read. Later parts were used only to look at pictures.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://studiopoppo.jp/poppoblog/game-play/52832/"
+    ]
+  },
+  {
+    "id": "bof1-keyaki-diary",
+    "name": "ブレスオブファイア 竜の戦士攻略日記① (walkthrough diary, part 1)",
+    "author": "keyakilab; 思い出のレトロゲーム攻略",
+    "originalUrl": "https://keyaki-lab.com/retorogame/superfamicom/925/",
+    "canonicalUrl": "https://keyaki-lab.com/retorogame/superfamicom/925/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; the page points to Nintendo Switch Online"
+    ],
+    "platforms": [
+      "Super Famicom",
+      "Nintendo Switch"
+    ],
+    "description": "A Japanese walkthrough from the opening to トトール村. It lists treasure and the level Ryu had on arrival at each place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2025-08-11",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://keyaki-lab.com/retorogame/superfamicom/925/",
+    "limitations": [
+      "Only the start of part 1 was read.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://keyaki-lab.com/retorogame/superfamicom/925/"
+    ]
   }
 ]

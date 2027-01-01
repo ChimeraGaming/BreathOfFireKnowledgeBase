@@ -2359,5 +2359,222 @@
     "evidence": [
       "https://gamingbolt.com/awesome-games-that-time-forgot-breath-of-fire-4"
     ]
+  },
+  {
+    "id": "bof4-pu2014-diary",
+    "name": "BOF4_03_第一章 (chapter 1 notes)",
+    "author": "ぷ (blog author)",
+    "originalUrl": "https://ameblo.jp/pu2014/entry-12233170170.html",
+    "canonicalUrl": "https://ameblo.jp/pu2014/entry-12233170170.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese notes on chapter 1. They cover skills to learn, why to run from battles as フォウル and figures for the fight with カーム.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-12-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/pu2014/entry-12233170170.html",
+    "limitations": [
+      "Only the start of this entry was read. Later chapters have their own entries.",
+      "The figures were not checked against the game.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://ameblo.jp/pu2014/entry-12233170170.html"
+    ]
+  },
+  {
+    "id": "bof4-siis-equipment",
+    "name": "『ブレスオブファイアⅣ』 やり込み その1 (late-game equipment)",
+    "author": "siis; siis's File",
+    "originalUrl": "https://siissfile.fc2.net/blog-entry-317.html",
+    "canonicalUrl": "https://siissfile.fc2.net/blog-entry-317.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation version on PlayStation Vita"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PlayStation Vita"
+    ],
+    "description": "A Japanese page on the best equipment for each character, with the enemies that drop it or can be robbed of it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://siissfile.fc2.net/blog-entry-317.html",
+    "limitations": [
+      "The statements are the player's own and were not checked against the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://siissfile.fc2.net/blog-entry-317.html"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red",
+    "name": "ブレスオブファイア4の攻略はココ！釣りデータなど (walkthrough and data site)",
+    "author": "bof4.kouryaku.red",
+    "originalUrl": "https://bof4.kouryaku.red/",
+    "canonicalUrl": "https://bof4.kouryaku.red/",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese guide site with chapter walkthroughs, 伝承師, fishing, 妖精村, skills, combos and the maps of 皇城.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/",
+    "limitations": [
+      "The index and chapter 1 were read. The data pages were not checked against the game.",
+      "No author or date is named on the pages read."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://bof4.kouryaku.red/"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-chart",
+    "name": "攻略チャート ～第1章～ (chapter 1 walkthrough)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku1.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.kouryaku1.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese step by step route through chapter 1, with the answers for the bar and information minigames in サライの町.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.kouryaku1.htm",
+    "limitations": [
+      "The steps were not tested.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.kouryaku1.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-fishing-spots",
+    "name": "釣り場リスト (fishing spot list)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.turi.turiba.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.turi.turiba.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of fishing spots, how each one is found and which fish live there.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.turi.turiba.htm",
+    "limitations": [
+      "The list was not checked against the game.",
+      "No author or date is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.turi.turiba.htm"
+    ]
+  },
+  {
+    "id": "bof4-miyacom-bosses",
+    "name": "ブレスオブファイア4 (strong enemies, fishing points and 100-hit combo)",
+    "author": "miyacom",
+    "originalUrl": "http://miyacom.s6.xrea.com/game/bof4.htm",
+    "canonicalUrl": "http://miyacom.s6.xrea.com/game/bof4.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese page on beating ペイルライダー, reaching 9,999 fishing points, the best weapons and a 100-hit combo.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://miyacom.s6.xrea.com/game/bof4.htm",
+    "limitations": [
+      "The methods are the player's own and were not tested.",
+      "The site uses http only."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://miyacom.s6.xrea.com/game/bof4.htm"
+    ]
+  },
+  {
+    "id": "bof4-rpgdl",
+    "name": "BREATH OF FIRE 4 攻略ページ (fishing, trade and skill data)",
+    "author": "東京ダイモス; RPG Data Library",
+    "originalUrl": "https://www.rpgdl.org/ps/bof4.html",
+    "canonicalUrl": "https://www.rpgdl.org/ps/bof4.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese data on fishing spots, マニーロ trades and skills, with answers to common questions.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgdl.org/ps/bof4.html",
+    "limitations": [
+      "The page calls itself unsorted. Its figures were not checked against the game."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://www.rpgdl.org/ps/bof4.html"
+    ]
   }
 ]

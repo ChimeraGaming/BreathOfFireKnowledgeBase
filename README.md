@@ -263,6 +263,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | GAME Watch / Impress, 日高文典; identifies Capcom as developer/distributor and explains the mobile sequel. | [Contemporary review, December 4, 2008](https://game.watch.impress.co.jp/docs/20081204/bof.htm) |
 | GAME Watch / Impress, 滝沢修; contemporary report of Capcom's release. | [i-mode launch report, November 4, 2008](https://game.watch.impress.co.jp/docs/20081104/bof.htm) |
 | GAME Watch / Impress, 石田賀津男; reports the June 1-30 official trial, its one-match and unspecified launch-count restrictions, and the Vodafone live! service name. Neighboring Dino Crisis handset specifications do not describe Daifugō. | [Official mobile demo distribution, June 1, 2004](https://game.watch.impress.co.jp/docs/20040601/capcom.htm) |
+| GAME大宝庫 | [ブレスオブファイア3 釣りデータ (fishing data)](https://game.daihouko.com/bof/3/bof3.turi.htm), [攻略チャート ～第1章～ (chapter 1 walkthrough)](https://game.daihouko.com/bof/4/bof4.kouryaku1.htm), [釣り場リスト (fishing spot list)](https://game.daihouko.com/bof/4/bof4.turi.turiba.htm) |
 | GAPSIS editorial staff (report and publication); Capcom (announced closure) | [Closure report identifying the displayed character code](https://www.gapsis.jp/2017/07/bof6-end.html) |
 | GOG.com | [A quarter of a century after its original release, Capcom's legendary Breath of Fire IV returns to PC!](https://www.gog.com/en/news/a_quarter_of_a_century_after_its_original_release_capcoms_legendary_breath_of_fire_iv_returns_to_pc) |
 | GameVicio | [A história da série - Breath of Fire (series history in Portuguese)](https://www.gamevicio.com/noticias/2010/06/a-historia-da-serie-breath-of-fire/) |
@@ -385,6 +386,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | S.K.Y (report); 4Gamer (publication); Capcom (reproduced announcement) | [October 2016 chapter and crafting implementation report](https://www.4gamer.net/games/227/G022777/20161018071/) |
 | SLTE; arrpeegeez.com | [Breath of Fire III Walkthrough](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough.html) |
 | SNESMaps.com | [Breath of Fire labeled maps at SNESMaps](https://www.snesmaps.com/maps/BreathOfFire/BreathOfFire.html) |
+| SNG; 今日も迷宮を往く | [ブレスオブファイアⅢを今更プレイ 1日目 「この物語を竜に捧ぐ」 (play diary, day 1 of 28)](https://labyrinthwalk.no-mania.com/Entry/742/) |
 | SadNES cITy Translations, Brisma and Locke / LockeWorld | [Breath of Fire III Italian translation](https://www.sadnescity.it/traduzioni/bof3/bof3.php) |
 | Sal Romano | [Initial announcement report](https://www.gematsu.com/2013/08/breath-of-fire-6-announced-pc-tablet-smartphone) |
 | Sal Romano; Gematsu | [Breath of Fire IV now available via GOG](https://www.gematsu.com/2025/04/breath-of-fire-iv-now-available-via-gog) |
@@ -442,17 +444,21 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | abyssonym | [Painsong Randomizer](https://github.com/abyssonym/painsong) |
 | abyssonym; README credits early research by secondadvent | [The Vast and the Violent randomizer](https://github.com/abyssonym/vast_violence) |
 | asilverthorn; based on the FF6 Worlds Collide framework; patch authors retain their work | [BoF2 Patcher](https://github.com/asilverthorn/BoF2_Patcher) |
+| bof4.kouryaku.red | [ブレスオブファイア4の攻略はココ！釣りデータなど (walkthrough and data site)](https://bof4.kouryaku.red/) |
 | crono_b and Blackest_Knight | [Peco reprisal counter rate Artemis cap](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/79169883) |
 | dragonquarter-triage (page account); atwiki (host); individual identity not established | [Dragon Quarter Triage system and colony notes](https://w.atwiki.jp/dragonquarter-triage/pages/16.html) |
 | gbadev.net documentation contributors | [gbadoc: Memory Layout](https://gbadev.net/gbadoc/memory.html) |
 | glitch-in-the-herring | [Breath of Fire III Save Editor](https://github.com/glitch-in-the-herring/bof3-save-editor) |
 | ilapaj (writer); じゃぱり書庫 (personal site) | [ilapaj's Dragon Quarter system commentary](https://ilapaj.com/posts/2022-10-01-dragon-quarter/) |
+| keyakilab; 思い出のレトロゲーム攻略 | [ブレスオブファイア 竜の戦士攻略日記① (walkthrough diary, part 1)](https://keyaki-lab.com/retorogame/superfamicom/925/) |
+| kiroe; きろえつれづれ | [ブレスオブファイア2プレイ日記 (play diary)](https://kiroe.hatenablog.com/entry/2024/07/15/165457), [ブレスオブファイア3プレイ日記 (play diary)](https://kiroe.hatenablog.com/entry/2017/07/23/213809) |
 | kuma (writer); Inside / IID (publication); Capcom and DMM (game service) | [Launch summary of skill chains and Buddy Change](https://www.inside-games.jp/article/2016/02/29/96393.html) |
 | lionheartuk and puggsoy; ZenHAX posts preserved by ResHax | [Preserved IV model/texture investigation](https://reshax.com/topic/15154-breath-of-fire-iv-modelstextures-possibly-compressed/) |
 | loopyd and repository contributors | [Breath of Fire III Reconstruction Project (loopyd)](https://github.com/loopyd/bof3-decompilation) |
 | maru (report); 4Gamer (publication); Capcom (game publisher and reproduced setting descriptions) | [DMM member-site and online-manual opening report](https://www.4gamer.net/games/227/G022777/20160218057/) |
 | maru (report); 4Gamer (publication); Capcom (reproduced announcement) | [March 2016 chapter 6 implementation report](https://www.4gamer.net/games/227/G022777/20160324084/) |
 | masentow | [bof3-decomp-port](https://github.com/masentow/bof3-decomp-port) |
+| miyacom | [ブレスオブファイア4 (strong enemies, fishing points and 100-hit combo)](http://miyacom.s6.xrea.com/game/bof4.htm) |
 | plaught-armor | [Breath of Fire IV recomp (Odin)](https://github.com/plaught-armor/bof4-recomp) |
 | r/breathoffire moderators and contributors | [Breath of Fire community](https://www.reddit.com/r/breathoffire/) |
 | rages4calm | [BreathOfFire4PSXRecomp](https://github.com/rages4calm/BreathOfFire4PSXRecomp) |
@@ -464,6 +470,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | richenberg (Yorae maintainer); plaught-armor (upstream port and field-editor implementation) | [Yorae Project Breath of Fire IV recompilation](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp) |
 | second_advent | [gideon's garb: stealing, Charm and changing enemy state](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/51828435), [I'm coming back!: Intelligence and status success formula](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/54307727?page=2) |
 | second_advent (research reply); Clankgun72 (question and credit) | [Several questions on the usefulness of the Willpower stat](https://gamefaqs.gamespot.com/boards/196817-breath-of-fire-iii/73551708) |
+| siis; siis's File | [『ブレスオブファイアⅣ』 やり込み その1 (late-game equipment)](https://siissfile.fc2.net/blog-entry-317.html) |
 | spekkio-kun (report and follow-up); boubou666 (technical explanation) | [Original interrupted-motion report and follow-up](https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/issues/13) |
 | tankMage (writer); RetroMaggedon Gaming (host) | [tankMage's Breath of Fire walkthrough](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/) |
 | u/Creepy_Daikon_3344 (original creator post) | [Breath of Fire III min-max stat spreadsheet](https://docs.google.com/spreadsheets/d/17HZ_20CLa8arOrDYU0ueCdU8-sDRtMbhzoUyhIijvW8/edit?usp=sharing) |
@@ -479,7 +486,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ちゅーやん (writer); ASCII.jp (publication); Capcom official account (reproduced notice) | [DMM test-account notice preserved by ASCII](https://ascii.jp/elem/000/001/098/1098096/) |
 | ねこリセット (writer); Gamer (publication); Capcom (game publisher) | [March facility and Fellow-growth play report](https://www.gamer.ne.jp/news/201603130005/) |
 | ねんね太郎 (report); Capcom (notice and Q&A) | [Preserved closure notice and save-data Q&A](https://www.inside-games.jp/article/2017/07/27/108809.html) |
-| ぷ (blog author) | [BOF2_プレイ日記01_始める前に (GBA play diary, part 1)](https://ameblo.jp/pu2014/entry-11928931531.html) |
+| ぷ (blog author) | [BOF2_プレイ日記01_始める前に (GBA play diary, part 1)](https://ameblo.jp/pu2014/entry-11928931531.html), [BOF3_釣り攻略 (fishing guide)](https://ameblo.jp/pu2014/entry-11911414121.html), [BOF4_03_第一章 (chapter 1 notes)](https://ameblo.jp/pu2014/entry-12233170170.html) |
 | みるきぃ | [Breath of Fire 3 PlayStation any% route](https://gmokiba.amebaownd.com/pages/1974236/page_201806022106) |
 | や | [Preserved Breath of Fire 3 route and battle notes](https://note.com/yakkyun893/n/ncb28701f5928) |
 | カワチ; ファミ通.com | [『ブレス オブ ファイアII 使命の子』30周年。前作の500年後を舞台にしたストーリーで、自分の町を作る“共同体”を導入したのは本作から【今日は何の日？】](https://www.famitsu.com/article/202412/25708), [『ブレス オブ ファイア V ドラゴンクォーター』が発売された日。暗い地下を舞台にしたシビアな難度のRPG。最後に地上に出られたときの解放感は唯一無二【今日は何の日？】](https://www.famitsu.com/article/202411/23919) |
@@ -491,16 +498,20 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ファミ通.com | [『ブレスオブファイア4』GOGにて9.99ドル（約1400円）で配信開始、カプコンが贈る名作RPGが現代のPC向けに調整されて登場。英語と日本語の2言語に対応](https://www.famitsu.com/article/202504/40839), [『ブレス オブ ファイアIV』Steam版が販売開始。カプコンの名作が強化されたグラフィックで蘇る。半額セールにて500円で購入可](https://www.famitsu.com/article/202604/70734) |
 | ヨシムネ; 電ファミニコゲーマー | [『ブレス オブ ファイアIV うつろわざるもの』復刻版がPC向けに配信。発売25周年の直前にいきなり帰ってきた](https://news.denfaminicogamer.jp/news/2504252r) |
 | 久田晴 (writer); Denfaminicogamer (publication) | [『ブレス オブ ファイア』がブラウザで無料公開 (Capcom Town browser release report)](https://news.denfaminicogamer.jp/news/230929i) |
+| 伊達あずさ; Studio POPPO (ぽっぽブログ) | [ブレスオブファイア：スーパーファミコンのプレイ日記＃1 (Super Famicom play diary, part 1)](https://studiopoppo.jp/poppoblog/game-play/52832/) |
 | 勝田哲也 / Tetsuya Katsuta (reporter); GAME Watch / Impress (publisher); Capcom (game imagery) | [GAME Watch PETS and APS preview](https://game.watch.impress.co.jp/docs/20021011/qua.htm) |
 | 原孝則 (interview/structure); 御簾納直彦 (writer); 杉浦一徳 and 清川一郎 (interviewees); Social Game Info/gamebiz (publisher) | [EXE client and Android image-selection interview](https://gamebiz.jp/news/157095) |
+| 原聖司; rpgkessaku.com | [【ブレスオブファイアⅡ攻略】カタペタの村から進めない人へ (what to do after the well)](https://rpgkessaku.com/jissenjyoho/bress-2.html) |
 | 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html), [攻略大作戦: Breath of Fire GBA controls and menus](https://way78.com/gba/2001/bof1/start.html) |
 | 喜一 (report); Capcom (portal site); Dengeki Online (publication) | [『ブレス オブ ファイア』ポータルサイトが更新。シリーズ作品の名場面が掲載 (story scenes)](https://dengekionline.com/elem/000/001/120/1120904/) |
 | 坂本ビス太 (report); Famitsu.com (publication); Capcom (event) | [February event report and prerelease mobile requirements](https://www.famitsu.com/news/201602/04098795.html) |
 | 大陸新秩序 (writer); 小野義徳 and 杉浦一徳 (Capcom interviewees); 4Gamer (publisher) | [COG development-organization interview](https://www.4gamer.net/games/289/G028968/20150203066/) |
 | 大陸新秩序 (writer); 杉浦一徳 (Capcom presenter); 4Gamer (publisher) | [2013 conference report and early mode design](https://www.4gamer.net/games/227/G022774/20130802065/) |
 | 拓 (たく, Taku); ゲームの里 (author's site) | [ゲームの里: Breath of Fire II research notes](https://gesato.com/sfc/bof2/koneta.html) |
+| 新スーパーファミ男 (blog author) | [ブレスオブファイアⅢ 攻略 シースーで町長のご機嫌とり⁉ (Shisu walkthrough)](https://ameblo.jp/sfc-2020/entry-12629458832.html) |
 | 早苗月 ハンバーグ食べ男 (report); 4Gamer (publication); Capcom (reproduced announcement) | [May 2016 base-level and dragon-growth report](https://www.4gamer.net/games/227/G022777/20160517030/) |
 | 東京ダイモス and Kelly (text); RPG Data Library | [BREATH OF FIRE 3 攻略ページ (fishing, gene and bug data)](https://www.rpgdl.org/ps/bof3.html) |
+| 東京ダイモス; RPG Data Library | [BREATH OF FIRE 4 攻略ページ (fishing, trade and skill data)](https://www.rpgdl.org/ps/bof4.html) |
 | 河合 律子; Game*Spark | [【今から遊ぶ不朽のRPG】第8回『ブレス オブ ファイアII 使命の子』(1994)](https://www.gamespark.jp/article/2014/10/09/52161.html) |
 | 泊 裕一郎 | [September 2015 test report](https://game.watch.impress.co.jp/docs/news/721319.html) |
 | 游民部落 (credited byline); Sina Games (host) | [Chinese PC launch reports](https://games.sina.com.cn/newgames/0105/05295149.shtml) |

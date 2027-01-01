@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.28 - 2027-01-01
+
+- Added 16 Japanese walkthroughs, play diaries and data pages for the first four games.
+
 ## 0.3.27 - 2027-01-01
 
 - Added Japanese partners for 3 more pictures: a weapon chest and a battle in III, and the battle with Fou-Lu in IV.

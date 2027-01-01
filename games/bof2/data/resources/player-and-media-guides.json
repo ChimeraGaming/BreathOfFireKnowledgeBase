@@ -2153,5 +2153,67 @@
     "evidence": [
       "https://www.gamespark.jp/article/2007/04/06/11820.html"
     ]
+  },
+  {
+    "id": "bof2-rpgkessaku-capitan",
+    "name": "【ブレスオブファイアⅡ攻略】カタペタの村から進めない人へ (what to do after the well)",
+    "author": "原聖司; rpgkessaku.com",
+    "originalUrl": "https://rpgkessaku.com/jissenjyoho/bress-2.html",
+    "canonicalUrl": "https://rpgkessaku.com/jissenjyoho/bress-2.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version on Nintendo Switch"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "A Japanese note on a place where players get stuck. With the hero in front, talk to the red Shaman in front of the inn at カペタン村.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2020-06-30",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rpgkessaku.com/jissenjyoho/bress-2.html",
+    "limitations": [
+      "The page spells the village both カタペタ and カペタン.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://rpgkessaku.com/jissenjyoho/bress-2.html"
+    ]
+  },
+  {
+    "id": "bof2-kiroe-diary",
+    "name": "ブレスオブファイア2プレイ日記 (play diary)",
+    "author": "kiroe; きろえつれづれ",
+    "originalUrl": "https://kiroe.hatenablog.com/entry/2024/07/15/165457",
+    "canonicalUrl": "https://kiroe.hatenablog.com/entry/2024/07/15/165457",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A Japanese play diary entry with photos of the screen. It covers コルセア, ババデル and the fight with アーガス.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2024-07-15",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kiroe.hatenablog.com/entry/2024/07/15/165457",
+    "limitations": [
+      "The opening of this entry was read. The diary has other entries.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://kiroe.hatenablog.com/entry/2024/07/15/165457"
+    ]
   }
 ]
