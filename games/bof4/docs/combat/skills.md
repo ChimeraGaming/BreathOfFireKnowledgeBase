@@ -122,7 +122,7 @@ Pictures from playthrough part [44](https://lparchive.org/Breath-of-Fire-IV/Upda
 | 烈火撃 | Flame Strike | 2 | fire | as the weapon | Fire attack with the weapon | オーラ: dragon form of Ryu; トビケラ (Snapfly): mountain hut, エン・ジュ |
 | 烈風撃 | Wind Strike | 2 | wind | as the weapon | Wind attack with the weapon | ウォリア: dragon form of Ryu; リザードマン (LizardMn): シヤン river, エン・ジュ |
 | 烈氷撃 | Frost Strike | 2 | water | as the weapon | Water attack with the weapon | みずふうせん (BlueBall): ラフト mountain, shrine of the water god |
-| 烈砂撃 |  | 2 | earth | as the weapon | Earth attack with the weapon | ベヘモス: dragon form of Ryu; サンドスクラッチ (Sandclaw): Saldine |
+| 烈砂撃 | Searing Sand | 2 | earth | as the weapon | Earth attack with the weapon | ベヘモス: dragon form of Ryu; サンドスクラッチ (Sandclaw): Saldine |
 | 神撃 | Holy Strike | 2 | holy | as the weapon | Holy attack with the weapon | Master リタ (Lyta) |
 | みねうち | Backhand | 0 | weapon | as the weapon | Normal hit that always leaves 1 HP | Master ババデル (Bunyan) |
 | あいうち | Timed Blow | 13 |  | one enemy | Damage equal to the HP left. The user falls | ガンガンヘッド (Gonger): Astana, Chedo; グミブラック (BlackGoo): Mt. Yogy |

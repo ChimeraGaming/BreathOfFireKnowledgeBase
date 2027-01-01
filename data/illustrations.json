@@ -113623,5 +113623,276 @@
       "Island of Fire"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-dragon-wyvern-gem",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Power of the Wyvern",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/48-Breath_of_Fire_IV_01798.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) gains the power of ワイバーン (Wyvern) on ギガ山 (Mt. Giga).",
+    "caption": "リュウ (Ryu) gains the power of ワイバーン (Wyvern) on ギガ山 (Mt. Giga).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Wyvern",
+      "Mt. Giga"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-myrmidon-gem",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Power of the Myrmidon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/11-Breath_of_Fire_IV_02282.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and アースラ (Ursula) are in the forest as he gains the power of ウォリア (Myrmidon).",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and アースラ (Ursula) are in the forest as he gains the power of ウォリア (Myrmidon).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Myrmidon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-gems",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Dragon crystals",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/11-Breath_of_Fire_IV_02387.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/",
+    "width": 640,
+    "height": 480,
+    "alt": "The key items hold イグニス (Fire Gem), ガイア (Earth Gem), エアリアル (Wind Gem) and エラー (Flawed Gem), which allows the change into ヘンナー (Mutant).",
+    "caption": "The key items hold イグニス (Fire Gem), ガイア (Earth Gem), エアリアル (Wind Gem) and エラー (Flawed Gem), which allows the change into ヘンナー (Mutant).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Fire Gem",
+      "Earth Gem",
+      "Wind Gem",
+      "Flawed Gem"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-menu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Choosing a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/12-Breath_of_Fire_IV_02388.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/",
+    "width": 640,
+    "height": 480,
+    "alt": "The list of dragons with the AP cost of each. ヘンナー (Mutant) is selected, and ワイバーン has already turned into ジャブジブ (Weyr).",
+    "caption": "The list of dragons with the AP cost of each. ヘンナー (Mutant) is selected, and ワイバーン has already turned into ジャブジブ (Weyr).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Dragon menu",
+      "Mutant",
+      "Weyr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-knight",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Knight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/7-Breath_of_Fire_IV_02542.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "ナイト (Knight), the stronger form of ウォリア (Myrmidon).",
+    "caption": "ナイト (Knight), the stronger form of ウォリア (Myrmidon).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Knight"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-mammoth",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Mammoth",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/8-Breath_of_Fire_IV_02543.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "バンダスナッチ (Mammoth), the stronger form of ベヘモス (Behemoth).",
+    "caption": "バンダスナッチ (Mammoth), the stronger form of ベヘモス (Behemoth).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Mammoth"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-punk",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Punk",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/9-Breath_of_Fire_IV_02544.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "パンク (Punk), the stronger form of ヘンナー (Mutant).",
+    "caption": "パンク (Punk), the stronger form of ヘンナー (Mutant).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Punk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-tyrant-moves",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41512",
+    "title": "Moves of the Tyrant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/23-Breath_of_Fire_IV_01615.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/",
+    "width": 640,
+    "height": 480,
+    "alt": "フォウル (Fou-Lu) as タイラント (Tyrant). The breath ダークパニッシュ (Dark Wave) is selected.",
+    "caption": "フォウル (Fou-Lu) as タイラント (Tyrant). The breath ダークパニッシュ (Dark Wave) is selected.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "Tyrant"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-weyr-moves",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41512",
+    "title": "Moves of the Weyr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/49-Breath_of_Fire_IV_01799.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as ジャブジブ (Weyr). The breath ギガ＝フレイム (Gigaflame) is selected.",
+    "caption": "リュウ (Ryu) as ジャブジブ (Weyr). The breath ギガ＝フレイム (Gigaflame) is selected.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Weyr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-dragon-mutant-moves",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41512",
+    "title": "Moves of the Mutant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/13-Breath_of_Fire_IV_02389.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as ヘンナー (Mutant). The breath スタードロップ (Stardrop) is at level 1.",
+    "caption": "リュウ (Ryu) as ヘンナー (Mutant). The breath スタードロップ (Stardrop) is at level 1.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Mutant"
+    ],
+    "language": "english"
   }
 ]

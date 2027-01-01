@@ -63,6 +63,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Map blocks, collision and existing editor | [Maps](maps/index.md) |
 | Story flags, spawn streams and native event calls | [Events and scripting](scripting/index.md) |
 | Combos and enemy decisions | [Combat](combat/index.md) |
+| All dragon forms with breaths, moves and places | [Dragon forms](dragons/forms.md) |
 | Dragon HP, selection and progression disagreements | [Dragon transformations](dragons/index.md) |
 | Junk smith, ingredient rules and armor consumers | [Items and crafting](items/index.md) |
 | Fish records, lure behavior and Manillo cards | [Fishing](fishing/index.md) |

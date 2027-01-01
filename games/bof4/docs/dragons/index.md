@@ -18,6 +18,8 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-grass-dragon -->
 
+All forms, breaths and moves in Japanese and English are on [Dragon forms and their moves](forms.md).
+
 Contents: [HP records](#41501), [selection](#41502), [spell tables](#41503), [Japanese reference](#41504), [open questions](#41505).
 
 ## [41501] Dragon HP has a separate record

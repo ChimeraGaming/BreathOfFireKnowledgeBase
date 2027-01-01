@@ -4126,5 +4126,155 @@
     "evidence": [
       "http://game.daihouko.com/bof/4/bof4.kyara.a-sura.htm"
     ]
+  },
+  {
+    "id": "bof4-special-move-dictionary",
+    "name": "ブレスオブファイアIV うつろわざるもの必殺技",
+    "author": "必殺技辞典",
+    "originalUrl": "http://hissatuwaza.kill.jp/setume/bof4.0.htm",
+    "canonicalUrl": "http://hissatuwaza.kill.jp/setume/bof4.0.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese dictionary of special moves with the combos, breaths, dragon magic and dragon forms of IV, sent in by readers.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://hissatuwaza.kill.jp/setume/bof4.0.htm",
+    "limitations": [
+      "Text only, without pictures of the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://hissatuwaza.kill.jp/setume/bof4.0.htm"
+    ]
+  },
+  {
+    "id": "bof4-rockman-unity-game-archives",
+    "name": "ゲームアーカイブス「ブレス オブ ファイアIV うつろわざるもの」とは！",
+    "author": "ロックマンユニティ ウッチーのブログ (Capcom)",
+    "originalUrl": "https://rockmanunity.blog.jp/archives/7178505.html",
+    "canonicalUrl": "https://rockmanunity.blog.jp/archives/7178505.html",
+    "category": "Player guides",
+    "versions": [
+      "Game Archives release"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Capcom blog post of 6 July 2011 that presents IV on the day it came to Game Archives for PlayStation 3 and PSP at 600 yen.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rockmanunity.blog.jp/archives/7178505.html",
+    "limitations": [
+      "The pictures of the post no longer load. The text is complete."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rockmanunity.blog.jp/archives/7178505.html"
+    ]
+  },
+  {
+    "id": "bof4-burle-diary",
+    "name": "ブレスオブファイアⅣうつろわざるもの　プレイ日記・１",
+    "author": "腐女子のゲーム記～dauane fau～",
+    "originalUrl": "https://ameblo.jp/burle/entry-10989930981.html",
+    "canonicalUrl": "https://ameblo.jp/burle/entry-10989930981.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese play diary of IV from 2011 and 2012 up to both endings. This is part 1. Parts 4 to 9 and the last part were opened as well.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/burle/entry-10989930981.html",
+    "limitations": [
+      "Text only, without pictures of the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/burle/entry-10989930981.html"
+    ]
+  },
+  {
+    "id": "bof4-otomoyami-diary",
+    "name": "ブレスオブファイア４をやってみた",
+    "author": "大友の闇鍋",
+    "originalUrl": "https://plaza.rakuten.co.jp/otomoyami/diary/200511210000/",
+    "canonicalUrl": "https://plaza.rakuten.co.jp/otomoyami/diary/200511210000/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Windows version"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "The start of a Japanese play diary from November 2005 on the Windows version, with notes on where it freezes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://plaza.rakuten.co.jp/otomoyami/diary/200511210000/",
+    "limitations": [
+      "Text only, without pictures of the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://plaza.rakuten.co.jp/otomoyami/diary/200511210000/"
+    ]
+  },
+  {
+    "id": "bof4-otomoyami-diary-6",
+    "name": "ブレスオブファイア４日記（第六回目）",
+    "author": "大友の闇鍋",
+    "originalUrl": "https://plaza.rakuten.co.jp/otomoyami/diary/200511270000/",
+    "canonicalUrl": "https://plaza.rakuten.co.jp/otomoyami/diary/200511270000/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Windows version"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Part six of the same diary, from チェクの村 to the abandoned village.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://plaza.rakuten.co.jp/otomoyami/diary/200511270000/",
+    "limitations": [
+      "Text only, without pictures of the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://plaza.rakuten.co.jp/otomoyami/diary/200511270000/"
+    ]
   }
 ]

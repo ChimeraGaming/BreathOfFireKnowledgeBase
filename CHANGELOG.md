@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.95 - 2027-01-01
+
+- IV now has a page with all dragon forms, their breaths, moves and dragon magic in Japanese and English, with 10 pictures.
+- Added 5 resources for IV and 9 for V, most of them Japanese play diaries.
+
 ## 0.3.94 - 2027-01-01
 
 - IV now has pages with all 45 spells and who learns them at what level, with profiles and starting values of the members, and with the healing, attack and other items, in Japanese and English, with 11 pictures.

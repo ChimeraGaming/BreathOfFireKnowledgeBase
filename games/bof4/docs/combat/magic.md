@@ -4,7 +4,7 @@ All 45 spells and abilities that the members of Breath of Fire IV learn by thems
 
 AP, effect and level follow bof4.kouryaku.red ([ニーナ](https://bof4.kouryaku.red/entry30.html), [サイアス](https://bof4.kouryaku.red/entry31.html), [クレイ](https://bof4.kouryaku.red/entry32.html), [マスター](https://bof4.kouryaku.red/entry33.html), [アースラ](https://bof4.kouryaku.red/entry34.html)) and GAME大宝庫 ([attack magic](http://game.daihouko.com/bof/4/bof4.mahou.kougeki.htm), [healing magic](http://game.daihouko.com/bof/4/bof4.mahou.kaifuku.htm)). AP is the same in both. The English names come from [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/magic/) and were matched by effect.
 
-リュウ (Ryu) learns no magic. The breaths of the dragons are on [Finding the dragons](../playing/index.md#42305), and what masters and enemies teach is on [All skills](skills.md).
+リュウ (Ryu) learns no magic. His dragon magic and breaths are on [Dragon forms](../dragons/forms.md), and what masters and enemies teach is on [All skills](skills.md).
 
 Contents: [attack magic](#41226), [healing](#41227), [support and status](#41228), [combined magic](#41229).
 
