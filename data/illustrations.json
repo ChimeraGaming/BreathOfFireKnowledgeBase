@@ -158595,5 +158595,626 @@
     ],
     "language": "english",
     "scene": "bof5-making-title"
+  },
+  {
+    "id": "bof3-art-item-moon-sword",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Moon Sword",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Moon-Sword-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 572,
+    "height": 691,
+    "alt": "えんげつとう (Moon Sword): a curved sword with a hole in the blade and a red cord.",
+    "caption": "えんげつとう (Moon Sword): a curved sword with a hole in the blade and a red cord.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "えんげつとう",
+      "Moon Sword"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-demonsbane",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Demonsbane",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Demonsbane-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 356,
+    "height": 748,
+    "alt": "デモンキラー (Demonsbane): a dark blade with the head and wing of a red dragon above the grip.",
+    "caption": "デモンキラー (Demonsbane): a dark blade with the head and wing of a red dragon above the grip.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "デモンキラー",
+      "Demonsbane"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-lifestealer",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Lifestealer",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Lifestealer-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 391,
+    "height": 967,
+    "alt": "ライフスティール (Lifestealer): a blue blade with a skull and a spine at the grip.",
+    "caption": "ライフスティール (Lifestealer): a blue blade with a skull and a spine at the grip.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ライフスティール",
+      "Lifestealer"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-ice-halberd",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Ice Halberd",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ice-Halberd-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 503,
+    "height": 744,
+    "alt": "アイスハルバード (Ice Halberd): a long axe with ice on its blue blades.",
+    "caption": "アイスハルバード (Ice Halberd): a long axe with ice on its blue blades.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "アイスハルバード",
+      "Ice Halberd"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-ruby-scepter",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Ruby Scepter",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ruby-Scepter-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 348,
+    "height": 769,
+    "alt": "ルビーセプター (Ruby Scepter): a long golden staff with a red stone between white feathers.",
+    "caption": "ルビーセプター (Ruby Scepter): a long golden staff with a red stone between white feathers.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ルビーセプター",
+      "Ruby Scepter"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-rockbreaker",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Rockbreaker",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Rockbreaker-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 561,
+    "height": 653,
+    "alt": "ロックブレイカー (Rockbreaker): a large dark ball in a golden holder.",
+    "caption": "ロックブレイカー (Rockbreaker): a large dark ball in a golden holder.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ロックブレイカー",
+      "Rockbreaker"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-ballock-knife",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Ballock Knife",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ballock-Knife-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 497,
+    "height": 743,
+    "alt": "ボロックナイフ (Ballock Knife): a broad knife with a golden guard.",
+    "caption": "ボロックナイフ (Ballock Knife): a broad knife with a golden guard.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ボロックナイフ",
+      "Ballock Knife"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-hidden-dagger",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Hidden Dagger",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Hidden-Dagger-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 485,
+    "height": 776,
+    "alt": "しこみドス (Hidden Dagger): a blade that hides in a wooden walking stick.",
+    "caption": "しこみドス (Hidden Dagger): a blade that hides in a wooden walking stick.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "しこみドス",
+      "Hidden Dagger"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-flash-shells",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Flash Shells",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Flash-Shells-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 521,
+    "height": 728,
+    "alt": "せんこう弾 (Flash Shells): a purple crystal under a dome of glass.",
+    "caption": "せんこう弾 (Flash Shells): a purple crystal under a dome of glass.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "せんこう弾",
+      "Flash Shells"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-homing-bomb",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31013",
+    "title": "Homing Bomb",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Homing-Bomb-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 593,
+    "height": 864,
+    "alt": "ホーミングボム (Homing Bomb): a blue and red bomb with spikes around its tip.",
+    "caption": "ホーミングボム (Homing Bomb): a blue and red bomb with spikes around its tip.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ホーミングボム",
+      "Homing Bomb"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-silver-tiara",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Silver Tiara",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Silver-Tiara-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 387,
+    "height": 700,
+    "alt": "ぎんのテイアラ (Silver Tiara): a silver band with a green stone in the middle.",
+    "caption": "ぎんのテイアラ (Silver Tiara): a silver band with a green stone in the middle.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ぎんのテイアラ",
+      "Silver Tiara"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-thunder-ring",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Thunder Ring",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Thunder-Ring-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 474,
+    "height": 556,
+    "alt": "雷のゆびわ (Thunder Ring): a golden ring with jagged edges and three blue and green stones.",
+    "caption": "雷のゆびわ (Thunder Ring): a golden ring with jagged edges and three blue and green stones.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "雷のゆびわ",
+      "Thunder Ring"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-wisdom-ring",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Wisdom Ring",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Wisdom-Ring-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 278,
+    "height": 766,
+    "alt": "ちえのわ (Wisdom Ring): a long golden ear clip with a ring and a red bead at the end.",
+    "caption": "ちえのわ (Wisdom Ring): a long golden ear clip with a ring and a red bead at the end.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ちえのわ",
+      "Wisdom Ring"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-rice-ball",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Rice Ball",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Rice-Ball-Burnt-Rice-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 734,
+    "height": 512,
+    "alt": "おこげ (Rice Ball): a dark, burnt heap that still smokes. Dragnier calls it Burnt Rice.",
+    "caption": "おこげ (Rice Ball): a dark, burnt heap that still smokes. Dragnier calls it Burnt Rice.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "おこげ",
+      "Rice Ball"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-bandana",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Bandana",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Bandana-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 697,
+    "height": 581,
+    "alt": "バンダナ (Bandana): a long green headband with a knot.",
+    "caption": "バンダナ (Bandana): a long green headband with a knot.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "バンダナ",
+      "Bandana"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-manly-clothes",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Manly Clothes",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Manly-Clothes-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 627,
+    "height": 968,
+    "alt": "おとこふく (Manly Clothes): a long blue coat with wide trousers, a cloth around the belly and a white headband.",
+    "caption": "おとこふく (Manly Clothes): a long blue coat with wide trousers, a cloth around the belly and a white headband.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "おとこふく",
+      "Manly Clothes"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-protectors",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Protectors",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Protectors-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 584,
+    "height": 639,
+    "alt": "守りの小手 (Protectors): a steel gauntlet with a round plate in blue and silver.",
+    "caption": "守りの小手 (Protectors): a steel gauntlet with a round plate in blue and silver.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "守りの小手",
+      "Protectors"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-buckler",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Buckler",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Buckler-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 575,
+    "height": 609,
+    "alt": "バックラー (Buckler): a small round steel shield with a bronze plate in the middle.",
+    "caption": "バックラー (Buckler): a small round steel shield with a bronze plate in the middle.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "バックラー",
+      "Buckler"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-lgt-clothing",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Lgt. Clothing",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Lgt.-Clothing-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 790,
+    "height": 589,
+    "alt": "はやてのふく (Lgt. Clothing): a green and red tunic with long pointed strips and a feather at the belt.",
+    "caption": "はやてのふく (Lgt. Clothing): a green and red tunic with long pointed strips and a feather at the belt.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "はやてのふく",
+      "Lgt. Clothing"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-life-sandals",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Life Sandals",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Life-Sandals-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 530,
+    "height": 748,
+    "alt": "けんこうサンダル (Life Sandals): a sandal with red and green stones on the sole.",
+    "caption": "けんこうサンダル (Life Sandals): a sandal with red and green stones on the sole.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "けんこうサンダル",
+      "Life Sandals"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-bell-collar",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Bell Collar",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Bell-Collar-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 632,
+    "height": 522,
+    "alt": "すずのくびわ (Bell Collar): a collar with one large bell and two small red ones.",
+    "caption": "すずのくびわ (Bell Collar): a collar with one large bell and two small red ones.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "すずのくびわ",
+      "Bell Collar"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-midas-stone",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Midas Stone",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Midas-Stone-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 634,
+    "height": 644,
+    "alt": "オトシだま (Midas Stone): a golden ball with a beckoning cat and the signs for money.",
+    "caption": "オトシだま (Midas Stone): a golden ball with a beckoning cat and the signs for money.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "オトシだま",
+      "Midas Stone"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-art-item-coupons",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31014",
+    "title": "Coupons",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Coupons-Artwork.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 737,
+    "height": 489,
+    "alt": "マーチャントパス (Coupons): a thick booklet on a ring with a red cord.",
+    "caption": "マーチャントパス (Coupons): a thick booklet on a ring with a red cord.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "マーチャントパス",
+      "Coupons"
+    ],
+    "language": "none"
   }
 ]

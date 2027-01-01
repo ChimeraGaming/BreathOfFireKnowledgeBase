@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.170 - 2027-01-01
+
+- Breath of Fire III: official drawings of ten weapons and of armor, rings and other items.
+
 ## 0.3.169 - 2027-01-01
 
 - Breath of Fire V: a page on how the game was made, with early sketches and all release dates.

@@ -2,7 +2,7 @@
 
 This page shows official art of Breath of Fire III that is not on the page of the [characters](../characters/index.md#31107). It comes from the [artwork page of Dragnier](https://www.dragnier.net/breath-of-fire-iii-artwork/).
 
-Contents: [larger pictures](#31011), [dragons](#31012).
+Contents: [larger pictures](#31011), [dragons](#31012), [weapons](#31013), [armor, rings and other items](#31014).
 
 ## [31011] Larger pictures
 
@@ -32,7 +32,7 @@ Official artwork of the PlayStation version on Dragnier; the page does not say w
 Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
 <!-- /illustration:bof3-art-fishing -->
 
-Dragnier also has a drawing of the 妖精 (faeries) of the village, and many small drawings of items and weapons.
+Dragnier also has two drawings of the 妖精 (faeries) of the village.
 
 ## [31012] Dragons
 
@@ -79,5 +79,200 @@ Official artwork of the PlayStation version on Dragnier; the page does not say w
 <!-- /illustration:bof3-art-fire-dragon -->
 
 The early drawings and the sketches of monsters are described under [Early designs](../characters/index.md#31108). How the drawings came about is on [How the Game Was Made](../releases/making-of.md#30333).
+
+
+## [31013] Weapons
+
+Ten weapons of the game as the artists drew them. What each one does and where it lies is on [Weapons](../items/weapons.md).
+
+<!-- illustration:bof3-art-item-moon-sword -->
+![えんげつとう (Moon Sword): a curved sword with a hole in the blade and a red cord.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Moon-Sword-Artwork.png)
+
+*えんげつとう (Moon Sword): a curved sword with a hole in the blade and a red cord.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-moon-sword -->
+
+<!-- illustration:bof3-art-item-demonsbane -->
+![デモンキラー (Demonsbane): a dark blade with the head and wing of a red dragon above the grip.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Demonsbane-Artwork.png)
+
+*デモンキラー (Demonsbane): a dark blade with the head and wing of a red dragon above the grip.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-demonsbane -->
+
+<!-- illustration:bof3-art-item-lifestealer -->
+![ライフスティール (Lifestealer): a blue blade with a skull and a spine at the grip.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Lifestealer-Artwork.png)
+
+*ライフスティール (Lifestealer): a blue blade with a skull and a spine at the grip.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-lifestealer -->
+
+<!-- illustration:bof3-art-item-ice-halberd -->
+![アイスハルバード (Ice Halberd): a long axe with ice on its blue blades.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ice-Halberd-Artwork.png)
+
+*アイスハルバード (Ice Halberd): a long axe with ice on its blue blades.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-ice-halberd -->
+
+<!-- illustration:bof3-art-item-ruby-scepter -->
+![ルビーセプター (Ruby Scepter): a long golden staff with a red stone between white feathers.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ruby-Scepter-Artwork.png)
+
+*ルビーセプター (Ruby Scepter): a long golden staff with a red stone between white feathers.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-ruby-scepter -->
+
+<!-- illustration:bof3-art-item-rockbreaker -->
+![ロックブレイカー (Rockbreaker): a large dark ball in a golden holder.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Rockbreaker-Artwork.png)
+
+*ロックブレイカー (Rockbreaker): a large dark ball in a golden holder.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-rockbreaker -->
+
+<!-- illustration:bof3-art-item-ballock-knife -->
+![ボロックナイフ (Ballock Knife): a broad knife with a golden guard.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ballock-Knife-Artwork.png)
+
+*ボロックナイフ (Ballock Knife): a broad knife with a golden guard.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-ballock-knife -->
+
+<!-- illustration:bof3-art-item-hidden-dagger -->
+![しこみドス (Hidden Dagger): a blade that hides in a wooden walking stick.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Hidden-Dagger-Artwork.png)
+
+*しこみドス (Hidden Dagger): a blade that hides in a wooden walking stick.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-hidden-dagger -->
+
+<!-- illustration:bof3-art-item-flash-shells -->
+![せんこう弾 (Flash Shells): a purple crystal under a dome of glass.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Flash-Shells-Artwork.png)
+
+*せんこう弾 (Flash Shells): a purple crystal under a dome of glass.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-flash-shells -->
+
+<!-- illustration:bof3-art-item-homing-bomb -->
+![ホーミングボム (Homing Bomb): a blue and red bomb with spikes around its tip.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Homing-Bomb-Artwork.png)
+
+*ホーミングボム (Homing Bomb): a blue and red bomb with spikes around its tip.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-homing-bomb -->
+
+## [31014] Armor, rings and other items
+
+These things are worn or carried. Values and places are on [Armor](../items/armor.md) and [Equipment and items](../items/index.md).
+
+<!-- illustration:bof3-art-item-silver-tiara -->
+![ぎんのテイアラ (Silver Tiara): a silver band with a green stone in the middle.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Silver-Tiara-Artwork.png)
+
+*ぎんのテイアラ (Silver Tiara): a silver band with a green stone in the middle.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-silver-tiara -->
+
+<!-- illustration:bof3-art-item-thunder-ring -->
+![雷のゆびわ (Thunder Ring): a golden ring with jagged edges and three blue and green stones.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Thunder-Ring-Artwork.png)
+
+*雷のゆびわ (Thunder Ring): a golden ring with jagged edges and three blue and green stones.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-thunder-ring -->
+
+<!-- illustration:bof3-art-item-wisdom-ring -->
+![ちえのわ (Wisdom Ring): a long golden ear clip with a ring and a red bead at the end.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Wisdom-Ring-Artwork.png)
+
+*ちえのわ (Wisdom Ring): a long golden ear clip with a ring and a red bead at the end.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-wisdom-ring -->
+
+<!-- illustration:bof3-art-item-rice-ball -->
+![おこげ (Rice Ball): a dark, burnt heap that still smokes. Dragnier calls it Burnt Rice.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Rice-Ball-Burnt-Rice-Artwork.png)
+
+*おこげ (Rice Ball): a dark, burnt heap that still smokes. Dragnier calls it Burnt Rice.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-rice-ball -->
+
+<!-- illustration:bof3-art-item-bandana -->
+![バンダナ (Bandana): a long green headband with a knot.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Bandana-Artwork.png)
+
+*バンダナ (Bandana): a long green headband with a knot.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-bandana -->
+
+<!-- illustration:bof3-art-item-manly-clothes -->
+![おとこふく (Manly Clothes): a long blue coat with wide trousers, a cloth around the belly and a white headband.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Manly-Clothes-Artwork.png)
+
+*おとこふく (Manly Clothes): a long blue coat with wide trousers, a cloth around the belly and a white headband.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-manly-clothes -->
+
+<!-- illustration:bof3-art-item-protectors -->
+![守りの小手 (Protectors): a steel gauntlet with a round plate in blue and silver.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Protectors-Artwork.png)
+
+*守りの小手 (Protectors): a steel gauntlet with a round plate in blue and silver.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-protectors -->
+
+<!-- illustration:bof3-art-item-buckler -->
+![バックラー (Buckler): a small round steel shield with a bronze plate in the middle.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Buckler-Artwork.png)
+
+*バックラー (Buckler): a small round steel shield with a bronze plate in the middle.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-buckler -->
+
+<!-- illustration:bof3-art-item-lgt-clothing -->
+![はやてのふく (Lgt. Clothing): a green and red tunic with long pointed strips and a feather at the belt.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Lgt.-Clothing-Artwork.png)
+
+*はやてのふく (Lgt. Clothing): a green and red tunic with long pointed strips and a feather at the belt.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-lgt-clothing -->
+
+<!-- illustration:bof3-art-item-life-sandals -->
+![けんこうサンダル (Life Sandals): a sandal with red and green stones on the sole.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Life-Sandals-Artwork.png)
+
+*けんこうサンダル (Life Sandals): a sandal with red and green stones on the sole.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-life-sandals -->
+
+<!-- illustration:bof3-art-item-bell-collar -->
+![すずのくびわ (Bell Collar): a collar with one large bell and two small red ones.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Bell-Collar-Artwork.png)
+
+*すずのくびわ (Bell Collar): a collar with one large bell and two small red ones.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-bell-collar -->
+
+<!-- illustration:bof3-art-item-midas-stone -->
+![オトシだま (Midas Stone): a golden ball with a beckoning cat and the signs for money.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Midas-Stone-Artwork.png)
+
+*オトシだま (Midas Stone): a golden ball with a beckoning cat and the signs for money.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-midas-stone -->
+
+<!-- illustration:bof3-art-item-coupons -->
+![マーチャントパス (Coupons): a thick booklet on a ring with a red cord.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Coupons-Artwork.png)
+
+*マーチャントパス (Coupons): a thick booklet on a ring with a red cord.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-coupons -->
+
+Dragnier has one more drawing of a suit of armor with wings of gold, but does not know its name.
 
 [Graphics and assets](index.md) | [Characters](../characters/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)
