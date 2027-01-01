@@ -38,6 +38,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [The journey, part 11](story/journey-11.md) | The Colony, the portals, Dragnier and the power of Infinity |
 | [The journey, part 12](story/journey-12.md) | The Factory, the way through the Desert of Death, the Oasis and Caer Xhan |
 | [The journey, part 13](story/journey-13.md) | Orbital Station Myria, Eden and Teepo |
+| [The journey, part 14](story/journey-14.md) | The samples, Myria and the ending |
 
 Use the search field to find a section number such as `31800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
 

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.81 - 2027-01-01
+
+- Added the fourteenth and last part of the journey of III: the samples, the goddess Myria, the choice and the ending.
+- It has 52 pictures, 26 scenes in Japanese and English each.
+
 ## 0.3.80 - 2027-01-01
 
 - Added the thirteenth part of the journey of III: Orbital Station Myria, Eden, the Dream Maze and Teepo.
