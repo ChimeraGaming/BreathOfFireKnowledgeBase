@@ -20,6 +20,22 @@ The existing USA [master tracker](../masters/index.md#41603) sums 30 saved point
 
 In the PAL guide, X sets casting direction/distance and reels in; directional input steers the lure. Its right-side gauge shows depth. Topper and Frogger remain at the surface; Spinner sinks while moving and rises while stationary. A lost equipped lure must be replaced before another cast. These are guide descriptions, without frame timings or measured attraction probabilities. [Controls and equipment][controls].
 
+<!-- illustration:bof4-fishing-first-spot-japanese -->
+![The help text of the first fishing spot says that in this game リュウ (Ryu) can walk freely on a map made for fishing.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj32QNK780eAtu5x6YDmNDgNFZMV9aKvpWrwH2Fvw1FhobkslK7KCtPSpAc6lQN6tkhq-CTtqRZIgcB7rhM4DzghZd98w5XZ0Uc2Vtts0hJtDHeF7UVT_tfh-NDhrCqV12tVlXYlzg7xLcU/s640/BoF4-015.jpg)
+
+*The help text of the first fishing spot says that in this game リュウ (Ryu) can walk freely on a map made for fishing.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
+<!-- /illustration:bof4-fishing-first-spot-japanese -->
+
+<!-- illustration:bof4-fishing-first-spot -->
+![Ryu in the first fishing spot of the playthrough, River Spot 1. The box at the lower left shows the buttons.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/10-Breath_of_Fire_IV_00239.jpg)
+
+*Ryu in the first fishing spot of the playthrough, River Spot 1. The box at the lower left shows the buttons.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-fishing-first-spot -->
+
 ## [41703] Japanese fish data
 
 Sigre's table has 30 fish rows, six lure-family columns and eleven fishing-location columns. It separates average length, king size and highest points. Selected entries are:

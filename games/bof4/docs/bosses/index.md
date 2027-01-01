@@ -323,19 +323,19 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-boss-infini -->
 
 <!-- illustration:bof4-sfc-boss-tyrant -->
-![The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).](https://stat.ameba.jp/user_images/20230711/16/sfc-2020/d5/0f/j/o1080081015311006298.jpg?caw=800)
+![The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm3_8yJEm-8UJDk4Ahh9ujV8KkUBuWulydEjAAKafdjBFtXcxsPF2MFOTXUDy-rXMNEp293sgC99pSmymWeK8LCDVKxXj7cDGe_E2ly_zNF5OxE0dzZGTuE5cLZeJu3gVYz4-pDoghoOAj/s800/BoF4-149.jpg)
 
 *The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).*
 
-Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26). [Source](https://sol-rappy.blogspot.com/2016/06/4-26.html).
 <!-- /illustration:bof4-sfc-boss-tyrant -->
 
 <!-- illustration:bof4-sfc-boss-astral -->
-![スピリチュアル (Astral) in the last fight against マスター (Ershin), サイアス (Scias) and リュウ (Ryu).](https://stat.ameba.jp/user_images/20230711/16/sfc-2020/69/6d/j/o0462035615311006302.jpg?caw=800)
+![The data of スピリチュアル (Astral), the last boss. The game gives no hint about it.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5QimZ0aY0Ya0gWR2MOIi_zLY_lsbMSOdXxo8LoFzXZ1et6xLnjgSXbw1rdF_pRaScnVUDXDL-x-to1oF2-Q0XuBJI2IBepwCdTrS-PXvo_Dl7LnMQoLeleETPPcqRYE5oIq25gVAlzLiv/s800/BoF4-150.jpg)
 
-*スピリチュアル (Astral) in the last fight against マスター (Ershin), サイアス (Scias) and リュウ (Ryu).*
+*The data of スピリチュアル (Astral), the last boss. The game gives no hint about it.*
 
-Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26). [Source](https://sol-rappy.blogspot.com/2016/06/4-26.html).
 <!-- /illustration:bof4-sfc-boss-astral -->
 
 <!-- illustration:bof4-solrappy-boss-a-tur -->

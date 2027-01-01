@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.86 - 2027-01-01
+
+- Added 38 scenes of IV in Japanese and English, from the Carronade in chapter 3 to both endings, and the first fishing spot.
+- Tyrant and Astral now have clearer Japanese pictures.
+
 ## 0.3.85 - 2027-01-01
 
 - The journey of IV now has four parts. Chapters 1 and 2 each have a page of their own, with 55 more scenes in Japanese and English.

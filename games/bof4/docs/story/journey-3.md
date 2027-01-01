@@ -1,6 +1,6 @@
 # [42430] The Journey, Part 3: Across the Sea
 
-Scenes from the third chapter of Breath of Fire IV that show the same place or moment in Japanese and English. The Japanese pictures come from the play diaries of pu2014 and sfc-2020 on Ameblo and from two more Japanese pages, and the English pictures from the playthrough by Daeren. It gives away the story.
+Scenes from the third chapter of Breath of Fire IV that show the same place or moment in Japanese and English. The Japanese pictures come from the play diaries of そるらっぴー, pu2014 and sfc-2020 and from two more Japanese pages, and the English pictures from the playthrough by Daeren. It gives away the story.
 
 | Japanese | English |
 | --- | --- |
@@ -30,6 +30,158 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-chapter-three -->
 
 [sfc-2020, part 2](https://ameblo.jp/sfc-2020/entry-12810616342.html), [playthrough part 31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+
+## [42441] The beast at ほこら (the shrine)
+
+フォウル (Fou-Lu) has left ソン村 (Sonne) and comes to an old shrine, and a beast from the woods has followed him.
+
+<!-- illustration:bof4-journey-beast-follows-japanese -->
+![フォウル (Fou-Lu) sees that this is the beast that his power has changed, near ほこら (the shrine).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCglwfuCJST02108R_WFn58Tki8L_Q6icukvErGD5WIDsoLelPRiK-ZqP314OIH1H7jntFzLRUH6do1xppIhfBl3qebhS9mwZrA8OwBSw-RZCPJT9ZoX00BNxSUB90f9SK2FyJha-RQb-e/s800/BoF4-093.jpg)
+
+*フォウル (Fou-Lu) sees that this is the beast that his power has changed, near ほこら (the shrine).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17). [Source](https://sol-rappy.blogspot.com/2016/06/4-17.html).
+<!-- /illustration:bof4-journey-beast-follows-japanese -->
+
+<!-- illustration:bof4-journey-beast-follows -->
+![The beast that Fou-Lu met in the woods stands before him near the old shrine.](https://lparchive.org/Breath-of-Fire-IV/Update%2031/12-Breath_of_Fire_IV_01604.jpg)
+
+*The beast that Fou-Lu met in the woods stands before him near the old shrine.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+<!-- /illustration:bof4-journey-beast-follows -->
+
+<!-- illustration:bof4-journey-beast-shrine-japanese -->
+![フォウル (Fou-Lu) asks the beast, which lies at the open door of ほこら (the shrine), if it has made itself the offering.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw16zhdC21sCVewyinGJv-W54S0hxIRU4a0IB9dfsIlio1NhTJk-Pws0g5wTF3DGjp_0kV-_nYnNXgh-BVhjRCy2pex-nKDPSthhwY7BfblPfXL2p1DwWoeSujgV1HDIYlw6uUNw05oqNx/s800/BoF4-094.jpg)
+
+*フォウル (Fou-Lu) asks the beast, which lies at the open door of ほこら (the shrine), if it has made itself the offering.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17). [Source](https://sol-rappy.blogspot.com/2016/06/4-17.html).
+<!-- /illustration:bof4-journey-beast-shrine-japanese -->
+
+<!-- illustration:bof4-journey-beast-shrine -->
+![Fou-Lu asks why, beside the beast that lies at the open door of the shrine.](https://lparchive.org/Breath-of-Fire-IV/Update%2031/17-Breath_of_Fire_IV_01609.jpg)
+
+*Fou-Lu asks why, beside the beast that lies at the open door of the shrine.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+<!-- /illustration:bof4-journey-beast-shrine -->
+
+It strikes its head against the closed door until the door opens, and dies. [そるらっぴー, part 17](https://sol-rappy.blogspot.com/2016/06/4-17.html), [playthrough part 31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+
+## [42442] 呪砲 (the Carronade)
+
+The empire fires a hex at フォウル (Fou-Lu) while he crosses ソマの森.
+
+<!-- illustration:bof4-journey-carronade-sacrifice-japanese -->
+![ユンナ (Yuna) asks if the sacrifice for 呪砲 (the Carronade) is ready.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinmgzWxk9TM8PEG0161YMPwBzG-6vKb3PVMzrNJ2kgOqLJJasVzRnnvai6K0w_baao38IX_mkXycAylUoXemlnnqweBZCsXLNEWoKk4OZNsn_Z4APEncPh5fqPLloHUNWtmtzJyJTKocBM/s800/BoF4-095.jpg)
+
+*ユンナ (Yuna) asks if the sacrifice for 呪砲 (the Carronade) is ready.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17). [Source](https://sol-rappy.blogspot.com/2016/06/4-17.html).
+<!-- /illustration:bof4-journey-carronade-sacrifice-japanese -->
+
+<!-- illustration:bof4-journey-carronade-sacrifice -->
+![Yuna asks if the sacrifice for the Carronade has been properly prepared.](https://lparchive.org/Breath-of-Fire-IV/Update%2031/30-Breath_of_Fire_IV_01622.jpg)
+
+*Yuna asks if the sacrifice for the Carronade has been properly prepared.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+<!-- /illustration:bof4-journey-carronade-sacrifice -->
+
+<!-- illustration:bof4-journey-carronade-hit-japanese -->
+![フォウル (Fou-Lu) stands in ソマの森, which the hex of 呪砲 (the Carronade) has turned purple.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgefKCfbOQEkQlcmGPn0eNiK8hDKywTmgjxv8rc82mV-Zqb0zF_XjRnfoO9EfdSSDV4j6XOECltM_mqJ7wOuL5h00F0NkllnxUF5qGZKoTLV3ldR5e76veJOl_tm_q_KMJi5goKP2duYygy/s800/BoF4-096.jpg)
+
+*フォウル (Fou-Lu) stands in ソマの森, which the hex of 呪砲 (the Carronade) has turned purple.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17). [Source](https://sol-rappy.blogspot.com/2016/06/4-17.html).
+<!-- /illustration:bof4-journey-carronade-hit-japanese -->
+
+<!-- illustration:bof4-journey-carronade-hit -->
+![Fou-Lu is on the ground in the woods after the hex of the Carronade has struck.](https://lparchive.org/Breath-of-Fire-IV/Update%2031/44-Breath_of_Fire_IV_01634.jpg)
+
+*Fou-Lu is on the ground in the woods after the hex of the Carronade has struck.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+<!-- /illustration:bof4-journey-carronade-hit -->
+
+The hex needs a person as the sacrifice, and マミ (Mami) was taken for it. フォウル (Fou-Lu) lives through it and despairs of the people who would use such a thing. [そるらっぴー, part 17](https://sol-rappy.blogspot.com/2016/06/4-17.html), [playthrough part 31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
+
+## [42443] ディース (Deis) in the armor
+
+ディース (Deis) cannot use the body of リーム (Rhem) forever, so she goes back into the armor.
+
+<!-- illustration:bof4-journey-deis-armor-japanese -->
+![ディース (Deis) says from the armor in チェクの村 (Chek) that she has not come back because she likes it. リーム (Rhem) lies on the ground.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjb-9_kPKnEqEIYhTkgktVjr4D6Kbz4-It96Gr2ct_p_PinBCBKuMnYu4Apn1YQ5eNNAXnO7eGb9v3MKwDOd4aWOppQb83DhhkkNCUM9xkJoh6BOf9dehOsR5tpqAWCbAPhsblXYDv5RQmq/s800/BoF4-097.jpg)
+
+*ディース (Deis) says from the armor in チェクの村 (Chek) that she has not come back because she likes it. リーム (Rhem) lies on the ground.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17). [Source](https://sol-rappy.blogspot.com/2016/06/4-17.html).
+<!-- /illustration:bof4-journey-deis-armor-japanese -->
+
+<!-- illustration:bof4-journey-deis-armor -->
+![Deis has moved into the armor in Chek. Rhem lies on the ground, and Cray, Ryu and Nina stand beside them.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/16-Breath_of_Fire_IV_01659.jpg)
+
+*Deis has moved into the armor in Chek. Rhem lies on the ground, and Cray, Ryu and Nina stand beside them.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+<!-- /illustration:bof4-journey-deis-armor -->
+
+From here on the armor itself is called マスター (Ershin), and it speaks again as well. アースラ (Ursula) comes along to the empire. [そるらっぴー, part 17](https://sol-rappy.blogspot.com/2016/06/4-17.html), [playthrough part 32](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+
+## [42444] マーロック (Marlok) is robbed
+
+アースラ (Ursula) and サイアス (Scias) take over a sandflier, and it belongs to マーロック (Marlok).
+
+<!-- illustration:bof4-journey-marlok-caught-japanese -->
+![マーロック (Marlok) says that they went to the empire and came back as robbers. アースラ (Ursula) points her gun, and サイアス (Scias), クレイ (Cray), リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) stand around him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMpFMdwhnKBSnEaZNLcr6eqN2xNQFPFaDkTqmnKUQ26I3Uqi3cWFvKyofjxM0E1lI7MItwqpCa4sWjHZJHBugLUTwJoX0AbPKyqyR4tZUcwPl0avlCa0mUCaeUiWiG22QB51vYKpgjAlP7/s800/BoF4-098.jpg)
+
+*マーロック (Marlok) says that they went to the empire and came back as robbers. アースラ (Ursula) points her gun, and サイアス (Scias), クレイ (Cray), リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) stand around him.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html).
+<!-- /illustration:bof4-journey-marlok-caught-japanese -->
+
+<!-- illustration:bof4-journey-marlok-caught -->
+![Marlok says that the party has found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/58-Breath_of_Fire_IV_01696.jpg)
+
+*Marlok says that the party has found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+<!-- /illustration:bof4-journey-marlok-caught -->
+
+<!-- illustration:bof4-journey-marlok-small-japanese -->
+![マーロック (Marlok) says it is true that people turn bad when they are poor. クレイ (Cray) and ニーナ (Nina) have begun to shrink.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2BLg0IUCPkF6lp_LmvpVfQ-UJN2QAKwoEKZLvqK2-eiTSlhGkAp-iTbQlkmwse1uKtep08jMeFL22OFE9av7-SfCUa282PYgYQSD-V-WWCfLvOOIEFcGz7uKMkRBgTQhyVXapHCK2xQAv/s800/BoF4-099.jpg)
+
+*マーロック (Marlok) says it is true that people turn bad when they are poor. クレイ (Cray) and ニーナ (Nina) have begun to shrink.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html).
+<!-- /illustration:bof4-journey-marlok-small-japanese -->
+
+<!-- illustration:bof4-journey-marlok-small -->
+![Cray and Nina have shrunk in front of Marlok, beside Ershin.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/62-Breath_of_Fire_IV_01698.jpg)
+
+*Cray and Nina have shrunk in front of Marlok, beside Ershin.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+<!-- /illustration:bof4-journey-marlok-small -->
+
+<!-- illustration:bof4-journey-marlok-sails-japanese -->
+![マーロック (Marlok) says on his sandflier that the favor will come back to him much bigger.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRfg6c7BX7y9mCkb87lXj0ZpKBNCWQqq_gbett-sfF5556ax-k9uJOl20Ua7CFIw-ahcNltJKw9YDqof6Y6882LHDEOGRT6JIfd4S7xL7JNeMvqKmoT-im8qSjzuNmS3KZGOuJo8KTaykZ/s800/BoF4-100.jpg)
+
+*マーロック (Marlok) says on his sandflier that the favor will come back to him much bigger.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html).
+<!-- /illustration:bof4-journey-marlok-sails-japanese -->
+
+<!-- illustration:bof4-journey-marlok-sails -->
+![Marlok sails away on his sandflier after he has given the party the money.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/67-Breath_of_Fire_IV_01702.jpg)
+
+*Marlok sails away on his sandflier after he has given the party the money.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+<!-- /illustration:bof4-journey-marlok-sails -->
+
+He scolds the party, and クレイ (Cray) and ニーナ (Nina) feel so small that they shrink. Then he gives them the money for a sandflier of their own. [そるらっぴー, part 18](https://sol-rappy.blogspot.com/2016/06/4-18.html), [playthrough part 32](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
 
 ## [42432] The 砂船 (sandflier)
 
@@ -91,9 +243,47 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 クレイ (Cray) wants to talk to the guards. They know that Ludia is looking for him, and he has to fight two of them alone. The writer えくるあ tells how to win it even with a very weak Cray. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [えくるあ](https://note.com/eklua/n/necc323bc235d), [playthrough part 34](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
 
+## [42445] アビト (Hae Ryong)
+
+The sailors of シューク (Shikk) take nobody aboard without the leave of the god of the sea.
+
+<!-- illustration:bof4-journey-hae-ryong-japanese -->
+![アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixRG_Kccy6Ojqt-LyrybWa26wgWnTLAfZ6WkInin84DZ86VWRfXj6qDP7EHGDeCtTRH3WQU-Nf0OoFiTYW1FT3pOuRI18t_rHHIJfzeXopQA2Igb_TGQY09sK1_xRSuG-9cuNuFnF6Lg5s/s800/BoF4-101.jpg)
+
+*アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html).
+<!-- /illustration:bof4-journey-hae-ryong-japanese -->
+
+<!-- illustration:bof4-journey-hae-ryong -->
+![Hae Ryong greets the young Yorae Dragon in the Fane of the Sea God, in front of Nina, Ryu and Cray. A drawing of Scias covers the right edge.](https://lparchive.org/Breath-of-Fire-IV/Update%2035/32-Breath_of_Fire_IV_01848.jpg)
+
+*Hae Ryong greets the young Yorae Dragon in the Fane of the Sea God, in front of Nina, Ryu and Cray. A drawing of Scias covers the right edge.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+<!-- /illustration:bof4-journey-hae-ryong -->
+
+That god is アビト (Hae Ryong), one of the old dragons. A stone found in 水竜のほこら (the Fane of the Sea God) calls it. [そるらっぴー, part 18](https://sol-rappy.blogspot.com/2016/06/4-18.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+
 ## [42434] The harbor
 
 The sailors say that only a strong man can be a sailor, and カーン (Kahn) wants to prove it.
+
+<!-- illustration:bof4-journey-no-women-japanese -->
+![A sailor in シューク (Shikk) says that women must not be taken aboard.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ70zNj6ny-k9S32a0s3reBnhuj2OVEJkpfHCZhWSlkMSECjhhmP2rDUAPiU7JX6DqXTdc3DVAiHCha-nLIe1WBD4bCm6oALuBELj1y4VrxHEhs646cd7qFhzVOXKZrC0aKED_TKnc1kQo/s800/BoF4-102.jpg)
+
+*A sailor in シューク (Shikk) says that women must not be taken aboard.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19). [Source](https://sol-rappy.blogspot.com/2016/06/4-19.html).
+<!-- /illustration:bof4-journey-no-women-japanese -->
+
+<!-- illustration:bof4-journey-no-women -->
+![A sailor in Shikk tells Ryu, Nina, Ursula and Cray to wait a minute.](https://lparchive.org/Breath-of-Fire-IV/Update%2035/39-Breath_of_Fire_IV_01853.jpg)
+
+*A sailor in Shikk tells Ryu, Nina, Ursula and Cray to wait a minute.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+<!-- /illustration:bof4-journey-no-women -->
 
 <!-- illustration:bof4-journey-harbor-japanese -->
 ![カーン (Kahn) goes down with a cry. The sailors, リュウ (Ryu), ニーナ (Nina), アースラ (Ursula) and クレイ (Cray) stand at the harbor.](https://stat.ameba.jp/user_images/20230708/05/sfc-2020/9f/87/j/o1024071015309522669.jpg?caw=800)
@@ -113,9 +303,47 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 アースラ (Ursula) ends that quickly. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
 
+## [42446] The night in the hold
+
+ニーナ (Nina) and アースラ (Ursula) have to spend a night in the hold of the ship to show that they are fit to sail.
+
+<!-- illustration:bof4-journey-hold-japanese -->
+![アースラ (Ursula) asks what that is, with ニーナ (Nina) in the dark hold of the ship.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMswQ0EcrnluX0IdiryNQrXY9r4av_U1IMVLZHPqJ-wiAoAVLvAaMp32KRnkGVBK5LZ-Dum0i7jVN96VOyer2afftNPMG4rzXk6_F9pDgSsjL3uxqkrKd50wyCOH5DjY43RxwWFDD_OKZX/s800/BoF4-105.jpg)
+
+*アースラ (Ursula) asks what that is, with ニーナ (Nina) in the dark hold of the ship.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19). [Source](https://sol-rappy.blogspot.com/2016/06/4-19.html).
+<!-- /illustration:bof4-journey-hold-japanese -->
+
+<!-- illustration:bof4-journey-hold -->
+![Ursula asks what that is, with Nina in the dark hold of the ship.](https://lparchive.org/Breath-of-Fire-IV/Update%2036/18-Breath_of_Fire_IV_01892.jpg)
+
+*Ursula asks what that is, with Nina in the dark hold of the ship.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2036/).
+<!-- /illustration:bof4-journey-hold -->
+
+They meet ghosts, rats and sea lice. [そるらっぴー, part 19](https://sol-rappy.blogspot.com/2016/06/4-19.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [playthrough part 36](https://lparchive.org/Breath-of-Fire-IV/Update%2036/).
+
 ## [42435] カーン (Kahn) at sea
 
 The ship cannot sail straight to the continent of the empire, so it heads for an island close by.
+
+<!-- illustration:bof4-journey-on-deck-japanese -->
+![クレイ (Cray) asks the sailors on the deck to take them to the empire. リュウ (Ryu) stands beside him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhO9_myNYNFdBpKtv879xnS88izXX9rTMm-NBzT-skghJX2z-6rbTVFV29dGKezPxTvd3g0rPZyGaUvybcIeGsI-efV2B6LFhBu73GN1nVtatGPIE0SkplaM4QDRvDmp6lkK5yCPc5qmY8_/s800/BoF4-108.jpg)
+
+*クレイ (Cray) asks the sailors on the deck to take them to the empire. リュウ (Ryu) stands beside him.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19). [Source](https://sol-rappy.blogspot.com/2016/06/4-19.html).
+<!-- /illustration:bof4-journey-on-deck-japanese -->
+
+<!-- illustration:bof4-journey-on-deck -->
+![Nina tells Ryu on the deck that it feels good to be out on the ocean. Ershin stands at the right.](https://lparchive.org/Breath-of-Fire-IV/Update%2036/40-Breath_of_Fire_IV_01908.jpg)
+
+*Nina tells Ryu on the deck that it feels good to be out on the ocean. Ershin stands at the right.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2036/).
+<!-- /illustration:bof4-journey-on-deck -->
 
 <!-- illustration:bof4-journey-ship-japanese -->
 ![ニーナ (Nina) stands at the bow of the ship on the way to the continent of the empire. マスター (Ershin) is beside a sailor.](https://stat.ameba.jp/user_images/20230708/05/sfc-2020/f8/f5/j/o1080078415309522658.jpg?caw=800)
@@ -221,6 +449,44 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 ジグ (Zig) says that ships have been lost here. People believe that a spirit on the island can stop the wind. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 36](https://lparchive.org/Breath-of-Fire-IV/Update%2036/).
 
+## [42447] パブパブ (Pabpab)
+
+On the way south from リプ (Lyp) the party meets a hairy creature that is in need.
+
+<!-- illustration:bof4-journey-hairy-japanese -->
+![A hairy creature talks to クレイ (Cray), ニーナ (Nina) and リュウ (Ryu), who do not understand it.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDjciGRsblLPwNWQSWC8MZIA7U0atUYtbSN4tkA6_pvC7jd8ZluIcZJJbDx9RNF48rzKzVOzMy4LbgXf6THY_kmSCBPaIBkZitNWjk2-BZmD5t8gA7rNKL9pQE8X6ZQsz-yT8z8EoGEAun/s800/BoF4-111.jpg)
+
+*A hairy creature talks to クレイ (Cray), ニーナ (Nina) and リュウ (Ryu), who do not understand it.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+<!-- /illustration:bof4-journey-hairy-japanese -->
+
+<!-- illustration:bof4-journey-hairy -->
+![A small creature at a crossroads speaks a language that Cray, Nina and Ryu do not know.](https://lparchive.org/Breath-of-Fire-IV/Update%2038/21-Breath_of_Fire_IV_02009.jpg)
+
+*A small creature at a crossroads speaks a language that Cray, Nina and Ryu do not know.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2038/).
+<!-- /illustration:bof4-journey-hairy -->
+
+<!-- illustration:bof4-journey-beyd-visitors-japanese -->
+![ベイト (Beyd) is surprised to have visitors in パブパブ. リュウ (Ryu) and ニーナ (Nina) stand behind the leaves at the right.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguelivWGnb-vKgsdULUNzNuseQGagQ-IFHhwlzJ3UrOXPnF9sNrJVAmV78hiJei3mkXblzf6iDDXEJLTkxUc41NFFsSD1kD_OGqNiB4I1xA4jTCTJErX6AJJovmfHEnHKQGvVPfhr1IQuk/s800/BoF4-112.jpg)
+
+*ベイト (Beyd) is surprised to have visitors in パブパブ. リュウ (Ryu) and ニーナ (Nina) stand behind the leaves at the right.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+<!-- /illustration:bof4-journey-beyd-visitors-japanese -->
+
+<!-- illustration:bof4-journey-beyd-visitors -->
+![Beyd asks in the village of the Pabpab what the noise is about.](https://lparchive.org/Breath-of-Fire-IV/Update%2038/45-Breath_of_Fire_IV_02032.jpg)
+
+*Beyd asks in the village of the Pabpab what the noise is about.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2038/).
+<!-- /illustration:bof4-journey-beyd-visitors -->
+
+It is hungry, and giving it food helps later: when the party is attacked at the village, the creature speaks up for them. Its people have a language of their own, and ベイト (Beyd) has written a dictionary of it. [そるらっぴー, part 20](https://sol-rappy.blogspot.com/2016/06/4-20.html), [playthrough part 38](https://lparchive.org/Breath-of-Fire-IV/Update%2038/).
+
 ## [42437] モクジン (Trean)
 
 These enemies do not move and have very many HP, so they are good for practicing combos.
@@ -281,6 +547,28 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 He shares his name with a man in Breath of Fire III. He knows the way to the mainland: a road through the flats that is only there when the tide is out. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 38](https://lparchive.org/Breath-of-Fire-IV/Update%2038/).
 
+## [42448] Sailing to 名なし島
+
+One of the villagers is ill, and the herb for it, モズ草, grows on an island in the east.
+
+<!-- illustration:bof4-journey-sailing-japanese -->
+![The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8jHtH4AFRVEN1rlb7BFqEdUOfhsVrWHW_J8ZDObWrGnyJloQ2-IXIq3rmaNig7NMLm7yUgrE3nzfxmIZ7TJOIHCHY0_OPCsfrR0gGIAWtexQjI38fJIonYpZUpV38Mq8DZfpX3toZ-GaM/s800/BoF4-113.jpg)
+
+*The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+<!-- /illustration:bof4-journey-sailing-japanese -->
+
+<!-- illustration:bof4-journey-sailing -->
+![The ship on the open sea. The wind comes from the northwest with a speed of 1.](https://lparchive.org/Breath-of-Fire-IV/Update%2037/42-Breath_of_Fire_IV_01968.jpg)
+
+*The ship on the open sea. The wind comes from the northwest with a speed of 1.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
+<!-- /illustration:bof4-journey-sailing -->
+
+The ship sails with the wind and is rowed without it. Supplies run down all the time, much faster when rowing, and when they are gone the ship is back in the port. The island with the herb has a purple flag. [そるらっぴー, part 20](https://sol-rappy.blogspot.com/2016/06/4-20.html), [playthrough part 37](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
+
 ## [42439] The road through the sea
 
 The party sets out on foot, but the sun goes down before they reach land.
@@ -319,6 +607,66 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 The water comes back and holds them on a small island. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 39](https://lparchive.org/Breath-of-Fire-IV/Update%2039/), [playthrough part 40](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
 
+## [42449] Food on the island
+
+The party has to wait on the island until the water goes down again.
+
+<!-- illustration:bof4-journey-fish-japanese -->
+![ニーナ (Nina) says that they do not have to worry about food now. リュウ (Ryu) has put a fish on the ground, and アースラ (Ursula) stands behind her.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijzHrS9eLkksbtAuwpwoaswjisHxN1Pty-pu-w-FRMS9uR429HGS2i6LrA-9Sxn3UuB-4CddsrNdKkG5VAdQ2BW36nV7cnlSH8j1UkXQ0t1BSTwqBOqQDn2M8nSB2F80N9ciWEPl4sBsOT/s800/BoF4-114.jpg)
+
+*ニーナ (Nina) says that they do not have to worry about food now. リュウ (Ryu) has put a fish on the ground, and アースラ (Ursula) stands behind her.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+<!-- /illustration:bof4-journey-fish-japanese -->
+
+<!-- illustration:bof4-journey-fish -->
+![Nina asks Ryu on the island if he could catch anything. Ursula stands beside her.](https://lparchive.org/Breath-of-Fire-IV/Update%2040/36-Breath_of_Fire_IV_02129.jpg)
+
+*Nina asks Ryu on the island if he could catch anything. Ursula stands beside her.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
+<!-- /illustration:bof4-journey-fish -->
+
+<!-- illustration:bof4-journey-nina-talk-japanese -->
+![ニーナ (Nina) asks リュウ (Ryu), who is fishing, if she has told him that she is in love with クレイ (Cray).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3qBZIvIPa7zfwDjZWcw_eX5vr4xk4VEzQvNaV0sITkBaNU2mp0xA59haSRKWWi6OPwXF-TeUyjgCwJBFNNWSbmqNER3VF0y-tOW5xVUa_Jcv_yAt7fVGRZJ7h0R9iY1b-WIDdpFMq3kYz/s800/BoF4-127.jpg)
+
+*ニーナ (Nina) asks リュウ (Ryu), who is fishing, if she has told him that she is in love with クレイ (Cray).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 22). [Source](https://sol-rappy.blogspot.com/2016/06/4-22.html).
+<!-- /illustration:bof4-journey-nina-talk-japanese -->
+
+<!-- illustration:bof4-journey-nina-talk -->
+![Nina asks Ryu what happened while he is fishing.](https://lparchive.org/Breath-of-Fire-IV/Update%2041/38-Breath_of_Fire_IV_02194.jpg)
+
+*Nina asks Ryu what happened while he is fishing.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
+<!-- /illustration:bof4-journey-nina-talk -->
+
+A chest holds the さおDX (Deluxe Rod), and リュウ (Ryu) has to catch a fish. Later ニーナ (Nina) goes with him and talks about クレイ (Cray). [そるらっぴー, part 20](https://sol-rappy.blogspot.com/2016/06/4-20.html), [そるらっぴー, part 22](https://sol-rappy.blogspot.com/2016/06/4-22.html), [playthrough part 40](https://lparchive.org/Breath-of-Fire-IV/Update%2040/), [playthrough part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
+
+## [42477] アーター (A-Tur)
+
+アーター (A-Tur) guards the way to 皇城 (the Imperial Castle) and serves フォウル (Fou-Lu).
+
+<!-- illustration:bof4-journey-a-tur-greets-japanese -->
+![アーター (A-Tur) is glad that フォウル (Fou-Lu) has come back.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKFXx9tsejgqLUgwqvw-AlPj7f02cM1nGW6gkzbewCCGXcjkNE9piGGMdFafNRCt8eWJ05BtdYrnuYa3wdKN5pGwxZYDeY6PRzjTBFl9puLJ2X4TWaDuT5rTR4FsbSPb2k-4G_Zsty-hGW/s800/BoF4-118.jpg)
+
+*アーター (A-Tur) is glad that フォウル (Fou-Lu) has come back.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
+<!-- /illustration:bof4-journey-a-tur-greets-japanese -->
+
+<!-- illustration:bof4-journey-a-tur-greets -->
+![A-Tur sees that Fou-Lu has returned.](https://lparchive.org/Breath-of-Fire-IV/Update%2040/54-Breath_of_Fire_IV_02141.jpg)
+
+*A-Tur sees that Fou-Lu has returned.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
+<!-- /illustration:bof4-journey-a-tur-greets -->
+
+フォウル (Fou-Lu) orders it to destroy the capital. [そるらっぴー, part 21](https://sol-rappy.blogspot.com/2016/06/4-21.html), [playthrough part 40](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
+
 ## [42440] ヨム (Yohm) and フォウル (Fou-Lu)
 
 フォウル (Fou-Lu) has reached the castle, and ヨム (Yohm) cannot stop him.
@@ -340,5 +688,27 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-yohm-end -->
 
 ヨム (Yohm) knew what the order to kill a god would cost, and he gives his life for it. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 40](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
+
+## [42478] ソーニル (Soniel)
+
+ソーニル (Soniel), the 13th emperor, sits on the throne that フォウル (Fou-Lu) wants back.
+
+<!-- illustration:bof4-journey-soniel-japanese -->
+![ソーニル (Soniel) laughs that this is the 神鉄の剣 (Dragonslayer), on the steps before the throne with フォウル (Fou-Lu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNfdxE2tL7iBRtBU9XiwnohcubZQ-TpuZPSRhZXrvqiFjkzionPR1blbOsFHENrL-0zpQfmloRdv3TKkfdK_o2QFZppm6vdSanU5QaRzXEZI04WBo_U1Lv2_XbvZarg4xGD-prjoRSNme6/s800/BoF4-125.jpg)
+
+*ソーニル (Soniel) laughs that this is the 神鉄の剣 (Dragonslayer), on the steps before the throne with フォウル (Fou-Lu).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
+<!-- /illustration:bof4-journey-soniel-japanese -->
+
+<!-- illustration:bof4-journey-soniel -->
+![Fou-Lu tells Soniel on the steps before the throne that he has forgotten their promise.](https://lparchive.org/Breath-of-Fire-IV/Update%2041/22-Breath_of_Fire_IV_02179.jpg)
+
+*Fou-Lu tells Soniel on the steps before the throne that he has forgotten their promise.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
+<!-- /illustration:bof4-journey-soniel -->
+
+He stabs フォウル (Fou-Lu) with the 神鉄の剣 (Dragonslayer), which is said to kill gods. It does not help him, and フォウル (Fou-Lu) takes the throne. In the English version the picture goes black after the stab, and the Japanese version shows more. [そるらっぴー, part 21](https://sol-rappy.blogspot.com/2016/06/4-21.html), [playthrough part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
 
 [Part 1](journey.md) | [Part 2](journey-2.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../bosses/index.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

@@ -75,8 +75,8 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 | The crater, Fou-Lu, Sarai, the dam, Synesta, Marlok and Astana | [The journey, part 1](story/journey.md) |
 | Scias, the faeries, Tarhn, Momo, Chek, Deis, Mami and the end of Rasso | [The journey, part 2](story/journey-2.md) |
-| The checkpoint, Kahn at sea, Beyd, the island and the end of Yohm | [The journey, part 3](story/journey-3.md) |
-| Astana, Elina, the last chapter, the ending, and Rei and Teepo | [The journey, part 4](story/journey-4.md) |
+| The Carronade, Marlok, Hae Ryong, Kahn at sea, Beyd, the island, Yohm and Soniel | [The journey, part 3](story/journey-3.md) |
+| Astana, Elina, the last chapter, Fou-Lu, both endings, and Rei and Teepo | [The journey, part 4](story/journey-4.md) |
 
 ## [40002] Coverage
 
