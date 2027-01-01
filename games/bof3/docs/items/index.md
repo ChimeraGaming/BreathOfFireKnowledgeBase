@@ -22,6 +22,8 @@ This is a selected reference for US PlayStation `SLUS-00422`, based on the sourc
 
 Read [stealing and battle drops](steal-and-drops.md) for immediate theft, Pilfer damage, Charm/event state, collected rewards and inventory insertion.
 
+Complete lists in Japanese and English: [weapons](weapons.md), [armor, accessories and fishing gear](armor.md), [items](list.md), [shops and fish trades](shop-lists.md), [magic](../combat/spells.md).
+
 ## [31301] Choosing equipment
 
 There are six equipment slots: weapon, shield, helmet, body armor and two accessories. Weapons add Power; shield, helmet and body rows add Defense. Each equipped row's weight subtracts from current Agility before its special bonuses apply, including accessory weight. The ordinary stat helper bounds adjusted values to `0..999`. Sources: [weapon/stat helpers][modifiers], [armor][armor], [accessories][accessories].

@@ -3143,5 +3143,245 @@
     "evidence": [
       "https://note.com/quirky_mimosa779/n/n3fede5319a16"
     ]
+  },
+  {
+    "id": "bof3-rrpg-weapons",
+    "name": "武器 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/weapon.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/weapon.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "All weapons with attack, weight, prices and effects.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/weapon.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/weapon.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-armor",
+    "name": "防具 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/equip.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/equip.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "All shields, helmets and armor with defense, weight, prices, effects and who can wear them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/equip.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/equip.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-accessories",
+    "name": "装飾 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/accessory.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/accessory.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "All accessories, rods and lures with prices and effects.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/accessory.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/accessory.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-items",
+    "name": "道具 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/item.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/item.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "All items, fish, antiques and key items with prices and effects.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/item.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/item.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-magic",
+    "name": "魔法 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/magic.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/magic.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "All spells with AP, effect and the level at which each member learns them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/magic.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/magic.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-shops",
+    "name": "お店情報 ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/shop.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/shop.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "All shops with goods and prices, the shops of the faerie village and the trades for fish.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/shop.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/shop.html"
+    ]
+  },
+  {
+    "id": "bof3-rrpg-drops",
+    "name": "ドロップアイテム ‐ ブレスオブファイア３",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_3/drop.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_3/drop.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Items that only enemies give, with advice on getting them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_3/drop.html",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_3/drop.html"
+    ]
+  },
+  {
+    "id": "bof3-almar-ps1-armor-2",
+    "name": "Breath of Fire III Armor, part 2",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/armor-2/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/armor-2/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "English names of the armor with defense, weight and effect.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/armor-2/",
+    "limitations": [
+      "The values were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/armor-2/"
+    ]
   }
 ]

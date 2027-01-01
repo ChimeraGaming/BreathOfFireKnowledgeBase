@@ -89767,6 +89767,2031 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-gear-goo-king-sword-menu",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31350",
+    "title": "グミオウの剣 (GooKingSword) in the 装備 menu",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141117/23/pu2014/c7/d8/j/o0480027213132498622.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu) is about to change from こうていの剣 (Royal Sword) to グミオウの剣 (GooKingSword), attack 180 and weight 4. His attack would rise from 323 to 345.",
+    "caption": "リュウ (Ryu) is about to change from こうていの剣 (Royal Sword) to グミオウの剣 (GooKingSword), attack 180 and weight 4. His attack would rise from 323 to 345.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "グミオウの剣 (GooKingSword) in the 装備 menu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-dragonfang-menu",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31350",
+    "title": "Dragonfang in the weapon list",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/26-SLUS_004.22_03022013_195034_0593.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "The weapon list shows Dragonfang with power 85, weight 1 and the note Dragon-slayer. Ryu is named Ken by this player.",
+    "caption": "The weapon list shows Dragonfang with power 85, weight 1 and the note Dragon-slayer. Ryu is named Ken by this player.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Dragonfang in the weapon list"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-royal-sword",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "こうていの剣 (Royal Sword) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674361",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/842/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds こうていの剣 (Royal Sword) stuck in the sand of the 死せる砂漠 (Desert of Death). ニーナ (Nina) and ペコロス (Peco) are with him.",
+    "caption": "リュウ (Ryu) finds こうていの剣 (Royal Sword) stuck in the sand of the 死せる砂漠 (Desert of Death). ニーナ (Nina) and ペコロス (Peco) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "こうていの剣 (Royal Sword) in the desert"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-dragon-blade",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "Stealing ドラゴンブレイド (Dragon Blade)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181316",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "「ドラゴンブレイドをぶんどった！」: the party steals ドラゴンブレイド (Dragon Blade) from ドラゴンロード (Dragon Lord), the dragon form of ティーポ (Teepo).",
+    "caption": "「ドラゴンブレイドをぶんどった！」: the party steals ドラゴンブレイド (Dragon Blade) from ドラゴンロード (Dragon Lord), the dragon form of ティーポ (Teepo).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items",
+      "bosses"
+    ],
+    "subjects": [
+      "Stealing ドラゴンブレイド (Dragon Blade)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-goo-king-sword",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "グミオウの剣 (GooKingSword) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141117/23/pu2014/1c/14/j/o0480027213132498246.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The party gets 3,000 zenny and グミオウの剣 (GooKingSword) after a battle with グミオウ (Goo King).",
+    "caption": "The party gets 3,000 zenny and グミオウの剣 (GooKingSword) after a battle with グミオウ (Goo King).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "グミオウの剣 (GooKingSword) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-claymore",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "Claymore in the shop of Wyndia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/30-SLUS_004.22_07012013_111251_0961.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "The weapon shop of Wyndia shows the Claymore with power 43 and weight 8. Its real weight is 10. Bronze Sword, Broad Sword and Mace are also for sale.",
+    "caption": "The weapon shop of Wyndia shows the Claymore with power 43 and weight 8. Its real weight is 10. Bronze Sword, Broad Sword and Mace are also for sale.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "Claymore in the shop of Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-feather-sword",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "FeatherSword in Dauna Mine",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/25-SLUS_004.22_22012013_135240_0484.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu finds the FeatherSword in a box beside the rails of Dauna Mine. Garr stands behind him.",
+    "caption": "Ryu finds the FeatherSword in a box beside the rails of Dauna Mine. Garr stands behind him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "FeatherSword in Dauna Mine"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-deadly-blade",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "Deadly Blade in the Tidal Caves",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2016/104-SLUS_004.22_29012013_101922_0956.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2016/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu finds the Deadly Blade in a chest at the Tidal Caves, reached by raft at low tide. Rei and Peco are with him.",
+    "caption": "Ryu finds the Deadly Blade in a chest at the Tidal Caves, reached by raft at low tide. Rei and Peco are with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Deadly Blade in the Tidal Caves"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-slicer",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "Slicer in the Laboratory",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/46-SLUS_004.22_03022013_195453_0945.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, Momo and Rei find the Slicer behind a pane of glass in the Laboratory of Station Myria.",
+    "caption": "Ryu, Momo and Rei find the Slicer behind a pane of glass in the Laboratory of Station Myria.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Slicer in the Laboratory"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-holy-avenger",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "Holy Avenger from the ArchMage",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2021/63-SLUS_004.22_03022013_162137_0727.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2021/",
+    "width": 512,
+    "height": 384,
+    "alt": "After a battle with the ArchMage in the Container Yard the party gets 2,000 zenny and the Holy Avenger. Momo lies knocked out beside Rei and Ryu.",
+    "caption": "After a battle with the ArchMage in the Container Yard the party gets 2,000 zenny and the Holy Avenger. Momo lies knocked out beside Rei and Ryu.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Holy Avenger from the ArchMage"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-sleep-shells",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31353",
+    "title": "Sleep Shells below the Plant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2015/66-SLUS_004.22_27012013_082435_0319.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2015/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu finds the Sleep Shells beside a conveyor belt below the Plant. Momo and Peco stand in front.",
+    "caption": "Ryu finds the Sleep Shells beside a conveyor belt below the Plant. Momo and Peco stand in front.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Sleep Shells below the Plant"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-flash-shells",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31353",
+    "title": "Flash Shells on the Black Ship",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/22-SLUS_004.22_03022013_100423_0724.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, Momo and Rei find the Flash Shells in a box on top of the crates of the Black Ship.",
+    "caption": "Ryu, Momo and Rei find the Flash Shells in a box on top of the crates of the Black Ship.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Flash Shells on the Black Ship"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-homing-bomb",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31353",
+    "title": "Homing Bomb from a robot",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/96-SLUS_004.22_03022013_102248_0653.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo gets a Homing Bomb from a robot in Kombinat.",
+    "caption": "Momo gets a Homing Bomb from a robot in Kombinat.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Homing Bomb from a robot"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-gas-shells",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31353",
+    "title": "Gas Shells outside Station Myria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/7-SLUS_004.22_03022013_192856_0244.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, Momo and Rei find the Gas Shells on an outer platform of Station Myria.",
+    "caption": "Ryu, Momo and Rei find the Gas Shells on an outer platform of Station Myria.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Gas Shells outside Station Myria"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-ghostbuster",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31353",
+    "title": "Ghostbuster from a faerie explorer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/1-SLUS_004.22_29012013_111621_0079.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "A faerie of the Faerie Village brings Ryu, Peco and Rei a Ghostbuster from her expedition.",
+    "caption": "A faerie of the Faerie Village brings Ryu, Peco and Rei a Ghostbuster from her expedition.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "Ghostbuster from a faerie explorer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-dragonfang",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31354",
+    "title": "ドラゴンファング (Dragonfang) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141117/23/pu2014/cb/24/j/o0480027213132498249.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu), レイ (Rei) and ペコロス (Peco) get ドラゴンファング (Dragonfang) after a battle in the ラボラトリー (Laboratory).",
+    "caption": "リュウ (Ryu), レイ (Rei) and ペコロス (Peco) get ドラゴンファング (Dragonfang) after a battle in the ラボラトリー (Laboratory).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "ドラゴンファング (Dragonfang) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-flame-talons",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31354",
+    "title": "Flame Talons in Mt. Zublo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/46-SLUS_004.22_21012013_183714_0728.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Peco finds the Flame Talons in a chest beside the lava of Mt. Zublo.",
+    "caption": "Peco finds the Flame Talons in a chest beside the lava of Mt. Zublo.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Flame Talons in Mt. Zublo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-rockbreaker",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31354",
+    "title": "Rockbreaker in the Factory",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2020/102-SLUS_004.22_03022013_152832_0724.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2020/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, Momo and Nina find the Rockbreaker below a hidden ladder in the Factory.",
+    "caption": "Ryu, Momo and Nina find the Rockbreaker below a hidden ladder in the Factory.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Rockbreaker in the Factory"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-beast-spear",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31355",
+    "title": "Beast Spear in the equipment menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2016/128-SLUS_004.22_29012013_103043_0206.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2016/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr can change from the Halberd to the Beast Spear, power 150 and weight 15, with the note Drain life. His agility would fall from 10 to 0.",
+    "caption": "Garr can change from the Halberd to the Beast Spear, power 150 and weight 15, with the note Drain life. His agility would fall from 10 to 0.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Beast Spear in the equipment menu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-aries-spear",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31355",
+    "title": "Aries Spear in the Factory",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2020/104-SLUS_004.22_03022013_152912_0329.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2020/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo finds the Aries Spear behind a broken wall in the Factory. Nina and Ryu are with her.",
+    "caption": "Momo finds the Aries Spear behind a broken wall in the Factory. Nina and Ryu are with her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Aries Spear in the Factory"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-dragon-spear",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31355",
+    "title": "Dragon Spear before Eden",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/84-SLUS_004.22_03022013_223457_0435.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei finds the Dragon Spear in a storeroom on the way to Eden. Ryu and Peco are with him.",
+    "caption": "Rei finds the Dragon Spear in a storeroom on the way to Eden. Ryu and Peco are with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Dragon Spear before Eden"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-mist-armor",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "ミストアーマー (Mist Armor) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141117/23/pu2014/8c/b3/j/o0480027213132497209.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The party gets 600 zenny and ミストアーマー (Mist Armor), which is dropped by the enemy of the same name below ミリア (Station Myria).",
+    "caption": "The party gets 600 zenny and ミストアーマー (Mist Armor), which is dropped by the enemy of the same name below ミリア (Station Myria).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "ミストアーマー (Mist Armor) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-burglar-garb",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "闇しょうぞく (Burglar Garb) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141117/23/pu2014/0f/e2/j/o0480027213132497208.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu), ガーランド (Garr) and モモ (Momo) get 1,674 zenny and 闇しょうぞく (Burglar Garb), which comes from ナイトロード (Vampire).",
+    "caption": "リュウ (Ryu), ガーランド (Garr) and モモ (Momo) get 1,674 zenny and 闇しょうぞく (Burglar Garb), which comes from ナイトロード (Vampire).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "闇しょうぞく (Burglar Garb) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-diana-dress",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "ディアナのドレス (Diana'sDress) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/41/e9/j/o0480027213139483704.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The party gets 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).",
+    "caption": "The party gets 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "ディアナのドレス (Diana'sDress) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-phantom-dress",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "ファントムドレス (PhantomDress) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/50/72/j/o0480027213139481865.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The party gets 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.",
+    "caption": "The party gets 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "ファントムドレス (PhantomDress) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-gideon-suit",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "ギデオンスーツ (Gideon's Garb) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/5a/d9/j/o0480027213139480786.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu), レイ (Rei) and ニーナ (Nina) get 300 zenny, two クレイモア (Claymore) and ギデオンスーツ (Gideon's Garb).",
+    "caption": "リュウ (Ryu), レイ (Rei) and ニーナ (Nina) get 300 zenny, two クレイモア (Claymore) and ギデオンスーツ (Gideon's Garb).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "ギデオンスーツ (Gideon's Garb) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-robe-of-wind",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "Robe of Wind at Steel Beach",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/42-SLUS_004.22_29012013_114420_0608.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Robe of Wind is in a chest hidden behind the containers of Steel Beach. Only Peco and Rei can be seen over the top.",
+    "caption": "The Robe of Wind is in a chest hidden behind the containers of Steel Beach. Only Peco and Rei can be seen over the top.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Robe of Wind at Steel Beach"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-sages-frock",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "Sage's Frock in the Factory",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2020/112-SLUS_004.22_03022013_153810_0228.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2020/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo finds the Sage's Frock in a chest at the end of a narrow way in the Factory. Nina and Ryu follow.",
+    "caption": "Momo finds the Sage's Frock in a chest at the end of a narrow way in the Factory. Nina and Ryu follow.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Sage's Frock in the Factory"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-holy-robe",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "Holy Robe in the equipment menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/31-SLUS_004.22_03022013_195113_0421.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo can wear the Holy Robe, defense 62 and weight 3, with the note Blessed armor.",
+    "caption": "Momo can wear the Holy Robe, defense 62 and weight 3, with the note Blessed armor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Holy Robe in the equipment menu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-burglar-garb-steal",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "Stealing the Burglar Garb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2025/5-SLUS_004.22_04022013_174256_0066.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2025/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei steals the Burglar Garb from the Vampire below Station Myria. Ryu and Garr stand behind him, and a NightBat helps the Vampire.",
+    "caption": "Rei steals the Burglar Garb from the Vampire below Station Myria. Ryu and Garr stand behind him, and a NightBat helps the Vampire.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Stealing the Burglar Garb"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-diana-dress-menu",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "Diana'sDress in the equipment menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2025/6-SLUS_004.22_04022013_174634_0254.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2025/",
+    "width": 512,
+    "height": 384,
+    "alt": "Nina can change from the Robe of Wind to Diana'sDress, defense 72 and weight 4, with the note Blessed Armor. Her defense would rise from 175 to 206.",
+    "caption": "Nina can change from the Robe of Wind to Diana'sDress, defense 72 and weight 4, with the note Blessed Armor. Her defense would rise from 175 to 206.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Diana'sDress in the equipment menu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-flame-shield",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31362",
+    "title": "Flame Shield in the equipment menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/88-SLUS_004.22_21012013_185835_0031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr can change from the MithrlShield to the Flame Shield, defense 25 and weight 3, with the note Resists flame. His defense would rise from 102 to 110.",
+    "caption": "Garr can change from the MithrlShield to the Flame Shield, defense 25 and weight 3, with the note Resists flame. His defense would rise from 102 to 110.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Flame Shield in the equipment menu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-protectors",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31362",
+    "title": "Protectors on the Black Ship",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/17-SLUS_004.22_03022013_100032_0727.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu finds the Protectors in a chest from a crate that the crane of the Black Ship has broken open.",
+    "caption": "Ryu finds the Protectors in a chest from a crate that the crane of the Black Ship has broken open.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Protectors on the Black Ship"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-dragon-shield",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31362",
+    "title": "DragonShield in the Laboratory",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/57-SLUS_004.22_03022013_200432_0884.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei opens the locked room in the Laboratory with three chests. This one has the DragonShield, and the others have the Giant Shield and the Dragon Helm.",
+    "caption": "Rei opens the locked room in the Laboratory with three chests. This one has the DragonShield, and the others have the Giant Shield and the Dragon Helm.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "DragonShield in the Laboratory"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-silver-tiara",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31363",
+    "title": "Silver Tiara before Eden",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/82-SLUS_004.22_03022013_223440_0321.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei finds the Silver Tiara behind the trees in front of Eden. Peco and Ryu are with him.",
+    "caption": "Rei finds the Silver Tiara behind the trees in front of Eden. Peco and Ryu are with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Silver Tiara before Eden"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-speed-boots",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31364",
+    "title": "いだてんのたび (Speed Boots) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504809",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.",
+    "caption": "リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "いだてんのたび (Speed Boots) in the desert"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-talisman",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31364",
+    "title": "Talisman in the cave of Mt. Glaus",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2004/15-SLUS_004.22_20122012_142319_0522.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2004/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo finds a Talisman on a skeleton at a dead end of the cave of Mt. Glaus. Ryu and Rei stand behind him.",
+    "caption": "Teepo finds a Talisman on a skeleton at a dead end of the cave of Mt. Glaus. Ryu and Rei stand behind him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Talisman in the cave of Mt. Glaus"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-artemis-cap",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31364",
+    "title": "Artemis' Cap at the Dump",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2009/65-SLUS_004.22_07012013_211227_0144.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2009/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo finds Artemis' Cap in a chest at the Dump. Ryu and Nina, both still children, follow her.",
+    "caption": "Momo finds Artemis' Cap in a chest at the Dump. Ryu and Nina, both still children, follow her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Artemis' Cap at the Dump"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-coupons",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31364",
+    "title": "Coupons in Dauna Mine",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2016/4-SLUS_004.22_28012013_142853_0958.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2016/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo finds the Coupons in a box behind a cracked wall of Dauna Mine, which only she can blow open. Ryu and Peco are with her.",
+    "caption": "Momo finds the Coupons in a box behind a cracked wall of Dauna Mine, which only she can blow open. Ryu and Peco are with her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Coupons in Dauna Mine"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-angler-rod",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31365",
+    "title": "Buying とびまるのさお (Angler Rod)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457423",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/828/",
+    "width": 640,
+    "height": 480,
+    "alt": "The handyman shop of the 共同体 (Faerie Village) sells とびまるのさお (Angler Rod) for 2,000 zenny.",
+    "caption": "The handyman shop of the 共同体 (Faerie Village) sells とびまるのさお (Angler Rod) for 2,000 zenny.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Buying とびまるのさお (Angler Rod)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-wooden-rod",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31365",
+    "title": "Choosing the Wooden Rod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2004/56-SLUS_004.22_24122012_112739_0552.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2004/",
+    "width": 512,
+    "height": 384,
+    "alt": "The fishing menu asks for a rod, and there is only the Wooden Rod.",
+    "caption": "The fishing menu asks for a rod, and there is only the Wooden Rod.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Choosing the Wooden Rod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-panacea",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31371",
+    "title": "Panacea below Wyndia Castle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/5-SLUS_004.22_07012013_110407_0023.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "Nina finds a Panacea in a chest below a rope ladder under Wyndia Castle. Ryu stands behind her.",
+    "caption": "Nina finds a Panacea in a chest below a rope ladder under Wyndia Castle. Ryu stands behind her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Panacea below Wyndia Castle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-water-jug",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31371",
+    "title": "Water Jug in the item list",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2021/7-SLUS_004.22_03022013_155210_0645.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2021/",
+    "width": 512,
+    "height": 384,
+    "alt": "The item list has 16 Water Jugs at the top, with the note that this water is needed for desert travel. Below are Vitamins, Beef Jerky, Antidote, Bass, Jellyfish, Power Food and Panacea.",
+    "caption": "The item list has 16 Water Jugs at the top, with the note that this water is needed for desert travel. Below are Vitamins, Beef Jerky, Antidote, Bass, Jellyfish, Power Food and Panacea.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Water Jug in the item list"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-firecracker",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31372",
+    "title": "Firecracker at McNeil Manor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/47-SLUS_004.22_29122012_103306_0317.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu finds a Firecracker in a chest on the balcony of McNeil Manor. Teepo and Rei come behind him.",
+    "caption": "Ryu finds a Firecracker in a chest on the balcony of McNeil Manor. Teepo and Rei come behind him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Firecracker at McNeil Manor"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-taser",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31372",
+    "title": "Taser in McNeil Manor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/7-SLUS_004.22_29122012_125806_0432.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu finds a Taser in a wooden box in the storeroom on the third floor of McNeil Manor. Teepo is with him.",
+    "caption": "Ryu finds a Taser in a wooden box in the storeroom on the third floor of McNeil Manor. Teepo is with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Taser in McNeil Manor"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-ivory-dice",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31372",
+    "title": "Ivory Dice in the Tower",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2009/17-SLUS_004.22_07012013_192106_0558.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2009/",
+    "width": 512,
+    "height": 384,
+    "alt": "Nina finds Ivory Dice in a chest in the Tower of Momo. Ryu and Momo stand behind her.",
+    "caption": "Nina finds Ivory Dice in a chest in the Tower of Momo. Ryu and Momo stand behind her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Ivory Dice in the Tower"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-mackerel-place",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31373",
+    "title": "The fishing place for シオタ (Mackerel)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422886",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/820/",
+    "width": 638,
+    "height": 454,
+    "alt": "At this fishing place near メーカース峡谷 (Maekyss Gorge) a sign says that the best topping for シースー (Shisu) is here. It is シオタ (Mackerel).",
+    "caption": "At this fishing place near メーカース峡谷 (Maekyss Gorge) a sign says that the best topping for シースー (Shisu) is here. It is シオタ (Mackerel).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "The fishing place for シオタ (Mackerel)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-ladon-icon",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31375",
+    "title": "Ladon Icon from a faerie explorer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2016/68-SLUS_004.22_28012013_152756_0142.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2016/",
+    "width": 512,
+    "height": 384,
+    "alt": "A faerie of the Faerie Village brings Ryu, Nina and Peco a Ladon Icon from her expedition. The antique shop pays 8,000 zenny for it.",
+    "caption": "A faerie of the Faerie Village brings Ryu, Nina and Peco a Ladon Icon from her expedition. The antique shop pays 8,000 zenny for it.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "Ladon Icon from a faerie explorer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-gems",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31376",
+    "title": "Gems in McNeil Manor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/19-SLUS_004.22_29122012_130100_0102.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Gems are in a cupboard of a bedroom on the second floor of McNeil Manor.",
+    "caption": "Gems are in a cupboard of a bedroom on the second floor of McNeil Manor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Gems in McNeil Manor"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-flower-jewel",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31376",
+    "title": "Flower Jewel near Genmel",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/14-SLUS_004.22_20012013_204831_0544.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Peco has hit the tree beside the tent near Genmel with his head, and the crow in it has dropped the Flower Jewel. Momo and Ryu stand by.",
+    "caption": "Peco has hit the tree beside the tent near Genmel with his head, and the crow in it has dropped the Flower Jewel. Momo and Ryu stand by.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Flower Jewel near Genmel"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-inoculation",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31380",
+    "title": "The inoculation shop of Wyndia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/33-SLUS_004.22_07012013_111606_0235.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "The inoculation shop of Wyndia offers Nina, level 5, each of its eight kinds of protection for 50 zenny.",
+    "caption": "The inoculation shop of Wyndia offers Nina, level 5, each of its eight kinds of protection for 50 zenny.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "The inoculation shop of Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-plant-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31381",
+    "title": "The crop store of the Plant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2010/19-SLUS_004.22_11012013_122704_0346.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
+    "width": 512,
+    "height": 384,
+    "alt": "The store of the Plant sells Mandrake, Antidote, Eye Drops and Molotov. The line above the Mandrake begins \"Heals all HP, and...\" and leaves out that maximum HP falls.",
+    "caption": "The store of the Plant sells Mandrake, Antidote, Eye Drops and Molotov. The line above the Mandrake begins \"Heals all HP, and...\" and leaves out that maximum HP falls.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "The crop store of the Plant"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-junk-town-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31382",
+    "title": "The item shop of Junk Town",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/66-SLUS_004.22_21012013_184752_0623.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "The item shop of Junk Town sells Titan Belt, High Boots, Wisdom Ring and Lion's Belt for 3,000 zenny each, and items for battle.",
+    "caption": "The item shop of Junk Town sells Titan Belt, High Boots, Wisdom Ring and Lion's Belt for 3,000 zenny each, and items for battle.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "The item shop of Junk Town"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-urkan-tapa-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31382",
+    "title": "The weapon shop of Urkan Tapa",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/76-SLUS_004.22_21012013_185306_0850.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "The shop of Urkan Tapa sells Claymore, Flare Sword, Long Spear, Halberd and mithril armor.",
+    "caption": "The shop of Urkan Tapa sells Claymore, Flare Sword, Long Spear, Halberd and mithril armor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "The weapon shop of Urkan Tapa"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-sekine-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31382",
+    "title": "Sekine's shop in Syn City",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/68-SLUS_004.22_22012013_140308_0543.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "The shop of Sekine in Syn City has only AshurasSword and ManlyClothes. The English version describes ManlyClothes as Unlimited use of Skill Notes, which belongs to the Fountain Pen.",
+    "caption": "The shop of Sekine in Syn City has only AshurasSword and ManlyClothes. The English version describes ManlyClothes as Unlimited use of Skill Notes, which belongs to the Fountain Pen.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "Sekine's shop in Syn City"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-kombinat-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31383",
+    "title": "The weapon shop of Kombinat",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/92-SLUS_004.22_03022013_102138_0639.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "The shop of Kombinat has the Heat Shotel, power 76 and weight 3, for 7,600 zenny instead of 9,500.",
+    "caption": "The shop of Kombinat has the Heat Shotel, power 76 and weight 3, for 7,600 zenny instead of 9,500.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "The weapon shop of Kombinat"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-dragnier-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31383",
+    "title": "The shop of Dragnier",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2020/18-SLUS_004.22_03022013_145938_0913.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2020/",
+    "width": 512,
+    "height": 384,
+    "alt": "The shop of Dragnier has the DamascusSwd, power 105 and weight 4, for 12,800 zenny instead of 16,000.",
+    "caption": "The shop of Dragnier has the DamascusSwd, power 105 and weight 4, for 12,800 zenny instead of 16,000.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "The shop of Dragnier"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-caer-xhan-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31383",
+    "title": "The weapon shop of Caer Xhan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2021/66-SLUS_004.22_03022013_162730_0267.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2021/",
+    "width": 512,
+    "height": 384,
+    "alt": "The shop of Caer Xhan has the SeekingSword, power 110 and weight 2, for 16,000 zenny instead of 20,000.",
+    "caption": "The shop of Caer Xhan has the SeekingSword, power 110 and weight 2, for 16,000 zenny instead of 20,000.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "The weapon shop of Caer Xhan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-village-emphasis",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31384",
+    "title": "Choosing the shop of a faerie",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2016/64-SLUS_004.22_28012013_151029_0391.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2016/",
+    "width": 512,
+    "height": 384,
+    "alt": "The village menu asks Emphasize what? with Weapons, Items and Handyman to choose from.",
+    "caption": "The village menu asks Emphasize what? with Weapons, Items and Handyman to choose from.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "Choosing the shop of a faerie"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-village-weapons",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31384",
+    "title": "The weapon shop of the Faerie Village",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2016/69-SLUS_004.22_28012013_154010_0274.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2016/",
+    "width": 512,
+    "height": 384,
+    "alt": "The weapon shop for ability shows Ouroboros, power 80 and weight 5, which also raises intelligence. Prices are 20% lower because of the Coupons.",
+    "caption": "The weapon shop for ability shows Ouroboros, power 80 and weight 5, which also raises intelligence. Prices are 20% lower because of the Coupons.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "The weapon shop of the Faerie Village"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-village-handyman",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31384",
+    "title": "The handyman shop of the Faerie Village",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2016/74-SLUS_004.22_28012013_185121_0990.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2016/",
+    "width": 512,
+    "height": 384,
+    "alt": "The handyman shop for ability shows HiddenDagger, power 51 and weight 1, with a chance of instant kill. It also has Angling Rod, Bell Collar, Soul Gem and Holy Mantle.",
+    "caption": "The handyman shop for ability shows HiddenDagger, power 51 and weight 1, with a chance of instant kill. It also has Angling Rod, Bell Collar, Soul Gem and Holy Mantle.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "The handyman shop of the Faerie Village"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-manillo",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31385",
+    "title": "Catching a Manillo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2004/72-SLUS_004.22_24122012_114535_0259.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2004/",
+    "width": 512,
+    "height": 384,
+    "alt": "A Manillo of 102 cm is on the line, worth 250 points. It opens its shop when it is landed.",
+    "caption": "A Manillo of 102 cm is on the line, worth 250 points. It opens its shop when it is landed.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Catching a Manillo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-trade-silver-knife",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31385",
+    "title": "Trading fish for a Silver Knife",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2004/73-SLUS_004.22_24122012_114603_0425.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2004/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Manillo southwest of McNeil wants two Rainbow Trout and two Trout for a Silver Knife, power 12, weight 1 and holy.",
+    "caption": "The Manillo southwest of McNeil wants two Rainbow Trout and two Trout for a Silver Knife, power 12, weight 1 and holy.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Trading fish for a Silver Knife"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-trade-chain-cap",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31385",
+    "title": "Trading fish for a Chain Cap",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/103-SLUS_004.22_07012013_114957_0796.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Manillo south of the Tower wants one Bass and three Blowfish for a Chain Cap, defense 19 and weight 5.",
+    "caption": "The Manillo south of the Tower wants one Bass and three Blowfish for a Chain Cap, defense 19 and weight 5.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Trading fish for a Chain Cap"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-ryu-protect",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31208",
+    "title": "リュウ (Ryu) learns カテクト (Protect)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908655",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 640,
+    "height": 399,
+    "alt": "リュウ (Ryu) reaches level 6 and learns カテクト (Protect).",
+    "caption": "リュウ (Ryu) reaches level 6 and learns カテクト (Protect).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ (Ryu) learns カテクト (Protect)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-rei-jolt",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31208",
+    "title": "Rei learns Jolt",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/72-SLUS_004.22_29122012_145547_0058.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei reaches level 9 and learns Jolt.",
+    "caption": "Rei reaches level 9 and learns Jolt.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Rei learns Jolt"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-jolt",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31209",
+    "title": "Jolt in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2010/4-SLUS_004.22_08012013_180336_0594.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
+    "width": 512,
+    "height": 384,
+    "alt": "Jolt strikes an Orc. Nina and Ryu, named Ken by this player, are still standing, and Momo is knocked out.",
+    "caption": "Jolt strikes an Orc. Nina and Ryu, named Ken by this player, are still standing, and Momo is knocked out.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Jolt in battle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-lightning",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31209",
+    "title": "Lightning in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/82-SLUS_004.22_29122012_145850_0717.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Balio uses Lightning on Rei, Teepo and Ryu, named Ken by this player, in the fight against him and Sunder in Cedar Woods.",
+    "caption": "Balio uses Lightning on Rei, Teepo and Ryu, named Ken by this player, in the fight against him and Sunder in Cedar Woods.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Lightning in battle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-myollnir",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31209",
+    "title": "Myollnir in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2012/126-SLUS_004.22_19012013_232300_0396.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2012/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu as a dragon strikes the Dolphin with Myollnir. Nina and Momo are in the party.",
+    "caption": "Ryu as a dragon strikes the Dolphin with Myollnir. Nina and Momo are in the party.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat",
+      "transformations"
+    ],
+    "subjects": [
+      "Myollnir in battle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-rei-myollnir",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31209",
+    "title": "Rei learns Myollnir",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/51-SLUS_004.22_04022013_161958_0758.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei reaches level 38 and learns Myollnir, his last spell.",
+    "caption": "Rei reaches level 38 and learns Myollnir, his last spell.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Rei learns Myollnir"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-garr-inferno",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31209",
+    "title": "Garr learns Inferno",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2025/4-SLUS_004.22_04022013_174203_0848.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2025/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr reaches level 30 and learns Inferno, his last spell.",
+    "caption": "Garr reaches level 30 and learns Inferno, his last spell.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Garr learns Inferno"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-ryu-rejuvenate",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31219",
+    "title": "Ryu learns Rejuvenate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/4-SLUS_004.22_04012013_144958_0211.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, named Ken by this player, reaches level 10 and learns Rejuvenate.",
+    "caption": "Ryu, named Ken by this player, reaches level 10 and learns Rejuvenate.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu learns Rejuvenate"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-ryu-restore",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31219",
+    "title": "Ryu learns Restore",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/176-SLUS_004.22_03022013_144148_0141.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, named Ken by this player, reaches level 29 and learns Restore.",
+    "caption": "Ryu, named Ken by this player, reaches level 29 and learns Restore.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu learns Restore"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-ryu-vigor",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31219",
+    "title": "Ryu learns Vigor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/60-SLUS_004.22_03022013_224319_0535.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, named Ken by this player, reaches level 34 and learns Vigor.",
+    "caption": "Ryu, named Ken by this player, reaches level 34 and learns Vigor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu learns Vigor"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-ryu-barrier",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31239",
+    "title": "Ryu learns Barrier",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/24-SLUS_004.22_03022013_100517_0640.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, named Ken by this player, reaches level 26 and learns Barrier.",
+    "caption": "Ryu, named Ken by this player, reaches level 26 and learns Barrier.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu learns Barrier"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",

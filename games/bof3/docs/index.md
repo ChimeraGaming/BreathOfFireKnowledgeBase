@@ -24,6 +24,9 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Recent updates](revisions/index.md) | Changes to this knowledge base |
 | [Playing Breath of Fire III](walkthroughs/playing.md) | Where to find every master, dragon gene and shop, with the dragon forms |
 | [Bosses](enemies/bosses.md) | Every boss in story order with place, HP, items and tactics |
+| [All weapons](items/weapons.md) and [armor](items/armor.md) | Every weapon, piece of armor, accessory, rod and lure in Japanese and English |
+| [All items](items/list.md) and [shops](items/shop-lists.md) | Every item, fish and antique, every shop and the trades for fish |
+| [All magic](combat/spells.md) | Every spell in Japanese and English with the levels at which it is learned |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 | [The journey, part 1](story/journey.md) | The mine, the boy in the woods, Bunyan, the Nue and the thanks of McNeil |
 | [The journey, part 2](story/journey-2.md) | McNeil Manor, the burning house, Mt. Myrneg, Wyndia and Nina |

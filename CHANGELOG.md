@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.103 - 2027-01-01
+
+- Added pages with all weapons, armor, accessories, fishing gear, items, shops, fish trades and magic of Breath of Fire III in Japanese and English.
+- Added 75 pictures to them and 8 guide pages to the resource list.
+
 ## 0.3.102 - 2027-01-01
 
 - Added three pages with all 199 enemies of Breath of Fire II: Japanese and English names, values, types and drops.
