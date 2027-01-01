@@ -331,6 +331,14 @@ Some doors open only for a high enough D-Ratio. Ryu starts with 1/8192, and the 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/).
 <!-- /illustration:bof5-play-06-17 -->
 
+<!-- illustration:bof5-ryointothesky-clear-save-japanese -->
+![The save of リュウ (Ryu) after the ending: Clear 1, Retry 2 and a D-ratio of 1/2048 after 28 hours and 13 minutes.](https://stat.ameba.jp/user_images/20250118/05/ryointothesky/d8/44/j/o4000300015534304043.jpg)
+
+*The save of リュウ (Ryu) after the ending: Clear 1, Retry 2 and a D-ratio of 1/2048 after 28 hours and 13 minutes.*
+
+Japanese PlayStation 2 version; photo of the screen. Capcom (game imagery); ryointothesky (ブレスオブファイア5 ドラゴンクォーター（PS2GA）クリア). [Source](https://ameblo.jp/ryointothesky/entry-12882877164.html).
+<!-- /illustration:bof5-ryointothesky-clear-save-japanese -->
+
 The game then gives points for the clear time, opened chests, used Save Tokens, Extra turns, the explored map and the optional dungeon, and up to 50 points for the average level of the party. ([part 29](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/))
 
 | Points | D-Ratio |

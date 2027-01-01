@@ -274,6 +274,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2023/).
 <!-- /illustration:bof3-journey-no-choice -->
 
+<!-- illustration:bof3-kiroe-180610-5-japanese -->
+![The word 大勝利, "great victory", stands over the beaten ドラゴンロード (Dragon Lord). リュウ (Ryu), モモ (Momo) and レイ (Rei) have won.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160444.jpg)
+
+*The word 大勝利, "great victory", stands over the beaten ドラゴンロード (Dragon Lord). リュウ (Ryu), モモ (Momo) and レイ (Rei) have won.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/06/10/162057).
+<!-- /illustration:bof3-kiroe-180610-5-japanese -->
+
 <!-- illustration:bof3-journey-teepo-beaten-japanese -->
 ![ティーポ (Teepo) is on his knees after the fight in エデン (Eden). レイ (Rei) and リュウ (Ryu) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181321)
 
@@ -290,6 +298,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2023/).
 <!-- /illustration:bof3-journey-teepo-beaten -->
 
+<!-- illustration:bof3-kiroe-180610-6-japanese -->
+![ティーポ (Teepo) says that it was good to be a thief together with レイ (Rei) and リュウ (Ryu).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160534.jpg)
+
+*ティーポ (Teepo) says that it was good to be a thief together with レイ (Rei) and リュウ (Ryu).*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/06/10/162057).
+<!-- /illustration:bof3-kiroe-180610-6-japanese -->
+
 <!-- illustration:bof3-journey-rei-and-teepo-japanese -->
 ![ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and the hero and モモ (Momo) look on.](https://assets.st-note.com/img/1771827553-g9bcJsGwiZ5POBtvDXnl4CQe.png?width=1200)
 
@@ -305,6 +321,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2023/).
 <!-- /illustration:bof3-journey-rei-and-teepo -->
+
+<!-- illustration:bof3-kiroe-180610-7-japanese -->
+![レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160617.jpg)
+
+*レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/06/10/162057).
+<!-- /illustration:bof3-kiroe-180610-7-japanese -->
 
 <!-- illustration:bof3-journey-card-a-japanese -->
 ![In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325)
@@ -337,6 +361,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 <!-- /illustration:bof3-journey-level-a -->
+
+<!-- illustration:bof3-kiroe-180610-8-japanese -->
+![At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160556.jpg)
+
+*At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/06/10/162057).
+<!-- /illustration:bof3-kiroe-180610-8-japanese -->
 
 For this fight see [Bosses](../enemies/bosses.md). As he dies he says that he never wanted the power of the dragon and only wished to be with レイ (Rei) and リュウ (Ryu). The last card key opens the way to the goddess. [diary day 26](https://labyrinthwalk.no-mania.com/Entry/848/), [diary part 2](https://note.com/quirky_mimosa779/n/n3fede5319a16), [playthrough part 23](https://lparchive.org/Breath-of-Fire-III/Update%2023/), [playthrough part 24](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 

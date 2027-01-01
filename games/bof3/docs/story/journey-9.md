@@ -81,6 +81,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-journey-cliff-map -->
 
+<!-- illustration:bof3-kiroe-171112-3-japanese -->
+![In a house in クリフ (Cliff), someone asks リュウ (Ryu), ガーランド (Garr) and レイ (Rei) if they have met before.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213100.jpg)
+
+*In a house in クリフ (Cliff), someone asks リュウ (Ryu), ガーランド (Garr) and レイ (Rei) if they have met before.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/11/12/214824).
+<!-- /illustration:bof3-kiroe-171112-3-japanese -->
+
 The way there is タイドパレス (Tidal Caves). Every few battles the water rises or falls and opens another path. [diary day 16](https://labyrinthwalk.no-mania.com/Entry/800/), [playthrough part 16](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 
 ## [33132] ガイスト (Gaist)

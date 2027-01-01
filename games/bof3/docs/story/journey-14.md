@@ -29,6 +29,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 <!-- /illustration:bof3-journey-sample-nue -->
 
+<!-- illustration:bof3-chihaya-b8-japanese -->
+![Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), the hero and モモ (Momo).](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/32/27/j/o1080081014967706885.jpg)
+
+*Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), the hero and モモ (Momo).*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
+<!-- /illustration:bof3-chihaya-b8-japanese -->
+
 <!-- illustration:bof3-journey-sample-three-japanese -->
 ![ミクバ (Mikba) as a winged demon is back as サンプル3 (Sample 3), and there are two of them. モモ (Momo), レイ (Rei) and リュウ (Ryu) fight.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181341)
 
@@ -61,6 +69,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 <!-- /illustration:bof3-journey-sample-four -->
 
+<!-- illustration:bof3-chihaya-b9-japanese -->
+![サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces the hero as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/fe/80/j/o1080081014967706890.jpg)
+
+*サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces the hero as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
+<!-- /illustration:bof3-chihaya-b9-japanese -->
+
 <!-- illustration:bof3-journey-sample-chickens-japanese -->
 ![リュウ (Ryu), モモ (Momo) and ガーランド (Garr) fight five large chickens among the samples.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180708/20180708154202.jpg)
 
@@ -92,6 +108,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 <!-- /illustration:bof3-journey-sample-stallions -->
+
+<!-- illustration:bof3-chihaya-b7-japanese -->
+![The hero and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/74/68/j/o1080081014967706878.jpg)
+
+*The hero and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
+<!-- /illustration:bof3-chihaya-b7-japanese -->
 
 Each room is dark until the party walks in. At the end of the maze there is a place to rest. [diary day 26](https://labyrinthwalk.no-mania.com/Entry/848/), [diary entry of 2018-07-08](https://kiroe.hatenablog.com/entry/2018/07/08/154654), [diary part 2](https://note.com/quirky_mimosa779/n/n3fede5319a16), [playthrough part 24](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 
@@ -248,6 +272,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 <!-- /illustration:bof3-journey-peco-asks -->
+
+<!-- illustration:bof3-kiroe-180815-0-japanese -->
+![ペコロス (Peco) asks ミリア (Myria) if she does not know who he is. リュウ (Ryu) stands between her and his friends.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180815/20180815214104.jpg)
+
+*ペコロス (Peco) asks ミリア (Myria) if she does not know who he is. リュウ (Ryu) stands between her and his friends.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/08/15/215815).
+<!-- /illustration:bof3-kiroe-180815-0-japanese -->
 
 None of the friends wants to hand リュウ (Ryu) over. The goddess sends them away, but she forgot ペコロス (Peco), through whom the great wise tree speaks. [diary day 27](https://labyrinthwalk.no-mania.com/Entry/850/), [diary entry of 2018-08-15](https://kiroe.hatenablog.com/entry/2018/08/15/215815), [diary part 2](https://note.com/quirky_mimosa779/n/n3fede5319a16), [playthrough part 25](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 
@@ -445,6 +477,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 <!-- /illustration:bof3-journey-four-friends -->
 
+<!-- illustration:bof3-chihaya-b13-japanese -->
+![The credits name the ending theme "Pure Again", with all instruments and words by AKARI KAIDA.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/4c/df/j/o1080075614967706899.jpg)
+
+*The credits name the ending theme "Pure Again", with all instruments and words by AKARI KAIDA.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
+<!-- /illustration:bof3-chihaya-b13-japanese -->
+
 <!-- illustration:bof3-journey-fin-japanese -->
 ![ペコロス (Peco) has become a young plant in the desert. The word Fin ends the game.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368447576)
 
@@ -460,6 +500,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 <!-- /illustration:bof3-journey-fin -->
+
+<!-- illustration:bof3-chihaya-b0-japanese -->
+![After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/4b/cd/j/o1080081014967706845.jpg)
+
+*After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
+<!-- /illustration:bof3-chihaya-b0-japanese -->
 
 A Guardian lives only as long as the goddess, so ガーランド (Garr) stays and turns to stone. ディース (Deis) is the sister of ミリア (Myria). She comforts her and stays with her. The others escape and look out over the desert, and ペコロス (Peco) grows there as a new tree. [diary day 28](https://labyrinthwalk.no-mania.com/Entry/851/), [diary part 2](https://note.com/quirky_mimosa779/n/n3fede5319a16), [playthrough part 25](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 

@@ -210,6 +210,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 <!-- /illustration:bof3-journey-road-closed -->
 
+<!-- illustration:bof3-kiroe-171021-0-japanese -->
+![ガーランド (Garr) and リュウ (Ryu) at the wall of マクニール邸 (McNeil Manor). Soldiers now stand where the three thieves once climbed in.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171021/20171021184119.jpg)
+
+*ガーランド (Garr) and リュウ (Ryu) at the wall of マクニール邸 (McNeil Manor). Soldiers now stand where the three thieves once climbed in.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/21/191118).
+<!-- /illustration:bof3-kiroe-171021-0-japanese -->
+
 <!-- illustration:bof3-journey-loki-again-japanese -->
 ![In マクニール村 (McNeil), ズルスル (Loki), in the green hood, tells a man that the mayor has done crooked things for a long time. リュウ (Ryu) stands next to him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586756)
 
@@ -225,6 +233,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 <!-- /illustration:bof3-journey-loki-again -->
+
+<!-- illustration:bof3-kiroe-171021-2-japanese -->
+![ガーランド (Garr) and リュウ (Ryu) talk to the men at the gate of マクニール邸 (McNeil Manor). The player spotted ニーナ (Nina) in the yard, at the upper left.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171021/20171021184134.jpg)
+
+*ガーランド (Garr) and リュウ (Ryu) talk to the men at the gate of マクニール邸 (McNeil Manor). The player spotted ニーナ (Nina) in the yard, at the upper left.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/21/191118).
+<!-- /illustration:bof3-kiroe-171021-2-japanese -->
 
 <!-- illustration:bof3-journey-is-that-you-japanese -->
 ![At the old house in シーダの森 (Cedar Woods), レイ (Rei) asks if it is リュウ (Ryu).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586760)
@@ -297,6 +313,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記07\_青年期トラさん加入まで). [Source](https://ameblo.jp/pu2014/entry-11917429601.html).
 <!-- /illustration:bof3-pu2014-29601-00-japanese -->
+
+<!-- illustration:bof3-kiroe-171021-7-japanese -->
+![At the campfire, ガーランド (Garr) asks リュウ (Ryu) if this is the レイ (Rei) he was looking for before.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171021/20171021190703.jpg)
+
+*At the campfire, ガーランド (Garr) asks リュウ (Ryu) if this is the レイ (Rei) he was looking for before.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/21/191118).
+<!-- /illustration:bof3-kiroe-171021-7-japanese -->
 
 There they hear that a wounded tiger has fled into シーダの森 (Cedar Woods). リュウ goes up to the old house alone and finds レイ (Rei). He is the tiger. He thought that リュウ and ティーポ (Teepo) were dead and has hunted the people of the organization ever since. He is glad, but he will not stop. Soon after, ズルスル (Loki) is found beaten up in the village. [diary day 12](https://labyrinthwalk.no-mania.com/Entry/778/), [diary entry of 2017-10-21](https://kiroe.hatenablog.com/entry/2017/10/21/191118), [diary entry of 2017-10-22](https://kiroe.hatenablog.com/entry/2017/10/22/173642), [playthrough part 14](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 

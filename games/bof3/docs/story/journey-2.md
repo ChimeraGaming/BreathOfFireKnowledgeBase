@@ -366,6 +366,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
 <!-- /illustration:bof3-journey-warned -->
 
+<!-- illustration:bof3-kiroe-170817-2-japanese -->
+![In front of his house, ババデル (Bunyan) tells リュウ (Ryu) that レイ (Rei) and ティーポ (Teepo) are probably gone.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170817/20170817214503.jpg)
+
+*In front of his house, ババデル (Bunyan) tells リュウ (Ryu) that レイ (Rei) and ティーポ (Teepo) are probably gone.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/08/17/220940).
+<!-- /illustration:bof3-kiroe-170817-2-japanese -->
+
 <!-- illustration:bof3-journey-master-japanese -->
 ![ババデル (Bunyan) asks リュウ (Ryu) if he wants to learn from him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173642)
 

@@ -258,6 +258,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-journey-got-passport -->
 
+<!-- illustration:bof3-kiroe-171029-5-japanese -->
+![レイ (Rei) tries to take his leave at the feast in the castle of ウインディア (Wyndia) in very polite words. ニーナ (Nina) stands beside him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184600.jpg)
+
+*レイ (Rei) tries to take his leave at the feast in the castle of ウインディア (Wyndia) in very polite words. ニーナ (Nina) stands beside him.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/29/190042).
+<!-- /illustration:bof3-kiroe-171029-5-japanese -->
+
 <!-- illustration:bof3-journey-portal-japanese -->
 ![Under the castle, ハニー (Honey) enters a code and starts an old machine. レイ (Rei) looks on.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748687)
 
@@ -273,6 +281,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-journey-portal -->
+
+<!-- illustration:bof3-kiroe-171029-6-japanese -->
+![In the tent, レイ (Rei) has nothing against running away from home: 家出、けっこう. リュウ (Ryu) and モモ (Momo) are with him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184609.jpg)
+
+*In the tent, レイ (Rei) has nothing against running away from home: 家出、けっこう. リュウ (Ryu) and モモ (Momo) are with him.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/29/190042).
+<!-- /illustration:bof3-kiroe-171029-6-japanese -->
 
 The king is thankful and gives them the passport. Then a soldier recognizes レイ as a friend of リュウ (Ryu). The two flee to the basement, where ハニー (Honey) starts an old machine that carries them out of the castle. ニーナ tells her mother that she is not only a princess, and goes. [diary day 14](https://labyrinthwalk.no-mania.com/Entry/789/), [diary entry of 2017-10-29](https://kiroe.hatenablog.com/entry/2017/10/29/190042), [playthrough part 16](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 

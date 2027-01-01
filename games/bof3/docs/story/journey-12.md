@@ -119,6 +119,30 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
 <!-- /illustration:bof3-journey-last-camp -->
 
+<!-- illustration:bof3-kiroe-180128-0-japanese -->
+![In the tent in the desert, レイ (Rei) says that he is still fine, but that it may be hard on the scholar, モモ (Momo). She sits by ニーナ (Nina).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180128/20180128205249.jpg)
+
+*In the tent in the desert, レイ (Rei) says that he is still fine, but that it may be hard on the scholar, モモ (Momo). She sits by ニーナ (Nina).*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/01/28/212947).
+<!-- /illustration:bof3-kiroe-180128-0-japanese -->
+
+<!-- illustration:bof3-kiroe-180128-2-japanese -->
+![モモ (Momo) answers that she is fine, because she is not as furry as a certain tiger man.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180128/20180128205257.jpg)
+
+*モモ (Momo) answers that she is fine, because she is not as furry as a certain tiger man.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/01/28/212947).
+<!-- /illustration:bof3-kiroe-180128-2-japanese -->
+
+<!-- illustration:bof3-kiroe-180128-3-japanese -->
+![レイ (Rei) offers that he, リュウ (Ryu) and ガーランド (Garr) do the fighting in the desert, so that ニーナ (Nina) and モモ (Momo) can rest.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180128/20180128205302.jpg)
+
+*レイ (Rei) offers that he, リュウ (Ryu) and ガーランド (Garr) do the fighting in the desert, so that ニーナ (Nina) and モモ (Momo) can rest.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/01/28/212947).
+<!-- /illustration:bof3-kiroe-180128-3-japanese -->
+
 <!-- illustration:bof3-journey-north-star-japanese -->
 ![ホイス (Horis) points at 北の大星, the star that always stands in the north.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504789)
 

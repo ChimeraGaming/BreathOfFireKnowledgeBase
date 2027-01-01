@@ -22,6 +22,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/10/29/190042).
 <!-- /illustration:bof3-kiroe-camp -->
 
+<!-- illustration:bof3-kiroe-171112-6-japanese -->
+![In the tent, リュウ (Ryu) looks at the sleeping ペコロス (Peco) and finds that he cannot settle down without seeing that face. ガーランド (Garr) stands beside them.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213144.jpg)
+
+*In the tent, リュウ (Ryu) looks at the sleeping ペコロス (Peco) and finds that he cannot settle down without seeing that face. ガーランド (Garr) stands beside them.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/11/12/214824).
+<!-- /illustration:bof3-kiroe-171112-6-japanese -->
+
 <!-- illustration:bof3-capcom25-camp -->
 ![Peco, Nina, Rei, Ryu, Momo and Garr rest around the campfire. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/7f2f917ea845abdee575b21884c90958.gif)
 

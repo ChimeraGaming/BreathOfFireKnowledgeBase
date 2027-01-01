@@ -2058,5 +2058,35 @@
     "evidence": [
       "https://plaza.rakuten.co.jp/guendren/diary/201103250000/"
     ]
+  },
+  {
+    "id": "bof5-ryointothesky-clear-report",
+    "name": "ブレスオブファイア5 ドラゴンクォーター（PS2GA）クリア",
+    "author": "ryointothesky (Ameba Blog)",
+    "originalUrl": "https://ameblo.jp/ryointothesky/entry-12882877164.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A report after 28 hours and 13 minutes: how hard the game is, the limits on saving and healing, the fear of the D-カウンター, and why the ending was worth it.",
+    "lastUpdate": null,
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "canonicalUrl": "https://ameblo.jp/ryointothesky/entry-12882877164.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/ryointothesky/entry-12882877164.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/ryointothesky/entry-12882877164.html"
+    ]
   }
 ]

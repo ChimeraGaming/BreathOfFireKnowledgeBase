@@ -2,6 +2,14 @@
 
 Official platform and regional events are listed here without replacing the [target-specific release register](index.md).
 
+<!-- illustration:bof3-chihaya-a0-japanese -->
+![The title screen of the Japanese PSP version carries the years 1997 and 2005.](https://stat.ameba.jp/user_images/20210622/17/chihayafuru0402/43/41/j/o1080081014961335374.jpg)
+
+*The title screen of the Japanese PSP version carries the years 1997 and 2005.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-chihaya-a0-japanese -->
+
 <!-- illustration:bof3-rpgfan-title-2005 -->
 ![This title screen carries the copyright years 1997 and 2005.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-055.jpg)
 
@@ -37,6 +45,30 @@ Capcom's [North American announcement](https://news.capcomusa.com/capkel/blog/20
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_釣り攻略). [Source](https://ameblo.jp/pu2014/entry-11911414121.html).
 <!-- /illustration:bof3-pu2014-lure-technique-in-30325-japanese -->
 
+<!-- illustration:bof3-chihaya-a3-japanese -->
+![A battle on the wide screen of the PSP. レイ (Rei), the hero and ティーポ (Teepo) fight a めだまグミ and a めつつき.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/18/1e/j/o1080081014962953760.jpg)
+
+*A battle on the wide screen of the PSP. レイ (Rei), the hero and ティーポ (Teepo) fight a めだまグミ and a めつつき.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-chihaya-a3-japanese -->
+
+<!-- illustration:bof3-chihaya-a4-japanese -->
+![The item menu on the PSP after 2 hours and 10 minutes, with the hero, ティーポ (Teepo) and レイ (Rei).](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/4d/fb/j/o1080081014962953762.jpg)
+
+*The item menu on the PSP after 2 hours and 10 minutes, with the hero, ティーポ (Teepo) and レイ (Rei).*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-chihaya-a4-japanese -->
+
+<!-- illustration:bof3-chihaya-b3-japanese -->
+![The screen for changing the party on the PSP. モモ (Momo), the hero and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/48/8b/j/o1080081014967706856.jpg)
+
+*The screen for changing the party on the PSP. モモ (Momo), the hero and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
+<!-- /illustration:bof3-chihaya-b3-japanese -->
+
 | Change | Source |
 | --- | --- |
 | Widescreen support | Capcom |
@@ -44,6 +76,8 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_釣り攻略). [Sourc
 | FISHING MODE, for fishing only | Capcom, XNEO |
 | GALLERY MODE, with design material of the game | XNEO |
 | Different colors and moves for some enemies | XNEO |
+
+The photos of a blue PSP here and on other pages are from the player 千早, who named the hero チハヤ. They come from two posts, at the [start](https://ameblo.jp/chihayafuru0402/entry-12682154171.html) and the [end](https://ameblo.jp/chihayafuru0402/entry-12684661809.html) of the game.
 
 FISHING MODE has timed challenges and is opened from the start menu. ([RPGFan](https://www.rpgfan.com/review/breath-of-fire-iii-3/)) One player reports that it unlocks when you save after the last battle, and that the challenges open pictures in GALLERY MODE. ([Chapter Cheats](https://www.chaptercheats.com/cheats/psp/19300/breath-of-fire-3-cheat-codes)) A [Japanese player](https://ameblo.jp/ryointothesky/entry-12734067838.html) also describes the two modes this way: fishing opens the gallery.
 

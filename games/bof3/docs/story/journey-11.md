@@ -259,6 +259,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
 <!-- /illustration:bof3-journey-elder-calls -->
 
+<!-- illustration:bof3-kiroe-171230-0-japanese -->
+![In ドラグニール (Dragnier), レイ (Rei) tells リュウ (Ryu) that someone over there looks downcast and wants to go and tease him. The player writes that he means ガーランド (Garr).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171230/20171230210843.jpg)
+
+*In ドラグニール (Dragnier), レイ (Rei) tells リュウ (Ryu) that someone over there looks downcast and wants to go and tease him. The player writes that he means ガーランド (Garr).*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/12/30/211622).
+<!-- /illustration:bof3-kiroe-171230-0-japanese -->
+
 They gave up their power, hid from the Guardians and waited for リュウ (Ryu). ガーランド (Garr) knows that they still see him as an enemy, and レイ (Rei) tells him that only the opinion of リュウ counts. [diary day 21](https://labyrinthwalk.no-mania.com/Entry/833/), [playthrough part 20](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
 
 ## [33155] ボノ (Jono)
@@ -296,6 +304,22 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
 <!-- /illustration:bof3-journey-jono-nina -->
+
+<!-- illustration:bof3-kiroe-180121-0-japanese -->
+![ボノ (Jono) tells ガーランド (Garr) to stop calling him an old man, since they are the same age. モモ (Momo) and リュウ (Ryu) stand at the stairs.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180121/20180121215303.jpg)
+
+*ボノ (Jono) tells ガーランド (Garr) to stop calling him an old man, since they are the same age. モモ (Momo) and リュウ (Ryu) stand at the stairs.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/01/21/221517).
+<!-- /illustration:bof3-kiroe-180121-0-japanese -->
+
+<!-- illustration:bof3-kiroe-180121-4-japanese -->
+![ニーナ (Nina) has asked リュウ (Ryu) what to do about the wish of ボノ (Jono). He can ask why she asks him, or say that he does not mind.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180121/20180121215427.jpg)
+
+*ニーナ (Nina) has asked リュウ (Ryu) what to do about the wish of ボノ (Jono). He can ask why she asks him, or say that he does not mind.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/01/21/221517).
+<!-- /illustration:bof3-kiroe-180121-4-japanese -->
 
 <!-- illustration:bof3-journey-jono-waited-japanese -->
 ![ボノ (Jono) tells リュウ (Ryu) that his people waited for the day when they could hand on the true power of the dragon.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895460)

@@ -3665,5 +3665,67 @@
     "evidence": [
       "https://kakuyomu.jp/works/16818622174560023114/episodes/16818622174560215992"
     ]
+  },
+  {
+    "id": "bof3-chihaya-psp-diary",
+    "name": "6/26…プレイ開始｢PSP：ブレスオブファイア3｣",
+    "author": "千早; 千早のレトロから最新までほぼ毎日ゲームブログ更新中 (Ameba Blog)",
+    "originalUrl": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PlayStation Portable"
+    ],
+    "description": "Two posts on the PSP version by someone new to the series, with photos of the box, the booklet, the menus, several bosses and the ending. The game took 37 hours and 5 minutes.",
+    "lastUpdate": "2021-07-06",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "evidence": [
+      "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+      "https://ameblo.jp/chihayafuru0402/entry-12684661809.html"
+    ],
+    "canonicalUrl": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "related": [],
+    "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "bof3-nokyo-replay",
+    "name": "『ブレスオブファイア3』をやり直しています",
+    "author": "納経; 納経のひとりごと (Hatena Blog)",
+    "originalUrl": "https://jap-live.hateblo.jp/entry/2018/09/06/%E3%80%8E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%80%8F%E3%82%92%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PS Vita"
+    ],
+    "description": "A player who knew the PlayStation game from childhood starts again with the PSP version on a PS Vita, and writes about the genes, learning skills from enemies and the young ニーナ.",
+    "lastUpdate": "2018-09-06",
+    "limitations": [
+      "In Japanese. The opinion of one player.",
+      "It stops at the first visit to ラパラ."
+    ],
+    "canonicalUrl": "https://jap-live.hateblo.jp/entry/2018/09/06/%E3%80%8E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%80%8F%E3%82%92%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://jap-live.hateblo.jp/entry/2018/09/06/%E3%80%8E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%80%8F%E3%82%92%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://jap-live.hateblo.jp/entry/2018/09/06/%E3%80%8E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%80%8F%E3%82%92%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99"
+    ]
   }
 ]

@@ -73302,6 +73302,33 @@
     "language": "english"
   },
   {
+    "id": "bof3-chihaya-a0-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30320",
+    "title": "The title screen of the Japanese PSP version",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210622/17/chihayafuru0402/43/41/j/o1080081014961335374.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "The title screen of the Japanese PSP version carries the years 1997 and 2005.",
+    "caption": "The title screen of the Japanese PSP version carries the years 1997 and 2005.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "PlayStation Portable"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-title-2005"
+  },
+  {
     "id": "bof3-rpgfan-title-2005",
     "gameId": "bof3",
     "file": "games/bof3/docs/releases/history.md",
@@ -73325,7 +73352,8 @@
     "subjects": [
       "Title screen"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-title-2005"
   },
   {
     "id": "bof3-rpgfan-goblins",
@@ -73729,6 +73757,32 @@
     ],
     "language": "japanese",
     "scene": "bof3-rpgfan-camp"
+  },
+  {
+    "id": "bof3-kiroe-171112-6-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/field-recovery.md",
+    "section": "31121",
+    "title": "ペコロス (Peco) asleep in the tent",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213144.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/11/12/214824",
+    "width": 1024,
+    "height": 768,
+    "alt": "In the tent, リュウ (Ryu) looks at the sleeping ペコロス (Peco) and finds that he cannot settle down without seeing that face. ガーランド (Garr) stands beside them.",
+    "caption": "In the tent, リュウ (Ryu) looks at the sleeping ペコロス (Peco) and finds that he cannot settle down without seeing that face. ガーランド (Garr) stands beside them.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ペコロス"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-rpgfan-dragon-tankbot",
@@ -76178,6 +76232,32 @@
     "scene": "bof3-boss-stallion"
   },
   {
+    "id": "bof3-chihaya-a5-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "スタリオン (Stallion) on the PSP",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/6b/39/j/o1080078614962953765.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1080,
+    "height": 786,
+    "alt": "スタリオン (Stallion) faces ガーランド (Garr), the hero and モモ (Momo) on the PSP.",
+    "caption": "スタリオン (Stallion) faces ガーランド (Garr), the hero and モモ (Momo) on the PSP.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "スタリオン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-boss-zig",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/bosses.md",
@@ -76443,6 +76523,32 @@
     "scene": "bof3-boss-gisshan"
   },
   {
+    "id": "bof3-chihaya-b1-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "ギシャボルゴ (Gisshan) on the PSP",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/8d/98/j/o1080081014967706849.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "ギシャボルゴ (Gisshan), ルーファス and アービィ face the hero, ニーナ (Nina) and モモ (Momo) in the lava of ズブロ火山 (Mt. Zublo), on the PSP.",
+    "caption": "ギシャボルゴ (Gisshan), ルーファス and アービィ face the hero, ニーナ (Nina) and モモ (Momo) in the lava of ズブロ火山 (Mt. Zublo), on the PSP.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "ギシャボルゴ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-boss-garr-tower",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/bosses.md",
@@ -76564,6 +76670,32 @@
     ],
     "language": "japanese",
     "scene": "bof3-boss-dragon-zombie"
+  },
+  {
+    "id": "bof3-chihaya-b2-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31424",
+    "title": "ドラゴンゾンビ (Dragon Zombie) on the PSP",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/d3/4a/j/o1080081014967706852.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "The hero and ガーランド (Garr) have to fight ドラゴンゾンビ (Dragon Zombie) in ダウナ鉱山 (Dauna Mine) alone, without a healer.",
+    "caption": "The hero and ガーランド (Garr) have to fight ドラゴンゾンビ (Dragon Zombie) in ダウナ鉱山 (Dauna Mine) alone, without a healer.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "ドラゴンゾンビ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-boss-weretiger",
@@ -77328,6 +77460,32 @@
     ],
     "language": "japanese",
     "scene": "bof3-boss-dragon-lord"
+  },
+  {
+    "id": "bof3-chihaya-b4-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31426",
+    "title": "ドラゴンロード (Dragon Lord) on the PSP",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/c7/cd/j/o1080081014967706862.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "ドラゴンロード (Dragon Lord) in エデン (Eden) faces ガーランド (Garr), the hero and モモ (Momo), on the PSP.",
+    "caption": "ドラゴンロード (Dragon Lord) in エデン (Eden) faces ガーランド (Garr), the hero and モモ (Momo), on the PSP.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "ドラゴンロード"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-monster-p58528-7-in-31427-japanese",
@@ -82262,6 +82420,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-warned"
+  },
+  {
+    "id": "bof3-kiroe-170817-2-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "ババデル (Bunyan) fears the worst",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170817/20170817214503.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/08/17/220940",
+    "width": 1024,
+    "height": 768,
+    "alt": "In front of his house, ババデル (Bunyan) tells リュウ (Ryu) that レイ (Rei) and ティーポ (Teepo) are probably gone.",
+    "caption": "In front of his house, ババデル (Bunyan) tells リュウ (Ryu) that レイ (Rei) and ティーポ (Teepo) are probably gone.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ババデル"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-master-japanese",
@@ -89060,6 +89245,33 @@
     "scene": "bof3-journey-road-closed"
   },
   {
+    "id": "bof3-kiroe-171021-0-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "The wall of マクニール邸 (McNeil Manor)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171021/20171021184119.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/21/191118",
+    "width": 1024,
+    "height": 768,
+    "alt": "ガーランド (Garr) and リュウ (Ryu) at the wall of マクニール邸 (McNeil Manor). Soldiers now stand where the three thieves once climbed in.",
+    "caption": "ガーランド (Garr) and リュウ (Ryu) at the wall of マクニール邸 (McNeil Manor). Soldiers now stand where the three thieves once climbed in.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "マクニール邸"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-journey-loki-again-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-7.md",
@@ -89118,6 +89330,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-loki-again"
+  },
+  {
+    "id": "bof3-kiroe-171021-2-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "ニーナ (Nina) behind the wall",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171021/20171021184134.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/21/191118",
+    "width": 1024,
+    "height": 768,
+    "alt": "ガーランド (Garr) and リュウ (Ryu) talk to the men at the gate of マクニール邸 (McNeil Manor). The player spotted ニーナ (Nina) in the yard, at the upper left.",
+    "caption": "ガーランド (Garr) and リュウ (Ryu) talk to the men at the gate of マクニール邸 (McNeil Manor). The player spotted ニーナ (Nina) in the yard, at the upper left.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-is-that-you-japanese",
@@ -90848,6 +91087,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-got-passport"
+  },
+  {
+    "id": "bof3-kiroe-171029-5-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-8.md",
+    "section": "33124",
+    "title": "レイ (Rei) takes his leave",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184600.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/29/190042",
+    "width": 1024,
+    "height": 768,
+    "alt": "レイ (Rei) tries to take his leave at the feast in the castle of ウインディア (Wyndia) in very polite words. ニーナ (Nina) stands beside him.",
+    "caption": "レイ (Rei) tries to take his leave at the feast in the castle of ウインディア (Wyndia) in very polite words. ニーナ (Nina) stands beside him.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-portal-japanese",
@@ -95097,6 +95363,60 @@
     "scene": "bof3-journey-jono-nina"
   },
   {
+    "id": "bof3-kiroe-180121-0-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-11.md",
+    "section": "33155",
+    "title": "ボノ (Jono) and ガーランド (Garr) are the same age",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180121/20180121215303.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/01/21/221517",
+    "width": 1024,
+    "height": 768,
+    "alt": "ボノ (Jono) tells ガーランド (Garr) to stop calling him an old man, since they are the same age. モモ (Momo) and リュウ (Ryu) stand at the stairs.",
+    "caption": "ボノ (Jono) tells ガーランド (Garr) to stop calling him an old man, since they are the same age. モモ (Momo) and リュウ (Ryu) stand at the stairs.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボノ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-180121-4-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-11.md",
+    "section": "33155",
+    "title": "ニーナ (Nina) asks リュウ (Ryu)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180121/20180121215427.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/01/21/221517",
+    "width": 1024,
+    "height": 768,
+    "alt": "ニーナ (Nina) has asked リュウ (Ryu) what to do about the wish of ボノ (Jono). He can ask why she asks him, or say that he does not mind.",
+    "caption": "ニーナ (Nina) has asked リュウ (Ryu) what to do about the wish of ボノ (Jono). He can ask why she asks him, or say that he does not mind.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-journey-jono-waited-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-11.md",
@@ -95721,6 +96041,87 @@
     ],
     "language": "english",
     "scene": "bof3-journey-last-camp"
+  },
+  {
+    "id": "bof3-kiroe-180128-0-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-12.md",
+    "section": "33162",
+    "title": "Too hot for the scholar",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180128/20180128205249.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/01/28/212947",
+    "width": 1024,
+    "height": 768,
+    "alt": "In the tent in the desert, レイ (Rei) says that he is still fine, but that it may be hard on the scholar, モモ (Momo). She sits by ニーナ (Nina).",
+    "caption": "In the tent in the desert, レイ (Rei) says that he is still fine, but that it may be hard on the scholar, モモ (Momo). She sits by ニーナ (Nina).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-180128-2-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-12.md",
+    "section": "33162",
+    "title": "モモ (Momo) answers レイ (Rei)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180128/20180128205257.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/01/28/212947",
+    "width": 1024,
+    "height": 768,
+    "alt": "モモ (Momo) answers that she is fine, because she is not as furry as a certain tiger man.",
+    "caption": "モモ (Momo) answers that she is fine, because she is not as furry as a certain tiger man.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "モモ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-180128-3-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-12.md",
+    "section": "33162",
+    "title": "The men will do the fighting",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180128/20180128205302.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/01/28/212947",
+    "width": 1024,
+    "height": 768,
+    "alt": "レイ (Rei) offers that he, リュウ (Ryu) and ガーランド (Garr) do the fighting in the desert, so that ニーナ (Nina) and モモ (Momo) can rest.",
+    "caption": "レイ (Rei) offers that he, リュウ (Ryu) and ガーランド (Garr) do the fighting in the desert, so that ニーナ (Nina) and モモ (Momo) can rest.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-north-star-japanese",
@@ -97587,6 +97988,33 @@
     "scene": "bof3-journey-no-choice"
   },
   {
+    "id": "bof3-kiroe-180610-5-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "大勝利: the ドラゴンロード (Dragon Lord) is beaten",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160444.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/06/10/162057",
+    "width": 1024,
+    "height": 768,
+    "alt": "The word 大勝利, \"great victory\", stands over the beaten ドラゴンロード (Dragon Lord). リュウ (Ryu), モモ (Momo) and レイ (Rei) have won.",
+    "caption": "The word 大勝利, \"great victory\", stands over the beaten ドラゴンロード (Dragon Lord). リュウ (Ryu), モモ (Momo) and レイ (Rei) have won.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ドラゴンロード"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-journey-teepo-beaten-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-13.md",
@@ -97648,6 +98076,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-teepo-beaten"
+  },
+  {
+    "id": "bof3-kiroe-180610-6-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "The last words of ティーポ (Teepo)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160534.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/06/10/162057",
+    "width": 1024,
+    "height": 768,
+    "alt": "ティーポ (Teepo) says that it was good to be a thief together with レイ (Rei) and リュウ (Ryu).",
+    "caption": "ティーポ (Teepo) says that it was good to be a thief together with レイ (Rei) and リュウ (Ryu).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-rei-and-teepo-japanese",
@@ -97712,6 +98167,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-rei-and-teepo"
+  },
+  {
+    "id": "bof3-kiroe-180610-7-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "レイ (Rei) tries to laugh",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160617.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/06/10/162057",
+    "width": 1024,
+    "height": 768,
+    "alt": "レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.",
+    "caption": "レイ (Rei) stands over ティーポ (Teepo), who lies there as a small dragon, and tries to laugh. リュウ (Ryu) and モモ (Momo) stand behind him.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-card-a-japanese",
@@ -97899,6 +98381,33 @@
     "scene": "bof3-journey-sample-nue"
   },
   {
+    "id": "bof3-chihaya-b8-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-14.md",
+    "section": "33181",
+    "title": "サンプル2 (Sample 2)",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/32/27/j/o1080081014967706885.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), the hero and モモ (Momo).",
+    "caption": "Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), the hero and モモ (Momo).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "サンプル2"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-journey-sample-three-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-14.md",
@@ -98017,6 +98526,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-sample-four"
+  },
+  {
+    "id": "bof3-chihaya-b9-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-14.md",
+    "section": "33181",
+    "title": "サンプル5 (Sample 5)",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/fe/80/j/o1080081014967706890.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces the hero as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.",
+    "caption": "サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces the hero as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "サンプル5"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-sample-chickens-japanese",
@@ -99391,6 +99927,32 @@
     ],
     "language": "english",
     "scene": "bof3-journey-four-friends"
+  },
+  {
+    "id": "bof3-chihaya-b13-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-14.md",
+    "section": "33185",
+    "title": "The ending theme Pure Again",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/4c/df/j/o1080075614967706899.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 756,
+    "alt": "The credits name the ending theme \"Pure Again\", with all instruments and words by AKARI KAIDA.",
+    "caption": "The credits name the ending theme \"Pure Again\", with all instruments and words by AKARI KAIDA.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Pure Again"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-fin-japanese",
@@ -146939,6 +147501,354 @@
     ],
     "subjects": [
       "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-chihaya-a3-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30325",
+    "title": "A battle on the wide screen",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/18/1e/j/o1080081014962953760.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "A battle on the wide screen of the PSP. レイ (Rei), the hero and ティーポ (Teepo) fight a めだまグミ and a めつつき.",
+    "caption": "A battle on the wide screen of the PSP. レイ (Rei), the hero and ティーポ (Teepo) fight a めだまグミ and a めつつき.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "technical"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-chihaya-a4-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30325",
+    "title": "The menu on the wide screen",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/4d/fb/j/o1080081014962953762.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "The item menu on the PSP after 2 hours and 10 minutes, with the hero, ティーポ (Teepo) and レイ (Rei).",
+    "caption": "The item menu on the PSP after 2 hours and 10 minutes, with the hero, ティーポ (Teepo) and レイ (Rei).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "PlayStation Portable"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-chihaya-b3-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30325",
+    "title": "Changing the party on the PSP",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/48/8b/j/o1080081014967706856.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "The screen for changing the party on the PSP. モモ (Momo), the hero and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.",
+    "caption": "The screen for changing the party on the PSP. モモ (Momo), the hero and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "PlayStation Portable"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-chihaya-b11-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31426",
+    "title": "ミリア (Myria), the last boss",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/b1/31/j/o1080081014967706897.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "ミリア (Myria), the last boss, stretches out her wings over モモ (Momo), the hero and ガーランド (Garr), on the PSP.",
+    "caption": "ミリア (Myria), the last boss, stretches out her wings over モモ (Momo), the hero and ガーランド (Garr), on the PSP.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-171112-3-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-9.md",
+    "section": "33131",
+    "title": "A question in クリフ (Cliff)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213100.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/11/12/214824",
+    "width": 1024,
+    "height": 768,
+    "alt": "In a house in クリフ (Cliff), someone asks リュウ (Ryu), ガーランド (Garr) and レイ (Rei) if they have met before.",
+    "caption": "In a house in クリフ (Cliff), someone asks リュウ (Ryu), ガーランド (Garr) and レイ (Rei) if they have met before.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "クリフ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-171230-0-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-11.md",
+    "section": "33154",
+    "title": "レイ (Rei) wants to tease ガーランド (Garr)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171230/20171230210843.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/12/30/211622",
+    "width": 1024,
+    "height": 768,
+    "alt": "In ドラグニール (Dragnier), レイ (Rei) tells リュウ (Ryu) that someone over there looks downcast and wants to go and tease him. The player writes that he means ガーランド (Garr).",
+    "caption": "In ドラグニール (Dragnier), レイ (Rei) tells リュウ (Ryu) that someone over there looks downcast and wants to go and tease him. The player writes that he means ガーランド (Garr).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-180815-0-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-14.md",
+    "section": "33183",
+    "title": "ペコロス (Peco) before ミリア (Myria)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180815/20180815214104.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/08/15/215815",
+    "width": 1024,
+    "height": 768,
+    "alt": "ペコロス (Peco) asks ミリア (Myria) if she does not know who he is. リュウ (Ryu) stands between her and his friends.",
+    "caption": "ペコロス (Peco) asks ミリア (Myria) if she does not know who he is. リュウ (Ryu) stands between her and his friends.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ペコロス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-180610-8-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "The camp after エデン (Eden)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160556.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2018/06/10/162057",
+    "width": 1024,
+    "height": 768,
+    "alt": "At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him.",
+    "caption": "At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-171029-6-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-8.md",
+    "section": "33124",
+    "title": "家出、けっこう",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184609.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/29/190042",
+    "width": 1024,
+    "height": 768,
+    "alt": "In the tent, レイ (Rei) has nothing against running away from home: 家出、けっこう. リュウ (Ryu) and モモ (Momo) are with him.",
+    "caption": "In the tent, レイ (Rei) has nothing against running away from home: 家出、けっこう. リュウ (Ryu) and モモ (Momo) are with him.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-kiroe-171021-7-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "ガーランド (Garr) asks about レイ (Rei)",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171021/20171021190703.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/21/191118",
+    "width": 1024,
+    "height": 768,
+    "alt": "At the campfire, ガーランド (Garr) asks リュウ (Ryu) if this is the レイ (Rei) he was looking for before.",
+    "caption": "At the campfire, ガーランド (Garr) asks リュウ (Ryu) if this is the レイ (Rei) he was looking for before.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-chihaya-b7-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-14.md",
+    "section": "33181",
+    "title": "The dark rooms of the last maze",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/74/68/j/o1080081014967706878.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "The hero and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.",
+    "caption": "The hero and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "ミリア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-chihaya-b0-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-14.md",
+    "section": "33185",
+    "title": "The save after the ending",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/4b/cd/j/o1080081014967706845.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12684661809.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes.",
+    "caption": "After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "CLEAR"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof5-ryointothesky-clear-save-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51237",
+    "title": "The save after the first clear",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20250118/05/ryointothesky/d8/44/j/o4000300015534304043.jpg",
+    "sourcePage": "https://ameblo.jp/ryointothesky/entry-12882877164.html",
+    "width": 4000,
+    "height": 3000,
+    "alt": "The save of リュウ (Ryu) after the ending: Clear 1, Retry 2 and a D-ratio of 1/2048 after 28 hours and 13 minutes.",
+    "caption": "The save of リュウ (Ryu) after the ending: Clear 1, Retry 2 and a D-ratio of 1/2048 after 28 hours and 13 minutes.",
+    "version": "Japanese PlayStation 2 version; photo of the screen",
+    "credit": "Capcom (game imagery); ryointothesky (ブレスオブファイア5 ドラゴンクォーター（PS2GA）クリア).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "D-ratio"
     ],
     "language": "japanese"
   }
