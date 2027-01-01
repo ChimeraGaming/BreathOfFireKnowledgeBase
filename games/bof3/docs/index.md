@@ -26,6 +26,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Bosses](enemies/bosses.md) | Every boss in story order with place, HP, items and tactics |
 | Enemies of the [childhood](enemies/monsters.md) and the [adult years](enemies/monsters-adult.md) | 103 ordinary enemies in Japanese and English with places, values, weaknesses and items |
 | [All skills](enemies/skills.md) | All 80 skills in Japanese and English with AP, effect and who teaches them |
+| Treasure of the [childhood](items/treasure.md) and [adult years](items/treasure-adult.md) | 261 finds in 60 places, in Japanese and English |
 | [All weapons](items/weapons.md) and [armor](items/armor.md) | Every weapon, piece of armor, accessory, rod and lure in Japanese and English |
 | [All items](items/list.md) and [shops](items/shop-lists.md) | Every item, fish and antique, every shop and the trades for fish |
 | [All magic](combat/spells.md) | Every spell in Japanese and English with the levels at which it is learned |

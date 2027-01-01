@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.106 - 2027-01-01
+
+- Added two pages with the treasure of Breath of Fire III: 261 finds in 60 places in Japanese and English, with 68 pictures.
+
 ## 0.3.105 - 2027-01-01
 
 - Added a page with all 80 skills of Breath of Fire III in Japanese and English: AP, effect, and the enemies and masters who teach them, with 25 pictures.
