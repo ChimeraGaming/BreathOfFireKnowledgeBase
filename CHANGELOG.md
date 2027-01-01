@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.83 - 2027-01-01
+
+- Added the journey of IV in three parts: story scenes in Japanese and English each, from the cliff to the ending.
+- Added 79 pictures to IV. Momo and Tyrant now have a Japanese partner, and the last boss Astral has a picture.
+
 ## 0.3.82 - 2027-01-01
 
 - Added 29 pictures to III: the dragon forms and hybrids in Japanese and English, catch records for the fishing ranks and the Deluxe Rod.

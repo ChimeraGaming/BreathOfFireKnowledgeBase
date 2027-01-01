@@ -86679,7 +86679,8 @@
       "Scias",
       "タイラント"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-boss-tyrant"
   },
   {
     "id": "bof4-boss-infini",
@@ -86859,7 +86860,8 @@
       "Nina",
       "Cray"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-play-momo"
   },
   {
     "id": "bof4-play-njomo",
@@ -87491,6 +87493,2379 @@
       "Materials"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-journey-cliff-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42421",
+    "title": "リュウ jumps after ニーナ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230703/22/sfc-2020/3f/ba/j/o1080076915307845419.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810017908.html",
+    "width": 800,
+    "height": 570,
+    "alt": "ニーナ (Nina) asks リュウ (Ryu) if he jumped down for her, at the foot of the cliff.",
+    "caption": "ニーナ (Nina) asks リュウ (Ryu) if he jumped down for her, at the foot of the cliff.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (BOFシリーズ4作目のソフトに初挑戦‼ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-cliff"
+  },
+  {
+    "id": "bof4-journey-cliff",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42421",
+    "title": "Ryu jumps after Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/26-Breath_of_Fire_IV_00155.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina asks Ryu if he is all right after he jumped down the cliff to save her.",
+    "caption": "Nina asks Ryu if he is all right after he jumped down the cliff to save her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Cliff"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-cliff"
+  },
+  {
+    "id": "bof4-journey-scrap-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42422",
+    "title": "Map of the scrap field",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170101/12/pu2014/f2/bb/j/o1080072013835233732.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233170170.html",
+    "width": 800,
+    "height": 533,
+    "alt": "The scrap field in the valley where old sandfliers lie, with every buried item marked. パーツ is the part for the sandflier, and the four 鉄くず are scrap iron.",
+    "caption": "The scrap field in the valley where old sandfliers lie, with every buried item marked. パーツ is the part for the sandflier, and the four 鉄くず are scrap iron.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_03_第一章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "story"
+    ],
+    "subjects": [
+      "鉄くず",
+      "パーツ",
+      "火薬玉",
+      "トネリコの杖"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-scrap"
+  },
+  {
+    "id": "bof4-journey-scrap",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42422",
+    "title": "The dog searches the scrap field",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/41-Breath_of_Fire_IV_00319.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "The dog stops where something is buried in the scrap field at the Sandflier Valley, and Ryu follows with a shovel.",
+    "caption": "The dog stops where something is buried in the scrap field at the Sandflier Valley, and Ryu follows with a shovel.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "story"
+    ],
+    "subjects": [
+      "Dog",
+      "Ryu",
+      "Sandflier Valley",
+      "Shovel"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-scrap"
+  },
+  {
+    "id": "bof4-journey-roach-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42423",
+    "title": "ゴキ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230703/22/sfc-2020/37/6d/j/o1080086415307848276.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810017908.html",
+    "width": 800,
+    "height": 640,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) fight two ゴキ (Roaches) in the cellars below セネスタ (Synesta).",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) fight two ゴキ (Roaches) in the cellars below セネスタ (Synesta).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (BOFシリーズ4作目のソフトに初挑戦‼ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "ゴキ",
+      "リュウ",
+      "ニーナ",
+      "クレイ",
+      "セネスタ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-roach"
+  },
+  {
+    "id": "bof4-journey-roach",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42423",
+    "title": "Roach",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/12-Breath_of_Fire_IV_00729.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Nina and Ershin fight two Roaches in the cellars below Synesta.",
+    "caption": "Ryu, Nina and Ershin fight two Roaches in the cellars below Synesta.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Roach",
+      "Ryu",
+      "Nina",
+      "Ershin",
+      "Synesta"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-roach"
+  },
+  {
+    "id": "bof4-journey-plains-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42424",
+    "title": "黄金平野",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230704/21/sfc-2020/54/7e/j/o1080081015308207004.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810616342.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu) rides across the 黄金平野 (Golden Plains) toward a column of light.",
+    "caption": "リュウ (Ryu) rides across the 黄金平野 (Golden Plains) toward a column of light.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "黄金平野"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-plains"
+  },
+  {
+    "id": "bof4-journey-plains",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42424",
+    "title": "The Golden Plains",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2019/25-Breath_of_Fire_IV_01033.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2019/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu crosses the Golden Plains on foot.",
+    "caption": "Ryu crosses the Golden Plains on foot.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Golden Plains"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-plains"
+  },
+  {
+    "id": "bof4-journey-faeries-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42425",
+    "title": "The faeries notice マスター",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230704/21/sfc-2020/7c/a9/j/o1080081015308208699.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810616342.html",
+    "width": 800,
+    "height": 600,
+    "alt": "A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin.",
+    "caption": "A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "妖精",
+      "マスター",
+      "リュウ",
+      "サイアス"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-faeries"
+  },
+  {
+    "id": "bof4-journey-faeries",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42425",
+    "title": "The faeries in Wychwood",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/15-Breath_of_Fire_IV_01061.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/",
+    "width": 640,
+    "height": 480,
+    "alt": "A hidden faerie asks Ryu, Nina and Ershin what they are doing in Wychwood.",
+    "caption": "A hidden faerie asks Ryu, Nina and Ershin what they are doing in Wychwood.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Faerie",
+      "Ershin",
+      "Nina",
+      "Ryu",
+      "Wychwood"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-faeries"
+  },
+  {
+    "id": "bof4-journey-faerie-help-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42425",
+    "title": "A faerie at the camp",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230705/22/sfc-2020/d4/4e/j/o1080081015308648668.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810616342.html",
+    "width": 800,
+    "height": 600,
+    "alt": "A faerie comes to the camp at night and asks リュウ (Ryu), the 竜のヒト, for help. ニーナ (Nina) and クレイ (Cray) are with him.",
+    "caption": "A faerie comes to the camp at night and asks リュウ (Ryu), the 竜のヒト, for help. ニーナ (Nina) and クレイ (Cray) are with him.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "妖精",
+      "リュウ",
+      "ニーナ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-faerie-help"
+  },
+  {
+    "id": "bof4-journey-faerie-help",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42425",
+    "title": "A faerie at the camp",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/11-Breath_of_Fire_IV_01171.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/",
+    "width": 640,
+    "height": 480,
+    "alt": "The voice of a faerie finds Ryu at the camp on the way to Wyndia. Cray and Nina sit by the fire.",
+    "caption": "The voice of a faerie finds Ryu at the camp on the way to Wyndia. Cray and Nina sit by the fire.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Faerie",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Camp"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-faerie-help"
+  },
+  {
+    "id": "bof4-journey-momo-windmill-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42426",
+    "title": "モモ in the windmill",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/11/pu2014/f2/82/j/o0620041313833319166.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233188856.html",
+    "width": 620,
+    "height": 413,
+    "alt": "モモ (Momo) remembers an experiment in her room and an explosion, and nothing after that. She talks to ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) in the windmill at ウインディア (Wyndia).",
+    "caption": "モモ (Momo) remembers an experiment in her room and an explosion, and nothing after that. She talks to ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) in the windmill at ウインディア (Wyndia).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_04_第二章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "モモ",
+      "ニーナ",
+      "リュウ",
+      "クレイ",
+      "ウインディア"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-momo-windmill"
+  },
+  {
+    "id": "bof4-journey-momo-windmill",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42426",
+    "title": "Momo in the windmill",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/25-Breath_of_Fire_IV_01184.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2022/",
+    "width": 640,
+    "height": 480,
+    "alt": "Momo stands on the upper floor of the windmill in Wyndia as Nina comes up the ladder.",
+    "caption": "Momo stands on the upper floor of the windmill in Wyndia as Nina comes up the ladder.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Momo",
+      "Nina",
+      "Wyndia",
+      "Windmill"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-momo-windmill"
+  },
+  {
+    "id": "bof4-journey-dream-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42427",
+    "title": "The dream of ディース",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/11/pu2014/e9/b8/j/o0620041313833314610.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233188856.html",
+    "width": 620,
+    "height": 413,
+    "alt": "ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) find ディース (Deis) asleep in her own dream, with many men who look like Cray around her.",
+    "caption": "ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) find ディース (Deis) asleep in her own dream, with many men who look like Cray around her.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_04_第二章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ディース",
+      "ニーナ",
+      "リュウ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-dream"
+  },
+  {
+    "id": "bof4-journey-dream",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42427",
+    "title": "The dream of Deis",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/38-Breath_of_Fire_IV_01408.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina, Ryu and Cray find Deis on her bed in her own dream, with many men who look like Cray around her.",
+    "caption": "Nina, Ryu and Cray find Deis on her bed in her own dream, with many men who look like Cray around her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Deis",
+      "Nina",
+      "Ryu",
+      "Cray"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-dream"
+  },
+  {
+    "id": "bof4-journey-mami-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42428",
+    "title": "Farewell in the village",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/11/pu2014/52/78/j/o0620041313833315165.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233188856.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The woman who took フォウル (Fou-Lu) in tells him of her dream as the soldiers stand outside the door.",
+    "caption": "The woman who took フォウル (Fou-Lu) in tells him of her dream as the soldiers stand outside the door.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_04_第二章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-mami"
+  },
+  {
+    "id": "bof4-journey-mami",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42428",
+    "title": "Mami and Fou-Lu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2028/21-Breath_of_Fire_IV_01499.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2028/",
+    "width": 640,
+    "height": 480,
+    "alt": "Mami tells Fou-Lu that her wish was silly, as the soldiers stand outside the door in Sonne.",
+    "caption": "Mami tells Fou-Lu that her wish was silly, as the soldiers stand outside the door in Sonne.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Mami",
+      "Fou-Lu",
+      "Sonne"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-mami"
+  },
+  {
+    "id": "bof4-journey-chapter-three-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42431",
+    "title": "第三章 ながれ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230706/19/sfc-2020/97/a6/j/o1080081015308961294.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810616342.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The title of the third chapter, 第三章 ながれ.",
+    "caption": "The title of the third chapter, 第三章 ながれ.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "第三章",
+      "ながれ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-chapter-three"
+  },
+  {
+    "id": "bof4-journey-chapter-three",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42431",
+    "title": "III: Streams",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/1-Breath_of_Fire_IV_01595.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/",
+    "width": 640,
+    "height": 480,
+    "alt": "The title of the third chapter, III: Streams.",
+    "caption": "The title of the third chapter, III: Streams.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Chapter III",
+      "Streams"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-chapter-three"
+  },
+  {
+    "id": "bof4-journey-sandflier-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42432",
+    "title": "砂船",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/17/49/j/o1080086315309522659.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 639,
+    "alt": "The 砂船 (sandflier) six seconds into a crossing. The map at the left shows the whole course.",
+    "caption": "The 砂船 (sandflier) six seconds into a crossing. The map at the left shows the whole course.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "story"
+    ],
+    "subjects": [
+      "砂船"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-sandflier"
+  },
+  {
+    "id": "bof4-journey-sandflier",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42432",
+    "title": "The sandflier",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/2-Breath_of_Fire_IV_01711.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/",
+    "width": 640,
+    "height": 480,
+    "alt": "The sandflier on its way from Shyde, with the map of the course at the left.",
+    "caption": "The sandflier on its way from Shyde, with the map of the course at the left.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "story"
+    ],
+    "subjects": [
+      "Sandflier",
+      "Shyde"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-sandflier"
+  },
+  {
+    "id": "bof4-journey-checkpoint-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42433",
+    "title": "Before the checkpoint",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/6d/e9/j/o1023081215309522664.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 635,
+    "alt": "クレイ (Cray) says that they are all people of the same alliance, even if it is in some trouble. リュウ (Ryu), アースラ (Ursula) and ニーナ (Nina) listen.",
+    "caption": "クレイ (Cray) says that they are all people of the same alliance, even if it is in some trouble. リュウ (Ryu), アースラ (Ursula) and ニーナ (Nina) listen.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クレイ",
+      "リュウ",
+      "アースラ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-checkpoint"
+  },
+  {
+    "id": "bof4-journey-checkpoint",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42433",
+    "title": "Before the checkpoint",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/56-Breath_of_Fire_IV_01806.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ursula wants to wait until dark and then attack the guards of the checkpoint on the way to Shikk.",
+    "caption": "Ursula wants to wait until dark and then attack the guards of the checkpoint on the way to Shikk.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ursula",
+      "Cray",
+      "Ryu",
+      "Nina",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-checkpoint"
+  },
+  {
+    "id": "bof4-journey-checkpoint-fight-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42433",
+    "title": "クレイ against the guards",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1728372699-oUewKkuImz1LS6H2FcnOtB4Q.png?width=1200",
+    "sourcePage": "https://note.com/eklua/n/necc323bc235d",
+    "width": 640,
+    "height": 480,
+    "alt": "クレイ (Cray) fights シューイエロー and シューグリーン alone at the checkpoint. The player kept him weak on purpose, so he has 1 HP.",
+    "caption": "クレイ (Cray) fights シューイエロー and シューグリーン alone at the checkpoint. The player kept him weak on purpose, so he has 1 HP.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); えくるあ (ブレスオブファイア４ 縛りプレイに役立ちそうな無駄知識).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クレイ",
+      "シューイエロー",
+      "シューグリーン"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-checkpoint-fight"
+  },
+  {
+    "id": "bof4-journey-checkpoint-fight",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42433",
+    "title": "Cray against the guards",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/65-Breath_of_Fire_IV_01811.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "Cray fights Y.Troop and G.Troop alone at the checkpoint.",
+    "caption": "Cray fights Y.Troop and G.Troop alone at the checkpoint.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cray",
+      "Y.Troop",
+      "G.Troop",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-checkpoint-fight"
+  },
+  {
+    "id": "bof4-journey-harbor-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42434",
+    "title": "カーン falls",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/9f/87/j/o1024071015309522669.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 555,
+    "alt": "カーン (Kahn) goes down with a cry. The sailors, リュウ (Ryu), ニーナ (Nina), アースラ (Ursula) and クレイ (Cray) stand at the harbor.",
+    "caption": "カーン (Kahn) goes down with a cry. The sailors, リュウ (Ryu), ニーナ (Nina), アースラ (Ursula) and クレイ (Cray) stand at the harbor.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カーン",
+      "リュウ",
+      "ニーナ",
+      "アースラ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-harbor"
+  },
+  {
+    "id": "bof4-journey-harbor",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42434",
+    "title": "Kahn falls",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/47-Breath_of_Fire_IV_01858.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kahn goes down with a cry after Ursula has dealt with him at the harbor of Shikk.",
+    "caption": "Kahn goes down with a cry after Ursula has dealt with him at the harbor of Shikk.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Kahn",
+      "Ursula",
+      "Nina",
+      "Ryu",
+      "Cray",
+      "Shikk"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-harbor"
+  },
+  {
+    "id": "bof4-journey-ship-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42435",
+    "title": "The ship leaves",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/f8/f5/j/o1080078415309522658.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 581,
+    "alt": "ニーナ (Nina) stands at the bow of the ship on the way to the continent of the empire. マスター (Ershin) is beside a sailor.",
+    "caption": "ニーナ (Nina) stands at the bow of the ship on the way to the continent of the empire. マスター (Ershin) is beside a sailor.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "マスター"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-ship"
+  },
+  {
+    "id": "bof4-journey-ship",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42435",
+    "title": "The ship leaves",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/35-Breath_of_Fire_IV_01903.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina stands at the bow as the ship leaves Shikk. Ershin is beside a sailor.",
+    "caption": "Nina stands at the bow as the ship leaves Shikk. Ershin is beside a sailor.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ershin",
+      "Ship"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-ship"
+  },
+  {
+    "id": "bof4-journey-dolphin-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42435",
+    "title": "カーン and the dolphin",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/7f/5f/j/o1080084515309524398.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 626,
+    "alt": "カーン (Kahn) leaps over the sea with a dolphin and a rainbow behind him.",
+    "caption": "カーン (Kahn) leaps over the sea with a dolphin and a rainbow behind him.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カーン",
+      "イルカ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-dolphin"
+  },
+  {
+    "id": "bof4-journey-dolphin",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42435",
+    "title": "Kahn and the dolphin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/55-Breath_of_Fire_IV_01918.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/",
+    "width": 640,
+    "height": 480,
+    "alt": "Kahn leaps over the sea with a dolphin and a rainbow behind him.",
+    "caption": "Kahn leaps over the sea with a dolphin and a rainbow behind him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Kahn",
+      "Dolphin"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-dolphin"
+  },
+  {
+    "id": "bof4-journey-overboard-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42435",
+    "title": "カーン overboard",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/75/a6/j/o1080083615309524400.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 619,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) look at カーン (Kahn) in the water after the fight on the ship.",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) look at カーン (Kahn) in the water after the fight on the ship.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カーン",
+      "リュウ",
+      "ニーナ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-overboard"
+  },
+  {
+    "id": "bof4-journey-overboard",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42435",
+    "title": "Kahn overboard",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/61-Breath_of_Fire_IV_01922.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Nina and Cray look at Kahn in the water after the fight on the ship.",
+    "caption": "Ryu, Nina and Cray look at Kahn in the water after the fight on the ship.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Kahn",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-overboard"
+  },
+  {
+    "id": "bof4-journey-voyage-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42436",
+    "title": "The voyage goes on",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/36/07/j/o1080081015309524415.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The text says that the journey by ship went on for a while with nothing happening.",
+    "caption": "The text says that the journey by ship went on for a while with nothing happening.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "船"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-voyage"
+  },
+  {
+    "id": "bof4-journey-voyage",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42436",
+    "title": "The voyage goes on",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/64-Breath_of_Fire_IV_01925.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/",
+    "width": 640,
+    "height": 480,
+    "alt": "The text says that the journey by ship continued without incident.",
+    "caption": "The text says that the journey by ship continued without incident.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ship"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-voyage"
+  },
+  {
+    "id": "bof4-journey-island-seen-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42436",
+    "title": "ニーナ sees an island",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/fc/6c/j/o1080081015309524418.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ニーナ (Nina) calls down to ジグ (Zig) from the yard of the ship that she can see an island.",
+    "caption": "ニーナ (Nina) calls down to ジグ (Zig) from the yard of the ship that she can see an island.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ジグ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-island-seen"
+  },
+  {
+    "id": "bof4-journey-island-seen",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42436",
+    "title": "Nina sees an island",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/68-Breath_of_Fire_IV_01929.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina calls down to Zig from the yard of the ship that she can see an island.",
+    "caption": "Nina calls down to Zig from the yard of the ship that she can see an island.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Zig"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-island-seen"
+  },
+  {
+    "id": "bof4-journey-island-fire-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42436",
+    "title": "Near 火の山島",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/e9/64/j/o1080081015309524420.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ジグ (Zig) says that they are near an island called 火の山島 (Island of Fire). リュウ (Ryu) listens at the bow.",
+    "caption": "ジグ (Zig) says that they are near an island called 火の山島 (Island of Fire). リュウ (Ryu) listens at the bow.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ジグ",
+      "リュウ",
+      "火の山島"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-island-fire"
+  },
+  {
+    "id": "bof4-journey-island-fire",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42436",
+    "title": "Near the Island of Fire",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/69-Breath_of_Fire_IV_01930.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2036/",
+    "width": 640,
+    "height": 480,
+    "alt": "A sailor asks Zig which island this is. They have come to the Island of Fire.",
+    "caption": "A sailor asks Zig which island this is. They have come to the Island of Fire.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Zig",
+      "Ryu",
+      "Island of Fire"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-island-fire"
+  },
+  {
+    "id": "bof4-journey-trean-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42437",
+    "title": "モクジン",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/8e/56/j/o1080081015309524406.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "Six モクジン (Treans) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).",
+    "caption": "Six モクジン (Treans) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "モクジン",
+      "リュウ",
+      "ニーナ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-trean"
+  },
+  {
+    "id": "bof4-journey-trean",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42437",
+    "title": "Trean",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/8-Breath_of_Fire_IV_02057.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "Six Treans against Ryu, Nina and Cray in the abandoned village.",
+    "caption": "Six Treans against Ryu, Nina and Cray in the abandoned village.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Trean",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Abandoned village"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-trean"
+  },
+  {
+    "id": "bof4-journey-beyd-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42438",
+    "title": "ベイト",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/21/sfc-2020/d6/18/j/o1080081015309846119.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ベイト (Beyd) gives his name to リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) in his house.",
+    "caption": "ベイト (Beyd) gives his name to リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) in his house.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ベイト",
+      "リュウ",
+      "ニーナ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-beyd"
+  },
+  {
+    "id": "bof4-journey-beyd",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42438",
+    "title": "Beyd",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/48-Breath_of_Fire_IV_02034.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/",
+    "width": 640,
+    "height": 480,
+    "alt": "Beyd tells Ryu, Nina and Cray in his house at Pabpab that he has settled down.",
+    "caption": "Beyd tells Ryu, Nina and Cray in his house at Pabpab that he has settled down.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Beyd",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Pabpab"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-beyd"
+  },
+  {
+    "id": "bof4-journey-beyd-wife-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42438",
+    "title": "ベイト and his wife",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/21/sfc-2020/9a/1d/j/o1080081015309846114.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ベイト (Beyd) tells how he met his wife in this land.",
+    "caption": "ベイト (Beyd) tells how he met his wife in this land.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ベイト"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-beyd-wife"
+  },
+  {
+    "id": "bof4-journey-beyd-wife",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42438",
+    "title": "Beyd and Poko",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/49-Breath_of_Fire_IV_02035.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2038/",
+    "width": 640,
+    "height": 480,
+    "alt": "Beyd introduces his wife Poko, one of the small furry people of Pabpab.",
+    "caption": "Beyd introduces his wife Poko, one of the small furry people of Pabpab.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Beyd",
+      "Poko",
+      "Pabpab"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-beyd-wife"
+  },
+  {
+    "id": "bof4-journey-sunset-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42439",
+    "title": "Sunset on the way",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/21/sfc-2020/4d/a9/j/o1080081015309844549.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ニーナ (Nina) sees that it is getting dark before they have reached land.",
+    "caption": "ニーナ (Nina) sees that it is getting dark before they have reached land.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-sunset"
+  },
+  {
+    "id": "bof4-journey-sunset",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42439",
+    "title": "Sunset on the way",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/58-Breath_of_Fire_IV_02097.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "The sun goes down before the party has crossed the flats, and Ershin laughs.",
+    "caption": "The sun goes down before the party has crossed the flats, and Ershin laughs.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ershin",
+      "Sunset"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-sunset"
+  },
+  {
+    "id": "bof4-journey-hammock-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42439",
+    "title": "The hammock on the island",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/21/sfc-2020/92/5d/j/o1080061415309844573.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 455,
+    "alt": "サイアス (Scias) lies in a hammock between two palm trees, next to the tent on the small island.",
+    "caption": "サイアス (Scias) lies in a hammock between two palm trees, next to the tent on the small island.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "サイアス"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-hammock"
+  },
+  {
+    "id": "bof4-journey-hammock",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42439",
+    "title": "The hammock on the island",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/13-Breath_of_Fire_IV_02113.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/",
+    "width": 640,
+    "height": 480,
+    "alt": "Scias lies in the hammock as Cray worries that nobody knows when the tide will change again.",
+    "caption": "Scias lies in the hammock as Cray worries that nobody knows when the tide will change again.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Scias",
+      "Cray",
+      "Hammock"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-hammock"
+  },
+  {
+    "id": "bof4-journey-yohm-end-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42440",
+    "title": "The end of ヨム",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/21/sfc-2020/ce/4b/j/o1080081015309844552.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ヨム (Yohm) gives his life in the fire in the castle of the emperor. フォウル (Fou-Lu) stands by.",
+    "caption": "ヨム (Yohm) gives his life in the fire in the castle of the emperor. フォウル (Fou-Lu) stands by.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ヨム",
+      "フォウル"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-yohm-end"
+  },
+  {
+    "id": "bof4-journey-yohm-end",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42440",
+    "title": "The end of Yohm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/70-Breath_of_Fire_IV_02155.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2040/",
+    "width": 640,
+    "height": 480,
+    "alt": "Yohm gives his life in the fire in the Imperial Castle. Fou-Lu stands by.",
+    "caption": "Yohm gives his life in the fire in the Imperial Castle. Fou-Lu stands by.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Yohm",
+      "Fou-Lu",
+      "Imperial Castle"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-yohm-end"
+  },
+  {
+    "id": "bof4-journey-battlesuit-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42451",
+    "title": "ギデオンアーマー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/d1/34/j/o1080081015310848872.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).",
+    "caption": "リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "ギデオンアーマー",
+      "リュウ",
+      "クレイ",
+      "アースラ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-battlesuit"
+  },
+  {
+    "id": "bof4-journey-battlesuit",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42451",
+    "title": "BttlSuit",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/40-Breath_of_Fire_IV_02454.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "A BttlSuit in the base at Astana. The text says that repeated physical attacks make its armor useless.",
+    "caption": "A BttlSuit in the base at Astana. The text says that repeated physical attacks make its armor useless.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "BttlSuit",
+      "Astana"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-battlesuit"
+  },
+  {
+    "id": "bof4-journey-operating-room-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42451",
+    "title": "The room with the empty bed",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170101/12/pu2014/96/65/j/o1080072013835230902.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233936429.html",
+    "width": 800,
+    "height": 533,
+    "alt": "リュウ (Ryu), クレイ (Cray) and サイアス (Scias) in a room with a bed and charts of the body, in the army base at アスタナ (Astana).",
+    "caption": "リュウ (Ryu), クレイ (Cray) and サイアス (Scias) in a room with a bed and charts of the body, in the army base at アスタナ (Astana).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_07_第三章_3/3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "クレイ",
+      "サイアス",
+      "アスタナ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-operating-room"
+  },
+  {
+    "id": "bof4-journey-operating-room",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42451",
+    "title": "The room with the empty bed",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/45-Breath_of_Fire_IV_02459.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Cray and Nina in the same room in the base at Astana.",
+    "caption": "Ryu, Cray and Nina in the same room in the base at Astana.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Cray",
+      "Nina",
+      "Astana"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-operating-room"
+  },
+  {
+    "id": "bof4-journey-elina-wish-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42452",
+    "title": "The wish of エリーナ",
+    "kind": "screenshot",
+    "imageUrl": "https://www.caito-game-inception.com/wp-content/uploads/2020/03/erina.jpg",
+    "sourcePage": "https://www.caito-game-inception.com/bof4/",
+    "width": 624,
+    "height": 442,
+    "alt": "エリーナ (Elina) says that this is why she asks クレイ (Cray).",
+    "caption": "エリーナ (Elina) says that this is why she asks クレイ (Cray).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); CAITO GAME INCEPTION (最高の鬱内容！『ブレス オブ ファイアIV うつろわざるもの』は本当にストーリーが面白い…。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリーナ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-elina-wish"
+  },
+  {
+    "id": "bof4-journey-elina-wish",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42452",
+    "title": "The wish of Elina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/69-Breath_of_Fire_IV_02477.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "Elina tells Cray that she does not want to live forever like this.",
+    "caption": "Elina tells Cray that she does not want to live forever like this.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elina",
+      "Cray"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-elina-wish"
+  },
+  {
+    "id": "bof4-journey-elina-farewell-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42452",
+    "title": "エリーナ and クレイ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230710/13/sfc-2020/36/91/j/o1080083515310532898.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 619,
+    "alt": "エリーナ (Elina) says she is glad that she could see クレイ (Cray) at the end.",
+    "caption": "エリーナ (Elina) says she is glad that she could see クレイ (Cray) at the end.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エリーナ",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-elina-farewell"
+  },
+  {
+    "id": "bof4-journey-elina-farewell",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42452",
+    "title": "Elina and Cray",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/70-Breath_of_Fire_IV_02478.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "Cray stands at the foot of the bed where Elina lies. A sword is on the blanket.",
+    "caption": "Cray stands at the foot of the bed where Elina lies. A sword is on the blanket.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Elina",
+      "Cray",
+      "Sword"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-elina-farewell"
+  },
+  {
+    "id": "bof4-journey-last-chapter-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42453",
+    "title": "終章 うつろうもの",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/f1/44/j/o1080081015310856437.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The title of the last chapter, 終章 うつろうもの.",
+    "caption": "The title of the last chapter, 終章 うつろうもの.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "終章",
+      "うつろうもの"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-last-chapter"
+  },
+  {
+    "id": "bof4-journey-last-chapter",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42453",
+    "title": "IV: That Which Passes",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/77-Breath_of_Fire_IV_02485.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "The title of the last chapter, IV: That Which Passes.",
+    "caption": "The title of the last chapter, IV: That Which Passes.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Chapter IV",
+      "That Which Passes"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-last-chapter"
+  },
+  {
+    "id": "bof4-journey-tent-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42453",
+    "title": "ニーナ in the tent",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/ec/42/j/o1080081015310856440.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ニーナ (Nina) asks in the tent if she is not empty. リュウ (Ryu) and マスター (Ershin) are with her.",
+    "caption": "ニーナ (Nina) asks in the tent if she is not empty. リュウ (Ryu) and マスター (Ershin) are with her.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "マスター"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-tent"
+  },
+  {
+    "id": "bof4-journey-tent",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42453",
+    "title": "Nina in the tent",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/2-Breath_of_Fire_IV_02488.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina tells Ryu and Ershin in the tent that she cannot describe what she feels.",
+    "caption": "Nina tells Ryu and Ershin in the tent that she cannot describe what she feels.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Ershin"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-tent"
+  },
+  {
+    "id": "bof4-journey-rhun-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42454",
+    "title": "The general and アースラ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/09/9f/j/o1080081015310856449.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The wounded general tells アースラ (Ursula) that he is all right. リュウ (Ryu), ニーナ (Nina), マスター (Ershin), サイアス (Scias) and クレイ (Cray) stand around him.",
+    "caption": "The wounded general tells アースラ (Ursula) that he is all right. リュウ (Ryu), ニーナ (Nina), マスター (Ershin), サイアス (Scias) and クレイ (Cray) stand around him.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アースラ",
+      "リュウ",
+      "ニーナ",
+      "マスター",
+      "サイアス",
+      "クレイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-rhun"
+  },
+  {
+    "id": "bof4-journey-rhun",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42454",
+    "title": "General Rhun and Ursula",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/52-Breath_of_Fire_IV_02584.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "The wounded General Rhun talks to Ursula and the party in the ruins of Chedo.",
+    "caption": "The wounded General Rhun talks to Ursula and the party in the ruins of Chedo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Rhun",
+      "Ursula",
+      "Ryu",
+      "Nina",
+      "Chedo"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-rhun"
+  },
+  {
+    "id": "bof4-journey-a-tur-sorry-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42454",
+    "title": "アーター says sorry",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/bc/3d/j/o1080081015310856456.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "アーター (A-Tur) says sorry to リュウ (Ryu), ニーナ (Nina) and アースラ (Ursula) for what came before.",
+    "caption": "アーター (A-Tur) says sorry to リュウ (Ryu), ニーナ (Nina) and アースラ (Ursula) for what came before.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アーター",
+      "リュウ",
+      "ニーナ",
+      "アースラ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-a-tur-sorry"
+  },
+  {
+    "id": "bof4-journey-a-tur-sorry",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42454",
+    "title": "A-Tur says sorry",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/16-Breath_of_Fire_IV_02604.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/",
+    "width": 640,
+    "height": 480,
+    "alt": "A-Tur asks Ryu and his party to forgive its actions, beside the blue crystal on the way to the Imperial Castle.",
+    "caption": "A-Tur asks Ryu and his party to forgive its actions, beside the blue crystal on the way to the Imperial Castle.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "A-Tur",
+      "Ryu",
+      "Nina",
+      "Ursula"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-a-tur-sorry"
+  },
+  {
+    "id": "bof4-journey-thanks-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42455",
+    "title": "Thank you for playing",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/17/sfc-2020/17/54/j/o0493033615311015619.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811645315.html",
+    "width": 493,
+    "height": 336,
+    "alt": "The screen after the credits thanks the player for playing ブレス オブ ファイアIV to the end.",
+    "caption": "The screen after the credits thanks the player for playing ブレス オブ ファイアIV to the end.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エンディング"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-thanks"
+  },
+  {
+    "id": "bof4-journey-thanks",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42455",
+    "title": "Thank you for playing",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/82-Breath_of_Fire_IV_02837.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/",
+    "width": 640,
+    "height": 480,
+    "alt": "The screen after the credits thanks the player for playing Breath of Fire IV.",
+    "caption": "The screen after the credits thanks the player for playing Breath of Fire IV.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ending"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-thanks"
+  },
+  {
+    "id": "bof4-journey-results-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42455",
+    "title": "The results after the ending",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/18/pu2014/c6/89/j/o1080072013837003168.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12234159022.html",
+    "width": 800,
+    "height": 533,
+    "alt": "The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.",
+    "caption": "The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_08_第四章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エンディング",
+      "Game points"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-results"
+  },
+  {
+    "id": "bof4-journey-results",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42455",
+    "title": "The results after the ending",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/81-Breath_of_Fire_IV_02836.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/",
+    "width": 642,
+    "height": 480,
+    "alt": "The results of this playthrough: 608 encounters, a combo of 71 hits, 21,717 damage at most, 9,176 fishing points, 20 faeries and 23,362 game points.",
+    "caption": "The results of this playthrough: 608 encounters, a combo of 71 hits, 21,717 damage at most, 9,176 fishing points, 20 faeries and 23,362 game points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ending",
+      "Game points"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-results"
+  },
+  {
+    "id": "bof4-journey-teepo-gift-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42456",
+    "title": "ティーポ gives something away",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/17/sfc-2020/19/91/j/o1080081015311015626.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811645315.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ティーポ (Teepo) of Breath of Fire III gives リュウ (Ryu) something that he cannot sell. レイ (Rei) stands behind the stall.",
+    "caption": "ティーポ (Teepo) of Breath of Fire III gives リュウ (Ryu) something that he cannot sell. レイ (Rei) stands behind the stall.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "レイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-teepo-gift"
+  },
+  {
+    "id": "bof4-journey-teepo-gift",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42456",
+    "title": "Teepo gives something away",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/7-Breath_of_Fire_IV_02847.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "Teepo of Breath of Fire III gives Ryu the Rusted Sword, which he could not sell anyway. Rei stands behind the stall.",
+    "caption": "Teepo of Breath of Fire III gives Ryu the Rusted Sword, which he could not sell anyway. Rei stands behind the stall.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Rei",
+      "Ryu",
+      "Rusted Sword"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-teepo-gift"
+  },
+  {
+    "id": "bof4-journey-teepo-goods-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42456",
+    "title": "The goods of ティーポ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/17/sfc-2020/36/7f/j/o1080081015311015630.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811645315.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ティーポ (Teepo) begins to tell where he and レイ (Rei) took the goods from.",
+    "caption": "ティーポ (Teepo) begins to tell where he and レイ (Rei) took the goods from.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-teepo-goods"
+  },
+  {
+    "id": "bof4-journey-teepo-goods",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42456",
+    "title": "The goods of Teepo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/11-Breath_of_Fire_IV_02849.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "Teepo says he told them that he had a lot of neat stuff. Rei stands at the top of the stall.",
+    "caption": "Teepo says he told them that he had a lot of neat stuff. Rei stands at the top of the stall.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Rei"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-teepo-goods"
+  },
+  {
+    "id": "bof4-sfc-play-momo",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "モモ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230706/10/sfc-2020/97/76/j/o1080081015308778885.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810616342.html",
+    "width": 800,
+    "height": 600,
+    "alt": "モモ (Momo) starts to talk to ニーナ (Nina) and リュウ (Ryu) in the windmill at ウインディア (Wyndia).",
+    "caption": "モモ (Momo) starts to talk to ニーナ (Nina) and リュウ (Ryu) in the windmill at ウインディア (Wyndia).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "モモ",
+      "ニーナ",
+      "リュウ",
+      "ウインディア"
+    ],
+    "language": "japanese",
+    "scene": "bof4-play-momo"
+  },
+  {
+    "id": "bof4-sfc-boss-tyrant",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "タイラント",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/16/sfc-2020/d5/0f/j/o1080081015311006298.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811645315.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "caption": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "タイラント"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-tyrant"
+  },
+  {
+    "id": "bof4-sfc-boss-astral",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41304",
+    "title": "スピリチュアル",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/16/sfc-2020/69/6d/j/o0462035615311006302.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811645315.html",
+    "width": 462,
+    "height": 356,
+    "alt": "スピリチュアル (Astral) in the last fight against マスター (Ershin), サイアス (Scias) and リュウ (Ryu).",
+    "caption": "スピリチュアル (Astral) in the last fight against マスター (Ershin), サイアス (Scias) and リュウ (Ryu).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "スピリチュアル",
+      "マスター",
+      "サイアス",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-ap-command-list",

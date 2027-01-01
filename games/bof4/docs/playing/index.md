@@ -94,6 +94,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2045/).
 <!-- /illustration:bof4-play-bunyan-screen -->
 
+<!-- illustration:bof4-sfc-play-momo -->
+![モモ (Momo) starts to talk to ニーナ (Nina) and リュウ (Ryu) in the windmill at ウインディア (Wyndia).](https://stat.ameba.jp/user_images/20230706/10/sfc-2020/97/76/j/o1080081015308778885.jpg?caw=800)
+
+*モモ (Momo) starts to talk to ニーナ (Nina) and リュウ (Ryu) in the windmill at ウインディア (Wyndia).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
+<!-- /illustration:bof4-sfc-play-momo -->
+
 | Master | Place | Accepts you when | At each level up | Will |
 | --- | --- | --- | --- | --- |
 | Rwolf (ラウルフ) | クロクの谷 (Kurok) | No condition | AP +1, attack -1, wisdom +1 | Haste (さきがけ): acts before the enemy |

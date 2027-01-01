@@ -162,6 +162,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2051/).
 <!-- /illustration:bof4-boss-infini -->
 
+<!-- illustration:bof4-sfc-boss-tyrant -->
+![The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).](https://stat.ameba.jp/user_images/20230711/16/sfc-2020/d5/0f/j/o1080081015311006298.jpg?caw=800)
+
+*The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
+<!-- /illustration:bof4-sfc-boss-tyrant -->
+
+<!-- illustration:bof4-sfc-boss-astral -->
+![スピリチュアル (Astral) in the last fight against マスター (Ershin), サイアス (Scias) and リュウ (Ryu).](https://stat.ameba.jp/user_images/20230711/16/sfc-2020/69/6d/j/o0462035615311006302.jpg?caw=800)
+
+*スピリチュアル (Astral) in the last fight against マスター (Ershin), サイアス (Scias) and リュウ (Ryu).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
+<!-- /illustration:bof4-sfc-boss-astral -->
+
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
 | A-Tur (アーター) | Ruins of Chedo | Fou-Lu's other guardian has laid waste to the capital. General Rhun and his soldiers lie beaten beside it. | [part 48](https://lparchive.org/Breath-of-Fire-IV/Update%2048/) |
