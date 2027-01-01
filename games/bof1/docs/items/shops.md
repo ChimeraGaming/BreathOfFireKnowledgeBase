@@ -129,6 +129,22 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328846.html).
 <!-- /illustration:bof1-chihaya-b-78-japanese -->
 
+<!-- illustration:bof1-shop-auria-items -->
+![The item shop of Auria sells the G.Bar for 65,000. The party has 79,840.](https://lparchive.org/Breath-of-Fire/Update%2014/15-010.png)
+
+*The item shop of Auria sells the G.Bar for 65,000. The party has 79,840.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2014/).
+<!-- /illustration:bof1-shop-auria-items -->
+
+<!-- illustration:bof1-shop-auria-weapons -->
+![The weapon shop of Auria with the Rapier, Dagger, LongSD, LongBW, BroadSD, Tiara, SunHT and SageML.](https://lparchive.org/Breath-of-Fire/Update%2013/16-011.png)
+
+*The weapon shop of Auria with the Rapier, Dagger, LongSD, LongBW, BroadSD, Tiara, SunHT and SageML.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2013/).
+<!-- /illustration:bof1-shop-auria-weapons -->
+
 ### ひかりのまち (Auria)
 
 | Shop | Price | Goods |

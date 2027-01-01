@@ -39016,6 +39016,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof1-shop-auria-weapons-in-11354-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11354",
+    "title": "Weapon shop of Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2013/16-011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2013/",
+    "width": 480,
+    "height": 320,
+    "alt": "The weapon shop of Auria sells the Dagger for 2,200.",
+    "caption": "The weapon shop of Auria sells the Dagger for 2,200.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "Auria",
+      "Dagger"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof1-journey-dragonsh-in-11361-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/armor.md",
@@ -39270,6 +39298,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof1-journey-dragonht-in-11363-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11363",
+    "title": "DragonHT",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2039/53-041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fishes the DragonHT out of the well east of Arad.",
+    "caption": "Ryu fishes the DragonHT out of the well east of Arad.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "DragonHT",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof1-gear-night-bracelet",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/armor.md",
@@ -39492,6 +39548,34 @@
       "へんなもの"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-find-16-052",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/list.md",
+    "section": "11333",
+    "title": "The Mirror of the Tower of Darkness",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2016/27-022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2016/",
+    "width": 480,
+    "height": 320,
+    "alt": "The old man in the Tower of Darkness tells Ryu to use the Mirror when he needs help from the nether world.",
+    "caption": "The old man in the Tower of Darkness tells Ryu to use the Mirror when he needs help from the nether world.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "Mirror",
+      "Tower of Darkness"
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-journey-market-in-11369-japanese",
@@ -144281,6 +144365,33 @@
     "language": "japanese"
   },
   {
+    "id": "bof1-monster-zombie-in-12323-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12323",
+    "title": "Zombie",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2007/12-009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2007/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu and Nina fight two Zombies on the way to Tantar and Tuntar. Zombies can turn a member of the party into a zombie.",
+    "caption": "Ryu and Nina fight two Zombies on the way to Tantar and Tuntar. Zombies can turn a member of the party into a zombie.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Zombie"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -147805,7 +147916,65 @@
     "subjects": [
       "きんののべぼう"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof1-shop-auria-items"
+  },
+  {
+    "id": "bof1-shop-auria-items",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11371",
+    "title": "Item shop of Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2014/15-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2014/",
+    "width": 480,
+    "height": 320,
+    "alt": "The item shop of Auria sells the G.Bar for 65,000. The party has 79,840.",
+    "caption": "The item shop of Auria sells the G.Bar for 65,000. The party has 79,840.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "Auria",
+      "G.Bar"
+    ],
+    "language": "english",
+    "scene": "bof1-shop-auria-items"
+  },
+  {
+    "id": "bof1-shop-auria-weapons",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11371",
+    "title": "Weapon shop of Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2013/16-011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2013/",
+    "width": 480,
+    "height": 320,
+    "alt": "The weapon shop of Auria with the Rapier, Dagger, LongSD, LongBW, BroadSD, Tiara, SunHT and SageML.",
+    "caption": "The weapon shop of Auria with the Rapier, Dagger, LongSD, LongBW, BroadSD, Tiara, SunHT and SageML.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "Auria",
+      "Weapon shop"
+    ],
+    "language": "english"
   },
   {
     "gameId": "bof1",

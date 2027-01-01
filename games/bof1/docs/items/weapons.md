@@ -129,6 +129,14 @@ Knives are for ダンク (Karn).
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-gear-ice-dagger -->
 
+<!-- illustration:bof1-shop-auria-weapons-in-11354-english -->
+![The weapon shop of Auria sells the Dagger for 2,200.](https://lparchive.org/Breath-of-Fire/Update%2013/16-011.png)
+
+*The weapon shop of Auria sells the Dagger for 2,200.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2013/).
+<!-- /illustration:bof1-shop-auria-weapons-in-11354-english -->
+
 | Japanese | English | Attack | Weight | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ぎんのナイフ | SilverDR | 10 | 6 |  | 5,000 | Holy | Karn | [Flea Market](shops.md#11369), stage 1 |

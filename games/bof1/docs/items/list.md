@@ -103,6 +103,14 @@ Key items belong to the story and cannot be sold.
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
 <!-- /illustration:bof1-gear-strange-thing -->
 
+<!-- illustration:bof1-find-16-052 -->
+![The old man in the Tower of Darkness tells Ryu to use the Mirror when he needs help from the nether world.](https://lparchive.org/Breath-of-Fire/Update%2016/27-022.png)
+
+*The old man in the Tower of Darkness tells Ryu to use the Mirror when he needs help from the nether world.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2016/).
+<!-- /illustration:bof1-find-16-052 -->
+
 | Japanese | English | What it is for | Where to get it |
 | --- | --- | --- | --- |
 | てっこうせき | I.Ore | Ore for the Saw | Found in アウラのどうくつ (cave of Aura) |

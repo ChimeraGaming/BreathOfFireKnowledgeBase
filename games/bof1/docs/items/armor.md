@@ -164,6 +164,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27). [Source](https://studiopoppo.jp/poppoblog/game-play/55038/).
 <!-- /illustration:bof1-gear-love-hat -->
 
+<!-- illustration:bof1-journey-dragonht-in-11363-english -->
+![Ryu fishes the DragonHT out of the well east of Arad.](https://lparchive.org/Breath-of-Fire/Update%2039/53-041.png)
+
+*Ryu fishes the DragonHT out of the well east of Arad.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/).
+<!-- /illustration:bof1-journey-dragonht-in-11363-english -->
+
 | Japanese | English | Defense | Weight | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | つなみのかぶと | TideHT | 0 | 0 |  | 555 | Less damage from fire | All | Found in マッカ (Prima) |

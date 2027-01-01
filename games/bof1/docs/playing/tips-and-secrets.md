@@ -63,6 +63,14 @@ Source: [ステータスと戦闘について](https://way78.com/sfc/1993/bof1/b
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
 <!-- /illustration:bof1-diary-m22151754-n7-japanese -->
 
+<!-- illustration:bof1-monster-zombie-in-12323-english -->
+![Ryu and Nina fight two Zombies on the way to Tantar and Tuntar. Zombies can turn a member of the party into a zombie.](https://lparchive.org/Breath-of-Fire/Update%2007/12-009.png)
+
+*Ryu and Nina fight two Zombies on the way to Tantar and Tuntar. Zombies can turn a member of the party into a zombie.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2007/).
+<!-- /illustration:bof1-monster-zombie-in-12323-english -->
+
 | Ailment | What it does |
 | --- | --- |
 | 毒 (poison) | Takes 10% of HP every second turn in battle, and 1 HP with every step outside |
