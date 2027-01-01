@@ -73,9 +73,10 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Masters, fish and treasure trades, faerie jobs, dragons and the smith | [Playing the Game](playing/index.md) |
 | Bosses in story order, with places and pictures | [Bosses](bosses/index.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
-| The cliff, the faeries, Momo, the dream of Deis and Mami | [The journey, part 1](story/journey.md) |
-| The checkpoint, Kahn at sea, Beyd, the island and the end of Yohm | [The journey, part 2](story/journey-2.md) |
-| Astana, Elina, the last chapter, the ending, and Rei and Teepo | [The journey, part 3](story/journey-3.md) |
+| The crater, Fou-Lu, Sarai, the dam, Synesta, Marlok and Astana | [The journey, part 1](story/journey.md) |
+| Scias, the faeries, Tarhn, Momo, Chek, Deis, Mami and the end of Rasso | [The journey, part 2](story/journey-2.md) |
+| The checkpoint, Kahn at sea, Beyd, the island and the end of Yohm | [The journey, part 3](story/journey-3.md) |
+| Astana, Elina, the last chapter, the ending, and Rei and Teepo | [The journey, part 4](story/journey-4.md) |
 
 ## [40002] Coverage
 

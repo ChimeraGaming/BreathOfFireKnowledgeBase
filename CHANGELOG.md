@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.85 - 2027-01-01
+
+- The journey of IV now has four parts. Chapters 1 and 2 each have a page of their own, with 55 more scenes in Japanese and English.
+- Added 110 pictures, among them Sarai, the dam, the song at sunset, Marlok, the smith, the Oracle of Wind, Chek and the Kaiser Dragon.
+
 ## 0.3.84 - 2027-01-01
 
 - Added 39 pictures to the bosses and playing pages of IV. Nearly every boss now has a Japanese picture, and ten more bosses and the Wind Dragon are shown.

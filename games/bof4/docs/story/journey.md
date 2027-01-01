@@ -1,13 +1,39 @@
-# [42420] The Journey, Part 1: To ウインディア (Wyndia) and Beyond
+# [42420] The Journey, Part 1: To アスタナ (Astana)
 
-Scenes from the first two chapters of Breath of Fire IV that show the same place or moment in Japanese and English. The Japanese pictures come from the play diaries of pu2014 and sfc-2020 on Ameblo and from two more Japanese pages, and the English pictures from the playthrough by Daeren. It gives away the story.
+Scenes from the first chapter of Breath of Fire IV that show the same place or moment in Japanese and English. The Japanese pictures come from the play diaries of そるらっぴー, pu2014 and sfc-2020, and the English pictures from the playthrough by Daeren. It gives away the story.
 
 | Japanese | English |
 | --- | --- |
+| サライの町 | Sarai |
+| チャンバ | Chamba |
+| キリア村 | Kyria |
 | セネスタ | Synesta |
-| 黄金平野 | Golden Plains |
-| ウインディア | Wyndia |
+| アスタナ | Astana |
+| 竜眼 | Dragon's Eye |
+| うつろわざるもの | Endless |
 | ゴキ | Roach |
+
+## [42412] The dragon in the crater
+
+ニーナ (Nina) climbs into a crater to look at a wrecked wagon, and something hidden growls behind her.
+
+<!-- illustration:bof4-journey-crater-japanese -->
+![ニーナ (Nina) sees that the dragon in the crater does not seem to be a monster.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQsF11bHpOZIxJd22pI-YhpDemAarKyVQzssjVb_xB1U7GqipGHVNPi1V0vYz1nHfXc2qqfi24iLNgNsSXsKoABIpmUVFTOJXUfxtzIdsOXuuTWqCVmKiDntsPIRZpjh7mUaRtZe_-doAC/s640/BoF4-006.jpg)
+
+*ニーナ (Nina) sees that the dragon in the crater does not seem to be a monster.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html).
+<!-- /illustration:bof4-journey-crater-japanese -->
+
+<!-- illustration:bof4-journey-crater -->
+![Nina wonders why the dragon in the crater does not attack her.](https://lparchive.org/Breath-of-Fire-IV/Update%2002/14-Breath_of_Fire_IV_00077.jpg)
+
+*Nina wonders why the dragon in the crater does not attack her.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2002/).
+<!-- /illustration:bof4-journey-crater -->
+
+It shows itself, looks at her and flies away. Right after that she finds リュウ (Ryu), who does not know where he comes from. [そるらっぴー, part 2](https://sol-rappy.blogspot.com/2016/06/4-2.html), [playthrough part 02](https://lparchive.org/Breath-of-Fire-IV/Update%2002/).
 
 ## [42421] The cliff
 
@@ -31,6 +57,98 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 She was never in danger, because her wings let her fly a little. She still thanks him for it. [sfc-2020, part 1](https://ameblo.jp/sfc-2020/entry-12810017908.html), [playthrough part 03](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
 
+## [42413] フォウル (Fou-Lu) wakes
+
+フォウル (Fou-Lu), the first emperor, wakes in his tomb after more than 600 years.
+
+<!-- illustration:bof4-journey-foulu-dragon-japanese -->
+![フォウル (Fou-Lu) shows the soldiers what a dragon is, at night near 皇帝墓所 (his tomb).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdZBdGYlsiqaFIKf3B9gdwA5aiXrZOqoOSbD49cHq6SDeBigOcmFjUq21Fo4XtPTieBNmYj9n4MDHcsgZjzVO4CI5TpMdUln8wD9QJfH1-FZwiSjNk_p4gkhAMwVHuIltnLOI_t1fal3Fs/s640/BoF4-010.jpg)
+
+*フォウル (Fou-Lu) shows the soldiers what a dragon is, at night near 皇帝墓所 (his tomb).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html).
+<!-- /illustration:bof4-journey-foulu-dragon-japanese -->
+
+<!-- illustration:bof4-journey-foulu-dragon -->
+![The dragon that Fou-Lu calls against the soldiers rises in the night sky.](https://lparchive.org/Breath-of-Fire-IV/Update%2004/21-Breath_of_Fire_IV_00212.jpg)
+
+*The dragon that Fou-Lu calls against the soldiers rises in the night sky.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
+<!-- /illustration:bof4-journey-foulu-dragon -->
+
+<!-- illustration:bof4-journey-yohm-meets-japanese -->
+![ヨム (Yohm) greets フォウル (Fou-Lu) with great respect on the dark road.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh64VQpWCmf_yeaTL0Nw3U2MvDwKxQVHfnun5qbC7N0Uw-sO0Q7JqYokRBXlYti1rqQfTQyH0S3lDnB2fhNQW4PI60yseWJYEq9suKFcJwgvfdzpJwB-VJnTR3evQmWts5IdaDydRtP_saV/s640/BoF4-011.jpg)
+
+*ヨム (Yohm) greets フォウル (Fou-Lu) with great respect on the dark road.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html).
+<!-- /illustration:bof4-journey-yohm-meets-japanese -->
+
+<!-- illustration:bof4-journey-yohm-meets -->
+![Yohm tells Fou-Lu on the dark road that times have changed.](https://lparchive.org/Breath-of-Fire-IV/Update%2004/37-Breath_of_Fire_IV_00229.jpg)
+
+*Yohm tells Fou-Lu on the dark road that times have changed.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
+<!-- /illustration:bof4-journey-yohm-meets -->
+
+<!-- illustration:bof4-journey-bridge-japanese -->
+![ヨム (Yohm) blocks the rope bridge with two soldiers and says that the element of フォウル (Fou-Lu) is water.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj874mwQ6bO6_vzSrnaCzly4ygf-rEvC2VKprmCA7J-94Debh6XImyliyvkHPYZ75xW67EOKf3AY154qUwmbjUxfoP66ZjdbsUAT6fmiBdOmEIyuxnvJEFB5ajnC64OJfgLlJkH3sT_DH20/s640/BoF4-013.jpg)
+
+*ヨム (Yohm) blocks the rope bridge with two soldiers and says that the element of フォウル (Fou-Lu) is water.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html).
+<!-- /illustration:bof4-journey-bridge-japanese -->
+
+<!-- illustration:bof4-journey-bridge -->
+![Yohm blocks the rope bridge with two soldiers as Fou-Lu stands on it.](https://lparchive.org/Breath-of-Fire-IV/Update%2004/50-Breath_of_Fire_IV_00242.jpg)
+
+*Yohm blocks the rope bridge with two soldiers as Fou-Lu stands on it.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
+<!-- /illustration:bof4-journey-bridge -->
+
+The soldiers sent against him have no chance. Then ヨム (Yohm) comes, calls カーム (Kham) and sets the forest on fire. Water is the element of フォウル (Fou-Lu), and his power has not fully come back. Then he is knocked off a rope bridge. [そるらっぴー, part 3](https://sol-rappy.blogspot.com/2016/06/4-3.html), [playthrough part 04](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
+
+## [42414] サライの町 (Sarai)
+
+ニーナ (Nina) and リュウ (Ryu) look for sandflier parts in サライの町 (Sarai).
+
+<!-- illustration:bof4-journey-sarai-japanese -->
+![ニーナ (Nina) tells リュウ (Ryu) that this is サライの町 (Sarai).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKKfv864QWBnTXe32kXYqj64y2lYEDcBGSowfyX7PwJHAXr1GIB8JXbPMDLXscRfVtCF8Fi2DtQcANHGpuA-ipwJA9-Diy8huSGxBT-mmlYcn53Mw-EnBuiDiJtoAP5ldb9GcLeQYUpR-c/s640/BoF4-014.jpg)
+
+*ニーナ (Nina) tells リュウ (Ryu) that this is サライの町 (Sarai).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
+<!-- /illustration:bof4-journey-sarai-japanese -->
+
+<!-- illustration:bof4-journey-sarai -->
+![Nina tells Ryu that this is Sarai.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/29-Breath_of_Fire_IV_00258.jpg)
+
+*Nina tells Ryu that this is Sarai.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-journey-sarai -->
+
+<!-- illustration:bof4-journey-sarai-above-japanese -->
+![ニーナ (Nina) flies up to look over the roofs of サライの町 (Sarai).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheoNgM3f7Y3eYQ54Xf20AxL3EvOVVqYS0TYL2zhrwFXNP0Eae59_YBzt-Fm-gnMi1lFdBfjuDmzK06AZOERQLdoB08Nt2aZfZZgZcWaSE_IGOei4x7Dz28fq7e_CDd9_-rhf_PWB6cijoB/s640/BoF4-016.jpg)
+
+*ニーナ (Nina) flies up to look over the roofs of サライの町 (Sarai).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
+<!-- /illustration:bof4-journey-sarai-above-japanese -->
+
+<!-- illustration:bof4-journey-sarai-above -->
+![Nina flies up to look over the roofs of Sarai.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/36-Breath_of_Fire_IV_00261.jpg)
+
+*Nina flies up to look over the roofs of Sarai.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-journey-sarai-above -->
+
+Each character has an action of their own on the field. ニーナ (Nina) flies up and sees the town from above, which helps to find hidden people and blind alleys. [そるらっぴー, part 4](https://sol-rappy.blogspot.com/2016/06/4-4.html), [playthrough part 05](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+
 ## [42422] Digging for parts
 
 The owner of a hut made of scrap rents out a shovel and a dog.
@@ -52,6 +170,246 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-scrap -->
 
 The dog stops where something is buried. The shovel breaks after a while, and scrap iron wears it out faster. The other items can be found once each, but the scrap iron comes back at the same spots in every game. [pu2014, BOF4_03_第一章](https://ameblo.jp/pu2014/entry-12233170170.html), [playthrough part 06](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+
+## [42415] The change in battle
+
+リュウ (Ryu) can already change into a dragon form here.
+
+<!-- illustration:bof4-journey-aura-change-japanese -->
+![リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPj3wIbHsTAuOYGqcoQRAX-flMfyrIRaHVHJkh5nJ1OE_tLR2Tzm4vQ40tvjWxes7QQMOFulbDO7LQ9LJ75Iso9BlINs7D3vPgkSDa-DZiwi0pZwYUq6hj_7Dqp8zrzgR-epAbUBjl5fDQ/s800/BoF4-016-1.jpg)
+
+*リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
+<!-- /illustration:bof4-journey-aura-change-japanese -->
+
+<!-- illustration:bof4-journey-aura-change -->
+![Ryu in the scene that plays when he changes into his Aura form in battle.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/18-Breath_of_Fire_IV_00297.jpg)
+
+*Ryu in the scene that plays when he changes into his Aura form in battle.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-journey-aura-change -->
+
+The same scene plays each time. フォウル (Fou-Lu) has one as well, with other colors. See [Dragon Transformations](../dragons/index.md). [そるらっぴー, part 4](https://sol-rappy.blogspot.com/2016/06/4-4.html), [playthrough part 06](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+
+## [42416] マスター (Ershin) in チャンバ (Chamba)
+
+The party needs a guide through the part of チャンバ (Chamba) that is under a hex.
+
+<!-- illustration:bof4-journey-ershin-joins-japanese -->
+![マスター (Ershin) says that all will be well because マスター said so. リュウ (Ryu) and ニーナ (Nina) listen in チャンバ (Chamba).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf7sL6ex3CYbJpv2YEoEkOlm5YitkzY_qAquj-lR9B0Q679CTla-Y8ikwnirFzFdX24bpSLVp632oor7CyBiBUsgZdu__hxE1ul6sq0NMciPKnEGu2nuMsL3ka4oC-ztsY_CMZrt6PZsm1/s800/BoF4-018.jpg)
+
+*マスター (Ershin) says that all will be well because マスター said so. リュウ (Ryu) and ニーナ (Nina) listen in チャンバ (Chamba).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5). [Source](https://sol-rappy.blogspot.com/2016/06/4-5.html).
+<!-- /illustration:bof4-journey-ershin-joins-japanese -->
+
+<!-- illustration:bof4-journey-ershin-joins -->
+![Ershin tells Ryu and Nina in Chamba that everything will be all right.](https://lparchive.org/Breath-of-Fire-IV/Update%2007/46-Breath_of_Fire_IV_00382.jpg)
+
+*Ershin tells Ryu and Nina in Chamba that everything will be all right.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2007/).
+<!-- /illustration:bof4-journey-ershin-joins -->
+
+Everybody in the town refuses. Then マスター (Ershin) comes back through the gate and offers to take them. [そるらっぴー, part 5](https://sol-rappy.blogspot.com/2016/06/4-5.html), [playthrough part 07](https://lparchive.org/Breath-of-Fire-IV/Update%2007/).
+
+## [42417] The same dream
+
+The party meets クレイ (Cray) at the broken sandflier and spends the night there.
+
+<!-- illustration:bof4-journey-cray-tent-japanese -->
+![ニーナ (Nina) calls out to クレイ (Cray), who lies halfway out of his tent beside the broken sandflier.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-Bm94ZhwJRP0CtNEnnU8t3b6FhQT1tX3rwtn46BanhnwKD-WuEg2gy7_lrQXhu5_FWrZ78zFHmQOItuaDysLP9D1IgPWc0aLQajwHxCF3cTQ60fcCvjHyZgY9b4jfxLrD4j8epi8tMm7X/s800/BoF4-020.jpg)
+
+*ニーナ (Nina) calls out to クレイ (Cray), who lies halfway out of his tent beside the broken sandflier.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5). [Source](https://sol-rappy.blogspot.com/2016/06/4-5.html).
+<!-- /illustration:bof4-journey-cray-tent-japanese -->
+
+<!-- illustration:bof4-journey-cray-tent -->
+![Nina calls out to Cray, who lies halfway out of his tent beside the broken sandflier.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/2-Breath_of_Fire_IV_00443.jpg)
+
+*Nina calls out to Cray, who lies halfway out of his tent beside the broken sandflier.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2009/).
+<!-- /illustration:bof4-journey-cray-tent -->
+
+<!-- illustration:bof4-journey-dream-talk-japanese -->
+![マスター (Ershin) speaks to クレイ (Cray) and ニーナ (Nina) about what 竜眼 (the Dragon's Eye) has seen. リュウ (Ryu) sits beside them.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC54b_CI9WQ7Cra8ZEEbMp2QZQtwi6J1Yax-xCOaVaU2hNivAQ11NMWOdGe0sRRvgM32WDQ1h6OCbOYvCqk_-F-Jrp4HJnAP_2WFBeuflHRfj2zc2y_iYfJYljoccuS4nHvyqm7eKMCzvF/s800/BoF4-021.jpg)
+
+*マスター (Ershin) speaks to クレイ (Cray) and ニーナ (Nina) about what 竜眼 (the Dragon's Eye) has seen. リュウ (Ryu) sits beside them.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 5). [Source](https://sol-rappy.blogspot.com/2016/06/4-5.html).
+<!-- /illustration:bof4-journey-dream-talk-japanese -->
+
+<!-- illustration:bof4-journey-dream-talk -->
+![Ryu wakes up. Cray, Ershin and Nina stand in the camp by the sandflier.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/38-Breath_of_Fire_IV_00469.jpg)
+
+*Ryu wakes up. Cray, Ershin and Nina stand in the camp by the sandflier.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2009/).
+<!-- /illustration:bof4-journey-dream-talk -->
+
+All of them dream that they save エリーナ (Elina). マスター (Ershin) explains that it is a future that may come, seen through 竜眼 (the Dragon's Eye) of リュウ (Ryu). So they travel on together. [そるらっぴー, part 5](https://sol-rappy.blogspot.com/2016/06/4-5.html), [playthrough part 09](https://lparchive.org/Breath-of-Fire-IV/Update%2009/).
+
+## [42418] ダム (the dam)
+
+Most of the workers have left ダム (the dam), because the dragon in the mud has gone wild.
+
+<!-- illustration:bof4-journey-dam-worker-japanese -->
+![A worker stands above リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at ダム (the dam) and says that the noise was the dragon.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKi7GUO3Dwtag8XVuzS8cccATO9JiUFRBK2YQRFl0gNIKR2TRLYJaM9Ivcq0MiIqxMBjHm9oNHVVXv8dTFUZXaMVdTIzTey6E_AKiv3QIgDeGyMNG0yI7LE4Dtw8DMhIOjjAzUxqlp7EIi/s800/BoF4-022.jpg)
+
+*A worker stands above リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at ダム (the dam) and says that the noise was the dragon.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
+<!-- /illustration:bof4-journey-dam-worker-japanese -->
+
+<!-- illustration:bof4-journey-dam-worker -->
+![A worker stands above Ryu, Nina and Cray at the dam.](https://lparchive.org/Breath-of-Fire-IV/Update%2010/5-Breath_of_Fire_IV_00489.jpg)
+
+*A worker stands above Ryu, Nina and Cray at the dam.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+<!-- /illustration:bof4-journey-dam-worker -->
+
+<!-- illustration:bof4-journey-dam-mud-japanese -->
+![The wave of mud rises behind リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) on the lift at ダム (the dam).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX2SlsRoUutqa657zPo5UAbvxkQNPi4vGGc1eRq5vuoedGhSko7ji-Zny3FUUiGPgqkco_76iI4M53SkDU4TqGLNnP0OvgpPH2VHoTQL-wvhNHKgGv_svfKVbkMptSVl8q4YJPludUNtAh/s800/BoF4-023.jpg)
+
+*The wave of mud rises behind リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) on the lift at ダム (the dam).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
+<!-- /illustration:bof4-journey-dam-mud-japanese -->
+
+<!-- illustration:bof4-journey-dam-mud -->
+![The wave of mud rises behind Ryu, Nina and Cray on the lift at the dam.](https://lparchive.org/Breath-of-Fire-IV/Update%2010/46-Breath_of_Fire_IV_00525.jpg)
+
+*The wave of mud rises behind Ryu, Nina and Cray on the lift at the dam.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+<!-- /illustration:bof4-journey-dam-mud -->
+
+The mud spills over while the party crosses. The lift reaches the bottom just in time. [そるらっぴー, part 6](https://sol-rappy.blogspot.com/2016/06/4-6.html), [playthrough part 10](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+
+## [42419] The songs at 夕焼けの崖
+
+At sunset the dragon from the dam comes back, and an old singer says that it only wants to tell リュウ (Ryu) something.
+
+<!-- illustration:bof4-journey-mud-dragon-japanese -->
+![The dragon from the dam comes up beside ニーナ (Nina), リュウ (Ryu), クレイ (Cray) and マスター (Ershin) at 夕焼けの崖.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWjlktPD0qDTmLuI7pOy28LlBE8hiAJP_dzLlfcYF8B9ni1N1FLNl4n5e0sKq9F3eObtmlOXPWjCwTTiAHXc24sisnFrPTN0O11CvWzZZsXL3NFxnyMcHlSDMgR64VQ3NJpPeyzeeDTqCs/s800/BoF4-024.jpg)
+
+*The dragon from the dam comes up beside ニーナ (Nina), リュウ (Ryu), クレイ (Cray) and マスター (Ershin) at 夕焼けの崖.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
+<!-- /illustration:bof4-journey-mud-dragon-japanese -->
+
+<!-- illustration:bof4-journey-mud-dragon -->
+![The dragon from the dam leans over Nina, Ryu, Cray and Ershin at sunset.](https://lparchive.org/Breath-of-Fire-IV/Update%2010/59-Breath_of_Fire_IV_00538.jpg)
+
+*The dragon from the dam leans over Nina, Ryu, Cray and Ershin at sunset.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+<!-- /illustration:bof4-journey-mud-dragon -->
+
+<!-- illustration:bof4-journey-tadpole-song-japanese -->
+![The first song of the old singer at 夕焼けの崖. It says that the child of a frog is not a frog but a tadpole.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIJ-nJAnSEA0dXjMidEs6LxzIbmqWhyphenhyphenm8pTZs2wWcL57_fQY5VNG4flrMFfdcnc1xWgAqO3AH731ac2QBQPsDZZnN2LiXQ2-2c5qWeP8TzZKkg22S449DBFkt2iAb7mGxQhFZf6ioTjimx/s800/BoF4-025.jpg)
+
+*The first song of the old singer at 夕焼けの崖. It says that the child of a frog is not a frog but a tadpole.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
+<!-- /illustration:bof4-journey-tadpole-song-japanese -->
+
+<!-- illustration:bof4-journey-tadpole-song -->
+![The first song of the old singer at sunset. It says that a baby frog is not a frog but a tadpole.](https://lparchive.org/Breath-of-Fire-IV/Update%2010/68-Breath_of_Fire_IV_00545.jpg)
+
+*The first song of the old singer at sunset. It says that a baby frog is not a frog but a tadpole.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+<!-- /illustration:bof4-journey-tadpole-song -->
+
+<!-- illustration:bof4-journey-endless-song-japanese -->
+![The second song of the old singer. It names うつろわざるもの (the Endless) and tells those who hear the voice to see their fate.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3n10StTy_yt9ygRwwxv0opBDiNYtpuCSMuaC1hijp8lgDYYJ-9Y8hDrkN6gjGeTmqZnvHuREs7VnrGkeiiZPmM58xlyk1tE0cjdjc2GtdB8zH75gLbr_fxcBZZqagxwrCJa7Fu0NKXbEA/s800/BoF4-026.jpg)
+
+*The second song of the old singer. It names うつろわざるもの (the Endless) and tells those who hear the voice to see their fate.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
+<!-- /illustration:bof4-journey-endless-song-japanese -->
+
+<!-- illustration:bof4-journey-endless-song -->
+![The second song of the old singer. It says that the Endless open the way.](https://lparchive.org/Breath-of-Fire-IV/Update%2010/70-Breath_of_Fire_IV_00547.jpg)
+
+*The second song of the old singer. It says that the Endless open the way.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+<!-- /illustration:bof4-journey-endless-song -->
+
+The first song is a joke. In the English playthrough the song about うつろわざるもの (the Endless) came after paying 100 zenny. The writer learned later that refusing also leads to it, after a few more joke songs and for less money. [そるらっぴー, part 6](https://sol-rappy.blogspot.com/2016/06/4-6.html), [playthrough part 10](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+
+## [42429] The woods near キリア村 (Kyria)
+
+The head of キリア村 (Kyria) has gone into the woods and has not come back.
+
+<!-- illustration:bof4-journey-apple-japanese -->
+![A beast comes to the apple on the tree stump in the woods west of キリア村 (Kyria), while ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) hide behind a tree.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC_QjWV9uPY09XW13SXe70s-RUdDueGwLMaSrxgtwMmOE4dcGRGUJ2HzQ7VXQyFfg4kDzwH4rki8rrvmM5j7iOGEBTXjjc8ql6tOZxbxamxxhz46S_PmrlWM-dqQbyComqABhND7fXbbrD/s800/BoF4-027.jpg)
+
+*A beast comes to the apple on the tree stump in the woods west of キリア村 (Kyria), while ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) hide behind a tree.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
+<!-- /illustration:bof4-journey-apple-japanese -->
+
+<!-- illustration:bof4-journey-apple -->
+![A beast smells the apple on the tree stump in the woods near Kyria, while the party hides behind a tree.](https://lparchive.org/Breath-of-Fire-IV/Update%2012/27-Breath_of_Fire_IV_00631.jpg)
+
+*A beast smells the apple on the tree stump in the woods near Kyria, while the party hides behind a tree.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2012/).
+<!-- /illustration:bof4-journey-apple -->
+
+An apple on a tree stump brings out the beast, and its tracks lead on. There are three stumps, and each one opens a different path. Two lead to items and one leads to the next area. [そるらっぴー, part 6](https://sol-rappy.blogspot.com/2016/06/4-6.html), [playthrough part 12](https://lparchive.org/Breath-of-Fire-IV/Update%2012/).
+
+## [42457] The hut of ババデル (Bunyan)
+
+ババデル (Bunyan) found フォウル (Fou-Lu) by the river and dressed his wounds.
+
+<!-- illustration:bof4-journey-bunyan-hut-japanese -->
+![ババデル (Bunyan) tells フォウル (Fou-Lu) his name and that they are in the mountains of ジンガ (Zhinga).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHbYI6dvBspTKYduXZFrox7au5dyaqeLA354pRujoLmBYVvUdkEj1N3mQO2li9DDdicI6uQXpHqbZw68HcYUhML9V-oFDv6VYudiQgLb59Ds5hYrZ8yatXBqXrmQdhCudTA8j4O6fWjTDf/s800/BoF4-029.jpg)
+
+*ババデル (Bunyan) tells フォウル (Fou-Lu) his name and that they are in the mountains of ジンガ (Zhinga).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
+<!-- /illustration:bof4-journey-bunyan-hut-japanese -->
+
+<!-- illustration:bof4-journey-bunyan-hut -->
+![Bunyan asks Fou-Lu if he is all right, outside the hut in the Zhinga Mountains.](https://lparchive.org/Breath-of-Fire-IV/Update%2012/60-Breath_of_Fire_IV_00659.jpg)
+
+*Bunyan asks Fou-Lu if he is all right, outside the hut in the Zhinga Mountains.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2012/).
+<!-- /illustration:bof4-journey-bunyan-hut -->
+
+ババデル (Bunyan) was a soldier once and tells him that in the end nobody knew what the war was for. A picture of the day フォウル (Fou-Lu) leaves is in [Story Scenes](index.md). [そるらっぴー, part 7](https://sol-rappy.blogspot.com/2016/06/4-7.html), [playthrough part 12](https://lparchive.org/Breath-of-Fire-IV/Update%2012/), [playthrough part 15](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
+
+## [42458] セネスタ (Synesta)
+
+The way through the tunnel ends in a well in the middle of セネスタ (Synesta).
+
+<!-- illustration:bof4-journey-synesta-japanese -->
+![クレイ (Cray) looks at セネスタ (Synesta) after the party has climbed out of the well.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3gA3neR8JsLN1kNOuOSjyYuKVbGp8BOPdQmzzuMEeydSNDHuK6XdWcF9tS643G9_iJOPUYEraiR990smEzEFesLSC0qNz4RC10AWASqLcvofBZkxUw3worrkARfybfgKnSwN12sOG_fqA/s800/BoF4-030.jpg)
+
+*クレイ (Cray) looks at セネスタ (Synesta) after the party has climbed out of the well.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
+<!-- /illustration:bof4-journey-synesta-japanese -->
+
+<!-- illustration:bof4-journey-synesta -->
+![Cray looks at Synesta after the party has climbed out of the well.](https://lparchive.org/Breath-of-Fire-IV/Update%2013/16-Breath_of_Fire_IV_00680.jpg)
+
+*Cray looks at Synesta after the party has climbed out of the well.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
+<!-- /illustration:bof4-journey-synesta -->
+
+The city was hit by a hex in the war. It is also the place where エリーナ (Elina) disappeared. [そるらっぴー, part 7](https://sol-rappy.blogspot.com/2016/06/4-7.html), [playthrough part 13](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
 
 ## [42423] Below セネスタ (Synesta)
 
@@ -75,130 +433,102 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 The boy Chino hides in an old cell down here. [sfc-2020, part 1](https://ameblo.jp/sfc-2020/entry-12810017908.html), [playthrough part 14](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
 
-## [42424] 黄金平野 (Golden Plains)
+## [42459] マーロック (Marlok)
 
-The plain is flat and looks the same on every side, so it is easy to get lost.
+マーロック (Marlok) took エリーナ (Elina) to the empire on his sandflier, and he wants something in return for his help.
 
-<!-- illustration:bof4-journey-plains-japanese -->
-![リュウ (Ryu) rides across the 黄金平野 (Golden Plains) toward a column of light.](https://stat.ameba.jp/user_images/20230704/21/sfc-2020/54/7e/j/o1080081015308207004.jpg?caw=800)
+<!-- illustration:bof4-journey-marlok-japanese -->
+![マーロック (Marlok) praises the party for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4iOKQheSOy2wCayibZwuYlzkIfa3DLGTOx-55Sa_HM4nR_7kj8gPxwX4NC1PLvVXIZYzAAO5Acn81YEP1bbeo-7t-HepqlD_oeJgBGTacvUfpDAcAojPmQ5QlSjq76yvlKn91Z0LHFKtH/s800/BoF4-032.jpg)
 
-*リュウ (Ryu) rides across the 黄金平野 (Golden Plains) toward a column of light.*
+*マーロック (Marlok) praises the party for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).*
 
-Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
-<!-- /illustration:bof4-journey-plains-japanese -->
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
+<!-- /illustration:bof4-journey-marlok-japanese -->
 
-<!-- illustration:bof4-journey-plains -->
-![Ryu crosses the Golden Plains on foot.](https://lparchive.org/Breath-of-Fire-IV/Update%2019/25-Breath_of_Fire_IV_01033.jpg)
+<!-- illustration:bof4-journey-marlok -->
+![Marlok praises the party for beating Kahn, who sits beside the door in Synesta.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/25-Breath_of_Fire_IV_00739.jpg)
 
-*Ryu crosses the Golden Plains on foot.*
+*Marlok praises the party for beating Kahn, who sits beside the door in Synesta.*
 
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2019/).
-<!-- /illustration:bof4-journey-plains -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-journey-marlok -->
 
-The writer of the Japanese diary wandered around for about 30 minutes. In the English playthrough the elders say to go to the rock in the middle and then turn south to the volcano. [sfc-2020, part 2](https://ameblo.jp/sfc-2020/entry-12810616342.html), [playthrough part 19](https://lparchive.org/Breath-of-Fire-IV/Update%2019/).
+<!-- illustration:bof4-journey-nina-marlok-japanese -->
+![マーロック (Marlok) tells ニーナ (Nina) in his house that she is to look after him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg7tJl6XC8mHAJN-PvHEpwDMUxIqBgrah1H8P6LmwebB8acnCBjem43obk5v9RNn5fKzB7XbxNa_P7rH8OGCUyhyIVxWuZksmAeyw5fC2DUYfeIA7cG_YlnSh2nBRI_INrPb_xgEKjuPkH/s800/BoF4-033.jpg)
 
-## [42425] The faeries
+*マーロック (Marlok) tells ニーナ (Nina) in his house that she is to look after him.*
 
-Only マスター (Ershin) can see where the faeries hide.
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
+<!-- /illustration:bof4-journey-nina-marlok-japanese -->
 
-<!-- illustration:bof4-journey-faeries-japanese -->
-![A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin.](https://stat.ameba.jp/user_images/20230704/21/sfc-2020/7c/a9/j/o1080081015308208699.jpg?caw=800)
+<!-- illustration:bof4-journey-nina-marlok -->
+![Nina asks Marlok in his house what she is to do.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/38-Breath_of_Fire_IV_00749.jpg)
 
-*A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin.*
+*Nina asks Marlok in his house what she is to do.*
 
-Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
-<!-- /illustration:bof4-journey-faeries-japanese -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-journey-nina-marlok -->
 
-<!-- illustration:bof4-journey-faeries -->
-![A hidden faerie asks Ryu, Nina and Ershin what they are doing in Wychwood.](https://lparchive.org/Breath-of-Fire-IV/Update%2020/15-Breath_of_Fire_IV_01061.jpg)
+<!-- illustration:bof4-journey-thief-oasis-japanese -->
+![The man at the oasis is startled when クレイ (Cray) names マーロック (Marlok). リュウ (Ryu) and マスター (Ershin) stand beside them.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEij3_US7h22K7FskKOvoD95U1XxXBBLO_gnTiBuQU5LDwTeHLATTH6QWr8iFrpOjRTQnariP2I0ITXEYhHIX4Ts09dTRx0YCU8QGwqYD3odjeMEChS_QX3y0eI7ww62oU77yHWuNOUl7lA3/s800/BoF4-034.jpg)
 
-*A hidden faerie asks Ryu, Nina and Ershin what they are doing in Wychwood.*
+*The man at the oasis is startled when クレイ (Cray) names マーロック (Marlok). リュウ (Ryu) and マスター (Ershin) stand beside them.*
 
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2020/).
-<!-- /illustration:bof4-journey-faeries -->
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
+<!-- /illustration:bof4-journey-thief-oasis-japanese -->
 
-<!-- illustration:bof4-journey-faerie-help-japanese -->
-![A faerie comes to the camp at night and asks リュウ (Ryu), the 竜のヒト, for help. ニーナ (Nina) and クレイ (Cray) are with him.](https://stat.ameba.jp/user_images/20230705/22/sfc-2020/d4/4e/j/o1080081015308648668.jpg?caw=800)
+<!-- illustration:bof4-journey-thief-oasis -->
+![The man at the oasis asks Ryu, Cray and Ershin where they are going.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/52-Breath_of_Fire_IV_00761.jpg)
 
-*A faerie comes to the camp at night and asks リュウ (Ryu), the 竜のヒト, for help. ニーナ (Nina) and クレイ (Cray) are with him.*
+*The man at the oasis asks Ryu, Cray and Ershin where they are going.*
 
-Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
-<!-- /illustration:bof4-journey-faerie-help-japanese -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-journey-thief-oasis -->
 
-<!-- illustration:bof4-journey-faerie-help -->
-![The voice of a faerie finds Ryu at the camp on the way to Wyndia. Cray and Nina sit by the fire.](https://lparchive.org/Breath-of-Fire-IV/Update%2022/11-Breath_of_Fire_IV_01171.jpg)
+The party has to catch a thief while ニーナ (Nina) works in his house. The goods turn out to have belonged to the thief, who had to sell them for almost nothing. [そるらっぴー, part 7](https://sol-rappy.blogspot.com/2016/06/4-7.html), [そるらっぴー, part 8](https://sol-rappy.blogspot.com/2016/06/4-8.html), [playthrough part 14](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
 
-*The voice of a faerie finds Ryu at the camp on the way to Wyndia. Cray and Nina sit by the fire.*
+## [42460] Across the desert
 
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2022/).
-<!-- /illustration:bof4-journey-faerie-help -->
+マーロック (Marlok) promises the party the VIP room on his sandflier.
 
-Later the faeries come to リュウ (Ryu) at night. They are back in their home, but they were away so long that they no longer know what to do. This is how the [Fairy Village](../fairy-village/index.md) begins. [sfc-2020, part 2](https://ameblo.jp/sfc-2020/entry-12810616342.html), [playthrough part 20](https://lparchive.org/Breath-of-Fire-IV/Update%2020/), [playthrough part 22](https://lparchive.org/Breath-of-Fire-IV/Update%2022/).
+<!-- illustration:bof4-journey-crates-japanese -->
+![クレイ (Cray) calls マーロック (Marlok) a greedy merchant from inside a crate on the sandflier.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA7zHv65ILmWy9nfG1sijH9eXknGR_e8RtMIklKlRjmO21WyfEi1pOoMq2aYbhPRgK-yuLoTITnhFGR4832VIbyJETlFadq1py-hc5plWK5a36ESpOiAZlbaqxSPe0vNtYGuvmbu9K8Xbp/s800/BoF4-038.jpg)
 
-## [42426] モモ (Momo) in the windmill
+*クレイ (Cray) calls マーロック (Marlok) a greedy merchant from inside a crate on the sandflier.*
 
-モモ (Momo) from Breath of Fire III is in the windmill at ウインディア (Wyndia) and does not know how she got there.
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
+<!-- /illustration:bof4-journey-crates-japanese -->
 
-<!-- illustration:bof4-journey-momo-windmill-japanese -->
-![モモ (Momo) remembers an experiment in her room and an explosion, and nothing after that. She talks to ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) in the windmill at ウインディア (Wyndia).](https://stat.ameba.jp/user_images/20161230/11/pu2014/f2/82/j/o0620041313833319166.jpg?caw=800)
+<!-- illustration:bof4-journey-crates -->
+![Cray curses Marlok from inside a crate on the sandflier.](https://lparchive.org/Breath-of-Fire-IV/Update%2015/36-Breath_of_Fire_IV_00804.jpg)
 
-*モモ (Momo) remembers an experiment in her room and an explosion, and nothing after that. She talks to ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) in the windmill at ウインディア (Wyndia).*
+*Cray curses Marlok from inside a crate on the sandflier.*
 
-Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_04\_第二章). [Source](https://ameblo.jp/pu2014/entry-12233188856.html).
-<!-- /illustration:bof4-journey-momo-windmill-japanese -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
+<!-- /illustration:bof4-journey-crates -->
 
-<!-- illustration:bof4-journey-momo-windmill -->
-![Momo stands on the upper floor of the windmill in Wyndia as Nina comes up the ladder.](https://lparchive.org/Breath-of-Fire-IV/Update%2022/25-Breath_of_Fire_IV_01184.jpg)
+It is a wooden crate. This is how they get into the empire without being seen. [そるらっぴー, part 8](https://sol-rappy.blogspot.com/2016/06/4-8.html), [playthrough part 15](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
 
-*Momo stands on the upper floor of the windmill in Wyndia as Nina comes up the ladder.*
+## [42461] Caught in アスタナ (Astana)
 
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2022/).
-<!-- /illustration:bof4-journey-momo-windmill -->
+The party reaches the place from the dream, but エリーナ (Elina) is no longer there.
 
-She becomes a master. See [the masters](../playing/index.md). [pu2014, BOF4_04_第二章](https://ameblo.jp/pu2014/entry-12233188856.html), [playthrough part 22](https://lparchive.org/Breath-of-Fire-IV/Update%2022/).
+<!-- illustration:bof4-journey-astana-caught-japanese -->
+![ニーナ (Nina) is glad that nobody saw them, but ユンナ (Yuna) has. クレイ (Cray) and リュウ (Ryu) are beside her in the base in アスタナ (Astana).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP8fx3M5ppoP4_lgrkms8kpbbRVZBm5Ul5HD2cWyTYuHjbOdB5VDx9qrvmosbSXPFp1Dc6jg9M2Enf-Io05IJ8VCuXrauChmv9g8ZV929qJnsJF5ASb_Wcc_s_aCIdxdNoCFZGnSVp9DqI/s800/BoF4-047.jpg)
 
-## [42427] The dream of ディース (Deis)
+*ニーナ (Nina) is glad that nobody saw them, but ユンナ (Yuna) has. クレイ (Cray) and リュウ (Ryu) are beside her in the base in アスタナ (Astana).*
 
-The party enters the dream of ディース (Deis) to ask her for advice.
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9). [Source](https://sol-rappy.blogspot.com/2016/06/4-9.html).
+<!-- /illustration:bof4-journey-astana-caught-japanese -->
 
-<!-- illustration:bof4-journey-dream-japanese -->
-![ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) find ディース (Deis) asleep in her own dream, with many men who look like Cray around her.](https://stat.ameba.jp/user_images/20161230/11/pu2014/e9/b8/j/o0620041313833314610.jpg?caw=800)
+<!-- illustration:bof4-journey-astana-caught -->
+![Yuna tells Cray, Ryu and Nina in the base in Astana that Elina is no longer there. Soldiers stand behind them.](https://lparchive.org/Breath-of-Fire-IV/Update%2016/38-Breath_of_Fire_IV_00871.jpg)
 
-*ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) find ディース (Deis) asleep in her own dream, with many men who look like Cray around her.*
+*Yuna tells Cray, Ryu and Nina in the base in Astana that Elina is no longer there. Soldiers stand behind them.*
 
-Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_04\_第二章). [Source](https://ameblo.jp/pu2014/entry-12233188856.html).
-<!-- /illustration:bof4-journey-dream-japanese -->
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2016/).
+<!-- /illustration:bof4-journey-astana-caught -->
 
-<!-- illustration:bof4-journey-dream -->
-![Nina, Ryu and Cray find Deis on her bed in her own dream, with many men who look like Cray around her.](https://lparchive.org/Breath-of-Fire-IV/Update%2026/38-Breath_of_Fire_IV_01408.jpg)
+They are caught and sent home, and クレイ (Cray) has to answer for what they did. The first chapter ends here. [そるらっぴー, part 9](https://sol-rappy.blogspot.com/2016/06/4-9.html), [playthrough part 16](https://lparchive.org/Breath-of-Fire-IV/Update%2016/).
 
-*Nina, Ryu and Cray find Deis on her bed in her own dream, with many men who look like Cray around her.*
-
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2026/).
-<!-- /illustration:bof4-journey-dream -->
-
-She is not pleased to be woken. She complains that people always come to a goddess when they cannot find the answer themselves. [pu2014, BOF4_04_第二章](https://ameblo.jp/pu2014/entry-12233188856.html), [playthrough part 26](https://lparchive.org/Breath-of-Fire-IV/Update%2026/).
-
-## [42428] The woman who hid フォウル (Fou-Lu)
-
-The soldiers of the empire have come to the village for フォウル (Fou-Lu).
-
-<!-- illustration:bof4-journey-mami-japanese -->
-![The woman who took フォウル (Fou-Lu) in tells him of her dream as the soldiers stand outside the door.](https://stat.ameba.jp/user_images/20161230/11/pu2014/52/78/j/o0620041313833315165.jpg?caw=800)
-
-*The woman who took フォウル (Fou-Lu) in tells him of her dream as the soldiers stand outside the door.*
-
-Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_04\_第二章). [Source](https://ameblo.jp/pu2014/entry-12233188856.html).
-<!-- /illustration:bof4-journey-mami-japanese -->
-
-<!-- illustration:bof4-journey-mami -->
-![Mami tells Fou-Lu that her wish was silly, as the soldiers stand outside the door in Sonne.](https://lparchive.org/Breath-of-Fire-IV/Update%2028/21-Breath_of_Fire_IV_01499.jpg)
-
-*Mami tells Fou-Lu that her wish was silly, as the soldiers stand outside the door in Sonne.*
-
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2028/).
-<!-- /illustration:bof4-journey-mami -->
-
-Mami holds the door shut. She had hoped that he might live a normal life there with her. She shows him a way out through the broken oven wall. [pu2014, BOF4_04_第二章](https://ameblo.jp/pu2014/entry-12233188856.html), [playthrough part 28](https://lparchive.org/Breath-of-Fire-IV/Update%2028/).
-
-[Part 2](journey-2.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../bosses/index.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../bosses/index.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
