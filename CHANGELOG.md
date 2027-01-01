@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.167 - 2027-01-01
+
+- Breath of Fire I and III: two pages on how the games were made, why the heroes were drawn again, and release dates that were missing.
+
 ## 0.3.166 - 2027-01-01
 
 - Breath of Fire II: a page on how the game was made and translated, and ten release dates that were missing, among them the Japanese Wii version.

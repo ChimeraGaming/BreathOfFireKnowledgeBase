@@ -9,6 +9,7 @@ This commercial chronology sits beside the [identified game inputs](index.md#103
 | Japan, Super Famicom | 1993-04-03 |
 | Japan, Game Boy Advance | 2001-07-06 |
 | North America, Super NES | 1994-08-10 |
+| North America, Game Boy Advance | 2001-12-11, given by [Dragnier](https://www.dragnier.net/breath-of-fire/) |
 
 Japanese dates come from [Capcom's history published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). [Nintendo's 2001 catalogue](https://www.nintendo.co.jp/n08/before/01_0709.html) independently lists the GBA date. Patrick Kulikowski's [2018 Capcom retrospective](https://news.capcomusa.com/nukacola/blog/2018/04/03/breath-of-fire-looking-back-at-25-years) supplies the North American date.
 
@@ -71,6 +72,9 @@ Nintendo Australia's current [Super NES Nintendo Classics catalogue](https://www
 | North America, Wii U | 2015-02-12 | [Capcom USA](https://news.capcomusa.com/brelston/blog/2015/01/14/release-dates-for-street-fighter-2010-breath-of-fire-on-wii-u) |
 | Europe, New Nintendo 3DS | 2016-10-06 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html) |
 | North America, 3DS | 2016-10-20, $7.99 | [Game Informer](https://www.gameinformer.com/b/news/archive/2016/10/19/the-legend-of-zelda-spirit-tracks-and-breath-of-fire-are-coming-to-virtual-console.aspx) |
+| Japan, New Nintendo 3DS | 2017-08-23 | [Dragnier](https://www.dragnier.net/breath-of-fire/) |
+| Evercade EXP, Super NES version | 2022-11-12 | [Dragnier](https://www.dragnier.net/breath-of-fire/) |
+| Capcom Town, in the browser | 2023-09-28 to 2024-09-02 | [Dragnier](https://www.dragnier.net/breath-of-fire/) |
 
 Nintendo says that the European Wii U and New Nintendo 3DS versions are the US version of the game. Purchases in the eShop of both systems ended on March 27, 2023. [Inside](https://www.inside-games.jp/article/2014/09/03/80138.html) notes that the Wii U release was the first Virtual Console version of the first game, after II had already come out on Wii and Wii U.
 

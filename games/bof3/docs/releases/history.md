@@ -25,7 +25,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Japan, PlayStation | 1997-09-11 |
 | Japan, PlayStation Portable | 2005-08-25 |
 
-These dates are in [Capcom's retrospective published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). Japanese budget packaging is documented separately in [Release Evidence](evidence.md#30311).
+These dates are in [Capcom's retrospective published by Famitsu](https://www.famitsu.com/news/201508/13085819.html). Japanese budget packaging is documented separately in [Release Evidence](evidence.md#30311). The dates for other countries and for the download versions are on [How the Game Was Made](making-of.md#30334).
 
 ## [30322] North American PSP digital release
 

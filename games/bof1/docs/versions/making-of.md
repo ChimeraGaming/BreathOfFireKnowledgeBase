@@ -1,0 +1,87 @@
+# [10330] How the Game Was Made
+
+This page tells how the first Breath of Fire came about and how it reached America. The facts come from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire/), which names its sources one by one.
+
+Contents: [the plan](#10331), [the heroes](#10332), [the music](#10333), [outside Japan](#10334).
+
+## [10331] The plan
+
+Yoshinori Kawano had the idea, led the work and chose the title. Kawano wrote the first part of the story in a week.
+
+<!-- illustration:bof1-making-battle -->
+![A battle as it was planned in 1991. Ryu, ビルダー (Ox), a snake woman with a staff and ギリアム (Bo) fight red monsters, a creature of slime and a worm.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Famitsu-133-June-14-1991-P.-167-Breath-of-Fire-Concept-Art-No-Caption.png)
+
+*A battle as it was planned in 1991. Ryu, ビルダー (Ox), a snake woman with a staff and ギリアム (Bo) fight red monsters, a creature of slime and a worm.*
+
+Famitsu no. 133, June 14, 1991, page 167. Capcom (artwork); Ayatomo Tanimoto (artist, named by Dragnier); Famitsu (magazine); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-making-battle -->
+
+| Date | What happened |
+| --- | --- |
+| June 14, 1991 | Famitsu shows the game for the first time, with a drawn battle. It writes that the hero can turn into a dragon and that heroes can fuse |
+| October 4, 1991 | Famimaga writes that the plan is almost ready and that the game is 30 percent complete. It names eight heroes who can change places |
+| April 3, 1993 | Release on Super Famicom |
+
+- Tokuro Fujiwara watched over all console games of Capcom and had a role like a producer. Fujiwara wanted Capcom to make other kinds of games than action games, and calls this the first true RPG of the company.
+- The team first got six months, the time that ロックマン (Mega Man) had taken. The date was moved month after month, until the heads of Capcom talked with Square and saw that an RPG needs much longer.
+- Makoto Ikehara joined as a planner after sending in an entry for a company contest. Kawano says that the game could be completed because of Ikehara.
+
+## [10332] Why the heroes were drawn again
+
+Keiji Inafune drew the first heroes. Fujiwara did not like the drawings and gave the work to someone else.
+
+<!-- illustration:bof1-making-early-ryu -->
+![An early Ryu in a white tunic and a red cape swings a long sword.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Ryu-Character-Art-Early-2-1024x885.png)
+
+*An early Ryu in a white tunic and a red cape swings a long sword.*
+
+Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-making-early-ryu -->
+
+<!-- illustration:bof1-making-keyart -->
+![The main picture of the Japanese Super Famicom version: a red dragon and a castle above ディース (Bleu), ビルダー (Ox), ギリアム (Bo), ニーナ (Nina) and マニーロ (Gobi).](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-Ryuu-no-Senshi-SFC-Key-Art-720x1024.png)
+
+*The main picture of the Japanese Super Famicom version: a red dragon and a castle above ディース (Bleu), ビルダー (Ox), ギリアム (Bo), ニーナ (Nina) and マニーロ (Gobi).*
+
+Official artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-making-keyart -->
+
+Capcom then held a contest among its own artists for a new look. Tatsuya Yoshikawa won it and became the artist of the series. Yoshikawa kept a good part of Inafune's ideas in the new drawings.
+
+More of both is on [Official artwork](../assets/artwork.md#11018).
+
+## [10333] The music
+
+Yasuaki Fujita, also called Bun-Bun, wrote most of the music. Fujita left Capcom before the game was done, and Mari Yamaguchi wrote the rest.
+
+Minae Fujii, Yoko Shimomura and Tatsuya Nishimura wrote some pieces too. The Japanese commercial used the song Running Wild by Toshi, the singer of X Japan.
+
+## [10334] Outside Japan
+
+Capcom USA did not plan an English version. Joe Morici of Capcom USA said that RPGs were more popular in Japan than in America.
+
+<!-- illustration:bof1-making-title-japanese -->
+![The Japanese title screen adds 竜の戦士 above the logo and shows PUSH START.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/08a0325bc3d8b8204ea8ea14a9c89474.png)
+
+*The Japanese title screen adds 竜の戦士 above the logo and shows PUSH START.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+<!-- /illustration:bof1-making-title-japanese -->
+
+<!-- illustration:bof1-making-title-english -->
+![The title screen shows the Breath of Fire logo above PRESS START.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-023.gif)
+
+*The title screen shows the Breath of Fire logo above PRESS START.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-making-title-english -->
+
+- Capcom in Japan asked Square, which translated and published the game in America on August 10, 1994.
+- Ted Woolsey, K. Brandjord, R. Yamaji and Y. Orimo made the translation. Apart from the data and papers of the game, there was hardly any contact with the team.
+- The subtitle 竜の戦士 was left out. It means dragon warrior, and Dragon Warrior was already the American name of ドラゴンクエスト (Dragon Quest).
+- Dev Madan painted the American box in the manner of a comic.
+- Europe got no Super NES version. The Game Boy Advance version, published there by Ubisoft, was the first official one.
+
+Chris Kramer of Capcom USA also helped to check the English text. It came as hundreds of pages without pictures or a game to try, as Kramer tells in an [interview](https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/).
+
+[Game versions](index.md) | [Release history](history.md) | [Official artwork](../assets/artwork.md) | [Master index](../master-index.md)

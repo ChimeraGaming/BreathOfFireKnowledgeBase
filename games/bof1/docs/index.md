@@ -87,6 +87,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Master index](master-index.md) | Every published chapter |
 | [Resource directory](resources/index.md) | Existing work and its creators |
 | [Game versions](versions/index.md) | Distinct target images and fingerprints |
+| [How the Game Was Made](versions/making-of.md) | The plan, the first heroes and the way to America |
 | [Native ports](ports/index.md) | SNES and GBA recompilation projects |
 | [Decompilation](decompilation/index.md) | GBA disassembly and matching projects |
 | [Technical specifications](technical/index.md) | Address models and memory |

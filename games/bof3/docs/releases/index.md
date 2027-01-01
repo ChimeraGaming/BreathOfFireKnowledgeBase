@@ -4,6 +4,8 @@
 
 Release identity is part of every technical claim. A platform name or regional label alone does not establish executable revision, offsets, file structure, or patch compatibility. This initial register preserves missing fields and date conflicts explicitly.
 
+[How the Game Was Made](making-of.md) tells of the plan, the genes, the new drawings and the release dates in other countries.
+
 Read the [release evidence notes](evidence.md) for Japanese packaging and contemporary mainland Chinese PC launch reports.
 
 ## [30301] Release register
