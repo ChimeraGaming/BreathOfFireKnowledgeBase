@@ -37564,6 +37564,703 @@
     "language": "none"
   },
   {
+    "id": "bof1-gear-myst-sword",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11351",
+    "title": "あしゅらのけん",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/25daa431dd50edce16b4c97cea7848b9.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party takes あしゅらのけん (MystSD) out of a chest in じくうのとう (Tock).",
+    "caption": "The party takes あしゅらのけん (MystSD) out of a chest in じくうのとう (Tock).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "あしゅらのけん"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-emperor-sword",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11351",
+    "title": "The EmporSD behind the throne",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2045/33-026.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2045/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the EmporSD, his strongest weapon, from behind the throne in Obelisk.",
+    "caption": "Ryu takes the EmporSD, his strongest weapon, from behind the throne in Obelisk.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "EmporSD",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-gear-winlan-chests-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11352",
+    "title": "バーニンレイピア",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5ef361364a40812450e6bec9e442dd31.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party finds バーニンレイピア (FlameRP) in the locked room under the castle of ウインディア (Winlan).",
+    "caption": "The party finds バーニンレイピア (FlameRP) in the locked room under the castle of ウインディア (Winlan).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "バーニンレイピア",
+      "ウインディア"
+    ],
+    "language": "japanese",
+    "scene": "bof1-gear-winlan-chests"
+  },
+  {
+    "id": "bof1-gear-winlan-chests",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11352",
+    "title": "The treasure room of Winlan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2015/37-032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2015/",
+    "width": 480,
+    "height": 320,
+    "alt": "The locked room under the castle of Winlan. Its chests hold the FlameRP, a Turban and the BrokenSD.",
+    "caption": "The locked room under the castle of Winlan. Its chests hold the FlameRP, a Turban and the BrokenSD.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "FlameRP",
+      "Winlan"
+    ],
+    "language": "english",
+    "scene": "bof1-gear-winlan-chests"
+  },
+  {
+    "id": "bof1-gear-hero-bow-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11353",
+    "title": "えいゆうのゆみ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/6f8e153fdbabac35df35cc36be41686f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "えいゆうのゆみ (HeroBW) lies in a chest under the ground near チャムむら (Carmen), where モグ (Mogu) can dig.",
+    "caption": "えいゆうのゆみ (HeroBW) lies in a chest under the ground near チャムむら (Carmen), where モグ (Mogu) can dig.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "えいゆうのゆみ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-gear-hero-bow"
+  },
+  {
+    "id": "bof1-gear-hero-bow",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11353",
+    "title": "The dig spot of the HeroBW",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2039/47-035.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
+    "width": 480,
+    "height": 320,
+    "alt": "The patch of soil near Carmen where Mogu can dig. The HeroBW, the best weapon of Bo, lies inside.",
+    "caption": "The patch of soil near Carmen where Mogu can dig. The HeroBW, the best weapon of Bo, lies inside.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "HeroBW",
+      "Carmen"
+    ],
+    "language": "english",
+    "scene": "bof1-gear-hero-bow"
+  },
+  {
+    "id": "bof1-gear-ice-dagger",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11354",
+    "title": "アイスダガー",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/163033a865ddddeae10bb43772dca3a5.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "A statue at the top of パスラのうきしま (Agua) holds アイスダガー (IcyDR).",
+    "caption": "A statue at the top of パスラのうきしま (Agua) holds アイスダガー (IcyDR).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "アイスダガー",
+      "パスラのうきしま"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-agua-chest",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11361",
+    "title": "A chest in Agua",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2015/38-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2015/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party has opened a chest in Agua, the place where the LavaSH, the LifeAR and the IcyDR lie.",
+    "caption": "The party has opened a chest in Agua, the place where the LavaSH, the LifeAR and the IcyDR lie.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Agua",
+      "LavaSH"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-gear-life-armor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11362",
+    "title": "いのちのよろい",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/07cb1e1e88fcbe0f371b6b0fa223053c.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "A statue at the top of パスラのうきしま (Agua) holds いのちのよろい (LifeAR), the strongest armor of リュウ (Ryu).",
+    "caption": "A statue at the top of パスラのうきしま (Agua) holds いのちのよろい (LifeAR), the strongest armor of リュウ (Ryu).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "いのちのよろい",
+      "パスラのうきしま"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-prison-clothes-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11362",
+    "title": "しゅうじんふく",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/f843ba37ed766b682b052593708d141c.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53618/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party finds しゅうじんふく (PrisnCL) in the corner of the cell in ひかりのまち (Auria).",
+    "caption": "The party finds しゅうじんふく (PrisnCL) in the corner of the cell in ひかりのまち (Auria).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "しゅうじんふく",
+      "ひかりのまち"
+    ],
+    "language": "japanese",
+    "scene": "bof1-gear-prison-clothes"
+  },
+  {
+    "id": "bof1-gear-prison-clothes",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11362",
+    "title": "The cell in Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2013/1-000.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2013/",
+    "width": 480,
+    "height": 320,
+    "alt": "The cell in Auria. The PrisnCL is in the water trough in the corner.",
+    "caption": "The cell in Auria. The PrisnCL is in the water trough in the corner.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "PrisnCL",
+      "Auria"
+    ],
+    "language": "english",
+    "scene": "bof1-gear-prison-clothes"
+  },
+  {
+    "id": "bof1-gear-mother-armor",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11362",
+    "title": "ははなるよろい",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/7379d8de5705b794d10b92127741076a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "ははなるよろい (EarthRB) lies under a heavy shelf in the house of the flute maker in かぜのむら (Gust).",
+    "caption": "ははなるよろい (EarthRB) lies under a heavy shelf in the house of the flute maker in かぜのむら (Gust).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "ははなるよろい",
+      "かぜのむら"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-rainbow-robe",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11362",
+    "title": "にじのはごろも",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/ddf465cbf2ccbdb15b9d9f5d7915d0c3.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "にじのはごろも (ClearCL) lies under a heavy shelf in a cellar in やみのまち (Bleak).",
+    "caption": "にじのはごろも (ClearCL) lies under a heavy shelf in a cellar in やみのまち (Bleak).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "にじのはごろも",
+      "やみのまち"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-tide-helmet",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11363",
+    "title": "つなみのかぶと",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/31aa63683f9f2e1b23881e3632b397a7.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53776/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) finds つなみのかぶと (TideHT) in a dresser in マッカ (Prima).",
+    "caption": "マニーロ (Gobi) finds つなみのかぶと (TideHT) in a dresser in マッカ (Prima).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "つなみのかぶと",
+      "マッカ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-love-hat",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11363",
+    "title": "こいするぼうし",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/ddf3303906f652ff1d93fa1616599ccd.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "こいするぼうし (LoveHT) lies among the plants of a musician in おんがくのくに (Tunlan).",
+    "caption": "こいするぼうし (LoveHT) lies among the plants of a musician in おんがくのくに (Tunlan).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "こいするぼうし",
+      "おんがくのくに"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-night-bracelet",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11364",
+    "title": "よるのうでわ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/b5a104c2543f7483e48bfb154fe9f1b2.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "よるのうでわ (DarkBR) in the room behind the dragon door north of ひかりのまち (Auria). ぷかぎゅる (Puka) opens it.",
+    "caption": "よるのうでわ (DarkBR) in the room behind the dragon door north of ひかりのまち (Auria). ぷかぎゅる (Puka) opens it.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "よるのうでわ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-love-bracelet",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11364",
+    "title": "あいのうでわ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/4ab294b825d1a29d919f9925a299ad0e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "あいのうでわ (LoveBR) in the room behind the dragon door at the coast near かぜのむら (Gust).",
+    "caption": "あいのうでわ (LoveBR) in the room behind the dragon door at the coast near かぜのむら (Gust).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "あいのうでわ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-melon-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/list.md",
+    "section": "11331",
+    "title": "マックスメロン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/3ab00509b565c94de8d9dde73167715d.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53582/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).",
+    "caption": "リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "マックスメロン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-gear-melon"
+  },
+  {
+    "id": "bof1-gear-melon",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/list.md",
+    "section": "11331",
+    "title": "The chest in the Dragon Shrine",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/15-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu has opened the chest with the Melon in the first Dragon Shrine.",
+    "caption": "Ryu has opened the chest with the Melon in the first Dragon Shrine.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Melon",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-gear-melon"
+  },
+  {
+    "id": "bof1-gear-roast-bird",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/list.md",
+    "section": "11331",
+    "title": "やきとり",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/11e6a0c783b86581d03ba12d00d0eb06.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53460/",
+    "width": 256,
+    "height": 224,
+    "alt": "ギリアム (Bo) has shot a bird on the world map and gets やきとり (WMeat).",
+    "caption": "ギリアム (Bo) has shot a bird on the world map and gets やきとり (WMeat).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "やきとり",
+      "ギリアム"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-strange-thing",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/list.md",
+    "section": "11333",
+    "title": "へんなもの",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/492ad81b08b397183e4beec46e9def3b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55627/",
+    "width": 256,
+    "height": 224,
+    "alt": "The old woman who collects weapons hands over へんなもの (Wtzit) in her house.",
+    "caption": "The old woman who collects weapons hands over へんなもの (Wtzit) in her house.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "へんなもの"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-flea-market",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11369",
+    "title": "The Flea Market in Prima",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2025/46-031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2025/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party stands behind a counter in the Flea Market in Prima.",
+    "caption": "The party stands behind a counter in the Flea Market in Prima.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "Flea Market",
+      "Prima"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-gear-burned-shop",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11370",
+    "title": "The shop in the burned village",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3b60879531bccff21c5877ffc1d4f80a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52832/",
+    "width": 256,
+    "height": 224,
+    "alt": "A man in the burned village of ドラグニール (Drogen) offers リュウ (Ryu) the goods that the fire left over.",
+    "caption": "A man in the burned village of ドラグニール (Drogen) offers リュウ (Ryu) the goods that the fire left over.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "ドラグニール",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-warp-list",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/spells.md",
+    "section": "11296",
+    "title": "ヒュール",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5b3f386e50aedc94367bd586cd048e3b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54871/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).",
+    "caption": "ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "ヒュール",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-dragon-list",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/spells.md",
+    "section": "11297",
+    "title": "さいごのちから",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/57f753fee464f90e0ce67cc8d420a475.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "The nine dragons of リュウ (Ryu) in the menu. さいごのちから (Agni) costs 60 AP.",
+    "caption": "The nine dragons of リュウ (Ryu) in the menu. さいごのちから (Agni) costs 60 AP.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "transformations"
+    ],
+    "subjects": [
+      "さいごのちから",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",

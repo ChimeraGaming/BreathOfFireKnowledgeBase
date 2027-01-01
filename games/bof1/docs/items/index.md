@@ -18,6 +18,8 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
 <!-- /illustration:bof1-poppo-shop-counter -->
 
+Full lists in Japanese and English: [weapons](weapons.md), [armor and accessories](armor.md), [items](list.md), [shops](shops.md).
+
 Contents: [packed words](#11301), [record lookup](#11302), [equipping](#11303), [shops](#11304), [containers](#11305), [hidden items](#11306), [existing options](#11307), [limits](#11308).
 
 ## [11301] An inventory entry is more than an item ID

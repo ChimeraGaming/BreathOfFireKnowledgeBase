@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.99 - 2027-01-01
+
+- Added pages with all weapons, armor and accessories, items, shops, and magic and abilities of Breath of Fire I in Japanese and English.
+- Added 25 pictures to them.
+
 ## 0.3.98 - 2027-01-01
 
 - Added a page on the four scenes of IV that were cut from the English version.

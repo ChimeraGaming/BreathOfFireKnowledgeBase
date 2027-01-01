@@ -50,6 +50,8 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-poppo-underwater-battle -->
 
+All spells and abilities in Japanese and English are on the page for [magic and abilities](spells.md).
+
 ## [11201] SNES enemy records
 
 rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) reads 31-byte records from CPU $8B:A000. These selected offsets are relative to one record:
