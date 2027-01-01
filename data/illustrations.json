@@ -79762,6 +79762,1154 @@
     "scene": "bof3-journey-lift-arrives"
   },
   {
+    "id": "bof3-journey-sleeping-monster-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "The sleeping monster",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-loCcpdAj2RxYB6zZmrMgG51H.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "At the 高空ステーション・ミリア (Orbital Station Myria), a terrible creature sleeps behind the glass.",
+    "caption": "At the 高空ステーション・ミリア (Orbital Station Myria), a terrible creature sleeps behind the glass.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ヘテロキメラ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-sleeping-monster"
+  },
+  {
+    "id": "bof3-journey-sleeping-monster",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "The sleeping monster",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/35-SLUS_004.22_03022013_195150_0626.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "At Orbital Station Myria, a horrible monster sleeps behind the glass.",
+    "caption": "At Orbital Station Myria, a horrible monster sleeps behind the glass.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Chimera",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-sleeping-monster"
+  },
+  {
+    "id": "bof3-journey-card-b-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "カードキー・B",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848746",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "After the fight, リュウ (Ryu), レイ (Rei) and ニーナ (Nina) pick up a cheap card that says カードキー・B (Key Card B).",
+    "caption": "After the fight, リュウ (Ryu), レイ (Rei) and ニーナ (Nina) pick up a cheap card that says カードキー・B (Key Card B).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カードキー・B",
+      "リュウ",
+      "レイ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-card-b"
+  },
+  {
+    "id": "bof3-journey-card-b",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "Key Card B",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/52-SLUS_004.22_03022013_200354_0517.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "After the fight, Ryu, Rei and Momo pick up a cheap-looking card that says Key Card B.",
+    "caption": "After the fight, Ryu, Rei and Momo pick up a cheap-looking card that says Key Card B.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Key Card B",
+      "Ryu",
+      "Rei",
+      "Momo",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-card-b"
+  },
+  {
+    "id": "bof3-journey-plant-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "The plant in the way",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848728",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "A strange plant attacks リュウ (Ryu) at the 高空ステーション・ミリア (Orbital Station Myria). レイ (Rei) and ニーナ (Nina) stand behind him.",
+    "caption": "A strange plant attacks リュウ (Ryu) at the 高空ステーション・ミリア (Orbital Station Myria). レイ (Rei) and ニーナ (Nina) stand behind him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-plant"
+  },
+  {
+    "id": "bof3-journey-plant",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "The plant in the way",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/65-SLUS_004.22_03022013_210449_0621.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "A bizarre plant attacks Ken (Ryu) at Orbital Station Myria. Momo and Peco stand behind him.",
+    "caption": "A bizarre plant attacks Ken (Ryu) at Orbital Station Myria. Momo and Peco stand behind him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Momo",
+      "Peco",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-plant"
+  },
+  {
+    "id": "bof3-journey-navigators-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "The ナビゲータ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181329",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) in a room full of dolls that look like ハニー (Honey). They carry keys that are called navigator codes.",
+    "caption": "リュウ (Ryu) in a room full of dolls that look like ハニー (Honey). They carry keys that are called navigator codes.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ハニー"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-navigators"
+  },
+  {
+    "id": "bof3-journey-navigators",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33171",
+    "title": "The navigators",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/69-SLUS_004.22_03022013_210603_0033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei in a room full of dolls that look like Honey. A voice asks if they would like a navigator.",
+    "caption": "Rei in a room full of dolls that look like Honey. A voice asks if they would like a navigator.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Rei",
+      "Honey",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-navigators"
+  },
+  {
+    "id": "bof3-journey-eden-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "エデン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848751",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "レイ (Rei), リュウ (Ryu) and モモ (Momo) come up into エデン (Eden), a green garden inside the station.",
+    "caption": "レイ (Rei), リュウ (Ryu) and モモ (Momo) come up into エデン (Eden), a green garden inside the station.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エデン",
+      "レイ",
+      "リュウ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-eden"
+  },
+  {
+    "id": "bof3-journey-eden",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "Eden",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/87-SLUS_004.22_03022013_223530_0589.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei, Ryu and Peco come up into Eden, a green garden inside the station.",
+    "caption": "Rei, Ryu and Peco come up into Eden, a green garden inside the station.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Eden",
+      "Rei",
+      "Ryu",
+      "Peco"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-eden"
+  },
+  {
+    "id": "bof3-journey-stranger-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "The stranger in エデン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848757",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "In エデン (Eden), someone with long hair has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).",
+    "caption": "In エデン (Eden), someone with long hair has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エデン",
+      "リュウ",
+      "モモ",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-stranger"
+  },
+  {
+    "id": "bof3-journey-stranger",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "The stranger in Eden",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/5-SLUS_004.22_03022013_223628_0830.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "In Eden, someone with long hair tells Ryu, Rei and Peco that the birds do not know they are inside a room.",
+    "caption": "In Eden, someone with long hair tells Ryu, Rei and Peco that the birds do not know they are inside a room.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Eden",
+      "Ryu",
+      "Rei",
+      "Peco",
+      "Teepo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-stranger"
+  },
+  {
+    "id": "bof3-journey-is-it-teepo-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "Is it ティーポ?",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848763",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "レイ (Rei) recognizes ティーポ (Teepo), whom he thought dead. リュウ (Ryu) and モモ (Momo) stand beside him.",
+    "caption": "レイ (Rei) recognizes ティーポ (Teepo), whom he thought dead. リュウ (Ryu) and モモ (Momo) stand beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "レイ",
+      "リュウ",
+      "モモ",
+      "エデン"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-is-it-teepo"
+  },
+  {
+    "id": "bof3-journey-is-it-teepo",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "It is Teepo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/8-SLUS_004.22_03022013_223642_0881.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo tells Rei that it is him. Ryu and Peco stand beside Rei.",
+    "caption": "Teepo tells Rei that it is him. Ryu and Peco stand beside Rei.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Rei",
+      "Ryu",
+      "Peco",
+      "Eden"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-is-it-teepo"
+  },
+  {
+    "id": "bof3-journey-teepo-dragon-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "ティーポ as a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848768",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "ティーポ (Teepo) remembers how he found himself in the body of a small dragon.",
+    "caption": "ティーポ (Teepo) remembers how he found himself in the body of a small dragon.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-teepo-dragon"
+  },
+  {
+    "id": "bof3-journey-teepo-dragon",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "Teepo as a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/16-SLUS_004.22_03022013_223717_0929.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo remembers how he found himself in the body of a small dragon.",
+    "caption": "Teepo remembers how he found himself in the body of a small dragon.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-teepo-dragon"
+  },
+  {
+    "id": "bof3-journey-teepo-argues-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "ティーポ and the goddess",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848775",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "レイ (Rei) asks ティーポ (Teepo) if the goddess sent him to wait here and kill リュウ (Ryu). モモ (Momo) stands on the left.",
+    "caption": "レイ (Rei) asks ティーポ (Teepo) if the goddess sent him to wait here and kill リュウ (Ryu). モモ (Momo) stands on the left.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ",
+      "ティーポ",
+      "リュウ",
+      "モモ",
+      "エデン"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-teepo-argues"
+  },
+  {
+    "id": "bof3-journey-teepo-argues",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33172",
+    "title": "Teepo and the goddess",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/24-SLUS_004.22_03022013_223758_0558.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo says that the Brood are too great a danger to the world. Ryu, Rei and Peco listen.",
+    "caption": "Teepo says that the Brood are too great a danger to the world. Ryu, Rei and Peco listen.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Ryu",
+      "Rei",
+      "Peco",
+      "Eden"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-teepo-argues"
+  },
+  {
+    "id": "bof3-journey-dream-statue-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "The statue in the dream",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848779",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) is alone in his own mind. A dragon statue tells him to go back at once.",
+    "caption": "リュウ (Ryu) is alone in his own mind. A dragon statue tells him to go back at once.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-dream-statue"
+  },
+  {
+    "id": "bof3-journey-dream-statue",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "The statue in the dream",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/36-SLUS_004.22_03022013_223920_0837.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu is alone in the Dream Maze. A dragon statue tells him to go back.",
+    "caption": "Ryu is alone in the Dream Maze. A dragon statue tells him to go back.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dream Maze"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-dream-statue"
+  },
+  {
+    "id": "bof3-journey-dream-warp-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "The warp panels",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848785",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) next to one of the patterns on the ground that take him to another place in the dream.",
+    "caption": "リュウ (Ryu) next to one of the patterns on the ground that take him to another place in the dream.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-dream-warp"
+  },
+  {
+    "id": "bof3-journey-dream-warp",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "The warp panels",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/44-SLUS_004.22_03022013_224016_0919.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu next to one of the patterns on the ground that take him to another place in the Dream Maze.",
+    "caption": "Ryu next to one of the patterns on the ground that take him to another place in the Dream Maze.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dream Maze"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-dream-warp"
+  },
+  {
+    "id": "bof3-journey-peco-speaks-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "ペコロス speaks",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848791",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "In the dream, ペコロス (Peco) speaks and tells リュウ (Ryu) to act as he himself believes.",
+    "caption": "In the dream, ペコロス (Peco) speaks and tells リュウ (Ryu) to act as he himself believes.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ペコロス",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-peco-speaks"
+  },
+  {
+    "id": "bof3-journey-peco-speaks",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "Peco speaks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/51-SLUS_004.22_03022013_224122_0563.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "In the Dream Maze, Peco speaks. He tells Ryu that he has watched him for a long time.",
+    "caption": "In the Dream Maze, Peco speaks. He tells Ryu that he has watched him for a long time.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Peco",
+      "Ryu",
+      "Dream Maze"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-peco-speaks"
+  },
+  {
+    "id": "bof3-journey-two-ryus-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "リュウ and his double",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848797",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "In the dream, a second リュウ (Ryu) tells him to stand up, walk to the goddess and become one with the world.",
+    "caption": "In the dream, a second リュウ (Ryu) tells him to stand up, walk to the goddess and become one with the world.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-two-ryus"
+  },
+  {
+    "id": "bof3-journey-two-ryus",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "Ryu and his double",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/55-SLUS_004.22_03022013_224208_0127.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "In the Dream Maze, a second Ken (Ryu) tells him to rise and give himself to the goddess.",
+    "caption": "In the Dream Maze, a second Ken (Ryu) tells him to rise and give himself to the goddess.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dream Maze"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-two-ryus"
+  },
+  {
+    "id": "bof3-journey-teepo-surprised-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "ティーポ is surprised",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848802",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "ティーポ (Teepo) did not expect that the great wise tree is among the companions of リュウ (Ryu).",
+    "caption": "ティーポ (Teepo) did not expect that the great wise tree is among the companions of リュウ (Ryu).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-teepo-surprised"
+  },
+  {
+    "id": "bof3-journey-teepo-surprised",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33173",
+    "title": "Teepo is surprised",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/56-SLUS_004.22_03022013_224225_0958.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo did not expect that Yggdrasil is among the companions of Ken (Ryu).",
+    "caption": "Teepo did not expect that Yggdrasil is among the companions of Ken (Ryu).",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Yggdrasil",
+      "Dream Maze"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-teepo-surprised"
+  },
+  {
+    "id": "bof3-journey-no-choice-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "ティーポ will fight",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848813",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "Back in エデン (Eden), ティーポ (Teepo) tells リュウ (Ryu) that he will kill him.",
+    "caption": "Back in エデン (Eden), ティーポ (Teepo) tells リュウ (Ryu) that he will kill him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "リュウ",
+      "エデン"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-no-choice"
+  },
+  {
+    "id": "bof3-journey-no-choice",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "Teepo will fight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/63-SLUS_004.22_03022013_224342_0902.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Back in Eden, Teepo tells Ryu that he has no choice but to kill him.",
+    "caption": "Back in Eden, Teepo tells Ryu that he has no choice but to kill him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Ryu",
+      "Eden"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-no-choice"
+  },
+  {
+    "id": "bof3-journey-teepo-beaten-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "After the fight",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181321",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 639,
+    "height": 307,
+    "alt": "ティーポ (Teepo) is on his knees after the fight in エデン (Eden). レイ (Rei) and リュウ (Ryu) stand beside him.",
+    "caption": "ティーポ (Teepo) is on his knees after the fight in エデン (Eden). レイ (Rei) and リュウ (Ryu) stand beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "レイ",
+      "リュウ",
+      "エデン"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-teepo-beaten"
+  },
+  {
+    "id": "bof3-journey-teepo-beaten",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "After the fight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/68-SLUS_004.22_03022013_224708_0685.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo is on his knees after the fight in Eden. Ryu, Rei and Peco stand around him.",
+    "caption": "Teepo is on his knees after the fight in Eden. Ryu, Rei and Peco stand around him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Ryu",
+      "Rei",
+      "Peco",
+      "Eden"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-teepo-beaten"
+  },
+  {
+    "id": "bof3-journey-rei-and-teepo-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "レイ at the side of ティーポ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827553-g9bcJsGwiZ5POBtvDXnl4CQe.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and the hero and モモ (Momo) look on.",
+    "caption": "ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and the hero and モモ (Momo) look on.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "レイ",
+      "リュウ",
+      "モモ",
+      "エデン"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-rei-and-teepo"
+  },
+  {
+    "id": "bof3-journey-rei-and-teepo",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "Rei at the side of Teepo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/69-SLUS_004.22_03022013_224803_0409.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo lies in Eden as a small dragon. Rei stands beside him, and Ryu and Peco look on.",
+    "caption": "Teepo lies in Eden as a small dragon. Rei stands beside him, and Ryu and Peco look on.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Rei",
+      "Ryu",
+      "Peco",
+      "Eden"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-rei-and-teepo"
+  },
+  {
+    "id": "bof3-journey-card-a-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "カードキー・A",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.",
+    "caption": "In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "カードキー・A",
+      "リュウ",
+      "レイ",
+      "モモ",
+      "エデン"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-card-a"
+  },
+  {
+    "id": "bof3-journey-card-a",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "Card Key A",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2023/71-SLUS_004.22_03022013_224816_0362.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2023/",
+    "width": 512,
+    "height": 384,
+    "alt": "In Eden, Ryu finds Card Key A, which looks important. Rei and Peco stand beside him.",
+    "caption": "In Eden, Ryu finds Card Key A, which looks important. Rei and Peco stand beside him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Card Key A",
+      "Ryu",
+      "Rei",
+      "Peco",
+      "Eden"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-card-a"
+  },
+  {
+    "id": "bof3-journey-level-a-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "The last locked door",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181333",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "At the 高空ステーション・ミリア (Orbital Station Myria), リュウ (Ryu), レイ (Rei) and モモ (Momo) stand at the door with level A, which asks for the card key.",
+    "caption": "At the 高空ステーション・ミリア (Orbital Station Myria), リュウ (Ryu), レイ (Rei) and モモ (Momo) stand at the door with level A, which asks for the card key.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-level-a"
+  },
+  {
+    "id": "bof3-journey-level-a",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-13.md",
+    "section": "33174",
+    "title": "The last locked door",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/4-SLUS_004.22_04022013_130936_0302.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "At Orbital Station Myria, Garr stands at the door with Security Level A, which asks for the card key.",
+    "caption": "At Orbital Station Myria, Garr stands at the door with Security Level A, which asks for the card key.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Garr",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-level-a"
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",

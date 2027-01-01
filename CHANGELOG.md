@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.80 - 2027-01-01
+
+- Added the thirteenth part of the journey of III: Orbital Station Myria, Eden, the Dream Maze and Teepo.
+- It has 38 pictures, 19 scenes in Japanese and English each.
+
 ## 0.3.79 - 2027-01-01
 
 - Added the twelfth part of the journey of III: Horis, the Factory, the way through the Desert of Death, the Oasis and Caer Xhan.
