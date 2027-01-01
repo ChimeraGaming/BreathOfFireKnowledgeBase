@@ -47030,6 +47030,33 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-07-03-japanese",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22303",
+    "title": "The fishing menu",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure140.jpg",
+    "sourcePage": "https://eriomura.com/blog/5198",
+    "width": 435,
+    "height": 323,
+    "alt": "The menu at a fishing spot of リュウ (Ryu): fish, equip a rod and bait, or go back to the map.",
+    "caption": "The menu at a fishing spot of リュウ (Ryu): fish, equip a rod and bait, or go back to the map.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話).",
+    "topics": [
+      "fishing",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-nintendo-fishing-meters",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/index.md",
@@ -48648,6 +48675,34 @@
     ],
     "language": "japanese",
     "scene": "bof2-boss-trout"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-19-21-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22323",
+    "title": "トラウト (Trout) steals money",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure480.jpg",
+    "sourcePage": "https://eriomura.com/blog/6756",
+    "width": 435,
+    "height": 323,
+    "alt": "トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.",
+    "caption": "トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "トラウト"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-boss-munmar",
@@ -65150,6 +65205,35 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-41-japanese",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "めだまグミ (E.Sludge) near モトの町 (HomeTown)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure041.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu), called えりお here, and ボッシュ (Bow) meet two green めだまグミ (E.Sludge) and another enemy near モトの町 (HomeTown).",
+    "caption": "リュウ (Ryu), called えりお here, and ボッシュ (Bow) meet two green めだまグミ (E.Sludge) and another enemy near モトの町 (HomeTown).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "めだまグミ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-03-006"
+  },
+  {
     "id": "bof2-monster-03-006",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/monsters.md",
@@ -65174,7 +65258,8 @@
     "subjects": [
       "E.Sludge"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-monster-03-006"
   },
   {
     "gameId": "bof2",
@@ -70937,6 +71022,33 @@
     ],
     "language": "japanese",
     "scene": "bof3-peco-yggdrasil"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-l12-5-japanese",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31101",
+    "title": "The woods of the 賢樹 on the map",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312034",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 640,
+    "height": 442,
+    "alt": "The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.",
+    "caption": "The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "賢樹"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-gameplay-00040",
@@ -82693,6 +82805,33 @@
     "scene": "bof3-journey-plant-map"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-l12-1-japanese",
+    "file": "games/bof3/docs/story/journey-3.md",
+    "section": "32465",
+    "title": "プラント (Plant) on the map",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312013",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 640,
+    "height": 408,
+    "alt": "The map says of プラント (Plant) that ghosts seem to be used there to grow crops.",
+    "caption": "The map says of プラント (Plant) that ghosts seem to be used there to grow crops.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "topics": [
+      "world-maps",
+      "story"
+    ],
+    "subjects": [
+      "プラント"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-journey-palet-job-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-3.md",
@@ -84935,6 +85074,33 @@
     "scene": "bof3-journey-checkpoint"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-l13-6-japanese",
+    "file": "games/bof3/docs/story/journey-5.md",
+    "section": "32481",
+    "title": "関所 (Checkpoint) on the map",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748690",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/789/",
+    "width": 640,
+    "height": 426,
+    "alt": "The map calls 関所 (Checkpoint) the eastern gate of ウインディア (Wyndia). Nobody passes without leave from the king.",
+    "caption": "The map calls 関所 (Checkpoint) the eastern gate of ウインディア (Wyndia). Nobody passes without leave from the king.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」).",
+    "topics": [
+      "world-maps",
+      "story"
+    ],
+    "subjects": [
+      "関所"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-journey-passport-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/story/journey-5.md",
@@ -86807,6 +86973,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-sudama"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-l13-9-japanese",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32493",
+    "title": "天使の塔 (Angel Tower) on the map",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748700",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/789/",
+    "width": 640,
+    "height": 429,
+    "alt": "The map calls 天使の塔 (Angel Tower) the tomb of the dragons that the Urkan destroyed in an earlier great war.",
+    "caption": "The map calls 天使の塔 (Angel Tower) the tomb of the dragons that the Urkan destroyed in an earlier great war.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」).",
+    "topics": [
+      "world-maps",
+      "story"
+    ],
+    "subjects": [
+      "天使の塔"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-tower-east-japanese",
@@ -97889,6 +98082,33 @@
     ],
     "language": "english",
     "scene": "bof3-journey-myria-farewell"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-l26-13-japanese",
+    "file": "games/bof3/docs/story/journey-14.md",
+    "section": "33184",
+    "title": "The end if リュウ (Ryu) gives up his power",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368359364",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/850/",
+    "width": 488,
+    "height": 318,
+    "alt": "リュウ (Ryu) sits under a tree in the garden after he has given up his power. The game ends here.",
+    "caption": "リュウ (Ryu) sits under a tree in the garden after he has given up his power. The game ends here.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 27日目 「ああっ 女神さま」).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-journey-true-form-japanese",
@@ -142424,6 +142644,116 @@
     "subjects": [
       "リュウ",
       "どくけし"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-13-04-japanese",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "ガードマン (Bouncer) of 山猫亭",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure287.jpg",
+    "sourcePage": "https://eriomura.com/blog/5455",
+    "width": 435,
+    "height": 323,
+    "alt": "ガードマン (Bouncer) stops ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina), who did not undress on the way into 山猫亭.",
+    "caption": "ガードマン (Bouncer) stops ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina), who did not undress on the way into 山猫亭.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ガードマン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-03-19-japanese",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "アーガス (Augus) has won",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/3/bure082.jpg",
+    "sourcePage": "https://eriomura.com/blog/3934",
+    "width": 435,
+    "height": 323,
+    "alt": "アーガス (Augus) has beaten ランド (Rand) and リュウ (Ryu), who fights under the name ババデル, in コルセアの町 (Coursair).",
+    "caption": "アーガス (Augus) has beaten ランド (Rand) and リュウ (Ryu), who fights under the name ババデル, in コルセアの町 (Coursair).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "アーガス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-42-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21269",
+    "title": "リリフ (Cure 1) in the menu",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure042.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "The menu explains リリフ (Cure 1) of ボッシュ (Bow): it restores 40 HP and costs 4 AP.",
+    "caption": "The menu explains リリフ (Cure 1) of ボッシュ (Bow): it restores 40 HP and costs 4 AP.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "リリフ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-l15-10-japanese",
+    "file": "games/bof3/docs/story/journey-6.md",
+    "section": "32491",
+    "title": "The road over ズブロ火山 (Mt. Zublo) on the map",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694841",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/800/",
+    "width": 639,
+    "height": 410,
+    "alt": "The map says that the porters' guild built the road at ズブロ火山 (Mt. Zublo), and that few people use it since there are ships.",
+    "caption": "The map says that the porters' guild built the road at ズブロ火山 (Mt. Zublo), and that few people use it since there are ships.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」).",
+    "topics": [
+      "world-maps",
+      "story"
+    ],
+    "subjects": [
+      "ズブロ火山"
     ],
     "language": "japanese"
   }

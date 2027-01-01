@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.129 - 2027-01-01
+
+- Added 6 Japanese pictures to Breath of Fire II: three enemies, the Cure 1 and fishing menus, and a lost fight against Augus.
+- Added 6 Japanese pictures to Breath of Fire III: what the world map says about five places, and the end if Ryu gives up his power.
+
 ## 0.3.128 - 2027-01-01
 
 - Added 17 Japanese pictures to Breath of Fire: the errand for the I.Claw, the scene after the credits, Ameblobs and the chests of Nanai.

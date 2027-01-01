@@ -16,6 +16,14 @@ Contents: [level 1 to 12](#22341), [level 13 to 21](#22342), [level 22 to 30](#2
 
 Most of these live around モトの町 (HomeTown) and コルセアの町 (Coursair), in フタビ山 (Mt. Fubi) and in タグジの森.
 
+<!-- illustration:bof2-erio-01-41-japanese -->
+![リュウ (Ryu), called えりお here, and ボッシュ (Bow) meet two green めだまグミ (E.Sludge) and another enemy near モトの町 (HomeTown).](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure041.jpg)
+
+*リュウ (Ryu), called えりお here, and ボッシュ (Bow) meet two green めだまグミ (E.Sludge) and another enemy near モトの町 (HomeTown).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-41-japanese -->
+
 <!-- illustration:bof2-monster-03-006 -->
 ![An E.Sludge near HomeTown.](https://lparchive.org/Breath-of-Fire-II/Update%2003/6-Breath_of_Fire_II_%28USA%29005.png)
 

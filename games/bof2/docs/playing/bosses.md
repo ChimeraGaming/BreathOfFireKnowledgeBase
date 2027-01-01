@@ -298,6 +298,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
 <!-- /illustration:bof2-pu2014-boss-trout -->
 
+<!-- illustration:bof2-erio-19-21-japanese -->
+![トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.](https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure480.jpg)
+
+*トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話). [Source](https://eriomura.com/blog/6756).
+<!-- /illustration:bof2-erio-19-21-japanese -->
+
 <!-- illustration:bof2-boss-munmar -->
 ![Munmar fights Ryu, Katt, Bow and Nina inside Grandpa the whale.](https://lparchive.org/Breath-of-Fire-II/Update%2043/25-Breath_of_Fire_II_%28USA%29019.png)
 

@@ -37,6 +37,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2011/).
 <!-- /illustration:bof3-journey-checkpoint -->
 
+<!-- illustration:bof3-labyrinth-l13-6-japanese -->
+![The map calls 関所 (Checkpoint) the eastern gate of ウインディア (Wyndia). Nobody passes without leave from the king.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748690)
+
+*The map calls 関所 (Checkpoint) the eastern gate of ウインディア (Wyndia). Nobody passes without leave from the king.*
+
+Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
+<!-- /illustration:bof3-labyrinth-l13-6-japanese -->
+
 <!-- illustration:bof3-journey-passport-japanese -->
 ![At 関所 (Checkpoint), the guards ask ガーランド (Garr) if he really means that ニーナ (Nina) is his child.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359287184)
 

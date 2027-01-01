@@ -33,6 +33,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 <!-- /illustration:bof3-journey-wonder -->
 
+<!-- illustration:bof3-labyrinth-l15-10-japanese -->
+![The map says that the porters' guild built the road at ズブロ火山 (Mt. Zublo), and that few people use it since there are ships.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694841)
+
+*The map says that the porters' guild built the road at ズブロ火山 (Mt. Zublo), and that few people use it since there are ships.*
+
+Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
+<!-- /illustration:bof3-labyrinth-l15-10-japanese -->
+
 Vents of steam and hot ground hurt the party. A ring in a treasure chest makes its wearer take in fire as HP, which helps against the three enemies at the end: a mad old man and the two dragons he calls. He says that he wants to avenge those who sleep in the tower. For this fight and its pictures see [Bosses](../enemies/bosses.md). [diary day 10](https://labyrinthwalk.no-mania.com/Entry/769/), [diary entry of 2017-10-01](https://kiroe.hatenablog.com/entry/2017/10/01/195438), [playthrough part 13](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 
 ## [32492] ウルカン・タパ (Urkan Tapa)
@@ -92,6 +100,14 @@ On the way ガーランド has gone silent, and ニーナ (Nina) has a bad feeli
 ## [32493] Into 天使の塔 (Angel Tower)
 
 Inside 天使の塔 (Angel Tower) the way leads down.
+
+<!-- illustration:bof3-labyrinth-l13-9-japanese -->
+![The map calls 天使の塔 (Angel Tower) the tomb of the dragons that the Urkan destroyed in an earlier great war.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748700)
+
+*The map calls 天使の塔 (Angel Tower) the tomb of the dragons that the Urkan destroyed in an earlier great war.*
+
+Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
+<!-- /illustration:bof3-labyrinth-l13-9-japanese -->
 
 <!-- illustration:bof3-journey-tower-east-japanese -->
 ![リュウ (Ryu) in front of 天使の塔 (Angel Tower). The text calls it a place that is holy to the Urkan.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803539)

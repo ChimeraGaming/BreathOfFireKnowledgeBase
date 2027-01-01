@@ -97,6 +97,14 @@ Fishing spots sometimes appear on the field after a battle. Put リュウ first 
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
 <!-- /illustration:bof2-nintendo-fishing-spot -->
 
+<!-- illustration:bof2-erio-07-03-japanese -->
+![The menu at a fishing spot of リュウ (Ryu): fish, equip a rod and bait, or go back to the map.](https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure140.jpg)
+
+*The menu at a fishing spot of リュウ (Ryu): fish, equip a rod and bait, or go back to the map.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話). [Source](https://eriomura.com/blog/5198).
+<!-- /illustration:bof2-erio-07-03-japanese -->
+
 <!-- illustration:bof2-nintendo-fishing-meters -->
 ![リュウ (Ryu) fishes from a cliff. First the power meter sets how far he casts. After a bite, the meters of the rod and the fish appear.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_b.gif)
 

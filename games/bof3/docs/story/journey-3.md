@@ -284,6 +284,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2009/).
 <!-- /illustration:bof3-journey-plant-map -->
 
+<!-- illustration:bof3-labyrinth-l12-1-japanese -->
+![The map says of プラント (Plant) that ghosts seem to be used there to grow crops.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312013)
+
+*The map says of プラント (Plant) that ghosts seem to be used there to grow crops.*
+
+Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+<!-- /illustration:bof3-labyrinth-l12-1-japanese -->
+
 <!-- illustration:bof3-journey-palet-job-japanese -->
 ![At プラント (Plant), モモ (Momo) learns from ペレット (Palet) that the place is in the mountain to the west.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358689661)
 

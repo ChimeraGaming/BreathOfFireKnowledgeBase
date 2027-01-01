@@ -38,6 +38,14 @@ English-language guide capture; platform, region and executable revision unident
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
 <!-- /illustration:bof3-labyrinth-sage-tree -->
 
+<!-- illustration:bof3-labyrinth-l12-5-japanese -->
+![The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312034)
+
+*The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.*
+
+Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+<!-- /illustration:bof3-labyrinth-l12-5-japanese -->
+
 | Character | Useful strengths | Personal field action |
 | --- | --- | --- |
 | Ryu | Healing and flexible physical or dragon attacks | Swing a sword to cut or strike objects |

@@ -61,6 +61,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
 <!-- /illustration:bof2-gear-harpyheal -->
 
+<!-- illustration:bof2-erio-01-42-japanese -->
+![The menu explains リリフ (Cure 1) of ボッシュ (Bow): it restores 40 HP and costs 4 AP.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure042.jpg)
+
+*The menu explains リリフ (Cure 1) of ボッシュ (Bow): it restores 40 HP and costs 4 AP.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-42-japanese -->
+
 | Japanese | English | AP | Target | Effect | Who learns it, and at which level |
 | --- | --- | --- | --- | --- | --- |
 | リリフ | Cure 1 | 4 | One member | 40 HP | Ryu 7, Bow 2, Rand (from the start), Spar (from the start) |

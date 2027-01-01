@@ -319,6 +319,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 <!-- /illustration:bof3-journey-myria-farewell -->
 
+<!-- illustration:bof3-labyrinth-l26-13-japanese -->
+![リュウ (Ryu) sits under a tree in the garden after he has given up his power. The game ends here.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368359364)
+
+*リュウ (Ryu) sits under a tree in the garden after he has given up his power. The game ends here.*
+
+Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 27日目 「ああっ 女神さま」). [Source](https://labyrinthwalk.no-mania.com/Entry/850/).
+<!-- /illustration:bof3-labyrinth-l26-13-japanese -->
+
 <!-- illustration:bof3-journey-true-form-japanese -->
 ![ミリア (Myria) in her true form rises over リュウ (Ryu), レイ (Rei) and モモ (Momo).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368359377)
 

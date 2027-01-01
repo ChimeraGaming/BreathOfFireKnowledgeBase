@@ -154,6 +154,22 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2083/).
 <!-- /illustration:bof2-monster-83-012 -->
 
+<!-- illustration:bof2-erio-13-04-japanese -->
+![ガードマン (Bouncer) stops ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina), who did not undress on the way into 山猫亭.](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure287.jpg)
+
+*ガードマン (Bouncer) stops ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina), who did not undress on the way into 山猫亭.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話). [Source](https://eriomura.com/blog/5455).
+<!-- /illustration:bof2-erio-13-04-japanese -->
+
+<!-- illustration:bof2-erio-03-19-japanese -->
+![アーガス (Augus) has beaten ランド (Rand) and リュウ (Ryu), who fights under the name ババデル, in コルセアの町 (Coursair).](https://eriomura.sakura.ne.jp/images/games/burefai2/3/bure082.jpg)
+
+*アーガス (Augus) has beaten ランド (Rand) and リュウ (Ryu), who fights under the name ババデル, in コルセアの町 (Coursair).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話). [Source](https://eriomura.com/blog/3934).
+<!-- /illustration:bof2-erio-03-19-japanese -->
+
 | Japanese | English | Lv | HP / AP | Atk / Def / Agi / Mag | EXP | Zenny | Type | Drops |
 | --- | --- | ---: | --- | --- | ---: | ---: | --- | --- |
 | ガンヘッド | Beak | 1 | 50 / 10 | 22 / 40 / 15 / 2 | 5 | 5 |  | やくそう (Herb) 1/256 |
