@@ -26,6 +26,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2059/).
 <!-- /illustration:bof2-find-59-078 -->
 
+<!-- illustration:bof2-pu2014-26924-01-japanese -->
+![リュウ (Ryu) and ステン (Sten) on the ledge beside the waterfall of マオリ山 (Mt. Maori), where the しっこくのゆびわ (HushRG) lies.](https://stat.ameba.jp/user_images/20141005/20/pu2014/08/80/p/o0360024013088603263.png)
+
+*リュウ (Ryu) and ステン (Sten) on the ledge beside the waterfall of マオリ山 (Mt. Maori), where the しっこくのゆびわ (HushRG) lies.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
+<!-- /illustration:bof2-pu2014-26924-01-japanese -->
+
 <!-- illustration:bof2-find-63-015 -->
 ![Spar near a chest in the 記憶の塔. It holds a Miso Stew, the みそにこみ (MisoSoup).](https://lparchive.org/Breath-of-Fire-II/Update%2063/15-Breath_of_Fire_II_%28USA%29014.png)
 

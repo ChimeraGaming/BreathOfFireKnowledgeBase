@@ -170,6 +170,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話). [Source](https://eriomura.com/blog/3934).
 <!-- /illustration:bof2-erio-03-19-japanese -->
 
+<!-- illustration:bof2-pu2014-32983-01-japanese -->
+![The エバのししゃ (Paladin) fights ランド (Rand) alone in ファマ村 (FarmTown).](https://stat.ameba.jp/user_images/20141005/23/pu2014/25/41/p/o0360024013088884653.png)
+
+*The エバのししゃ (Paladin) fights ランド (Rand) alone in ファマ村 (FarmTown).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
+<!-- /illustration:bof2-pu2014-32983-01-japanese -->
+
 | Japanese | English | Lv | HP / AP | Atk / Def / Agi / Mag | EXP | Zenny | Type | Drops |
 | --- | --- | ---: | --- | --- | ---: | ---: | --- | --- |
 | ガンヘッド | Beak | 1 | 50 / 10 | 22 / 40 / 15 / 2 | 5 | 5 |  | やくそう (Herb) 1/256 |

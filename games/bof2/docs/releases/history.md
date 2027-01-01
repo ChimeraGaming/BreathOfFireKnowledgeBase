@@ -12,6 +12,14 @@ Commercial editions and official rereleases are separate from the [USA SNES inpu
 Japanese Super Famicom cartridge, photographed for a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
 <!-- /illustration:bof2-gamespark-cartridge -->
 
+<!-- illustration:bof2-pu2014-31531-00-japanese -->
+![The title screen of ブレス オブ ファイアII 使命の子 on Game Boy Advance, with the years 1994 and 2001.](https://stat.ameba.jp/user_images/20140923/07/pu2014/68/4b/p/o0360024013075368316.png)
+
+*The title screen of ブレス オブ ファイアII 使命の子 on Game Boy Advance, with the years 1994 and 2001.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記01\_始める前に). [Source](https://ameblo.jp/pu2014/entry-11928931531.html).
+<!-- /illustration:bof2-pu2014-31531-00-japanese -->
+
 | Market and platform | Publisher-reported date |
 | --- | --- |
 | Japan, Super Famicom | 1994-12-02 |

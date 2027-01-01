@@ -244,8 +244,40 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
 <!-- /illustration:bof2-journey-newdragon -->
 
+<!-- illustration:bof2-pu2014-49200-10-japanese -->
+![ニーナ (Nina) reminds リュウ (Ryu), now a dragon, that they have beaten the evil god, and begs him to say something.](https://stat.ameba.jp/user_images/20141011/15/pu2014/fd/76/p/o0360024013094411267.png)
+
+*ニーナ (Nina) reminds リュウ (Ryu), now a dragon, that they have beaten the evil god, and begs him to say something.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-10-japanese -->
+
+<!-- illustration:bof2-pu2014-49200-12-japanese -->
+![The last picture of the ending in which リュウ (Ryu) becomes a dragon: ニーナ (Nina) and リンプー (Katt).](https://stat.ameba.jp/user_images/20141011/15/pu2014/84/44/p/o0360024013094411590.png)
+
+*The last picture of the ending in which リュウ (Ryu) becomes a dragon: ニーナ (Nina) and リンプー (Katt).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-12-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-10-japanese -->
+![The last picture of the ending in which the town closes the gate: パティ (Patty) looks out over the land behind ゲイト村 (Gate).](https://stat.ameba.jp/user_images/20141015/22/pu2014/32/64/p/o0360024013099229008.png)
+
+*The last picture of the ending in which the town closes the gate: パティ (Patty) looks out over the land behind ゲイト村 (Gate).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-10-japanese -->
+
+<!-- illustration:bof2-pu2014-70404-10-japanese -->
+![The text of the bad ending says that the history of the world stopped for ever.](https://stat.ameba.jp/user_images/20141011/10/pu2014/bb/9c/p/o0360024013094225884.png)
+
+*The text of the bad ending says that the history of the world stopped for ever.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
+<!-- /illustration:bof2-pu2014-70404-10-japanese -->
+
 He turns into a dragon like his mother and closes it. Which friend finds him depends on the party: in the diary it is the second member, タペタ (Jean).
 
-In the other ending this does not happen. ガナー (Ganer) must have been saved in the 大教会, and the party must bring an engineer to the machine under the well of 共同体 (TownShip) before the last fight. ガナー gives his life force to it, and the town flies. In the end he drops it on the gate and closes it in the place of his son. The writer of the diary finds the ending with the dragon the sadder one and calls it the bad ending. [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 94](https://lparchive.org/Breath-of-Fire-II/Update%2094/), [playthrough part 95](https://lparchive.org/Breath-of-Fire-II/Update%2095/).
+In the other ending this does not happen. ガナー (Ganer) must have been saved in the 大教会, and the party must bring an engineer to the machine under the well of 共同体 (TownShip) before the last fight. ガナー gives his life force to it, and the town flies. In the end he drops it on the gate and closes it in the place of his son. The writer of the diary finds the ending with the dragon the sadder one and calls it the bad ending. Another player, pu2014, calls the dragon the normal ending, the flying town the good ending, and a third one the bad ending: there the history of the world stops for ever. [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 94](https://lparchive.org/Breath-of-Fire-II/Update%2094/), [playthrough part 95](https://lparchive.org/Breath-of-Fire-II/Update%2095/), pu2014's diary parts [14](https://ameblo.jp/pu2014/entry-11937470404.html), [15](https://ameblo.jp/pu2014/entry-11937549200.html) and [18](https://ameblo.jp/pu2014/entry-11939573743.html).
 
 [Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

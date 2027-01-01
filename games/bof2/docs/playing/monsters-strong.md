@@ -40,6 +40,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2063/).
 <!-- /illustration:bof2-monster-63-006 -->
 
+<!-- illustration:bof2-pu2014-12931-01-japanese -->
+![リュウ (Ryu) as a young fire dragon attacks two がんめんいわ (S.Idol) on the way to the 魔女の塔 (Witch's Tower).](https://stat.ameba.jp/user_images/20140924/23/pu2014/e1/98/p/o0360024013077373316.png)
+
+*リュウ (Ryu) as a young fire dragon attacks two がんめんいわ (S.Idol) on the way to the 魔女の塔 (Witch's Tower).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記05\_魔女の呪いを解いた). [Source](https://ameblo.jp/pu2014/entry-11929812931.html).
+<!-- /illustration:bof2-pu2014-12931-01-japanese -->
+
 <!-- illustration:bof2-monster-22-005 -->
 ![An S.Idol on the way to the Witch's Tower. The playthrough calls it a Stone Face.](https://lparchive.org/Breath-of-Fire-II/Update%2022/5-Breath_of_Fire_II_%28USA%29003.png)
 

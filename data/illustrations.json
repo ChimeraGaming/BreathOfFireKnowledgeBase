@@ -47646,6 +47646,33 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-00-japanese",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22410",
+    "title": "ハバルク (Habaruku) and クラリス in エブライ (Evrai)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/5d/65/p/o0360024013094223296.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ハバルク (Habaruku) tells クラリス to go as well. ティガ (Tiga) lies on the floor of the church in エブライ (Evrai).",
+    "caption": "ハバルク (Habaruku) tells クラリス to go as well. ティガ (Tiga) lies on the floor of the church in エブライ (Evrai).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クラリス"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-harpy",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -65151,6 +65178,33 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-01-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21279",
+    "title": "The skills of リュウ (Ryu) with アンフィニ (Anfini)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/40/00/p/o0360024013095012749.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The skills of リュウ (Ryu) late in the game, among them ラーク (Smoke), six dragons, カイザードラゴン (G.Drgn) and アンフィニ (Anfini).",
+    "caption": "The skills of リュウ (Ryu) late in the game, among them ラーク (Smoke), six dragons, カイザードラゴン (G.Drgn) and アンフィニ (Anfini).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-gear-firedragon",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/spells.md",
@@ -66915,6 +66969,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-12931-01-japanese",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22351",
+    "title": "がんめんいわ (S.Idol) on the way to 魔女の塔 (Witch's Tower)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140924/23/pu2014/e1/98/p/o0360024013077373316.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929812931.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) as a young fire dragon attacks two がんめんいわ (S.Idol) on the way to the 魔女の塔 (Witch's Tower).",
+    "caption": "リュウ (Ryu) as a young fire dragon attacks two がんめんいわ (S.Idol) on the way to the 魔女の塔 (Witch's Tower).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記05_魔女の呪いを解いた).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "がんめんいわ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-22-005"
+  },
+  {
     "id": "bof2-monster-22-005",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/monsters-strong.md",
@@ -66939,7 +67022,8 @@
     "subjects": [
       "S.Idol"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-monster-22-005"
   },
   {
     "id": "bof2-monster-63-005",
@@ -69473,6 +69557,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-26924-01-japanese",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "The ledge of the しっこくのゆびわ (HushRG)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/20/pu2014/08/80/p/o0360024013088603263.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) and ステン (Sten) on the ledge beside the waterfall of マオリ山 (Mt. Maori), where the しっこくのゆびわ (HushRG) lies.",
+    "caption": "リュウ (Ryu) and ステン (Sten) on the ledge beside the waterfall of マオリ山 (Mt. Maori), where the しっこくのゆびわ (HushRG) lies.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "しっこくのゆびわ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-find-63-015",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/treasure-2.md",
@@ -70713,6 +70825,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-48489-03-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "Hidden money in スイマー城 (SimaFort)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/08/pu2014/68/f1/p/o0360024013079519867.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930848489.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort).",
+    "caption": "リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記07_真犯人確保).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "スイマー城"
+    ],
+    "language": "japanese",
+    "scene": "bof2-secret-31-042"
+  },
+  {
     "id": "bof2-secret-31-042",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/tips-and-secrets.md",
@@ -70736,7 +70877,8 @@
     "subjects": [
       "The mill room"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-secret-31-042"
   },
   {
     "id": "bof2-secret-46-033",
@@ -142731,6 +142873,33 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-87544-03-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21269",
+    "title": "アプリフ (Cure 2) in the menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/16/pu2014/02/01/p/o0360024013075779405.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929787544.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The menu explains アプリフ (Cure 2) of ニーナ (Nina): it restores 100 HP and costs 7 AP.",
+    "caption": "The menu explains アプリフ (Cure 2) of ニーナ (Nina): it restores 100 HP and costs 7 AP.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記04_西の大陸へ).",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "アプリフ"
+    ],
+    "language": "japanese"
+  },
+  {
     "gameId": "bof3",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -142782,6 +142951,826 @@
     "subjects": [
       "ルアーテクニック",
       "Fishing menu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-06-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21317",
+    "title": "ノートゥング (NoTwinRP) in the equipment menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/9d/c0/p/o0360024013099224720.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) can trade the こうていのけん (EmpireSD) for the ノートゥング (NoTwinRP). His attack falls from 367 to 329, and everything else rises by 5.",
+    "caption": "リュウ (Ryu) can trade the こうていのけん (EmpireSD) for the ノートゥング (NoTwinRP). His attack falls from 367 to 329, and everything else rises by 5.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ",
+      "ノートゥング"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-08-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21315",
+    "title": "デモニックナイフ (DemonDR) in the equipment menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/31/c8/p/o0360024013099229009.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ステン (Sten) can trade the スライサー (SlicerDR) for the デモニックナイフ (DemonDR). His attack rises from 366 to 386.",
+    "caption": "ステン (Sten) can trade the スライサー (SlicerDR) for the デモニックナイフ (DemonDR). His attack rises from 366 to 386.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "デモニックナイフ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-02-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21318",
+    "title": "ナインテイル (9-TailWP) in the equipment menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/9a/78/p/o0360024013099221471.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.",
+    "caption": "アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "ナインテイル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-10-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21313",
+    "title": "にゃんにゃんぼう (MeowST) in the equipment menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/9d/7c/p/o0360024013095015872.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.",
+    "caption": "リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "にゃんにゃんぼう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-05-japanese",
+    "file": "games/bof2/docs/items/armor.md",
+    "section": "21321",
+    "title": "ホーリープレート (SacredSH) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/89/89/p/o0360024013095013541.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.",
+    "caption": "リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ホーリープレート"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-08-japanese",
+    "file": "games/bof2/docs/items/armor.md",
+    "section": "21323",
+    "title": "ぎんのティアラ (SilverHT) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/f3/a4/p/o0360024013095015871.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the ぎんのティアラ (SilverHT) from ハバルク (Babaruku) in ゲイト村 (Gate). It took this player 20 fights.",
+    "caption": "リュウ (Ryu) gets the ぎんのティアラ (SilverHT) from ハバルク (Babaruku) in ゲイト村 (Gate). It took this player 20 fights.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ぎんのティアラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-07-japanese",
+    "file": "games/bof2/docs/items/armor.md",
+    "section": "21324",
+    "title": "ひかりのうでわ (ShinyBR) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/75/0e/p/o0360024013095013543.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the ひかりのうでわ (ShinyBR) after a battle. ステン (Sten), アスパー (Spar) and ニーナ (Nina) are with him.",
+    "caption": "リュウ (Ryu) gets the ひかりのうでわ (ShinyBR) after a battle. ステン (Sten), アスパー (Spar) and ニーナ (Nina) are with him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ひかりのうでわ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-00-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21268",
+    "title": "The spells of ニーナ (Nina)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/e7/99/p/o0360024013095012750.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The 21 spells of ニーナ (Nina) late in the game. The signs show fire, ice, thunder, wind and the other kinds.",
+    "caption": "The 21 spells of ニーナ (Nina) late in the game. The signs show fire, ice, thunder, wind and the other kinds.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-03-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21268",
+    "title": "The spells of リンプー (Katt)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/50/00/p/o0360024013095012752.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The four spells of リンプー (Katt): パドラーム (Fireball), グレイゴル (Hail), バルハラー (Bolt X) and ドメガ (Missile).",
+    "caption": "The four spells of リンプー (Katt): パドラーム (Fireball), グレイゴル (Hail), バルハラー (Bolt X) and ドメガ (Missile).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "リンプー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-26924-04-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21268",
+    "title": "ドメガ (Missile) in battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/20/pu2014/b8/23/p/o0360024013088625859.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
+    "width": 360,
+    "height": 240,
+    "alt": "アスパー (Spar) has ドメガ (Missile) in the battle menu. It explodes the air around all enemies and costs 26 AP.",
+    "caption": "アスパー (Spar) has ドメガ (Missile) in the battle menu. It explodes the air around all enemies and costs 26 AP.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "ドメガ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-02-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21278",
+    "title": "The spells of アスパー (Spar)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/e6/a4/p/o0360024013095012751.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The 21 spells of アスパー (Spar) late in the game, from レイガ and リリフ (Cure 1) to ギガート (Atk Up).",
+    "caption": "The 21 spells of アスパー (Spar) late in the game, from レイガ and リリフ (Cure 1) to ギガート (Atk Up).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "アスパー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-04-japanese",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21279",
+    "title": "The spells of ステン (Sten) with ド・ブンバ・ラ",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/fc/1a/p/o0360024013095013542.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ステン (Sten) has learned ド・ブンバ・ラ (Boombada), beside ドメガ (Missile) and four other attack spells.",
+    "caption": "ステン (Sten) has learned ド・ブンバ・ラ (Boombada), beside ドメガ (Missile) and four other attack spells.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-00-japanese",
+    "file": "games/bof2/docs/combat/shaman-union.md",
+    "section": "21241",
+    "title": "シン, the 魔のシャーマン",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/14/pu2014/9e/17/p/o0360024013094407700.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).",
+    "caption": "The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "シャーマン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-01-japanese",
+    "file": "games/bof2/docs/combat/shaman-union.md",
+    "section": "21241",
+    "title": "A party after 合体",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/14/pu2014/75/27/p/o0360024013094407703.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ボッシュ (Bow) and アスパー (Spar) show other faces in the formation menu, because they have joined with シャーマン.",
+    "caption": "ボッシュ (Bow) and アスパー (Spar) show other faces in the formation menu, because they have joined with シャーマン.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "シャーマン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-26924-06-japanese",
+    "file": "games/bof2/docs/combat/shaman-union.md",
+    "section": "21241",
+    "title": "ステン (Sten) after joining with two シャーマン",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/20/pu2014/f4/af/p/o0360024013088604219.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.",
+    "caption": "ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-32983-01-japanese",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22355",
+    "title": "エバのししゃ (Paladin) fights ランド (Rand)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/23/pu2014/25/41/p/o0360024013088884653.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11935032983.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The エバのししゃ (Paladin) fights ランド (Rand) alone in ファマ村 (FarmTown).",
+    "caption": "The エバのししゃ (Paladin) fights ランド (Rand) alone in ファマ村 (FarmTown).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記12_しろいーつばさー).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "エバのししゃ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-62053-04-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22365",
+    "title": "ティガ (Tiga) against リュウ (Ryu)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/6c/50/p/o0360024013091783916.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ティガ (Tiga) leaps at リュウ (Ryu), who has to fight him alone and cannot win.",
+    "caption": "ティガ (Tiga) leaps at リュウ (Ryu), who has to fight him alone and cannot win.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "topics": [
+      "combat",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "ティガ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-11-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "The playing time in 共同体 (TownShip)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/99/77/p/o0360024013099238377.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "In 共同体 (TownShip) with houses in the アラビア style, an old man says that リュウ (Ryu) has traveled for 25 hours and 59 minutes.",
+    "caption": "In 共同体 (TownShip) with houses in the アラビア style, an old man says that リュウ (Ryu) has traveled for 25 hours and 59 minutes.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "共同体"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-12-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "The number of battles in 共同体 (TownShip)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/c5/92/p/o0360024013099238380.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "An old man in 共同体 (TownShip) says that リュウ (Ryu) has met monsters about 1,399 times.",
+    "caption": "An old man in 共同体 (TownShip) says that リュウ (Ryu) has met monsters about 1,399 times.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "共同体"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-15-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "The number of treasures in 共同体 (TownShip)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/ab/4a/p/o0360024013099238846.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures.",
+    "caption": "A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "共同体"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-16-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "The number of searched cupboards in 共同体 (TownShip)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/f6/f9/p/o0360024013099238847.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "Somebody in 共同体 (TownShip) complains that リュウ (Ryu) has searched the cupboards of other people 41 times.",
+    "caption": "Somebody in 共同体 (TownShip) complains that リュウ (Ryu) has searched the cupboards of other people 41 times.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "共同体"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-05-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22367",
+    "title": "ノートゥング (NoTwinRP) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/7c/d1/p/o0360024013099224718.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.",
+    "caption": "リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ノートゥング"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-07-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22367",
+    "title": "デモニックナイフ (DemonDR) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/c4/48/p/o0360024013099224719.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the デモニックナイフ (DemonDR) in the 盗人の墓 (Thieves' Tomb), from an アンデッドシーフ (Sheef).",
+    "caption": "リュウ (Ryu) gets the デモニックナイフ (DemonDR) in the 盗人の墓 (Thieves' Tomb), from an アンデッドシーフ (Sheef).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "デモニックナイフ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-01-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22367",
+    "title": "ナインテイル (9-TailWP) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/cb/51/p/o0360024013099221470.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).",
+    "caption": "リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ナインテイル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-09-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22367",
+    "title": "にゃんにゃんぼう (MeowST) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/a6/c9/p/o0360024013095015870.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).",
+    "caption": "リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "にゃんにゃんぼう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-10-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22476",
+    "title": "ニーナ (Nina) and the dragon",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/15/pu2014/fd/76/p/o0360024013094411267.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) reminds リュウ (Ryu), now a dragon, that they have beaten the evil god, and begs him to say something.",
+    "caption": "ニーナ (Nina) reminds リュウ (Ryu), now a dragon, that they have beaten the evil god, and begs him to say something.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-12-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22476",
+    "title": "THE END with ニーナ (Nina) and リンプー (Katt)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/15/pu2014/84/44/p/o0360024013094411590.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The last picture of the ending in which リュウ (Ryu) becomes a dragon: ニーナ (Nina) and リンプー (Katt).",
+    "caption": "The last picture of the ending in which リュウ (Ryu) becomes a dragon: ニーナ (Nina) and リンプー (Katt).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-10-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22476",
+    "title": "THE END with パティ (Patty)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/32/64/p/o0360024013099229008.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The last picture of the ending in which the town closes the gate: パティ (Patty) looks out over the land behind ゲイト村 (Gate).",
+    "caption": "The last picture of the ending in which the town closes the gate: パティ (Patty) looks out over the land behind ゲイト村 (Gate).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "パティ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-10-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22476",
+    "title": "The third ending",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/bb/9c/p/o0360024013094225884.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The text of the bad ending says that the history of the world stopped for ever.",
+    "caption": "The text of the bad ending says that the history of the world stopped for ever.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "エンディング"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-31531-00-japanese",
+    "file": "games/bof2/docs/releases/history.md",
+    "section": "20321",
+    "title": "The title screen on Game Boy Advance",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/07/pu2014/68/4b/p/o0360024013075368316.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11928931531.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The title screen of ブレス オブ ファイアII 使命の子 on Game Boy Advance, with the years 1994 and 2001.",
+    "caption": "The title screen of ブレス オブ ファイアII 使命の子 on Game Boy Advance, with the years 1994 and 2001.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記01_始める前に).",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "ブレス オブ ファイアII"
     ],
     "language": "japanese"
   }

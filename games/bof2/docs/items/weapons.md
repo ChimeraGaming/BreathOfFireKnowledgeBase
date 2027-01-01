@@ -93,6 +93,14 @@ Staffs are for リンプー (Katt).
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話). [Source](https://eriomura.com/blog/4001).
 <!-- /illustration:bof2-erio-04-01-japanese -->
 
+<!-- illustration:bof2-pu2014-91589-10-japanese -->
+![リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.](https://stat.ameba.jp/user_images/20141012/00/pu2014/9d/7c/p/o0360024013095015872.png)
+
+*リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-10-japanese -->
+
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | きのぼう | TreeST | 4 |  | 25 |  | Ryu, Katt | Found in ウインディア (Windia) |
@@ -149,6 +157,14 @@ Daggers are for ステン (Sten), and リュウ (Ryu) can use some of them.
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
 <!-- /illustration:bof2-gear-shadowstitch -->
+
+<!-- illustration:bof2-pu2014-73743-08-japanese -->
+![ステン (Sten) can trade the スライサー (SlicerDR) for the デモニックナイフ (DemonDR). His attack rises from 366 to 386.](https://stat.ameba.jp/user_images/20141015/22/pu2014/31/c8/p/o0360024013099229009.png)
+
+*ステン (Sten) can trade the スライサー (SlicerDR) for the デモニックナイフ (DemonDR). His attack rises from 366 to 386.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-08-japanese -->
 
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -211,6 +227,14 @@ Rapiers are for タペタ (Jean).
 Japanese Virtual Console version; photo of the screen. Capcom (game imagery); すかいわーるど (ブレス オブ ファイア2 使命の子　雑記). [Source](https://metasky762.hatenablog.com/entry/2019/03/03/213442).
 <!-- /illustration:bof2-diary-ms-4-japanese -->
 
+<!-- illustration:bof2-pu2014-73743-06-japanese -->
+![リュウ (Ryu) can trade the こうていのけん (EmpireSD) for the ノートゥング (NoTwinRP). His attack falls from 367 to 329, and everything else rises by 5.](https://stat.ameba.jp/user_images/20141015/22/pu2014/9d/c0/p/o0360024013099224720.png)
+
+*リュウ (Ryu) can trade the こうていのけん (EmpireSD) for the ノートゥング (NoTwinRP). His attack falls from 367 to 329, and everything else rises by 5.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-06-japanese -->
+
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ショートレイピア | ShortRP | 16 |  | 425 |  | Jean | Worn from the start |
@@ -234,6 +258,14 @@ Only アスパー (Spar) uses whips.
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記10\_名人の笛). [Source](https://ameblo.jp/pu2014/entry-11934489966.html).
 <!-- /illustration:bof2-gear-whip -->
+
+<!-- illustration:bof2-pu2014-73743-02-japanese -->
+![アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.](https://stat.ameba.jp/user_images/20141015/22/pu2014/9a/78/p/o0360024013099221471.png)
+
+*アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-02-japanese -->
 
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |

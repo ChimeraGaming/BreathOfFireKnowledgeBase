@@ -54,6 +54,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2083/).
 <!-- /illustration:bof2-gear-rainbowrobe -->
 
+<!-- illustration:bof2-pu2014-91589-05-japanese -->
+![リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.](https://stat.ameba.jp/user_images/20141012/00/pu2014/89/89/p/o0360024013095013541.png)
+
+*リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-05-japanese -->
+
 | Japanese | English | Def | Wt | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ナフキン | Napkin | 1 | 1 |  |  |  | Ryu, Rand, Katt, Nina, Sten, Jean | Only in 山猫亭 |
@@ -177,6 +185,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
 <!-- /illustration:bof2-gear-shininghelm -->
 
+<!-- illustration:bof2-pu2014-91589-08-japanese -->
+![リュウ (Ryu) gets the ぎんのティアラ (SilverHT) from ハバルク (Babaruku) in ゲイト村 (Gate). It took this player 20 fights.](https://stat.ameba.jp/user_images/20141012/00/pu2014/f3/a4/p/o0360024013095015871.png)
+
+*リュウ (Ryu) gets the ぎんのティアラ (SilverHT) from ハバルク (Babaruku) in ゲイト村 (Gate). It took this player 20 fights.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-08-japanese -->
+
 | Japanese | English | Defense | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | バンダナ | Bandana | 1 |  | 5 |  | All | Worn from the start |
@@ -199,6 +215,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 ## [21324] Accessories
 
 Everybody can wear two of these. すずのくびわ (Collar) is only for ボッシュ (Bow) and リンプー (Katt).
+
+<!-- illustration:bof2-pu2014-91589-07-japanese -->
+![リュウ (Ryu) gets the ひかりのうでわ (ShinyBR) after a battle. ステン (Sten), アスパー (Spar) and ニーナ (Nina) are with him.](https://stat.ameba.jp/user_images/20141012/00/pu2014/75/0e/p/o0360024013095013543.png)
+
+*リュウ (Ryu) gets the ひかりのうでわ (ShinyBR) after a battle. ステン (Sten), アスパー (Spar) and ニーナ (Nina) are with him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-07-japanese -->
 
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |

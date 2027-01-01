@@ -32,6 +32,30 @@ Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery
 English Super NES version. Capcom (game imagery); Hardcore Gaming 101 (Breath of Fire II). [Source](https://www.hardcoregaming101.net/breath-of-fire-ii/).
 <!-- /illustration:bof2-hg101-shaman-select -->
 
+<!-- illustration:bof2-pu2014-49200-00-japanese -->
+![The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).](https://stat.ameba.jp/user_images/20141011/14/pu2014/9e/17/p/o0360024013094407700.png)
+
+*The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-00-japanese -->
+
+<!-- illustration:bof2-pu2014-49200-01-japanese -->
+![ボッシュ (Bow) and アスパー (Spar) show other faces in the formation menu, because they have joined with シャーマン.](https://stat.ameba.jp/user_images/20141011/14/pu2014/75/27/p/o0360024013094407703.png)
+
+*ボッシュ (Bow) and アスパー (Spar) show other faces in the formation menu, because they have joined with シャーマン.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-01-japanese -->
+
+<!-- illustration:bof2-pu2014-26924-06-japanese -->
+![ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.](https://stat.ameba.jp/user_images/20141005/20/pu2014/f4/af/p/o0360024013088604219.png)
+
+*ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
+<!-- /illustration:bof2-pu2014-26924-06-japanese -->
+
 For character index c and the resulting pair index p, it reads the combination byte at:
 
     0x58A61 + 21*c + p

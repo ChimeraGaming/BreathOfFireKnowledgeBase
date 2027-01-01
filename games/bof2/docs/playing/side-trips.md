@@ -30,6 +30,38 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記06\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11930671062.html).
 <!-- /illustration:bof2-side-window -->
 
+<!-- illustration:bof2-pu2014-73743-11-japanese -->
+![In 共同体 (TownShip) with houses in the アラビア style, an old man says that リュウ (Ryu) has traveled for 25 hours and 59 minutes.](https://stat.ameba.jp/user_images/20141015/22/pu2014/99/77/p/o0360024013099238377.png)
+
+*In 共同体 (TownShip) with houses in the アラビア style, an old man says that リュウ (Ryu) has traveled for 25 hours and 59 minutes.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-11-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-12-japanese -->
+![An old man in 共同体 (TownShip) says that リュウ (Ryu) has met monsters about 1,399 times.](https://stat.ameba.jp/user_images/20141015/22/pu2014/c5/92/p/o0360024013099238380.png)
+
+*An old man in 共同体 (TownShip) says that リュウ (Ryu) has met monsters about 1,399 times.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-12-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-15-japanese -->
+![A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures.](https://stat.ameba.jp/user_images/20141015/22/pu2014/ab/4a/p/o0360024013099238846.png)
+
+*A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-15-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-16-japanese -->
+![Somebody in 共同体 (TownShip) complains that リュウ (Ryu) has searched the cupboards of other people 41 times.](https://stat.ameba.jp/user_images/20141015/22/pu2014/f6/f9/p/o0360024013099238847.png)
+
+*Somebody in 共同体 (TownShip) complains that リュウ (Ryu) has searched the cupboards of other people 41 times.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-16-japanese -->
+
 | Style | What it gives, by pu2014 |
 | --- | --- |
 | Normal houses | Cooking |
@@ -48,6 +80,8 @@ Everyone who can move in, with the place where they wait, is under [tips and sec
 | 4 | バロウズ (Burroughs), teaches strong magic. カラシニコフ |
 | 5 | ハンズ (Hans), sells things for cooking. ヨウゾウ, gives one hero 16 more AP |
 | 6 | ダイエ (Daiye), sells fish. サマナー, plays the music. サルバドル (Salvador), makes statues of the party |
+
+With アラビア houses, people in the town tell you how long you have played, how many battles you have met, how many やくそう (Herb) you have bought, how often the party was beaten, and how many treasures and cupboards you have opened. ([diary of pu2014, part 18](https://ameblo.jp/pu2014/entry-11939573743.html))
 
 pu2014 warns that the cupboards in the new houses should be emptied before a merchant moves in, because the room changes. One of them holds a 知恵の玉. [diary of pu2014, part 1](https://ameblo.jp/pu2014/entry-11928931531.html), [diary of pu2014, part 6](https://ameblo.jp/pu2014/entry-11930671062.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-II/Update%2035/), [playthrough part 74](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
 

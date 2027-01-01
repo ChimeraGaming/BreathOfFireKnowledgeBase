@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.131 - 2027-01-01
+
+- Added 36 Japanese pictures to Breath of Fire II: rare weapons and armor, spell lists, shamans, the play records of TownShip, all three endings and the title screen of the Game Boy Advance version.
+- Added how a Japanese player got nine rare drops.
+
 ## 0.3.130 - 2027-01-01
 
 - Added what the PSP version of Breath of Fire III changed: widescreen, logo, FISHING MODE, GALLERY MODE and some enemies.

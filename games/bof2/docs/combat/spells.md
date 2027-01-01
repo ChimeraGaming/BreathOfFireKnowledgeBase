@@ -28,6 +28,30 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2013/).
 <!-- /illustration:bof2-gear-inferno -->
 
+<!-- illustration:bof2-pu2014-91589-00-japanese -->
+![The 21 spells of ニーナ (Nina) late in the game. The signs show fire, ice, thunder, wind and the other kinds.](https://stat.ameba.jp/user_images/20141012/00/pu2014/e7/99/p/o0360024013095012750.png)
+
+*The 21 spells of ニーナ (Nina) late in the game. The signs show fire, ice, thunder, wind and the other kinds.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-00-japanese -->
+
+<!-- illustration:bof2-pu2014-91589-03-japanese -->
+![The four spells of リンプー (Katt): パドラーム (Fireball), グレイゴル (Hail), バルハラー (Bolt X) and ドメガ (Missile).](https://stat.ameba.jp/user_images/20141012/00/pu2014/50/00/p/o0360024013095012752.png)
+
+*The four spells of リンプー (Katt): パドラーム (Fireball), グレイゴル (Hail), バルハラー (Bolt X) and ドメガ (Missile).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-03-japanese -->
+
+<!-- illustration:bof2-pu2014-26924-04-japanese -->
+![アスパー (Spar) has ドメガ (Missile) in the battle menu. It explodes the air around all enemies and costs 26 AP.](https://stat.ameba.jp/user_images/20141005/20/pu2014/b8/23/p/o0360024013088625859.png)
+
+*アスパー (Spar) has ドメガ (Missile) in the battle menu. It explodes the air around all enemies and costs 26 AP.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
+<!-- /illustration:bof2-pu2014-26924-04-japanese -->
+
 | Japanese | English | AP | Target | Effect | Who learns it, and at which level |
 | --- | --- | --- | --- | --- | --- |
 | パダム | Spark | 4 | One enemy | Fire, power 25 | Nina (from the start), Sten (from the start) |
@@ -69,6 +93,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
 <!-- /illustration:bof2-erio-01-42-japanese -->
 
+<!-- illustration:bof2-pu2014-87544-03-japanese -->
+![The menu explains アプリフ (Cure 2) of ニーナ (Nina): it restores 100 HP and costs 7 AP.](https://stat.ameba.jp/user_images/20140923/16/pu2014/02/01/p/o0360024013075779405.png)
+
+*The menu explains アプリフ (Cure 2) of ニーナ (Nina): it restores 100 HP and costs 7 AP.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記04\_西の大陸へ). [Source](https://ameblo.jp/pu2014/entry-11929787544.html).
+<!-- /illustration:bof2-pu2014-87544-03-japanese -->
+
 | Japanese | English | AP | Target | Effect | Who learns it, and at which level |
 | --- | --- | --- | --- | --- | --- |
 | リリフ | Cure 1 | 4 | One member | 40 HP | Ryu 7, Bow 2, Rand (from the start), Spar (from the start) |
@@ -103,6 +135,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
 <!-- /illustration:bof2-gear-burroughs-missile -->
 
+<!-- illustration:bof2-pu2014-91589-02-japanese -->
+![The 21 spells of アスパー (Spar) late in the game, from レイガ and リリフ (Cure 1) to ギガート (Atk Up).](https://stat.ameba.jp/user_images/20141012/00/pu2014/e6/a4/p/o0360024013095012751.png)
+
+*The 21 spells of アスパー (Spar) late in the game, from レイガ and リリフ (Cure 1) to ギガート (Atk Up).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-02-japanese -->
+
 | Japanese | English | AP | Target | Effect | Who learns it, and at which level |
 | --- | --- | --- | --- | --- | --- |
 | ナシバリ | Idle | 6 | One enemy | The enemy cannot act | Jean 20, Spar 16 |
@@ -133,6 +173,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/02/11/190153).
 <!-- /illustration:bof2-gear-dragonlist -->
 
+<!-- illustration:bof2-pu2014-91589-01-japanese -->
+![The skills of リュウ (Ryu) late in the game, among them ラーク (Smoke), six dragons, カイザードラゴン (G.Drgn) and アンフィニ (Anfini).](https://stat.ameba.jp/user_images/20141012/00/pu2014/40/00/p/o0360024013095012749.png)
+
+*The skills of リュウ (Ryu) late in the game, among them ラーク (Smoke), six dragons, カイザードラゴン (G.Drgn) and アンフィニ (Anfini).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-01-japanese -->
+
 <!-- illustration:bof2-gear-firedragon -->
 ![リュウ (Ryu) has turned into a red dragon and burns 山猫 (Wildcat) in 山猫亭.](https://stat.ameba.jp/user_images/20140926/21/pu2014/33/6e/p/o0360024013079144482.png)
 
@@ -148,6 +196,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記06\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11930671062.html).
 <!-- /illustration:bof2-gear-sengiri -->
+
+<!-- illustration:bof2-pu2014-91589-04-japanese -->
+![ステン (Sten) has learned ド・ブンバ・ラ (Boombada), beside ドメガ (Missile) and four other attack spells.](https://stat.ameba.jp/user_images/20141012/00/pu2014/fc/1a/p/o0360024013095013542.png)
+
+*ステン (Sten) has learned ド・ブンバ・ラ (Boombada), beside ドメガ (Missile) and four other attack spells.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-04-japanese -->
 
 | Japanese | English | AP | Effect | Who learns it, and where |
 | --- | --- | --- | --- | --- |

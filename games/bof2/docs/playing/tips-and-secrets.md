@@ -134,6 +134,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2068/).
 <!-- /illustration:bof2-secret-68-025 -->
 
+<!-- illustration:bof2-pu2014-48489-03-japanese -->
+![リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort).](https://stat.ameba.jp/user_images/20140927/08/pu2014/68/f1/p/o0360024013079519867.png)
+
+*リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記07\_真犯人確保). [Source](https://ameblo.jp/pu2014/entry-11930848489.html).
+<!-- /illustration:bof2-pu2014-48489-03-japanese -->
+
 <!-- illustration:bof2-secret-31-042 -->
 ![The mill room in the castle of the frogs, スイマー城 (SimaFort). Money is hidden in the wall.](https://lparchive.org/Breath-of-Fire-II/Update%2031/26-Breath_of_Fire_II_%28USA%29019.png)
 
@@ -260,6 +268,14 @@ Several fights end by themselves. ゲームの里 used cheats to win them all th
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
 <!-- /illustration:bof2-erio-01-31-japanese -->
 
+<!-- illustration:bof2-pu2014-62053-04-japanese -->
+![ティガ (Tiga) leaps at リュウ (Ryu), who has to fight him alone and cannot win.](https://stat.ameba.jp/user_images/20141008/21/pu2014/6c/50/p/o0360024013091783916.png)
+
+*ティガ (Tiga) leaps at リュウ (Ryu), who has to fight him alone and cannot win.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
+<!-- /illustration:bof2-pu2014-62053-04-japanese -->
+
 | Fight | How it normally ends | What the cheat showed |
 | --- | --- | --- |
 | Gunhead (ガンヘッド) in childhood | The father arrives and defeats it | It has 50 HP, but normal attacks never bring it down. Attacks that ignore defense do |
@@ -286,5 +302,55 @@ The author of たくよのプリティー日記 finished the game in 2021 and li
 - The last team was リュウ (Ryu), ランド (Rand) with earth and holy, リンプー (Katt) with dark and water, and ステン (Sten) with fire and wind.
 
 Source: [ブレスオブファイア2をクリア](https://takuyo.blog.jp/archives/11545971.html).
+
+## [22367] Rare drops, as one Japanese player got them
+
+pu2014 went for the rare drops on a second playthrough of the Game Boy Advance version. These are that player's ways, and we have not tried them. The chances are in the [monster lists](monsters-strong.md).
+
+<!-- illustration:bof2-pu2014-73743-05-japanese -->
+![リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.](https://stat.ameba.jp/user_images/20141015/22/pu2014/7c/d1/p/o0360024013099224718.png)
+
+*リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-05-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-07-japanese -->
+![リュウ (Ryu) gets the デモニックナイフ (DemonDR) in the 盗人の墓 (Thieves' Tomb), from an アンデッドシーフ (Sheef).](https://stat.ameba.jp/user_images/20141015/22/pu2014/c4/48/p/o0360024013099224719.png)
+
+*リュウ (Ryu) gets the デモニックナイフ (DemonDR) in the 盗人の墓 (Thieves' Tomb), from an アンデッドシーフ (Sheef).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-07-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-01-japanese -->
+![リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).](https://stat.ameba.jp/user_images/20141015/22/pu2014/cb/51/p/o0360024013099221470.png)
+
+*リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-01-japanese -->
+
+<!-- illustration:bof2-pu2014-91589-09-japanese -->
+![リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).](https://stat.ameba.jp/user_images/20141012/00/pu2014/a6/c9/p/o0360024013095015870.png)
+
+*リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-09-japanese -->
+
+| Item | From | Where | What worked |
+| --- | --- | --- | --- |
+| ノートゥング (NoTwinRP) | ラグナライダー (N.Rider) | Island with the lone weapon shop | カイザードラゴン (G.Drgn) or ド・ブンバ・ラ (Boombada). Sometimes two appear |
+| デモニックナイフ (DemonDR) | アンデッドシーフ (Sheef) | 盗人の墓 (Thieves' Tomb) | キリエ (Angel) from the ノートゥング (NoTwinRP), which goes in the first place of the bag |
+| ナインテイル (9-TailWP) | ゾディアック (Zodiac) | 無限の塔 (Infinity) | It is weak to thunder. The こうていのけん (EmpireSD) with ギガート (Atk Up) is good. The safe way is カイザードラゴン in the formation キープライフ, while the others defend |
+| にゃんにゃんぼう (MeowST) | カロン (Carm) | First map of the lower 無限の塔, near a healing spring | スターブリンガー (StarrSD) with ギガート, one at a time |
+| しのびしょうぞく (NinjaML) | ドラグーン (Dragoon) | The same map | ライダトンファ (ThndrST) and バルハラー (Bolt X) |
+| マンモのけがわ (MamothCL) | ビッグハンド (BigHand) | Upper 無限の塔 | The ワースリング (WorthRG) |
+| ホーリープレート (SacredSH) | グミオウ (K.Sludge) | Island north of ウインディア (Windia) | カイザードラゴン together with any attack on all enemies |
+| ひかりのうでわ (ShinyBR) | チョールキン (Chorking) | The same island | ライダトンファ |
+| ぎんのティアラ (SilverHT) | ハバルク (Babaruku) | The boss fight | It took 20 fights |
+
+The lone island can be reached with the flying town. In the Game Boy Advance version the whale can land there too, pu2014 writes. ([diary part 17](https://ameblo.jp/pu2014/entry-11937791589.html), [diary part 18](https://ameblo.jp/pu2014/entry-11939573743.html))
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

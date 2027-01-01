@@ -212,4 +212,12 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2081/).
 <!-- /illustration:bof2-gif-claris -->
 
+<!-- illustration:bof2-pu2014-70404-00-japanese -->
+![ハバルク (Habaruku) tells クラリス to go as well. ティガ (Tiga) lies on the floor of the church in エブライ (Evrai).](https://stat.ameba.jp/user_images/20141011/10/pu2014/5d/65/p/o0360024013094223296.png)
+
+*ハバルク (Habaruku) tells クラリス to go as well. ティガ (Tiga) lies on the floor of the church in エブライ (Evrai).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
+<!-- /illustration:bof2-pu2014-70404-00-japanese -->
+
 [Introduction](../index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)
