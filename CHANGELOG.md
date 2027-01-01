@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.149 - 2027-01-01
+
+- Added English pictures to seven more sections that had only Japanese ones: staffs, healing items, items for battle and key items in Breath of Fire II, the first values of the characters in III, and combos in IV.
+
 ## 0.3.148 - 2027-01-01
 
 - Added English pictures to five more sections of Breath of Fire I that had only Japanese ones: the shops from Auria to Gant, knives, helmets, key items and ailments.

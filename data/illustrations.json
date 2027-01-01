@@ -65642,6 +65642,33 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-gear-memoryitems-in-21334-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21334",
+    "title": "Items in the memory of the tree",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2062/56-Breath_of_Fire_II_%28USA%29049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2062/",
+    "width": 512,
+    "height": 448,
+    "alt": "A child in the memory of the tree sells Fire Spice, Shaved Ice and Thunder Rod. All three are for battle.",
+    "caption": "A child in the memory of the tree sells Fire Spice, Shaved Ice and Thunder Rod. All three are for battle.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "Items in the memory of the tree"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-nintendo-item-shop-in-21341-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/shops.md",
@@ -74571,6 +74598,63 @@
       "ガーランド"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof3-journey-nina-status-in-31102-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31102",
+    "title": "Nina's equipment",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/1-SLUS_004.22_07012013_110050_0422.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "The equipment screen of Nina at level 5. She wears the Soul Gem, which brings her back when she is knocked out.",
+    "caption": "The equipment screen of Nina at level 5. She wears the Soul Gem, which brings her back when she is knocked out.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "Nina",
+      "Equipment screen",
+      "Soul Gem"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-journey-momo-status-in-31102-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31102",
+    "title": "Momo's equipment",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2009/1-SLUS_004.22_07012013_191234_0898.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2009/",
+    "width": 512,
+    "height": 384,
+    "alt": "The equipment screen of Momo at level 10. She already wears the Crepe Cape here.",
+    "caption": "The equipment screen of Momo at level 10. She already wears the Crepe Cape here.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "Momo",
+      "Equipment screen"
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-capcom25-camp",
@@ -143977,7 +144061,8 @@
     "subjects": [
       "ろっかくぼう"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-shop-coursair-staff"
   },
   {
     "gameId": "bof2",
@@ -144005,6 +144090,33 @@
       "どくけし"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-find-22-034-in-21331-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21331",
+    "title": "Chest with the Panacea",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2022/25-Breath_of_Fire_II_%28USA%29019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
+    "width": 512,
+    "height": 448,
+    "alt": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "caption": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest with the Panacea"
+    ],
+    "language": "english"
   },
   {
     "gameId": "bof2",
@@ -144059,6 +144171,35 @@
       "おうけのゆびわ"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-journey-whalebell-in-21336-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21336",
+    "title": "The Whale Bell",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2044/",
+    "width": 512,
+    "height": 448,
+    "alt": "The old man gives the Whale Bell to the party in his cave.",
+    "caption": "The old man gives the Whale Bell to the party in his cave.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "Malliol",
+      "Ryu",
+      "Grandpa"
+    ],
+    "language": "english"
   },
   {
     "gameId": "bof2",
@@ -144746,6 +144887,35 @@
       "にゃんにゃんぼう"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-shop-coursair-staff",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21313",
+    "title": "Weapon shop of Coursair",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2007/47-Breath_of_Fire_II_%28USA%29042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2007/",
+    "width": 512,
+    "height": 448,
+    "alt": "The weapon shop in Coursair sells the HexadST for 250 Z. This translation calls it Hexa Staff.",
+    "caption": "The weapon shop in Coursair sells the HexadST for 250 Z. This translation calls it Hexa Staff.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "shops"
+    ],
+    "subjects": [
+      "HexadST",
+      "Coursair"
+    ],
+    "language": "english",
+    "scene": "bof2-shop-coursair-staff"
   },
   {
     "gameId": "bof2",
@@ -145791,6 +145961,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof4-lp-burn-combo-in-41281-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41281",
+    "title": "Fire magic starts a combo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/25-Breath_of_Fire_IV_00304.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fire magic hits an enemy in the South Desert. The combo counter reads 1 hit, with 105 damage and a fire mark.",
+    "caption": "Fire magic hits an enemy in the South Desert. The combo counter reads 1 hit, with 105 damage and a fire mark.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "technical"
+    ],
+    "subjects": [
+      "Fire magic",
+      "Combo"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof4",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -145924,6 +146122,37 @@
       "アースラ"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-trean-in-41286-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41286",
+    "title": "Trean",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/8-Breath_of_Fire_IV_02057.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "Six Treans against Ryu, Nina and Cray in the abandoned village.",
+    "caption": "Six Treans against Ryu, Nina and Cray in the abandoned village.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Trean",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Abandoned village"
+    ],
+    "language": "english"
   },
   {
     "gameId": "bof4",

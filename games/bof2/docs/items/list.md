@@ -20,6 +20,14 @@ Contents: [healing](#21331), [food](#21332), [items that raise a value](#21333),
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
 <!-- /illustration:bof2-erio-18-20-in-21331-japanese -->
 
+<!-- illustration:bof2-find-22-034-in-21331-english -->
+![The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).](https://lparchive.org/Breath-of-Fire-II/Update%2022/25-Breath_of_Fire_II_%28USA%29019.png)
+
+*The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2022/).
+<!-- /illustration:bof2-find-22-034-in-21331-english -->
+
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |
 | やくそう | Herb | 8 | 4 | 40 HP for one member | Shop in モトの町 (HomeTown), and elsewhere. Found in ゲイト村 (Gate), and elsewhere |
@@ -114,6 +122,14 @@ Shops sell the cheap ones for 100 each.
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
 <!-- /illustration:bof2-gear-firerock -->
 
+<!-- illustration:bof2-gear-memoryitems-in-21334-english -->
+![A child in the memory of the tree sells Fire Spice, Shaved Ice and Thunder Rod. All three are for battle.](https://lparchive.org/Breath-of-Fire-II/Update%2062/56-Breath_of_Fire_II_%28USA%29049.png)
+
+*A child in the memory of the tree sells Fire Spice, Shaved Ice and Thunder Rod. All three are for battle.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2062/).
+<!-- /illustration:bof2-gear-memoryitems-in-21334-english -->
+
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |
 | ファイアスパイス | F.Spice | 100 | 50 | Fire on all enemies, like パダーマ (Flame) | Shop in ガンツ (Guntz), and elsewhere. Found in 共同体 (TownShip) |
@@ -164,6 +180,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話). [Source](https://eriomura.com/blog/5455).
 <!-- /illustration:bof2-erio-13-01-japanese -->
+
+<!-- illustration:bof2-journey-whalebell-in-21336-english -->
+![The old man gives the Whale Bell to the party in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
+
+*The old man gives the Whale Bell to the party in his cave.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
+<!-- /illustration:bof2-journey-whalebell-in-21336-english -->
 
 | Japanese | English | What it is for |
 | --- | --- | --- |

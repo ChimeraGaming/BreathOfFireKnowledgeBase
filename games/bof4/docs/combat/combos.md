@@ -14,6 +14,14 @@ plaught-armor locates round combo state at RAM `0x8011DF30`: hit count is u8 at 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html).
 <!-- /illustration:bof4-pu2014-59022-02-japanese -->
 
+<!-- illustration:bof4-lp-burn-combo-in-41281-english -->
+![Fire magic hits an enemy in the South Desert. The combo counter reads 1 hit, with 105 damage and a fire mark.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/25-Breath_of_Fire_IV_00304.jpg)
+
+*Fire magic hits an enemy in the South Desert. The combo counter reads 1 hit, with 105 damage and a fire mark.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-lp-burn-combo-in-41281-english -->
+
 The documented `0x801CE208` routine increments counters for the bits set in the skill's u16 combo/type mask at skill-record `+8`. This is not interchangeable with the separate primary element byte `+6`. `0x801D802C` chooses a combo level from the relevant counters minus one, and the documented power path at `0x801D4620` scales by `(100 + 20 * level)` percent. A repeated-type effect need not substitute a different spell ID. [Battle notes, Magic combos][battle]; [in-a-row note][row]; [skill-record distinctions][skills].
 
 When the chain breaks, `0x801CE2B0` resets combo state. Round end at `0x801D11C8` clears counters and updates the master records for most hits at `0x8011B694` and most damage at `0x8011B734`. Those records use different widths, u8 and u32 respectively. [Original routine locators in the US notes][battle].
@@ -155,6 +163,14 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_11\_�
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
 <!-- /illustration:bof4-pu2014-22389-03-japanese -->
+
+<!-- illustration:bof4-journey-trean-in-41286-english -->
+![Six Treans against Ryu, Nina and Cray in the abandoned village.](https://lparchive.org/Breath-of-Fire-IV/Update%2039/8-Breath_of_Fire_IV_02057.jpg)
+
+*Six Treans against Ryu, Nina and Cray in the abandoned village.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
+<!-- /illustration:bof4-journey-trean-in-41286-english -->
 
 | Enemy | Turn | ニーナ (Nina) | アースラ (Ursula) | サイアス (Scias) |
 | --- | --- | --- | --- | --- |

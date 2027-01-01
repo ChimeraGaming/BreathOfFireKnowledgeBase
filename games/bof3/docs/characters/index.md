@@ -79,6 +79,22 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 7日目 「スタリオンは星に帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/762/).
 <!-- /illustration:bof3-gap-l6-5-japanese -->
 
+<!-- illustration:bof3-journey-nina-status-in-31102-english -->
+![The equipment screen of Nina at level 5. She wears the Soul Gem, which brings her back when she is knocked out.](https://lparchive.org/Breath-of-Fire-III/Update%2008/1-SLUS_004.22_07012013_110050_0422.png)
+
+*The equipment screen of Nina at level 5. She wears the Soul Gem, which brings her back when she is knocked out.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
+<!-- /illustration:bof3-journey-nina-status-in-31102-english -->
+
+<!-- illustration:bof3-journey-momo-status-in-31102-english -->
+![The equipment screen of Momo at level 10. She already wears the Crepe Cape here.](https://lparchive.org/Breath-of-Fire-III/Update%2009/1-SLUS_004.22_07012013_191234_0898.png)
+
+*The equipment screen of Momo at level 10. She already wears the Crepe Cape here.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2009/).
+<!-- /illustration:bof3-journey-momo-status-in-31102-english -->
+
 | Character | Template level | HP | AP | Pwr | Def | Agl | Int |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Ryu | 1 | 20 | 11 | 12 | 10 | 8 | 10 |

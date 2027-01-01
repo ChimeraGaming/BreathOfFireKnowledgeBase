@@ -109,6 +109,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
 <!-- /illustration:bof2-pu2014-91589-10-japanese -->
 
+<!-- illustration:bof2-shop-coursair-staff -->
+![The weapon shop in Coursair sells the HexadST for 250 Z. This translation calls it Hexa Staff.](https://lparchive.org/Breath-of-Fire-II/Update%2007/47-Breath_of_Fire_II_%28USA%29042.png)
+
+*The weapon shop in Coursair sells the HexadST for 250 Z. This translation calls it Hexa Staff.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2007/).
+<!-- /illustration:bof2-shop-coursair-staff -->
+
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | きのぼう | TreeST | 4 |  | 25 |  | Ryu, Katt | Found in ウインディア (Windia) |
