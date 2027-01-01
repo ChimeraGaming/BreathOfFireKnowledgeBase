@@ -2033,6 +2033,34 @@
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m24258131-n2-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12306",
+    "title": "The party is beaten",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/1/a/1aad8730.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/24258131.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) has lost against ブリーブ (Frog) in the castle of カンタベル (Camlon). パーティーは ぜんめつした means that the party was wiped out.",
+    "caption": "リュウ (Ryu) has lost against ブリーブ (Frog) in the castle of カンタベル (Camlon). パーティーは ぜんめつした means that the party was wiped out.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ).",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ",
+      "ブリーブ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
     "id": "bof1-diary-m24258131-5-japanese",
     "file": "games/bof1/docs/playing/index.md",
     "section": "12306",
@@ -2173,6 +2201,34 @@
     ],
     "language": "japanese",
     "scene": "bof1-boss-frog"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m24258131-n5-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11211",
+    "title": "The reward for ブリーブ (Frog)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/6/9/69be1693.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/24258131.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).",
+    "caption": "リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ブリーブ"
+    ],
+    "language": "japanese"
   },
   {
     "gameId": "bof1",
@@ -4712,6 +4768,33 @@
     "scene": "bof1-boss-tyr-true"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21777396-n4-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12411",
+    "title": "The dragon in the dream of リュウ (Ryu)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/5/0/5074a503.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21777396.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "A dragon speaks to リュウ (Ryu), called ムニエル here, in his sleep and tells the warrior of the dragon to wake up.",
+    "caption": "A dragon speaks to リュウ (Ryu), called ムニエル here, in his sleep and tells the warrior of the dragon to wake up.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-wake-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -4826,6 +4909,33 @@
     ],
     "language": "english",
     "scene": "bof1-journey-fire"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21777396-n19-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12411",
+    "title": "The elder speaks of the りゅうのちから",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/1/d/1d1af877.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21777396.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The elder says that the people of the village forgot the りゅうのちから, the power of the dragon, long ago.",
+    "caption": "The elder says that the people of the village forgot the りゅうのちから, the power of the dragon, long ago.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "りゅうのちから"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-stone-japanese",
@@ -4943,6 +5053,33 @@
     "scene": "bof1-journey-captured"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21803473-n3-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12411",
+    "title": "ジュダス (Jade) meets セイラ (Sara)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/3/7/3779d1f6.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21803473.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her.",
+    "caption": "ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ジュダス"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-jade-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -5001,6 +5138,33 @@
     "scene": "bof1-journey-jade"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21803473-n5-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12411",
+    "title": "ジュダス (Jade) speaks of the めがみのかぎ",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/6/1/61de89dc.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21803473.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "ジュダス (Jade) tells セイラ (Sara) that the 黒竜族 (Dark Dragons) have a めがみのかぎ, a key of the goddess.",
+    "caption": "ジュダス (Jade) tells セイラ (Sara) that the 黒竜族 (Dark Dragons) have a めがみのかぎ, a key of the goddess.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "めがみのかぎ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-legend-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -5055,6 +5219,85 @@
     ],
     "language": "english",
     "scene": "bof1-journey-legend"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21803473-n7-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12411",
+    "title": "The war of the two dragon clans in the legend",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/2/e/2e83c16d.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21803473.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The legend tells how はくりゅうぞく (Light Dragons) and こくりゅうぞく (Dark Dragons) fought each other as huge dragons over one goddess.",
+    "caption": "The legend tells how はくりゅうぞく (Light Dragons) and こくりゅうぞく (Dark Dragons) fought each other as huge dragons over one goddess.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "白竜族"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21803473-n9-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12411",
+    "title": "The end of the legend",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/f/3/f3024927.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21803473.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The legend ends with the はくりゅうぞく (Light Dragons), who sealed the power of the dragon themselves because it was too strong.",
+    "caption": "The legend ends with the はくりゅうぞく (Light Dragons), who sealed the power of the dragon themselves because it was too strong.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "白竜族"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21803473-n10-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12412",
+    "title": "The villagers are no longer stone",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/0/f/0f99b090.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21803473.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The villagers of ドラグニール (Drogen) are no longer stone and ask what has become of セイラ (Sara).",
+    "caption": "The villagers of ドラグニール (Drogen) are no longer stone and ask what has become of セイラ (Sara).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ドラグニール"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-money-japanese",
@@ -40910,6 +41153,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21777396-n9-japanese",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "リュウ (Ryu) finds the スタミナのもと (V.Ptn)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/e/1/e1081fa3.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21777396.html",
+    "width": 360,
+    "height": 203,
+    "alt": "リュウ (Ryu) takes the スタミナのもと (V.Ptn) from the burning dresser in his room in ドラグニール (Drogen).",
+    "caption": "リュウ (Ryu) takes the スタミナのもと (V.Ptn) from the burning dresser in his room in ドラグニール (Drogen).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "スタミナのもと"
+    ],
+    "language": "japanese",
+    "scene": "bof1-find-01-016"
+  },
+  {
     "id": "bof1-find-01-016",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/treasure.md",
@@ -40934,7 +41206,8 @@
     "subjects": [
       "V.Ptn"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-find-01-016"
   },
   {
     "gameId": "bof1",
@@ -141573,6 +141846,114 @@
     "subjects": [
       "リュウ",
       "ナイトロード"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m22151754-n5-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12301",
+    "title": "The item command in the menu",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/8/2/8249a944.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/22151754.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The command 道 with 使, 説, 替 and 捨: use, explain, move and throw away. The bag holds やくそう (Herb) and どくけし (Antdt).",
+    "caption": "The command 道 with 使, 説, 替 and 捨: use, explain, move and throw away. The bag holds やくそう (Herb) and どくけし (Antdt).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど).",
+    "topics": [
+      "menus",
+      "items"
+    ],
+    "subjects": [
+      "道"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21777396-n3-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12301",
+    "title": "The settings of the Japanese version",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/6/9/69d5f7d4.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21777396.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The settings: message speed, stereo or mono sound, and the buttons. A confirms, B cancels, and Y, X, L and R have no command yet.",
+    "caption": "The settings: message speed, stereo or mono sound, and the buttons. A confirms, B cancels, and Y, X, L and R have no command yet.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始).",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "設定"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m22151754-n0-japanese",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12321",
+    "title": "The values of リュウ (Ryu) at level 5",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/9/f/9f4566c3.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/22151754.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23.",
+    "caption": "The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど).",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m22151754-n7-japanese",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12323",
+    "title": "どくけし (Antdt) against poison",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/0/c/0cf7ae4e.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/22151754.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) uses a どくけし (Antdt) in the menu, and the poison leaves his body.",
+    "caption": "リュウ (Ryu) uses a どくけし (Antdt) in the menu, and the poison leaves his body.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど).",
+    "topics": [
+      "menus",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "どくけし"
     ],
     "language": "japanese"
   }

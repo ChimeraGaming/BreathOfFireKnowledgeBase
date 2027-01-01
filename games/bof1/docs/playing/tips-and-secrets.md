@@ -10,6 +10,14 @@ Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks
 
 The highest level is 99. HP and AP stop at 999, every other value at 255.
 
+<!-- illustration:bof1-diary-m22151754-n0-japanese -->
+![The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23.](https://livedoor.blogimg.jp/muuniel/imgs/9/f/9f4566c3.jpg)
+
+*The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
+<!-- /illustration:bof1-diary-m22151754-n0-japanese -->
+
 | Value | How it is made | What it does |
 | --- | --- | --- |
 | 攻撃力 (Attack) | 強さ + equipment | Damage of direct attacks |
@@ -38,6 +46,14 @@ Source: [ステータスと戦闘について](https://way78.com/sfc/1993/bof1/b
 Source: [ステータスと戦闘について](https://way78.com/sfc/1993/bof1/battle.html).
 
 ## [12323] Ailments
+
+<!-- illustration:bof1-diary-m22151754-n7-japanese -->
+![リュウ (Ryu) uses a どくけし (Antdt) in the menu, and the poison leaves his body.](https://livedoor.blogimg.jp/muuniel/imgs/0/c/0cf7ae4e.jpg)
+
+*リュウ (Ryu) uses a どくけし (Antdt) in the menu, and the poison leaves his body.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
+<!-- /illustration:bof1-diary-m22151754-n7-japanese -->
 
 | Ailment | What it does |
 | --- | --- |

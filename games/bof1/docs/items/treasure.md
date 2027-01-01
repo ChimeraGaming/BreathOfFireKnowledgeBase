@@ -10,6 +10,14 @@ Contents: [Drogen to アウラの洞窟](#11383), [Romero to Tuntar](#11384), [T
 
 The castle of ウインディア (Winlan) has six chests behind a locked door, so come back with ダンク (Karn).
 
+<!-- illustration:bof1-diary-m21777396-n9-japanese -->
+![リュウ (Ryu) takes the スタミナのもと (V.Ptn) from the burning dresser in his room in ドラグニール (Drogen).](https://livedoor.blogimg.jp/muuniel/imgs/e/1/e1081fa3.jpg)
+
+*リュウ (Ryu) takes the スタミナのもと (V.Ptn) from the burning dresser in his room in ドラグニール (Drogen).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始). [Source](https://muuniel.livedoor.blog/archives/21777396.html).
+<!-- /illustration:bof1-diary-m21777396-n9-japanese -->
+
 <!-- illustration:bof1-find-01-016 -->
 ![Ryu takes the V.Ptn from the burning dresser in his room in Drogen.](https://lparchive.org/Breath-of-Fire/Update%2001/13-010.png)
 

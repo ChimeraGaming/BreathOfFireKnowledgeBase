@@ -4,6 +4,22 @@ Nintendo published a Japanese [electronic manual](https://www.nintendo.co.jp/dat
 
 ## [12301] Command menu
 
+<!-- illustration:bof1-diary-m22151754-n5-japanese -->
+![The command 道 with 使, 説, 替 and 捨: use, explain, move and throw away. The bag holds やくそう (Herb) and どくけし (Antdt).](https://livedoor.blogimg.jp/muuniel/imgs/8/2/8249a944.jpg)
+
+*The command 道 with 使, 説, 替 and 捨: use, explain, move and throw away. The bag holds やくそう (Herb) and どくけし (Antdt).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
+<!-- /illustration:bof1-diary-m22151754-n5-japanese -->
+
+<!-- illustration:bof1-diary-m21777396-n3-japanese -->
+![The settings: message speed, stereo or mono sound, and the buttons. A confirms, B cancels, and Y, X, L and R have no command yet.](https://livedoor.blogimg.jp/muuniel/imgs/6/9/69d5f7d4.jpg)
+
+*The settings: message speed, stereo or mono sound, and the buttons. A confirms, B cancels, and Y, X, L and R have no command yet.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始). [Source](https://muuniel.livedoor.blog/archives/21777396.html).
+<!-- /illustration:bof1-diary-m21777396-n3-japanese -->
+
 | Command | What it does |
 | --- | --- |
 | 道 | Use, explain, move or throw away items. Important items cannot be thrown away. |
@@ -146,6 +162,14 @@ European Wii U Virtual Console version, which is the US version of the game. Cap
 | デルダン | Leaves a dungeon. |
 
 ## [12306] Towns and saving
+
+<!-- illustration:bof1-diary-m24258131-n2-japanese -->
+![リュウ (Ryu) has lost against ブリーブ (Frog) in the castle of カンタベル (Camlon). パーティーは ぜんめつした means that the party was wiped out.](https://livedoor.blogimg.jp/muuniel/imgs/1/a/1aad8730.jpg)
+
+*リュウ (Ryu) has lost against ブリーブ (Frog) in the castle of カンタベル (Camlon). パーティーは ぜんめつした means that the party was wiped out.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ). [Source](https://muuniel.livedoor.blog/archives/24258131.html).
+<!-- /illustration:bof1-diary-m24258131-n2-japanese -->
 
 <!-- illustration:bof1-diary-m24258131-5-japanese -->
 ![After a lost fight リュウ (Ryu) is back in a dragon shrine. The voice tells him not to push himself until everyone falls.](https://livedoor.blogimg.jp/muuniel/imgs/5/7/57ca96f0.jpg)

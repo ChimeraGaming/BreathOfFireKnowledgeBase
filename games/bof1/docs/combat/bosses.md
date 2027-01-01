@@ -26,6 +26,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
 <!-- /illustration:bof1-poppo-boss-frog -->
 
+<!-- illustration:bof1-diary-m24258131-n5-japanese -->
+![リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/6/9/69be1693.jpg)
+
+*リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ). [Source](https://muuniel.livedoor.blog/archives/24258131.html).
+<!-- /illustration:bof1-diary-m24258131-n5-japanese -->
+
 <!-- illustration:bof1-diary-m24258131-1-japanese -->
 ![ブリーブ (Frog) hits リュウ (Ryu) for 6 damage in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/5/e/5e0869fe.jpg)
 

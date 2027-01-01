@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.127 - 2027-01-01
+
+- Added 14 Japanese pictures to Breath of Fire: the burning village, the legend of the goddess, the menus and the values of Ryu.
+- Added the end of the legend, where the Light Dragons seal their own power.
+
 ## 0.3.126 - 2027-01-01
 
 - Added 15 Japanese pictures to Breath of Fire, most of them from Karma and the rescue of Nina, and told how her fight against the Wizard ends.

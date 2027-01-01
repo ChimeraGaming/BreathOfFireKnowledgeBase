@@ -6,6 +6,14 @@ The first part of the game, place by place. The Japanese pictures are from the S
 
 Ryu wakes up in a burning house. His village belongs to the 白竜族 (Light Dragons), and the 黒竜族 (Dark Dragons) of ゾーゴン (Zog) have set it on fire.
 
+<!-- illustration:bof1-diary-m21777396-n4-japanese -->
+![A dragon speaks to リュウ (Ryu), called ムニエル here, in his sleep and tells the warrior of the dragon to wake up.](https://livedoor.blogimg.jp/muuniel/imgs/5/0/5074a503.jpg)
+
+*A dragon speaks to リュウ (Ryu), called ムニエル here, in his sleep and tells the warrior of the dragon to wake up.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始). [Source](https://muuniel.livedoor.blog/archives/21777396.html).
+<!-- /illustration:bof1-diary-m21777396-n4-japanese -->
+
 <!-- illustration:bof1-journey-wake-japanese -->
 ![おばば tells Ryu to get up. The whole village is on fire.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/ed0b444edaa6ff8eb919803bdca3ada9.png)
 
@@ -37,6 +45,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
 <!-- /illustration:bof1-journey-fire -->
+
+<!-- illustration:bof1-diary-m21777396-n19-japanese -->
+![The elder says that the people of the village forgot the りゅうのちから, the power of the dragon, long ago.](https://livedoor.blogimg.jp/muuniel/imgs/1/d/1d1af877.jpg)
+
+*The elder says that the people of the village forgot the りゅうのちから, the power of the dragon, long ago.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレス オブ ファイア 竜の戦士 プレイ日記 #1 〜いきなりゲーム開始). [Source](https://muuniel.livedoor.blog/archives/21777396.html).
+<!-- /illustration:bof1-diary-m21777396-n19-japanese -->
 
 <!-- illustration:bof1-journey-stone-japanese -->
 ![セイラ (Sara) turns the villagers to stone to protect them.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c71122e6f04bcf2ea4a0e8fe0599570e.png)
@@ -70,6 +86,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
 <!-- /illustration:bof1-journey-captured -->
 
+<!-- illustration:bof1-diary-m21803473-n3-japanese -->
+![ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her.](https://livedoor.blogimg.jp/muuniel/imgs/3/7/3779d1f6.jpg)
+
+*ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村). [Source](https://muuniel.livedoor.blog/archives/21803473.html).
+<!-- /illustration:bof1-diary-m21803473-n3-japanese -->
+
 <!-- illustration:bof1-journey-jade-japanese -->
 ![The fire of セイラ (Sara) does nothing to ジュダス (Jade).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/19c6c946177b3897afeada19e35e4012.png)
 
@@ -85,6 +109,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
 <!-- /illustration:bof1-journey-jade -->
+
+<!-- illustration:bof1-diary-m21803473-n5-japanese -->
+![ジュダス (Jade) tells セイラ (Sara) that the 黒竜族 (Dark Dragons) have a めがみのかぎ, a key of the goddess.](https://livedoor.blogimg.jp/muuniel/imgs/6/1/61de89dc.jpg)
+
+*ジュダス (Jade) tells セイラ (Sara) that the 黒竜族 (Dark Dragons) have a めがみのかぎ, a key of the goddess.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村). [Source](https://muuniel.livedoor.blog/archives/21803473.html).
+<!-- /illustration:bof1-diary-m21803473-n5-japanese -->
 
 <!-- illustration:bof1-journey-legend-japanese -->
 ![The legend of the goddess ミリア (Tyr) appears over the burning village.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/d9e9c1f6703551f63de58505a93e45cc.png)
@@ -102,11 +134,35 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
 <!-- /illustration:bof1-journey-legend -->
 
-おばば, an old woman with magic, helps Ryu out of the house. His sister セイラ (Sara) turns everyone to stone so that the fire and the soldiers cannot hurt them. Then she lets herself be caught and fights ジュダス (Jade), but he is far too strong. Next the game tells the legend of the goddess ミリア (Tyr). Two dragon clans fought over her until a dragon warrior and seven companions locked her away with six keys. [diary part 1](https://studiopoppo.jp/poppoblog/game-play/52832/), [playthrough part 1](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- illustration:bof1-diary-m21803473-n7-japanese -->
+![The legend tells how はくりゅうぞく (Light Dragons) and こくりゅうぞく (Dark Dragons) fought each other as huge dragons over one goddess.](https://livedoor.blogimg.jp/muuniel/imgs/2/e/2e83c16d.jpg)
+
+*The legend tells how はくりゅうぞく (Light Dragons) and こくりゅうぞく (Dark Dragons) fought each other as huge dragons over one goddess.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村). [Source](https://muuniel.livedoor.blog/archives/21803473.html).
+<!-- /illustration:bof1-diary-m21803473-n7-japanese -->
+
+<!-- illustration:bof1-diary-m21803473-n9-japanese -->
+![The legend ends with the はくりゅうぞく (Light Dragons), who sealed the power of the dragon themselves because it was too strong.](https://livedoor.blogimg.jp/muuniel/imgs/f/3/f3024927.jpg)
+
+*The legend ends with the はくりゅうぞく (Light Dragons), who sealed the power of the dragon themselves because it was too strong.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村). [Source](https://muuniel.livedoor.blog/archives/21803473.html).
+<!-- /illustration:bof1-diary-m21803473-n9-japanese -->
+
+おばば, an old woman with magic, helps Ryu out of the house. His sister セイラ (Sara) turns everyone to stone so that the fire and the soldiers cannot hurt them. Then she lets herself be caught and fights ジュダス (Jade), but he is far too strong. Next the game tells the legend of the goddess ミリア (Tyr). Two dragon clans fought over her until a dragon warrior and seven companions locked her away with six keys. Afterwards the 白竜族 sealed their own power, so that it would not happen again. [diary part 1](https://studiopoppo.jp/poppoblog/game-play/52832/), [motley notes part 2](https://muuniel.livedoor.blog/archives/21803473.html), [playthrough part 1](https://lparchive.org/Breath-of-Fire/Update%2001/).
 
 ## [12412] Ryu sets out
 
 The villagers turn back from stone. Ryu leaves with 300 ゼニー (GP) to fight the Dark Dragons.
+
+<!-- illustration:bof1-diary-m21803473-n10-japanese -->
+![The villagers of ドラグニール (Drogen) are no longer stone and ask what has become of セイラ (Sara).](https://livedoor.blogimg.jp/muuniel/imgs/0/f/0f99b090.jpg)
+
+*The villagers of ドラグニール (Drogen) are no longer stone and ask what has become of セイラ (Sara).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村). [Source](https://muuniel.livedoor.blog/archives/21803473.html).
+<!-- /illustration:bof1-diary-m21803473-n10-japanese -->
 
 <!-- illustration:bof1-journey-money-japanese -->
 ![Ryu takes 300 ゼニー from the chest of the elder.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/9305cce8a77c61320ce7f9f83f6d648e.png)
