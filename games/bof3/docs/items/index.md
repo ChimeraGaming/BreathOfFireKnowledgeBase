@@ -34,6 +34,14 @@ There are six equipment slots: weapon, shield, helmet, body armor and two access
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html).
 <!-- /illustration:bof3-gameplay-00935 -->
 
+<!-- illustration:bof3-labyrinth-final-blow -->
+![リュウ (Ryu) takes ファイナルブロー, a knuckle weapon, from a chest in the desert. ニーナ (Nina) and ペコロス (Peco) are with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674365)
+
+*リュウ (Ryu) takes ファイナルブロー, a knuckle weapon, from a chest in the desert. ニーナ (Nina) and ペコロス (Peco) are with him.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). [Source](https://labyrinthwalk.no-mania.com/Entry/842/).
+<!-- /illustration:bof3-labyrinth-final-blow -->
+
 The inspected Claymore row has Power `43` and weight `10`; Flare Sword has Power `38`, weight `4` and Fire element. Damage also depends on the target and attack. RRPG's Japanese weapon guide distinguishes Claymore's actual weight `10` from a displayed value of `8`. Display and applied values need separate release checks. Sources: [US rows][table-data], [RRPG weapons](https://rrpg.jp/breath_of_fire_3/weapon.html).
 
 Check the resulting statistics on the comparison screen. [Combat](../combat/index.md) explains Agility and EX turns; [characters](../characters/index.md) distinguishes base and current stats.

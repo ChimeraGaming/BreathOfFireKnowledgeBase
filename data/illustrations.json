@@ -3454,7 +3454,39 @@
       "Demonsbane",
       "Myria Station"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gameplay-00935"
+  },
+  {
+    "id": "bof3-labyrinth-final-blow",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/index.md",
+    "section": "31301",
+    "title": "ファイナルブロー from a chest",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674365",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/842/",
+    "width": 639,
+    "height": 467,
+    "alt": "リュウ (Ryu) takes ファイナルブロー, a knuckle weapon, from a chest in the desert. ニーナ (Nina) and ペコロス (Peco) are with him.",
+    "caption": "リュウ (Ryu) takes ファイナルブロー, a knuckle weapon, from a chest in the desert. ニーナ (Nina) and ペコロス (Peco) are with him.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment",
+      "locations"
+    ],
+    "subjects": [
+      "ファイナルブロー",
+      "Weapon",
+      "Treasure chest"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-00935"
   },
   {
     "gameId": "bof3",
@@ -4306,7 +4338,43 @@
       "Insector",
       "Dragnfly"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-rpgfan-insector-dragnfly"
+  },
+  {
+    "id": "bof3-labyrinth-piyochan",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31400",
+    "title": "Battle in the にわとり小屋",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173553",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 401,
+    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.",
+    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ピヨちゃん",
+      "マクニール",
+      "レイ",
+      "Rei",
+      "リュウ",
+      "Ryu",
+      "ティーポ",
+      "Teepo"
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-insector-dragnfly"
   },
   {
     "id": "bof3-rpgfan-gisshan-charyb-scylla",
@@ -5136,7 +5204,39 @@
       "Fou-Lu",
       "Kham"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-original-kham-battle"
+  },
+  {
+    "id": "bof4-pu2014-foulu-battle",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/index.md",
+    "section": "41200",
+    "title": "Battle with フォウル",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/15/pu2014/23/83/g/o0624035213836898334.gif",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12234159022.html",
+    "width": 624,
+    "height": 352,
+    "alt": "リュウ (Ryu) faces フォウル (Fou-Lu) alone. The source calls it the first battle, which ends after his エバーホワイト in the fifth turn.",
+    "caption": "リュウ (Ryu) faces フォウル (Fou-Lu) alone. The source calls it the first battle, which ends after his エバーホワイト in the fifth turn.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_08_第四章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "フォウル",
+      "Fou-Lu",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese",
+    "scene": "bof4-original-kham-battle"
   },
   {
     "id": "bof4-original-enemy-skill-learning",

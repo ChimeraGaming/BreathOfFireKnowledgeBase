@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.27 - 2027-01-01
+
+- Added Japanese partners for 3 more pictures: a weapon chest and a battle in III, and the battle with Fou-Lu in IV.
+
 ## 0.3.26 - 2027-01-01
 
 - Paired 5 more pictures in both languages: four in II and one in IV.

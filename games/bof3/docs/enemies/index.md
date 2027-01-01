@@ -58,6 +58,14 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷�
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-insector-dragnfly -->
 
+<!-- illustration:bof3-labyrinth-piyochan -->
+![レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173553)
+
+*レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.*
+
+Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-labyrinth-piyochan -->
+
 <!-- illustration:bof3-rpgfan-gisshan-charyb-scylla -->
 ![The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg)
 

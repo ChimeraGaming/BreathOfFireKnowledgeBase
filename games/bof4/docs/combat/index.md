@@ -10,6 +10,14 @@ This overview covers existing US PlayStation combo research. Further references 
 RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imagery. Delldongo and Tennee: guide. RPG Soluce: publication; Ikoula: hosting credit. Individual capturer unstated. [Source](https://www.rpgsoluce.com/soluces/ps1/bof4/cheminement/chapitre-1.htm).
 <!-- /illustration:bof4-original-kham-battle -->
 
+<!-- illustration:bof4-pu2014-foulu-battle -->
+![リュウ (Ryu) faces フォウル (Fou-Lu) alone. The source calls it the first battle, which ends after his エバーホワイト in the fifth turn.](https://stat.ameba.jp/user_images/20170103/15/pu2014/23/83/g/o0624035213836898334.gif)
+
+*リュウ (Ryu) faces フォウル (Fou-Lu) alone. The source calls it the first battle, which ends after his エバーホワイト in the fifth turn.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html).
+<!-- /illustration:bof4-pu2014-foulu-battle -->
+
 ## [41201] Combo connection thresholds
 
 Red Herring's [Success Rate note](https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Mechanics/Battle/Combos/Success%20Rate.md) includes annotated US battle-overlay instructions. It identifies these threshold constants:
