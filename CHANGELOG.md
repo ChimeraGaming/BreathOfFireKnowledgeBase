@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.107 - 2027-01-01
+
+- Added two pages with the treasure of Breath of Fire I: 344 finds in 52 places in Japanese and English, with 37 pictures.
+
 ## 0.3.106 - 2027-01-01
 
 - Added two pages with the treasure of Breath of Fire III: 261 finds in 60 places in Japanese and English, with 68 pictures.

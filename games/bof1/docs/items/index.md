@@ -22,6 +22,8 @@ Full lists in Japanese and English: [weapons](weapons.md), [armor and accessorie
 
 Contents: [packed words](#11301), [record lookup](#11302), [equipping](#11303), [shops](#11304), [containers](#11305), [hidden items](#11306), [existing options](#11307), [limits](#11308).
 
+What lies in chests, dressers and jars is listed by place for the [first half](treasure.md) and the [second half](treasure-2.md).
+
 ## [11301] An inventory entry is more than an item ID
 
 The inspected readers use little-endian two-byte words at WRAM $7E:5140 plus two times the bag slot. They separate the word as follows:

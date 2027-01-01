@@ -39922,6 +39922,1007 @@
     "language": "english"
   },
   {
+    "id": "bof1-find-01-016",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "V.Ptn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2001/13-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2001/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the V.Ptn from the burning dresser in his room in Drogen.",
+    "caption": "Ryu takes the V.Ptn from the burning dresser in his room in Drogen.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "V.Ptn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-02-043",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "BronzSD and Herb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/33-030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu at two chests in the basement of Camlon castle. They hold a BronzSD and a Herb.",
+    "caption": "Ryu at two chests in the basement of Camlon castle. They hold a BronzSD and a Herb.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "BronzSD and Herb"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-02-044",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "Gauntlet and Herb",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2002/34-031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2002/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu at two more chests on the other side. They hold a Gauntlet and a Herb.",
+    "caption": "Ryu at two more chests on the other side. They hold a Gauntlet and a Herb.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Gauntlet and Herb"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-03-008",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "S.Ptn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2003/8-006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2003/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the S.Ptn from the dresser in the inn of Nanai, where nobody is left.",
+    "caption": "Ryu takes the S.Ptn from the dresser in the inn of Nanai, where nobody is left.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "S.Ptn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-03-025",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "B.Stn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2003/20-018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2003/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes a B.Stn from a chest amid the lava under Nanai.",
+    "caption": "Ryu takes a B.Stn from a chest amid the lava under Nanai.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "B.Stn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-03-031",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "F.Stn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2003/24-022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2003/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the F.Stn from a chest deep under Nanai.",
+    "caption": "Ryu takes the F.Stn from a chest deep under Nanai.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "F.Stn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-53103-14",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "やくそう",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cdbf00788b4b50a6e666f49622dcf9df.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53103/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) takes a やくそう (Herb) from a chest in the castle of ウインディア (Winlan), her home.",
+    "caption": "ニーナ (Nina) takes a やくそう (Herb) from a chest in the castle of ウインディア (Winlan), her home.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "やくそう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-53241-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "つめたいいし",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/d901f28492e35c95f014559741f575b3.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53241/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) takes the つめたいいし (C.Stn) in アウラの洞窟. Two soldiers are with her.",
+    "caption": "ニーナ (Nina) takes the つめたいいし (C.Stn) in アウラの洞窟. Two soldiers are with her.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "つめたいいし"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-04-077",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11383",
+    "title": "I.Ore",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2004/44-040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2004/",
+    "width": 480,
+    "height": 320,
+    "alt": "Nina takes the I.Ore in the cave west of Winlan. Two soldiers follow her.",
+    "caption": "Nina takes the I.Ore in the cave west of Winlan. Two soldiers follow her.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "I.Ore"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-53460-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11384",
+    "title": "まほうのちず",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/af63ced80f435616823d9ff84db88ad0.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53460/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu finds the まほうのちず (Map) under a barrel below a house in ロメロ村 (Romero).",
+    "caption": "Ryu finds the まほうのちず (Map) under a barrel below a house in ロメロ村 (Romero).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "まほうのちず"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-06-041",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11384",
+    "title": "The boomerang of Karma",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2006/26-022.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2006/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu opens the chest in Karma. The セイバー (Rang) is called Foil in the English Game Boy Advance version.",
+    "caption": "Ryu opens the chest in Karma. The セイバー (Rang) is called Foil in the English Game Boy Advance version.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The boomerang of Karma"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-53528-16",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11384",
+    "title": "ほこらのかぎ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/ed325a861ff87558d6850e4c432b7945.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53528/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu takes the ほこらのかぎ (Key) below the chief's house in タタール村 (Tantar). ギリアム (Bo) and ニーナ (Nina) are with him.",
+    "caption": "Ryu takes the ほこらのかぎ (Key) below the chief's house in タタール村 (Tantar). ギリアム (Bo) and ニーナ (Nina) are with him.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ほこらのかぎ"
+    ],
+    "language": "japanese",
+    "scene": "treasure-key"
+  },
+  {
+    "id": "bof1-find-10-099",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11384",
+    "title": "Key",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2010/54-047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2010/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the Key below the chief's house in Tantar. Bo and Nina are with him.",
+    "caption": "Ryu takes the Key below the chief's house in Tantar. Bo and Nina are with him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Key"
+    ],
+    "language": "english",
+    "scene": "treasure-key"
+  },
+  {
+    "id": "bof1-find-09-079",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11385",
+    "title": "Chest with the SunHT",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2009/55-049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2009/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bo, Nina and Ryu on the floor of Agua with moving platforms. The chest on the upper left has the SunHT.",
+    "caption": "Bo, Nina and Ryu on the floor of Agua with moving platforms. The chest on the upper left has the SunHT.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest with the SunHT"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-09-080",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11385",
+    "title": "Chest with the ThiefCL",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2009/56-050.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2009/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu before the chest with the ThiefCL in Agua.",
+    "caption": "Ryu before the chest with the ThiefCL in Agua.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest with the ThiefCL"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-09-082",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11385",
+    "title": "Bracelet and HairBand",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2009/58-052.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2009/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bo, Nina and Ryu one floor higher in Agua. The two chests hold a Bracelet and a HairBand.",
+    "caption": "Bo, Nina and Ryu one floor higher in Agua. The two chests hold a Bracelet and a HairBand.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Bracelet and HairBand"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-11-023",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11385",
+    "title": "Chest on the waterside",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2011/19-015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2011/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party stands in the water on the way to the shrine upstream. A chest lies on the left bank.",
+    "caption": "The party stands in the water on the way to the shrine upstream. A chest lies on the left bank.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest on the waterside"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-12-033",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11385",
+    "title": "Dragon Shrine",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/14-009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu in the Dragon Shrine south of Tantar, with a healing fountain and the chest with the Melon.",
+    "caption": "Ryu in the Dragon Shrine south of Tantar, with a healing fountain and the chest with the Melon.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Dragon Shrine"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-53618-18",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11386",
+    "title": "ばんのうやく",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/6afde898eaa40e5d4e89554ad6174bd4.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53618/",
+    "width": 256,
+    "height": 224,
+    "alt": "ギリアム (Bo) moves a jar in the hidden room in 光の町 (Auria) and finds a ばんのうやく (Life2).",
+    "caption": "ギリアム (Bo) moves a jar in the hidden room in 光の町 (Auria) and finds a ばんのうやく (Life2).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ばんのうやく"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-16-096",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11386",
+    "title": "The vault of Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2016/45-038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2016/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party stands between eight chests in the vault of Auria. Most of them hold a Herb.",
+    "caption": "The party stands between eight chests in the vault of Auria. Most of them hold a Herb.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The vault of Auria"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-53690-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11386",
+    "title": "きんののべぼう",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/e95e9234302f103aa06e9ef5fdf1942f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53690/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) takes the きんののべぼう (G.Bar) in the cave between 光の町 (Auria) and 闇の町 (Bleak), behind a locked door.",
+    "caption": "ダンク (Karn) takes the きんののべぼう (G.Bar) in the cave between 光の町 (Auria) and 闇の町 (Bleak), behind a locked door.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "きんののべぼう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-53690-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11386",
+    "title": "ダーツ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/a320adb471063121f19011f68eddc49e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53690/",
+    "width": 256,
+    "height": 224,
+    "alt": "ダンク (Karn) takes the ダーツ (Dart) in the same cave.",
+    "caption": "ダンク (Karn) takes the ダーツ (Dart) in the same cave.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ダーツ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-53816-08",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11386",
+    "title": "ラッきのえだ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/b08db63d55ff0fe15bf6e2e49cafced8.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "ビルダー (Ox) has broken a wall in the cave to 闇の町 (Bleak). One chest has the ラッきのえだ (L.Ptn).",
+    "caption": "ビルダー (Ox) has broken a wall in the cave to 闇の町 (Bleak). One chest has the ラッきのえだ (L.Ptn).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ラッきのえだ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-16-050",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11387",
+    "title": "Mirror",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2016/26-021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2016/",
+    "width": 480,
+    "height": 320,
+    "alt": "Karn takes the Mirror from a chest in the Tower of Darkness. Ryu stands behind him.",
+    "caption": "Karn takes the Mirror from a chest in the Tower of Darkness. Ryu stands behind him.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Mirror"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-19-095",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11387",
+    "title": "Goods",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2019/52-046.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2019/",
+    "width": 480,
+    "height": 320,
+    "alt": "Gobi takes the Goods from a chest in the chief's house in Gant.",
+    "caption": "Gobi takes the Goods from a chest in the chief's house in Gant.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Goods"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-54291-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11391",
+    "title": "やくそう in the hidden fort",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/e4d01544d7e7a559403499d6265ef0d7.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54291/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu and ビルダー (Ox) find only a やくそう (Herb) in this chest of the hidden fort.",
+    "caption": "Ryu and ビルダー (Ox) find only a やくそう (Herb) in this chest of the hidden fort.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "やくそう in the hidden fort"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-54320-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11391",
+    "title": "ばんのうやく in Nabal Castle",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/92749b28c290c6b1f06611e46cb4a3de.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54320/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party finds a ばんのうやく (Life2) under a jar in ナバルの城 (Nabal Castle), while a soldier runs from a cockatrice.",
+    "caption": "The party finds a ばんのうやく (Life2) under a jar in ナバルの城 (Nabal Castle), while a soldier runs from a cockatrice.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ばんのうやく in Nabal Castle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-26-014",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11392",
+    "title": "Rod5",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/11-005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu finds the Rod5 under a box, one floor below the treasury of Tunlan.",
+    "caption": "Ryu finds the Rod5 under a box, one floor below the treasury of Tunlan.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Rod5"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-26-050",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11392",
+    "title": "The shrine south of the hidden fort",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/29-020.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu in the Dragon Shrine south of the hidden fort. The chest on the right has a Mrbl2.",
+    "caption": "Ryu in the Dragon Shrine south of the hidden fort. The chest on the right has a Mrbl2.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The shrine south of the hidden fort"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-54451-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11392",
+    "title": "やくそう in the valley",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/0ccbc94dc790b02135cad40aa0851b47.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54451/",
+    "width": 256,
+    "height": 224,
+    "alt": "After a ホムンクルス (Rogue) has been beaten, its chest in the laboratory has only a やくそう (Herb).",
+    "caption": "After a ホムンクルス (Rogue) has been beaten, its chest in the laboratory has only a やくそう (Herb).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "やくそう in the valley"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-32-088",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11392",
+    "title": "LightSH",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2032/55-041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2032/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party has opened the chest with the LightSH in the Wilderness.",
+    "caption": "The party has opened the chest with the LightSH in the Wilderness.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "LightSH"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-35-042",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11393",
+    "title": "Three chests in the dream",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2035/29-019.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2035/",
+    "width": 480,
+    "height": 320,
+    "alt": "Three chests in the tower of the dream hold a CursedHT, a FaceMask and a Smoke.",
+    "caption": "Three chests in the tower of the dream hold a CursedHT, a FaceMask and a Smoke.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Three chests in the dream"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-55083-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11394",
+    "title": "しろしかのつの",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/16c2401e470053a3f88edac4e9bc503e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party finds the しろしかのつの (W.Ant) under a barrel in a house of チャム村 (Carmen), where time stands still.",
+    "caption": "The party finds the しろしかのつの (W.Ant) under a barrel in a house of チャム村 (Carmen), where time stands still.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "しろしかのつの"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-55083-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11394",
+    "title": "かぜのうでわ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/0a0b27cacb31c8052f4e9a068e9f969a.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55083/",
+    "width": 256,
+    "height": 224,
+    "alt": "The fusion ぷかぎゅる (Puka) takes the かぜのうでわ (WindBR) behind the dragon plate east of チャム村 (Carmen).",
+    "caption": "The fusion ぷかぎゅる (Puka) takes the かぜのうでわ (WindBR) behind the dragon plate east of チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "かぜのうでわ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-find-36-084",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11394",
+    "title": "AgileHT and WolfSkin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2036/44-034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2036/",
+    "width": 480,
+    "height": 320,
+    "alt": "Two chests on a floor of Tock. One has the AgileHT, the other the WolfSkin for Bo.",
+    "caption": "Two chests on a floor of Tock. One has the AgileHT, the other the WolfSkin for Bo.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "AgileHT and WolfSkin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-43-012",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11395",
+    "title": "The way to the AgileAR",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2043/12-009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2043/",
+    "width": 480,
+    "height": 320,
+    "alt": "The party in Tyr's Tower, on the floor whose chest has the AgileAR.",
+    "caption": "The party in Tyr's Tower, on the floor whose chest has the AgileAR.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The way to the AgileAR"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-find-43-073",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11395",
+    "title": "StoneHT",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2043/46-039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2043/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu opens the chest with the StoneHT for Mogu in Tyr's Tower.",
+    "caption": "Ryu opens the chest with the StoneHT for Mogu in Tyr's Tower.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "StoneHT"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",

@@ -96,6 +96,8 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Combat](combat/index.md) | Enemy records, HP and reward consumers |
 | [Bosses](combat/bosses.md) | Every boss with place, HP, Japanese name and advice, in Japanese and English pictures |
 | [Monsters](combat/monsters.md) | 80 ordinary enemies with HP, experience, drops and place, and the Japanese names of all enemies |
+| [Weapons](items/weapons.md), [armor](items/armor.md), [items](items/list.md), [shops](items/shops.md) | Full lists with the Japanese and English names |
+| Treasure of the [first half](items/treasure.md) and the [second half](items/treasure-2.md) | 344 finds in 52 places, in Japanese and English |
 | [Save data](save-data/index.md) | Separate SNES and GBA layouts |
 | [Modding](modding/index.md) | Patches and translations |
 | [Development tools](tools/index.md) | Editors and randomizers |
