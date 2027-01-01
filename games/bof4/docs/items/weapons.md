@@ -214,4 +214,20 @@ Pictures from playthrough part [46](https://lparchive.org/Breath-of-Fire-IV/Upda
 
 The lists do not say who can use Fork and Pole. リベットナックル and Red Knuckles were matched because both are the first and weakest of these weapons.
 
+## [41475] にゃんにゃんぼう (Linked Pole) put to the test
+
+The game says that this pole is stronger against stronger enemies. pu2014 measured how much.
+
+クレイ (Cray) at level 32 used ダブルヒット (Double Blow) with the pole and with another weapon at nearly the same attack.
+
+| Enemy | Damage of the pole against the other weapon |
+| --- | --- |
+| めだまグミ (Eye Goo) | 0.7 times |
+| モクジン (Trean) | 0.76 times |
+| ペイルライダー (the Rider) | 1.18 times |
+| アームストロング | 1.2 times |
+| サイクロプス (Cyclops) | 1.24 times |
+
+Each figure is the average of about ten hits; only めだまグミ (Eye Goo) was tried once. pu2014 concludes that the pole stays far behind weapons that hit twice. Source: [pu2014](https://ameblo.jp/pu2014/entry-12232816686.html).
+
 [Body armor](armor.md) | [Helmets, boots and accessories](accessories.md) | [Shops](shops.md) | [Items and crafting](index.md) | [Master index](../master-index.md)

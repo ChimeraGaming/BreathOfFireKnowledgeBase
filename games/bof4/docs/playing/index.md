@@ -744,4 +744,52 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020. [Source]
 
 Go to サルディン島 (Saldine). On the coast where the island is entered, a narrow path leads to the sea. From there the party can cross to the east, and the map shows a new route. The levels, treasures and weapons left behind there can still be had before the last fight. We have not tried this ourselves. Source: [sfc-2020](https://ameblo.jp/sfc-2020/entry-12811490222.html).
 
+## [42316] A plan for raising each hero
+
+Masters change what a hero gains at each level, so some players stay at a low level until the right master is found.
+
+<!-- illustration:bof4-level-abbess -->
+![The master screen of チェクの長老 (the Abbess) in チェクの村 (Chek): AP +2, attack -2, defense -2 and wisdom +4. Her Will is かんさつ (Reck).](https://lparchive.org/Breath-of-Fire-IV/Update%2034/39-Breath_of_Fire_IV_01789.jpg)
+
+*The master screen of チェクの長老 (the Abbess) in チェクの村 (Chek): AP +2, attack -2, defense -2 and wisdom +4. Her Will is かんさつ (Reck).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-level-abbess -->
+
+<!-- illustration:bof4-level-cray-8 -->
+![クレイ (Cray) reaches level 8 and learns ブーレイ (Rock Blast). The small numbers on the right show how much each value rose.](https://lparchive.org/Breath-of-Fire-IV/Update%2010/19-Breath_of_Fire_IV_00499.jpg)
+
+*クレイ (Cray) reaches level 8 and learns ブーレイ (Rock Blast). The small numbers on the right show how much each value rose.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2010/).
+<!-- /illustration:bof4-level-cray-8 -->
+
+<!-- illustration:bof4-level-ursula-japanese -->
+![アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.](https://stat.ameba.jp/user_images/20170108/01/pu2014/8a/d7/j/o0620041313840418104.jpg)
+
+*アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
+<!-- /illustration:bof4-level-ursula-japanese -->
+
+pu2014 made this plan. It is the view of one player, who writes that everybody has a different right answer.
+
+| Hero | Masters in the plan | Why |
+| --- | --- | --- |
+| リュウ (Ryu) | 妖精ンジョモ (Njomo) | Speed and AP. His dragon forms raise attack enough, and breath damage depends on the level, not on HP |
+| ニーナ (Nina) | チェクの長老 (Abbess) | Wisdom only |
+| マスター (Ershin) | チェクの長老 (Abbess), sometimes 妖精ンジョモ (Njomo) | Magic, and enough speed to guard first |
+| サイアス (Scias) | 妖精ンジョモ (Njomo), sometimes クランク (Kryrik) | Speed, and attack where speed would not rise |
+| アースラ (Ursula) | カーン (Kahn), and 妖精ンジョモ (Njomo) early | Attack for 逆転撃 (Reversal) at 1 HP |
+| クレイ (Cray) | マーロック (Marlok) | よくばり (Greed) for more zenny, and AP |
+
+- No value goes above 999. バトルソング (War Shout) raises attack up to 1.72 times, so 581 attack is enough to reach the limit with it.
+- はいすいの陣 (Last Resort) adds defense to attack, so for that plan both values count together.
+- **Staying low:** run from ordinary fights with the last member and let the others guard. In boss fights, let only one member stand at the end, because that member takes all the EXP. The plan gives it to クレイ (Cray).
+- フォウル (Fou-Lu) counts too: a part of his EXP goes to リュウ (Ryu). Even the number of his fights counts.
+
+pu2014 beat ペイルライダー (the Rider) with five heroes at level 32 or 33 and クレイ (Cray) at level 23.
+
+Sources: pu2014, [how to raise the heroes](https://ameblo.jp/pu2014/entry-12232298809.html), [how to play](https://ameblo.jp/pu2014/entry-12232690031.html) and [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html).
+
 [Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

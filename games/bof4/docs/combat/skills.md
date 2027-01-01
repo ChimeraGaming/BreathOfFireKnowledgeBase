@@ -6,7 +6,7 @@ The table follows [bof4.kouryaku.red](https://bof4.kouryaku.red/entry25.html). T
 
 To learn a skill from an enemy, a member has to guard while the enemy uses it. How the chance is worked out is on [Learning enemy skills](learning.md). When each master teaches a skill is on [Playing the game](../playing/index.md).
 
-Contents: [Strong hits, weakening hits and idle skills](#41205), [Skills that strengthen the user](#41206), [Rest, healing and stealing](#41207), [Several hits and elements](#41208), [Curses, faeries and magic](#41209).
+Contents: [Strong hits, weakening hits and idle skills](#41205), [Skills that strengthen the user](#41206), [Rest, healing and stealing](#41207), [Several hits and elements](#41208), [Curses, faeries and magic](#41209), [How to make an enemy use its skill](#41217).
 
 ## [41205] Strong hits, weakening hits and idle skills
 
@@ -143,7 +143,7 @@ Pictures from playthrough part [44](https://lparchive.org/Breath-of-Fire-IV/Upda
 | みねうち | Backhand | 0 | weapon | as the weapon | Normal hit that always leaves 1 HP | Master ババデル (Bunyan) |
 | あいうち | Timed Blow | 13 |  | one enemy | Damage equal to the HP left. The user falls | ガンガンヘッド (Gonger): Astana, Chedo; グミブラック (BlackGoo): Mt. Yogy |
 | チキンアタック | Coward's Way | 2 | weapon | as the weapon | Attack plus the number of successful escapes | Master ストル (Stoll) |
-| 逆転撃 | Reversal | 0 | weapon | as the weapon | The fewer HP the user has left, the more damage | しをまねき (SaltClaw): Astana |
+| 逆転撃 | Reversal | 0 | weapon | as the weapon | The fewer HP the user has left, the more damage | しをまねき (SaltClaw): Astana; ヘイケガニ (MaskCrab): shrine of the water god |
 
 ## [41209] Curses, faeries and magic
 
@@ -188,5 +188,47 @@ Pictures from playthrough part [48](https://lparchive.org/Breath-of-Fire-IV/Upda
 | 散烈撃 | Tiger Fist | 6 | weapon | all enemies | Three hits on all enemies. Attack and speed decide damage and hits | Master カーン (Kahn) |
 | りきむ | Flex | 0 | status | everybody | Poisons everybody, friend and enemy | Master カーン (Kahn) |
 | ほむらばしら | Flame Pillar | 8 | fire | one enemy | Fire magic of rank 3 | Master ラウルフ (Rwolf); サイクルグミ・赤 (MorphGoo, red): sea cliff |
+
+## [41217] How to make an enemy use its skill
+
+Some enemies use the skill only after something has happened. These notes come from two Japanese players.
+
+<!-- illustration:bof4-learn-goocount -->
+![カウントグミ (GooCount) has counted something at 水道橋 (the aqueduct), before リュウ (Ryu), クレイ (Cray) and マスター (Ershin). A long combo in the first turn makes it stronger.](https://lparchive.org/Breath-of-Fire-IV/Update%2016/16-Breath_of_Fire_IV_00853.jpg)
+
+*カウントグミ (GooCount) has counted something at 水道橋 (the aqueduct), before リュウ (Ryu), クレイ (Cray) and マスター (Ershin). A long combo in the first turn makes it stronger.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2016/).
+<!-- /illustration:bof4-learn-goocount -->
+
+<!-- illustration:bof4-learn-reversal -->
+![マスター (Ershin) learns 逆転撃 (Reversal) from しをまねき (SaltClaw), the big crab in the base on the hill in アスタナ (Astana).](https://lparchive.org/Breath-of-Fire-IV/Update%2046/41-Breath_of_Fire_IV_02455.jpg)
+
+*マスター (Ershin) learns 逆転撃 (Reversal) from しをまねき (SaltClaw), the big crab in the base on the hill in アスタナ (Astana).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
+<!-- /illustration:bof4-learn-reversal -->
+
+| Skill | Enemy | When it uses the skill |
+| --- | --- | --- |
+| シャドウウォーク (Shadowwalk) | ぐんたいコウモリ (Army Bat) | When it has few HP left. Poison brings it there without killing it. It uses the skill three times, and three more times after a 知力の種 (Wisdom Seed) |
+| つらら (Icicle) | カウントグミ (GooCount) | After a combo of 5 or more hits on it in the first turn |
+| 烈氷撃 (Frost Strike) | みずふうせん (BlueBall) | After damage from water, for example レイガ (Frost) |
+| 逆転撃 (Reversal) | ヘイケガニ (MaskCrab) | After 10 or more hits in the first turn |
+| 逆転撃 (Reversal) | しをまねき (SaltClaw) | More easily when it is weakened but alive |
+| はいすいの陣 (Last Resort) | ビルボア (Bilboa) | In the first turn |
+| 気合ため (Focus) | カーン (Kahn) in セネスタ (Synesta) | Early in the fight. After too much damage he stops using it |
+| 自爆 (Sacrifice) | ポチキャスバル (ProtoBot) | Three turns after it was hit by 重属魔法, a combo of two elements. めだまタンク (Istalk) is easier later |
+| 黒の炎 (Ebonfire) | グミブラック (BlackGoo) | When リュウ (Ryu) is at level 50 or higher. フォウル (Fou-Lu) at ヨギ火山 (Mt. Yogy) is high enough |
+| あいうち (Timed Blow) | ガンガンヘッド (Gonger) | After it takes damage |
+| ヤプリフ (Palliate) | ランプキン (Lampkin) | After a しずく (Croc Tear) was used on it. It says thank you with the skill |
+
+**逆転撃 (Reversal) early, from ヘイケガニ (MaskCrab).** リュウ (Ryu) and サイアス (Scias) carry weapons that hit twice and use 烈火撃 (Flame Strike) and 烈氷撃 (Frost Strike). Then アースラ (Ursula), with ジゲンハット (Artemis' Cap), uses ダブルヒット (Double Blow). That makes 12 hits. If two crabs appear, heal one with リリフ (Heal) and it runs away.
+
+**Where しをまねき (SaltClaw) is.** It is not there on the first visit to the base in アスタナ (Astana). It appears after the sword was taken from ユンナ (Yuna) at ダンの関, in the part with the water gates.
+
+**Who learns best.** pu2014 writes that リュウ (Ryu) and マスター (Ershin) learn more often than the others.
+
+Sources: pu2014, [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html), [chapter 2](https://ameblo.jp/pu2014/entry-12233188856.html) and [chapter 3](https://ameblo.jp/pu2014/entry-12233394115.html), and [bof4.kouryaku.red, rare skills](https://bof4.kouryaku.red/entry26.html). Daeren also writes that みずふうせん answers water with this skill and that カウントグミ grows stronger after a combo ([part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [part 16](https://lparchive.org/Breath-of-Fire-IV/Update%2016/)).
 
 [Monsters](monsters.md) | [Learning enemy skills](learning.md) | [Masters and trades](../playing/index.md) | [Combat](index.md) | [Master index](../master-index.md)

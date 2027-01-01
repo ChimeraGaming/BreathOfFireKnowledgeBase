@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.162 - 2027-01-01
+
+- Breath of Fire IV: how to make enemies use the skills that can be learned, a plan for raising each hero, and a test of にゃんにゃんぼう (Linked Pole), with 5 pictures.
+
 ## 0.3.161 - 2027-01-01
 
 - Breath of Fire IV: a new page with answers for the mini-games and puzzles of every chapter, and a list of what can be lost for good, with 15 pictures.

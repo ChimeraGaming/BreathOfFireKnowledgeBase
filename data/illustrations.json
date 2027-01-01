@@ -121030,6 +121030,164 @@
     "scene": "bof4-journey-scrap"
   },
   {
+    "id": "bof4-level-abbess",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42316",
+    "title": "The screen of the Abbess",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/39-Breath_of_Fire_IV_01789.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "The master screen of チェクの長老 (the Abbess) in チェクの村 (Chek): AP +2, attack -2, defense -2 and wisdom +4. Her Will is かんさつ (Reck).",
+    "caption": "The master screen of チェクの長老 (the Abbess) in チェクの村 (Chek): AP +2, attack -2, defense -2 and wisdom +4. Her Will is かんさつ (Reck).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "チェクの長老",
+      "Abbess",
+      "チェクの村",
+      "Chek",
+      "かんさつ",
+      "Reck"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-level-cray-8",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42316",
+    "title": "クレイ reaches level 8",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2010/19-Breath_of_Fire_IV_00499.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2010/",
+    "width": 640,
+    "height": 480,
+    "alt": "クレイ (Cray) reaches level 8 and learns ブーレイ (Rock Blast). The small numbers on the right show how much each value rose.",
+    "caption": "クレイ (Cray) reaches level 8 and learns ブーレイ (Rock Blast). The small numbers on the right show how much each value rose.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "クレイ",
+      "Cray",
+      "Level up",
+      "Rock Blast"
+    ],
+    "language": "english"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-level-ursula-japanese",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42316",
+    "title": "アースラ (Ursula) at level 50",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170108/01/pu2014/8a/d7/j/o0620041313840418104.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12236022389.html",
+    "width": 620,
+    "height": 413,
+    "alt": "アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.",
+    "caption": "アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_12_クリア後_千人斬り).",
+    "topics": [
+      "characters",
+      "masters"
+    ],
+    "subjects": [
+      "アースラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-learn-goocount",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41217",
+    "title": "カウントグミ counts the hits",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/16-Breath_of_Fire_IV_00853.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
+    "width": 640,
+    "height": 480,
+    "alt": "カウントグミ (GooCount) has counted something at 水道橋 (the aqueduct), before リュウ (Ryu), クレイ (Cray) and マスター (Ershin). A long combo in the first turn makes it stronger.",
+    "caption": "カウントグミ (GooCount) has counted something at 水道橋 (the aqueduct), before リュウ (Ryu), クレイ (Cray) and マスター (Ershin). A long combo in the first turn makes it stronger.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "カウントグミ",
+      "GooCount",
+      "水道橋",
+      "Aqueduct",
+      "リュウ",
+      "クレイ",
+      "マスター"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-learn-reversal",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41217",
+    "title": "マスター learns 逆転撃",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/41-Breath_of_Fire_IV_02455.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "マスター (Ershin) learns 逆転撃 (Reversal) from しをまねき (SaltClaw), the big crab in the base on the hill in アスタナ (Astana).",
+    "caption": "マスター (Ershin) learns 逆転撃 (Reversal) from しをまねき (SaltClaw), the big crab in the base on the hill in アスタナ (Astana).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "マスター",
+      "Ershin",
+      "逆転撃",
+      "Reversal",
+      "しをまねき",
+      "SaltClaw",
+      "アスタナ",
+      "Astana"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof4-mini-cubes",
     "gameId": "bof4",
     "file": "games/bof4/docs/playing/minigames.md",
