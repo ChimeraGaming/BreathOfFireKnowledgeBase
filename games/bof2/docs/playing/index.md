@@ -113,6 +113,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
 <!-- /illustration:bof2-nintendo-fishing-meters -->
 
+<!-- illustration:bof2-legends-fishing-menu-in-22303-english -->
+![The menu at a fishing spot lists Casting, Equip lod/bait and Return to map. The spelling lod is the game's own.](https://legendsoflocalization.com/media/reviews/bof2/fishing/fishing%20%283%29.png)
+
+*The menu at a fishing spot lists Casting, Equip lod/bait and Return to map. The spelling lod is the game's own.*
+
+English Super NES version. Capcom (game imagery); Legends of Localization (Breath of Fire II (Super NES) Localization Review). [Source](https://legendsoflocalization.com/articles/bof2-localization-review/).
+<!-- /illustration:bof2-legends-fishing-menu-in-22303-english -->
+
 ## [22304] Hunting
 
 Hunting grounds also appear on the field after some battles. ボッシュ (Bow) or リンプー (Katt) must be in the party. Put one of them first and attack the animal until it turns into an item. It is lost if it leaves the screen. Source: [page on 遊び](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
@@ -132,6 +140,14 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
 <!-- /illustration:bof2-nintendo-hunting -->
+
+<!-- illustration:bof2-prologue-hunting-in-22304-english -->
+![Bow and Ryu enter a hunting ground. The animals hide between the hedges.](https://lparchive.org/Breath-of-Fire-II/Update%2003/14-Breath_of_Fire_II_%28USA%29013.png)
+
+*Bow and Ryu enter a hunting ground. The animals hide between the hedges.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2003/).
+<!-- /illustration:bof2-prologue-hunting-in-22304-english -->
 
 ## [22305] Field actions
 
@@ -158,6 +174,14 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
 <!-- /illustration:bof2-nintendo-rand-roll -->
+
+<!-- illustration:bof2-original-sten-gap-in-22305-english -->
+![Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
+
+*Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.*
+
+SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
+<!-- /illustration:bof2-original-sten-gap-in-22305-english -->
 
 | First in the party | Action |
 | --- | --- |
@@ -198,6 +222,14 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_01.html).
 <!-- /illustration:bof2-nintendo-township-union -->
 
+<!-- illustration:bof2-side-heckler-in-22306-english -->
+![Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.](https://lparchive.org/Breath-of-Fire-II/Update%2035/37-Breath_of_Fire_II_%28USA%29036.png)
+
+*Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
+<!-- /illustration:bof2-side-heckler-in-22306-english -->
+
 Six shamans (シャーマン) can be brought there. At the 合体小屋 a party member unites with one or two of them. Some pairs fail. The union ends at the 合体小屋, with the item かいじょだま, or after taking a certain amount of damage in battle. Source: [共同体 page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html). The numbers are in [Shaman Union Calculations](../combat/shaman-union.md).
 
 ## [22307] Day and night
@@ -231,6 +263,14 @@ The ドラゴンズ・ティア (Dragon's Tear) changes color with the feelings 
 
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html).
 <!-- /illustration:bof2-nintendo-dragons-tear -->
+
+<!-- illustration:bof2-journey-stickwithtiga-in-22308-english -->
+![Katt asks Ryu in Bando if he minds that she stays with Tiga for a while. The answer changes the Dragon's Tear.](https://lparchive.org/Breath-of-Fire-II/Update%2079/19-Breath_of_Fire_II_%28USA%29012.png)
+
+*Katt asks Ryu in Bando if he minds that she stays with Tiga for a while. The answer changes the Dragon's Tear.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2079/).
+<!-- /illustration:bof2-journey-stickwithtiga-in-22308-english -->
 
 | Color | Feeling | What the guide says |
 | --- | --- | --- |

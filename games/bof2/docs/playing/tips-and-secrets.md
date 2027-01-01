@@ -292,6 +292,22 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
 <!-- /illustration:bof2-pu2014-62053-04-japanese -->
 
+<!-- illustration:bof2-prologue-cave-in-22365-english -->
+![Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.](https://lparchive.org/Breath-of-Fire-II/Update%2001/113-Breath_of_Fire_II_%28USA%29102.png)
+
+*Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
+<!-- /illustration:bof2-prologue-cave-in-22365-english -->
+
+<!-- illustration:bof2-boss-torubo-in-22365-english -->
+![Torubo and Sten fight on two falling platforms at Highfort.](https://lparchive.org/Breath-of-Fire-II/Update%2052/34-Breath_of_Fire_II_%28USA%29030.png)
+
+*Torubo and Sten fight on two falling platforms at Highfort.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2052/).
+<!-- /illustration:bof2-boss-torubo-in-22365-english -->
+
 | Fight | How it normally ends | What the cheat showed |
 | --- | --- | --- |
 | Gunhead (ガンヘッド) in childhood | The father arrives and defeats it | It has 50 HP, but normal attacks never bring it down. Attacks that ignore defense do |
@@ -354,6 +370,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
 <!-- /illustration:bof2-pu2014-91589-09-japanese -->
+
+<!-- illustration:bof2-monster-84-075-in-22367-english -->
+![Two N.Riders at night on the island with the weapon shop.](https://lparchive.org/Breath-of-Fire-II/Update%2084/51-Breath_of_Fire_II_%28USA%29044.png)
+
+*Two N.Riders at night on the island with the weapon shop.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
+<!-- /illustration:bof2-monster-84-075-in-22367-english -->
 
 | Item | From | Where | What worked |
 | --- | --- | --- | --- |

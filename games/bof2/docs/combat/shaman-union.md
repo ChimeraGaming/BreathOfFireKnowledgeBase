@@ -10,6 +10,14 @@ Selected USA SNES instructions from rages4calm's disassembly at 4fec3a951f750c27
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第八話). [Source](https://eriomura.com/blog/5212).
 <!-- /illustration:bof2-erio-08-10-japanese -->
 
+<!-- illustration:bof2-journey-fusiontest-in-21240-english -->
+![Sanamo and her grandmother want to try fusion with Ryu.](https://lparchive.org/Breath-of-Fire-II/Update%2020/16-Breath_of_Fire_II_%28USA%29012.png)
+
+*Sanamo and her grandmother want to try fusion with Ryu.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2020/).
+<!-- /illustration:bof2-journey-fusiontest-in-21240-english -->
+
 Contents: [selection](#21241), [coefficient addresses](#21242), [bonus arithmetic](#21243), [application](#21244), [Lua differences](#21245), [limits](#21246).
 
 ## [21241] Combination lookup

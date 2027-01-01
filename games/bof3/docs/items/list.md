@@ -132,6 +132,14 @@ Fish can be sold, used or traded with マニーロ (Manillo). Sizes and points a
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」). [Source](https://labyrinthwalk.no-mania.com/Entry/820/).
 <!-- /illustration:bof3-gear-mackerel-place -->
 
+<!-- illustration:bof3-journey-mackerel-in-31373-english -->
+![A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.](https://lparchive.org/Breath-of-Fire-III/Update%2018/91-SLUS_004.22_29012013_160719_0051.png)
+
+*A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
+<!-- /illustration:bof3-journey-mackerel-in-31373-english -->
+
 | Japanese | English | Sell | Effect as an item |
 | --- | --- | --- | --- |
 | グミフィッシュ | Jellyfish | 5 | 1 HP |

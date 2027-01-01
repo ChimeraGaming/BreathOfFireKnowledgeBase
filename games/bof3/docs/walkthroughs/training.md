@@ -143,6 +143,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_�
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記05\_幼年期かんさい撃退まで). [Source](https://ameblo.jp/pu2014/entry-11917165131.html).
 <!-- /illustration:bof3-pu2014-65131-01-japanese -->
 
+<!-- illustration:bof3-boss-ammonite-in-32553-english -->
+![Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggwcCt3Gc2ooy8dhoCE1Twqi-pLraECXPTQd8wSKsuYlAsDWnaJbTXhgp8RdWzTDQm4VJccBEG_rAonsO1ftPXUPWPMqmXqXmPN96ATEymNfsKVGUkLuWOrypFIiAmvdgU6rIr-IEHmtlnYbFdIbrHVVsUWldTXRC6HLBuK6Gryy7vIuN_sjBitOJC/s1440/ULES00193_00790.jpg)
+
+*Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-32.html).
+<!-- /illustration:bof3-boss-ammonite-in-32553-english -->
+
 - **カザンガン (Vulcan)** on ズブロ火山 (Mt. Zublo) is the author's choice for most of the game. 夢氷撃 (Frost Strike) and weapons of ice make it easy.
 - **グミダイン (GooTitan)** near リヴェット山 (Mt. Levett) falls in one blow to レイ (Rei) as a ワータイガー (Weretiger), alone at the front.
 - **The two アンモナイカ** on the 黒い船 (Black Ship) give a lot of EXP for their strength. ペコロス (Peco) used そうどり (Monopolize) and the party threw リッチマード (Ivory Dice).
@@ -235,6 +243,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記12\_�
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
 <!-- /illustration:bof3-training-20426-2 -->
+
+<!-- illustration:bof3-monster-24-6-in-32554-english -->
+![A Mist Man faces Garr, Ryu and Momo below Station Myria.](https://lparchive.org/Breath-of-Fire-III/Update%2024/6-SLUS_004.22_04022013_130943_0693.png)
+
+*A Mist Man faces Garr, Ryu and Momo below Station Myria.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-monster-24-6-in-32554-english -->
 
 | Enemy | Item | Chance | Notes |
 | --- | --- | --- | --- |
@@ -381,6 +397,14 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレ�
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略　クリア達成終わったあとにはじまるリュウ達の物語　前半). [Source](https://ameblo.jp/sfc-2020/entry-12630542591.html).
 <!-- /illustration:bof3-sfc2020-r11-7-japanese -->
+
+<!-- illustration:bof3-monster-22-85-in-32556-english -->
+!["Goo King wants the item back!" Rei has stolen its Green Apple on the way to Eden. Peco and Ryu stand by.](https://lparchive.org/Breath-of-Fire-III/Update%2022/79-SLUS_004.22_03022013_211421_0617.png)
+
+*"Goo King wants the item back!" Rei has stolen its Green Apple on the way to Eden. Peco and Ryu stand by.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2022/).
+<!-- /illustration:bof3-monster-22-85-in-32556-english -->
 
 These four items can be missed for good. YU adds that there may be more.
 

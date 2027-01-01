@@ -64,6 +64,14 @@ Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレ
 Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【旅に出た竜の戦士】ブレスオブファイア【画像多めなプレイ日記①】). [Source](https://planet0.website/game-diary/breath-of-fire-play1/).
 <!-- /illustration:bof1-names-p1-20-japanese -->
 
+<!-- illustration:bof1-journey-shop-in-11370-english -->
+![A seller in Drogen offers the few items that remain.](https://lparchive.org/Breath-of-Fire/Update%2001/76-068.png)
+
+*A seller in Drogen offers the few items that remain.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-journey-shop-in-11370-english -->
+
 ### ドラグニール (Drogen)
 
 | Shop | Price | Goods |

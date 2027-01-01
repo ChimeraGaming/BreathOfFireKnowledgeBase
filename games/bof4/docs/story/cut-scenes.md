@@ -57,6 +57,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
 <!-- /illustration:bof4-journey-soniel-steps-japanese -->
 
+<!-- illustration:bof4-journey-soniel-in-42496-english -->
+![Fou-Lu tells Soniel on the steps before the throne that he has forgotten their promise.](https://lparchive.org/Breath-of-Fire-IV/Update%2041/22-Breath_of_Fire_IV_02179.jpg)
+
+*Fou-Lu tells Soniel on the steps before the throne that he has forgotten their promise.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
+<!-- /illustration:bof4-journey-soniel-in-42496-english -->
+
 In the Japanese version フォウル (Fou-Lu) pulls the sword out and kills him. The sword falls down the steps, フォウル (Fou-Lu) walks up to the throne, and ユンナ (Yuna) picks the sword up. The scene before it is in [part 3](journey-3.md#42478). [そるらっぴー, part 21](https://sol-rappy.blogspot.com/2016/06/4-21.html), [playthrough part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
 
 [Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Master index](../master-index.md)

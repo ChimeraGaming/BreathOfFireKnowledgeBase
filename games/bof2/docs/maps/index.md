@@ -206,6 +206,14 @@ The game can be saved at dragon statues, as in the first game. Face the statue a
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話). [Source](https://eriomura.com/blog/3934).
 <!-- /illustration:bof2-erio-03-02-japanese -->
 
+<!-- illustration:bof2-rpgfan-town-night-in-20985-english -->
+![Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif)
+
+*Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-town-night-in-20985-english -->
+
 Churches can also save the game. The priest talks about the party members and the current goal too. [Let's Play Archive, part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/)
 
 ## [20990] World and location maps

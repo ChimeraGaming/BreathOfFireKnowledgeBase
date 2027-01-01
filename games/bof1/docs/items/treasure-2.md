@@ -26,6 +26,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-find-54320-06 -->
 
+<!-- illustration:bof1-original-clog-find-in-11391-english -->
+![The pickup message names Clog beside a dock.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig15.jpg)
+
+*The pickup message names Clog beside a dock.*
+
+English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+<!-- /illustration:bof1-original-clog-find-in-11391-english -->
+
 | Place | Where | Finds |
 | --- | --- | --- |
 | 隠し砦, the hidden fort | B1, chests | おおかなづち (GiantHR), こだまのぼうし (EchoHT) |

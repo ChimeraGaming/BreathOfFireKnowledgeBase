@@ -18,6 +18,14 @@ The highest level is 99. HP and AP stop at 999, every other value at 255.
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
 <!-- /illustration:bof1-diary-m22151754-n0-japanese -->
 
+<!-- illustration:bof1-hero-20-075-in-12321-english -->
+![Ox when he joins, at level 16. He has 168 HP and a strength of 73.](https://lparchive.org/Breath-of-Fire/Update%2020/42-034.png)
+
+*Ox when he joins, at level 16. He has 168 HP and a strength of 73.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2020/).
+<!-- /illustration:bof1-hero-20-075-in-12321-english -->
+
 | Value | How it is made | What it does |
 | --- | --- | --- |
 | 攻撃力 (Attack) | 強さ + equipment | Damage of direct attacks |

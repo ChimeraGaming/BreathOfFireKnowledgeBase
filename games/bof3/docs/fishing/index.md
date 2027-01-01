@@ -94,6 +94,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
 <!-- /illustration:bof3-labyrinth-huge-mouth -->
 
+<!-- illustration:bof3-fish-record-in-31702-english -->
+![The Data tab displays an Octopus record, its points, the total score and Rodmaster rank.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI0dPyg5723LN9zLi_x6CN_CWe-lCbYXy4E0L2V-w9MUe0zwE-2tNEGtKJ6094ZbfImON7Z5DB5lXWKHmUN4qmIgrlUTTrobiUlUkzWnOb7wWPkhqz2Gl__xXUVSEuwtNXRBTLFKKG0WgG6iOo3d-ppa-VWpW1-ATF5XtWF_i6iKofIctvLiTuScle/s1440/ULES00193_01118.jpg)
+
+*The Data page shows a species record alongside the running point total and rank. This example displays Octopus and the Rodmaster label.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html).
+<!-- /illustration:bof3-fish-record-in-31702-english -->
+
 | Minimum score | Rank |
 | ---: | --- |
 | 0 | Novice |
@@ -159,6 +167,14 @@ The US source declares six rod records and 18 lure records. A rod record is 10 b
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
 <!-- /illustration:bof3-labyrinth-deluxe-rod -->
+
+<!-- illustration:bof3-find-19-157-in-31704-english -->
+![Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.](https://lparchive.org/Breath-of-Fire-III/Update%2019/124-SLUS_004.22_03022013_103234_0606.png)
+
+*Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
+<!-- /illustration:bof3-find-19-157-in-31704-english -->
 
 For practical species/lure and location tables, use the [Japanese guide](https://rrpg.jp/breath_of_fire_3/fishing.html) and [PAL regional fishing pages](https://www.rpgsoluce.com/soluces/ps1/bof3/peche/). RRPG explicitly says its listed maximum lengths are observed values and that its lure tests used the highest lure tiers. Do not convert that account into untested exact minimum-lure requirements or theoretical maximum lengths.
 

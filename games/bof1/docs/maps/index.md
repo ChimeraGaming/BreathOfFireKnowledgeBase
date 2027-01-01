@@ -254,6 +254,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニ
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
 <!-- /illustration:bof1-chihaya-e-10-japanese -->
 
+<!-- illustration:bof1-boss-talon-in-10985-english -->
+![Talon fights Ryu alone in the first Dragon Shrine.](https://lparchive.org/Breath-of-Fire/Update%2012/18-012.png)
+
+*Talon fights Ryu alone in the first Dragon Shrine.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2012/).
+<!-- /illustration:bof1-boss-talon-in-10985-english -->
+
 Dragon Training Shrines are built in the same style but have another purpose. Ryu goes in alone and fights a dragon spirit to gain new dragon forms. The first one is south of the hardened lava and teaches SnoDr, FlmDr and ThrDr. VGMaps labels these places Dragon Palace. [Almar's Guides, chapter 2](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/) [Text walkthrough](https://discmaster.textfiles.com/view/7499/arcadebbs.zip/arcadebbs/vid/BOFWALK.TXT)
 
 ## [10990] World and location maps

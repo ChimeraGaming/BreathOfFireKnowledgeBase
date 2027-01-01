@@ -104,6 +104,14 @@ Almar's list has one more spell called Pararai with 8 AP, which does the same as
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
 <!-- /illustration:bof1-gear-dragon-list -->
 
+<!-- illustration:bof1-journey-dragongod-in-11297-english -->
+![The dragon tells Ryu that he has learned Agni.](https://lparchive.org/Breath-of-Fire/Update%2044/31-021.png)
+
+*The dragon tells Ryu that he has learned Agni.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
+<!-- /illustration:bof1-journey-dragongod-in-11297-english -->
+
 The English names of the dragons are the short ones from Almar's list. [Where to get each dragon and fusion](dragons-and-fusions.md), [fusions in the game data](fusions.md), [Dragon Shrines](../maps/index.md#10985).
 
 | Japanese | English | AP | Use | Target | Effect | Who learns it, and at which level |

@@ -219,6 +219,14 @@ Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレ
 Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍かよぉおお!!!】ブレスオブファイア【画像多めのプレイ日記③】). [Source](https://planet0.website/game-diary/breath-of-fire-play3/).
 <!-- /illustration:bof1-names-p3-2-japanese -->
 
+<!-- illustration:bof1-rpgfan-town-inn-in-12306-english -->
+![The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
+
+*The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
+<!-- /illustration:bof1-rpgfan-town-inn-in-12306-english -->
+
 | Place | What it does |
 | --- | --- |
 | 宿屋 (inn) | Restores all HP and AP and heals ailments. |
@@ -261,5 +269,13 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
 <!-- /illustration:bof1-chihaya-a-30-japanese -->
+
+<!-- illustration:bof1-memory-light-key-in-12308-english -->
+![Ryu takes the shiny LtKey and puts it in a bag.](https://lparchive.org/Breath-of-Fire/Update%2017/7-003.png)
+
+*Ryu takes the shiny LtKey and puts it in a bag.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2017/).
+<!-- /illustration:bof1-memory-light-key-in-12308-english -->
 
 [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Story scenes](../story/index.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

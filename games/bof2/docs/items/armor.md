@@ -224,6 +224,14 @@ Everybody can wear two of these. すずのくびわ (Collar) is only for ボッ�
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
 <!-- /illustration:bof2-pu2014-91589-07-japanese -->
 
+<!-- illustration:bof2-find-17-021-in-21324-english -->
+![Ryu picks up the Amulet in the dry well of Capitan. It is the おまもり (Charm).](https://lparchive.org/Breath-of-Fire-II/Update%2017/18-Breath_of_Fire_II_%28USA%29013.png)
+
+*Ryu picks up the Amulet in the dry well of Capitan. It is the おまもり (Charm).*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2017/).
+<!-- /illustration:bof2-find-17-021-in-21324-english -->
+
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |
 | ゆうきのベルト | HeroBT | 2,000 | 1,000 | Attack +10 | マニーロ (Manillo), northeast of the lone house west of 大樹海. Found in 記憶の塔 (tower in the memory of the tree) |
@@ -255,6 +263,14 @@ Only リュウ (Ryu) can fish. He wears a rod and a bait as his two accessories.
 
 Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす). [Source](https://ameblo.jp/junkjunkgame/entry-12284011556.html).
 <!-- /illustration:bof2-gear-treepole -->
+
+<!-- illustration:bof2-find-01-026-in-21325-english -->
+![Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.](https://lparchive.org/Breath-of-Fire-II/Update%2001/24-Breath_of_Fire_II_%28USA%29021.png)
+
+*Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2001/).
+<!-- /illustration:bof2-find-01-026-in-21325-english -->
 
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |

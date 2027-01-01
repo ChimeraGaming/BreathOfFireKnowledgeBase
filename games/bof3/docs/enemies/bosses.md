@@ -799,6 +799,14 @@ Names are kept as the site writes them. ジーン are the genes that Ryu combine
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
 <!-- /illustration:bof3-gap-l15-8-japanese -->
 
+<!-- illustration:bof3-boss-gaist-in-31428-english -->
+![Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgILDmvekhOfB_xK4XET4n38kHeMeBHytos0SpiQyvC5wm0qW19gvg6OzYJwzUyOdOOgicvjtODCGdSTqyzKk5gWYPS4aQVoGmuXrx43GvaBWTsZF8cf8pNqukSdadGHyspFbJPJGLJeEoxLhM7amRgmW1HbSCov0RH6GiBhUPJoz6WUOU8O3FTq3VH/s1440/ULES00193_00695.jpg)
+
+*Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html).
+<!-- /illustration:bof3-boss-gaist-in-31428-english -->
+
 | Boss | Weak point | Advice |
 | --- | --- | --- |
 | ぬえ | 炎 (fire) | Use パダム and メガ. At the second fight it has more HP and uses バル once. Only レイ should use normal attacks, because it often strikes back. |

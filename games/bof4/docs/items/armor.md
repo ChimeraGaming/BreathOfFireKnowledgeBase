@@ -101,6 +101,14 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_�
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_06\_第三章\_2/3). [Source](https://ameblo.jp/pu2014/entry-12233816667.html).
 <!-- /illustration:bof4-pu2014-16667-00-japanese -->
 
+<!-- illustration:bof4-monster-chopam-in-41424-english -->
+![A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).](https://lparchive.org/Breath-of-Fire-IV/Update%2044/4-Breath_of_Fire_IV_02331.jpg)
+
+*A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
+<!-- /illustration:bof4-monster-chopam-in-41424-english -->
+
 | Japanese | English | Defense | Weight | Effect | Parts for the smith |
 | --- | --- | --- | --- | --- | --- |
 | ガルガンチュア | Gargantua | 25 | 8 |  | Worn from the start |

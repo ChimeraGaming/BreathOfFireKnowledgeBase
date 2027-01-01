@@ -149409,5 +149409,799 @@
       "ファントムドレス"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-rpgfan-town-inn-in-12306-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12306",
+    "title": "Bleak and its Dragon Shrine",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.",
+    "caption": "The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Inn",
+      "Bleak",
+      "Dragon Shrine",
+      "Save point"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-journey-shop-in-11370-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11370",
+    "title": "What is left to sell",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2001/76-068.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2001/",
+    "width": 480,
+    "height": 320,
+    "alt": "A seller in Drogen offers the few items that remain.",
+    "caption": "A seller in Drogen offers the few items that remain.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Drogen"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-journey-dragongod-in-11297-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/spells.md",
+    "section": "11297",
+    "title": "Agni is learned",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2044/31-021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2044/",
+    "width": 480,
+    "height": 320,
+    "alt": "The dragon tells Ryu that he has learned Agni.",
+    "caption": "The dragon tells Ryu that he has learned Agni.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Agni"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-original-clog-find-in-11391-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11391",
+    "title": "The hidden Clog pickup beside a dock",
+    "kind": "screenshot",
+    "imageUrl": "https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig15.jpg",
+    "sourcePage": "https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/",
+    "width": 256,
+    "height": 224,
+    "alt": "The pickup message names Clog beside a dock.",
+    "caption": "The pickup message names Clog beside a dock.",
+    "version": "English SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication; individual capturer unstated.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "Clog"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-hero-20-075-in-12321-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12321",
+    "title": "Ox at level 16",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/42-034.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ox when he joins, at level 16. He has 168 HP and a strength of 73.",
+    "caption": "Ox when he joins, at level 16. He has 168 HP and a strength of 73.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "Ox at level 16"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-memory-light-key-in-12308-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12308",
+    "title": "The Light Key",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2017/7-003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2017/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the shiny LtKey and puts it in a bag.",
+    "caption": "Ryu takes the shiny LtKey and puts it in a bag.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story"
+    ],
+    "subjects": [
+      "LtKey"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-boss-talon-in-10985-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10985",
+    "title": "Talon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/18-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Talon fights Ryu alone in the first Dragon Shrine.",
+    "caption": "Talon fights Ryu alone in the first Dragon Shrine.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Talon",
+      "Ryu",
+      "Dragon Shrine"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-legends-fishing-menu-in-22303-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22303",
+    "title": "Fishing menu",
+    "kind": "screenshot",
+    "imageUrl": "https://legendsoflocalization.com/media/reviews/bof2/fishing/fishing%20(3).png",
+    "sourcePage": "https://legendsoflocalization.com/articles/bof2-localization-review/",
+    "width": 256,
+    "height": 224,
+    "alt": "The menu at a fishing spot lists Casting, Equip lod/bait and Return to map. The spelling lod is the game's own.",
+    "caption": "The menu at a fishing spot lists Casting, Equip lod/bait and Return to map. The spelling lod is the game's own.",
+    "version": "English Super NES version",
+    "credit": "Capcom (game imagery); Legends of Localization (Breath of Fire II (Super NES) Localization Review).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fishing"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-prologue-hunting-in-22304-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22304",
+    "title": "Hunting",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/14-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "Bow and Ryu enter a hunting ground. The animals hide between the hedges.",
+    "caption": "Bow and Ryu enter a hunting ground. The animals hide between the hedges.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "Bow",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-original-sten-gap-in-22305-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22305",
+    "title": "Sten crossing the gap east of Windia",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/",
+    "width": 741,
+    "height": 647,
+    "alt": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
+    "caption": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
+    "version": "SNES guide image; exact region and revision unverified",
+    "credit": "Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "characters",
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Sten",
+      "Gap crossing",
+      "Windia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-side-heckler-in-22306-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22306",
+    "title": "Heckler wants a shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2035/37-Breath_of_Fire_II_%28USA%29036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
+    "width": 512,
+    "height": 448,
+    "alt": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
+    "caption": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "Heckler",
+      "HomeTown",
+      "TownShip",
+      "Jean"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-journey-stickwithtiga-in-22308-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22308",
+    "title": "Do you mind?",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2079/19-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2079/",
+    "width": 512,
+    "height": 448,
+    "alt": "Katt asks Ryu in Bando if he minds that she stays with Tiga for a while. The answer changes the Dragon's Tear.",
+    "caption": "Katt asks Ryu in Bando if he minds that she stays with Tiga for a while. The answer changes the Dragon's Tear.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Katt",
+      "Ryu",
+      "Bando"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-rpgfan-town-night-in-20985-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20985",
+    "title": "Coursair at night",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-08.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.",
+    "caption": "Lit windows and street lamps show in Coursair at night. The building on the left is the church. The game can be saved at churches.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Town",
+      "Night",
+      "Coursair",
+      "Church",
+      "Save point"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-prologue-cave-in-22365-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22365",
+    "title": "The demon in the cave",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/113-Breath_of_Fire_II_%28USA%29102.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.",
+    "caption": "Barubary, called Barbaroi in this translation, fights the child Ryu in the cave.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Barubary",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-boss-torubo-in-22365-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22365",
+    "title": "Torubo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2052/34-Breath_of_Fire_II_(USA)030.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2052/",
+    "width": 512,
+    "height": 448,
+    "alt": "Torubo and Sten fight on two falling platforms at Highfort.",
+    "caption": "Torubo and Sten fight on two falling platforms at Highfort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Torubo",
+      "Sten",
+      "Highfort"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-monster-84-075-in-22367-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22367",
+    "title": "N.Rider",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2084/51-Breath_of_Fire_II_%28USA%29044.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2084/",
+    "width": 512,
+    "height": 448,
+    "alt": "Two N.Riders at night on the island with the weapon shop.",
+    "caption": "Two N.Riders at night on the island with the weapon shop.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "N.Rider"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-journey-fusiontest-in-21240-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/shaman-union.md",
+    "section": "21240",
+    "title": "The fusion test",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2020/16-Breath_of_Fire_II_%28USA%29012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2020/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sanamo and her grandmother want to try fusion with Ryu.",
+    "caption": "Sanamo and her grandmother want to try fusion with Ryu.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Sanamo",
+      "Granny",
+      "Ryu",
+      "Fusion"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-01-026-in-21325-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/armor.md",
+    "section": "21325",
+    "title": "Wooden Rod",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2001/24-Breath_of_Fire_II_%28USA%29021.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2001/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.",
+    "caption": "Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Wooden Rod"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-17-021-in-21324-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/armor.md",
+    "section": "21324",
+    "title": "Amulet",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2017/18-Breath_of_Fire_II_%28USA%29013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2017/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up the Amulet in the dry well of Capitan. It is the おまもり (Charm).",
+    "caption": "Ryu picks up the Amulet in the dry well of Capitan. It is the おまもり (Charm).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Amulet"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-boss-gaist-in-31428-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31428",
+    "title": "Gaist",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgILDmvekhOfB_xK4XET4n38kHeMeBHytos0SpiQyvC5wm0qW19gvg6OzYJwzUyOdOOgicvjtODCGdSTqyzKk5gWYPS4aQVoGmuXrx43GvaBWTsZF8cf8pNqukSdadGHyspFbJPJGLJeEoxLhM7amRgmW1HbSCov0RH6GiBhUPJoz6WUOU8O3FTq3VH/s1440/ULES00193_00695.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.",
+    "caption": "Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Gaist",
+      "Cliff",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fish-record-in-31702-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31702",
+    "title": "Fishing Data page",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI0dPyg5723LN9zLi_x6CN_CWe-lCbYXy4E0L2V-w9MUe0zwE-2tNEGtKJ6094ZbfImON7Z5DB5lXWKHmUN4qmIgrlUTTrobiUlUkzWnOb7wWPkhqz2Gl__xXUVSEuwtNXRBTLFKKG0WgG6iOo3d-ppa-VWpW1-ATF5XtWF_i6iKofIctvLiTuScle/s1440/ULES00193_01118.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The Data tab displays an Octopus record, its points, the total score and Rodmaster rank.",
+    "caption": "The Data page shows a species record alongside the running point total and rank. This example displays Octopus and the Rodmaster label.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing",
+      "menus"
+    ],
+    "subjects": [
+      "Octopus",
+      "Rodmaster rank",
+      "Fish records"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-find-19-157-in-31704-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31704",
+    "title": "Spanner",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/124-SLUS_004.22_03022013_103234_0606.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.",
+    "caption": "Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Spanner"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-journey-mackerel-in-31373-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31373",
+    "title": "Mackerel",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/91-SLUS_004.22_29012013_160719_0051.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.",
+    "caption": "A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "Mackerel",
+      "Shisu",
+      "Maekyss Gorge"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-boss-ammonite-in-32553-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32553",
+    "title": "Two Ammonites",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggwcCt3Gc2ooy8dhoCE1Twqi-pLraECXPTQd8wSKsuYlAsDWnaJbTXhgp8RdWzTDQm4VJccBEG_rAonsO1ftPXUPWPMqmXqXmPN96ATEymNfsKVGUkLuWOrypFIiAmvdgU6rIr-IEHmtlnYbFdIbrHVVsUWldTXRC6HLBuK6Gryy7vIuN_sjBitOJC/s1440/ULES00193_00790.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-32.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.",
+    "caption": "Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Ammonite",
+      "Black Ship",
+      "Ryu",
+      "Peco",
+      "Garr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-monster-24-6-in-32554-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32554",
+    "title": "Mist Man",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/6-SLUS_004.22_04022013_130943_0693.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "A Mist Man faces Garr, Ryu and Momo below Station Myria.",
+    "caption": "A Mist Man faces Garr, Ryu and Momo below Station Myria.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Mist Man"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-monster-22-85-in-32556-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32556",
+    "title": "Goo King",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2022/79-SLUS_004.22_03022013_211421_0617.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2022/",
+    "width": 512,
+    "height": 384,
+    "alt": "\"Goo King wants the item back!\" Rei has stolen its Green Apple on the way to Eden. Peco and Ryu stand by.",
+    "caption": "\"Goo King wants the item back!\" Rei has stolen its Green Apple on the way to Eden. Peco and Ryu stand by.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Goo King"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-chopam-in-41424-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/armor.md",
+    "section": "41424",
+    "title": "Chopam in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/4-Breath_of_Fire_IV_02331.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "caption": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Chopam"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-journey-soniel-in-42496-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/cut-scenes.md",
+    "section": "42496",
+    "title": "Fou-Lu and Soniel",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2041/22-Breath_of_Fire_IV_02179.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2041/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu tells Soniel on the steps before the throne that he has forgotten their promise.",
+    "caption": "Fou-Lu tells Soniel on the steps before the throne that he has forgotten their promise.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Soniel",
+      "Fou-Lu"
+    ],
+    "language": "english"
   }
 ]

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.141 - 2027-01-01
+
+- Added 28 English pictures to sections of Breath of Fire I, II, III and IV that only had Japanese ones.
+
 ## 0.3.140 - 2027-01-01
 
 - Added 26 Japanese pictures to sections of Breath of Fire II, III and IV that only had English ones.
