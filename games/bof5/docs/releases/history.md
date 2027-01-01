@@ -17,13 +17,19 @@ The Japanese date is in [Capcom's retrospective published by Famitsu](https://ww
 
 The article documents a Japanese PS3 package of the PS2 game. Current purchase availability and compatibility with other PlayStation generations were not established here.
 
+## [50326] Korean release
+
+코코캡콤 released 브레스 오브 파이어 Ⅴ 드래곤 쿼터 for PlayStation 2 in South Korea on March 18, 2004, for 45,000 won and rated for ages 12 and up. The game's subtitles and the manual were translated into Korean. Sources: GameMeca on [March 4](https://www.gamemeca.com/view.php?gid=47804) and [March 18](https://www.gamemeca.com/view.php?gid=48029).
+
+Preorders ran from March 8 to 17 in online shops, and some buyers got a stainless steel mug ([GameMeca, March 9](https://www.gamemeca.com/view.php?gid=47855)). The product code was not in these reports.
+
 ## [50323] Regional and technical boundaries
 
 The [version register](index.md#50302) distinguishes the USA executable used by the native port, its European text donor and separately targeted translations. Neither the English Dragon Quarter name nor a digital rerelease makes those files or save layouts identical.
 
 ## [50324] Coverage
 
-Japanese/US chronology and one Japanese digital package are covered. PAL, Korean and budget-edition chronology, package contents and binary relationships remain incomplete. Original PS2 patch or save compatibility must not be inferred for the PS3 package.
+Japanese/US chronology and one Japanese digital package are covered. PAL and budget-edition chronology, Korean product codes, package contents and binary relationships remain incomplete. Original PS2 patch or save compatibility must not be inferred for the PS3 package.
 
 ## [50325] A separately catalogued prototype
 

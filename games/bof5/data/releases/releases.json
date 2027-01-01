@@ -77,5 +77,31 @@
       "https://github.com/dhverso/breath-of-fire-5-ps2-ptbr/blob/10cd5eace391b411114832bf423156620c9ee9e8/README.md"
     ],
     "verifiedOn": "2026-12-30"
+  },
+  {
+    "id": "ps2-kr",
+    "name": "Korean PlayStation 2 release",
+    "platform": "PlayStation 2",
+    "region": "South Korea",
+    "releaseDate": "2004-03-18",
+    "publisher": "코코캡콤",
+    "developer": "Capcom",
+    "serial": null,
+    "revision": null,
+    "language": "Korean text",
+    "executable": null,
+    "fileStructure": null,
+    "gameplayDifferences": null,
+    "technicalDifferences": null,
+    "toolCompatibility": null,
+    "modCompatibility": null,
+    "portCompatibility": null,
+    "decompCompatibility": null,
+    "notes": "Price 45,000 won, rated 12 and up. Date from Korean news reports. Product code and executable were not checked.",
+    "sources": [
+      "https://www.gamemeca.com/view.php?gid=47804",
+      "https://www.gamemeca.com/view.php?gid=48029"
+    ],
+    "verifiedOn": "2027-01-01"
   }
 ]

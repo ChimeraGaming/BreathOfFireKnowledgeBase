@@ -1,0 +1,232 @@
+# [22300] Playing the Game
+
+Nintendo published a Japanese guide to ブレス オブ ファイアII 使命の子 for the Wii Virtual Console. This page sums up what it says. Japanese names are from the guide, and the English meanings in the tables were translated for this page.
+
+## [22301] Menu, status and shops
+
+The menu (メニュー) has 道具 (items), 特能 (special abilities), 装備 (equipment), ステイタス (status), 隊形 (party order and formation), オプション (options) and エンド (end). The monster meter at the top shows how active the monsters in the area are. The livelier it moves, the easier it is to meet enemies. Source: [menu page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html) and [map page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_04.html).
+
+<!-- illustration:bof2-nintendo-menu -->
+![The menu opened in ウインディア (Windia), with リュウ, リンプー, ニーナ and ステン in the party. The labels point out the place name, monster meter, money, party and formation.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_a.gif)
+
+*The menu opened in ウインディア (Windia), with リュウ, リンプー, ニーナ and ステン in the party. The labels point out the place name, monster meter, money, party and formation.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html).
+<!-- /illustration:bof2-nintendo-menu -->
+
+<!-- illustration:bof2-nintendo-status -->
+![The status screen of リュウ (Ryu) at level 15, with his Dragon's Tear beside his name.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_e.gif)
+
+*The status screen of リュウ (Ryu) at level 15, with his Dragon's Tear beside his name.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html).
+<!-- /illustration:bof2-nintendo-status -->
+
+<!-- illustration:bof2-nintendo-item-shop -->
+![リュウ (Ryu) talks to the keeper of an item shop (道具屋).](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_04/04_ph_c.gif)
+
+*リュウ (Ryu) talks to the keeper of an item shop (道具屋).*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_04.html).
+<!-- /illustration:bof2-nintendo-item-shop -->
+
+## [22302] Battle
+
+Each character gets one command per turn. とつげき makes the whole party attack until it is cancelled, and てったい tries to run away. If everyone falls, the party returns to the last save with half its money. Source: [battle page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html).
+
+<!-- illustration:bof2-nintendo-battle -->
+![A battle on grass. The labels point out the enemies, the party of リュウ, リンプー, ニーナ and ステン, their condition and the battle commands.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_06/06_ph_a.gif)
+
+*A battle on grass. The labels point out the enemies, the party of リュウ, リンプー, ニーナ and ステン, their condition and the battle commands.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html).
+<!-- /illustration:bof2-nintendo-battle -->
+
+<!-- illustration:bof2-nintendo-formation -->
+![The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_f.gif)
+
+*The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html).
+<!-- /illustration:bof2-nintendo-formation -->
+
+| Formation | What the guide says |
+| --- | --- |
+| ウォークアバウト | The most standard formation. |
+| スクランブル | Focuses on attack. |
+| キープライフ | Focuses on defense. |
+| パラレル | Aims for the weak points of the enemy. |
+
+| Ailment | Effect | Cure |
+| --- | --- | --- |
+| 眠り (sleep) | Cannot act until the battle ends. | ばんのうやく, ヤクリフ, or being hit |
+| 毒 (poison) | HP falls during battle and with each step on the map. | どくけし, ばんのうやく, ヤクリ and similar magic |
+| 特殊能力忘れ (abilities forgotten) | とくのう cannot be chosen. | ばんのうやく, ヤクリフ |
+| 呪い (curse) | Condition (調子) becomes 絶不調, which is very bad. | きよめのつゆ, ばんのうやく, ヤクリフ |
+| ゾンビ (zombie) | Turns into 完全ゾンビ after a while. | ベムのなみだ, ばんのうやく, ヤクリ and similar magic |
+| 完全ゾンビ (full zombie) | Attacks allies, and becomes 戦闘不能 when the battle ends. | ベムのなみだ, ばんのうやく, ヤクリフ |
+| 戦闘不能 (knocked out) | Cannot act at all. | きつけやく, リバル, リバルラ |
+
+## [22303] Fishing
+
+Fishing spots sometimes appear on the field after a battle. Put リュウ first and equip a rod and bait under そのた. Cast with the power meter, move the bait, and pull when a fish bites. The fish gets away if the rod's meter runs out first. Source: [page on 遊び](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+
+<!-- illustration:bof2-nintendo-fishing-spot -->
+![リュウ (Ryu), リンプー (Katt) and ステン (Sten) stand on the field beside a fishing spot (漁場), marked by a fish jumping out of the sea.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_a.gif)
+
+*リュウ (Ryu), リンプー (Katt) and ステン (Sten) stand on the field beside a fishing spot (漁場), marked by a fish jumping out of the sea.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-fishing-spot -->
+
+<!-- illustration:bof2-nintendo-fishing-meters -->
+![リュウ (Ryu) fishes from a cliff. First the power meter sets how far he casts. After a bite, the meters of the rod and the fish appear.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_b.gif)
+
+*リュウ (Ryu) fishes from a cliff. First the power meter sets how far he casts. After a bite, the meters of the rod and the fish appear.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-fishing-meters -->
+
+## [22304] Hunting
+
+Hunting grounds also appear on the field after some battles. ボッシュ (Bow) or リンプー (Katt) must be in the party. Put one of them first and attack the animal until it turns into an item. It is lost if it leaves the screen. Source: [page on 遊び](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+
+<!-- illustration:bof2-nintendo-hunting-ground -->
+![リュウ (Ryu), リンプー (Katt) and ランド (Rand) stand on the field near a hunting ground (狩場), marked by a tuft of tall grass.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_d.gif)
+
+*リュウ (Ryu), リンプー (Katt) and ランド (Rand) stand on the field near a hunting ground (狩場), marked by a tuft of tall grass.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-hunting-ground -->
+
+<!-- illustration:bof2-nintendo-hunting -->
+![リンプー (Katt) swings her staff beside an animal in a hunting ground, with ステン (Sten), ニーナ (Nina) and リュウ (Ryu) behind her.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_e.gif)
+
+*リンプー (Katt) swings her staff beside an animal in a hunting ground, with ステン (Sten), ニーナ (Nina) and リュウ (Ryu) behind her.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-hunting -->
+
+## [22305] Field actions
+
+<!-- illustration:bof2-nintendo-nina-float -->
+![ニーナ (Nina) floats over a pit trap in a dungeon.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_c.gif)
+
+*ニーナ (Nina) floats over a pit trap in a dungeon.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-nina-float -->
+
+<!-- illustration:bof2-nintendo-katt-rock -->
+![リンプー (Katt) breaks a rock with her staff.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_f.gif)
+
+*リンプー (Katt) breaks a rock with her staff.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-katt-rock -->
+
+<!-- illustration:bof2-nintendo-rand-roll -->
+![ランド (Rand) rolls over the field as a ball.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_g.gif)
+
+*ランド (Rand) rolls over the field as a ball.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+<!-- /illustration:bof2-nintendo-rand-roll -->
+
+| First in the party | Action |
+| --- | --- |
+| ニーナ (Nina) | Floats over pits and similar traps in towns and dungeons. |
+| リンプー (Katt) | Breaks rocks in front of her. |
+| ランド (Rand) | Rolls over the field at double speed without meeting enemies, and stops when he hits something. |
+| ステン (Sten) | Stretches his arm over cliffs at certain places. |
+
+A picture of ステン is in [Sten's field ability](../maps/index.md#20980). Source: [page on 遊び](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html).
+
+## [22306] TownShip and unions
+
+The 共同体 (TownShip) is the party's base and grows during the story. One of three carpenters builds it, and the choice changes what can be done there. People from around the world can move in, and some open a shop.
+
+<!-- illustration:bof2-nintendo-carpenter -->
+![The party asks a carpenter to build a house for the 共同体 (TownShip).](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_a.gif)
+
+*The party asks a carpenter to build a house for the 共同体 (TownShip).*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html).
+<!-- /illustration:bof2-nintendo-carpenter -->
+
+<!-- illustration:bof2-nintendo-resident -->
+![A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif)
+
+*A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html).
+<!-- /illustration:bof2-nintendo-resident -->
+
+<!-- illustration:bof2-nintendo-township-union -->
+![Left: the party in the 共同体 (TownShip). Right: the room where shamans (シャーマン) unite with a party member.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_01/01_ph_d.gif)
+
+*Left: the party in the 共同体 (TownShip). Right: the room where shamans (シャーマン) unite with a party member.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_01.html).
+<!-- /illustration:bof2-nintendo-township-union -->
+
+Six shamans (シャーマン) can be brought there. At the 合体小屋 a party member unites with one or two of them. Some pairs fail. The union ends at the 合体小屋, with the item かいじょだま, or after taking a certain amount of damage in battle. Source: [共同体 page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html). The numbers are in [Shaman Union Calculations](../combat/shaman-union.md).
+
+## [22307] Day and night
+
+Time passes while the party walks on the field, and towns and dungeons change with it. The guide advises visiting places again at another time of day. Source: [hints page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html).
+
+<!-- illustration:bof2-nintendo-day-night -->
+![The same field and town by day on the left and by night on the right.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_09/09_ph_a.gif)
+
+*The same field and town by day on the left and by night on the right.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html).
+<!-- /illustration:bof2-nintendo-day-night -->
+
+## [22308] Dragon's Tear colors
+
+The ドラゴンズ・ティア (Dragon's Tear) changes color with the feelings of the other person. It appears during talks and, for party members, on the status screen. Source: [hints page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html).
+
+<!-- illustration:bof2-nintendo-dragons-tear -->
+![リュウ (Ryu) talks with someone in a house at night. The ドラゴンズ・ティア (Dragon's Tear) beside the text shows how the other person feels.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_09/09_ph_b.gif)
+
+*リュウ (Ryu) talks with someone in a house at night. The ドラゴンズ・ティア (Dragon's Tear) beside the text shows how the other person feels.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html).
+<!-- /illustration:bof2-nintendo-dragons-tear -->
+
+| Color | Feeling | What the guide says |
+| --- | --- | --- |
+| 黒 (black) | 殺意 (intent to kill) | Hates the hero deeply. |
+| 赤黒 (dark red) | 敵意 (hostility) | Usually leads to a fight. |
+| 赤 (red) | 不信、疑心 (distrust) | Does not trust the hero. |
+| 橙 (orange) | 中立 (neutral) | Thinks nothing special. |
+| 黄 (yellow) | 親切、理解 (kindness, understanding) | Is at ease and kind. |
+| 黄緑 (yellow green) | 共鳴、共感 (sympathy) | Gladly agrees with what the hero says and does. |
+| エメラルドグリーン (emerald green) | 好意、協力 (goodwill, help) | Likes the hero and helps. |
+| 水色 (light blue) | 忠誠 (loyalty) | Would give everything to help the hero. |
+| 虹色 (rainbow) | 運命 (fate) | A companion joined by a power beyond normal. |
+
+## [22309] Characters in the guide
+
+<!-- illustration:bof2-nintendo-characters -->
+![Portraits of 主人公（リュウ）, ニーナ, ボッシュ, リンプー, ランド and ステン, with a short text about each.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_10/10_ph.gif)
+
+*Portraits of 主人公（リュウ）, ニーナ, ボッシュ, リンプー, ランド and ステン, with a short text about each.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_10.html).
+<!-- /illustration:bof2-nintendo-characters -->
+
+| Character | What the guide says |
+| --- | --- |
+| 主人公（リュウ） (Ryu) | Lived with his father and sister as a child, then lost his family in an incident. |
+| ニーナ (Nina) | First princess of ウィンディア. People avoid her because her black wings are seen as a bad omen. |
+| ボッシュ (Bow) | Always cheerful. He has no family and has known the hero for over ten years. |
+| リンプー (Katt) | A young woman of the tiger people with a natural gift for fighting. |
+| ランド (Rand) | A man of the armored people with a huge body and shell. He left his village when young and has had many jobs. |
+| ステン (Sten) | A young man of the ハイランダー. He was an elite soldier of the royal guard and now travels as a magician. |
+
+Source: [character page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_10.html).
+
+[Combat](../combat/index.md) | [Maps](../maps/index.md) | [Master index](../master-index.md)

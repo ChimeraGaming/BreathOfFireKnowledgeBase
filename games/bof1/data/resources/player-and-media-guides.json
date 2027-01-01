@@ -2688,5 +2688,245 @@
     "evidence": [
       "https://keyaki-lab.com/retorogame/superfamicom/925/"
     ]
+  },
+  {
+    "id": "bof1-dengeki-wii-u",
+    "name": "『ブレス オブ ファイア 竜の戦士』がWii U版VCに登場。新機軸のシステムや多彩なミニゲームが変化に富んだ冒険を生み出す！",
+    "author": "Dengeki Online; Capcom (announcement)",
+    "originalUrl": "https://dengekionline.com/elem/000/000/924/924363/",
+    "canonicalUrl": "https://dengekionline.com/elem/000/000/924/924363/",
+    "category": "Release history",
+    "versions": [
+      "Japanese Wii U Virtual Console version"
+    ],
+    "platforms": [
+      "Wii U"
+    ],
+    "description": "News on the Japanese Wii U release, with date and price.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-09-10",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://dengekionline.com/elem/000/000/924/924363/",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://dengekionline.com/elem/000/000/924/924363/"
+    ]
+  },
+  {
+    "id": "bof1-inside-wii-u",
+    "name": "Wii Uバーチャルコンソール9月10日配信タイトル ― 『ブレス オブ ファイア』『飛龍の拳』『マリオゴルフGBAツアー』の3本",
+    "author": "Inside (インサイド)",
+    "originalUrl": "https://www.inside-games.jp/article/2014/09/03/80138.html",
+    "canonicalUrl": "https://www.inside-games.jp/article/2014/09/03/80138.html",
+    "category": "Release history",
+    "versions": [
+      "Japanese Wii U Virtual Console version"
+    ],
+    "platforms": [
+      "Wii U"
+    ],
+    "description": "Lists the Wii U release and talks about why the first game came to Virtual Console after II.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2014-09-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.inside-games.jp/article/2014/09/03/80138.html",
+    "limitations": [
+      "The reasons it gives for the late release are rumors, as the article says."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.inside-games.jp/article/2014/09/03/80138.html"
+    ]
+  },
+  {
+    "id": "bof1-nintendo-uk",
+    "name": "Breath of Fire",
+    "author": "Nintendo UK",
+    "originalUrl": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "canonicalUrl": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "category": "Release history",
+    "versions": [
+      "European Virtual Console versions, based on the US game"
+    ],
+    "platforms": [
+      "Wii U and New Nintendo 3DS"
+    ],
+    "description": "Nintendo's European product page, with a description and release dates.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html",
+    "limitations": [
+      "The page gives no publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html"
+    ]
+  },
+  {
+    "id": "bof1-capcom-usa-wii-u",
+    "name": "Release dates for Street Fighter 2010, Breath of Fire on Wii U",
+    "author": "Capcom USA",
+    "originalUrl": "https://news.capcomusa.com/brelston/blog/2015/01/14/release-dates-for-street-fighter-2010-breath-of-fire-on-wii-u",
+    "canonicalUrl": "https://news.capcomusa.com/brelston/blog/2015/01/14/release-dates-for-street-fighter-2010-breath-of-fire-on-wii-u",
+    "category": "Release history",
+    "versions": [
+      "North American Wii U Virtual Console version"
+    ],
+    "platforms": [
+      "Wii U"
+    ],
+    "description": "Capcom gives the North American date of the Wii U release.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-01-14",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://news.capcomusa.com/brelston/blog/2015/01/14/release-dates-for-street-fighter-2010-breath-of-fire-on-wii-u",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://news.capcomusa.com/brelston/blog/2015/01/14/release-dates-for-street-fighter-2010-breath-of-fire-on-wii-u"
+    ]
+  },
+  {
+    "id": "bof1-gameinformer-3ds",
+    "name": "The Legend Of Zelda: Spirit Tracks And Breath Of Fire Are Coming To Virtual Console",
+    "author": "Game Informer",
+    "originalUrl": "https://www.gameinformer.com/b/news/archive/2016/10/19/the-legend-of-zelda-spirit-tracks-and-breath-of-fire-are-coming-to-virtual-console.aspx",
+    "canonicalUrl": "https://www.gameinformer.com/b/news/archive/2016/10/19/the-legend-of-zelda-spirit-tracks-and-breath-of-fire-are-coming-to-virtual-console.aspx",
+    "category": "Release history",
+    "versions": [
+      "North American 3DS Virtual Console version"
+    ],
+    "platforms": [
+      "Nintendo 3DS"
+    ],
+    "description": "News with the date and price of the 3DS release.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-10-19",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gameinformer.com/b/news/archive/2016/10/19/the-legend-of-zelda-spirit-tracks-and-breath-of-fire-are-coming-to-virtual-console.aspx",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gameinformer.com/b/news/archive/2016/10/19/the-legend-of-zelda-spirit-tracks-and-breath-of-fire-are-coming-to-virtual-console.aspx"
+    ]
+  },
+  {
+    "id": "series-famitsu-story-scenes-september",
+    "name": "『ブレス オブ ファイア』ポータルサイトが更新　シリーズから厳選した名場面が続々登場！",
+    "author": "Famitsu.com; Capcom (announcement)",
+    "originalUrl": "https://www.famitsu.com/news/201509/14088448.html",
+    "canonicalUrl": "https://www.famitsu.com/news/201509/14088448.html",
+    "category": "Official series coverage",
+    "versions": [
+      "Japanese versions of the main series"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Announces たびのきろく with Capcom's text for the first scenes from I to V.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-09-14",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.famitsu.com/news/201509/14088448.html",
+    "limitations": [
+      "Contains story spoilers."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.famitsu.com/news/201509/14088448.html"
+    ]
+  },
+  {
+    "id": "series-gamebiz-story-scenes-september",
+    "name": "カプコン、『ブレス オブ ファイア 6 白竜の守護者たち』で無料WEBコミックの第3話を公開　歴代シリーズから厳選した名場面を紹介する「たびのきろく」も追加",
+    "author": "gamebiz; Capcom (announcement)",
+    "originalUrl": "https://gamebiz.jp/news/149593",
+    "canonicalUrl": "https://gamebiz.jp/news/149593",
+    "category": "Official series coverage",
+    "versions": [
+      "Japanese versions of the main series"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Has the full text that Capcom wrote for the first scenes from I to V.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-09-14",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gamebiz.jp/news/149593",
+    "limitations": [
+      "Contains story spoilers."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://gamebiz.jp/news/149593"
+    ]
+  },
+  {
+    "id": "series-4gamer-story-scenes-october",
+    "name": "「ブレス オブ ファイア」ポータルサイトが更新。懐かしの名場面を動画で公開",
+    "author": "4Gamer.net; Capcom (announcement)",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20151021044/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20151021044/",
+    "category": "Official series coverage",
+    "versions": [
+      "Japanese versions of the main series"
+    ],
+    "platforms": [
+      "Multiple platforms"
+    ],
+    "description": "Has Capcom's text and quotes for the October scenes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2015-10-21",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20151021044/",
+    "limitations": [
+      "Contains story spoilers."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20151021044/"
+    ]
   }
 ]

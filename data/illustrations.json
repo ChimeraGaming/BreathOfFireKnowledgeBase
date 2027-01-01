@@ -3717,6 +3717,528 @@
     "scene": "bof2-memory-great-tree"
   },
   {
+    "id": "bof2-nintendo-menu",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22301",
+    "title": "The menu in ウインディア",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_a.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html",
+    "width": 540,
+    "height": 251,
+    "alt": "The menu opened in ウインディア (Windia), with リュウ, リンプー, ニーナ and ステン in the party. The labels point out the place name, monster meter, money, party and formation.",
+    "caption": "The menu opened in ウインディア (Windia), with リュウ, リンプー, ニーナ and ステン in the party. The labels point out the place name, monster meter, money, party and formation.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Menu",
+      "ウインディア",
+      "Windia",
+      "Monster meter"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-status",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22301",
+    "title": "ステイタス",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_e.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html",
+    "width": 256,
+    "height": 192,
+    "alt": "The status screen of リュウ (Ryu) at level 15, with his Dragon's Tear beside his name.",
+    "caption": "The status screen of リュウ (Ryu) at level 15, with his Dragon's Tear beside his name.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "Status"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-item-shop",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22301",
+    "title": "道具屋",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_04/04_ph_c.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_04.html",
+    "width": 256,
+    "height": 191,
+    "alt": "リュウ (Ryu) talks to the keeper of an item shop (道具屋).",
+    "caption": "リュウ (Ryu) talks to the keeper of an item shop (道具屋).",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "道具屋",
+      "Item shop",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-battle",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22302",
+    "title": "The battle screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_06/06_ph_a.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html",
+    "width": 540,
+    "height": 217,
+    "alt": "A battle on grass. The labels point out the enemies, the party of リュウ, リンプー, ニーナ and ステン, their condition and the battle commands.",
+    "caption": "A battle on grass. The labels point out the enemies, the party of リュウ, リンプー, ニーナ and ステン, their condition and the battle commands.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Battle screen",
+      "Battle commands"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-formation",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22302",
+    "title": "じんけい",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_f.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html",
+    "width": 256,
+    "height": 192,
+    "alt": "The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.",
+    "caption": "The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "じんけい",
+      "Formation"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-fishing-spot",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22303",
+    "title": "漁場",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_a.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 183,
+    "height": 175,
+    "alt": "リュウ (Ryu), リンプー (Katt) and ステン (Sten) stand on the field beside a fishing spot (漁場), marked by a fish jumping out of the sea.",
+    "caption": "リュウ (Ryu), リンプー (Katt) and ステン (Sten) stand on the field beside a fishing spot (漁場), marked by a fish jumping out of the sea.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "characters"
+    ],
+    "subjects": [
+      "漁場",
+      "Fishing spot",
+      "リュウ",
+      "リンプー",
+      "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-fishing-meters",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22303",
+    "title": "The fishing meters",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_b.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 540,
+    "height": 273,
+    "alt": "リュウ (Ryu) fishes from a cliff. First the power meter sets how far he casts. After a bite, the meters of the rod and the fish appear.",
+    "caption": "リュウ (Ryu) fishes from a cliff. First the power meter sets how far he casts. After a bite, the meters of the rod and the fish appear.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Fishing",
+      "Power meter",
+      "きのさお",
+      "きす"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-hunting-ground",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22304",
+    "title": "狩場",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_d.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 183,
+    "height": 175,
+    "alt": "リュウ (Ryu), リンプー (Katt) and ランド (Rand) stand on the field near a hunting ground (狩場), marked by a tuft of tall grass.",
+    "caption": "リュウ (Ryu), リンプー (Katt) and ランド (Rand) stand on the field near a hunting ground (狩場), marked by a tuft of tall grass.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "locations"
+    ],
+    "subjects": [
+      "狩場",
+      "Hunting ground",
+      "リュウ",
+      "リンプー",
+      "ランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-hunting",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22304",
+    "title": "Hunting",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_e.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 183,
+    "height": 137,
+    "alt": "リンプー (Katt) swings her staff beside an animal in a hunting ground, with ステン (Sten), ニーナ (Nina) and リュウ (Ryu) behind her.",
+    "caption": "リンプー (Katt) swings her staff beside an animal in a hunting ground, with ステン (Sten), ニーナ (Nina) and リュウ (Ryu) behind her.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "characters"
+    ],
+    "subjects": [
+      "リンプー",
+      "Katt",
+      "Hunting"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-nina-float",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22305",
+    "title": "ニーナ over a pit",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_c.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 183,
+    "height": 137,
+    "alt": "ニーナ (Nina) floats over a pit trap in a dungeon.",
+    "caption": "ニーナ (Nina) floats over a pit trap in a dungeon.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina",
+      "Pit trap"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-katt-rock",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22305",
+    "title": "リンプー breaks a rock",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_f.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 183,
+    "height": 137,
+    "alt": "リンプー (Katt) breaks a rock with her staff.",
+    "caption": "リンプー (Katt) breaks a rock with her staff.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "リンプー",
+      "Katt",
+      "Rock"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-rand-roll",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22305",
+    "title": "ランド rolls",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_07/07_ph_g.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_07.html",
+    "width": 183,
+    "height": 137,
+    "alt": "ランド (Rand) rolls over the field as a ball.",
+    "caption": "ランド (Rand) rolls over the field as a ball.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "ランド",
+      "Rand",
+      "Rolling"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-carpenter",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22306",
+    "title": "A carpenter of the 共同体",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_a.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html",
+    "width": 256,
+    "height": 192,
+    "alt": "The party asks a carpenter to build a house for the 共同体 (TownShip).",
+    "caption": "The party asks a carpenter to build a house for the 共同体 (TownShip).",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip",
+      "Carpenter"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22306",
+    "title": "A new resident",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html",
+    "width": 540,
+    "height": 191,
+    "alt": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "caption": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "shops"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip",
+      "武器屋"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-township-union",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22306",
+    "title": "共同体 and 合体",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_01/01_ph_d.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_01.html",
+    "width": 540,
+    "height": 230,
+    "alt": "Left: the party in the 共同体 (TownShip). Right: the room where shamans (シャーマン) unite with a party member.",
+    "caption": "Left: the party in the 共同体 (TownShip). Right: the room where shamans (シャーマン) unite with a party member.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "transformations"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip",
+      "合体",
+      "シャーマン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-day-night",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22307",
+    "title": "Day and night",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_09/09_ph_a.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html",
+    "width": 540,
+    "height": 328,
+    "alt": "The same field and town by day on the left and by night on the right.",
+    "caption": "The same field and town by day on the left and by night on the right.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "Day and night"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-dragons-tear",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22308",
+    "title": "ドラゴンズ・ティア",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_09/09_ph_b.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_09.html",
+    "width": 256,
+    "height": 192,
+    "alt": "リュウ (Ryu) talks with someone in a house at night. The ドラゴンズ・ティア (Dragon's Tear) beside the text shows how the other person feels.",
+    "caption": "リュウ (Ryu) talks with someone in a house at night. The ドラゴンズ・ティア (Dragon's Tear) beside the text shows how the other person feels.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "ドラゴンズ・ティア",
+      "Dragon's Tear"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-nintendo-characters",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22309",
+    "title": "Six characters",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_10/10_ph.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_10.html",
+    "width": 540,
+    "height": 331,
+    "alt": "Portraits of 主人公（リュウ）, ニーナ, ボッシュ, リンプー, ランド and ステン, with a short text about each.",
+    "caption": "Portraits of 主人公（リュウ）, ニーナ, ボッシュ, リンプー, ランド and ステン, with a short text about each.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "ボッシュ",
+      "リンプー",
+      "ランド",
+      "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",

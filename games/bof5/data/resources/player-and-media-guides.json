@@ -1239,5 +1239,245 @@
       "https://game.watch.impress.co.jp/docs/20021011/dra.htm"
     ],
     "verifiedOn": "2027-01-01"
+  },
+  {
+    "id": "bof5-gamemeca-e3",
+    "name": "[E3] 브레스 오브 파이어 시리즈 스크린샷 공개",
+    "author": "GameMeca",
+    "originalUrl": "https://www.gamemeca.com/view.php?gid=40062",
+    "canonicalUrl": "https://www.gamemeca.com/view.php?gid=40062",
+    "category": "Contemporary game documentation",
+    "versions": [
+      "Version shown before release"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Korean news from the time of E3 2002, when the first screenshots were shown.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2002-05-22",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamemeca.com/view.php?gid=40062",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamemeca.com/view.php?gid=40062"
+    ]
+  },
+  {
+    "id": "bof5-gamemeca-title",
+    "name": "[PS2] 브레스 오브 파이어 5 정식명칭 결정",
+    "author": "GameMeca",
+    "originalUrl": "https://www.gamemeca.com/view.php?gid=40718",
+    "canonicalUrl": "https://www.gamemeca.com/view.php?gid=40718",
+    "category": "Contemporary game documentation",
+    "versions": [
+      "Version shown before release"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Korean news on the final title of V.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2002-07-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamemeca.com/view.php?gid=40718",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamemeca.com/view.php?gid=40718"
+    ]
+  },
+  {
+    "id": "bof5-gamemeca-release-date",
+    "name": "브레스 오브 파이어 5, 3월 18일 출시",
+    "author": "송찬용 (writer); GameMeca",
+    "originalUrl": "https://www.gamemeca.com/view.php?gid=47804",
+    "canonicalUrl": "https://www.gamemeca.com/view.php?gid=47804",
+    "category": "Release history",
+    "versions": [
+      "Korean PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Gives the Korean date, price and age rating.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2004-03-04",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamemeca.com/view.php?gid=47804",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamemeca.com/view.php?gid=47804"
+    ]
+  },
+  {
+    "id": "bof5-gamemeca-preorder",
+    "name": "브레스 오브 파이어 5, 예약판매 시작",
+    "author": "송찬용 (writer); GameMeca",
+    "originalUrl": "https://www.gamemeca.com/view.php?gid=47855",
+    "canonicalUrl": "https://www.gamemeca.com/view.php?gid=47855",
+    "category": "Release history",
+    "versions": [
+      "Korean PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "News on Korean preorders and the gift mug.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2004-03-09",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamemeca.com/view.php?gid=47855",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamemeca.com/view.php?gid=47855"
+    ]
+  },
+  {
+    "id": "bof5-gamemeca-preview",
+    "name": "암울한 세계에 피어나는 한떨기 아름다운 서사시(브레스 오브 파이어 5 드래곤 쿼터)",
+    "author": "송찬용 (writer); GameMeca",
+    "originalUrl": "https://www.gamemeca.com/view.php?gid=120986",
+    "canonicalUrl": "https://www.gamemeca.com/view.php?gid=120986",
+    "category": "Player guides",
+    "versions": [
+      "Korean PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Korean preview that explains PETS, APS, combos and the skills of Ryu, Nina and Lin with many screenshots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2004-03-13",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamemeca.com/view.php?gid=120986",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamemeca.com/view.php?gid=120986"
+    ]
+  },
+  {
+    "id": "bof5-gamemeca-release",
+    "name": "브레스 오브 파이어 Ⅴ, 오늘 출시",
+    "author": "송찬용 (writer); GameMeca",
+    "originalUrl": "https://www.gamemeca.com/view.php?gid=48029",
+    "canonicalUrl": "https://www.gamemeca.com/view.php?gid=48029",
+    "category": "Release history",
+    "versions": [
+      "Korean PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "News on the day of the Korean release.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2004-03-18",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamemeca.com/view.php?gid=48029",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamemeca.com/view.php?gid=48029"
+    ]
+  },
+  {
+    "id": "bof5-dengeki-ps3",
+    "name": "名作『ブレス オブ ファイア5』がPS3向けゲームアーカイブスで配信！",
+    "author": "Dengeki Online; Capcom (announcement)",
+    "originalUrl": "https://dengekionline.com/elem/000/001/221/1221678/",
+    "canonicalUrl": "https://dengekionline.com/elem/000/001/221/1221678/",
+    "category": "Release history",
+    "versions": [
+      "Japanese PS3 Game Archives version"
+    ],
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "description": "News on the PS3 release on February 17, 2016, with the price of 1,234 yen.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-02-17",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://dengekionline.com/elem/000/001/221/1221678/",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://dengekionline.com/elem/000/001/221/1221678/"
+    ]
+  },
+  {
+    "id": "bof5-rpgfan-review-2",
+    "name": "Breath of Fire: Dragon Quarter (second review)",
+    "author": "Stuart Hoggan (writer); RPGFan",
+    "originalUrl": "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter-2/",
+    "canonicalUrl": "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter-2/",
+    "category": "Contemporary review",
+    "versions": [
+      "PlayStation 2 version; region not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A second RPGFan review that covers the story, characters, battles and graphics.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2005-01-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter-2/",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter-2/"
+    ]
   }
 ]

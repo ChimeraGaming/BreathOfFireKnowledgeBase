@@ -24,12 +24,25 @@ Japanese dates come from [Capcom's history published by Famitsu](https://www.fam
 
 Nintendo Australia's current [Super NES Nintendo Classics catalogue](https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/) includes Breath of Fire II and identifies the collection as Switch software with Switch 2 compatibility. It is a Super NES catalogue entry, not the GBA edition.
 
+## [20325] Virtual Console
+
+| Market and platform | Date | Source |
+| --- | --- | --- |
+| Europe, Wii | 2007-08-10 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html) |
+| North America, Wii | 2007-08-27, 800 Wii Points | [Nintendo Life](https://www.nintendolife.com/news/2007/08/us_vc_releases_27th_august_ghouls_n_ghosts) |
+| Japan, Wii U | 2013-07-10, 800 yen | [Inside](https://www.inside-games.jp/article/2013/07/03/68097.html) |
+| Europe, Wii U | 2013-09-05 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html) |
+| Europe, New Nintendo 3DS | 2016-10-06 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html) |
+| North America, New Nintendo 3DS | 2016-11-24 | [Nintendo Wire](https://nintendowire.com/news/2016/11/23/breath-fire-ii-sears-onto-new-nintendo-3ds-virtual-consoles-tomorrow/) |
+
+Nintendo says that the European Wii U and New Nintendo 3DS versions are the US version of the game. Purchases in the eShop of both systems ended on March 27, 2023. The Japanese Wii version has an [official guide](../playing/index.md), which gives no release date.
+
 ## [20323] Regional and port differences
 
 The [version register](index.md#20303) separately documents the GBA preview's quick-save/item-trading claims, SNES/GBA save-layout differences and project input requirements. Official Japanese dates do not identify the USA disassembly target or make its patch addresses portable. Community retranslations retain their own input scope.
 
 ## [20324] Coverage
 
-The historical dates above do not fill missing executable revisions or hashes in project-target records. Other retail regions, Virtual Console releases and mobile editions remain incomplete. Nintendo supplies catalogue evidence; Capcom and its named writer supply publisher history, with Famitsu hosting the Japanese retrospective.
+The historical dates above do not fill missing executable revisions or hashes in project-target records. Other retail regions, other Virtual Console regions and mobile editions remain incomplete. Nintendo supplies catalogue evidence; Capcom and its named writer supply publisher history, with Famitsu hosting the Japanese retrospective.
 
 [Game Versions](index.md) | [Research](../research/index.md) | [Master index](../master-index.md)

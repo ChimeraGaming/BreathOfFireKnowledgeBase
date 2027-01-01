@@ -2215,5 +2215,155 @@
     "evidence": [
       "https://kiroe.hatenablog.com/entry/2024/07/15/165457"
     ]
+  },
+  {
+    "id": "bof2-nintendo-vc-guide",
+    "name": "VC ブレス オブ ファイアII 使命の子",
+    "author": "Nintendo; Capcom (game)",
+    "originalUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/index.html",
+    "canonicalUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/index.html",
+    "category": "Official documentation",
+    "versions": [
+      "Japanese Wii Virtual Console version"
+    ],
+    "platforms": [
+      "Wii"
+    ],
+    "description": "Official Japanese guide in ten parts: story, start, maps, menus, battle, 遊び, 共同体, hints and characters.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendo.co.jp/wii/vc/vc_bof2/index.html",
+    "limitations": [
+      "The page gives no publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.nintendo.co.jp/wii/vc/vc_bof2/index.html"
+    ]
+  },
+  {
+    "id": "bof2-nintendo-uk",
+    "name": "Breath of Fire II",
+    "author": "Nintendo UK",
+    "originalUrl": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html",
+    "canonicalUrl": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html",
+    "category": "Release history",
+    "versions": [
+      "European Virtual Console versions; the Wii U and 3DS ones are based on the US game"
+    ],
+    "platforms": [
+      "Wii, Wii U and New Nintendo 3DS"
+    ],
+    "description": "Nintendo's European product page, with a description and release dates.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html",
+    "limitations": [
+      "The page gives no publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html"
+    ]
+  },
+  {
+    "id": "bof2-inside-wii-u",
+    "name": "Wii U バーチャルコンソール7月10日配信タイトル ― 『ファイアーエムブレム トラキア776』『ブレス オブ ファイアII』",
+    "author": "Inside (インサイド)",
+    "originalUrl": "https://www.inside-games.jp/article/2013/07/03/68097.html",
+    "canonicalUrl": "https://www.inside-games.jp/article/2013/07/03/68097.html",
+    "category": "Release history",
+    "versions": [
+      "Japanese Wii U Virtual Console version"
+    ],
+    "platforms": [
+      "Wii U"
+    ],
+    "description": "News with the date and price of the Japanese Wii U release.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2013-07-03",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.inside-games.jp/article/2013/07/03/68097.html",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.inside-games.jp/article/2013/07/03/68097.html"
+    ]
+  },
+  {
+    "id": "bof2-nintendolife-wii",
+    "name": "US VC Releases - 27th August - Ghouls 'n Ghosts",
+    "author": "Nintendo Life",
+    "originalUrl": "https://www.nintendolife.com/news/2007/08/us_vc_releases_27th_august_ghouls_n_ghosts",
+    "canonicalUrl": "https://www.nintendolife.com/news/2007/08/us_vc_releases_27th_august_ghouls_n_ghosts",
+    "category": "Release history",
+    "versions": [
+      "North American Wii Virtual Console version"
+    ],
+    "platforms": [
+      "Wii"
+    ],
+    "description": "News on the North American Wii release.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2007-08-27",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.nintendolife.com/news/2007/08/us_vc_releases_27th_august_ghouls_n_ghosts",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.nintendolife.com/news/2007/08/us_vc_releases_27th_august_ghouls_n_ghosts"
+    ]
+  },
+  {
+    "id": "bof2-nintendowire-3ds",
+    "name": "Breath of Fire II sears onto New Nintendo 3DS Virtual Consoles tomorrow",
+    "author": "Nintendo Wire",
+    "originalUrl": "https://nintendowire.com/news/2016/11/23/breath-fire-ii-sears-onto-new-nintendo-3ds-virtual-consoles-tomorrow/",
+    "canonicalUrl": "https://nintendowire.com/news/2016/11/23/breath-fire-ii-sears-onto-new-nintendo-3ds-virtual-consoles-tomorrow/",
+    "category": "Release history",
+    "versions": [
+      "North American New Nintendo 3DS Virtual Console version"
+    ],
+    "platforms": [
+      "New Nintendo 3DS"
+    ],
+    "description": "News on the day before the 3DS release.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-11-23",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://nintendowire.com/news/2016/11/23/breath-fire-ii-sears-onto-new-nintendo-3ds-virtual-consoles-tomorrow/",
+    "limitations": [
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://nintendowire.com/news/2016/11/23/breath-fire-ii-sears-onto-new-nintendo-3ds-virtual-consoles-tomorrow/"
+    ]
   }
 ]

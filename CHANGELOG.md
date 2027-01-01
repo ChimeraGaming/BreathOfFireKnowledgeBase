@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.34 - 2027-01-01
+
+- Added a page on playing II, based on Nintendo's Japanese guide, with 18 pictures and tables of formations, ailments, field actions and Dragon's Tear colors.
+- Added Virtual Console release dates for I and II and the Korean release of V.
+- Added 21 resources for I, II and V.
+
 ## 0.3.33 - 2027-01-01
 
 - Added sections for V on the genics shown before release, with Japanese and English names, and on the field actions of Ryu, Lin and Nina.

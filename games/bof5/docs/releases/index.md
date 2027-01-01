@@ -18,7 +18,7 @@ The Japanese catalog identifies `SLPM-65196` and 2002-11-14. Its package evidenc
 
 ## [50303] Remaining edition work
 
-Budget reissues, Korean packaging, other digital distribution and their binary relationships need further source checks. The [Japanese PS3 announcement](history.md#50322) documents one later package. The save editor's raw-file recognition is not certification of all regional saves. Keep each [save layout](../save-data/index.md) and [tool requirement](../tools/index.md) attached to its actual source.
+The [Korean release](history.md#50326) has a date and price but no product code yet. Budget reissues, other digital distribution and their binary relationships need further source checks. The [Japanese PS3 announcement](history.md#50322) documents one later package. The save editor's raw-file recognition is not certification of all regional saves. Keep each [save layout](../save-data/index.md) and [tool requirement](../tools/index.md) attached to its actual source.
 
 [port]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/README.md
 [importer]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/tools/bofdq_text_import.py

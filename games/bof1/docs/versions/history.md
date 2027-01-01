@@ -16,12 +16,24 @@ Japanese dates come from [Capcom's history published by Famitsu](https://www.fam
 
 Nintendo Australia's current [Super NES Nintendo Classics catalogue](https://www.nintendo.com/au/games/nintendo-switch/super-nintendo-entertainment-system-nintendo-classics/) lists Breath of Fire. It identifies the collection as Switch software with Switch 2 compatibility. This entry concerns the Super NES game, not a newly identified GBA build.
 
+## [10325] Virtual Console
+
+| Market and platform | Date | Source |
+| --- | --- | --- |
+| Japan, Wii U | 2014-09-10, 823 yen | [Dengeki Online](https://dengekionline.com/elem/000/000/924/924363/) |
+| Europe, Wii U | 2014-11-27 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html) |
+| North America, Wii U | 2015-02-12 | [Capcom USA](https://news.capcomusa.com/brelston/blog/2015/01/14/release-dates-for-street-fighter-2010-breath-of-fire-on-wii-u) |
+| Europe, New Nintendo 3DS | 2016-10-06 | [Nintendo UK](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html) |
+| North America, 3DS | 2016-10-20, $7.99 | [Game Informer](https://www.gameinformer.com/b/news/archive/2016/10/19/the-legend-of-zelda-spirit-tracks-and-breath-of-fire-are-coming-to-virtual-console.aspx) |
+
+Nintendo says that the European Wii U and New Nintendo 3DS versions are the US version of the game. Purchases in the eShop of both systems ended on March 27, 2023. [Inside](https://www.inside-games.jp/article/2014/09/03/80138.html) notes that the Wii U release was the first Virtual Console version of the first game, after II had already come out on Wii and Wii U.
+
 ## [10323] Region and target boundaries
 
 The technical register identifies USA SNES and USA/European GBA inputs. The European GBA target has its own game code and languages. A Japanese launch date or current service listing supplies neither a matching fingerprint nor patch compatibility for another edition. [Input identities and headers](index.md).
 
 ## [10324] Coverage
 
-This is a compact publisher/platform history. Other regional dates, budget packages, Virtual Console editions and mobile/browser rereleases still need individual checks. Capcom, Nintendo, Famitsu and the named Capcom writer retain their respective publisher, catalogue and reporting roles.
+This is a compact publisher/platform history. Other regional dates, budget packages, other Virtual Console regions and mobile/browser rereleases still need individual checks. Capcom, Nintendo, Famitsu and the named Capcom writer retain their respective publisher, catalogue and reporting roles.
 
 [Game Versions](index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
