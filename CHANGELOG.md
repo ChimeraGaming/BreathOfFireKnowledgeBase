@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.45 - 2027-01-01
+
+- Added a page on the bosses of II with HP, experience, coins, Japanese names and advice, and with the names that the fan translation uses.
+- Added 63 pictures to it. 29 fights have both a Japanese and an English picture.
+
 ## 0.3.44 - 2027-01-01
 
 - Added a page on the bosses of I: all 38 entries of the RPGClassics list with place, HP, attack, experience, gold, Japanese name and advice.

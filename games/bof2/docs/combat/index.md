@@ -126,4 +126,4 @@ The [encounter-step reference](../maps/encounter-steps.md) follows battle eligib
 
 The [enemy target-selection reference](target-selection.md) adds the pre-roll override, reverse party fallback, distinct forward enemy fallback and separate actor-bit producers. Complete command bindings and detection arithmetic remain open; a player's description of Dare or Rip does not settle every raw field.
 
-[Equipment, weight and items](../items/index.md) | [Enemy ROM fields](../file-formats/index.md) | [Graphics and GBA resources](../assets/index.md) | [Research evidence](../research/index.md) | [Master index](../master-index.md)
+[Equipment, weight and items](../items/index.md) | [Enemy ROM fields](../file-formats/index.md) | [Graphics and GBA resources](../assets/index.md) | [Research evidence](../research/index.md) | [Bosses](../playing/bosses.md) | [Master index](../master-index.md)

@@ -72,6 +72,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Changes to the game | [Translations and patches](modding/index.md) and [existing tools](tools/index.md) |
 | Evidence and unfinished questions | [Research register](research/index.md) |
 | Menus, battle, fishing, hunting and Dragon's Tear colors | [Playing the game](playing/index.md) |
+| Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire II](playing/bosses.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 
 The [master index](master-index.md) lists every published chapter. [Search](search.md) accepts section numbers, filenames, addresses, project names and authors.
