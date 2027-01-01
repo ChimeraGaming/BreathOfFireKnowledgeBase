@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.118 - 2027-01-01
+
+- Added a page on the key items of Breath of Fire IV with their Japanese names and 17 pictures.
+
 ## 0.3.117 - 2027-01-01
 
 - Added 41 Japanese pictures to pages of Breath of Fire I, II, III and IV that showed only English ones, such as the dragon genes, skills and equipment of III.

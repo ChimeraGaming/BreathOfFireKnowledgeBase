@@ -4,7 +4,7 @@ What the items of Breath of Fire IV do and where to get them.
 
 The Japanese tables are from GAME大宝庫 ([healing](http://game.daihouko.com/bof/4/bof4.aitemu.kaifuku.htm), [attack](http://game.daihouko.com/bof/4/bof4.aitemu.kougeki.htm), [others](http://game.daihouko.com/bof/4/bof4.aitemu.sonota.htm)). The English names come from Almar's Guides ([first part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-1/), [second part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-2/), [third part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/items-3/)) and were matched by effect, shop price and fish trade.
 
-Contents: [healing](#41471), [attack and status](#41472), [stronger for a battle or for good](#41473), [other items](#41474). What fish do as items is on [All fish](../fishing/fish.md), and prices are on [All town shops](shops.md).
+Contents: [healing](#41471), [attack and status](#41472), [stronger for a battle or for good](#41473), [other items](#41474). Keys and other key items are on [Key items](key-items.md). What fish do as items is on [All fish](../fishing/fish.md), and prices are on [All town shops](shops.md).
 
 ## [41471] Healing items
 

@@ -80,6 +80,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | All body armor with defense, weight and effect | [Body armor](items/armor.md) |
 | Helmets, shields, boots and accessories | [Accessories](items/accessories.md) |
 | Healing, attack and other items | [Items](items/consumables.md) |
+| Keys, stones, charms and treasures, with their Japanese names | [Key items](items/key-items.md) |
 | What every town sells and for how much | [Shops](items/shops.md) |
 | Ordinary monsters with experience, zenny, weak points, items and skills | [Monsters](combat/monsters.md) |
 | Bosses in story order, with places and pictures | [Bosses](bosses/index.md) |

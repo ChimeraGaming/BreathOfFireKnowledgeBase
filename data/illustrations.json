@@ -135913,5 +135913,478 @@
       "Mutant"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-key-dam-mud-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41481",
+    "title": "The mud at ダム",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX2SlsRoUutqa657zPo5UAbvxkQNPi4vGGc1eRq5vuoedGhSko7ji-Zny3FUUiGPgqkco_76iI4M53SkDU4TqGLNnP0OvgpPH2VHoTQL-wvhNHKgGv_svfKVbkMptSVl8q4YJPludUNtAh/s800/BoF4-023.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-6.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The wave of mud rises behind リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) on the lift at ダム (the dam).",
+    "caption": "The wave of mud rises behind リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) on the lift at ダム (the dam).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ダム",
+      "リュウ",
+      "ニーナ",
+      "クレイ",
+      "泥"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-key-10-18",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41481",
+    "title": "Rhoppe and the key",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2010/15-Breath_of_Fire_IV_00496.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2010/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rhoppe, with a swim ring, has the key to the sluice below the dam. Ryu, Nina and Cray ask him for it.",
+    "caption": "Rhoppe, with a swim ring, has the key to the sluice below the dam. Ryu, Nina and Cray ask him for it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Rhoppe and the key"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-23-33",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41481",
+    "title": "The wind below Wyndia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2023/26-Breath_of_Fire_IV_01237.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2023/",
+    "width": 640,
+    "height": 480,
+    "alt": "The wind blows Nina back in the cave below Castle Wyndia, on the way to the Wind Flute.",
+    "caption": "The wind blows Nina back in the cave below Castle Wyndia, on the way to the Wind Flute.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The wind below Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-marlok-sails-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41482",
+    "title": "マーロック sails on",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRfg6c7BX7y9mCkb87lXj0ZpKBNCWQqq_gbett-sfF5556ax-k9uJOl20Ua7CFIw-ahcNltJKw9YDqof6Y6882LHDEOGRT6JIfd4S7xL7JNeMvqKmoT-im8qSjzuNmS3KZGOuJo8KTaykZ/s800/BoF4-100.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-18.html",
+    "width": 800,
+    "height": 600,
+    "alt": "マーロック (Marlok) says on his sandflier that the favor will come back to him much bigger.",
+    "caption": "マーロック (Marlok) says on his sandflier that the favor will come back to him much bigger.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "マーロック",
+      "砂船"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-key-32-96",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41482",
+    "title": "The Bond",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/65-Breath_of_Fire_IV_01701.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/",
+    "width": 640,
+    "height": 480,
+    "alt": "Marlok lends the Bond to Cray, Ryu, Nina, Ershin, Ursula and Scias beside his sandflier in Shyde.",
+    "caption": "Marlok lends the Bond to Cray, Ryu, Nina, Ershin, Ursula and Scias beside his sandflier in Shyde.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The Bond"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-hae-ryong-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41482",
+    "title": "アビト in 水竜のほこら",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixRG_Kccy6Ojqt-LyrybWa26wgWnTLAfZ6WkInin84DZ86VWRfXj6qDP7EHGDeCtTRH3WQU-Nf0OoFiTYW1FT3pOuRI18t_rHHIJfzeXopQA2Igb_TGQY09sK1_xRSuG-9cuNuFnF6Lg5s/s800/BoF4-101.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-18.html",
+    "width": 800,
+    "height": 600,
+    "alt": "アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).",
+    "caption": "アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "アビト",
+      "ニーナ",
+      "リュウ",
+      "クレイ",
+      "水竜のほこら"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-key-boss-won-qu-gate-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41483",
+    "title": "オンクー at the tomb",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFHIeBitOPZDk4_YsVbKrJikxA1YlzilUupf4DdU48QDCvtx_SGMMIxSkcHKjwovd40wKygXNHykVLGlqIndgO7DGoZBVnyNZplAO-pkcyZc7Al6zN34Dsara95HxCgqu6rTAD_dMo8am0/s800/BoF4-128.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-22.html",
+    "width": 800,
+    "height": 600,
+    "alt": "オンクー (Won-Qu) asks アースラ (Ursula), リュウ (Ryu) and ニーナ (Nina) who dares to enter the resting place of its master, at 皇帝墓所 (the tomb of Fou-Lu).",
+    "caption": "オンクー (Won-Qu) asks アースラ (Ursula), リュウ (Ryu) and ニーナ (Nina) who dares to enter the resting place of its master, at 皇帝墓所 (the tomb of Fou-Lu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 22).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "オンクー",
+      "アースラ",
+      "リュウ",
+      "ニーナ",
+      "皇帝墓所"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-key-44-15",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41483",
+    "title": "The key items",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/15-Breath_of_Fire_IV_02342.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "The list of key items in the emperor's tomb: Copper Ball, Jadestone, Fire Gem, Salt Stone, Earth Gem, Wind Gem and Bead.",
+    "caption": "The list of key items in the emperor's tomb: Copper Ball, Jadestone, Fire Gem, Salt Stone, Earth Gem, Wind Gem and Bead.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The key items"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-44-21",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41483",
+    "title": "The Bead crumbles",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/20-Breath_of_Fire_IV_02347.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Bead crumbles in the main room of the emperor's tomb. Ryu stands in the doorway.",
+    "caption": "The Bead crumbles in the main room of the emperor's tomb. Ryu stands in the doorway.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The Bead crumbles"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-44-37",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41483",
+    "title": "Won-qu's Gem",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/34-Breath_of_Fire_IV_02360.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Nina and Ursula receive Won-qu's Gem in the emperor's tomb.",
+    "caption": "Ryu, Nina and Ursula receive Won-qu's Gem in the emperor's tomb.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Won-qu's Gem"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-boss-dragonne-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41484",
+    "title": "ドラゴニュート",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjY-aD-5XQuCVniJpVKJQc79oZc_0hMKlfyAtyc2WXgcVwxtVhdUl7Nd82qKHKlrAx2mRf6M00zo3hXF2Iryhkv7d7RwMPJ7gh5ryT2eEw-iu0baex7MtKbQxjY2EjxMUjGiclHTTX2xpt/s800/BoF4-139.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-24.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of ドラゴニュート (Dragonne) in 皇城 (the Imperial Castle). It is a prototype of a dragon made by people, and attacks marked ★ take away its power to heal.",
+    "caption": "The data of ドラゴニュート (Dragonne) in 皇城 (the Imperial Castle). It is a prototype of a dragon made by people, and attacks marked ★ take away its power to heal.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 24).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ドラゴニュート",
+      "皇城"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-key-49-29",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41484",
+    "title": "The Castle Key",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/24-Breath_of_Fire_IV_02611.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ershin has shaken the Castle Key off the cupboard in the room of the night watch in the Imperial Castle. Ryu and Ursula stand beside her.",
+    "caption": "Ershin has shaken the Castle Key off the cupboard in the room of the night watch in the Imperial Castle. Ryu and Ursula stand beside her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The Castle Key"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-49-67",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41484",
+    "title": "The Blue Charm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/58-Breath_of_Fire_IV_02645.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Ershin and Ursula get the Blue Charm on the first floor of the Imperial Castle.",
+    "caption": "Ryu, Ershin and Ursula get the Blue Charm on the first floor of the Imperial Castle.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The Blue Charm"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-50-4",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41484",
+    "title": "A blue seal burns",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/4-Breath_of_Fire_IV_02654.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/",
+    "width": 640,
+    "height": 480,
+    "alt": "A blue seal burns away on a door near the entrance of the Imperial Castle.",
+    "caption": "A blue seal burns away on a door near the entrance of the Imperial Castle.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "A blue seal burns"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-50-35",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41484",
+    "title": "A yellow seal",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/33-Breath_of_Fire_IV_02682.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Ursula and Ershin at a door with a yellow seal on B2 of the Imperial Castle.",
+    "caption": "Ryu, Ursula and Ershin at a door with a yellow seal on B2 of the Imperial Castle.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "A yellow seal"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-50-41",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41484",
+    "title": "The Red Charm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/39-Breath_of_Fire_IV_02688.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Ershin and Ursula get the Red Charm in the Imperial Castle. A door with a red seal is at the lower left.",
+    "caption": "Ryu, Ershin and Ursula get the Red Charm in the Imperial Castle. A door with a red seal is at the lower left.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The Red Charm"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-key-45-9",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41485",
+    "title": "The wrong name",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/9-Breath_of_Fire_IV_02385.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2045/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu, Ershin and Ursula find a crystal in En Jhou. The message calls it the Earth Gem, but it is the Flawed Gem.",
+    "caption": "Ryu, Ershin and Ursula find a crystal in En Jhou. The message calls it the Earth Gem, but it is the Flawed Gem.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "The wrong name"
+    ],
+    "language": "english"
   }
 ]

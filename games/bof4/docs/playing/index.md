@@ -268,7 +268,7 @@ Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry21.html). The English
 
 ## [42303] Trading treasures
 
-One treasure can be traded for a better one at each of these places, in any order. Marlok teaches more when he is shown a better treasure.
+One treasure can be traded for a better one at each of these places, in any order. Marlok teaches more when he is shown a better treasure. The Japanese names of the ten treasures are on [Key items](../items/key-items.md#41485).
 
 <!-- illustration:bof4-play-tin-ball -->
 ![A child at the orphanage in Synesta has traded the Tin Ball to the party.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/26-Breath_of_Fire_IV_01731.jpg)
