@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.62 - 2027-01-01
+
+- Added the fourth part of the journey of II: the mother of Rand, the wings of Nina and Mina, Evrai and the resistance.
+- It has 68 pictures, 34 scenes in Japanese and English each.
+
 ## 0.3.61 - 2027-01-01
 
 - Added the third part of the journey of II: the circus and Spar, Highfort, the queen of Tunlan and the memory of the wise tree.
