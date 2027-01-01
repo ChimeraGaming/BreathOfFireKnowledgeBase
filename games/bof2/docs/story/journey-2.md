@@ -1,0 +1,607 @@
+# [22430] The Journey, Part 2: スイマー城 (SimaFort), トラウト (Trout) and the Whale
+
+The story goes on with the prince who was a frog. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. The English pictures are from Scintilla's playthrough, which uses a fan translation. A table of its names is in [part 1](journey.md). This page has story spoilers.
+
+## [22431] The false prince of スイマー城 (SimaFort)
+
+タペタ (Jean) comes home and finds another prince on the throne.
+
+<!-- illustration:bof2-journey-carried-japanese -->
+![The soldiers of スイマー城 (SimaFort) carry their own prince タペタ (Jean) away. He finds it fun to be carried.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140107.jpg)
+
+*The soldiers of スイマー城 (SimaFort) carry their own prince タペタ (Jean) away. He finds it fun to be carried.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-carried-japanese -->
+
+<!-- illustration:bof2-journey-carried -->
+![The soldiers of SimaFort carry their own prince Jean away. He says that they wait on him hand and foot.](https://lparchive.org/Breath-of-Fire-II/Update%2026/16-Breath_of_Fire_II_%28USA%29027.png)
+
+*The soldiers of SimaFort carry their own prince Jean away. He says that they wait on him hand and foot.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2026/).
+<!-- /illustration:bof2-journey-carried -->
+
+<!-- illustration:bof2-journey-petape-japanese -->
+![ペタペ, the sister of タペタ (Jean), pushes a heavy stone toward the water outside スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140059.jpg)
+
+*ペタペ, the sister of タペタ (Jean), pushes a heavy stone toward the water outside スイマー城 (SimaFort).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-petape-japanese -->
+
+<!-- illustration:bof2-journey-petape -->
+![The sister of Jean, called Petape in this translation, counts to three and pushes a heavy stone toward the water.](https://lparchive.org/Breath-of-Fire-II/Update%2026/31-Breath_of_Fire_II_%28USA%29039.png)
+
+*The sister of Jean, called Petape in this translation, counts to three and pushes a heavy stone toward the water.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2026/).
+<!-- /illustration:bof2-journey-petape -->
+
+<!-- illustration:bof2-journey-worms-japanese -->
+![The party stands at a pen full of worms in the kitchens of スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140044.jpg)
+
+*The party stands at a pen full of worms in the kitchens of スイマー城 (SimaFort).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-worms-japanese -->
+
+<!-- illustration:bof2-journey-worms -->
+![In the kitchens of SimaFort, Ryu sees the bat-winged thief in a cage full of insects.](https://lparchive.org/Breath-of-Fire-II/Update%2027/32-Breath_of_Fire_II_%28USA%29026.png)
+
+*In the kitchens of SimaFort, Ryu sees the bat-winged thief in a cage full of insects.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2027/).
+<!-- /illustration:bof2-journey-worms -->
+
+<!-- illustration:bof2-journey-cell-japanese -->
+![タペタ (Jean) paints in his cell and says that the prince Tapeta will simply become plain Tapeta.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140054.jpg)
+
+*タペタ (Jean) paints in his cell and says that the prince Tapeta will simply become plain Tapeta.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-cell-japanese -->
+
+<!-- illustration:bof2-journey-cell -->
+![Jean apologizes in his cell that these rooms are not as fine as his own.](https://lparchive.org/Breath-of-Fire-II/Update%2027/51-Breath_of_Fire_II_%28USA%29041.png)
+
+*Jean apologizes in his cell that these rooms are not as fine as his own.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2027/).
+<!-- /illustration:bof2-journey-cell -->
+
+His own soldiers arrest him. Only his sister ペタペ knows the truth. She gives the party gills, so that they can breathe under water and reach the cells. On the way they see the thief with the bat wings, who was caught in the castle. [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [playthrough part 26](https://lparchive.org/Breath-of-Fire-II/Update%2026/), [playthrough part 27](https://lparchive.org/Breath-of-Fire-II/Update%2027/).
+
+## [22432] The ring of the prince
+
+The royal ring can prove who the real prince is, but タペタ (Jean) gave it to ニムフ (Nimufu).
+
+<!-- illustration:bof2-journey-witchparty-japanese -->
+![A drunk witch fights the party in the やまねこレストラン. The owner stands behind the counter.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140047.jpg)
+
+*A drunk witch fights the party in the やまねこレストラン. The owner stands behind the counter.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-witchparty-japanese -->
+
+<!-- illustration:bof2-journey-witchparty -->
+![A drunk witch fights Ryu, Katt, Sten and Nina in the Wildcat Café. The owner stands behind the counter.](https://lparchive.org/Breath-of-Fire-II/Update%2028/28-Breath_of_Fire_II_%28USA%29020.png)
+
+*A drunk witch fights Ryu, Katt, Sten and Nina in the Wildcat Café. The owner stands behind the counter.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2028/).
+<!-- /illustration:bof2-journey-witchparty -->
+
+<!-- illustration:bof2-journey-toilet-japanese -->
+![The game asks if リュウ (Ryu) wants to jump into the toilet of the やまねこレストラン after the ring.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140052.jpg)
+
+*The game asks if リュウ (Ryu) wants to jump into the toilet of the やまねこレストラン after the ring.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-toilet-japanese -->
+
+<!-- illustration:bof2-journey-toilet -->
+![The game asks if Ryu wants to go down the toilet of the Wildcat Café after the ring.](https://lparchive.org/Breath-of-Fire-II/Update%2028/38-Breath_of_Fire_II_%28USA%29030.png)
+
+*The game asks if Ryu wants to go down the toilet of the Wildcat Café after the ring.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2028/).
+<!-- /illustration:bof2-journey-toilet -->
+
+<!-- illustration:bof2-journey-nuts-japanese -->
+![ニムフ (Nimufu) finds it strange that anybody would jump into a toilet for such a thing.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140105.jpg)
+
+*ニムフ (Nimufu) finds it strange that anybody would jump into a toilet for such a thing.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-nuts-japanese -->
+
+<!-- illustration:bof2-journey-nuts -->
+![Nimufu asks if the party is nuts, because they come back from the toilet with the ring.](https://lparchive.org/Breath-of-Fire-II/Update%2028/45-Breath_of_Fire_II_%28USA%29037.png)
+
+*Nimufu asks if the party is nuts, because they come back from the toilet with the ring.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2028/).
+<!-- /illustration:bof2-journey-nuts -->
+
+A note in her tower sends the party to the やまねこレストラン, where the witches have a party. ニムフ has dropped the ring into the toilet. The drunk witch can be fought as often as the player likes, as the diary notes. In 魔女の塔 (Witch's Tower) the people of stone are themselves again. [diary entry of 2024-08-04](https://kiroe.hatenablog.com/entry/2024/08/04/164741), [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [playthrough part 28](https://lparchive.org/Breath-of-Fire-II/Update%2028/).
+
+## [22433] The cooking contest
+
+The false prince has a ring of his own, so the two princes must cook against each other.
+
+<!-- illustration:bof2-journey-badwords-japanese -->
+![In the throne room of スイマー城 (SimaFort), ペタペ is told not to use such rude words.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140049.jpg)
+
+*In the throne room of スイマー城 (SimaFort), ペタペ is told not to use such rude words.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-badwords-japanese -->
+
+<!-- illustration:bof2-journey-badwords -->
+![The sister of Jean argues with the false prince in the throne room of SimaFort.](https://lparchive.org/Breath-of-Fire-II/Update%2030/7-Breath_of_Fire_II_%28USA%29003.png)
+
+*The sister of Jean argues with the false prince in the throne room of SimaFort.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2030/).
+<!-- /illustration:bof2-journey-badwords -->
+
+<!-- illustration:bof2-journey-menu-japanese -->
+![The false prince comes into the kitchen of スイマー城 (SimaFort) and finds the menu tasty: cockroach, worm and goldfly.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140102.jpg)
+
+*The false prince comes into the kitchen of スイマー城 (SimaFort) and finds the menu tasty: cockroach, worm and goldfly.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-menu-japanese -->
+
+<!-- illustration:bof2-journey-menu -->
+![The false prince comes into the kitchen of SimaFort and praises the menu.](https://lparchive.org/Breath-of-Fire-II/Update%2030/36-Breath_of_Fire_II_%28USA%29026.png)
+
+*The false prince comes into the kitchen of SimaFort and praises the menu.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2030/).
+<!-- /illustration:bof2-journey-menu -->
+
+<!-- illustration:bof2-journey-goldflytalk-japanese -->
+![金バエ (GoldFly) says that they are a million years too early to catch him, under スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163245.jpg)
+
+*金バエ (GoldFly) says that they are a million years too early to catch him, under スイマー城 (SimaFort).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
+<!-- /illustration:bof2-journey-goldflytalk-japanese -->
+
+<!-- illustration:bof2-journey-goldflytalk -->
+![GoldFly, called Greenbottle in this translation, laughs at a soldier under SimaFort.](https://lparchive.org/Breath-of-Fire-II/Update%2031/35-Breath_of_Fire_II_%28USA%29028.png)
+
+*GoldFly, called Greenbottle in this translation, laughs at a soldier under SimaFort.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2031/).
+<!-- /illustration:bof2-journey-goldflytalk -->
+
+<!-- illustration:bof2-journey-littleroach-japanese -->
+![Small roaches run through the passages under スイマー城 (SimaFort). They cry ゴキーー.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163248.jpg)
+
+*Small roaches run through the passages under スイマー城 (SimaFort). They cry ゴキーー.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
+<!-- /illustration:bof2-journey-littleroach-japanese -->
+
+<!-- illustration:bof2-journey-littleroach -->
+![Small roaches run through the passages under SimaFort and squeal.](https://lparchive.org/Breath-of-Fire-II/Update%2032/8-Breath_of_Fire_II_%28USA%29004.png)
+
+*Small roaches run through the passages under SimaFort and squeal.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2032/).
+<!-- /illustration:bof2-journey-littleroach -->
+
+<!-- illustration:bof2-journey-bigroach-japanese -->
+![大ゴキブリ (G-Roach) blocks the way of リュウ (Ryu) under スイマー城 (SimaFort) before the fight.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163241.jpg)
+
+*大ゴキブリ (G-Roach) blocks the way of リュウ (Ryu) under スイマー城 (SimaFort) before the fight.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
+<!-- /illustration:bof2-journey-bigroach-japanese -->
+
+<!-- illustration:bof2-journey-bigroach -->
+![G-Roach, called Giant Cockroach in this translation, blocks the way of Ryu before the fight.](https://lparchive.org/Breath-of-Fire-II/Update%2032/16-Breath_of_Fire_II_%28USA%29010.png)
+
+*G-Roach, called Giant Cockroach in this translation, blocks the way of Ryu before the fight.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2032/).
+<!-- /illustration:bof2-journey-bigroach -->
+
+<!-- illustration:bof2-journey-brother-japanese -->
+![タペタ (Jean) is happy that his sister ペタペ is not angry any more.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163301.jpg)
+
+*タペタ (Jean) is happy that his sister ペタペ is not angry any more.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
+<!-- /illustration:bof2-journey-brother-japanese -->
+
+<!-- illustration:bof2-journey-brother -->
+![Jean says that the kingdom is in safe hands with his sister.](https://lparchive.org/Breath-of-Fire-II/Update%2034/57-Breath_of_Fire_II_%28USA%29046.png)
+
+*Jean says that the kingdom is in safe hands with his sister.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
+<!-- /illustration:bof2-journey-brother -->
+
+The party fetches the ingredients from under the castle: a giant cockroach, a worm and the 金バエ (GoldFly). The head cook has been won over by the false prince, and in the end the party has to fight him. His real form is クワドラ (Kuwadora). Then タペタ (Jean) joins again. For the contest itself see [料理勝負](index.md), and for the fights see [Bosses](../playing/bosses.md). [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [diary entry of 2024-08-15](https://kiroe.hatenablog.com/entry/2024/08/15/164633), [playthrough part 30](https://lparchive.org/Breath-of-Fire-II/Update%2030/), [playthrough part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [playthrough part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/), [playthrough part 33](https://lparchive.org/Breath-of-Fire-II/Update%2033/), [playthrough part 34](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
+
+## [22434] The house of トラウト (Trout)
+
+The party brings パティ (Patty) to トラウト, and the name of ボッシュ (Bow) is cleared.
+
+<!-- illustration:bof2-journey-kilgore-japanese -->
+![キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164829.jpg)
+
+*キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-kilgore-japanese -->
+
+<!-- illustration:bof2-journey-kilgore -->
+![The man called Kilgore in this translation stops the party in front of the mansion of Trout and asks if Bow was caught.](https://lparchive.org/Breath-of-Fire-II/Update%2037/36-Breath_of_Fire_II_%28USA%29026.png)
+
+*The man called Kilgore in this translation stops the party in front of the mansion of Trout and asks if Bow was caught.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2037/).
+<!-- /illustration:bof2-journey-kilgore -->
+
+<!-- illustration:bof2-journey-mansion-japanese -->
+![リュウ (Ryu) and ボッシュ (Bow) search the house of トラウト (Trout) at night.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164827.jpg)
+
+*リュウ (Ryu) and ボッシュ (Bow) search the house of トラウト (Trout) at night.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-mansion-japanese -->
+
+<!-- illustration:bof2-journey-mansion -->
+![Ryu and Bow search the mansion of Trout at night.](https://lparchive.org/Breath-of-Fire-II/Update%2038/9-Breath_of_Fire_II_%28USA%29006.png)
+
+*Ryu and Bow search the mansion of Trout at night.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
+<!-- /illustration:bof2-journey-mansion -->
+
+<!-- illustration:bof2-journey-prisoner-japanese -->
+![A prisoner under the house of トラウト (Trout) says that the man took his くじらまんじゅう from him and locked him up.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164807.jpg)
+
+*A prisoner under the house of トラウト (Trout) says that the man took his くじらまんじゅう from him and locked him up.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-prisoner-japanese -->
+
+<!-- illustration:bof2-journey-prisoner -->
+![Ryu and Bow find the hidden cellar with the prisoners of Trout.](https://lparchive.org/Breath-of-Fire-II/Update%2038/17-Breath_of_Fire_II_%28USA%29014.png)
+
+*Ryu and Bow find the hidden cellar with the prisoners of Trout.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
+<!-- /illustration:bof2-journey-prisoner -->
+
+<!-- illustration:bof2-journey-trout-japanese -->
+![トラウト (Trout) has turned into a monster in front of リュウ (Ryu), ボッシュ (Bow) and the chained パティ (Patty).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164832.jpg)
+
+*トラウト (Trout) has turned into a monster in front of リュウ (Ryu), ボッシュ (Bow) and the chained パティ (Patty).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-trout-japanese -->
+
+<!-- illustration:bof2-journey-trout -->
+![Trout has turned into a monster in front of Ryu, Bow and the chained Patty.](https://lparchive.org/Breath-of-Fire-II/Update%2038/32-Breath_of_Fire_II_%28USA%29027.png)
+
+*Trout has turned into a monster in front of Ryu, Bow and the chained Patty.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
+<!-- /illustration:bof2-journey-trout -->
+
+<!-- illustration:bof2-journey-stirs-japanese -->
+![The forest around ゲイト村 (Gate) has withered. The text says that something evil has just stirred.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164804.jpg)
+
+*The forest around ゲイト村 (Gate) has withered. The text says that something evil has just stirred.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-stirs-japanese -->
+
+<!-- illustration:bof2-journey-stirs -->
+![The forest around Gate has withered. The text says that something writhes in the darkness.](https://lparchive.org/Breath-of-Fire-II/Update%2038/72-Breath_of_Fire_II_%28USA%29064.png)
+
+*The forest around Gate has withered. The text says that something writhes in the darkness.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
+<!-- /illustration:bof2-journey-stirs -->
+
+キルゴア had sent ボッシュ into that house in the first place. He asks him to go in once more, because something is wrong with トラウト. リュウ (Ryu) and ボッシュ go alone, find a hidden cellar behind a mirror and free パティ. Far away, the forest around ゲイト村 (Gate) withers. [diary entry of 2024-08-18](https://kiroe.hatenablog.com/entry/2024/08/18/171118), [playthrough part 37](https://lparchive.org/Breath-of-Fire-II/Update%2037/), [playthrough part 38](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
+
+## [22435] The rangers give up
+
+Four rangers went to ゲイト村 (Gate), met a demon and came back to say that this is no job for rangers.
+
+<!-- illustration:bof2-journey-chief-japanese -->
+![The chief of the rangers tells ボッシュ (Bow) that they can only wait for a hero to appear.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164818.jpg)
+
+*The chief of the rangers tells ボッシュ (Bow) that they can only wait for a hero to appear.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-chief-japanese -->
+
+<!-- illustration:bof2-journey-chief -->
+![The chief of the rangers tells Bow that he agrees with the men who gave up.](https://lparchive.org/Breath-of-Fire-II/Update%2039/31-Breath_of_Fire_II_%28USA%29025.png)
+
+*The chief of the rangers tells Bow that he agrees with the men who gave up.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2039/).
+<!-- /illustration:bof2-journey-chief -->
+
+<!-- illustration:bof2-journey-sylvia-japanese -->
+![シルビア comes in with the news that the rich トラウト (Trout) was a monster.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164821.jpg)
+
+*シルビア comes in with the news that the rich トラウト (Trout) was a monster.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-sylvia-japanese -->
+
+<!-- illustration:bof2-journey-sylvia -->
+![Sylvia comes in with the news that Trout had been possessed by a demon.](https://lparchive.org/Breath-of-Fire-II/Update%2039/38-Breath_of_Fire_II_%28USA%29032.png)
+
+*Sylvia comes in with the news that Trout had been possessed by a demon.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2039/).
+<!-- /illustration:bof2-journey-sylvia -->
+
+<!-- illustration:bof2-journey-noheroes-japanese -->
+![The chief tells リュウ (Ryu) and ボッシュ (Bow) not to try to be heroes, but to do their best at what they can do.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164810.jpg)
+
+*The chief tells リュウ (Ryu) and ボッシュ (Bow) not to try to be heroes, but to do their best at what they can do.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-noheroes-japanese -->
+
+<!-- illustration:bof2-journey-noheroes -->
+![The chief tells Ryu and Bow not to be reckless.](https://lparchive.org/Breath-of-Fire-II/Update%2039/46-Breath_of_Fire_II_%28USA%29040.png)
+
+*The chief tells Ryu and Bow not to be reckless.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2039/).
+<!-- /illustration:bof2-journey-noheroes -->
+
+<!-- illustration:bof2-journey-circushint-japanese -->
+![ステン (Sten) says that he turned the circus down, because it was going to 音楽の国 (Tunlan).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164813.jpg)
+
+*ステン (Sten) says that he turned the circus down, because it was going to 音楽の国 (Tunlan).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
+<!-- /illustration:bof2-journey-circushint-japanese -->
+
+<!-- illustration:bof2-journey-circushint -->
+![Sten says that he turned the circus down because of Tunlan, called Melodia in this translation.](https://lparchive.org/Breath-of-Fire-II/Update%2040/9-New_Breath_of_Fire_II_%28USA%29008.png)
+
+*Sten says that he turned the circus down because of Tunlan, called Melodia in this translation.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2040/).
+<!-- /illustration:bof2-journey-circushint -->
+
+リュウ (Ryu) and ボッシュ (Bow) have seen that demon before, when they were children. The chief tells them about 草の人, the people who can talk to plants, and so the search for one of them begins. [diary entry of 2024-08-18](https://kiroe.hatenablog.com/entry/2024/08/18/171118), [playthrough part 39](https://lparchive.org/Breath-of-Fire-II/Update%2039/), [playthrough part 40](https://lparchive.org/Breath-of-Fire-II/Update%2040/).
+
+## [22436] The whale グランパ
+
+The party falls through a hole at くじら岬 and lands in the mouth of a whale.
+
+<!-- illustration:bof2-journey-whalebuns-japanese -->
+![The children in the shop at くじら岬 ask the party to buy くじらまんじゅう. They eat them every day.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163406.jpg)
+
+*The children in the shop at くじら岬 ask the party to buy くじらまんじゅう. They eat them every day.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-whalebuns-japanese -->
+
+<!-- illustration:bof2-journey-whalebuns -->
+![In the shop at Whale Cape the party hears from someone who eats nothing but Bunwhales every day.](https://lparchive.org/Breath-of-Fire-II/Update%2041/22-Breath_of_Fire_II_%28USA%29017.png)
+
+*In the shop at Whale Cape the party hears from someone who eats nothing but Bunwhales every day.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2041/).
+<!-- /illustration:bof2-journey-whalebuns -->
+
+<!-- illustration:bof2-journey-bunlist-japanese -->
+![The shop at くじら岬 sells nothing but くじらまんじゅう, for 100 Z each.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163417.jpg)
+
+*The shop at くじら岬 sells nothing but くじらまんじゅう, for 100 Z each.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-bunlist-japanese -->
+
+<!-- illustration:bof2-journey-bunlist -->
+![The shop at Whale Cape sells nothing but Bunwhales, for 100 Z each.](https://lparchive.org/Breath-of-Fire-II/Update%2041/24-Breath_of_Fire_II_%28USA%29019.png)
+
+*The shop at Whale Cape sells nothing but Bunwhales, for 100 Z each.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2041/).
+<!-- /illustration:bof2-journey-bunlist -->
+
+<!-- illustration:bof2-journey-asleep-japanese -->
+![マイヨール explains inside the mouth of the whale グランパ that he sleeps all the time and cannot be talked to.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163404.jpg)
+
+*マイヨール explains inside the mouth of the whale グランパ that he sleeps all the time and cannot be talked to.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-asleep-japanese -->
+
+<!-- illustration:bof2-journey-asleep -->
+![The old man inside the mouth of the whale explains that he cannot wake him up.](https://lparchive.org/Breath-of-Fire-II/Update%2042/5-Breath_of_Fire_II_%28USA%29002.png)
+
+*The old man inside the mouth of the whale explains that he cannot wake him up.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
+<!-- /illustration:bof2-journey-asleep -->
+
+<!-- illustration:bof2-journey-dolphins-japanese -->
+![マイヨール calls トリー and トン, the two in the water inside the whale.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163430.jpg)
+
+*マイヨール calls トリー and トン, the two in the water inside the whale.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-dolphins-japanese -->
+
+<!-- illustration:bof2-journey-dolphins -->
+![The old man asks the two in the water for a ride home. This translation calls them Poe and Sydon. In Capcom's English text they are Tree and Ton.](https://lparchive.org/Breath-of-Fire-II/Update%2042/22-Breath_of_Fire_II_%28USA%29016.png)
+
+*The old man asks the two in the water for a ride home. This translation calls them Poe and Sydon. In Capcom's English text they are Tree and Ton.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
+<!-- /illustration:bof2-journey-dolphins -->
+
+<!-- illustration:bof2-journey-dolphinride-japanese -->
+![トリー and トン swim in the mouth of the whale グランパ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163425.jpg)
+
+*トリー and トン swim in the mouth of the whale グランパ.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-dolphinride-japanese -->
+
+<!-- illustration:bof2-journey-dolphinride -->
+![The old man rides out of the mouth of the whale on the back of one of the two.](https://lparchive.org/Breath-of-Fire-II/Update%2042/25-Breath_of_Fire_II_%28USA%29019.png)
+
+*The old man rides out of the mouth of the whale on the back of one of the two.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
+<!-- /illustration:bof2-journey-dolphinride -->
+
+<!-- illustration:bof2-journey-uvula-japanese -->
+![リュウ (Ryu) finds the uvula of the whale グランパ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163427.jpg)
+
+*リュウ (Ryu) finds the uvula of the whale グランパ.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-uvula-japanese -->
+
+<!-- illustration:bof2-journey-uvula -->
+![Ryu stands in front of the uvula of the whale. Later Katt hits it to wake him up.](https://lparchive.org/Breath-of-Fire-II/Update%2042/27-Breath_of_Fire_II_%28USA%29021.png)
+
+*Ryu stands in front of the uvula of the whale. Later Katt hits it to wake him up.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
+<!-- /illustration:bof2-journey-uvula -->
+
+<!-- illustration:bof2-journey-inscription-japanese -->
+![Words are written on the stone doll in the belly of the whale. It is ムマ (Munmar).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163409.jpg)
+
+*Words are written on the stone doll in the belly of the whale. It is ムマ (Munmar).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-inscription-japanese -->
+
+<!-- illustration:bof2-journey-inscription -->
+![There is an inscription on the stone statue in the belly of the whale. It is Munmar.](https://lparchive.org/Breath-of-Fire-II/Update%2043/11-Breath_of_Fire_II_%28USA%29006.png)
+
+*There is an inscription on the stone statue in the belly of the whale. It is Munmar.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2043/).
+<!-- /illustration:bof2-journey-inscription -->
+
+<!-- illustration:bof2-journey-happyface-japanese -->
+![ムマ (Munmar) complains before the fight that the party looks as if they had no worries.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163433.jpg)
+
+*ムマ (Munmar) complains before the fight that the party looks as if they had no worries.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-happyface-japanese -->
+
+<!-- illustration:bof2-journey-happyface -->
+![Munmar asks before the fight what there is to be happy about.](https://lparchive.org/Breath-of-Fire-II/Update%2043/22-Breath_of_Fire_II_%28USA%29017.png)
+
+*Munmar asks before the fight what there is to be happy about.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2043/).
+<!-- /illustration:bof2-journey-happyface -->
+
+<!-- illustration:bof2-journey-cansleep-japanese -->
+![The beaten ムマ (Munmar) is happy that it can finally sleep.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163401.jpg)
+
+*The beaten ムマ (Munmar) is happy that it can finally sleep.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-cansleep-japanese -->
+
+<!-- illustration:bof2-journey-cansleep -->
+![The beaten Munmar says thanks, because it might be able to sleep now.](https://lparchive.org/Breath-of-Fire-II/Update%2043/27-Breath_of_Fire_II_%28USA%29021.png)
+
+*The beaten Munmar says thanks, because it might be able to sleep now.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2043/).
+<!-- /illustration:bof2-journey-cansleep -->
+
+<!-- illustration:bof2-journey-whalebell-japanese -->
+![マイヨール is happy in his cave that he can play with グランパ again.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163436.jpg)
+
+*マイヨール is happy in his cave that he can play with グランパ again.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-whalebell-japanese -->
+
+<!-- illustration:bof2-journey-whalebell -->
+![The old man gives the Whale Bell to the party in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
+
+*The old man gives the Whale Bell to the party in his cave.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
+<!-- /illustration:bof2-journey-whalebell -->
+
+He has slept ever since he swallowed a stone doll. After the fight with ムマ (Munmar) リンプー (Katt) hits his uvula, and グランパ wakes up. The cape was the whale himself. With the bell of マイヨール the party can call him on any beach and ride across the sea. [diary entry of 2024-08-25](https://kiroe.hatenablog.com/entry/2024/08/25/164822), [playthrough part 41](https://lparchive.org/Breath-of-Fire-II/Update%2041/), [playthrough part 42](https://lparchive.org/Breath-of-Fire-II/Update%2042/), [playthrough part 43](https://lparchive.org/Breath-of-Fire-II/Update%2043/), [playthrough part 44](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
+
+## [22437] ディース (Bleu)
+
+With the whale the party can look for ディース from the first game, who is not needed for the story.
+
+<!-- illustration:bof2-journey-deisout-japanese -->
+![In the cave of ディース (Bleu), リュウ (Ryu) hears that she has gone out.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163419.jpg)
+
+*In the cave of ディース (Bleu), リュウ (Ryu) hears that she has gone out.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-deisout-japanese -->
+
+<!-- illustration:bof2-journey-deisout -->
+![In the cave of Bleu, called Deis in this translation, Ryu hears that she is not in.](https://lparchive.org/Breath-of-Fire-II/Update%2044/26-Breath_of_Fire_II_%28USA%29021.png)
+
+*In the cave of Bleu, called Deis in this translation, Ryu hears that she is not in.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
+<!-- /illustration:bof2-journey-deisout -->
+
+<!-- illustration:bof2-journey-deisjoins-japanese -->
+![The message says that ディース (Bleu) has forced her way into the party.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163412.jpg)
+
+*The message says that ディース (Bleu) has forced her way into the party.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-deisjoins-japanese -->
+
+<!-- illustration:bof2-journey-deisjoins -->
+![The message says that Bleu joined the party whether you like it or not.](https://lparchive.org/Breath-of-Fire-II/Update%2044/38-Breath_of_Fire_II_%28USA%29031.png)
+
+*The message says that Bleu joined the party whether you like it or not.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
+<!-- /illustration:bof2-journey-deisjoins -->
+
+<!-- illustration:bof2-journey-dontleave-japanese -->
+![ニーナ (Nina) asks リュウ (Ryu) in 共同体 (TownShip) not to abandon her, now that ディース (Bleu) is there.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163414.jpg)
+
+*ニーナ (Nina) asks リュウ (Ryu) in 共同体 (TownShip) not to abandon her, now that ディース (Bleu) is there.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-dontleave-japanese -->
+
+<!-- illustration:bof2-journey-dontleave -->
+![Nina asks Ryu in TownShip to bring her along from time to time, even if Bleu is the stronger magician.](https://lparchive.org/Breath-of-Fire-II/Update%2045/6-New_Breath_of_Fire_II_%28USA%29005.png)
+
+*Nina asks Ryu in TownShip to bring her along from time to time, even if Bleu is the stronger magician.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2045/).
+<!-- /illustration:bof2-journey-dontleave -->
+
+The playthrough follows the coast from 共同体 (TownShip) down and around the southern end to the first beach. From there the cave is six steps up and one step right. She is not at home. She sits among the students upstairs in the magic school of HomeTown. [diary entry of 2024-08-25](https://kiroe.hatenablog.com/entry/2024/08/25/164822), [playthrough part 44](https://lparchive.org/Breath-of-Fire-II/Update%2044/), [playthrough part 45](https://lparchive.org/Breath-of-Fire-II/Update%2045/).
+
+[Part 1](journey.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

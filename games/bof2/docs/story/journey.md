@@ -617,4 +617,4 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 At each sign the guests leave something behind or put something on, until they wear napkins and carry forks, and at last they salt themselves. The cook ヤマネコ (Wildcat) wants to eat them. In the playthrough the answer Rare at the last sign matters. Afterwards he teaches one of the party his skill せんぎり, called Slice in the translation. [diary entry of 2024-08-04](https://kiroe.hatenablog.com/entry/2024/08/04/164741), [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [playthrough part 25](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
 
-[Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

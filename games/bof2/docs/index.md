@@ -75,6 +75,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire II](playing/bosses.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 | The journey, part 1: the lost pet, the Battle Show, Joker, Windia and the frog prince | [Part 1](story/journey.md) |
+| The journey, part 2: SimaFort, Trout, the whale and Bleu | [Part 2](story/journey-2.md) |
 
 The [master index](master-index.md) lists every published chapter. [Search](search.md) accepts section numbers, filenames, addresses, project names and authors.
 
