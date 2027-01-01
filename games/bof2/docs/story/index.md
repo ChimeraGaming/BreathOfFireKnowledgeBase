@@ -2,7 +2,7 @@
 
 In 2015 Capcom showed scenes from the series in たびのきろく (travel record) on its Japanese series site. This page lists 9 of them for Breath of Fire II in story order, with the title that Capcom gave each scene. The text follows the published reports. The English pictures use a later translation, so some names differ from the official English game. This page has story spoilers.
 
-For the whole story in pictures, see the journey: [part 1](journey.md) | [part 2](journey-2.md) | [part 3](journey-3.md) | [part 4](journey-4.md)
+For the whole story in pictures, see the journey: [part 1](journey.md) | [part 2](journey-2.md) | [part 3](journey-3.md) | [part 4](journey-4.md) | [part 5](journey-5.md)
 
 ## [22401] 巨大カエルとの出会い
 

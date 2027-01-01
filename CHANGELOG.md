@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.63 - 2027-01-01
+
+- Added the fifth part of the journey of II: the tomb of the thieves, the duel with Tiga, Bando, the cathedral and the return to Gate.
+- It has 50 pictures, 25 scenes in Japanese and English each.
+
 ## 0.3.62 - 2027-01-01
 
 - Added the fourth part of the journey of II: the mother of Rand, the wings of Nina and Mina, Evrai and the resistance.

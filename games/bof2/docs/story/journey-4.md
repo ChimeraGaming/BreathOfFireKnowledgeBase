@@ -600,4 +600,4 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 They want to attack the 大教会 but have no money. Their sponsor went to the tomb of the thieves and has not come back, so the party goes to look. [diary entry of 2024-12-15](https://kiroe.hatenablog.com/entry/2024/12/15/164646), [playthrough part 75](https://lparchive.org/Breath-of-Fire-II/Update%2075/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 5](journey-5.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
