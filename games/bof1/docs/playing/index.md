@@ -70,7 +70,7 @@ The party grows to as many as eight characters, and four of them take part in ba
 
 ## [12304] Field skills
 
-A field skill works when the character is first in the party. Some must be unlocked by an event. ディース (Bleu) has none. Advice and pictures for each of them are on the page for [the eight heroes](heroes.md).
+A field skill works when the character is first in the party. Some must be unlocked by an event. ディース (Bleu) has none. Advice and pictures for each of them are on the page for [the eight heroes](heroes.md). The rules of battle and the small secrets are under [tips and secrets](tips-and-secrets.md).
 
 <!-- illustration:bof1-nintendo-lava-field -->
 ![Bo, Nina and Ryu stand at a bridge over the lava that flows from a volcano on the world map.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_06.jpg)

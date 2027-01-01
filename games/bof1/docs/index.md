@@ -106,6 +106,8 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Credits](credits/index.md) | Researchers, creators and rights |
 | [Playing the game](playing/index.md) | Menus, battle, ailments, field skills and characters |
 | [The eight heroes](playing/heroes.md) | What each hero can do on the map and in battle, with the best equipment |
+| [Tips and secrets](playing/tips-and-secrets.md) | The rules of battle, useful tricks, Chun-Li in Bleak and other secrets |
+| [Items that run out](items/limited.md) | What exists only once or is sold only for a time |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 | [The journey, part 1](story/journey.md) | The first places of the game in order, from the burning village to Winlan |
 | [The journey, part 2](story/journey-2.md) | Tantar, the Forest of Despair, Agua, the Stone Robot and Auria |

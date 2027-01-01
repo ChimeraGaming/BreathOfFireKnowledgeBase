@@ -412,4 +412,4 @@ Best equipment:
 
 Source: [モグ](https://way78.com/sfc/1993/bof1/chara08.html).
 
-[Playing the game](index.md) | [Dragons and fusions](../combat/dragons-and-fusions.md) | [Magic and abilities](../combat/spells.md) | [Weapons](../items/weapons.md) | [Armor](../items/armor.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)
+[Playing the game](index.md) | [Tips and secrets](tips-and-secrets.md) | [Dragons and fusions](../combat/dragons-and-fusions.md) | [Magic and abilities](../combat/spells.md) | [Weapons](../items/weapons.md) | [Armor](../items/armor.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

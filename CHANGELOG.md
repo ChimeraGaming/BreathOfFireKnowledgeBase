@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.112 - 2027-01-01
+
+- Added tips and secrets of Breath of Fire I and a list of its items that run out, with 12 pictures.
+
 ## 0.3.111 - 2027-01-01
 
 - Added a page for the eight heroes of Breath of Fire I, with their skills on the map and in battle, the best equipment of each and 28 pictures.

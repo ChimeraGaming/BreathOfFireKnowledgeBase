@@ -93,5 +93,36 @@
     "evidence": [
       "https://gesato.com/sfc/bof/code.html"
     ]
+  },
+  {
+    "id": "bof1-gesato-tricks",
+    "name": "ブレスオブファイア 竜の戦士 / 裏技・小ネタ",
+    "author": "ゲームの里",
+    "originalUrl": "https://gesato.com/sfc/bof/koneta.html",
+    "canonicalUrl": "https://gesato.com/sfc/bof/koneta.html",
+    "category": "Player guide",
+    "versions": [
+      "Japanese Super Famicom"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese page of tricks and small secrets for the Super Famicom version: price levels, bonus experience, hidden items, Chun-Li, starting in the middle of the story, and what happens when bosses that cannot be beaten are beaten with cheats.",
+    "verification": "verified",
+    "status": "Accessible guide",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gesato.com/sfc/bof/koneta.html",
+    "limitations": [
+      "In Japanese.",
+      "The codes and tricks were not tried."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://gesato.com/sfc/bof/koneta.html"
+    ]
   }
 ]
