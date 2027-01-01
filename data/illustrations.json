@@ -92508,6 +92508,35 @@
     "scene": "bof4-journey-faeries-seen"
   },
   {
+    "id": "bof4-gif-ershin-headbutt",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42464",
+    "title": "Ershin headbutts a faerie",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/55-FALCON_HEADBUTT.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2017/",
+    "width": 640,
+    "height": 480,
+    "alt": "マスター (Ershin) headbutts a faerie that hides beside リュウ (Ryu) and サイアス (Scias) in パーウッズの森. The picture moves.",
+    "caption": "マスター (Ershin) headbutts a faerie that hides beside リュウ (Ryu) and サイアス (Scias) in パーウッズの森. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Ershin",
+      "Ryu",
+      "Scias",
+      "Faeries"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof4-journey-nina-falls-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-2.md",
@@ -100864,6 +100893,32 @@
     "scene": "bof5-journey-title"
   },
   {
+    "id": "bof5-gif-opening-line",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52411",
+    "title": "First line of the opening",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/10-011.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 696,
+    "height": 524,
+    "alt": "\"This is a tiny tale of time\", the first line of the opening in the English version. The picture moves.",
+    "caption": "\"This is a tiny tale of time\", the first line of the opening in the English version. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Opening"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof5-journey-odjn-head-japanese",
     "gameId": "bof5",
     "file": "games/bof5/docs/story/journey.md",
@@ -101957,6 +102012,33 @@
     ],
     "language": "english",
     "scene": "bof5-journey-ryu-stabbed"
+  },
+  {
+    "id": "bof5-gif-choose-you",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "The voice that wakes Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2007/85-076.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "\"I'll choose you!\" appears after the heartbeats, just before リュウ (Ryu) wakes up with the sword of ボッシュ (Bosch) in his throat. The picture moves.",
+    "caption": "\"I'll choose you!\" appears after the heartbeats, just before リュウ (Ryu) wakes up with the sword of ボッシュ (Bosch) in his throat. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bosch"
+    ],
+    "language": "english"
   },
   {
     "id": "bof5-journey-ryu-pulls-sword-japanese",

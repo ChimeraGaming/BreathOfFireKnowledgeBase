@@ -32,6 +32,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
 <!-- /illustration:bof5-journey-title -->
 
+<!-- illustration:bof5-gif-opening-line -->
+!["This is a tiny tale of time", the first line of the opening in the English version. The picture moves.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/10-011.gif)
+
+*"This is a tiny tale of time", the first line of the opening in the English version. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
+<!-- /illustration:bof5-gif-opening-line -->
+
 The PAL version lets the player choose the language and the picture speed first. [そるらっぴー, part 2](https://sol-rappy.blogspot.com/2015/08/5-2.html), [playthrough part 1](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
 
 ## [52412] The dragon in the vision
@@ -383,6 +391,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/).
 <!-- /illustration:bof5-journey-ryu-stabbed -->
+
+<!-- illustration:bof5-gif-choose-you -->
+!["I'll choose you!" appears after the heartbeats, just before リュウ (Ryu) wakes up with the sword of ボッシュ (Bosch) in his throat. The picture moves.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2007/85-076.gif)
+
+*"I'll choose you!" appears after the heartbeats, just before リュウ (Ryu) wakes up with the sword of ボッシュ (Bosch) in his throat. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/).
+<!-- /illustration:bof5-gif-choose-you -->
 
 <!-- illustration:bof5-journey-ryu-pulls-sword-japanese -->
 ![リュウ (Ryu) has the sword of ボッシュ (Bosch) in his hand, and his eye is red.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjx0ME4sgd7Uv2_ykK6qAdKgSqTGDQODsZb1jceBB5yIdk5OuZNJoZiW-xyWAyxyIukUtQ6w9FiYSYb3PB-TwV8YDKEwAFha_rt1cDPdzJNVfPtih0e898cKipcMrBxIp5vjOFxNU35Lhzd/s512/BoF5-21.jpg)

@@ -71,6 +71,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
 <!-- /illustration:bof4-journey-faeries-seen -->
 
+<!-- illustration:bof4-gif-ershin-headbutt -->
+![マスター (Ershin) headbutts a faerie that hides beside リュウ (Ryu) and サイアス (Scias) in パーウッズの森. The picture moves.](https://lparchive.org/Breath-of-Fire-IV/Update%2017/55-FALCON_HEADBUTT.gif)
+
+*マスター (Ershin) headbutts a faerie that hides beside リュウ (Ryu) and サイアス (Scias) in パーウッズの森. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
+<!-- /illustration:bof4-gif-ershin-headbutt -->
+
 <!-- illustration:bof4-journey-nina-falls-japanese -->
 ![マスター (Ershin) says that they have found ニーナ (Nina), who has landed on リュウ (Ryu) below the tree. サイアス (Scias) looks on.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZHPgQq-bIocu09NtwIQfLc39wuJGb3w7SpvODLiNaiMZY0Jde-AUBYy9E_dh9jIGkZaqY_pOomKaCTZL8ADx5nRqmSHKx4o95N5PUjA3yywdK2tD8ggZ3MhWaiCKsfCwO4OrClfqnBEuT/s800/BoF4-053.jpg)
 

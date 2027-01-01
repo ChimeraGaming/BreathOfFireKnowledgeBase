@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.96 - 2027-01-01
+
+- Added three moving pictures to the story pages: Ershin and the faerie in IV, and two lines of the opening and the awakening in V.
+
 ## 0.3.95 - 2027-01-01
 
 - IV now has a page with all dragon forms, their breaths, moves and dragon magic in Japanese and English, with 10 pictures.
