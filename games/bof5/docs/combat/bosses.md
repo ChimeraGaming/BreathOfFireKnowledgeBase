@@ -419,4 +419,4 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | --- | --- | --- | --- | --- |
 | Dover |  | Kokon Horay | 16,000 | Hit him once in dragon form, then use Cooldown. He is then safe from dragon attacks, but takes normal damage for the rest of the turn. Ice works best. ([part 49](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/)) |
 
-[Combat and progression](index.md) | [Ranking and SOL](ranking-and-sol.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
+[Playing](playing.md) | [Combat and progression](index.md) | [Ranking and SOL](ranking-and-sol.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.47 - 2027-01-01
+
+- Added a page on playing V: saving, shops, bait and traps, combos, the three members, the D-Counter, SOL and the D-Ratio.
+- Added 27 English pictures to it.
+
 ## 0.3.46 - 2027-01-01
 
 - Added a page on the bosses of V with places, HP, Absolute Defense, Japanese names and advice, from the Cyclops to the hidden boss Dover.

@@ -1,0 +1,313 @@
+# [51230] Playing Breath of Fire V: Dragon Quarter
+
+How the game is played, from the first save to New Game+. The rules are from Scintilla's [playthrough](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/) and from the game's own tutorial screens. The [combat chapter](index.md) compares these rules with other sources.
+
+## [51231] Saving, shops and items
+
+Saving is limited, and items are almost the only way to get HP back.
+
+<!-- illustration:bof5-play-01-42 -->
+![The main menu at the start of the game, with the D-Ratio of Ryu, zenny, Party XP and Give up.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/42-042.png)
+
+*The main menu at the start of the game, with the D-Ratio of Ryu, zenny, Party XP and Give up.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
+<!-- /illustration:bof5-play-01-42 -->
+
+<!-- illustration:bof5-play-01-99 -->
+![A man explains the Telecorder to Ryu. Saving at it costs a Save Token.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/99-090.png)
+
+*A man explains the Telecorder to Ryu. Saving at it costs a Save Token.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
+<!-- /illustration:bof5-play-01-99 -->
+
+<!-- illustration:bof5-play-01-138 -->
+![Leo sells bait, bombs and healing items in the LowSector.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/138-119.png)
+
+*Leo sells bait, bombs and healing items in the LowSector.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
+<!-- /illustration:bof5-play-01-138 -->
+
+<!-- illustration:bof5-play-03-132 -->
+![Jaju asks which unknown weapon or armor to identify.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/132-129.png)
+
+*Jaju asks which unknown weapon or armor to identify.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/).
+<!-- /illustration:bof5-play-03-132 -->
+
+<!-- illustration:bof5-play-01-134 -->
+![The item locker of Jaju in the LowSector keeps items safe.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/134-116.png)
+
+*The item locker of Jaju in the LowSector keeps items safe.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
+<!-- /illustration:bof5-play-01-134 -->
+
+- A Telecorder saves the game for one Save Token. The North American version starts with one token and also has a Suspend Save, which is deleted when it is loaded. The PAL version starts with nine tokens and has no Suspend Save. ([part 1](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/))
+- Leo sells healing items and traps. A Heal Kit gives 50 HP and an Aid Kit 100 HP. ([part 1](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/))
+- Jaju identifies unknown equipment and keeps items and weapons in lockers. The party has only ten item slots at first. ([part 1](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/)) ([part 3](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/))
+
+## [51232] Before the fight
+
+A fight starts when an enemy touches the party. Hit the enemy first to get an Extra turn.
+
+<!-- illustration:bof5-play-02-14 -->
+![The game explains the Extra turn and bait.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/14-014.png)
+
+*The game explains the Extra turn and bait.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-14 -->
+
+<!-- illustration:bof5-play-03-38 -->
+![The game explains that the doors of a danger room stay locked until all enemies are defeated.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/38-039.png)
+
+*The game explains that the doors of a danger room stay locked until all enemies are defeated.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/).
+<!-- /illustration:bof5-play-03-38 -->
+
+<!-- illustration:bof5-play-05-2 -->
+![The game explains D-Dash, which knocks enemies aside without a fight.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/2-002.png)
+
+*The game explains D-Dash, which knocks enemies aside without a fight.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-play-05-2 -->
+
+- Bait such as Fresh Meat draws enemies away. Attack while they eat, and pick the bait up again after the fight. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+- Dynamite and bombs hurt enemies on the field. Whatever lies on the ground stays there in the fight. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+- The doors of a danger room stay locked until all enemies are beaten. The music changes there. ([part 3](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/))
+- Small Hychees can be beaten on the field and always leave a Heal Kit. ([part 3](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/))
+- D-Dash doubles the speed and pushes enemies aside. Once the D-Counter runs, it costs about 1% a second. ([part 5](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/)) ([part 8](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/))
+
+## [51233] The fight
+
+Moving and attacking both cost AP. AP that is not used carries over to the next turn, so waiting a turn allows a longer combo.
+
+<!-- illustration:bof5-play-02-43 -->
+![Ryu walks up to a Duke. The green circle shows how far he can go, and the Fresh Meat lies beside him.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/43-043.png)
+
+*Ryu walks up to a Duke. The green circle shows how far he can go, and the Fresh Meat lies beside him.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-43 -->
+
+<!-- illustration:bof5-play-02-28 -->
+![Bosch hits a Duke with Snakebite, and the combo menu opens for the next attack.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/28-028.png)
+
+*Bosch hits a Duke with Snakebite, and the combo menu opens for the next attack.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-28 -->
+
+<!-- illustration:bof5-play-02-59 -->
+![The results after the fight show two bonuses, a level up for Ryu and 1 Party XP.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/59-060.png)
+
+*The results after the fight show two bonuses, a level up for Ryu and 1 Party XP.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-59 -->
+
+<!-- illustration:bof5-play-02-76 -->
+![The game explains weapon skills, shield skills and the skill Steal.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/76-077.png)
+
+*The game explains weapon skills, shield skills and the skill Steal.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-76 -->
+
+<!-- illustration:bof5-play-02-95 -->
+![Ryu threads Wild Swing into his sword, the Ranger Edge.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/95-096.png)
+
+*Ryu threads Wild Swing into his sword, the Ranger Edge.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-95 -->
+
+<!-- illustration:bof5-play-03-27 -->
+![The menu asks who should get the Party XP. Ryu is at level 9, Bosch at level 5.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/27-028.png)
+
+*The menu asks who should get the Party XP. Ryu is at level 9, Bosch at level 5.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/).
+<!-- /illustration:bof5-play-03-27 -->
+
+- Attacks have three levels and cost 10, 20 or 30 AP. Chain them into a combo for a growing damage bonus. Some chains make special combos, such as Snakebite and Lion Smash, which become Twin Wake. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+- Using an item costs no AP. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+- Skill items teach new skills. Weapon skills go onto weapons, and shield skills work when the member is attacked. Skills with a padlock cannot be taken off. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+- An Extra turn, a quick win and several enemies beaten at once give more experience. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+- Party XP can be given to any member from the menu. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+
+## [51234] Ryu, Nina and Lin
+
+Each of the three has a role of their own.
+
+<!-- illustration:bof5-play-02-7 -->
+![The first status screen of Ryu with his skills Slice, Vert Slash and Deathbringer.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/7-007.png)
+
+*The first status screen of Ryu with his skills Slice, Vert Slash and Deathbringer.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-7 -->
+
+<!-- illustration:bof5-play-05-6 -->
+![The first status screen of Nina at level 1 with G-Flare.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/6-006.png)
+
+*The first status screen of Nina at level 1 with G-Flare.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-play-05-6 -->
+
+<!-- illustration:bof5-play-05-20 -->
+![Nina chooses a place for the fire circle G-Flare in front of two enemies.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/20-020.png)
+
+*Nina chooses a place for the fire circle G-Flare in front of two enemies.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-play-05-20 -->
+
+<!-- illustration:bof5-play-05-26 -->
+![Nina lays a second G-Flare over the edge of the first.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/26-026.png)
+
+*Nina lays a second G-Flare over the edge of the first.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-play-05-26 -->
+
+<!-- illustration:bof5-play-05-126 -->
+![Lin uses Stay here! after Hey, hey! for a combo bonus of 10%.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/126-122.png)
+
+*Lin uses Stay here! after Hey, hey! for a combo bonus of 10%.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-play-05-126 -->
+
+- **Ryu** has good HP, attack and defense, but is slow. His Kick pushes enemies into traps and makes them spend AP to come back. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/)) ([part 3](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/))
+- **Nina** has low HP and strong magic. She lays magic circles such as G-Flare, which hurt the enemies that walk into them. Up to three can lie there at once, one over another. On the field she pulls items toward her. ([part 5](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/))
+- **Lin** fights with a gun from a distance. Her first skill, Hey, hey!, adds effects to the skills that follow it, and many of her chains are special combos. ([part 5](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/))
+
+## [51235] D-Dive and the D-Counter
+
+D-Dive turns Ryu into a dragon. The game is over when the D-Counter reaches 100%, and nothing in the main game lowers it again.
+
+<!-- illustration:bof5-play-08-67 -->
+![The game explains D-Dive and warns not to use this power too much.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/67-067.png)
+
+*The game explains D-Dive and warns not to use this power too much.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/).
+<!-- /illustration:bof5-play-08-67 -->
+
+<!-- illustration:bof5-play-08-15 -->
+![D-Charge makes the next attack stronger and raises the D-Counter by 2%.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/15-016.png)
+
+*D-Charge makes the next attack stronger and raises the D-Counter by 2%.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/).
+<!-- /illustration:bof5-play-08-15 -->
+
+<!-- illustration:bof5-play-08-21 -->
+![D-Breath of Ryu hits two enemies for 2,460 damage. The D-Counter is at 17.55%.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/21-022.png)
+
+*D-Breath of Ryu hits two enemies for 2,460 damage. The D-Counter is at 17.55%.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/).
+<!-- /illustration:bof5-play-08-21 -->
+
+<!-- illustration:bof5-play-08-25 -->
+![The D-Counter of Ryu reaches 100%.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/25-033.png)
+
+*The D-Counter of Ryu reaches 100%.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/).
+<!-- /illustration:bof5-play-08-25 -->
+
+| What raises the D-Counter | By |
+| --- | ---: |
+| Turning into a dragon | 1% |
+| Each turn as a dragon | 2% |
+| Vortex | 1% |
+| Hurricane | 1.25% |
+| Twister | 1.5% |
+| Each D-Charge | 2% |
+| D-Breath | 2% a second |
+| D-Dash | about 1% a second |
+| Walking | 0.01% for about 15 steps |
+| Each turn of a fight, except Extra turns | 0.01% |
+
+These numbers are from [part 8](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/). Scintilla gives three rules: do not use D-Dash any more, use D-Dive only against bosses and very hard enemies, and never use D-Breath. The [last fight](bosses.md) is the one exception to the third rule.
+
+## [51236] SOL: starting again
+
+Give up in the menu (L2) leads to two choices. SOL: Restart goes back to the start of the game, and SOL: Restore goes back to the last save.
+
+<!-- illustration:bof5-play-02-103 -->
+![The menu turns red and asks if you really want to give up.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/103-103.png)
+
+*The menu turns red and asks if you really want to give up.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-103 -->
+
+<!-- illustration:bof5-play-02-104 -->
+![The two choices after Give up: SOL: Restart and SOL: Restore.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/104-104.png)
+
+*The two choices after Give up: SOL: Restart and SOL: Restore.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-104 -->
+
+<!-- illustration:bof5-play-08-28 -->
+![At 100% the game offers SOL: Restart, SOL: Restore and The End.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/28-036.png)
+
+*At 100% the game offers SOL: Restart, SOL: Restore and The End.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/).
+<!-- /illustration:bof5-play-08-28 -->
+
+| Kept | Lost |
+| --- | --- |
+| Party XP | Levels gained since the save, or all levels after SOL: Restart |
+| Money, or 300 zenny if there is less | Items that are not in a locker |
+| Equipment that is worn and everything in the lockers | Key items |
+| Learned skills | |
+| Game time | |
+
+After that the party has 5 Heal Kits, 1 Tonic and the first Save Tokens again. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/)) Some scenes of the story, the SOL scenes, appear only after starting again. ([part 29](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/)) Other guides describe a few details differently, see [D-Ratio and SOL evidence](ranking-and-sol.md).
+
+## [51237] D-Ratio and New Game+
+
+Some doors open only for a high enough D-Ratio. Ryu starts with 1/8192, and the ratio changes only when the game is finished.
+
+<!-- illustration:bof5-play-06-17 -->
+![A door stays locked for Ryu because his D-Ratio is 1/8192.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/17-017.png)
+
+*A door stays locked for Ryu because his D-Ratio is 1/8192.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/).
+<!-- /illustration:bof5-play-06-17 -->
+
+The game then gives points for the clear time, opened chests, used Save Tokens, Extra turns, the explored map and the optional dungeon, and up to 50 points for the average level of the party. ([part 29](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/))
+
+| Points | D-Ratio |
+| --- | --- |
+| 100 and more | 1/4 |
+| 95 to 99 | 1/8 |
+| from 90 | 1/16 |
+| from 85 | 1/32 |
+| from 80 | 1/64 |
+| from 75 | 1/128 |
+| from 70 | 1/256 |
+| from 65 | 1/512 |
+| from 60 | 1/1024 |
+| from 55 | 1/2048 |
+| from 50 | 1/4096 |
+| below 50 | 1/8192 |
+
+A D-Ratio of 1/256 is enough for every door and every SOL scene. ([part 29](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/))
+
+[Bosses](bosses.md) | [Combat and progression](index.md) | [Ant Colony](../fairy-colony/index.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

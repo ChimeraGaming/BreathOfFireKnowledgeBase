@@ -23292,6 +23292,754 @@
     "language": "english"
   },
   {
+    "id": "bof5-play-01-42",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51231",
+    "title": "Main menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/42-042.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 696,
+    "height": 524,
+    "alt": "The main menu at the start of the game, with the D-Ratio of Ryu, zenny, Party XP and Give up.",
+    "caption": "The main menu at the start of the game, with the D-Ratio of Ryu, zenny, Party XP and Give up.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Ratio",
+      "Party XP",
+      "Give up"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-01-99",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51231",
+    "title": "Telecorder",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/99-090.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 696,
+    "height": 524,
+    "alt": "A man explains the Telecorder to Ryu. Saving at it costs a Save Token.",
+    "caption": "A man explains the Telecorder to Ryu. Saving at it costs a Save Token.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Telecorder",
+      "Save Token"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-01-138",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51231",
+    "title": "Shop of Leo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/138-119.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 696,
+    "height": 524,
+    "alt": "Leo sells bait, bombs and healing items in the LowSector.",
+    "caption": "Leo sells bait, bombs and healing items in the LowSector.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Leo",
+      "LowSector",
+      "Fresh Meat",
+      "Heal Kit"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-03-132",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51231",
+    "title": "Unknown equipment",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/132-129.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jaju asks which unknown weapon or armor to identify.",
+    "caption": "Jaju asks which unknown weapon or armor to identify.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Jaju"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-01-134",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51231",
+    "title": "Item locker",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/134-116.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 696,
+    "height": 524,
+    "alt": "The item locker of Jaju in the LowSector keeps items safe.",
+    "caption": "The item locker of Jaju in the LowSector keeps items safe.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Jaju",
+      "LowSector"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-14",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51232",
+    "title": "Tutorial: Encounters",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/14-014.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The game explains the Extra turn and bait.",
+    "caption": "The game explains the Extra turn and bait.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "combat"
+    ],
+    "subjects": [
+      "Extra turn",
+      "Bait"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-03-38",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51232",
+    "title": "Tutorial: Danger rooms",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/38-039.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 696,
+    "height": 524,
+    "alt": "The game explains that the doors of a danger room stay locked until all enemies are defeated.",
+    "caption": "The game explains that the doors of a danger room stay locked until all enemies are defeated.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "combat"
+    ],
+    "subjects": [
+      "Danger room"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-05-2",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51232",
+    "title": "Tutorial: D-Dash",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/2-002.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "The game explains D-Dash, which knocks enemies aside without a fight.",
+    "caption": "The game explains D-Dash, which knocks enemies aside without a fight.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "D-Dash"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-43",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51233",
+    "title": "Range of movement",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/43-043.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu walks up to a Duke. The green circle shows how far he can go, and the Fresh Meat lies beside him.",
+    "caption": "Ryu walks up to a Duke. The green circle shows how far he can go, and the Fresh Meat lies beside him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Duke",
+      "Fresh Meat"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-28",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51233",
+    "title": "Combo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/28-028.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch hits a Duke with Snakebite, and the combo menu opens for the next attack.",
+    "caption": "Bosch hits a Duke with Snakebite, and the combo menu opens for the next attack.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Snakebite"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-59",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51233",
+    "title": "Battle results",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/59-060.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The results after the fight show two bonuses, a level up for Ryu and 1 Party XP.",
+    "caption": "The results after the fight show two bonuses, a level up for Ryu and 1 Party XP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bosch",
+      "Party XP"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-76",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51233",
+    "title": "Tutorial: Skills",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/76-077.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The game explains weapon skills, shield skills and the skill Steal.",
+    "caption": "The game explains weapon skills, shield skills and the skill Steal.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Steal"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-95",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51233",
+    "title": "Weapon skills",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/95-096.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu threads Wild Swing into his sword, the Ranger Edge.",
+    "caption": "Ryu threads Wild Swing into his sword, the Ranger Edge.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Wild Swing",
+      "Ranger Edge"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-03-27",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51233",
+    "title": "Party XP",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/27-028.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 696,
+    "height": 524,
+    "alt": "The menu asks who should get the Party XP. Ryu is at level 9, Bosch at level 5.",
+    "caption": "The menu asks who should get the Party XP. Ryu is at level 9, Bosch at level 5.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bosch",
+      "Party XP"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-7",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51234",
+    "title": "Status of Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/7-007.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The first status screen of Ryu with his skills Slice, Vert Slash and Deathbringer.",
+    "caption": "The first status screen of Ryu with his skills Slice, Vert Slash and Deathbringer.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Slice",
+      "Vert Slash",
+      "Deathbringer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-05-6",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51234",
+    "title": "Status of Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/6-006.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "The first status screen of Nina at level 1 with G-Flare.",
+    "caption": "The first status screen of Nina at level 1 with G-Flare.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "G-Flare"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-05-20",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51234",
+    "title": "Placing G-Flare",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/20-020.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina chooses a place for the fire circle G-Flare in front of two enemies.",
+    "caption": "Nina chooses a place for the fire circle G-Flare in front of two enemies.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Nina",
+      "G-Flare"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-05-26",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51234",
+    "title": "Two magic circles",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/26-026.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina lays a second G-Flare over the edge of the first.",
+    "caption": "Nina lays a second G-Flare over the edge of the first.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Nina",
+      "G-Flare"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-05-126",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51234",
+    "title": "Stay here!",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/126-122.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin uses Stay here! after Hey, hey! for a combo bonus of 10%.",
+    "caption": "Lin uses Stay here! after Hey, hey! for a combo bonus of 10%.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Lin",
+      "Stay here!"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-08-67",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51235",
+    "title": "Tutorial: D-Dive",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/67-067.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/",
+    "width": 696,
+    "height": 524,
+    "alt": "The game explains D-Dive and warns not to use this power too much.",
+    "caption": "The game explains D-Dive and warns not to use this power too much.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "transformations"
+    ],
+    "subjects": [
+      "D-Dive"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-08-15",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51235",
+    "title": "D-Charge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/15-016.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/",
+    "width": 696,
+    "height": 524,
+    "alt": "D-Charge makes the next attack stronger and raises the D-Counter by 2%.",
+    "caption": "D-Charge makes the next attack stronger and raises the D-Counter by 2%.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Charge",
+      "D-Counter"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-08-21",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51235",
+    "title": "D-Breath",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/21-022.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/",
+    "width": 696,
+    "height": 524,
+    "alt": "D-Breath of Ryu hits two enemies for 2,460 damage. The D-Counter is at 17.55%.",
+    "caption": "D-Breath of Ryu hits two enemies for 2,460 damage. The D-Counter is at 17.55%.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Breath",
+      "D-Counter"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-08-25",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51235",
+    "title": "D-Counter at 100%",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/25-033.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/",
+    "width": 696,
+    "height": 524,
+    "alt": "The D-Counter of Ryu reaches 100%.",
+    "caption": "The D-Counter of Ryu reaches 100%.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Counter"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-103",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51236",
+    "title": "Give up",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/103-103.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The menu turns red and asks if you really want to give up.",
+    "caption": "The menu turns red and asks if you really want to give up.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Give up",
+      "SOL"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-104",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51236",
+    "title": "SOL Restart and SOL Restore",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/104-104.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The two choices after Give up: SOL: Restart and SOL: Restore.",
+    "caption": "The two choices after Give up: SOL: Restart and SOL: Restore.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "SOL Restart",
+      "SOL Restore"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-08-28",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51236",
+    "title": "The End",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/28-036.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/",
+    "width": 696,
+    "height": 524,
+    "alt": "At 100% the game offers SOL: Restart, SOL: Restore and The End.",
+    "caption": "At 100% the game offers SOL: Restart, SOL: Restore and The End.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "SOL Restart",
+      "SOL Restore",
+      "D-Counter"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-06-17",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51237",
+    "title": "D-Ratio door",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/17-017.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/",
+    "width": 696,
+    "height": 524,
+    "alt": "A door stays locked for Ryu because his D-Ratio is 1/8192.",
+    "caption": "A door stays locked for Ryu because his D-Ratio is 1/8192.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Ratio"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof6-test-costume-equipment",
     "gameId": "bof6",
     "file": "games/bof6/docs/combat/equipment-and-rewards.md",
