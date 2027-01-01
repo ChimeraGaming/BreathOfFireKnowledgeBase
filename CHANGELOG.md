@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.43 - 2027-01-01
+
+- Added a page on playing III: where to find all masters and all 18 dragon genes, how to make the dragon forms, and every shop with its prices.
+- Added 42 pictures to it, with a Japanese and an English one for five scenes.
+- Added three guides of III to the resource directory.
+
 ## 0.3.42 - 2027-01-01
 
 - Added 33 Japanese pictures to the boss page of III, each paired with the English picture of the same boss.

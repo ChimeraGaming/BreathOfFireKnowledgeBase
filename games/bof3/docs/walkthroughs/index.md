@@ -44,6 +44,7 @@ Guide scope matters: confirm platform, localization, optional-content coverage, 
 
 | Subject | Available reference |
 | --- | --- |
+| Masters, genes, dragon forms and shops | [Playing Breath of Fire III](playing.md): where to find each one, with pictures |
 | Character growth and lessons | [Masters](../masters/index.md): growth modifiers, lesson levels, recruitment checkpoints and source conflicts |
 | Ryu's transformations | [Dragon transformations](../dragons/index.md): gene identifiers, attributed AP costs and named combinations |
 | Fishing and Giotto | [Fishing](../fishing/index.md): ranks, scoring, gear and trade-table scope |

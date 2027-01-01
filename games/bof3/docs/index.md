@@ -22,6 +22,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Research status](research/index.md) | Findings, audit reports, open questions, and priorities |
 | [Existing applications](applications/index.md) | Community applications and their documented features |
 | [Recent updates](revisions/index.md) | Changes to this knowledge base |
+| [Playing Breath of Fire III](walkthroughs/playing.md) | Where to find every master, dragon gene and shop, with the dragon forms |
 | [Bosses](enemies/bosses.md) | Every boss in story order with place, HP, items and tactics |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 

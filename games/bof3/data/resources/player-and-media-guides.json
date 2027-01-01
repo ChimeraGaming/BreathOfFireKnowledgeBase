@@ -3053,5 +3053,95 @@
     "evidence": [
       "https://game.daihouko.com/bof/3/bof3.yakude-.htm"
     ]
+  },
+  {
+    "id": "bof3-slte-dragon-genes",
+    "name": "Breath of Fire III Walkthrough: Dragon Genes and Accession Guide",
+    "author": "SLTE",
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "category": "Player guides",
+    "versions": [
+      "ULES00193 named in the image files"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "English guide with a picture of the place of every gene, and the dragon forms with their genes, AP costs and abilities.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "limitations": [
+      "The figures were not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html"
+    ]
+  },
+  {
+    "id": "bof3-botaoka-diary-1",
+    "name": "PS1版【ブレスオブファイアIII】振り返るプレイ日記1",
+    "author": "ぼたおか",
+    "originalUrl": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "canonicalUrl": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese play diary from the start of the game to the training of ベイト, with about 80 pictures.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "limitations": [
+      "It is a diary, not a full walkthrough."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://note.com/quirky_mimosa779/n/nca9926c3a42a"
+    ]
+  },
+  {
+    "id": "bof3-botaoka-diary-2",
+    "name": "PS1版【ブレスオブファイアIII】振り返るプレイ日記2",
+    "author": "ぼたおか",
+    "originalUrl": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "canonicalUrl": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese play diary from the 灯台 to the ending, with about 65 pictures. It shows most of the bosses.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "limitations": [
+      "It gives away the whole story and the ending."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://note.com/quirky_mimosa779/n/n3fede5319a16"
+    ]
   }
 ]
