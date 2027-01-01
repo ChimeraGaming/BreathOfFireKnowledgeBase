@@ -66,6 +66,14 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-night -->
 
+<!-- illustration:bof2-rpgkessaku-town-night -->
+![Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.](https://rpgkessaku.com/wp-content/uploads/2020/06/2020060710294800-80F923768D742848D9C9A08632967120.jpg)
+
+*Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress-2.html).
+<!-- /illustration:bof2-rpgkessaku-town-night -->
+
 ## [20901] Scene metadata pointers
 
 The disassembly's scene-table document identifies 768 little-endian 16-bit pointers at file `0x6CF00-0x6D500`. Their base is the **table start, `0x6CF00`**, not the start of bank 06. Its example first pointer, `0x0600`, resolves to file `0x6D500`.

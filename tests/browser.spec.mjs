@@ -240,7 +240,8 @@ test('picture language swaps paired pictures, persists across the site and keeps
   const box=await choice.boundingBox();expect(box.y).toBeLessThan(200);expect(box.height).toBeGreaterThanOrEqual(44);
   await choice.selectOption('north-american');
   await expect(figure(english)).toBeVisible();await expect(figure(japanese)).toBeHidden();
-  const single=illustrations.find(record=>record.gameId==='bof2'&&record.section==='20000'&&record.language==='japanese'&&!record.scene);
+  const single=illustrations.find(record=>record.gameId==='bof6'&&record.language==='japanese'&&!record.scene);
+  await open(single.file.replace(/^games\/([^/]+)\/docs\//,'$1/').replace(/\.md$/,'.html'));
   await expect(figure(single)).toBeVisible();
   await expect(figure(single).locator('.figure-language-missing')).toBeVisible();
   for(const path of ['bof2/guide.html','bof4/masters/index.html','search.html','index.html']){await open(path);await expect(choice).toHaveValue('north-american');expect(await page.evaluate(()=>document.documentElement.dataset.pictureLanguage)).toBe('english');}

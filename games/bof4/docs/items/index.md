@@ -18,6 +18,14 @@ RPG Soluce PAL guide image; exact capture revision unverified. Capcom: game imag
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-battle-equip -->
 
+<!-- illustration:bof4-lp-ershin-equip -->
+![Ershin is choosing armor on the camp equip menu. The text for Defender gives defense 30, weight 5 and Barrier at the start of combat.](https://lparchive.org/Breath-of-Fire-IV/Update%2050/5-Breath_of_Fire_IV_02655.jpg)
+
+*Ershin is choosing armor on the camp equip menu. The text for Defender gives defense 30, weight 5 and Barrier at the start of combat.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
+<!-- /illustration:bof4-lp-ershin-equip -->
+
 Contents: [smith state](#41401), [ingredients](#41402), [rule order](#41403), [examples](#41404), [armor consumers](#41405), [limits](#41406).
 
 ## [41401] The smith keeps selection and delivery state

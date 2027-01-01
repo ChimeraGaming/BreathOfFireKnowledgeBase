@@ -26,6 +26,14 @@ English Super NES version. Capcom (game imagery); Legends of Localization (Breat
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof2-capcom-scene-first-fusion -->
 
+<!-- illustration:bof2-lp-first-fusion -->
+![The woman beside the INN speaks to the party, the scene that leads to the first fusion.](https://lparchive.org/Breath-of-Fire-II/Update%2020/2-Breath_of_Fire_II_%28USA%29001.png)
+
+*The woman beside the INN speaks to the party, the scene that leads to the first fusion.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2020/).
+<!-- /illustration:bof2-lp-first-fusion -->
+
 <!-- illustration:bof2-capcom-art-print -->
 ![Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/012.jpg)
 

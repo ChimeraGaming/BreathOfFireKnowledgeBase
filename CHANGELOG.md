@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.26 - 2027-01-01
+
+- Paired 5 more pictures in both languages: four in II and one in IV.
+- Four pictures with no words in them no longer say that a language is missing.
+
 ## 0.3.25 - 2027-01-01
 
 - Added Japanese partners for 9 more pictures in III, including the Fairy Village work board, Caer Xhan on the map, the Shisu menu and the battle at Mount Zublo.

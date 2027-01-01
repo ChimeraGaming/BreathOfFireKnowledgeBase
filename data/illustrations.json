@@ -1921,7 +1921,45 @@
       "Harpy",
       "Dragon"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-rpgfan-dragon-battle"
+  },
+  {
+    "id": "bof2-gesato-ray-dragon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/magic-damage.md",
+    "section": "21286",
+    "title": "レイ as a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gesato.com/sfc/bof2/image/rei1-1.PNG",
+    "sourcePage": "https://www.gesato.com/sfc/bof2/koneta.html",
+    "width": 256,
+    "height": 224,
+    "alt": "レイ (Ray) fights as a dragon against ニカノル, ランド (Rand), ニーナ (Nina) and ディース (Bleu). ニカノル is the name given to the hero here.",
+    "caption": "レイ (Ray) fights as a dragon against ニカノル, ランド (Rand), ニーナ (Nina) and ディース (Bleu). ニカノル is the name given to the hero here.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "レイ",
+      "Ray",
+      "ランド",
+      "Rand",
+      "ニーナ",
+      "Nina",
+      "ディース",
+      "Bleu",
+      "Dragon"
+    ],
+    "language": "japanese",
+    "scene": "bof2-rpgfan-dragon-battle"
   },
   {
     "id": "bof2-vgmaps-township",
@@ -1976,7 +2014,39 @@
       "合体",
       "Ryu"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-capcom-scene-first-fusion"
+  },
+  {
+    "id": "bof2-lp-first-fusion",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/index.md",
+    "section": "20000",
+    "title": "Woman beside the inn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2020/2-Breath_of_Fire_II_(USA)001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2020/",
+    "width": 512,
+    "height": 448,
+    "alt": "The woman beside the INN speaks to the party, the scene that leads to the first fusion.",
+    "caption": "The woman beside the INN speaks to the party, the scene that leads to the first fusion.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Shaman",
+      "INN",
+      "SHOP",
+      "Fusion"
+    ],
+    "language": "english",
+    "scene": "bof2-capcom-scene-first-fusion"
   },
   {
     "id": "bof2-capcom-art-print",
@@ -2171,7 +2241,38 @@
       "Church",
       "Save point"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-rpgfan-town-night"
+  },
+  {
+    "id": "bof2-rpgkessaku-town-night",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20900",
+    "title": "カペタン at night",
+    "kind": "screenshot",
+    "imageUrl": "https://rpgkessaku.com/wp-content/uploads/2020/06/2020060710294800-80F923768D742848D9C9A08632967120.jpg",
+    "sourcePage": "https://rpgkessaku.com/jissenjyoho/bress-2.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.",
+    "caption": "Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "カペタン",
+      "INN",
+      "SHOP",
+      "Night"
+    ],
+    "language": "japanese",
+    "scene": "bof2-rpgfan-town-night"
   },
   {
     "id": "bof2-rpgfan-skull-status",
@@ -2230,7 +2331,42 @@
       "Bow",
       "Spar"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-rpgfan-bird-battle"
+  },
+  {
+    "id": "bof2-gesato-kinbae-battle",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/index.md",
+    "section": "21200",
+    "title": "Battle with きんバエ",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gesato.com/sfc/bof2/image/kinbae-2.PNG",
+    "sourcePage": "https://www.gesato.com/sfc/bof2/koneta.html",
+    "width": 256,
+    "height": 224,
+    "alt": "ニカノル, リンプー (Katt), ニーナ (Nina) and ステン (Sten) face きんバエ. The commands are たたかう, きあい, とくのう and アイテム. ニカノル is the name given to the hero here.",
+    "caption": "ニカノル, リンプー (Katt), ニーナ (Nina) and ステン (Sten) face きんバエ. The commands are たたかう, きあい, とくのう and アイテム. ニカノル is the name given to the hero here.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "きんバエ",
+      "リンプー",
+      "Katt",
+      "ニーナ",
+      "Nina",
+      "ステン",
+      "Sten"
+    ],
+    "language": "japanese",
+    "scene": "bof2-rpgfan-bird-battle"
   },
   {
     "id": "bof2-rpgfan-sten-rip",
@@ -3349,7 +3485,7 @@
       "Steel Grave",
       "Ladders"
     ],
-    "language": "english"
+    "language": "none"
   },
   {
     "id": "bof3-field-layers",
@@ -5206,7 +5342,7 @@
       "Ammonia",
       "Cliff"
     ],
-    "language": "english"
+    "language": "none"
   },
   {
     "id": "bof4-original-foulu-introduction",
@@ -5344,7 +5480,7 @@
       "Ershin",
       "Scias"
     ],
-    "language": "english"
+    "language": "none"
   },
   {
     "id": "bof4-rpgfan-tower-compass",
@@ -5374,7 +5510,7 @@
       "Compass",
       "Wyndia"
     ],
-    "language": "english"
+    "language": "none"
   },
   {
     "id": "bof4-rpgfan-now-printing",
@@ -6151,7 +6287,40 @@
       "Ershin",
       "ラプタークロー"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-rpgfan-battle-equip"
+  },
+  {
+    "id": "bof4-lp-ershin-equip",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/index.md",
+    "section": "41400",
+    "title": "Ershin on the equip menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/5-Breath_of_Fire_IV_02655.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ershin is choosing armor on the camp equip menu. The text for Defender gives defense 30, weight 5 and Barrier at the start of combat.",
+    "caption": "Ershin is choosing armor on the camp equip menu. The text for Defender gives defense 30, weight 5 and Barrier at the start of combat.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ershin",
+      "Defender",
+      "Gargantua",
+      "Equip menu"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-battle-equip"
   },
   {
     "id": "bof4-capcom-scene-parts",

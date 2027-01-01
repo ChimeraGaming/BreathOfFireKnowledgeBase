@@ -42,6 +42,14 @@ Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム�
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-bird-battle -->
 
+<!-- illustration:bof2-gesato-kinbae-battle -->
+![ニカノル, リンプー (Katt), ニーナ (Nina) and ステン (Sten) face きんバエ. The commands are たたかう, きあい, とくのう and アイテム. ニカノル is the name given to the hero here.](https://www.gesato.com/sfc/bof2/image/kinbae-2.PNG)
+
+*ニカノル, リンプー (Katt), ニーナ (Nina) and ステン (Sten) face きんバエ. The commands are たたかう, きあい, とくのう and アイテム. ニカノル is the name given to the hero here.*
+
+Japanese Super Famicom version. Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ). [Source](https://www.gesato.com/sfc/bof2/koneta.html).
+<!-- /illustration:bof2-gesato-kinbae-battle -->
+
 <!-- illustration:bof2-capcom25-field-battle -->
 ![Ryu, Bow, Katt and Nina fight a Gonghead, a round spiked enemy with a beak. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/cf291dbeb8801e8b76b8ae9ca07bf771.gif)
 

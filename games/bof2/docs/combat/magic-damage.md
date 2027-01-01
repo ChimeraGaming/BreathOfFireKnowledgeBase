@@ -92,6 +92,14 @@ Unmatched cases return the input. Halving truncates and forces a minimum of 1. D
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-dragon-battle -->
 
+<!-- illustration:bof2-gesato-ray-dragon -->
+![レイ (Ray) fights as a dragon against ニカノル, ランド (Rand), ニーナ (Nina) and ディース (Bleu). ニカノル is the name given to the hero here.](https://www.gesato.com/sfc/bof2/image/rei1-1.PNG)
+
+*レイ (Ray) fights as a dragon against ニカノル, ランド (Rand), ニーナ (Nina) and ディース (Bleu). ニカノル is the name given to the hero here.*
+
+Japanese Super Famicom version. Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ). [Source](https://www.gesato.com/sfc/bof2/koneta.html).
+<!-- /illustration:bof2-gesato-ray-dragon -->
+
 <!-- illustration:bof2-gamespark-kaiser-dragon -->
 ![Ryu, changed into カイザードラゴン (Kaiser Dragon), fights イフリート (Ifrit).](https://www.gamespark.jp/imgs/zoom/78144.jpg)
 
