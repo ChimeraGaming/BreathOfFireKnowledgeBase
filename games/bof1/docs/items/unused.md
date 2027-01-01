@@ -114,7 +114,7 @@ Three of them reach 255, as much as the strongest weapons in the game.
 
 ## [11318] The door to everywhere
 
-The どこでもドア shares its name with the door of Doraemon that opens to any place. Used outside battle it shows a number. Right and left change it by 1, up and down by 10, and R and L by 100, all in hexadecimal. The guide lists where the numbers lead. Most are towns and dungeons. Some are scenes of the story, and number 006 freezes the game. Five of them, 070 to 074, lead to a castle that the game never uses, and 0A7 leads to an unused cave.
+The どこでもドア shares its name with the door of Doraemon that opens to any place. Used outside battle it shows a number. Right and left change it by 1, up and down by 10, and R and L by 100, all in hexadecimal. The guide lists where the numbers lead. Most are towns and dungeons. Some are scenes of the story, and number 006 freezes the game. Five of them, 070 to 074, lead to a castle that the game never uses, and 0A7 leads to an unused cave. The English name is DrWarp. All numbers and the places behind them are on the page [DrWarp and places you cannot reach](../maps/warp-and-unused-places.md).
 
 Source: [改造コード](https://gesato.com/sfc/bof/code.html).
 

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.142 - 2027-01-01
+
+- Added a page to Breath of Fire I about DrWarp, the item that jumps to any place by number: how players get it, the places that cannot be reached in the normal game, the Pixel Navigator patch, and where the numbers from 000 to 1F4 lead.
+
 ## 0.3.141 - 2027-01-01
 
 - Added 28 English pictures to sections of Breath of Fire I, II, III and IV that only had Japanese ones.

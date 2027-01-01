@@ -28,7 +28,7 @@ The_Fake_God's older Windows 9x [state-editor listing](https://www.zophar.net/ut
 
 ## [12204] Map viewing and editing scope
 
-[Pixel Navigator](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py) by ChimeraGaming has USA ABFE revision 0 map extraction and live scene readers. Its map catalog and DrWarp destination picker document viewing and experimental warp controls. They do not establish terrain painting, collision editing or validated map export.
+[Pixel Navigator](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58cb14e33775f539ab59e9f3109f71ae1/Scripts/Extract-Bof1-Gba.py) by ChimeraGaming has USA ABFE revision 0 map extraction and live scene readers. Its map catalog and [DrWarp destination picker](../maps/warp-and-unused-places.md#10913) document viewing and experimental warp controls. They do not establish terrain painting, collision editing or validated map export.
 
 The inspected SNES port also has a Field Guide/automap. Tony Hedstrom's listed tools edit supported game values, but the checked listings did not establish a visual map editor. No Porymap-style I map editor was confirmed among these sources. That is a review boundary, not a claim that none exists.
 

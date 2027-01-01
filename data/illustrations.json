@@ -150203,5 +150203,63 @@
       "Fou-Lu"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-journey-guard-in-10912-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/warp-and-unused-places.md",
+    "section": "10912",
+    "title": "眠る兵士",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/ffecee46441006ca4b4af38bea6e9701.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52875/",
+    "width": 256,
+    "height": 224,
+    "alt": "The guard at the entrance of ナナイ王国 (Nanai) sleeps at night.",
+    "caption": "The guard at the entrance of ナナイ王国 (Nanai) sleeps at night.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ナナイ王国",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-guard-in-10912"
+  },
+  {
+    "id": "bof1-journey-guard-in-10912-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/warp-and-unused-places.md",
+    "section": "10912",
+    "title": "Sleeping guard",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2003/4-003.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2003/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu passes the sleeping guard at the entrance of Nanai.",
+    "caption": "Ryu passes the sleeping guard at the entrance of Nanai.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Nanai",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-guard-in-10912"
   }
 ]

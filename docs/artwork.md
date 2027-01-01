@@ -5256,6 +5256,8 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: Goo King | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2022/) |
 | Breath of Fire IV: Chopam in battle | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/) |
 | Breath of Fire IV: Fou-Lu and Soniel | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/) |
+| Breath of Fire I: 眠る兵士 | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/) |
+| Breath of Fire I: Sleeping guard | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/) |
 <!-- illustrations:end -->
 
 ## Record details

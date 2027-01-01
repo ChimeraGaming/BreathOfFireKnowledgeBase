@@ -459,6 +459,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | FlamePurge; Justin3009 and Landmine36 credited for technical contributions | [Breath of Fire: War of the Goddess](https://retrohackers.net/hack-details.php?id=6611) |
 | FlamePurge; mziab credited for terminology work | [Breath of Fire Text Cleanup](https://retrohackers.net/hack-details.php?id=1710/) |
 | FlashPV, Readiosys, Copernic, ManZ, Bahamut and Ryusui; TRAF additionally credits Ryusan | [Terminus Traduction French translation](https://terminus.romhack.net/projects/bof/) |
+| Flying Omelette, with finds by Jonathan MASUR, Matthew Brewer and Cherry | [Oddities 26: Breath of Fire Hidden Music and More!](https://flyingomelette.com/oddities/oddities26.html) |
 | Fritz Fraundorf | [Fritz Fraundorf's Breath of Fire III FAQ](https://www.mogelpower.de/cheats/loesung.php?id=5126) |
 | Fuindin; LICENSE copyright Jack Reed | [Breath of Fire Save State Editor](https://github.com/Fuindin/BreathOfFireSaveEditor) |
 | GAME Watch / Impress editorial staff; contemporary daily digest. | [i-mode release listing, November 1, 2007](https://game.watch.impress.co.jp/docs/digest/200711.htm), [EZweb release listing, May 21, 2009](https://game.watch.impress.co.jp/docs/digests/169814.html), [Vodafone release listing, December 1, 2004](https://game.watch.impress.co.jp/docs/digest/200412.htm) |

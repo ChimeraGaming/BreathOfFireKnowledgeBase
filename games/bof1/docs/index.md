@@ -109,6 +109,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Tips and secrets](playing/tips-and-secrets.md) | The rules of battle, useful tricks, Chun-Li in Bleak and other secrets |
 | [Items that run out](items/limited.md) | What exists only once or is sold only for a time |
 | [Unused items](items/unused.md) | 75 items that are in the data but not in the game |
+| [DrWarp and places you cannot reach](maps/warp-and-unused-places.md) | The item that jumps to any place by number, the unused places, a patch and a list of all numbers |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 | [The journey, part 1](story/journey.md) | The first places of the game in order, from the burning village to Winlan |
 | [The journey, part 2](story/journey-2.md) | Tantar, the Forest of Despair, Agua, the Stone Robot and Auria |

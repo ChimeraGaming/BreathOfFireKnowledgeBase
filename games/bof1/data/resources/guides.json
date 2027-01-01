@@ -256,5 +256,36 @@
     "evidence": [
       "https://ps4.tokyo/bof1/"
     ]
+  },
+  {
+    "id": "bof1-flyingomelette-oddities-26",
+    "name": "Oddities 26: Breath of Fire Hidden Music and More!",
+    "author": "Flying Omelette, with finds by Jonathan MASUR, Matthew Brewer and Cherry",
+    "originalUrl": "https://flyingomelette.com/oddities/oddities26.html",
+    "versions": [
+      "Super Nintendo version"
+    ],
+    "platforms": [
+      "Super Nintendo"
+    ],
+    "description": "How to get DrWarp with a cheat code, and pictures of Nanai by day, its bar with a tune heard nowhere else, a ruined Dragon Shrine and the pictures of the story scenes.",
+    "limitations": [
+      "The pictures cannot be shown on other websites.",
+      "We have not tried the codes."
+    ],
+    "canonicalUrl": "https://flyingomelette.com/oddities/oddities26.html",
+    "category": "Cheat code guides",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://flyingomelette.com/oddities/oddities26.html",
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://flyingomelette.com/oddities/oddities26.html"
+    ]
   }
 ]

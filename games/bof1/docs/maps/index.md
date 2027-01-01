@@ -284,6 +284,10 @@ SNES version; exact region not stated. Capcom (game imagery); David Morris, Guar
 Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap01.html).
 <!-- /illustration:bof1-pidlio-world-map -->
 
+Some places never open in the normal game. They have their own page: [DrWarp and places you cannot reach](warp-and-unused-places.md).
+
+
+
 ### World
 
 | Map | Map |
@@ -318,4 +322,4 @@ Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [
 | [Mogu's Hole 5](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole5.png) | [Dragon Palace 3](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonPalace3.png) | [Scande](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Scande.png) |
 | [Pagoda](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Pagoda.png) | [Old Woman's Home](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-OldWoman%27sHome.png) | [Obelisk](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Obelisk.png) |
 
-[Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)
+[DrWarp and places you cannot reach](warp-and-unused-places.md) | [Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)
