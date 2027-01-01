@@ -255,6 +255,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Bait, bombs, medicine and things that raise the values of a member for good.
 
+<!-- illustration:bof5-rpgfan-item-pickup-in-51298-japanese -->
+![The Japanese message shows that one こんらんキノコ was picked up.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-013.jpg)
+
+*The Japanese message shows that one こんらんキノコ was picked up.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-item-pickup-in-51298-japanese -->
+
 <!-- illustration:bof5-gear-items-endsector -->
 ![Leo's shop in EndSector sells Fresh Meat, Dynamite, Bombs, Heal Kits, Aid Kits and medicine.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/24-019.png)
 

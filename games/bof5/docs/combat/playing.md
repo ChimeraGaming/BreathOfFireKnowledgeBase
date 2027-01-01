@@ -6,6 +6,14 @@ How the game is played, from the first save to New Game+. The rules are from Sci
 
 Saving is limited, and items are almost the only way to get HP back.
 
+<!-- illustration:bof5-rpgfan-item-pickup-in-51231-japanese -->
+![The Japanese message shows that one こんらんキノコ was picked up.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-013.jpg)
+
+*The Japanese message shows that one こんらんキノコ was picked up.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-item-pickup-in-51231-japanese -->
+
 <!-- illustration:bof5-play-01-42 -->
 ![The main menu at the start of the game, with the D-Ratio of Ryu, zenny, Party XP and Give up.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/42-042.png)
 
@@ -88,6 +96,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Moving and attacking both cost AP. AP that is not used carries over to the next turn, so waiting a turn allows a longer combo.
 
+<!-- illustration:bof5-archives-combo-in-51233-japanese -->
+![舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.](https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg)
+
+*舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.*
+
+Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
+<!-- /illustration:bof5-archives-combo-in-51233-japanese -->
+
 <!-- illustration:bof5-play-02-43 -->
 ![Ryu walks up to a Duke. The green circle shows how far he can go, and the Fresh Meat lies beside him.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/43-043.png)
 
@@ -146,6 +162,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Each of the three has a role of their own.
 
+<!-- illustration:bof5-archives-nina-battle-in-51234-japanese -->
+![Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.](https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg)
+
+*Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.*
+
+Japanese promotional image published February 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. Identified by comparison with part 8 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive. [Source](https://www.4gamer.net/games/085/G008540/20160217110/).
+<!-- /illustration:bof5-archives-nina-battle-in-51234-japanese -->
+
 <!-- illustration:bof5-play-02-7 -->
 ![The first status screen of Ryu with his skills Slice, Vert Slash and Deathbringer.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/7-007.png)
 
@@ -193,6 +217,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 ## [51235] D-Dive and the D-Counter
 
 D-Dive turns Ryu into a dragon. The game is over when the D-Counter reaches 100%, and nothing in the main game lowers it again.
+
+<!-- illustration:bof5-boss-chetyre-breath-in-51235-japanese -->
+![The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOK_eZ-liitzT6rlw733ezqyB47a1ZEBUNoGrla2nK2natsyaDhuf51-br4l7qi37EBUt8HmrjwE4jceRde4cjJwd3FuHa6PzHRFSUyvK9rNaK4l6qCQsVJNlECVjoC3NFy_S3bFIeWiAK/s512/BoF5-85.jpg)
+
+*The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17). [Source](https://sol-rappy.blogspot.com/2015/09/5-17.html).
+<!-- /illustration:bof5-boss-chetyre-breath-in-51235-japanese -->
 
 <!-- illustration:bof5-play-08-67 -->
 ![The game explains D-Dive and warns not to use this power too much.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/67-067.png)
@@ -244,6 +276,14 @@ These numbers are from [part 8](https://lparchive.org/Breath-Of-Fire-Dragon-Quar
 ## [51236] SOL: starting again
 
 Give up in the menu (L2) leads to two choices. SOL: Restart goes back to the start of the game, and SOL: Restore goes back to the last save.
+
+<!-- illustration:bof5-capcom-scene-tutorial-girl-in-51236-japanese -->
+![Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.](https://www.4gamer.net/games/227/G022777/20150831057/SS/008.jpg)
+
+*Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof5-capcom-scene-tutorial-girl-in-51236-japanese -->
 
 <!-- illustration:bof5-play-02-103 -->
 ![The menu turns red and asks if you really want to give up.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/103-103.png)

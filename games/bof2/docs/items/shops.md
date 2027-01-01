@@ -10,6 +10,22 @@ Contents: [towns](#21341), [TownShip](#21342), [Manillo](#21343), [the medal gam
 
 Some shops are open only for a part of the story.
 
+<!-- illustration:bof2-nintendo-item-shop-in-21341-japanese -->
+![リュウ (Ryu) talks to the keeper of an item shop (道具屋).](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_04/04_ph_c.gif)
+
+*リュウ (Ryu) talks to the keeper of an item shop (道具屋).*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_04.html).
+<!-- /illustration:bof2-nintendo-item-shop-in-21341-japanese -->
+
+<!-- illustration:bof2-journey-bunlist-in-21341-japanese -->
+![The shop at くじら岬 sells nothing but くじらまんじゅう, for 100 Z each.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163417.jpg)
+
+*The shop at くじら岬 sells nothing but くじらまんじゅう, for 100 Z each.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
+<!-- /illustration:bof2-journey-bunlist-in-21341-japanese -->
+
 <!-- illustration:bof2-gear-memoryshop -->
 ![Spar and the party in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.](https://lparchive.org/Breath-of-Fire-II/Update%2062/18-Breath_of_Fire_II_%28USA%29013.png)
 
@@ -72,6 +88,14 @@ The shop in くじら岬 (Whale Cape) closes when グランパ (Grandpa) wakes u
 ## [21342] Shops in 共同体 (TownShip)
 
 These people open a shop when the party [invites them](../playing/side-trips.md#22331) to live in the town.
+
+<!-- illustration:bof2-nintendo-resident-in-21342-japanese -->
+![A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif)
+
+*A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html).
+<!-- /illustration:bof2-nintendo-resident-in-21342-japanese -->
 
 <!-- illustration:bof2-gear-hecklerstock -->
 ![Everything in the shop of Heckler in TownShip has the element of fire.](https://lparchive.org/Breath-of-Fire-II/Update%2046/24-Breath_of_Fire_II_%28USA%29018.png)

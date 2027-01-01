@@ -1911,6 +1911,34 @@
     "language": "english"
   },
   {
+    "id": "bof1-form-53725-16-in-12305-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12305",
+    "title": "サンダーパピー against シーナイト",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/dba93214adeb8acc157f31a0fb4ce155.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53725/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.",
+    "caption": "Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "transformations",
+      "enemies"
+    ],
+    "subjects": [
+      "サンダーパピー against シーナイト"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-nintendo-zombie",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/index.md",
@@ -1941,6 +1969,33 @@
       "Nina"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-hero-54973-07-in-12304-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12304",
+    "title": "あなほり near 天の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0229f9c4f43531e77c3f9d48fe870d0e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).",
+    "caption": "モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "あなほり near 天の塔"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-nintendo-lava-field",
@@ -37793,6 +37848,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof1-journey-dragonsh-in-11361-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/armor.md",
+    "section": "11361",
+    "title": "ドラゴンシールド",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/8ea9067a83730eb52db3cae82e7750bc.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu fishes the ドラゴンシールド (DragonSH) out of a well among the mountains.",
+    "caption": "Ryu fishes the ドラゴンシールド (DragonSH) out of a well among the mountains.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "ドラゴンシールド",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-gear-agua-chest",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/armor.md",
@@ -38178,6 +38261,34 @@
     ],
     "subjects": [
       "へんなもの"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-journey-market-in-11369-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11369",
+    "title": "フリーマーケット",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.",
+    "caption": "マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "フリーマーケット",
+      "マニーロ",
+      "マッカ"
     ],
     "language": "japanese"
   },
@@ -40635,6 +40746,33 @@
     "language": "japanese"
   },
   {
+    "id": "bof1-journey-ldtower-in-11387-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11387",
+    "title": "光と闇の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c759a19d725e5d95a89b35768497a4a6.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53725/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).",
+    "caption": "The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "光と闇の塔"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-find-16-050",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/treasure.md",
@@ -40851,6 +40989,33 @@
     "language": "english"
   },
   {
+    "id": "bof1-hero-54973-07-in-11393-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11393",
+    "title": "あなほり near 天の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0229f9c4f43531e77c3f9d48fe870d0e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).",
+    "caption": "モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "あなほり near 天の塔"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-find-35-042",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/treasure-2.md",
@@ -40957,6 +41122,33 @@
       "AgileHT and WolfSkin"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-journey-liftup-in-11395-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure-2.md",
+    "section": "11395",
+    "title": "塔をのぼる",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/fb8773e3215875824d1a375046119d05.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55546/",
+    "width": 256,
+    "height": 224,
+    "alt": "The lift carries the party up the tower of 帝都 (Scande).",
+    "caption": "The lift carries the party up the tower of 帝都 (Scande).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "帝都"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-find-43-012",
@@ -41225,6 +41417,34 @@
     ],
     "subjects": [
       "Small dragon in the hidden fort"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-gear-dragon-list-in-11279-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "さいごのちから",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/57f753fee464f90e0ce67cc8d420a475.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "The nine dragons of リュウ (Ryu) in the menu. さいごのちから (Agni) costs 60 AP.",
+    "caption": "The nine dragons of リュウ (Ryu) in the menu. さいごのちから (Agni) costs 60 AP.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "さいごのちから",
+      "リュウ"
     ],
     "language": "japanese"
   },
@@ -42450,6 +42670,34 @@
     "language": "english"
   },
   {
+    "id": "bof1-journey-awake-in-12317-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12317",
+    "title": "ディースが起きる",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/150327b4eacb0f1040b9604a68a13f3e.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54349/",
+    "width": 256,
+    "height": 224,
+    "alt": "ディース (Bleu) wakes up with a scream.",
+    "caption": "ディース (Bleu) wakes up with a scream.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃18).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "ディース",
+      "精霊"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-hero-24-036",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/heroes.md",
@@ -42844,6 +43092,34 @@
       "The Quake control"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-journey-market-in-11311-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/limited.md",
+    "section": "11311",
+    "title": "フリーマーケット",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.",
+    "caption": "マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "フリーマーケット",
+      "マニーロ",
+      "マッカ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-secret-19-058",
@@ -45497,6 +45773,35 @@
     ],
     "language": "english",
     "scene": "bof2-nintendo-prologue"
+  },
+  {
+    "id": "bof2-journey-claris-in-22410-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22410",
+    "title": "あたしはクラリス",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155957.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/12/15/164646",
+    "width": 1024,
+    "height": 768,
+    "alt": "クラリス tells リュウ (Ryu) in the church of エブライ (Evrai) that she is as normal as he is.",
+    "caption": "クラリス tells リュウ (Ryu) in the church of エブライ (Evrai) that she is as normal as he is.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クラリス",
+      "エブライ",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-gif-tiga",
@@ -61251,6 +61556,33 @@
     "language": "english"
   },
   {
+    "id": "bof2-gear-whip-in-21323-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/armor.md",
+    "section": "21323",
+    "title": "ムチ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/22/pu2014/0d/74/p/o0360024013087594743.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934489966.html",
+    "width": 360,
+    "height": 240,
+    "alt": "アスパー (Spar) joins with ムチ (WacWP), リストバンド (RistBand), ぬののふく (Bum'sCL) and バンダナ (Bandana).",
+    "caption": "アスパー (Spar) joins with ムチ (WacWP), リストバンド (RistBand), ぬののふく (Bum'sCL) and バンダナ (Bandana).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記10_名人の笛).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "ムチ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-gear-royalcrown",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/armor.md",
@@ -61386,6 +61718,63 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-nintendo-item-shop-in-21341-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21341",
+    "title": "道具屋",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_04/04_ph_c.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_04.html",
+    "width": 256,
+    "height": 191,
+    "alt": "リュウ (Ryu) talks to the keeper of an item shop (道具屋).",
+    "caption": "リュウ (Ryu) talks to the keeper of an item shop (道具屋).",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "settlements"
+    ],
+    "subjects": [
+      "道具屋",
+      "Item shop",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-journey-bunlist-in-21341-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21341",
+    "title": "くじらまんじゅうの店",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163417.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/25/164822",
+    "width": 1024,
+    "height": 768,
+    "alt": "The shop at くじら岬 sells nothing but くじらまんじゅう, for 100 Z each.",
+    "caption": "The shop at くじら岬 sells nothing but くじらまんじゅう, for 100 Z each.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "settlements"
+    ],
+    "subjects": [
+      "くじらまんじゅう",
+      "くじら岬"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-gear-memoryshop",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/shops.md",
@@ -61492,6 +61881,35 @@
       "Shop in the Sky Tower"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-nintendo-resident-in-21342-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21342",
+    "title": "A new resident",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html",
+    "width": 540,
+    "height": 191,
+    "alt": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "caption": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip",
+      "武器屋"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-gear-hecklerstock",
@@ -64965,6 +65383,35 @@
     "language": "english"
   },
   {
+    "id": "bof2-prologue-savings-in-21382-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "100Z",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/a5/5e/p/o0360024013075613160.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).",
+    "caption": "リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ",
+      "モトの町"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-find-01-026",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/treasure.md",
@@ -65478,6 +65925,34 @@
     "language": "english"
   },
   {
+    "id": "bof2-journey-upachest-in-21385-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21385",
+    "title": "おれいに宝ばこ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173822.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The ウパルパ (Uparupa) gives リュウ (Ryu) a chest as thanks, because he let it go.",
+    "caption": "The ウパルパ (Uparupa) gives リュウ (Ryu) a chest as thanks, because he let it go.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ウパルパ",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-find-47-008",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/treasure.md",
@@ -65746,6 +66221,34 @@
       "Two chests in the last passage"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-journey-oldmen-in-21391-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21391",
+    "title": "記憶の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171043.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
+    "width": 1024,
+    "height": 768,
+    "alt": "Old men stand in the 記憶の塔 in the memory of 大賢樹.",
+    "caption": "Old men stand in the 記憶の塔 in the memory of 大賢樹.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "大賢樹",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-find-59-078",
@@ -66693,6 +67196,35 @@
     "language": "english"
   },
   {
+    "id": "bof2-kessaku-battle-menu-in-22361-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22361",
+    "title": "Japanese battle menu",
+    "kind": "screenshot",
+    "imageUrl": "https://rpgkessaku.com/wp-content/uploads/2020/07/2020062611314200-80F923768D742848D9C9A08632967120.jpg",
+    "sourcePage": "https://rpgkessaku.com/jissenjyoho/bress2lvup.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The battle menu lists とつげき, たたかう, きあい, とくのう, アイテム and てったい beside each character's HP, AP and level. The hero is named せいじ here.",
+    "caption": "The battle menu lists とつげき, たたかう, きあい, とくのう, アイテム and てったい beside each character's HP, AP and level. The hero is named せいじ here.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Battle menu",
+      "ランド",
+      "ディース",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-secret-03-008",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/tips-and-secrets.md",
@@ -66717,6 +67249,33 @@
       "Guts"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-nintendo-formation-in-22362-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22362",
+    "title": "じんけい",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_f.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html",
+    "width": 256,
+    "height": 192,
+    "alt": "The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.",
+    "caption": "The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "じんけい",
+      "Formation"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-secret-18-084",
@@ -66795,6 +67354,89 @@
       "Parallel formation"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-side-book-in-22363-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "エバのしょ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/f1/92/p/o0360024013087348986.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ボッシュ (Bow) gets the エバのしょ in a church of エバ after many gifts of money.",
+    "caption": "ボッシュ (Bow) gets the エバのしょ in a church of エバ after many gifts of money.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "エバのしょ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-journey-gedstick-in-22363-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "ぼうをひっこめてくれ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164322.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/15/165841",
+    "width": 1024,
+    "height": 768,
+    "alt": "ゲド begs リンプー (Katt) to put her staff away.",
+    "caption": "ゲド begs リンプー (Katt) to put her staff away.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "ゲド",
+      "リンプー",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-journey-lastshow-in-22363-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22363",
+    "title": "草の人の見世物",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173810.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
+    "width": 1024,
+    "height": 768,
+    "alt": "The chief of the circus stands at the cage of アスパー (Spar). It is another matter, he says, if Spar is eaten and dies.",
+    "caption": "The chief of the circus stands at the cage of アスパー (Spar). It is another matter, he says, if Spar is eaten and dies.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "アスパー",
+      "団長",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-secret-74-029",
@@ -66925,6 +67567,61 @@
       "Gedd and Lin"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-nintendo-resident-in-22364-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22364",
+    "title": "A new resident",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html",
+    "width": 540,
+    "height": 191,
+    "alt": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "caption": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip",
+      "武器屋"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-houses-in-22364-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22364",
+    "title": "できたじゃ ねーか！！",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140926/21/pu2014/69/d2/p/o0360024013079143787.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930671062.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The carpenter stands in front of his house in 共同体 (TownShip) and says that the new houses are finished.",
+    "caption": "The carpenter stands in front of his house in 共同体 (TownShip) and says that the new houses are finished.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記06_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-secret-35-052",
@@ -67328,6 +68025,34 @@
     "scene": "bof3-gameplay-01058"
   },
   {
+    "id": "bof3-monster-p58528-7-in-31402-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/index.md",
+    "section": "31402",
+    "title": "バーサーカー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/5f/0f/j/o0480027213139483707.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.",
+    "caption": "バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "locations"
+    ],
+    "subjects": [
+      "バーサーカー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gameplay-00905",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/index.md",
@@ -67595,6 +68320,34 @@
     ],
     "language": "japanese",
     "scene": "bof3-gameplay-01086"
+  },
+  {
+    "id": "bof3-journey-shop-in-31701-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31701",
+    "title": "The item shop",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908658",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 639,
+    "height": 400,
+    "alt": "The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.",
+    "caption": "The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "きのさお",
+      "薬草",
+      "Item shop"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-casting-gauge",
@@ -68384,6 +69137,34 @@
     ],
     "language": "english",
     "scene": "bof3-rpgfan-skill-learned"
+  },
+  {
+    "id": "bof3-labyrinth-barramundi-in-31720-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/mechanics.md",
+    "section": "31720",
+    "title": "バラムンディ catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992983",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 639,
+    "height": 404,
+    "alt": "Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.",
+    "caption": "Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "バラムンディ",
+      "Fishing",
+      "ダウナ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-rpgfan-catch-message",
@@ -72388,6 +73169,35 @@
     "scene": "bof3-boss-dragon-lord"
   },
   {
+    "id": "bof3-monster-p58528-7-in-31427-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31427",
+    "title": "バーサーカー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/5f/0f/j/o0480027213139483707.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.",
+    "caption": "バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "バーサーカー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-boss-berserker",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/bosses.md",
@@ -72419,6 +73229,35 @@
       "Momo"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-monster-p58528-9-in-31427-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31427",
+    "title": "マジックマスター",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/1d/fb/j/o0480027213139484664.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).",
+    "caption": "リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "マジックマスター"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-boss-archmage",
@@ -96639,6 +97478,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-shop-in-31381-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31381",
+    "title": "The item shop",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908658",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 639,
+    "height": 400,
+    "alt": "The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.",
+    "caption": "The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "きのさお",
+      "薬草",
+      "Item shop"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gear-plant-shop",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/shop-lists.md",
@@ -96826,6 +97694,34 @@
       "The weapon shop of Caer Xhan"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-gear-angler-rod-in-31384-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31384",
+    "title": "Buying とびまるのさお (Angler Rod)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457423",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/828/",
+    "width": 640,
+    "height": 480,
+    "alt": "The handyman shop of the 共同体 (Faerie Village) sells とびまるのさお (Angler Rod) for 2,000 zenny.",
+    "caption": "The handyman shop of the 共同体 (Faerie Village) sells とびまるのさお (Angler Rod) for 2,000 zenny.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "Buying とびまるのさお (Angler Rod)"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-gear-village-emphasis",
@@ -100371,6 +101267,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-woods-in-31387-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure.md",
+    "section": "31387",
+    "title": "レイ finds a boy in the woods",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside a small boy with blue hair. The broken cage lies at the left.",
+    "caption": "In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside a small boy with blue hair. The broken cage lies at the left.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "レイ",
+      "リュウ",
+      "シーダの森"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-find-04-52",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/treasure.md",
@@ -100911,6 +101836,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-dump-map-in-31389-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure.md",
+    "section": "31389",
+    "title": "ゴミすて場",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358689665",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/756/",
+    "width": 640,
+    "height": 394,
+    "alt": "リュウ (Ryu) in front of ゴミすて場 (Dump), in the mountain west of プラント (Plant).",
+    "caption": "リュウ (Ryu) in front of ゴミすて場 (Dump), in the mountain west of プラント (Plant).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 5日目 「ゴーストメカニックモモ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ゴミすて場",
+      "ウインディア東部",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-find-08-131",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/treasure.md",
@@ -101046,6 +102000,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-lighthouse-map-in-31390-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure.md",
+    "section": "31390",
+    "title": "灯台",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715293",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/768/",
+    "width": 640,
+    "height": 426,
+    "alt": "リュウ (Ryu) in front of 灯台 (Lighthouse), north of ラパラ (Rhapala).",
+    "caption": "リュウ (Ryu) in front of 灯台 (Lighthouse), north of ラパラ (Rhapala).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "灯台",
+      "ラパラ地方",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-find-11-16",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/treasure.md",
@@ -101152,6 +102135,35 @@
       "Flame Chrysm"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-journey-zublo-map-in-31391-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure.md",
+    "section": "31391",
+    "title": "ズブロ火山",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715330",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/768/",
+    "width": 638,
+    "height": 435,
+    "alt": "リュウ (Ryu) at the foot of ズブロ火山 (Mt. Zublo) in ラパラ地方 (Rhapala Region).",
+    "caption": "リュウ (Ryu) at the foot of ズブロ火山 (Mt. Zublo) in ラパラ地方 (Rhapala Region).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ズブロ火山",
+      "ラパラ地方",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-find-13-25",
@@ -101343,6 +102355,36 @@
     "language": "english"
   },
   {
+    "id": "bof3-labyrinth-deluxe-rod-in-31393-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31393",
+    "title": "さおデラックス",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992979",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 640,
+    "height": 471,
+    "alt": "リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.",
+    "caption": "リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "さおデラックス",
+      "リュウ",
+      "モモ",
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-find-14-17",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/treasure-adult.md",
@@ -101530,6 +102572,33 @@
       "Thunder Ring"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-journey-crates-in-31395-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31395",
+    "title": "The crane",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457396",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/828/",
+    "width": 640,
+    "height": 480,
+    "alt": "A crane moves a crate in the 黒い船 (Black Ship). The button on the right steers it.",
+    "caption": "A crane moves a crate in the 黒い船 (Black Ship). The button on the right steers it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "黒い船"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-find-19-12",
@@ -101910,6 +102979,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-platform-in-31397-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31397",
+    "title": "The gate to ミリア",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848713",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.",
+    "caption": "At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ガーランド",
+      "古の都"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-find-20-130",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/treasure-adult.md",
@@ -102016,6 +103114,33 @@
       "Moon Tears in Caer Xhan"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-gear-mist-armor-in-31398-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31398",
+    "title": "ミストアーマー (Mist Armor) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141117/23/pu2014/8c/b3/j/o0480027213132497209.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The party gets 600 zenny and ミストアーマー (Mist Armor), which is dropped by the enemy of the same name below ミリア (Station Myria).",
+    "caption": "The party gets 600 zenny and ミストアーマー (Mist Armor), which is dropped by the enemy of the same name below ミリア (Station Myria).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "ミストアーマー (Mist Armor) after the battle"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-find-22-6",
@@ -102151,6 +103276,37 @@
       "Light Bangle at Station Myria"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-journey-card-a-in-31399-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31399",
+    "title": "カードキー・A",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.",
+    "caption": "In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "カードキー・A",
+      "リュウ",
+      "レイ",
+      "モモ",
+      "エデン"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-find-22-95",
@@ -103227,6 +104383,35 @@
       "Cliff"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof4-journey-north-desert-map-in-40990-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/maps/index.md",
+    "section": "40990",
+    "title": "大砂漠北部",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_F9Db6NMqUuiTAsXCNc8lncEOzQCSEyW6zsB7P-vt_TgauNAQBGhp8mcAnkLMIdJInhlO9ZyEYVP5u7JSakynjsDd2QK6FCK1DQNubXJ9F-D7juNNz_4LSSgrlBPCyAPCuOkDN_UjhnTZ/s640/BoF4-005.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-2.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).",
+    "caption": "The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "大砂漠北部",
+      "がけ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-original-foulu-introduction",
@@ -106794,6 +107979,37 @@
       "Bunyan"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-siis-manillo-exchange-in-42302-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42302",
+    "title": "マニーロ屋 exchange list",
+    "kind": "screenshot",
+    "imageUrl": "https://blog-imgs-142.fc2.com/s/i/i/siisfail/2020-11-02_16-26-42.png",
+    "sourcePage": "https://siissfile.fc2.net/blog-entry-678.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.",
+    "caption": "The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.",
+    "version": "Japanese version on PlayStation Vita",
+    "credit": "Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "マニーロ屋",
+      "Manillo Shop",
+      "羅刹覇王剣",
+      "Stamp card"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-play-manillo-astana",
@@ -120925,6 +122141,33 @@
     "language": "english"
   },
   {
+    "id": "bof5-rpgfan-item-pickup-in-51231-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51231",
+    "title": "Picking up an item",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-013.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "The Japanese message shows that one こんらんキノコ was picked up.",
+    "caption": "The Japanese message shows that one こんらんキノコ was picked up.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "こんらんキノコ",
+      "Nina"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-play-01-42",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/playing.md",
@@ -121145,6 +122388,35 @@
     "language": "english"
   },
   {
+    "id": "bof5-archives-combo-in-51233-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51233",
+    "title": "Combo attack with 舞散",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/085/G008540/20160217110/SS/001.jpg",
+    "sourcePage": "https://www.4gamer.net/games/085/G008540/20160217110/",
+    "width": 320,
+    "height": 240,
+    "alt": "舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.",
+    "caption": "舞散 lands with a combo bonus of 20%. The menu also lists テラ＝ブレイク and 円舞陣.",
+    "version": "Japanese promotional image published February 17, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Combo",
+      "舞散",
+      "テラ＝ブレイク",
+      "円舞陣"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-play-02-43",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/playing.md",
@@ -121312,6 +122584,37 @@
     "language": "english"
   },
   {
+    "id": "bof5-archives-nina-battle-in-51234-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51234",
+    "title": "Nina facing a Death Cow",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/085/G008540/20160217110/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/085/G008540/20160217110/",
+    "width": 320,
+    "height": 240,
+    "alt": "Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.",
+    "caption": "Nina faces a Death Cow between two magic circles. The menu lists LV1, LV2 and LV3 attacks.",
+    "version": "Japanese promotional image published February 17, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. Identified by comparison with part 8 of the Breath of Fire: Dragon Quarter playthrough at the Let's Play Archive.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "LV1 Attack",
+      "LV2 Attack",
+      "LV3 Attack",
+      "Death Cow"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-play-02-7",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/playing.md",
@@ -121451,6 +122754,34 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-chetyre-breath-in-51235-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51235",
+    "title": "チェトレとぶつかり合うリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOK_eZ-liitzT6rlw733ezqyB47a1ZEBUNoGrla2nK2natsyaDhuf51-br4l7qi37EBUt8HmrjwE4jceRde4cjJwd3FuHa6PzHRFSUyvK9rNaK4l6qCQsVJNlECVjoC3NFy_S3bFIeWiAK/s512/BoF5-85.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-17.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.",
+    "caption": "The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus",
+      "transformations"
+    ],
+    "subjects": [
+      "チェトレ",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-play-08-67",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/playing.md",
@@ -121562,6 +122893,32 @@
       "D-Counter"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-capcom-scene-tutorial-girl-in-51236-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/playing.md",
+    "section": "51236",
+    "title": "教えたガール登場！",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20150831057/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
+    "width": 540,
+    "height": 405,
+    "alt": "Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.",
+    "caption": "Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.",
+    "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "教えたガール"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-play-02-103",
@@ -126787,6 +128144,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof5-rpgfan-combo-bonus-in-51251-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51251",
+    "title": "Combo bonus",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-017.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 320,
+    "height": 248,
+    "alt": "The battle display shows テラ＝ブレイク with a combo bonus of 40%.",
+    "caption": "The battle display shows テラ＝ブレイク with a combo bonus of 40%.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "テラ＝ブレイク",
+      "Combo"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-ryu-reversal",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/skills.md",
@@ -126870,6 +128255,34 @@
       "Great Smash"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-rpgfan-nina-padama-in-51252-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51252",
+    "title": "Nina casting パダーマ",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-015.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 320,
+    "height": 248,
+    "alt": "Nina casts パダーマ and flames surround an enemy.",
+    "caption": "Nina casts パダーマ and flames surround an enemy.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Nina",
+      "パダーマ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-nina-valhalla",
@@ -127068,6 +128481,33 @@
       "Dragon Tear"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-boss-ryu-changes-in-51255-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51255",
+    "title": "リュウ turns into the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8xA22AsXYTkKn1P7dzC1MpeLmErb1Zcz48fmG0PKTXh5ORrnVf_CpMuTUUQJ3lhhdQFXxSVIhGV9ynloCDqpVA2SKTF0-XI-ebLDbBsgPqh8WZaphJkJvC4jaQdBDfnpe50zBdaDM2BPb/s512/BoF5-22.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).",
+    "caption": "The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-hurricane-goo-kings",
@@ -127531,6 +128971,34 @@
       "Solid Loop"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-rpgfan-item-pickup-in-51298-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/equipment.md",
+    "section": "51298",
+    "title": "Picking up an item",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-013.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/",
+    "width": 512,
+    "height": 448,
+    "alt": "The Japanese message shows that one こんらんキノコ was picked up.",
+    "caption": "The Japanese message shows that one こんらんキノコ was picked up.",
+    "version": "Dragon Quarter gallery image; region and revision not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "こんらんキノコ",
+      "Nina"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-gear-items-endsector",
@@ -134881,6 +136349,34 @@
     "language": "english"
   },
   {
+    "id": "bof4-pu2014-shadow-walk-in-41205-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41205",
+    "title": "シャドウウォーク from ぐんたいコウモリ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233170170.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.",
+    "caption": "The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_03_第一章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "シャドウウォーク",
+      "ぐんたいコウモリ",
+      "Army Bat"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-skill-muffle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/skills.md",
@@ -135071,6 +136567,33 @@
       "Scattershot"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-rpgfan-battle-equip-in-41435-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41435",
+    "title": "Equip window in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 181,
+    "height": 131,
+    "alt": "Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
+    "caption": "Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Ershin",
+      "ラプタークロー"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-gear-ghostbuster",
@@ -135644,6 +137167,33 @@
     "language": "english"
   },
   {
+    "id": "bof4-journey-aura-change-in-41511-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "リュウ changes into a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPj3wIbHsTAuOYGqcoQRAX-flMfyrIRaHVHJkh5nJ1OE_tLR2Tzm4vQ40tvjWxes7QQMOFulbDO7LQ9LJ75Iso9BlINs7D3vPgkSDa-DZiwi0pZwYUq6hj_7Dqp8zrzgR-epAbUBjl5fDQ/s800/BoF4-016-1.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-4.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).",
+    "caption": "リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "砂船の谷"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-dragon-wyvern-gem",
     "gameId": "bof4",
     "file": "games/bof4/docs/dragons/forms.md",
@@ -135832,6 +137382,32 @@
       "Punk"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-sfc-boss-tyrant-in-41512-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41512",
+    "title": "タイラント",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm3_8yJEm-8UJDk4Ahh9ujV8KkUBuWulydEjAAKafdjBFtXcxsPF2MFOTXUDy-rXMNEp293sgC99pSmymWeK8LCDVKxXj7cDGe_E2ly_zNF5OxE0dzZGTuE5cLZeJu3gVYz4-pDoghoOAj/s800/BoF4-149.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-26.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "caption": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "タイラント"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-dragon-tyrant-moves",

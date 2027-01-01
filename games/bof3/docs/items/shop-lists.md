@@ -20,6 +20,14 @@ Contents: [childhood](#31381), [second half of childhood and the same places lat
 
 マニーロのチラシ (Flier) takes 30% off in 闘都 (Genmel). The merchant who gives it stands by the wall in front of the shop on the first visit. The shops of the 闘技場 (Arena) are open only during the 漢羅狂烈大武会 (Contest of Champions).
 
+<!-- illustration:bof3-journey-shop-in-31381-japanese -->
+![The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908658)
+
+*The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-journey-shop-in-31381-japanese -->
+
 <!-- illustration:bof3-gear-plant-shop -->
 ![The store of the Plant sells Mandrake, Antidote, Eye Drops and Molotov. The line above the Mandrake begins "Heals all HP, and..." and leaves out that maximum HP falls.](https://lparchive.org/Breath-of-Fire-III/Update%2010/19-SLUS_004.22_11012013_122704_0346.png)
 
@@ -131,6 +139,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31384] Shops of the Faerie Village
 
 A weapon shop, an item shop and a handyman shop can be built in the 共同体 (Faerie Village). Each has one list for 早さ (speed) and one for 性能 (ability), and the player chooses. [Faerie Village](../fairy-village/index.md) explains how to build them.
+
+<!-- illustration:bof3-gear-angler-rod-in-31384-japanese -->
+![The handyman shop of the 共同体 (Faerie Village) sells とびまるのさお (Angler Rod) for 2,000 zenny.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457423)
+
+*The handyman shop of the 共同体 (Faerie Village) sells とびまるのさお (Angler Rod) for 2,000 zenny.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
+<!-- /illustration:bof3-gear-angler-rod-in-31384-japanese -->
 
 <!-- illustration:bof3-gear-village-emphasis -->
 ![The village menu asks Emphasize what? with Weapons, Items and Handyman to choose from.](https://lparchive.org/Breath-of-Fire-III/Update%2016/64-SLUS_004.22_28012013_151029_0391.png)

@@ -80,6 +80,14 @@ The party grows to as many as eight characters, and four of them take part in ba
 
 A field skill works when the character is first in the party. Some must be unlocked by an event. ディース (Bleu) has none. Advice and pictures for each of them are on the page for [the eight heroes](heroes.md). The rules of battle and the small secrets are under [tips and secrets](tips-and-secrets.md).
 
+<!-- illustration:bof1-hero-54973-07-in-12304-japanese -->
+![モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0229f9c4f43531e77c3f9d48fe870d0e.png)
+
+*モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
+<!-- /illustration:bof1-hero-54973-07-in-12304-japanese -->
+
 <!-- illustration:bof1-nintendo-lava-field -->
 ![Bo, Nina and Ryu stand at a bridge over the lava that flows from a volcano on the world map.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_06.jpg)
 
@@ -103,6 +111,14 @@ European Wii U Virtual Console version, which is the US version of the game. Cap
 | モグ (Mogu) | 穴掘り | Digs to find hidden places and items. |
 
 ## [12305] Special abilities and magic
+
+<!-- illustration:bof1-form-53725-16-in-12305-japanese -->
+![Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/dba93214adeb8acc157f31a0fb4ce155.png)
+
+*Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
+<!-- /illustration:bof1-form-53725-16-in-12305-japanese -->
 
 <!-- illustration:bof1-nintendo-zombie -->
 ![Ryu, changed into a dragon, strikes a Zombie with lightning beside Bo and Nina.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_05.jpg)

@@ -94,6 +94,14 @@ They come from the Dragon Shrine south of タタール村 (Tantar), for beating 
 
 The next four hit all enemies.
 
+<!-- illustration:bof1-gear-dragon-list-in-11279-japanese -->
+![The nine dragons of リュウ (Ryu) in the menu. さいごのちから (Agni) costs 60 AP.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/57f753fee464f90e0ce67cc8d420a475.png)
+
+*The nine dragons of リュウ (Ryu) in the menu. さいごのちから (Agni) costs 60 AP.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
+<!-- /illustration:bof1-gear-dragon-list-in-11279-japanese -->
+
 <!-- illustration:bof1-form-26-064 -->
 ![The menu lists the seven dragons that Ryu has after the second shrine.](https://lparchive.org/Breath-of-Fire/Update%2026/38-028.png)
 

@@ -184,6 +184,14 @@ Gyosil gives items, not skills. Source: [bof4.kouryaku.red](https://bof4.kouryak
 
 The blue Manillo takes fish in place of zenny. Each row is one item and the fish it costs.
 
+<!-- illustration:bof4-siis-manillo-exchange-in-42302-japanese -->
+![The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.](https://blog-imgs-142.fc2.com/s/i/i/siisfail/2020-11-02_16-26-42.png)
+
+*The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.*
+
+Japanese version on PlayStation Vita. Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2). [Source](https://siissfile.fc2.net/blog-entry-678.html).
+<!-- /illustration:bof4-siis-manillo-exchange-in-42302-japanese -->
+
 <!-- illustration:bof4-play-manillo-astana -->
 ![The Manillo shop in Astana asks for a Whale, two Sturgeon and two Barandy for the Culverin, a gun.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/28-Breath_of_Fire_IV_02562.jpg)
 

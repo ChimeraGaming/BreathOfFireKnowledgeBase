@@ -48,6 +48,14 @@ The [source mechanics](mechanics.md) cover rods, casting, lure techniques, bite 
 
 Enter a world-map fishing spot with a rod and lure. Use the fishing screen's built-in GUIDE for casting and reeling controls. Rods differ in casting behavior and the reeling cursor; lures differ in movement and which fish they attract. A compatible lure matters as much as casting distance.
 
+<!-- illustration:bof3-journey-shop-in-31701-japanese -->
+![The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908658)
+
+*The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-journey-shop-in-31701-japanese -->
+
 <!-- illustration:bof3-casting-gauge -->
 ![Ryu holds a fishing rod beside the water, above a casting-power meter and distance readout.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP6qRyTzQO-qLK7Z16TUkQ_WzMG140eiO8sb2WpftB6tAhBE_i_22LwiYdbjF78TUcD_pt7Tu7xHQmTuc9DUf1NCtOl2Cz8_5R3un99KLSROYNkZ1rhfb_xLlzIVaMuYLYyhVSiFNJmPOoiwlVqlwlRdAdsIPFX3stMeg1l1-H7PtrtyNNlvGmF1BE/s1440/ULES00193_01154.jpg)
 

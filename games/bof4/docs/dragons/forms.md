@@ -10,6 +10,14 @@ Contents: [forms](#41511), [moves of each form](#41512), [dragon magic](#41513),
 
 Five forms turn into a stronger one. The Japanese guides call it 真, the true form.
 
+<!-- illustration:bof4-journey-aura-change-in-41511-japanese -->
+![リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPj3wIbHsTAuOYGqcoQRAX-flMfyrIRaHVHJkh5nJ1OE_tLR2Tzm4vQ40tvjWxes7QQMOFulbDO7LQ9LJ75Iso9BlINs7D3vPgkSDa-DZiwi0pZwYUq6hj_7Dqp8zrzgR-epAbUBjl5fDQ/s800/BoF4-016-1.jpg)
+
+*リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
+<!-- /illustration:bof4-journey-aura-change-in-41511-japanese -->
+
 <!-- illustration:bof4-dragon-wyvern-gem -->
 ![リュウ (Ryu) gains the power of ワイバーン (Wyvern) on ギガ山 (Mt. Giga).](https://lparchive.org/Breath-of-Fire-IV/Update%2034/48-Breath_of_Fire_IV_01798.jpg)
 
@@ -90,6 +98,14 @@ The stronger forms come with the game score. Sigre's page gives 10,000, 20,000, 
 ## [41512] Moves of each form
 
 The breath costs no AP. Most breaths hit harder the more HP is left.
+
+<!-- illustration:bof4-sfc-boss-tyrant-in-41512-japanese -->
+![The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm3_8yJEm-8UJDk4Ahh9ujV8KkUBuWulydEjAAKafdjBFtXcxsPF2MFOTXUDy-rXMNEp293sgC99pSmymWeK8LCDVKxXj7cDGe_E2ly_zNF5OxE0dzZGTuE5cLZeJu3gVYz4-pDoghoOAj/s800/BoF4-149.jpg)
+
+*The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26). [Source](https://sol-rappy.blogspot.com/2016/06/4-26.html).
+<!-- /illustration:bof4-sfc-boss-tyrant-in-41512-japanese -->
 
 <!-- illustration:bof4-dragon-tyrant-moves -->
 ![フォウル (Fou-Lu) as タイラント (Tyrant). The breath ダークパニッシュ (Dark Wave) is selected.](https://lparchive.org/Breath-of-Fire-IV/Update%2031/23-Breath_of_Fire_IV_01615.jpg)

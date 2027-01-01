@@ -145,6 +145,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Three pieces here protect against fire, and one against fire and ice.
 
+<!-- illustration:bof2-gear-whip-in-21323-japanese -->
+![アスパー (Spar) joins with ムチ (WacWP), リストバンド (RistBand), ぬののふく (Bum'sCL) and バンダナ (Bandana).](https://stat.ameba.jp/user_images/20141004/22/pu2014/0d/74/p/o0360024013087594743.png)
+
+*アスパー (Spar) joins with ムチ (WacWP), リストバンド (RistBand), ぬののふく (Bum'sCL) and バンダナ (Bandana).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記10\_名人の笛). [Source](https://ameblo.jp/pu2014/entry-11934489966.html).
+<!-- /illustration:bof2-gear-whip-in-21323-japanese -->
+
 <!-- illustration:bof2-gear-royalcrown -->
 ![The treasure room of SimaFort. Its chests hold an Iron Shield (IronSH), a Royal Crown (RoyalHT) and a Breath Armor (BreathAR).](https://lparchive.org/Breath-of-Fire-II/Update%2034/62-Breath_of_Fire_II_%28USA%29051.png)
 

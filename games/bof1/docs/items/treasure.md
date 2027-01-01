@@ -373,6 +373,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 The chests on the ship can only be reached during the event at the cape.
 
+<!-- illustration:bof1-journey-ldtower-in-11387-japanese -->
+![The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c759a19d725e5d95a89b35768497a4a6.png)
+
+*The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
+<!-- /illustration:bof1-journey-ldtower-in-11387-japanese -->
+
 <!-- illustration:bof1-find-16-050 -->
 ![Karn takes the Mirror from a chest in the Tower of Darkness. Ryu stands behind him.](https://lparchive.org/Breath-of-Fire/Update%2016/26-021.png)
 

@@ -102,6 +102,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 モグ (Mogu) digs at ground with a dragon mark. The fusion ぷかぎゅる (Puka) opens the dragon plates, and each has a bracelet.
 
+<!-- illustration:bof1-hero-54973-07-in-11393-japanese -->
+![モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/0229f9c4f43531e77c3f9d48fe870d0e.png)
+
+*モグ (Mogu) digs at a dragon mark near 天の塔 (Spyre).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
+<!-- /illustration:bof1-hero-54973-07-in-11393-japanese -->
+
 <!-- illustration:bof1-find-35-042 -->
 ![Three chests in the tower of the dream hold a CursedHT, a FaceMask and a Smoke.](https://lparchive.org/Breath-of-Fire/Update%2035/29-019.png)
 
@@ -179,6 +187,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 ## [11395] Scande, Tyr's Tower and Obelisk
 
 The last finds lie in the hall of ジュダス (Jade).
+
+<!-- illustration:bof1-journey-liftup-in-11395-japanese -->
+![The lift carries the party up the tower of 帝都 (Scande).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/fb8773e3215875824d1a375046119d05.png)
+
+*The lift carries the party up the tower of 帝都 (Scande).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
+<!-- /illustration:bof1-journey-liftup-in-11395-japanese -->
 
 <!-- illustration:bof1-find-43-012 -->
 ![The party in Tyr's Tower, on the floor whose chest has the AgileAR.](https://lparchive.org/Breath-of-Fire/Update%2043/12-009.png)

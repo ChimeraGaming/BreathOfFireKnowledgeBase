@@ -10,6 +10,14 @@ Contents: [Only for a time](#11311), [Equipment](#11312), [Items to use](#11313)
 
 Buy one of each before its time runs out. The guide names the あんこくのナイフ (DarkDR) and the ビーストランス (Sleeper) above all, because they are the best weapons of ダンク (Karn) and マニーロ (Gobi).
 
+<!-- illustration:bof1-journey-market-in-11311-japanese -->
+![マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png)
+
+*マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
+<!-- /illustration:bof1-journey-market-in-11311-japanese -->
+
 <!-- illustration:bof1-secret-19-058 -->
 ![Gobi among the weapon shops of Prima, which has four of them.](https://lparchive.org/Breath-of-Fire/Update%2019/29-023.png)
 

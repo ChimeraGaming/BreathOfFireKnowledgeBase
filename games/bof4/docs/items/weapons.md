@@ -143,6 +143,14 @@ Pictures from playthrough part [32](https://lparchive.org/Breath-of-Fire-IV/Upda
 
 The Japanese guide has no table for マスター (Ershin), who fights with fists, claws and launchers. An empty Japanese name means that no source with it was found.
 
+<!-- illustration:bof4-rpgfan-battle-equip-in-41435-japanese -->
+![Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif)
+
+*Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-battle-equip-in-41435-japanese -->
+
 <!-- illustration:bof4-gear-ghostbuster -->
 ![マスター (Ershin) carries Rocket Punch, Toxic Claws and Ghostbuster and uses Atomic Punch.](https://lparchive.org/Breath-of-Fire-IV/Update%2046/12-Breath_of_Fire_IV_02437.jpg)
 

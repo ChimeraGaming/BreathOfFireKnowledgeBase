@@ -12,6 +12,14 @@ Contents: [shields](#11361), [clothes and armor](#11362), [helmets](#11363), [ac
 
 Nobody can hold a shield together with a weapon for two hands.
 
+<!-- illustration:bof1-journey-dragonsh-in-11361-japanese -->
+![Ryu fishes the ドラゴンシールド (DragonSH) out of a well among the mountains.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/8ea9067a83730eb52db3cae82e7750bc.png)
+
+*Ryu fishes the ドラゴンシールド (DragonSH) out of a well among the mountains.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
+<!-- /illustration:bof1-journey-dragonsh-in-11361-japanese -->
+
 <!-- illustration:bof1-gear-agua-chest -->
 ![The party has opened a chest in Agua, the place where the LavaSH, the LifeAR and the IcyDR lie.](https://lparchive.org/Breath-of-Fire/Update%2015/38-033.png)
 

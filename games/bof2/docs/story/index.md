@@ -188,6 +188,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Habalk preaches in the cathedral of Evrai and keeps Claris of the Resistance as a prisoner over the altar. Tiga goes up to save her alone, because he takes it for a trap. Habalk strikes both of them down, and the party then goes after him. Names follow the English fan translation in [part 81](https://lparchive.org/Breath-of-Fire-II/Update%2081/) of Scintilla's playthrough.
 
+<!-- illustration:bof2-journey-claris-in-22410-japanese -->
+![クラリス tells リュウ (Ryu) in the church of エブライ (Evrai) that she is as normal as he is.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155957.jpg)
+
+*クラリス tells リュウ (Ryu) in the church of エブライ (Evrai) that she is as normal as he is.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
+<!-- /illustration:bof2-journey-claris-in-22410-japanese -->
+
 <!-- illustration:bof2-gif-tiga -->
 ![The screen turns grey as Habalk strikes Tiga down in front of the altar in Evrai. Claris hangs in a sphere above them. The picture moves.](https://lparchive.org/Breath-of-Fire-II/Update%2081/46-tiga.gif)
 

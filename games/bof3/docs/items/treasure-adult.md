@@ -10,6 +10,14 @@ Contents: [Dauna Mine to the Checkpoint](#31393), [below the Plant to Tidal Cave
 
 リュウ (Ryu) comes back to Dauna Mine, where the adult years begin.
 
+<!-- illustration:bof3-labyrinth-deluxe-rod-in-31393-japanese -->
+![リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992979)
+
+*リュウ (Ryu), モモ (Momo) and レイ (Rei) find the さおデラックス (Deluxe Rod) in a chest behind the locked door of the checkpoint.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-deluxe-rod-in-31393-japanese -->
+
 <!-- illustration:bof3-find-14-17 -->
 ![Ryu opens one of two chests in Dauna Mine and finds a Life Shard. Garr stands beside him.](https://lparchive.org/Breath-of-Fire-III/Update%2014/14-SLUS_004.22_21012013_233310_0120.png)
 
@@ -116,6 +124,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31395] Steel Beach to the Black Ship
 
 On the Black Ship a crane lifts wooden crates, and four of them have a chest inside.
+
+<!-- illustration:bof3-journey-crates-in-31395-japanese -->
+![A crane moves a crate in the 黒い船 (Black Ship). The button on the right steers it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457396)
+
+*A crane moves a crate in the 黒い船 (Black Ship). The button on the right steers it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
+<!-- /illustration:bof3-journey-crates-in-31395-japanese -->
 
 <!-- illustration:bof3-find-19-12 -->
 ![Ryu opens the toolbox with Skill Ink on the Black Ship. Rei and Momo are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2019/11-SLUS_004.22_03022013_095805_0740.png)
@@ -273,6 +289,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 In the Desert of Death the way is counted in nights.
 
+<!-- illustration:bof3-journey-platform-in-31397-japanese -->
+![At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848713)
+
+*At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
+<!-- /illustration:bof3-journey-platform-in-31397-japanese -->
+
 <!-- illustration:bof3-find-20-130 -->
 ![Momo opens the chest with the Homing Bomb in the Factory. Nina and Ryu stand behind her.](https://lparchive.org/Breath-of-Fire-III/Update%2020/114-SLUS_004.22_03022013_153921_0418.png)
 
@@ -330,6 +354,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31398] Station Myria and the Laboratory
 
 Two rooms of the station need card keys.
+
+<!-- illustration:bof3-gear-mist-armor-in-31398-japanese -->
+![The party gets 600 zenny and ミストアーマー (Mist Armor), which is dropped by the enemy of the same name below ミリア (Station Myria).](https://stat.ameba.jp/user_images/20141117/23/pu2014/8c/b3/j/o0480027213132497209.jpg)
+
+*The party gets 600 zenny and ミストアーマー (Mist Armor), which is dropped by the enemy of the same name below ミリア (Station Myria).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記19\_レアアイテム). [Source](https://ameblo.jp/pu2014/entry-11953705270.html).
+<!-- /illustration:bof3-gear-mist-armor-in-31398-japanese -->
 
 <!-- illustration:bof3-find-22-6 -->
 ![Momo and Rei find the hidden Life Shard on the outside of Station Myria.](https://lparchive.org/Breath-of-Fire-III/Update%2022/6-SLUS_004.22_03022013_192748_0626.png)
@@ -398,6 +430,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31399] Eden and below
 
 The dream world comes between Eden and the rooms below Station Myria.
+
+<!-- illustration:bof3-journey-card-a-in-31399-japanese -->
+![In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325)
+
+*In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」). [Source](https://labyrinthwalk.no-mania.com/Entry/848/).
+<!-- /illustration:bof3-journey-card-a-in-31399-japanese -->
 
 <!-- illustration:bof3-find-22-95 -->
 ![Ryu opens the chest with the Force Armor in Eden. Peco and Rei are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2022/88-SLUS_004.22_03022013_223538_0304.png)

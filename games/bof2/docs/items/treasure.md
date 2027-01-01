@@ -10,6 +10,14 @@ Contents: [Gate to Mt. Rocco](#21382), [Windia to the waterfall](#21383), [SimaF
 
 The two chests in the cave of フタビ山 (Mt. Fubi) can only be taken at the start of the game.
 
+<!-- illustration:bof2-prologue-savings-in-21382-japanese -->
+![リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).](https://stat.ameba.jp/user_images/20140923/13/pu2014/a5/5e/p/o0360024013075613160.png)
+
+*リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
+<!-- /illustration:bof2-prologue-savings-in-21382-japanese -->
+
 <!-- illustration:bof2-find-01-026 -->
 ![Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.](https://lparchive.org/Breath-of-Fire-II/Update%2001/24-Breath_of_Fire_II_%28USA%29021.png)
 
@@ -237,6 +245,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 ## [21385] The cave of the ウパ and Highfort
 
 ステン (Sten) goes through the first part of ハイランド城 (Highfort) alone.
+
+<!-- illustration:bof2-journey-upachest-in-21385-japanese -->
+![The ウパルパ (Uparupa) gives リュウ (Ryu) a chest as thanks, because he let it go.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173822.jpg)
+
+*The ウパルパ (Uparupa) gives リュウ (Ryu) a chest as thanks, because he let it go.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
+<!-- /illustration:bof2-journey-upachest-in-21385-japanese -->
 
 <!-- illustration:bof2-find-47-008 -->
 ![Ryu picks up the Quarterstaff in the cave of the ウパ. It is the クオータスタッフ (QuartrST), for Katt.](https://lparchive.org/Breath-of-Fire-II/Update%2047/8-Breath_of_Fire_II_%28USA%29006.png)

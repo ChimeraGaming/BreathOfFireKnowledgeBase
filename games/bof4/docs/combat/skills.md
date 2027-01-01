@@ -12,6 +12,14 @@ Contents: [Strong hits, weakening hits and idle skills](#41205), [Skills that st
 
 These hits can lower a value of the enemy or cause a status problem.
 
+<!-- illustration:bof4-pu2014-shadow-walk-in-41205-japanese -->
+![The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.](https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg)
+
+*The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_03\_第一章). [Source](https://ameblo.jp/pu2014/entry-12233170170.html).
+<!-- /illustration:bof4-pu2014-shadow-walk-in-41205-japanese -->
+
 <!-- illustration:bof4-skill-muffle -->
 ![リュウ (Ryu) learns マスキング (Muffle) from a サルガシラ (Saruga) on the way to シューク (Shikk).](https://lparchive.org/Breath-of-Fire-IV/Update%2034/42-Breath_of_Fire_IV_01792.jpg)
 

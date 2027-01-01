@@ -8,6 +8,14 @@ Contents: [Tricks in battle](#22361), [Formations and defending](#22362), [Secre
 
 ## [22361] Tricks in battle
 
+<!-- illustration:bof2-kessaku-battle-menu-in-22361-japanese -->
+![The battle menu lists とつげき, たたかう, きあい, とくのう, アイテム and てったい beside each character's HP, AP and level. The hero is named せいじ here.](https://rpgkessaku.com/wp-content/uploads/2020/07/2020062611314200-80F923768D742848D9C9A08632967120.jpg)
+
+*The battle menu lists とつげき, たたかう, きあい, とくのう, アイテム and てったい beside each character's HP, AP and level. The hero is named せいじ here.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress2lvup.html).
+<!-- /illustration:bof2-kessaku-battle-menu-in-22361-japanese -->
+
 <!-- illustration:bof2-secret-03-008 -->
 ![Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.](https://lparchive.org/Breath-of-Fire-II/Update%2003/8-Breath_of_Fire_II_%28USA%29007.png)
 
@@ -30,6 +38,14 @@ Source: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
 ## [22362] Formations and defending
 
 The playthrough gives a share of the normal damage for each place. It counts for the damage dealt and for the damage taken:
+
+<!-- illustration:bof2-nintendo-formation-in-22362-japanese -->
+![The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_05/05_ph_f.gif)
+
+*The formation (じんけい) screen with リュウ, リンプー, ニーナ and ステン.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_05.html).
+<!-- /illustration:bof2-nintendo-formation-in-22362-japanese -->
 
 <!-- illustration:bof2-secret-18-084 -->
 ![The Normal formation with Ryu, Rand, Nina and Sten.](https://lparchive.org/Breath-of-Fire-II/Update%2018/51-Breath_of_Fire_II_%28USA%29039.png)
@@ -69,6 +85,30 @@ Defending takes off 30 to 50% of a direct attack, but only 5 to 35% of magic.
 Sources: [part 18](https://lparchive.org/Breath-of-Fire-II/Update%2018/) of the playthrough and [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
 
 ## [22363] Secrets and shortcuts
+
+<!-- illustration:bof2-side-book-in-22363-japanese -->
+![ボッシュ (Bow) gets the エバのしょ in a church of エバ after many gifts of money.](https://stat.ameba.jp/user_images/20141004/18/pu2014/f1/92/p/o0360024013087348986.png)
+
+*ボッシュ (Bow) gets the エバのしょ in a church of エバ after many gifts of money.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
+<!-- /illustration:bof2-side-book-in-22363-japanese -->
+
+<!-- illustration:bof2-journey-gedstick-in-22363-japanese -->
+![ゲド begs リンプー (Katt) to put her staff away.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164322.jpg)
+
+*ゲド begs リンプー (Katt) to put her staff away.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/15/165841).
+<!-- /illustration:bof2-journey-gedstick-in-22363-japanese -->
+
+<!-- illustration:bof2-journey-lastshow-in-22363-japanese -->
+![The chief of the circus stands at the cage of アスパー (Spar). It is another matter, he says, if Spar is eaten and dies.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173810.jpg)
+
+*The chief of the circus stands at the cage of アスパー (Spar). It is another matter, he says, if Spar is eaten and dies.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
+<!-- /illustration:bof2-journey-lastshow-in-22363-japanese -->
 
 <!-- illustration:bof2-secret-74-029 -->
 ![The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.](https://lparchive.org/Breath-of-Fire-II/Update%2074/29-Breath_of_Fire_II_%28USA%29026.png)
@@ -124,6 +164,22 @@ Sources: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html), [part 31
 ## [22364] Who does what in TownShip
 
 Twenty-seven people can be asked, and six can stay. Each belongs to one house, so only one of the people listed for a house can come, and nobody can be sent away. Once the first three houses are full, the carpenter builds three more. Some residents need time in the story before they give anything, so it pays to invite them early. The goods of those who sell are on the [shop page](../items/shops.md#21342), and the three styles of the town under [side trips](side-trips.md#22331).
+
+<!-- illustration:bof2-nintendo-resident-in-22364-japanese -->
+![A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif)
+
+*A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html).
+<!-- /illustration:bof2-nintendo-resident-in-22364-japanese -->
+
+<!-- illustration:bof2-side-houses-in-22364-japanese -->
+![The carpenter stands in front of his house in 共同体 (TownShip) and says that the new houses are finished.](https://stat.ameba.jp/user_images/20140926/21/pu2014/69/d2/p/o0360024013079143787.png)
+
+*The carpenter stands in front of his house in 共同体 (TownShip) and says that the new houses are finished.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記06\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11930671062.html).
+<!-- /illustration:bof2-side-houses-in-22364-japanese -->
 
 <!-- illustration:bof2-secret-35-052 -->
 ![The carpenter offers to add more houses to Township.](https://lparchive.org/Breath-of-Fire-II/Update%2035/52-Breath_of_Fire_II_%28USA%29051.png)

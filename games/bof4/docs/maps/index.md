@@ -80,6 +80,14 @@ The editing implementation is inherited from plaught-armor. It is not a separate
 
 The PAL player guide includes a [world map](https://www.rpgsoluce.com/soluces/ps1/bof4/carte/) with named places and connecting routes. Its opening walkthrough also shows Fou-Lu selecting the Tomb entrance in Zhinga Mts. These views help locate the places discussed in the guide.
 
+<!-- illustration:bof4-journey-north-desert-map-in-40990-japanese -->
+![The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_F9Db6NMqUuiTAsXCNc8lncEOzQCSEyW6zsB7P-vt_TgauNAQBGhp8mcAnkLMIdJInhlO9ZyEYVP5u7JSakynjsDd2QK6FCK1DQNubXJ9F-D7juNNz_4LSSgrlBPCyAPCuOkDN_UjhnTZ/s640/BoF4-005.jpg)
+
+*The world map of 大砂漠北部 (North Desert) at the start. ニーナ (Nina) stands at こわれた砂船 (the crash), and the road leads to がけ (Cliff).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html).
+<!-- /illustration:bof4-journey-north-desert-map-in-40990-japanese -->
+
 <!-- illustration:bof4-original-foulu-introduction -->
 ![Fou-Lu stands at the Tomb marker on the Zhinga Mts. map.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/04.jpg)
 

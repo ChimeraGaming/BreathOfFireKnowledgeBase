@@ -10,6 +10,14 @@ Contents: [Cedar Woods to McNeil Manor](#31387), [Mt. Myrneg to Mt. Boumore](#31
 
 McNeil Manor can only be entered once, so what is left there is lost.
 
+<!-- illustration:bof3-journey-woods-in-31387-japanese -->
+![In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside a small boy with blue hair. The broken cage lies at the left.](https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200)
+
+*In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside a small boy with blue hair. The broken cage lies at the left.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-journey-woods-in-31387-japanese -->
+
 <!-- illustration:bof3-find-04-52 -->
 ![Teepo finds Skill Ink in the chest near the house in Cedar Woods. Rei and Ryu are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2004/42-SLUS_004.22_24122012_111708_0452.jpg)
 
@@ -250,6 +258,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 The Tower is the home of モモ (Momo). The waiting rooms in the Arena are those of the teams in the Contest of Champions.
 
+<!-- illustration:bof3-journey-dump-map-in-31389-japanese -->
+![リュウ (Ryu) in front of ゴミすて場 (Dump), in the mountain west of プラント (Plant).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358689665)
+
+*リュウ (Ryu) in front of ゴミすて場 (Dump), in the mountain west of プラント (Plant).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 5日目 「ゴーストメカニックモモ」). [Source](https://labyrinthwalk.no-mania.com/Entry/756/).
+<!-- /illustration:bof3-journey-dump-map-in-31389-japanese -->
+
 <!-- illustration:bof3-find-08-131 -->
 ![Ryu and Nina find a Silver Knife behind a tree outside the Tower.](https://lparchive.org/Breath-of-Fire-III/Update%2008/112-SLUS_004.22_07012013_115332_0540.png)
 
@@ -324,6 +340,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 The three フレイムゴースト (Flame Chrysm) of the Lighthouse are for its generator, and one is enough.
 
+<!-- illustration:bof3-journey-lighthouse-map-in-31390-japanese -->
+![リュウ (Ryu) in front of 灯台 (Lighthouse), north of ラパラ (Rhapala).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715293)
+
+*リュウ (Ryu) in front of 灯台 (Lighthouse), north of ラパラ (Rhapala).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」). [Source](https://labyrinthwalk.no-mania.com/Entry/768/).
+<!-- /illustration:bof3-journey-lighthouse-map-in-31390-japanese -->
+
 <!-- illustration:bof3-find-11-16 -->
 ![120 zenny lie in a dresser in the room of Nina in Wyndia Castle.](https://lparchive.org/Breath-of-Fire-III/Update%2011/10-SLUS_004.22_14012013_223857_0199.png)
 
@@ -390,6 +414,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31391] Mt. Zublo to Angel Tower
 
 The ぐれんのゆびわ (Ring of Fire) of Mt. Zublo absorbs fire, the main element there.
+
+<!-- illustration:bof3-journey-zublo-map-in-31391-japanese -->
+![リュウ (Ryu) at the foot of ズブロ火山 (Mt. Zublo) in ラパラ地方 (Rhapala Region).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715330)
+
+*リュウ (Ryu) at the foot of ズブロ火山 (Mt. Zublo) in ラパラ地方 (Rhapala Region).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」). [Source](https://labyrinthwalk.no-mania.com/Entry/768/).
+<!-- /illustration:bof3-journey-zublo-map-in-31391-japanese -->
 
 <!-- illustration:bof3-find-13-25 -->
 ![Peco opens the chest with Protein on the outside of Mt. Zublo. Ryu and Momo are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2013/25-SLUS_004.22_21012013_182541_0124.png)

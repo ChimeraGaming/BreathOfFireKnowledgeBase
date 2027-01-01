@@ -92,6 +92,14 @@ The ordinary enemies with their Japanese and English names are on two pages: [en
 
 An area-local record index differs from the enemy's stored ID. `EnemyIdCode` is a halfword with the enemy number in its low byte and family in its high byte. `Battle_LoadEnemyBattler(slot, enemy_index)` copies the indexed area row into a battle work row and retains the area index in a separate `type` field. Sources: [declarations][enemy], [loader][setup].
 
+<!-- illustration:bof3-monster-p58528-7-in-31402-japanese -->
+![バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.](https://stat.ameba.jp/user_images/20141125/00/pu2014/5f/0f/j/o0480027213139483707.jpg)
+
+*バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-monster-p58528-7-in-31402-japanese -->
+
 <!-- illustration:bof3-gameplay-00905 -->
 ![The guide illustrates a Berserker encounter on the Container Yard rails.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi58k2SlV1puRmc4DuKyan3lqzWqMsvZ3iMJPmH_kDAw4Uiu_mTAcE94cWynlfSt-pN-0L-Zl4cxuahhy2smoMxmZNH8k2zkOTswl-f-OTFHtUgSycIKghXYaAhrcGzfI9nLj-RCoQuFO91BVhaPi4e2rZQN52fMosLCRn7kJOtJxGL40-J0xy0ByLA/s1440/ULES00193_00905.jpg)
 

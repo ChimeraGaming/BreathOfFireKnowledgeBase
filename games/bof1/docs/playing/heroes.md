@@ -346,6 +346,14 @@ Source: [ビルダー](https://way78.com/sfc/1993/bof1/chara06.html).
 
 She has the strongest attack magic, and its damage can be counted on.
 
+<!-- illustration:bof1-journey-awake-in-12317-japanese -->
+![ディース (Bleu) wakes up with a scream.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/150327b4eacb0f1040b9604a68a13f3e.png)
+
+*ディース (Bleu) wakes up with a scream.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃18). [Source](https://studiopoppo.jp/poppoblog/game-play/54349/).
+<!-- /illustration:bof1-journey-awake-in-12317-japanese -->
+
 <!-- illustration:bof1-hero-24-036 -->
 ![Bleu when she joins, at level 19, with 159 AP.](https://lparchive.org/Breath-of-Fire/Update%2024/23-015.png)
 

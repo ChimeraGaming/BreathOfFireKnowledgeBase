@@ -2,6 +2,14 @@
 
 This reference follows Raul Correia and contributors' US PlayStation reconstruction at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. It extends the [fishing overview](index.md) with the actual casting, lure, fish and catch paths. The earlier fishing research by [glitch-in-the-herring](https://github.com/glitch-in-the-herring/bof3-notes/blob/7091821fb835d2bedc2f488e10246bf883386798/Mechanics/Fishing/Catching.md) provides useful comparisons and is credited where its descriptions differ.
 
+<!-- illustration:bof3-labyrinth-barramundi-in-31720-japanese -->
+![Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992983)
+
+*Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-barramundi-in-31720-japanese -->
+
 <!-- illustration:bof3-rpgfan-catch-message -->
 ![CATCH! appears beside the line. This screen also shows the time left and a score.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-059.jpg)
 

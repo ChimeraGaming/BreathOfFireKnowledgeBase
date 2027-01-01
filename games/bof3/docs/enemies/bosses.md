@@ -676,6 +676,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 
 ## [31427] Rare enemies in the Container Yard
 
+<!-- illustration:bof3-monster-p58528-7-in-31427-japanese -->
+![バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.](https://stat.ameba.jp/user_images/20141125/00/pu2014/5f/0f/j/o0480027213139483707.jpg)
+
+*バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-monster-p58528-7-in-31427-japanese -->
+
 <!-- illustration:bof3-boss-berserker -->
 ![A Berserker floats beside the rails in the Container Yard, across from Garr, Ryu and Momo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi58k2SlV1puRmc4DuKyan3lqzWqMsvZ3iMJPmH_kDAw4Uiu_mTAcE94cWynlfSt-pN-0L-Zl4cxuahhy2smoMxmZNH8k2zkOTswl-f-OTFHtUgSycIKghXYaAhrcGzfI9nLj-RCoQuFO91BVhaPi4e2rZQN52fMosLCRn7kJOtJxGL40-J0xy0ByLA/s1440/ULES00193_00905.jpg)
 
@@ -683,6 +691,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html).
 <!-- /illustration:bof3-boss-berserker -->
+
+<!-- illustration:bof3-monster-p58528-9-in-31427-japanese -->
+![リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).](https://stat.ameba.jp/user_images/20141125/00/pu2014/1d/fb/j/o0480027213139484664.jpg)
+
+*リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-monster-p58528-9-in-31427-japanese -->
 
 <!-- illustration:bof3-boss-archmage -->
 ![An ArchMage with a large book meets Momo, Ryu and Garr in the Container Yard.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1KVhLBlrq-bRYCvdtHx0f1wbLWkCYp7V0TL3UG2I2cBSpwokhjxxzyCIPKt-p4inijJG1aeuFBjx5LUoJmBh5tv4o5P_vTfL1oTnKHUGFtZLNNJApzUJ4g62iqIghlN3jxP0oCjvAKNzWzQZ0pIq5fMtfKw4Violzw-4CxjVhu2qsLt1hhRNhnIPZ/s1440/ULES00193_00903.jpg)

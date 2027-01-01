@@ -10,6 +10,14 @@ Contents: [Mt. Maori to Namanda](#21391), [Windia castle to St. Eva Church](#213
 
 The party cannot stay long in the 天の塔 (Sky Tower), because it lies under water.
 
+<!-- illustration:bof2-journey-oldmen-in-21391-japanese -->
+![Old men stand in the 記憶の塔 in the memory of 大賢樹.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171043.jpg)
+
+*Old men stand in the 記憶の塔 in the memory of 大賢樹.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/23/172408).
+<!-- /illustration:bof2-journey-oldmen-in-21391-japanese -->
+
 <!-- illustration:bof2-find-59-078 -->
 ![Sten takes the Black Ring from the ledge beside the waterfall of Mt. Maori. It is the しっこくのゆびわ (HushRG), for Nina.](https://lparchive.org/Breath-of-Fire-II/Update%2059/49-Breath_of_Fire_II_%28USA%29043.png)
 

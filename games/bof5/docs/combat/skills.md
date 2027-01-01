@@ -8,6 +8,14 @@ A skill is put into a slot of a weapon or a shield before it can be used. In bat
 
 リュウ (Ryu) fights at close range, and his level 3 skills are the strongest attacks outside his dragon form.
 
+<!-- illustration:bof5-rpgfan-combo-bonus-in-51251-japanese -->
+![The battle display shows テラ＝ブレイク with a combo bonus of 40%.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-017.jpg)
+
+*The battle display shows テラ＝ブレイク with a combo bonus of 40%.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-combo-bonus-in-51251-japanese -->
+
 <!-- illustration:bof5-ryu-reversal -->
 ![Ryu's skill list at level 2 with Discharge, Crimson Raid, Reversal and Skullsplit. Reversal changes its damage with the HP that is left.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2045/41-041.png)
 
@@ -73,6 +81,14 @@ The guide also lists 剛剣技 十字剣, which is 横一文字 (Side Slash) fol
 ## [51252] Magic of ニーナ (Nina)
 
 ニーナ (Nina) attacks with fire, ice and electricity, and lays magic circles that hurt or stop the enemies who step into them.
+
+<!-- illustration:bof5-rpgfan-nina-padama-in-51252-japanese -->
+![Nina casts パダーマ and flames surround an enemy.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-ss-015.jpg)
+
+*Nina casts パダーマ and flames surround an enemy.*
+
+Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
+<!-- /illustration:bof5-rpgfan-nina-padama-in-51252-japanese -->
 
 <!-- illustration:bof5-nina-valhalla -->
 ![Nina's level 3 magic: Inferno, G-Inferno, Blizzard, Valhalla, Lag Valhalla and Shazam. Valhalla is electric magic in a circle.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/73-073.png)
@@ -233,6 +249,14 @@ The playthrough adds a longer one that it calls Super Shatter: Hey, hey!, C'mere
 ## [51255] Attacks in dragon form
 
 After D-ダイブ (D-Dive) リュウ (Ryu) has his own set of attacks, and each of them raises the D-Counter.
+
+<!-- illustration:bof5-boss-ryu-changes-in-51255-japanese -->
+![The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8xA22AsXYTkKn1P7dzC1MpeLmErb1Zcz48fmG0PKTXh5ORrnVf_CpMuTUUQJ3lhhdQFXxSVIhGV9ynloCDqpVA2SKTF0-XI-ebLDbBsgPqh8WZaphJkJvC4jaQdBDfnpe50zBdaDM2BPb/s512/BoF5-22.jpg)
+
+*The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6). [Source](https://sol-rappy.blogspot.com/2015/08/5-6.html).
+<!-- /illustration:bof5-boss-ryu-changes-in-51255-japanese -->
 
 <!-- illustration:bof5-hurricane-goo-kings -->
 ![Ryu in dragon form hits the Goo Kings and Crushedhearts on floor 35 of Kokon Horay with Hurricane for more than 2,000 damage each.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/63-063.png)

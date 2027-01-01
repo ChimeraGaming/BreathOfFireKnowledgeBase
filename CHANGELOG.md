@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.120 - 2027-01-01
+
+- Added 56 Japanese pictures to sections of all five games that showed only English ones, such as the shops, treasure and battle pages.
+
 ## 0.3.119 - 2027-01-01
 
 - Added a page on the rods, lures and fishing ranks of Breath of Fire IV with 22 pictures.
