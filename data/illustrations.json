@@ -45164,6 +45164,447 @@
     "scene": "bof1-secret-02-082"
   },
   {
+    "id": "bof1-almar-romero-map-location",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12330",
+    "title": "romero-map-location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/romero-map-location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/",
+    "width": 615,
+    "height": 401,
+    "alt": "The room under the house in Romero. The Map lies under the barrel at the top, and jars stand in the way.",
+    "caption": "The room under the house in Romero. The Map lies under the barrel at the top, and jars stand in the way.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Nina",
+      "Romero",
+      "Map"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-trade-g-bar-for-icicle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12330",
+    "title": "trade-g-bar-for-icicle",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/trade-g-bar-for-icicle.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 585,
+    "height": 393,
+    "alt": "An old man in the northern house of Bleak offers the Icicle for a G.Bar.",
+    "caption": "An old man in the northern house of Bleak offers the Icicle for a G.Bar.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "characters"
+    ],
+    "subjects": [
+      "Bleak",
+      "Icicle",
+      "G.Bar"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-camlon-town-on-overworld",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "camlon-town-on-overworld",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/camlon-town-on-overworld.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/",
+    "width": 604,
+    "height": 402,
+    "alt": "Ryu beside Camlon on the world map.",
+    "caption": "Ryu beside Camlon on the world map.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Camlon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-winlan-town-on-overworld",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "winlan-town-on-overworld",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/winlan-town-on-overworld.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/",
+    "width": 602,
+    "height": 401,
+    "alt": "Ryu on the road to Winlan, which stands at the foot of the mountains by the sea.",
+    "caption": "Ryu on the road to Winlan, which stands at the foot of the mountains by the sea.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Winlan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-karma-tower-on-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "karma-tower-on-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/karma-tower-on-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/",
+    "width": 604,
+    "height": 401,
+    "alt": "Nina and her two guards at the mossy tower of Karma, in a lake in the woods.",
+    "caption": "Nina and her two guards at the mossy tower of Karma, in a lake in the woods.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Nina",
+      "Karma"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-tantar-on-the-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "tantar-on-the-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/tantar-on-the-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/",
+    "width": 600,
+    "height": 401,
+    "alt": "Ryu and Nina above two villages on both sides of a dry river: Tantar and Tuntar.",
+    "caption": "Ryu and Nina above two villages on both sides of a dry river: Tantar and Tuntar.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Tantar",
+      "Tuntar"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-forest-of-despair-entrance",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "forest-of-despair-entrance",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/forest-of-despair-entrance.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/",
+    "width": 602,
+    "height": 401,
+    "alt": "Ryu and Nina at the entrance to the Forest of Despair, at the end of the path.",
+    "caption": "Ryu and Nina at the entrance to the Forest of Despair, at the end of the path.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Forest of Despair"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-bo-walking-through-forests",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "bo-walking-through-forests",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/bo-walking-through-forests.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 600,
+    "height": 400,
+    "alt": "Bo leads Ryu and Nina through the trees on the world map. A village and a cave are below.",
+    "caption": "Bo leads Ryu and Nina through the trees on the world map. A village and a cave are below.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "abilities"
+    ],
+    "subjects": [
+      "Bo",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-ease-cave-on-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "ease-cave-on-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/ease-cave-on-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 602,
+    "height": 401,
+    "alt": "Bo, Ryu and Nina at Ease Cave, on a small island in the river.",
+    "caption": "Bo, Ryu and Nina at Ease Cave, on a small island in the river.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Bo",
+      "Ryu",
+      "Nina",
+      "Ease Cave"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-agua-tower-on-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "agua-tower-on-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/agua-tower-on-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 604,
+    "height": 405,
+    "alt": "Agua floats above a lake near Romero. Bo, Ryu and Nina stand at the short stone pier.",
+    "caption": "Agua floats above a lake near Romero. Bo, Ryu and Nina stand at the short stone pier.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Bo",
+      "Ryu",
+      "Nina",
+      "Agua"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-stone-robot-on-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "stone-robot-on-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/stone-robot-on-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 600,
+    "height": 401,
+    "alt": "Ryu, Nina and Bo in front of the Stone Robot, which stands in a valley.",
+    "caption": "Ryu, Nina and Bo in front of the Stone Robot, which stands in a valley.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Stone Robot"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-first-dragon-shrine",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "first-dragon-shrine",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/first-dragon-shrine.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 602,
+    "height": 401,
+    "alt": "The first Dragon Shrine is the tiny building between four trees, to the right of Ryu.",
+    "caption": "The first Dragon Shrine is the tiny building between four trees, to the right of Ryu.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Dragon Shrine"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-fairy-woods-world-map-location",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "fairy-woods-world-map-location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/fairy-woods-world-map-location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 602,
+    "height": 401,
+    "alt": "The guide circles two patches of flowers in red. They are the Fairy Woods. The cave at the lower left is Cape Cave.",
+    "caption": "The guide circles two patches of flowers in red. They are the Fairy Woods. The cave at the lower left is Cape Cave.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Fairy Woods",
+      "Cape Cave",
+      "Ryu",
+      "Nina",
+      "Bo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-auria-on-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "auria-on-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/auria-on-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 602,
+    "height": 401,
+    "alt": "Auria lies on the coast. Ryu, Nina and Bo come from the cave in the north.",
+    "caption": "Auria lies on the coast. Ryu, Nina and Bo come from the cave in the north.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Auria"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-almar-bleak-on-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "bleak-on-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/bleak-on-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/",
+    "width": 602,
+    "height": 401,
+    "alt": "Ryu, Bo and Nina beside Bleak at night, between the sea and the mountains.",
+    "caption": "Ryu, Bo and Nina beside Bleak at night, between the sea and the mountains.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Bleak"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof1-journey-market-in-11311-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/limited.md",

@@ -252,4 +252,155 @@ Everyone wears the equipment they join with, and the party has 100,000 ゼニー
 
 Source: [裏技・小ネタ](https://gesato.com/sfc/bof/koneta.html).
 
+## [12329] Where to go on the world map
+
+These pictures of Almar's Guides show the places of the first part of the game in the English Game Boy Advance version. They are in the order of the story.
+
+<!-- illustration:bof1-almar-camlon-town-on-overworld -->
+![Ryu beside Camlon on the world map.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/camlon-town-on-overworld.png)
+
+*Ryu beside Camlon on the world map.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
+<!-- /illustration:bof1-almar-camlon-town-on-overworld -->
+
+<!-- illustration:bof1-almar-winlan-town-on-overworld -->
+![Ryu on the road to Winlan, which stands at the foot of the mountains by the sea.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/winlan-town-on-overworld.png)
+
+*Ryu on the road to Winlan, which stands at the foot of the mountains by the sea.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
+<!-- /illustration:bof1-almar-winlan-town-on-overworld -->
+
+<!-- illustration:bof1-almar-karma-tower-on-world-map -->
+![Nina and her two guards at the mossy tower of Karma, in a lake in the woods.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/karma-tower-on-world-map.png)
+
+*Nina and her two guards at the mossy tower of Karma, in a lake in the woods.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
+<!-- /illustration:bof1-almar-karma-tower-on-world-map -->
+
+<!-- illustration:bof1-almar-tantar-on-the-world-map -->
+![Ryu and Nina above two villages on both sides of a dry river: Tantar and Tuntar.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/tantar-on-the-world-map.png)
+
+*Ryu and Nina above two villages on both sides of a dry river: Tantar and Tuntar.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
+<!-- /illustration:bof1-almar-tantar-on-the-world-map -->
+
+<!-- illustration:bof1-almar-forest-of-despair-entrance -->
+![Ryu and Nina at the entrance to the Forest of Despair, at the end of the path.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/forest-of-despair-entrance.png)
+
+*Ryu and Nina at the entrance to the Forest of Despair, at the end of the path.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
+<!-- /illustration:bof1-almar-forest-of-despair-entrance -->
+
+<!-- illustration:bof1-almar-bo-walking-through-forests -->
+![Bo leads Ryu and Nina through the trees on the world map. A village and a cave are below.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/bo-walking-through-forests.png)
+
+*Bo leads Ryu and Nina through the trees on the world map. A village and a cave are below.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-bo-walking-through-forests -->
+
+<!-- illustration:bof1-almar-ease-cave-on-world-map -->
+![Bo, Ryu and Nina at Ease Cave, on a small island in the river.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/ease-cave-on-world-map.png)
+
+*Bo, Ryu and Nina at Ease Cave, on a small island in the river.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-ease-cave-on-world-map -->
+
+<!-- illustration:bof1-almar-agua-tower-on-world-map -->
+![Agua floats above a lake near Romero. Bo, Ryu and Nina stand at the short stone pier.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/agua-tower-on-world-map.png)
+
+*Agua floats above a lake near Romero. Bo, Ryu and Nina stand at the short stone pier.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-agua-tower-on-world-map -->
+
+<!-- illustration:bof1-almar-stone-robot-on-world-map -->
+![Ryu, Nina and Bo in front of the Stone Robot, which stands in a valley.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/stone-robot-on-world-map.png)
+
+*Ryu, Nina and Bo in front of the Stone Robot, which stands in a valley.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-stone-robot-on-world-map -->
+
+<!-- illustration:bof1-almar-first-dragon-shrine -->
+![The first Dragon Shrine is the tiny building between four trees, to the right of Ryu.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/first-dragon-shrine.png)
+
+*The first Dragon Shrine is the tiny building between four trees, to the right of Ryu.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-first-dragon-shrine -->
+
+<!-- illustration:bof1-almar-fairy-woods-world-map-location -->
+![The guide circles two patches of flowers in red. They are the Fairy Woods. The cave at the lower left is Cape Cave.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/fairy-woods-world-map-location.png)
+
+*The guide circles two patches of flowers in red. They are the Fairy Woods. The cave at the lower left is Cape Cave.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-fairy-woods-world-map-location -->
+
+<!-- illustration:bof1-almar-auria-on-world-map -->
+![Auria lies on the coast. Ryu, Nina and Bo come from the cave in the north.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/auria-on-world-map.png)
+
+*Auria lies on the coast. Ryu, Nina and Bo come from the cave in the north.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-auria-on-world-map -->
+
+<!-- illustration:bof1-almar-bleak-on-world-map -->
+![Ryu, Bo and Nina beside Bleak at night, between the sea and the mountains.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/bleak-on-world-map.png)
+
+*Ryu, Bo and Nina beside Bleak at night, between the sea and the mountains.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-bleak-on-world-map -->
+
+| Place | Where |
+| --- | --- |
+| カンタベル (Camlon) | North of ドラグニール (Drogen) |
+| ウインディア (Winlan) | A little east of where ナナイ王国 (Nanai) was, then straight north |
+| カーマの塔 (Karma) | West of ロメロ村 (Romero), behind the woods. Keep going west through them. The paths to the north lead to treasure |
+| タタール村 (Tantar) | Southeast of the tunnel under ウインディア (Winlan) |
+| 嘆きの森 (Forest of Despair) | Northwest of Tantar, on the way back to the tunnel. A tree blocks the entrance until you have the のこぎり (Saw) |
+| やすらぎの洞窟 (Ease Cave) | Southwest of Romero, on a small island. Put ギリアム (Bo) in front to walk through the trees |
+| パスラの浮島 (Agua) | A little northwest of Romero. Bo has to be in front |
+| 巨人 (Stone Robot) | East of Agua and Romero. Bo has to be in front. Go in by the left leg |
+| The first Dragon Shrine | South of the volcano, over the hardened lava. It is very small, between four trees |
+| Fairy Woods | A patch of flowers in the woods south of the shrine, and a second one in the open field to the east |
+| 光の町 (Auria) | Through Cape Cave, southwest of the Fairy Woods. Take the southern way out |
+| 闇の町 (Bleak) | East of the cave behind Auria, past a large tower that comes later |
+
+([Chapter 1](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/), [Chapter 2](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/))
+
+## [12330] Things that are easy to miss early on
+
+<!-- illustration:bof1-almar-romero-map-location -->
+![The room under the house in Romero. The Map lies under the barrel at the top, and jars stand in the way.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/romero-map-location.png)
+
+*The room under the house in Romero. The Map lies under the barrel at the top, and jars stand in the way.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
+<!-- /illustration:bof1-almar-romero-map-location -->
+
+<!-- illustration:bof1-almar-trade-g-bar-for-icicle -->
+![An old man in the northern house of Bleak offers the Icicle for a G.Bar.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/trade-g-bar-for-icicle.png)
+
+*An old man in the northern house of Bleak offers the Icicle for a G.Bar.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
+<!-- /illustration:bof1-almar-trade-g-bar-for-icicle -->
+
+| Thing | Where | What it is for |
+| --- | --- | --- |
+| てっこうせき (I.Ore) | In the cave of Aura, west of ウインディア (Winlan), on the way to ロメロ村 (Romero) | The smith of タタール村 (Tantar) makes the のこぎり (Saw) from it. Without it you have to go all the way back |
+| まほうのちず (Map) | Romero. Drop through the hole in the floor of the house with the chimney, move the jars, and search under the barrel | Start shows the map of the world |
+| こおりのせんす (Icicle) | 闇の町 (Bleak), from the old man in the northernmost house, for one きんののべぼう (G.Bar) | To cross the desert |
+
+([Chapter 1](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/), [Chapter 2](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/))
+
 [Playing the game](index.md) | [The eight heroes](heroes.md) | [Items that run out](../items/limited.md) | [Bosses](../combat/bosses.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

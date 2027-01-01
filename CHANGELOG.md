@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.156 - 2027-01-01
+
+- Breath of Fire: where to go on the world map in the first part of the game, with thirteen English pictures, and three things that are easy to miss early on.
+
 ## 0.3.155 - 2027-01-01
 
 - Breath of Fire II: the right way in nine pictures of puzzles, places that are hard to find on the world map, places to gain levels, and how to save the villagers in the well.
