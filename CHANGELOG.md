@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.101 - 2027-01-01
+
+- Added pages with all weapons, armor and accessories, items, shops, and magic and special skills of Breath of Fire II in Japanese and English.
+- Added 34 pictures to them and 15 guide pages to the resource list.
+
 ## 0.3.100 - 2027-01-01
 
 - Added a page with 80 ordinary enemies of Breath of Fire I and the Japanese names of all 126 enemies.

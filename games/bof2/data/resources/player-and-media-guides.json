@@ -2395,5 +2395,455 @@
     "evidence": [
       "https://www.nintendo.co.jp/data/software/manual/WUP-N-JBEJ-JPN.pdf"
     ]
+  },
+  {
+    "id": "bof2-kwhazit-weapons",
+    "name": "KWhazit's Breath of Fire II translation: Weapons",
+    "author": "KWhazit",
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/weapon.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/weapon.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese and English Super NES versions"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Every weapon with its Japanese name, a literal translation, the official English name, attack, price and who can use it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kwhazit.ucoz.net/trans/BoF2/weapon.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://kwhazit.ucoz.net/trans/BoF2/weapon.html"
+    ]
+  },
+  {
+    "id": "bof2-kwhazit-armor",
+    "name": "KWhazit's Breath of Fire II translation: Armor",
+    "author": "KWhazit",
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/armor.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/armor.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese and English Super NES versions"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Every piece of armor with its Japanese name, a literal translation, the official English name, defense, weight, price and who can wear it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kwhazit.ucoz.net/trans/BoF2/armor.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://kwhazit.ucoz.net/trans/BoF2/armor.html"
+    ]
+  },
+  {
+    "id": "bof2-kwhazit-items",
+    "name": "KWhazit's Breath of Fire II translation: General Items",
+    "author": "KWhazit",
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/genitem.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/genitem.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese and English Super NES versions"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Every ordinary item, rod, bait and accessory with its Japanese name, a literal translation, the official English name, price and effect.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kwhazit.ucoz.net/trans/BoF2/genitem.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://kwhazit.ucoz.net/trans/BoF2/genitem.html"
+    ]
+  },
+  {
+    "id": "bof2-kwhazit-key-items",
+    "name": "KWhazit's Breath of Fire II translation: Key Items",
+    "author": "KWhazit",
+    "originalUrl": "https://kwhazit.ucoz.net/trans/BoF2/item.html",
+    "canonicalUrl": "https://kwhazit.ucoz.net/trans/BoF2/item.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese and English Super NES versions"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "Every key item with its Japanese name, a literal translation and the official English name.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://kwhazit.ucoz.net/trans/BoF2/item.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://kwhazit.ucoz.net/trans/BoF2/item.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-weapons",
+    "name": "武器 ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/weapon.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/weapon.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. All weapons with attack, prices and effects.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/weapon.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/weapon.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-armor",
+    "name": "防具 ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/equip.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/equip.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. All armor with defense, weight, prices, effects and who can wear it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/equip.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/equip.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-items",
+    "name": "道具 ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/item.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/item.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. All items with prices and effects, and the key items.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/item.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/item.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-magic",
+    "name": "魔法 ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/magic.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/magic.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. All spells with AP, effect and the level at which each member learns them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/magic.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/magic.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-special",
+    "name": "特能 ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/special.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/special.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. The dragon forms and other special skills of the party.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/special.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/special.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-learning",
+    "name": "習得イベント ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/learn.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/learn.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. Events that teach magic and skills, such as the meals of 山猫亭, the dragon forms and the music game of ナマンダ寺院.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/learn.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/learn.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-shops",
+    "name": "お店情報 ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/shop.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/shop.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. All shops with goods and prices, including 共同体 and マニーロ.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/shop.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/shop.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-treasure",
+    "name": "取得アイテム ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/treasure.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/treasure.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. What lies in every chest, chest of drawers and cupboard, place by place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/treasure.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/treasure.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-drops",
+    "name": "ドロップアイテム ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/drop.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/drop.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. Weapons and armor that only enemies leave behind, with the enemy and the place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/drop.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/drop.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-medals",
+    "name": "ビルメダル ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/medal.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/medal.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. Where the twelve medals are, and the prizes of the board game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/medal.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/medal.html"
+    ]
+  },
+  {
+    "id": "bof2-rrpg-fishing",
+    "name": "釣り ‐ ブレスオブファイア２ 使命の子",
+    "author": "RRPG",
+    "originalUrl": "https://rrpg.jp/breath_of_fire_2/fishing.html",
+    "canonicalUrl": "https://rrpg.jp/breath_of_fire_2/fishing.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Japanese guide page. Fishing spots with chests, and how to catch マニーロ.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rrpg.jp/breath_of_fire_2/fishing.html",
+    "limitations": [
+      "The numbers were compared with other lists, not tested in the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://rrpg.jp/breath_of_fire_2/fishing.html"
+    ]
   }
 ]

@@ -58,6 +58,8 @@ Japanese Super Famicom version. Capcom (game imagery); ゲームの里 (ブレ�
 Capcom USA article image; platform and revision not stated. Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. Enemy named by comparing part 1 of the Breath of Fire II playthrough at the Let's Play Archive, which calls it Gunhead, with the RPGClassics enemy list. [Source](https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years).
 <!-- /illustration:bof2-capcom25-field-battle -->
 
+All spells and special skills in Japanese and English are on the page for [magic and skills](spells.md).
+
 ## [21201] Runtime fighter fields
 
 rages4calm's [fix source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/src/bof2_fixes.c) identifies the first runtime enemy block at WRAM $7E:1400. Its selected record-relative fields are:
