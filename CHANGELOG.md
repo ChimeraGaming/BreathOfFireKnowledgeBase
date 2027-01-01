@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.50 - 2027-01-01
+
+- Added the third part of the journey of I: Bleak, Arad, Krypt, the Tower of Darkness, the harbor of Auria and the ship of the Dark Dragons.
+- Added 96 pictures to it, 48 scenes in Japanese and English each.
+
 ## 0.3.49 - 2027-01-01
 
 - Added the second part of the journey of I: Tantar, the Forest of Despair, Romero, Agua, the Stone Robot, the first dragon shrine and Auria.

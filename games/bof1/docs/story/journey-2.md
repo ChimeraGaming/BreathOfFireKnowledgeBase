@@ -802,4 +802,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Guards who see Ryu in town throw him back into the same jail. The rich ロズオータ (Ross) owns a ship. He will lend it if Ryu frees his daughter, who is locked in the great vault. How that goes on is told in [Story scenes](index.md). [diary part 9](https://studiopoppo.jp/poppoblog/game-play/53582/), [diary part 10](https://studiopoppo.jp/poppoblog/game-play/53618/), [playthrough part 12](https://lparchive.org/Breath-of-Fire/Update%2012/), [playthrough part 13](https://lparchive.org/Breath-of-Fire/Update%2013/).
 
-[The journey, part 1](journey.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[The journey, part 1](journey.md) | [Part 3](journey-3.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
