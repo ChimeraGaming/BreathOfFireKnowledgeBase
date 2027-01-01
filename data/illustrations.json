@@ -102162,7 +102162,8 @@
       "モモ",
       "ガーランド"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-form-warrior"
   },
   {
     "id": "bof3-form-myrmidon-japanese",
@@ -102252,7 +102253,8 @@
       "キノコルゲ",
       "リュウ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-form-behemoth"
   },
   {
     "id": "bof3-form-kaiser-japanese",
@@ -102347,6 +102349,93 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-almar-trygon-dragon-transformation",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "Trygon Dragon Transformation",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Trygon%20Dragon%20Transformation.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/",
+    "width": 405,
+    "height": 351,
+    "alt": "Ryu as the Trygon in the desert, beside Momo. It comes from Flame, Frost and Thunder.",
+    "caption": "Ryu as the Trygon in the desert, beside Momo. It comes from Flame, Frost and Thunder.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Trygon",
+      "Momo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-warrior-dragon-transformation",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "Warrior Dragon Transformation",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Warrior%20Dragon%20Transformation.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/",
+    "width": 251,
+    "height": 261,
+    "alt": "Ryu as the Warrior, with red wings, a tail and clawed feet.",
+    "caption": "Ryu as the Warrior, with red wings, a tail and clawed feet.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Warrior"
+    ],
+    "language": "english",
+    "scene": "bof3-form-warrior"
+  },
+  {
+    "id": "bof3-almar-behemoth-dragon-transformation",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31506",
+    "title": "Behemoth Dragon Transformation",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Behemoth%20Dragon%20Transformation.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/",
+    "width": 610,
+    "height": 457,
+    "alt": "Ryu as the Behemoth, seen up close.",
+    "caption": "Ryu as the Behemoth, seen up close.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Behemoth"
+    ],
+    "language": "english",
+    "scene": "bof3-form-behemoth"
+  },
+  {
     "id": "bof3-hybrid-rei-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/dragons/index.md",
@@ -102373,7 +102462,8 @@
       "レイ",
       "モモ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-hybrid-rei"
   },
   {
     "id": "bof3-hybrid-rei-force-japanese",
@@ -102679,6 +102769,123 @@
     ],
     "language": "english",
     "scene": "bof3-hybrid-peco-shadow"
+  },
+  {
+    "id": "bof3-almar-cat-hybrid-dragon-form",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "Cat Hybrid Dragon Form",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Cat%20Hybrid%20Dragon%20Form.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/",
+    "width": 373,
+    "height": 300,
+    "alt": "Rei beside his hybrid, which is yellow. The guide does not name the genes.",
+    "caption": "Rei beside his hybrid, which is yellow. The guide does not name the genes.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu",
+      "Hybrid"
+    ],
+    "language": "english",
+    "scene": "bof3-hybrid-rei"
+  },
+  {
+    "id": "bof3-almar-hybrid-dragon-transformation",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31507",
+    "title": "Hybrid Dragon Transformation",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Hybrid%20Dragon%20Transformation.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/",
+    "width": 359,
+    "height": 350,
+    "alt": "The bird hybrid of Nina, white and purple with red feathers. The guide does not name the genes.",
+    "caption": "The bird hybrid of Nina, white and purple with red feathers. The guide does not name the genes.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Hybrid"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-almar-top-3-dragon-transformations",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31508",
+    "title": "Almar Top 3 Dragon Transformations",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/AlmarsFavorite/Almar%20Top%203%20Dragon%20Transformations.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/almarsfavorite/",
+    "width": 495,
+    "height": 413,
+    "alt": "The list of saved forms with Kaiser, Warrior and Tiamat, their genes and their AP.",
+    "caption": "The list of saved forms with Kaiser, Warrior and Tiamat, their genes and their AP.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "Kaiser",
+      "Warrior",
+      "Tiamat"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-almar-almars-favorite-dragon-transformations",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31508",
+    "title": "Almars Favorite Dragon Transformations",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/AlmarsFavorite/Almars%20Favorite%20Dragon%20Transformations.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/almarsfavorite/",
+    "width": 494,
+    "height": 412,
+    "alt": "The list of saved forms with Myrmidon, Hybrid and Mammoth, their genes and their AP.",
+    "caption": "The list of saved forms with Myrmidon, Hybrid and Mammoth, their genes and their AP.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "Myrmidon",
+      "Hybrid",
+      "Mammoth"
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-labyrinth-red-cat",

@@ -195,6 +195,30 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
 <!-- /illustration:bof3-form-kaiser-breath-japanese -->
 
+<!-- illustration:bof3-almar-trygon-dragon-transformation -->
+![Ryu as the Trygon in the desert, beside Momo. It comes from Flame, Frost and Thunder.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Trygon%20Dragon%20Transformation.png)
+
+*Ryu as the Trygon in the desert, beside Momo. It comes from Flame, Frost and Thunder.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).
+<!-- /illustration:bof3-almar-trygon-dragon-transformation -->
+
+<!-- illustration:bof3-almar-warrior-dragon-transformation -->
+![Ryu as the Warrior, with red wings, a tail and clawed feet.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Warrior%20Dragon%20Transformation.png)
+
+*Ryu as the Warrior, with red wings, a tail and clawed feet.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).
+<!-- /illustration:bof3-almar-warrior-dragon-transformation -->
+
+<!-- illustration:bof3-almar-behemoth-dragon-transformation -->
+![Ryu as the Behemoth, seen up close.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Behemoth%20Dragon%20Transformation.png)
+
+*Ryu as the Behemoth, seen up close.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).
+<!-- /illustration:bof3-almar-behemoth-dragon-transformation -->
+
 ウォリアセカンド (Myrmidon) has the attacks of every element without an element gene. The writer of the diary finds it the most useful form of all, and finds カイザードラゴン (Kaiser) too costly in AP for what it does. Kaiser keeps the weapon of リュウ (Ryu) and what the weapon can do. Sources: [diary day 23](https://labyrinthwalk.no-mania.com/Entry/841/), [playthrough part 21](https://lparchive.org/Breath-of-Fire-III/Update%2021/), [playthrough part 24](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 
 The other forms are pictured in [Playing Breath of Fire III](../walkthroughs/playing.md#32436).
@@ -291,6 +315,22 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
 <!-- /illustration:bof3-hybrid-peco-shadow -->
 
+<!-- illustration:bof3-almar-cat-hybrid-dragon-form -->
+![Rei beside his hybrid, which is yellow. The guide does not name the genes.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Cat%20Hybrid%20Dragon%20Form.png)
+
+*Rei beside his hybrid, which is yellow. The guide does not name the genes.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).
+<!-- /illustration:bof3-almar-cat-hybrid-dragon-form -->
+
+<!-- illustration:bof3-almar-hybrid-dragon-transformation -->
+![The bird hybrid of Nina, white and purple with red feathers. The guide does not name the genes.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Hybrid%20Dragon%20Transformation.png)
+
+*The bird hybrid of Nina, white and purple with red feathers. The guide does not name the genes.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).
+<!-- /illustration:bof3-almar-hybrid-dragon-transformation -->
+
 | Companion | Extra gene | Color alone | Color with the gene |
 | --- | --- | --- | --- |
 | レイ (Rei) | パワー (Force) | yellow | red |
@@ -299,3 +339,34 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 | ペコロス (Peco) | ダーク (Shadow) | pink | yellow |
 
 The colors are the ones that the Japanese diary names. ガーランド (Garr) makes no hybrid of his own. Sources: [diary day 23](https://labyrinthwalk.no-mania.com/Entry/841/), [playthrough part 24](https://lparchive.org/Breath-of-Fire-III/Update%2024/). See [which party selects each hybrid](selection.md#31523).
+
+## [31508] Six combinations that one guide prefers
+
+The game shows the name, the three genes and the AP of each form in a list.
+
+<!-- illustration:bof3-almar-almar-top-3-dragon-transformations -->
+![The list of saved forms with Kaiser, Warrior and Tiamat, their genes and their AP.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/AlmarsFavorite/Almar%20Top%203%20Dragon%20Transformations.png)
+
+*The list of saved forms with Kaiser, Warrior and Tiamat, their genes and their AP.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/almarsfavorite/).
+<!-- /illustration:bof3-almar-almar-top-3-dragon-transformations -->
+
+<!-- illustration:bof3-almar-almars-favorite-dragon-transformations -->
+![The list of saved forms with Myrmidon, Hybrid and Mammoth, their genes and their AP.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/AlmarsFavorite/Almars%20Favorite%20Dragon%20Transformations.png)
+
+*The list of saved forms with Myrmidon, Hybrid and Mammoth, their genes and their AP.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/almarsfavorite/).
+<!-- /illustration:bof3-almar-almars-favorite-dragon-transformations -->
+
+| Form | Genes | AP | What the guide uses it for |
+| --- | --- | ---: | --- |
+| カイザー (Kaiser) | Infinity, Trance, Radiance | 53 | The strongest form, but so costly that a companion has to give Ryu items |
+| ウォリア (Warrior) | Thunder, Force, Eldritch | 21 | Used most, for smaller bosses and large groups |
+| ティアマト (Tiamat) | Shadow, Trance, Defender | 21 | Emergencies, and raising weak companions, who leave the field |
+| ウォリアセカンド (Myrmidon) | Force, Trance, Flame | 21 | Enemies that are weak to fire |
+| ハイブリッド (Hybrid) | Fusion, Frost, Force | 29 | Bosses, with レイ (Rei) in the party, for シャドウウォーク (Shadowwalk) |
+| Mammoth | ???, Miracle, Flame | 29 | Hardly ever. Ryu fights alone in it |
+
+The forms and the AP are in the pictures. We read the genes from their icons, and their costs in the [gene reference](#31502) add up to the same AP. The choice is the opinion of the writer. Source: [Almar's Favorite Dragon Transformations](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/almarsfavorite/). The same site has a [guide to all forms](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.158 - 2027-01-01
+
+- Breath of Fire III: English pictures of the Warrior, Trygon, Behemoth and two hybrids, and six gene combinations with their AP, with 7 pictures.
+
 ## 0.3.157 - 2027-01-01
 
 - Breath of Fire III: a new page with solutions for the puzzles in the order of the story, from the tombstones under Wyndia to the last door of Station Myria, with 21 English pictures.
