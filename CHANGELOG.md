@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.116 - 2027-01-01
+
+- Added 14 Japanese pictures to the bosses of Breath of Fire V.
+
 ## 0.3.115 - 2027-01-01
 
 - Added a page on training and rare items in Breath of Fire III, with a plan of masters for each hero and 28 Japanese pictures.

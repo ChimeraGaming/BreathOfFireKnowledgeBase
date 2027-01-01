@@ -51,6 +51,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/).
 <!-- /illustration:bof5-boss-07-110 -->
 
+<!-- illustration:bof5-boss-ryu-changes-japanese -->
+![The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8xA22AsXYTkKn1P7dzC1MpeLmErb1Zcz48fmG0PKTXh5ORrnVf_CpMuTUUQJ3lhhdQFXxSVIhGV9ynloCDqpVA2SKTF0-XI-ebLDbBsgPqh8WZaphJkJvC4jaQdBDfnpe50zBdaDM2BPb/s512/BoF5-22.jpg)
+
+*The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6). [Source](https://sol-rappy.blogspot.com/2015/08/5-6.html).
+<!-- /illustration:bof5-boss-ryu-changes-japanese -->
+
 <!-- illustration:bof5-boss-07-115 -->
 ![Ryu in dragon form hits Bosch with Twister.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/115-105.png)
 
@@ -110,6 +118,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/).
 <!-- /illustration:bof5-boss-14-94 -->
 
+<!-- illustration:bof5-boss-zeno-sword-japanese -->
+![ゼノ (Zeno) draws her sword before the last of the three fights.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-hDOpENk2AUUU6rGDdE7EPlCFxCzamimR7FaPGPqbl2FPvqxcMw09FOAEH1nZHjLQp9Gc4pw4Svv38Y5863gX7MJVTWzK6M-iePs0Pro4hzxKcpjQH6PGgcsk5kN7EL9VPkMtdRobZKcV/s512/BoF5-35.jpg)
+
+*ゼノ (Zeno) draws her sword before the last of the three fights.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9). [Source](https://sol-rappy.blogspot.com/2015/08/5-9.html).
+<!-- /illustration:bof5-boss-zeno-sword-japanese -->
+
 <!-- illustration:bof5-boss-14-135 -->
 ![Zeno draws her sword before the third fight in Storage.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/135-133.png)
 
@@ -127,6 +143,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 ## [51213] The Dark Rangers and the Trinity Pit
 
 Tantra comes back after the fights with Deegon and Geegagis and takes over the powers of those who were beaten.
+
+<!-- illustration:bof5-boss-tantra-begin-japanese -->
+![タントラ (Tantra) tells ニーナ (Nina), who leads the party, that it is time to begin.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8NgtztCcP-NkdLOivuIOv1vglWscGO8_Wl0m3iRZyQm-1yFnPRE6oi6s7YZ9yXy-r66QtH1FMlt300fjKgCHQ3IVt4BMIERtMBLgmhdZCy87y_lDVpHf_A3YIFIuVNEFwbgo0yu3qvd4G/s512/BoF5-40.jpg)
+
+*タントラ (Tantra) tells ニーナ (Nina), who leads the party, that it is time to begin.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10). [Source](https://sol-rappy.blogspot.com/2015/08/5-10.html).
+<!-- /illustration:bof5-boss-tantra-begin-japanese -->
 
 <!-- illustration:bof5-boss-16-14 -->
 ![Lin throws an explosive at Tantra with Take this! for 66 damage.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/14-013.png)
@@ -159,6 +183,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/).
 <!-- /illustration:bof5-boss-16-101 -->
+
+<!-- illustration:bof5-boss-tantra-returns-japanese -->
+![タントラ (Tantra) calls for his fallen friend ディゴン (Deegon), whom the party beat in this diary.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgr4G9E0mcIIocjkqMmN4vvw7md0QjSKiHaKAqk1r4fcueN7lQvOcyA0xTAsGfZXW55o0BF4s2bjVo4H2WWkkoR8y7lOBp3stwW5Dx2MLOSCXbmwCsN1WAK9Lxl00K6a0n8lV-hWgElgtBI/s512/BoF5-47.jpg)
+
+*タントラ (Tantra) calls for his fallen friend ディゴン (Deegon), whom the party beat in this diary.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10). [Source](https://sol-rappy.blogspot.com/2015/08/5-10.html).
+<!-- /illustration:bof5-boss-tantra-returns-japanese -->
 
 <!-- illustration:bof5-boss-16-143 -->
 ![Tantra is hit by a trap rune in the second fight. Ryu has snatched the skill Brainquake.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/143-137.png)
@@ -196,6 +228,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 From Deamoned on, the Regents have Absolute Defense. It takes the first damage of every combo and is full again for the next one, so long combos are needed.
 
+<!-- illustration:bof5-boss-bosch-rebuilt-japanese -->
+![ボッシュ (Bosch) says that he has had himself made stronger. Half of his face is changed.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTm2k6SfdspreDyTFDucKyCsgq21Gupn0yqtZ2_1-ptEZtYWvgcTZRs62yd8KyEdbLaJZYYkj8qlOSxUgZXs5l5fhQD_TGJU3ybjoHvkyfKqlyOiJInXiVzNi5xMP219pVEPXM6Jfxw_KG/s512/BoF5-59.jpg)
+
+*ボッシュ (Bosch) says that he has had himself made stronger. Half of his face is changed.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 12). [Source](https://sol-rappy.blogspot.com/2015/08/5-12.html).
+<!-- /illustration:bof5-boss-bosch-rebuilt-japanese -->
+
 <!-- illustration:bof5-boss-19-90 -->
 ![Bosch shows his new face and hand in the Lifeline.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/90-088.png)
 
@@ -211,6 +251,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/).
 <!-- /illustration:bof5-boss-19-92 -->
+
+<!-- illustration:bof5-boss-deamoned-meets-japanese -->
+![デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0pVhMPg1OhyACJ7LXGBxh1yGZ_3enhprnPOdogszGBgoYL12KIrv3VHe9jUIlLgCof76rIzBfqYq2rtfNyWrinneSdAPxPL8Yn01Imhb6FrgmOII6939FFldgo6Z-mOI0z4lv2Nf4YStH/s512/BoF5-64.jpg)
+
+*デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13). [Source](https://sol-rappy.blogspot.com/2015/08/5-13.html).
+<!-- /illustration:bof5-boss-deamoned-meets-japanese -->
 
 <!-- illustration:bof5-boss-21-73 -->
 ![Deamoned stands in the middle of his field. The message says that most attacks are ineffective against Absolute Defense.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/73-071.png)
@@ -253,6 +301,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/).
 <!-- /illustration:bof5-boss-22-60 -->
 
+<!-- illustration:bof5-boss-cupid-name-japanese -->
+![クピト (Cupid) says who stands before the party in 中央省庁区 (Centre).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMzx8xiF2S-kCKZfrHviSqk_jdBnXYxLo0PoXAj7jblRjYRHLL_KrPdUUT5qzk9YoevXu6-zGSyGjoxrFoMT9NPOOUXG06pKV4aTIMt_0-anERAPzRdChipYpf3Mu4YpS3zM40mXU_8Oir/s512/BoF5-65.jpg)
+
+*クピト (Cupid) says who stands before the party in 中央省庁区 (Centre).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13). [Source](https://sol-rappy.blogspot.com/2015/08/5-13.html).
+<!-- /illustration:bof5-boss-cupid-name-japanese -->
+
 <!-- illustration:bof5-boss-22-125 -->
 ![Cupid stands beside Oncotte on the round carpet.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/125-123.png)
 
@@ -268,6 +324,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/).
 <!-- /illustration:bof5-boss-22-128 -->
+
+<!-- illustration:bof5-boss-jezuit-challenge-japanese -->
+![ジェズイット (Jezuit) asks リュウ (Ryu) to show him how strong he is. リン (Lin) is on the left and ニーナ (Nina) stands beside リュウ (Ryu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSdSy3TNPx2EgxMe07SfUl0RyQW7VDMbwKY-N3p6SEZh-w3IHItRy5dnalKTYuahID8rHoXj9w_llYEqRjF1M0Wo7REZXL1Q-S6069MV8HhrGpKHf3nBcRVAuAy-XiqgQ2sAggS0K4U4Ez/s512/BoF5-69.jpg)
+
+*ジェズイット (Jezuit) asks リュウ (Ryu) to show him how strong he is. リン (Lin) is on the left and ニーナ (Nina) stands beside リュウ (Ryu).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 14). [Source](https://sol-rappy.blogspot.com/2015/08/5-14.html).
+<!-- /illustration:bof5-boss-jezuit-challenge-japanese -->
 
 <!-- illustration:bof5-boss-23-55 -->
 ![Jezuit fades and becomes impervious at the start of the fight.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/55-052.png)
@@ -332,6 +396,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Elyon must be beaten within twenty turns, before the Geovator reaches the Geofront.
 
+<!-- illustration:bof5-boss-elyon-opposite-japanese -->
+![エリュオン (Elyon) tells リュウ (Ryu) that he is his counterpart. Two of him stand around リュウ (Ryu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEip1rEnC1MetW5zgzkdTNH-ImIjZJD6Ml15Tqlp16E8P3QY7P17L6qYvnxs7kmdRPMDx8x2K4DzwG2hSOwPth99DI1fK3njtxWdSEO2YNdBzOoAKsaflpkdWMbw7LC2jdZdRZRP_JJ1EilH/s512/BoF5-74.jpg)
+
+*エリュオン (Elyon) tells リュウ (Ryu) that he is his counterpart. Two of him stand around リュウ (Ryu).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15). [Source](https://sol-rappy.blogspot.com/2015/09/5-15.html).
+<!-- /illustration:bof5-boss-elyon-opposite-japanese -->
+
+<!-- illustration:bof5-boss-elyon-begins-japanese -->
+![エリュオン (Elyon) glows red and tells リュウ (Ryu) that it is time to begin.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAfuAXmYyVBOzo1jcmThsH96a4YGlzzug4YMmApBJqlrEqwOu55POm_eBtlbU0ZfS0cocb0eqH4OvVW6rYBnSG2LMfmpGzHQ0aDS_yITesp_unkXoKLjMNKAl8WFEbFJ9Xi0aUDBJrAhfk/s512/BoF5-76.jpg)
+
+*エリュオン (Elyon) glows red and tells リュウ (Ryu) that it is time to begin.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15). [Source](https://sol-rappy.blogspot.com/2015/09/5-15.html).
+<!-- /illustration:bof5-boss-elyon-begins-japanese -->
+
 <!-- illustration:bof5-boss-26-119 -->
 ![Elyon calls two copies of himself with Alter Ego in the first World.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/119-121.png)
 
@@ -356,6 +436,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/).
 <!-- /illustration:bof5-boss-26-138 -->
 
+<!-- illustration:bof5-boss-bosch-returns-japanese -->
+![ボッシュ (Bosch) comes to メインゲート (the main gate) and calls リュウ (Ryu) his partner.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRWWnAevCrXKxFzt0-TQTyohDkzHgmHLOppxvOtb731moXSkLxT3LgeM-KEgbicDdKPwSz_0_n7d4GuHZIkrg_RYu3zC1UNNk8OkM22OlS1aQfkHf9Wl0YXwxva_RSXuqPqlcK9BSUWAPO/s512/BoF5-79.jpg)
+
+*ボッシュ (Bosch) comes to メインゲート (the main gate) and calls リュウ (Ryu) his partner.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16). [Source](https://sol-rappy.blogspot.com/2015/09/5-16.html).
+<!-- /illustration:bof5-boss-bosch-returns-japanese -->
+
 <!-- illustration:bof5-boss-27-45 -->
 ![Bosch faces Ryu, Lin and Nina in the Geofront.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/45-041.png)
 
@@ -363,6 +451,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/).
 <!-- /illustration:bof5-boss-27-45 -->
+
+<!-- illustration:bof5-boss-bosch-changed-japanese -->
+![ボッシュ (Bosch) has changed his form and calls リュウ (Ryu) to the second half of the fight.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGWQQ7ucSTzjjizdmPM97ftdEDEGRGybmPaiAiwy5XfOcV5JE9L3E2kXLHQrhdCzC8c2CmfPRvpLd2Th1wj9TXyEitTUFVxgRQe0Hm450TD_DfuEYoaFRUQ8ih2mq0tCa7N-vRFbmPJ8rq/s512/BoF5-81.jpg)
+
+*ボッシュ (Bosch) has changed his form and calls リュウ (Ryu) to the second half of the fight.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16). [Source](https://sol-rappy.blogspot.com/2015/09/5-16.html).
+<!-- /illustration:bof5-boss-bosch-changed-japanese -->
 
 <!-- illustration:bof5-boss-27-91 -->
 ![Ryu in dragon form breaks the Dragonized Form of Bosch with Vortex.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/91-086.png)
@@ -372,6 +468,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2027/).
 <!-- /illustration:bof5-boss-27-91 -->
 
+<!-- illustration:bof5-boss-chetyre-appears-japanese -->
+![チェトレ (Chetyre) rises above リュウ (Ryu). リン (Lin) stands in front on the right.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioMY-XipGE0FPmmkSVRBmDG86DwDRCa4_Wj2aXvUJ5GSYbNZqRU3S8R-W5K4GZpTRf9Qa3eg1_94aM8iJfR_xUE7BG5oENmYuOARnnfixHGNsA7WjkeHD83tGjqGo9ElvzAC37cIiNvcMf/s512/BoF5-84.jpg)
+
+*チェトレ (Chetyre) rises above リュウ (Ryu). リン (Lin) stands in front on the right.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16). [Source](https://sol-rappy.blogspot.com/2015/09/5-16.html).
+<!-- /illustration:bof5-boss-chetyre-appears-japanese -->
+
 <!-- illustration:bof5-boss-28-6 -->
 ![Ryu in dragon form stands in front of Chetyre. Nina is on the left.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/6-006.png)
 
@@ -379,6 +483,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/).
 <!-- /illustration:bof5-boss-28-6 -->
+
+<!-- illustration:bof5-boss-chetyre-breath-japanese -->
+![The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOK_eZ-liitzT6rlw733ezqyB47a1ZEBUNoGrla2nK2natsyaDhuf51-br4l7qi37EBUt8HmrjwE4jceRde4cjJwd3FuHa6PzHRFSUyvK9rNaK4l6qCQsVJNlECVjoC3NFy_S3bFIeWiAK/s512/BoF5-85.jpg)
+
+*The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17). [Source](https://sol-rappy.blogspot.com/2015/09/5-17.html).
+<!-- /illustration:bof5-boss-chetyre-breath-japanese -->
 
 <!-- illustration:bof5-boss-28-13 -->
 ![Ryu breaks down the Absolute Defense of Chetyre with D-Breath.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/13-013.png)

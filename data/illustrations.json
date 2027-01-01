@@ -118196,6 +118196,33 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-ryu-changes-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51211",
+    "title": "リュウ turns into the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8xA22AsXYTkKn1P7dzC1MpeLmErb1Zcz48fmG0PKTXh5ORrnVf_CpMuTUUQJ3lhhdQFXxSVIhGV9ynloCDqpVA2SKTF0-XI-ebLDbBsgPqh8WZaphJkJvC4jaQdBDfnpe50zBdaDM2BPb/s512/BoF5-22.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).",
+    "caption": "The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-boss-07-115",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -118382,6 +118409,34 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-zeno-sword-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51212",
+    "title": "ゼノ draws her sword",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-hDOpENk2AUUU6rGDdE7EPlCFxCzamimR7FaPGPqbl2FPvqxcMw09FOAEH1nZHjLQp9Gc4pw4Svv38Y5863gX7MJVTWzK6M-iePs0Pro4hzxKcpjQH6PGgcsk5kN7EL9VPkMtdRobZKcV/s512/BoF5-35.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ゼノ (Zeno) draws her sword before the last of the three fights.",
+    "caption": "ゼノ (Zeno) draws her sword before the last of the three fights.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "ゼノ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-boss-zeno-sword"
+  },
+  {
     "id": "bof5-boss-14-135",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -118408,7 +118463,37 @@
       "Zeno",
       "Storage"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof5-boss-zeno-sword"
+  },
+  {
+    "id": "bof5-boss-tantra-begin-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51213",
+    "title": "タントラ waits in 工業区",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8NgtztCcP-NkdLOivuIOv1vglWscGO8_Wl0m3iRZyQm-1yFnPRE6oi6s7YZ9yXy-r66QtH1FMlt300fjKgCHQ3IVt4BMIERtMBLgmhdZCy87y_lDVpHf_A3YIFIuVNEFwbgo0yu3qvd4G/s512/BoF5-40.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "タントラ (Tantra) tells ニーナ (Nina), who leads the party, that it is time to begin.",
+    "caption": "タントラ (Tantra) tells ニーナ (Nina), who leads the party, that it is time to begin.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "タントラ",
+      "ニーナ",
+      "工業区"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-boss-16-14",
@@ -118537,6 +118622,34 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-tantra-returns-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51213",
+    "title": "タントラ returns",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgr4G9E0mcIIocjkqMmN4vvw7md0QjSKiHaKAqk1r4fcueN7lQvOcyA0xTAsGfZXW55o0BF4s2bjVo4H2WWkkoR8y7lOBp3stwW5Dx2MLOSCXbmwCsN1WAK9Lxl00K6a0n8lV-hWgElgtBI/s512/BoF5-47.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "タントラ (Tantra) calls for his fallen friend ディゴン (Deegon), whom the party beat in this diary.",
+    "caption": "タントラ (Tantra) calls for his fallen friend ディゴン (Deegon), whom the party beat in this diary.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "タントラ",
+      "ディゴン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-boss-16-143",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -118629,6 +118742,35 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-bosch-rebuilt-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51214",
+    "title": "ボッシュ has been changed",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTm2k6SfdspreDyTFDucKyCsgq21Gupn0yqtZ2_1-ptEZtYWvgcTZRs62yd8KyEdbLaJZYYkj8qlOSxUgZXs5l5fhQD_TGJU3ybjoHvkyfKqlyOiJInXiVzNi5xMP219pVEPXM6Jfxw_KG/s512/BoF5-59.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-12.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) says that he has had himself made stronger. Half of his face is changed.",
+    "caption": "ボッシュ (Bosch) says that he has had himself made stronger. Half of his face is changed.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "ライフライン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-boss-bosch-rebuilt"
+  },
+  {
     "id": "bof5-boss-19-90",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -118656,7 +118798,8 @@
       "Bosch",
       "Lifeline"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof5-boss-bosch-rebuilt"
   },
   {
     "id": "bof5-boss-19-92",
@@ -118688,6 +118831,33 @@
       "Lifeline"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-boss-deamoned-meets-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51214",
+    "title": "デモネド",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0pVhMPg1OhyACJ7LXGBxh1yGZ_3enhprnPOdogszGBgoYL12KIrv3VHe9jUIlLgCof76rIzBfqYq2rtfNyWrinneSdAPxPL8Yn01Imhb6FrgmOII6939FFldgo6Z-mOI0z4lv2Nf4YStH/s512/BoF5-64.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).",
+    "caption": "デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "デモネド"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-boss-21-73",
@@ -118815,6 +118985,34 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-cupid-name-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51215",
+    "title": "クピト gives a name",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMzx8xiF2S-kCKZfrHviSqk_jdBnXYxLo0PoXAj7jblRjYRHLL_KrPdUUT5qzk9YoevXu6-zGSyGjoxrFoMT9NPOOUXG06pKV4aTIMt_0-anERAPzRdChipYpf3Mu4YpS3zM40mXU_8Oir/s512/BoF5-65.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "クピト (Cupid) says who stands before the party in 中央省庁区 (Centre).",
+    "caption": "クピト (Cupid) says who stands before the party in 中央省庁区 (Centre).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "クピト",
+      "中央省庁区"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-boss-22-125",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -118875,6 +119073,35 @@
       "Centre"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-boss-jezuit-challenge-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51215",
+    "title": "ジェズイット wants to see strength",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSdSy3TNPx2EgxMe07SfUl0RyQW7VDMbwKY-N3p6SEZh-w3IHItRy5dnalKTYuahID8rHoXj9w_llYEqRjF1M0Wo7REZXL1Q-S6069MV8HhrGpKHf3nBcRVAuAy-XiqgQ2sAggS0K4U4Ez/s512/BoF5-69.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-14.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ジェズイット (Jezuit) asks リュウ (Ryu) to show him how strong he is. リン (Lin) is on the left and ニーナ (Nina) stands beside リュウ (Ryu).",
+    "caption": "ジェズイット (Jezuit) asks リュウ (Ryu) to show him how strong he is. リン (Lin) is on the left and ニーナ (Nina) stands beside リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-boss-23-55",
@@ -119064,6 +119291,61 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-elyon-opposite-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "そして、お前は私と、対なすもの",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEip1rEnC1MetW5zgzkdTNH-ImIjZJD6Ml15Tqlp16E8P3QY7P17L6qYvnxs7kmdRPMDx8x2K4DzwG2hSOwPth99DI1fK3njtxWdSEO2YNdBzOoAKsaflpkdWMbw7LC2jdZdRZRP_JJ1EilH/s512/BoF5-74.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "エリュオン (Elyon) tells リュウ (Ryu) that he is his counterpart. Two of him stand around リュウ (Ryu).",
+    "caption": "エリュオン (Elyon) tells リュウ (Ryu) that he is his counterpart. Two of him stand around リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof5-boss-elyon-begins-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "さあ、始めようリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAfuAXmYyVBOzo1jcmThsH96a4YGlzzug4YMmApBJqlrEqwOu55POm_eBtlbU0ZfS0cocb0eqH4OvVW6rYBnSG2LMfmpGzHQ0aDS_yITesp_unkXoKLjMNKAl8WFEbFJ9Xi0aUDBJrAhfk/s512/BoF5-76.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-15.html",
+    "width": 512,
+    "height": 448,
+    "alt": "エリュオン (Elyon) glows red and tells リュウ (Ryu) that it is time to begin.",
+    "caption": "エリュオン (Elyon) glows red and tells リュウ (Ryu) that it is time to begin.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "エリュオン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-boss-26-119",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -119157,6 +119439,34 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-bosch-returns-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "相棒",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRWWnAevCrXKxFzt0-TQTyohDkzHgmHLOppxvOtb731moXSkLxT3LgeM-KEgbicDdKPwSz_0_n7d4GuHZIkrg_RYu3zC1UNNk8OkM22OlS1aQfkHf9Wl0YXwxva_RSXuqPqlcK9BSUWAPO/s512/BoF5-79.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) comes to メインゲート (the main gate) and calls リュウ (Ryu) his partner.",
+    "caption": "ボッシュ (Bosch) comes to メインゲート (the main gate) and calls リュウ (Ryu) his partner.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "メインゲート"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-boss-27-45",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -119187,6 +119497,34 @@
       "Geofront"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-boss-bosch-changed-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "さあ、始めようかリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGWQQ7ucSTzjjizdmPM97ftdEDEGRGybmPaiAiwy5XfOcV5JE9L3E2kXLHQrhdCzC8c2CmfPRvpLd2Th1wj9TXyEitTUFVxgRQe0Hm450TD_DfuEYoaFRUQ8ih2mq0tCa7N-vRFbmPJ8rq/s512/BoF5-81.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) has changed his form and calls リュウ (Ryu) to the second half of the fight.",
+    "caption": "ボッシュ (Bosch) has changed his form and calls リュウ (Ryu) to the second half of the fight.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-boss-27-91",
@@ -119221,6 +119559,35 @@
     "language": "english"
   },
   {
+    "id": "bof5-boss-chetyre-appears-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "ボッシュの中のドラゴンが姿を現した",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioMY-XipGE0FPmmkSVRBmDG86DwDRCa4_Wj2aXvUJ5GSYbNZqRU3S8R-W5K4GZpTRf9Qa3eg1_94aM8iJfR_xUE7BG5oENmYuOARnnfixHGNsA7WjkeHD83tGjqGo9ElvzAC37cIiNvcMf/s512/BoF5-84.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-16.html",
+    "width": 512,
+    "height": 448,
+    "alt": "チェトレ (Chetyre) rises above リュウ (Ryu). リン (Lin) stands in front on the right.",
+    "caption": "チェトレ (Chetyre) rises above リュウ (Ryu). リン (Lin) stands in front on the right.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "チェトレ",
+      "リュウ",
+      "リン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof5-boss-28-6",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/bosses.md",
@@ -119250,6 +119617,34 @@
       "Geofront"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-boss-chetyre-breath-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "チェトレとぶつかり合うリュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOK_eZ-liitzT6rlw733ezqyB47a1ZEBUNoGrla2nK2natsyaDhuf51-br4l7qi37EBUt8HmrjwE4jceRde4cjJwd3FuHa6PzHRFSUyvK9rNaK4l6qCQsVJNlECVjoC3NFy_S3bFIeWiAK/s512/BoF5-85.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/09/5-17.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.",
+    "caption": "The breath of チェトレ (Chetyre) on the left meets the D-ブレス (D-Breath) of リュウ (Ryu) on the right.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "チェトレ",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-boss-28-13",
