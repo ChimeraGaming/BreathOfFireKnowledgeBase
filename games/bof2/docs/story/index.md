@@ -182,4 +182,24 @@ Japanese picture from たびのきろく on the series site, published November 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2050/).
 <!-- /illustration:bof2-memory-great-tree-english -->
 
+## [22410] Tiga and Claris in Evrai
+
+Habalk preaches in the cathedral of Evrai and keeps Claris of the Resistance as a prisoner over the altar. Tiga goes up to save her alone, because he takes it for a trap. Habalk strikes both of them down, and the party then goes after him. Names follow the English fan translation in [part 81](https://lparchive.org/Breath-of-Fire-II/Update%2081/) of Scintilla's playthrough.
+
+<!-- illustration:bof2-gif-tiga -->
+![The screen turns grey as Habalk strikes Tiga down in front of the altar in Evrai. Claris hangs in a sphere above them. The picture moves.](https://lparchive.org/Breath-of-Fire-II/Update%2081/46-tiga.gif)
+
+*The screen turns grey as Habalk strikes Tiga down in front of the altar in Evrai. Claris hangs in a sphere above them. The picture moves.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2081/).
+<!-- /illustration:bof2-gif-tiga -->
+
+<!-- illustration:bof2-gif-claris -->
+![Habalk lets Claris out of the sphere, and she falls beside Tiga. The picture moves.](https://lparchive.org/Breath-of-Fire-II/Update%2081/48-claris.gif)
+
+*Habalk lets Claris out of the sphere, and she falls beside Tiga. The picture moves.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2081/).
+<!-- /illustration:bof2-gif-claris -->
+
 [Introduction](../index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

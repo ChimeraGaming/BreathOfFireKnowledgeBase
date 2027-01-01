@@ -96,9 +96,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-gameplay-01058 -->
 
 <!-- illustration:bof3-botaoka-warrior-form -->
-![The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.](https://assets.st-note.com/img/1771827550-ms7qPUd8LDIovhCZliJu312p.png?width=1200)
+![The hero fights キノコルゲ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.](https://assets.st-note.com/img/1771827550-ms7qPUd8LDIovhCZliJu312p.png?width=1200)
 
-*The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.*
+*The hero fights キノコルゲ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-botaoka-warrior-form -->

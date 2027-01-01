@@ -1942,6 +1942,37 @@
     "language": "english"
   },
   {
+    "id": "bof1-gif-chun-li-drogen",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/index.md",
+    "section": "11381",
+    "title": "Chun-Li in Drogen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2053/9-brokensd.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
+    "width": 256,
+    "height": 224,
+    "alt": "Chun-Li, at the lower left, kicks away at the rubble in Drogen at the end of the game. The picture moves.",
+    "caption": "Chun-Li, at the lower left, kicks away at the rubble in Drogen at the end of the game. The picture moves.",
+    "version": "SNES version, shown in a playthrough",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Chun-Li",
+      "BrokenSD",
+      "Drogen",
+      "Ending"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-original-baba-battle",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/index.md",
@@ -4517,6 +4548,66 @@
     "scene": "bof2-nintendo-prologue"
   },
   {
+    "id": "bof2-gif-tiga",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22410",
+    "title": "Tiga at the altar",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2081/46-tiga.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2081/",
+    "width": 512,
+    "height": 448,
+    "alt": "The screen turns grey as Habalk strikes Tiga down in front of the altar in Evrai. Claris hangs in a sphere above them. The picture moves.",
+    "caption": "The screen turns grey as Habalk strikes Tiga down in front of the altar in Evrai. Claris hangs in a sphere above them. The picture moves.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Tiga",
+      "Habalk",
+      "Claris",
+      "Evrai"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-gif-claris",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/index.md",
+    "section": "22410",
+    "title": "Claris falls",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2081/48-claris.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2081/",
+    "width": 512,
+    "height": 448,
+    "alt": "Habalk lets Claris out of the sphere, and she falls beside Tiga. The picture moves.",
+    "caption": "Habalk lets Claris out of the sphere, and she falls beside Tiga. The picture moves.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Claris",
+      "Habalk",
+      "Tiga",
+      "Evrai"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",
@@ -4839,14 +4930,14 @@
     "gameId": "bof3",
     "file": "games/bof3/docs/dragons/index.md",
     "section": "31503",
-    "title": "Winged dragon form against キノコルグ",
+    "title": "Winged dragon form against キノコルゲ",
     "kind": "screenshot",
     "imageUrl": "https://assets.st-note.com/img/1771827550-ms7qPUd8LDIovhCZliJu312p.png?width=1200",
     "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
     "width": 1200,
     "height": 675,
-    "alt": "The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.",
-    "caption": "The hero fights キノコルグ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.",
+    "alt": "The hero fights キノコルゲ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.",
+    "caption": "The hero fights キノコルゲ in a winged dragon form that stands on two legs. ペコロス (Peco) and モモ (Momo) are down.",
     "version": "Japanese PlayStation version",
     "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -4857,7 +4948,7 @@
       "combat"
     ],
     "subjects": [
-      "キノコルグ",
+      "キノコルゲ",
       "Dragon form",
       "ペコロス",
       "モモ"
@@ -7652,7 +7743,38 @@
       "Teepo",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-nue-cabin"
+  },
+  {
+    "id": "bof3-botaoka-boss-nue-cabin",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "ぬえ at the cabin",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-15r4KvHDoZf9acpYSONLVFnC.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "レイ (Rei), Ryu and ティーポ (Teepo) fight the ぬえ (Nue) outside the cabin on グラウス山 (Mt. Glaus).",
+    "caption": "レイ (Rei), Ryu and ティーポ (Teepo) fight the ぬえ (Nue) outside the cabin on グラウス山 (Mt. Glaus).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ぬえ",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-nue-cabin"
   },
   {
     "id": "bof3-boss-nue-cave",
@@ -7685,7 +7807,38 @@
       "Teepo",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-nue-cave"
+  },
+  {
+    "id": "bof3-botaoka-boss-nue-cave",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "ぬえ in its den",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-YygLwT3zkiuC9eV8GRU2IPcd.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "The wounded ぬえ (Nue) fights Ryu and ティーポ (Teepo) in its cave at グラウス山 (Mt. Glaus). レイ (Rei) is down.",
+    "caption": "The wounded ぬえ (Nue) fights Ryu and ティーポ (Teepo) in its cave at グラウス山 (Mt. Glaus). レイ (Rei) is down.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ぬえ",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-nue-cave"
   },
   {
     "id": "bof3-boss-pooch",
@@ -7718,7 +7871,38 @@
       "Teepo",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-pooch"
+  },
+  {
+    "id": "bof3-botaoka-boss-pooch",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "ポイチ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-mZdepnGPSalti6f3VO2wqTgY.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor).",
+    "caption": "ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ポイチ",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-pooch"
   },
   {
     "id": "bof3-boss-rocky",
@@ -7751,7 +7935,38 @@
       "Teepo",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-rocky"
+  },
+  {
+    "id": "bof3-botaoka-boss-rocky",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "ヒヨちゃん",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-e6Z7cWRJrmuvyq81CMK2aNBU.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.",
+    "caption": "ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ヒヨちゃん",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-rocky"
   },
   {
     "id": "bof3-boss-torast",
@@ -7783,7 +7998,37 @@
       "Ryu",
       "Teepo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-torast"
+  },
+  {
+    "id": "bof3-botaoka-boss-torast",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "トラスト",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-qL9oQrevKklTYpgxIOtX3j7E.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "トラスト (Torast), a ghost of the McNeil family, fights Ryu and ティーポ (Teepo) in マクニール邸 (McNeil Manor).",
+    "caption": "トラスト (Torast), a ghost of the McNeil family, fights Ryu and ティーポ (Teepo) in マクニール邸 (McNeil Manor).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "トラスト",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-torast"
   },
   {
     "id": "bof3-boss-kassen",
@@ -7912,7 +8157,39 @@
       "Teepo",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-amalgam"
+  },
+  {
+    "id": "bof3-botaoka-boss-amalgam",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "コンガーマリト",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-C0EGzaRmY7ASLP25dOf8bpKk.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "コンガーマリト (Amalgam) appears beside マクニール (McNeil) before Ryu, ティーポ (Teepo) and レイ (Rei). The text says: See! This is the power of a great family!",
+    "caption": "コンガーマリト (Amalgam) appears beside マクニール (McNeil) before Ryu, ティーポ (Teepo) and レイ (Rei). The text says: See! This is the power of a great family!",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "コンガーマリト",
+      "マクニール",
+      "ティーポ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-amalgam"
   },
   {
     "id": "bof3-boss-balio-sunder-woods",
@@ -7946,7 +8223,39 @@
       "Teepo",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-balio-sunder-woods"
+  },
+  {
+    "id": "bof3-botaoka-boss-balio-sunder-woods",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "バリオ and サント in シーダの森",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-7qHShFsr3lvnoDTW0YBmNMgI.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "バリオ and サント (Balio and Sunder), the horse brothers, fight レイ (Rei), ティーポ (Teepo) and Ryu in シーダの森 (Cedar Woods).",
+    "caption": "バリオ and サント (Balio and Sunder), the horse brothers, fight レイ (Rei), ティーポ (Teepo) and Ryu in シーダの森 (Cedar Woods).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-balio-sunder-woods"
   },
   {
     "id": "bof3-boss-balio-sunder-wyndia",
@@ -7979,7 +8288,38 @@
       "Ryu",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-balio-sunder-wyndia"
+  },
+  {
+    "id": "bof3-botaoka-boss-balio-sunder-wyndia",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "バリオ and サント under the castle of ウインディア",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534544-PcM4BvDgAGLRhqECp6QyuVt3.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "Ryu fights バリオ and サント (Balio and Sunder) alone in the dungeon of the castle of ウインディア (Wyndia). ニーナ (Nina) is behind them, and her name is listed with theirs.",
+    "caption": "Ryu fights バリオ and サント (Balio and Sunder) alone in the dungeon of the castle of ウインディア (Wyndia). ニーナ (Nina) is behind them, and her name is listed with theirs.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-balio-sunder-wyndia"
   },
   {
     "id": "bof3-boss-mutant",
@@ -8012,7 +8352,39 @@
       "Nina",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-mutant"
+  },
+  {
+    "id": "bof3-botaoka-boss-mutant",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "ミュートプラント",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534544-2lwS9XDcPMmLNJtfbCAjxOzy.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "ミュートプラント (Mutant) fights Ryu as a dragon, ニーナ (Nina) and モモ (Momo) in the ゴミ捨て場 (Dump).",
+    "caption": "ミュートプラント (Mutant) fights Ryu as a dragon, ニーナ (Nina) and モモ (Momo) in the ゴミ捨て場 (Dump).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ミュートプラント",
+      "ニーナ",
+      "モモ",
+      "Dragon form"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-mutant"
   },
   {
     "id": "bof3-boss-claw",
@@ -8045,7 +8417,37 @@
       "Genmel",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-claw"
+  },
+  {
+    "id": "bof3-botaoka-boss-claw",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "クロー",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-T3dWzyZhIi450QVq8CevYpHa.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "クロー (Claw) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel). Two ドダイ (Dodai) hold up the platforms.",
+    "caption": "クロー (Claw) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel). Two ドダイ (Dodai) hold up the platforms.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "クロー",
+      "ドダイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-claw"
   },
   {
     "id": "bof3-boss-cawer",
@@ -8078,7 +8480,37 @@
       "Genmel",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-cawer"
+  },
+  {
+    "id": "bof3-botaoka-boss-cawer",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "カウワー",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-V3B9aO0zc6x4lZiEU8wbRqhd.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "カウワー (Cawer) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).",
+    "caption": "カウワー (Cawer) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "カウワー",
+      "ドダイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-cawer"
   },
   {
     "id": "bof3-boss-patrio",
@@ -8111,7 +8543,37 @@
       "Genmel",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-patrio"
+  },
+  {
+    "id": "bof3-botaoka-boss-patrio",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "パトリオ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-9WbwGj3rp1Nk6v0fu8CIK7U4.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "パトリオ (Patrio) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).",
+    "caption": "パトリオ (Patrio) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "パトリオ",
+      "ドダイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-patrio"
   },
   {
     "id": "bof3-boss-emitai",
@@ -8146,7 +8608,40 @@
       "Nina",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-emitai"
+  },
+  {
+    "id": "bof3-botaoka-boss-emitai",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "エミタイ and his マッスルゴーレム",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-FT6zSnXKd1O0G5qD2Cvh8LPm.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.",
+    "caption": "エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "エミタイ",
+      "マッスルゴーレム",
+      "ニーナ",
+      "モモ",
+      "くうきうち"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-emitai"
   },
   {
     "id": "bof3-boss-garr-arena",
@@ -8178,7 +8673,36 @@
       "Genmel",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-garr-arena"
+  },
+  {
+    "id": "bof3-botaoka-boss-garr-arena",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "ガーランド in the last match",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-tkfw0D1InvKG49SHOZAMBJy8.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "ガーランド (Garr) faces Ryu in the last match of the Contest of Champions in 闘都 (Genmel), with the host between them.",
+    "caption": "ガーランド (Garr) faces Ryu in the last match of the Contest of Champions in 闘都 (Genmel), with the host between them.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-garr-arena"
   },
   {
     "id": "bof3-boss-stallion",
@@ -8211,7 +8735,38 @@
       "Garr",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-stallion"
+  },
+  {
+    "id": "bof3-botaoka-boss-stallion",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "スタリオン",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-xsfciNdMIZRTHeAvCoBzlOb1.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース渓谷 (Maekyss Gorge). ガーランド is down.",
+    "caption": "スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース渓谷 (Maekyss Gorge). ガーランド is down.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "スタリオン",
+      "ガーランド",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-stallion"
   },
   {
     "id": "bof3-boss-zig",
@@ -8246,7 +8801,40 @@
       "Momo",
       "Garr"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-zig"
+  },
+  {
+    "id": "bof3-botaoka-boss-zig",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "ジグ against ベイト",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534546-adt1Mec59syxDf7KXb8g0vCB.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "ベイト (Beyd), with the sword, faces ジグ (Zig) in the striped shirt in ラパラ (Rhapala), and a hit does 0 damage. Shadis watches from the back. Ryu, ペコロス (Peco) and モモ (Momo) stand in front.",
+    "caption": "ベイト (Beyd), with the sword, faces ジグ (Zig) in the striped shirt in ラパラ (Rhapala), and a hit does 0 damage. Shadis watches from the back. Ryu, ペコロス (Peco) and モモ (Momo) stand in front.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ジグ",
+      "ベイト",
+      "Shadis",
+      "ペコロス",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-zig"
   },
   {
     "id": "bof3-boss-gazer",
@@ -8279,7 +8867,38 @@
       "Nina",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-gazer"
+  },
+  {
+    "id": "bof3-botaoka-boss-gazer",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "ゲイザー",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-bx8Kt2gEHiMWeLzr19aXv5Uf.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ゲイザー (Gazer) blocks the way of Ryu, ガーランド (Garr) and ニーナ (Nina) in the 灯台 (Lighthouse).",
+    "caption": "ゲイザー (Gazer) blocks the way of Ryu, ガーランド (Garr) and ニーナ (Nina) in the 灯台 (Lighthouse).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ゲイザー",
+      "ガーランド",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-gazer"
   },
   {
     "id": "bof3-boss-dolphin",
@@ -8312,7 +8931,39 @@
       "Nina",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-dolphin"
+  },
+  {
+    "id": "bof3-botaoka-boss-dolphin",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "かんさいイルカ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-tvHVspS4yDOlXC1amcbxUj7P.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).",
+    "caption": "かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "かんさいイルカ",
+      "ニーナ",
+      "モモ",
+      "Dragon form"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-dolphin"
   },
   {
     "id": "bof3-boss-gisshan",
@@ -8347,7 +8998,40 @@
       "Garr",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-gisshan"
+  },
+  {
+    "id": "bof3-botaoka-boss-gisshan",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "ギシャボルゴ, アービィ and ルーファス",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-ISQFspBUJkR6yXOM3P4K7qbf.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.",
+    "caption": "The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ギシャボルゴ",
+      "アービィ",
+      "ルーファス",
+      "ガーランド",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-gisshan"
   },
   {
     "id": "bof3-boss-garr-tower",
@@ -8378,7 +9062,37 @@
       "Angel Tower",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-garr-tower"
+  },
+  {
+    "id": "bof3-botaoka-boss-garr-tower",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31423",
+    "title": "ガーランド at 天使の塔",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-9vFqywiD6UpB21YbCXTZrsax.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ガーランド (Garr) turns on Ryu beside a stone monument under 天使の塔 (Angel Tower). He says that Ryu is probably the last of the dragon clan.",
+    "caption": "ガーランド (Garr) turns on Ryu beside a stone monument under 天使の塔 (Angel Tower). He says that Ryu is probably the last of the dragon clan.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ガーランド",
+      "天使の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-garr-tower"
   },
   {
     "id": "bof3-boss-dragon-zombie",
@@ -8410,7 +9124,37 @@
       "Ryu",
       "Garr"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-dragon-zombie"
+  },
+  {
+    "id": "bof3-botaoka-boss-dragon-zombie",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31424",
+    "title": "ドラゴンゾンビ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-LjilpSCJnP8qDwEa7b2yMdWv.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ドラゴンゾンビ (Dragon Zombie) fights Ryu and ガーランド (Garr) beside the rails in ダウナ鉱山 (Dauna Mine).",
+    "caption": "ドラゴンゾンビ (Dragon Zombie) fights Ryu and ガーランド (Garr) beside the rails in ダウナ鉱山 (Dauna Mine).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ドラゴンゾンビ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-dragon-zombie"
   },
   {
     "id": "bof3-boss-weretiger",
@@ -8442,7 +9186,37 @@
       "Ryu",
       "Garr"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-weretiger"
+  },
+  {
+    "id": "bof3-botaoka-boss-weretiger",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31424",
+    "title": "ワータイガー",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-8lNeDjiBhrpvC9Z5Ygx7u1M6.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "The ワータイガー (Weretiger) stands before Ryu and ガーランド (Garr) on オウガー街道 (Ogre Road). ガーランド asks if this is the monster.",
+    "caption": "The ワータイガー (Weretiger) stands before Ryu and ガーランド (Garr) on オウガー街道 (Ogre Road). ガーランド asks if this is the monster.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ワータイガー",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-weretiger"
   },
   {
     "id": "bof3-boss-mikba",
@@ -8475,7 +9249,38 @@
       "Nina",
       "Rei"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-mikba"
+  },
+  {
+    "id": "bof3-botaoka-boss-mikba",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31424",
+    "title": "ミクバ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-3XMnRjZ2gCUztL7IaHbvK1Fm.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ミクバ (Mikba) has beaten ガーランド (Garr), Ryu and レイ (Rei) at the 関所 (Checkpoint). The screen darkens, and the text says that the party has been wiped out.",
+    "caption": "ミクバ (Mikba) has beaten ガーランド (Garr), Ryu and レイ (Rei) at the 関所 (Checkpoint). The screen darkens, and the text says that the party has been wiped out.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ミクバ",
+      "ガーランド",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-mikba"
   },
   {
     "id": "bof3-boss-huge-slug",
@@ -8508,7 +9313,39 @@
       "Rei",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-huge-slug"
+  },
+  {
+    "id": "bof3-botaoka-boss-huge-slug",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31424",
+    "title": "おばけなめくじ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-ae4CmidWq7LV9u8f0vbtNQEn.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "おばけなめくじ (Huge Slug) fights Ryu as a dragon on two legs, ペコロス (Peco) and モモ (Momo) in the プラント (Plant).",
+    "caption": "おばけなめくじ (Huge Slug) fights Ryu as a dragon on two legs, ペコロス (Peco) and モモ (Momo) in the プラント (Plant).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "おばけなめくじ",
+      "ペコロス",
+      "モモ",
+      "Dragon form"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-huge-slug"
   },
   {
     "id": "bof3-boss-shroom",
@@ -8541,7 +9378,39 @@
       "Rei",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-shroom"
+  },
+  {
+    "id": "bof3-botaoka-boss-shroom",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31424",
+    "title": "キノコルゲ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-ms7qPUd8LDIovhCZliJu312p.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "キノコルゲ (Shroom) fights Ryu as a dragon on two legs in the プラント (Plant). ペコロス (Peco) and モモ (Momo) are down.",
+    "caption": "キノコルゲ (Shroom) fights Ryu as a dragon on two legs in the プラント (Plant). ペコロス (Peco) and モモ (Momo) are down.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "キノコルゲ",
+      "ペコロス",
+      "モモ",
+      "Dragon form"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-shroom"
   },
   {
     "id": "bof3-boss-gaist",
@@ -8572,7 +9441,36 @@
       "Cliff",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-gaist"
+  },
+  {
+    "id": "bof3-botaoka-boss-gaist",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31424",
+    "title": "ガイスト",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-Dm5u7PfJdBKGWw6ILe3yxsa4.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ガイスト (Gaist) tests Ryu alone between two torches in クリフ (Cliff).",
+    "caption": "ガイスト (Gaist) tests Ryu alone between two torches in クリフ (Cliff).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ガイスト"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-gaist"
   },
   {
     "id": "bof3-boss-angler",
@@ -8605,7 +9503,38 @@
       "Garr",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-angler"
+  },
+  {
+    "id": "bof3-botaoka-boss-angler",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31425",
+    "title": "アングラ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-CL1kx7AEi3r4Zt58NDUsaYpv.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "アングラ (Angler) fights Ryu, ペコロス (Peco) and ガーランド (Garr) on the 機械浜 (Steel Beach).",
+    "caption": "アングラ (Angler) fights Ryu, ペコロス (Peco) and ガーランド (Garr) on the 機械浜 (Steel Beach).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "アングラ",
+      "ペコロス",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-angler"
   },
   {
     "id": "bof3-boss-ammonite",
@@ -8638,7 +9567,38 @@
       "Peco",
       "Garr"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-ammonite"
+  },
+  {
+    "id": "bof3-botaoka-boss-ammonite",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31425",
+    "title": "Two アンモナイカ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-IeDL9U1EYcgM8T67qXs0NJZV.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).",
+    "caption": "Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "アンモナイカ",
+      "ニーナ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-ammonite"
   },
   {
     "id": "bof3-boss-elder",
@@ -8671,7 +9631,38 @@
       "Nina",
       "Momo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-elder"
+  },
+  {
+    "id": "bof3-botaoka-boss-elder",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31425",
+    "title": "エルダードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-ICe7FDuBUQazcOHwxPSoyhT9.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.",
+    "caption": "エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "エルダードラゴン",
+      "ニーナ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-elder"
   },
   {
     "id": "bof3-boss-manmo",
@@ -8704,7 +9695,38 @@
       "Rei",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-manmo"
+  },
+  {
+    "id": "bof3-botaoka-boss-manmo",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31425",
+    "title": "マンモ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-ASUYgIa5v2pnGzusbKrRfiWC.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "マンモ (Manmo) fights Ryu, ニーナ (Nina) and モモ (Momo) in the 死せる砂漠 (Desert of Death).",
+    "caption": "マンモ (Manmo) fights Ryu, ニーナ (Nina) and モモ (Momo) in the 死せる砂漠 (Desert of Death).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "マンモ",
+      "ニーナ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-manmo"
   },
   {
     "id": "bof3-boss-chimera",
@@ -8738,7 +9760,38 @@
       "Rei",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-chimera"
+  },
+  {
+    "id": "bof3-botaoka-boss-chimera",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31426",
+    "title": "ヘテロキメラ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-z5XH7PIh4oZtEWATK3NQcfi6.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ヘテロキメラ (Chimera) fights Ryu, モモ (Momo) and ニーナ (Nina) behind the broken glass in Myria Station.",
+    "caption": "ヘテロキメラ (Chimera) fights Ryu, モモ (Momo) and ニーナ (Nina) behind the broken glass in Myria Station.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ヘテロキメラ",
+      "モモ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-chimera"
   },
   {
     "id": "bof3-boss-arwan",
@@ -8769,7 +9822,36 @@
       "Ryu's dream",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-arwan"
+  },
+  {
+    "id": "bof3-botaoka-boss-arwan",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31426",
+    "title": "ヘルライダー",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827553-LchD76wOCtFZTXi8gzByGm41.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ヘルライダー (Arwan) meets Ryu alone in his dream.",
+    "caption": "ヘルライダー (Arwan) meets Ryu alone in his dream.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ヘルライダー"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-arwan"
   },
   {
     "id": "bof3-boss-dragon-lord",
@@ -8804,7 +9886,39 @@
       "Rei",
       "Peco"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-dragon-lord"
+  },
+  {
+    "id": "bof3-botaoka-boss-dragon-lord",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31426",
+    "title": "ドラゴンロード",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827553-5wjJUPBvHKduAqry8ZRkL1za.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ティーポ (Teepo) has turned into the ドラゴンロード (Dragon Lord) in Eden and faces モモ (Momo), Ryu and ニーナ (Nina).",
+    "caption": "ティーポ (Teepo) has turned into the ドラゴンロード (Dragon Lord) in Eden and faces モモ (Momo), Ryu and ニーナ (Nina).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ドラゴンロード",
+      "ティーポ",
+      "モモ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-dragon-lord"
   },
   {
     "id": "bof3-boss-berserker",

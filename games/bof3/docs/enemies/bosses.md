@@ -2,7 +2,7 @@
 
 This page lists the bosses of Breath of Fire III in story order, with the place of each fight. English names, places, items and skills follow SLTE's [illustrated walkthrough](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-1.html) at ArrPeeGeeZ. HP, EXP and zenny are from [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/bosses/), which says its data came mostly from mining the game's files. Japanese names and tactics are from GAME大宝庫, its [boss data](https://game.daihouko.com/bof/3/bof3.boss.htm) and its walkthrough for [childhood](https://game.daihouko.com/bof/3/bof3.cya-to1.htm) and [adulthood](https://game.daihouko.com/bof/3/bof3.cya-to2.htm). They were matched by the place of each fight. Nothing was tested in the game.
 
-An empty cell means that the sources give nothing. A skill in the Learn column can be learned with Examine.
+An empty cell means that the sources give nothing. A skill in the Learn column can be learned with Examine. The Japanese pictures are from the play diary of ぼたおか, who named Ryu オボカタ.
 
 ## [31421] Mt. Glaus and McNeil Manor
 
@@ -14,6 +14,14 @@ An empty cell means that the sources give nothing. A skill in the Learn column c
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html).
 <!-- /illustration:bof3-boss-nue-cabin -->
 
+<!-- illustration:bof3-botaoka-boss-nue-cabin -->
+![レイ (Rei), Ryu and ティーポ (Teepo) fight the ぬえ (Nue) outside the cabin on グラウス山 (Mt. Glaus).](https://assets.st-note.com/img/1770534543-15r4KvHDoZf9acpYSONLVFnC.png?width=1200)
+
+*レイ (Rei), Ryu and ティーポ (Teepo) fight the ぬえ (Nue) outside the cabin on グラウス山 (Mt. Glaus).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-nue-cabin -->
+
 <!-- illustration:bof3-boss-nue-cave -->
 ![Nue, wounded and bleeding, fights Ryu, Teepo and Rei in its cave at Mt. Glaus.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhChyi7AjNo6mA5mYJjHQhNXoxktR2jWAA7_eXDIqN5FIWAa1ODBUjNbSTMDAiiuKVBcMiWj83zABlUyEQoehiPW_3QxCH00yAx2PsRkaQPi5DDBdy4o4tAfhnPKRfEX7A8xukLS-KO81VUGUjfN9HnlrOr95XQ9FtKXfzVLIFfYFOW8qGhofdgx6r1/s1440/ULES00193_00089.jpg)
 
@@ -21,6 +29,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html).
 <!-- /illustration:bof3-boss-nue-cave -->
+
+<!-- illustration:bof3-botaoka-boss-nue-cave -->
+![The wounded ぬえ (Nue) fights Ryu and ティーポ (Teepo) in its cave at グラウス山 (Mt. Glaus). レイ (Rei) is down.](https://assets.st-note.com/img/1770534543-YygLwT3zkiuC9eV8GRU2IPcd.png?width=1200)
+
+*The wounded ぬえ (Nue) fights Ryu and ティーポ (Teepo) in its cave at グラウス山 (Mt. Glaus). レイ (Rei) is down.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-nue-cave -->
 
 <!-- illustration:bof3-boss-pooch -->
 ![Pooch, the guard dog, blocks the way of Rei, Teepo and Ryu in the grounds of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfmNufpKE8b8TAdOVIyoVK3WrWqF7HzLBiQqZvVcXrDuPVCeMWlXYW6Lgf1_XGEt6e_-u7WlfX-6aAhl5VMzZ-pbpTzOTGNmwOY7Lrcu1dUSb4gPLw5cUjW2qiHeqbZjZJgd4HyjLJqT6AcpqcVLlPjz4-pxTBajPsnyZbJ57PorWOXb80ZaDul0g_/s1440/ULES00193_00128.jpg)
@@ -30,6 +46,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-6.html).
 <!-- /illustration:bof3-boss-pooch -->
 
+<!-- illustration:bof3-botaoka-boss-pooch -->
+![ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor).](https://assets.st-note.com/img/1770534543-mZdepnGPSalti6f3VO2wqTgY.png?width=1200)
+
+*ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-pooch -->
+
 <!-- illustration:bof3-boss-rocky -->
 ![Rocky, a giant chicken, fights Ryu, Teepo and Rei in the chicken coop of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd12lmWSQJoU0FN2vwDve7sqGmw2WpFo7JMuAqPLLce-Ffcdd-vgyrobDBfuW_wcBiXTfdoZHwnabMAjuvekHbve0dj_HqngsOWDZ71IYZNfAMt9J2MGIc0wMxxbIG4iJvhxEM3aoJagWKYAhy8_B9EBnyTufYWnFZgMys34kSTL6SXO1t78KvOdMM/s1440/ULES00193_00132.jpg)
 
@@ -38,6 +62,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-6.html).
 <!-- /illustration:bof3-boss-rocky -->
 
+<!-- illustration:bof3-botaoka-boss-rocky -->
+![ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.](https://assets.st-note.com/img/1770534543-e6Z7cWRJrmuvyq81CMK2aNBU.png?width=1200)
+
+*ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-rocky -->
+
 <!-- illustration:bof3-boss-torast -->
 ![Torast, a ghost of the McNeil family, fights Teepo and Ryu in McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijXYnLaoWVxyoQ5XOI2klyTkdfCq9wep2Lfn3UkMQFTZ3C2C9JkwS__RwzA4xjcZz_L_F7EG5IVf4BNva784zrf068KSW55_Tk3Al10S6gEjyN6oVpqnVGHfrPFUyY3NALWRUxorGcc0rz0WpSGKTpejx2hC0j6bhuSQjXEvsRJkgQEuo8t2J9D9Wv/s1440/ULES00193_00139.jpg)
 
@@ -45,6 +77,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
 <!-- /illustration:bof3-boss-torast -->
+
+<!-- illustration:bof3-botaoka-boss-torast -->
+![トラスト (Torast), a ghost of the McNeil family, fights Ryu and ティーポ (Teepo) in マクニール邸 (McNeil Manor).](https://assets.st-note.com/img/1770534543-qL9oQrevKklTYpgxIOtX3j7E.png?width=1200)
+
+*トラスト (Torast), a ghost of the McNeil family, fights Ryu and ティーポ (Teepo) in マクニール邸 (McNeil Manor).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-torast -->
 
 <!-- illustration:bof3-boss-kassen -->
 ![Kassen, a ghost of the McNeil family, fights Teepo and Ryu on the balcony of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1TLXnUXLWiZFgfQ4hniY2cYA7yk3QnFathI5XVpj4kESME6gN9w816Eb3UEOGjIeTkhd6GIZ8Z1izHM3-P47U1qubrA1lbcKGH0YFSKUpD_4uG9XBnnaLZ_Po0-jgPJm66eCZ1CEwqmduu0ZdLH4t2oQoyRu-kWaH3CIipFk7HYqrXvev0Jt-PMQF/s1440/ULES00193_00143.jpg)
@@ -78,6 +118,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
 <!-- /illustration:bof3-boss-amalgam -->
 
+<!-- illustration:bof3-botaoka-boss-amalgam -->
+![コンガーマリト (Amalgam) appears beside マクニール (McNeil) before Ryu, ティーポ (Teepo) and レイ (Rei). The text says: See! This is the power of a great family!](https://assets.st-note.com/img/1770534543-C0EGzaRmY7ASLP25dOf8bpKk.png?width=1200)
+
+*コンガーマリト (Amalgam) appears beside マクニール (McNeil) before Ryu, ティーポ (Teepo) and レイ (Rei). The text says: See! This is the power of a great family!*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-amalgam -->
+
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nue (ぬえ) | Cabin on Mt. Glaus | 140 | 95 | 20 | Power Food |  |  | [part 4](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html) |
@@ -102,6 +150,14 @@ SLTE writes that the Magic Shards of Torast, Kassen, Galtel and Doksen cannot be
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-8.html).
 <!-- /illustration:bof3-boss-balio-sunder-woods -->
 
+<!-- illustration:bof3-botaoka-boss-balio-sunder-woods -->
+![バリオ and サント (Balio and Sunder), the horse brothers, fight レイ (Rei), ティーポ (Teepo) and Ryu in シーダの森 (Cedar Woods).](https://assets.st-note.com/img/1770534543-7qHShFsr3lvnoDTW0YBmNMgI.png?width=1200)
+
+*バリオ and サント (Balio and Sunder), the horse brothers, fight レイ (Rei), ティーポ (Teepo) and Ryu in シーダの森 (Cedar Woods).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-balio-sunder-woods -->
+
 <!-- illustration:bof3-boss-balio-sunder-wyndia -->
 ![Ryu fights Balio and Sunder alone in the dungeon of Wyndia Castle. Nina lies unconscious behind them.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWCrujsslWK9v7Er_Ps3jQvxVQrl93pEca-pw2tp6DLH5N7PUgFK_9slXEAvL4NkX43O_ls5_KQ496lGSYlUhXm9auGnuGdDdeqUle2WZewcgDugmD4Q7SGv6XPFDlZ6AebTaNl1o5XPDg_85QNpEVdhYxMR5PitVjnKqp7dRXQJrDVdbSQc1ulmm8/s1440/ULES00193_00210.jpg)
 
@@ -109,6 +165,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-10.html).
 <!-- /illustration:bof3-boss-balio-sunder-wyndia -->
+
+<!-- illustration:bof3-botaoka-boss-balio-sunder-wyndia -->
+![Ryu fights バリオ and サント (Balio and Sunder) alone in the dungeon of the castle of ウインディア (Wyndia). ニーナ (Nina) is behind them, and her name is listed with theirs.](https://assets.st-note.com/img/1770534544-PcM4BvDgAGLRhqECp6QyuVt3.png?width=1200)
+
+*Ryu fights バリオ and サント (Balio and Sunder) alone in the dungeon of the castle of ウインディア (Wyndia). ニーナ (Nina) is behind them, and her name is listed with theirs.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-balio-sunder-wyndia -->
 
 <!-- illustration:bof3-boss-mutant -->
 ![Mutant, a plant creature, fights Ryu as a dragon, Nina and Momo in the Dump.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbsAsiSYLpCeSujbD1Y6a29kRjHHmNKDaoSRUyypA7O5LcnPydGRfEOZaXie_jIBfaDZyagbBiV_q0XXaSzMZKoiLnIKOtu0j84H8qYN6OMFtkuj4KqGnsksFxks__UCFNeyuRNWIdOHpw81wu5JcyoCyugVMFVmQCDqmoZOvyugiyuOqvyAUhxlnH/s1440/ULES00193_00329.jpg)
@@ -118,6 +182,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-15.html).
 <!-- /illustration:bof3-boss-mutant -->
 
+<!-- illustration:bof3-botaoka-boss-mutant -->
+![ミュートプラント (Mutant) fights Ryu as a dragon, ニーナ (Nina) and モモ (Momo) in the ゴミ捨て場 (Dump).](https://assets.st-note.com/img/1770534544-2lwS9XDcPMmLNJtfbCAjxOzy.png?width=1200)
+
+*ミュートプラント (Mutant) fights Ryu as a dragon, ニーナ (Nina) and モモ (Momo) in the ゴミ捨て場 (Dump).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-mutant -->
+
 <!-- illustration:bof3-boss-claw -->
 ![Claw of Team Patrio faces Nina over the lava in the Hall of Fire in Genmel. Each fighter stands on a platform held up by a Dodai.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dwomYs62jwnrI0hyIVym06ddcSZnj4Bzfabr9WWMaAVqNkpDunf2zjpheWDN2DpjocHo7IBIESMVpL-7_BR_pG7Im1nI_-LAQsil6Y0-Bg_XEFzDYP8cVh7VUhOKnCv4fGNTQTZNRcSJV34VZyh2qqkO2qp6539R2YdPiDtHPgY3sHhv0giPypgu/s1440/ULES00193_00352.jpg)
 
@@ -125,6 +197,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
 <!-- /illustration:bof3-boss-claw -->
+
+<!-- illustration:bof3-botaoka-boss-claw -->
+![クロー (Claw) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel). Two ドダイ (Dodai) hold up the platforms.](https://assets.st-note.com/img/1770534545-T3dWzyZhIi450QVq8CevYpHa.png?width=1200)
+
+*クロー (Claw) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel). Two ドダイ (Dodai) hold up the platforms.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-claw -->
 
 <!-- illustration:bof3-boss-cawer -->
 ![Cawer of Team Patrio faces Nina over the lava in the Hall of Fire in Genmel.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWAGh0uyTphniT2Ym-8gha5jFAEhJtlLZBbFbb3b9mHJHEHDcSRVEvg-mLQuZxx_ahYeEnqVJfCRuYkvNzTzwVgWcQy2LCZaeY5KwuJLOcg31t3TOhN3qMC-HDNO0WPdD4UqnAf-bwle0AeYBSDP-bpthl_MT0RuDk1efhzdKmCXbL9Zu6UAe0z5W-/s1440/ULES00193_00353.jpg)
@@ -134,6 +214,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
 <!-- /illustration:bof3-boss-cawer -->
 
+<!-- illustration:bof3-botaoka-boss-cawer -->
+![カウワー (Cawer) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).](https://assets.st-note.com/img/1770534545-V3B9aO0zc6x4lZiEU8wbRqhd.png?width=1200)
+
+*カウワー (Cawer) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-cawer -->
+
 <!-- illustration:bof3-boss-patrio -->
 ![Patrio, the leader of his team, faces Nina over the lava in the Hall of Fire in Genmel.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqSA7jf6DpaqAzMdTNczHd-Kn2qZSY0sTIxTExhMWAzALIxBRm3xpURM6nB9F7xg0Sdol1dFAI4mDHIV6BeQt3Z0fRs1Oc7D6JMZQwjSfcuhnG9eEyQ840foR6Vg3pvt6c-WPfCFj1gz6oj9yVh6HKsZfQrUJvx1OQioGtd12qWvaK3F_e94x_B2zU/s1440/ULES00193_00354.jpg)
 
@@ -141,6 +229,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
 <!-- /illustration:bof3-boss-patrio -->
+
+<!-- illustration:bof3-botaoka-boss-patrio -->
+![パトリオ (Patrio) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).](https://assets.st-note.com/img/1770534545-9WbwGj3rp1Nk6v0fu8CIK7U4.png?width=1200)
+
+*パトリオ (Patrio) faces Ryu over the lava in the Hall of Fire in 闘都 (Genmel).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-patrio -->
 
 <!-- illustration:bof3-boss-emitai -->
 ![Emitai stands behind his two Golems in the Null Magic Hall in Genmel, across from Nina, Momo and Ryu.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrvAPJmIUR94MTWWwJN3JJ72Huc1gQLx955ezFYkQaI4gNr7sjGRRbZzYQJKwHya624q5GaElZdw-WsKdZ5dnl2-6soI3QfRGGue-Cf7I5clyOBP8avlH7EH4l5GmThqI-stKAlNexnn3U9oXdMXhsVzpCKWzZOqyIJoK4i0RILR2x4wTtd-cnaSlZ/s1440/ULES00193_00362.jpg)
@@ -150,6 +246,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
 <!-- /illustration:bof3-boss-emitai -->
 
+<!-- illustration:bof3-botaoka-boss-emitai -->
+![エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.](https://assets.st-note.com/img/1770534545-FT6zSnXKd1O0G5qD2Cvh8LPm.png?width=1200)
+
+*エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-emitai -->
+
 <!-- illustration:bof3-boss-garr-arena -->
 ![Garr fights Ryu, who has turned into a dragon, in the last match of the Contest of Champions in Genmel.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDLMbKDPvVusc7oIX3_LblC5FO2N95hW_7WivvzZtaaWIN_CAzS4dZwp-_ETZBNVtR-q4YTDX79j2EJmAJ-sRxFMnLEz65bfMODeCVrQFiuH377qYcg62PF6qzCvc4HCUnpJWPZYgPxBlKSqANPOZPoum07Fd4gcMEt3x2-DKYpH-MhSr_wMz-6EHF/s1440/ULES00193_00369.jpg)
 
@@ -157,6 +261,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
 <!-- /illustration:bof3-boss-garr-arena -->
+
+<!-- illustration:bof3-botaoka-boss-garr-arena -->
+![ガーランド (Garr) faces Ryu in the last match of the Contest of Champions in 闘都 (Genmel), with the host between them.](https://assets.st-note.com/img/1770534545-tkfw0D1InvKG49SHOZAMBJy8.png?width=1200)
+
+*ガーランド (Garr) faces Ryu in the last match of the Contest of Champions in 闘都 (Genmel), with the host between them.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-garr-arena -->
 
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,6 +298,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
 <!-- /illustration:bof3-boss-stallion -->
 
+<!-- illustration:bof3-botaoka-boss-stallion -->
+![スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース渓谷 (Maekyss Gorge). ガーランド is down.](https://assets.st-note.com/img/1770534545-xsfciNdMIZRTHeAvCoBzlOb1.png?width=1200)
+
+*スタリオン (Stallion) hits ガーランド (Garr), Ryu and ニーナ (Nina) with rays of light at メーカース渓谷 (Maekyss Gorge). ガーランド is down.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-stallion -->
+
 <!-- illustration:bof3-boss-zig -->
 ![Beyd faces Zig in Rhapala while Shadis watches. Ryu, Momo and Garr can help Beyd when Zig is not looking.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDzwtMh_2LCT7bl4t9QQ-hK2808Punp00j5yQab1wqbTS-Uw_OcxrfGM5aI2lJgwLABgwdqojVYacc6sETeksccoow0immXKn6TOjPRqw79hItvmkTgvt7KQCo_EXb7F17DMhlnsbXDzoEIUmj6idfbU9K1--uH3VAriw5xbGgH7GVYD81_5DoHo4L/s1440/ULES00193_00441.jpg)
 
@@ -193,6 +313,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-18.html).
 <!-- /illustration:bof3-boss-zig -->
+
+<!-- illustration:bof3-botaoka-boss-zig -->
+![ベイト (Beyd), with the sword, faces ジグ (Zig) in the striped shirt in ラパラ (Rhapala), and a hit does 0 damage. Shadis watches from the back. Ryu, ペコロス (Peco) and モモ (Momo) stand in front.](https://assets.st-note.com/img/1770534546-adt1Mec59syxDf7KXb8g0vCB.png?width=1200)
+
+*ベイト (Beyd), with the sword, faces ジグ (Zig) in the striped shirt in ラパラ (Rhapala), and a hit does 0 damage. Shadis watches from the back. Ryu, ペコロス (Peco) and モモ (Momo) stand in front.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-boss-zig -->
 
 <!-- illustration:bof3-boss-gazer -->
 ![Gazer blocks the way of Ryu, Nina and Momo in the Lighthouse.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDfIbWcQfLtpgVSpmXXvbxGKnLE97BAvLwxnD-8bCRP29EJMc9S8tXnIeUJ_8vvzs_AmFy8oESSg8guFVm6uhYZreo-2fFELLDsJ3QcO_F15oMckmJLhoYcpTN1BTq6wfJFRy8iMnpvGCAu27FfcIQiERaciKqqGB-GF68_RUnkRBu70UfT7jabj-e/s1440/ULES00193_00462.jpg)
@@ -202,6 +330,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html).
 <!-- /illustration:bof3-boss-gazer -->
 
+<!-- illustration:bof3-botaoka-boss-gazer -->
+![ゲイザー (Gazer) blocks the way of Ryu, ガーランド (Garr) and ニーナ (Nina) in the 灯台 (Lighthouse).](https://assets.st-note.com/img/1771827549-bx8Kt2gEHiMWeLzr19aXv5Uf.png?width=1200)
+
+*ゲイザー (Gazer) blocks the way of Ryu, ガーランド (Garr) and ニーナ (Nina) in the 灯台 (Lighthouse).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-gazer -->
+
 <!-- illustration:bof3-boss-dolphin -->
 ![Dolphin comes up to the shore of the faerie village to fight Ryu, Momo and Nina.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9CDLXERlvBb9vCF_VaETygtphY0rxg8SGzbT2Xonl_eoFCqYK_yEVy2yvJNYQVpvjz7R5um-nEhz17yxqlVaS30oCnAdMCvBIC-WNbMjKL8hYWyJRhacPHWbxJSaYEetr4XOzyO8IlR_kXjm5e_6MnXxlewdzgRk70caeNNb9sHsq3H9CSXNDLI95/s1440/ULES00193_00476.jpg)
 
@@ -209,6 +345,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html).
 <!-- /illustration:bof3-boss-dolphin -->
+
+<!-- illustration:bof3-botaoka-boss-dolphin -->
+![かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).](https://assets.st-note.com/img/1771827549-tvHVspS4yDOlXC1amcbxUj7P.png?width=1200)
+
+*かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-dolphin -->
 
 <!-- illustration:bof3-boss-gisshan -->
 ![Gisshan stands on the path between Charyb and Scylla in the lava of Mt. Zublo, facing Garr, Ryu and Momo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCzXQneoXW0v6lI-1fJl80RlqpWTEINwyiTcedfa_RyapUYYVU5mAbiflZf8B6Sh2b5pBmoYwVXzAdprAH2Z-qAdSFlFtvsoWxfZdxHsM4-vvwObJ1gRG8ffpacaky3YYm-p7dKBfj0yV6rkvyI0OlTT6BgE9J4VAJVtXEw07iNBsRKe-hj5NikSx8/s1440/ULES00193_00493.jpg)
@@ -218,6 +362,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-20.html).
 <!-- /illustration:bof3-boss-gisshan -->
 
+<!-- illustration:bof3-botaoka-boss-gisshan -->
+![The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.](https://assets.st-note.com/img/1771827549-ISQFspBUJkR6yXOM3P4K7qbf.png?width=1200)
+
+*The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-gisshan -->
+
 <!-- illustration:bof3-boss-garr-tower -->
 ![Garr attacks Ryu, who has turned into a dragon, beside the stone monuments under Angel Tower.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt5PagXVwyBCxIE27RN2KhAS4sXlEsixBJhPcVEISw3OWzjHgia-EASuf4I_ixGbduXLKDw2Rb-gkTeIjH72QK-hp8y8d1jfYREPfWJpV7VOWSw-MVeufWElA7GZ6smm5OZRkplLD_HAaQvfXiWEMxDjLUmE4HdcMX3X0BVqLDzB_NZNZPD5JeJKxj/s1440/ULES00193_00523.jpg)
 
@@ -225,6 +377,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-22.html).
 <!-- /illustration:bof3-boss-garr-tower -->
+
+<!-- illustration:bof3-botaoka-boss-garr-tower -->
+![ガーランド (Garr) turns on Ryu beside a stone monument under 天使の塔 (Angel Tower). He says that Ryu is probably the last of the dragon clan.](https://assets.st-note.com/img/1771827549-9vFqywiD6UpB21YbCXTZrsax.png?width=1200)
+
+*ガーランド (Garr) turns on Ryu beside a stone monument under 天使の塔 (Angel Tower). He says that Ryu is probably the last of the dragon clan.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-garr-tower -->
 
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,6 +410,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-23.html).
 <!-- /illustration:bof3-boss-dragon-zombie -->
 
+<!-- illustration:bof3-botaoka-boss-dragon-zombie -->
+![ドラゴンゾンビ (Dragon Zombie) fights Ryu and ガーランド (Garr) beside the rails in ダウナ鉱山 (Dauna Mine).](https://assets.st-note.com/img/1771827549-LjilpSCJnP8qDwEa7b2yMdWv.png?width=1200)
+
+*ドラゴンゾンビ (Dragon Zombie) fights Ryu and ガーランド (Garr) beside the rails in ダウナ鉱山 (Dauna Mine).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-dragon-zombie -->
+
 <!-- illustration:bof3-boss-weretiger -->
 ![The Weretiger stands before Ryu and Garr on Ogre Road.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKlaBOOYtjjlClWA57yxraHSk41Bv7iBCoN-HRyDVPRJA8tuqxIHhgxfY1cNm-hMAY9R6fefT397wWQgQJH7NPGZiDKixSSfNxW2BnWYR2NSfEJmbge3xj3C6D0EWWNgsIInpj3mZQtGoqop-ZshIW7HCkuuFt19o-bz9jOyE6Ray1JijhtVjGHZj4/s1440/ULES00193_00572.jpg)
 
@@ -257,6 +425,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-24.html).
 <!-- /illustration:bof3-boss-weretiger -->
+
+<!-- illustration:bof3-botaoka-boss-weretiger -->
+![The ワータイガー (Weretiger) stands before Ryu and ガーランド (Garr) on オウガー街道 (Ogre Road). ガーランド asks if this is the monster.](https://assets.st-note.com/img/1771827549-8lNeDjiBhrpvC9Z5Ygx7u1M6.png?width=1200)
+
+*The ワータイガー (Weretiger) stands before Ryu and ガーランド (Garr) on オウガー街道 (Ogre Road). ガーランド asks if this is the monster.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-weretiger -->
 
 <!-- illustration:bof3-boss-mikba -->
 ![Mikba, the boss of Syn City, shows his true form to Nina and Ryu at the Checkpoint. Rei lies beside them.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsROUz6QVEkkKqtVG7c6NQQviH8kRiCKuPL-5-HTAnZpz7O9KtaJTXy44v_VsgpL14ERbS6IbjwpH9AAsVV_7oNCbQrU2ev2s2Bd4XNA3aiyXceCHt99D8e4SuK7mMHsz25cZHHbItqCUslivdGJc-bx8M8_PUZtObjY6W_fs8X6aIEvH1-XHhJz6-/s1440/ULES00193_00600.jpg)
@@ -266,6 +442,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-25.html).
 <!-- /illustration:bof3-boss-mikba -->
 
+<!-- illustration:bof3-botaoka-boss-mikba -->
+![ミクバ (Mikba) has beaten ガーランド (Garr), Ryu and レイ (Rei) at the 関所 (Checkpoint). The screen darkens, and the text says that the party has been wiped out.](https://assets.st-note.com/img/1771827550-3XMnRjZ2gCUztL7IaHbvK1Fm.png?width=1200)
+
+*ミクバ (Mikba) has beaten ガーランド (Garr), Ryu and レイ (Rei) at the 関所 (Checkpoint). The screen darkens, and the text says that the party has been wiped out.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-mikba -->
+
 <!-- illustration:bof3-boss-huge-slug -->
 ![Huge Slug crawls out of the floor in the Plant before Rei, Ryu and Momo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiankYZMWfHvujbExRhYlTiRXXVpUvZoq_KU8_88UB_ArJckPmmgnbEBMdUdgFPMd4-ODezNa-iDlD3BLybBXAtdxNwrku3iPxkH8bmT191WtLvK6mjMJL4igBokT4ig2F3VZ5SLNaV3OYRahSg_WhTZsHtkoVyxdtdsahmbNF72rB_5s_x2EyAVxCk/s1440/ULES00193_00639.jpg)
 
@@ -273,6 +457,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-27.html).
 <!-- /illustration:bof3-boss-huge-slug -->
+
+<!-- illustration:bof3-botaoka-boss-huge-slug -->
+![おばけなめくじ (Huge Slug) fights Ryu as a dragon on two legs, ペコロス (Peco) and モモ (Momo) in the プラント (Plant).](https://assets.st-note.com/img/1771827550-ae4CmidWq7LV9u8f0vbtNQEn.png?width=1200)
+
+*おばけなめくじ (Huge Slug) fights Ryu as a dragon on two legs, ペコロス (Peco) and モモ (Momo) in the プラント (Plant).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-huge-slug -->
 
 <!-- illustration:bof3-boss-shroom -->
 ![Shroom, with a cap like a brain, fights Rei, Ryu and Momo in the Plant.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrh3n38uvoqGa10r06o0NXL2mWbVAAvutow_aUIQbteqZDBHFlqPQgw3XzDELWU6GOsipAs_LVlx5qXfAZpSwuj8mZKyRhy6skw5De5Jpv0cuYz2-ZtqVVMZ8EHnoHpyr4CkCho0N3-9Y__tWd_A2jxlniG2E0pcC5MX6fQhrSzds3Qn90l3jzHiKe/s1440/ULES00193_00649.jpg)
@@ -282,6 +474,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-27.html).
 <!-- /illustration:bof3-boss-shroom -->
 
+<!-- illustration:bof3-botaoka-boss-shroom -->
+![キノコルゲ (Shroom) fights Ryu as a dragon on two legs in the プラント (Plant). ペコロス (Peco) and モモ (Momo) are down.](https://assets.st-note.com/img/1771827550-ms7qPUd8LDIovhCZliJu312p.png?width=1200)
+
+*キノコルゲ (Shroom) fights Ryu as a dragon on two legs in the プラント (Plant). ペコロス (Peco) and モモ (Momo) are down.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-shroom -->
+
 <!-- illustration:bof3-boss-gaist -->
 ![Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgILDmvekhOfB_xK4XET4n38kHeMeBHytos0SpiQyvC5wm0qW19gvg6OzYJwzUyOdOOgicvjtODCGdSTqyzKk5gWYPS4aQVoGmuXrx43GvaBWTsZF8cf8pNqukSdadGHyspFbJPJGLJeEoxLhM7amRgmW1HbSCov0RH6GiBhUPJoz6WUOU8O3FTq3VH/s1440/ULES00193_00695.jpg)
 
@@ -289,6 +489,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html).
 <!-- /illustration:bof3-boss-gaist -->
+
+<!-- illustration:bof3-botaoka-boss-gaist -->
+![ガイスト (Gaist) tests Ryu alone between two torches in クリフ (Cliff).](https://assets.st-note.com/img/1771827551-Dm5u7PfJdBKGWw6ILe3yxsa4.png?width=1200)
+
+*ガイスト (Gaist) tests Ryu alone between two torches in クリフ (Cliff).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-gaist -->
 
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -314,6 +522,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-30.html).
 <!-- /illustration:bof3-boss-angler -->
 
+<!-- illustration:bof3-botaoka-boss-angler -->
+![アングラ (Angler) fights Ryu, ペコロス (Peco) and ガーランド (Garr) on the 機械浜 (Steel Beach).](https://assets.st-note.com/img/1771827551-CL1kx7AEi3r4Zt58NDUsaYpv.png?width=1200)
+
+*アングラ (Angler) fights Ryu, ペコロス (Peco) and ガーランド (Garr) on the 機械浜 (Steel Beach).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-angler -->
+
 <!-- illustration:bof3-boss-ammonite -->
 ![Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggwcCt3Gc2ooy8dhoCE1Twqi-pLraECXPTQd8wSKsuYlAsDWnaJbTXhgp8RdWzTDQm4VJccBEG_rAonsO1ftPXUPWPMqmXqXmPN96ATEymNfsKVGUkLuWOrypFIiAmvdgU6rIr-IEHmtlnYbFdIbrHVVsUWldTXRC6HLBuK6Gryy7vIuN_sjBitOJC/s1440/ULES00193_00790.jpg)
 
@@ -321,6 +537,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-32.html).
 <!-- /illustration:bof3-boss-ammonite -->
+
+<!-- illustration:bof3-botaoka-boss-ammonite -->
+![Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).](https://assets.st-note.com/img/1771827551-IeDL9U1EYcgM8T67qXs0NJZV.png?width=1200)
+
+*Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-ammonite -->
 
 <!-- illustration:bof3-boss-elder -->
 ![The elder of Dragnier has turned into a dragon and tests Ryu, Nina and Momo under the village.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCTq4cQcevrE15SEp5gU_cNxF0vvA7Te86R5BwQH3yVrt_TyuRTOjGxDfh8BHWcQYirhu9ttsIXwkMl9hjS-32i2fpWG7fDX5BNVsBtgn3YbXF2v2ZKMOGOXZoSJAvP249CcE0VZKRk8u06HtPXTKUV9OWcmZ2TLNJ5QzvYiISWLp4Ei9tEYGVxNS_/s1440/ULES00193_00857.jpg)
@@ -330,6 +554,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-36.html).
 <!-- /illustration:bof3-boss-elder -->
 
+<!-- illustration:bof3-botaoka-boss-elder -->
+![エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.](https://assets.st-note.com/img/1771827552-ICe7FDuBUQazcOHwxPSoyhT9.png?width=1200)
+
+*エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-elder -->
+
 <!-- illustration:bof3-boss-manmo -->
 ![Manmo blocks the way of Ryu, Rei and Nina in the Desert of Death.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibwGTgOagalTd2EznXAu4dJLUux5MoygCHzu_j0SqcsqTXRoD-VvgBpixxwgl5d42az6bVQODII3RsZxoODpTrHS8rM9GVQJ89cpViR2mLoINgcIY5-0LPbaQTwqhGhJ_ISF7BYP8uQH_rRrY1OAMfSw1m7QTXrFbVYm9e4nO8yE4mlVtsIyXqFO0b/s1440/ULES00193_00886.jpg)
 
@@ -337,6 +569,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-38.html).
 <!-- /illustration:bof3-boss-manmo -->
+
+<!-- illustration:bof3-botaoka-boss-manmo -->
+![マンモ (Manmo) fights Ryu, ニーナ (Nina) and モモ (Momo) in the 死せる砂漠 (Desert of Death).](https://assets.st-note.com/img/1771827552-ASUYgIa5v2pnGzusbKrRfiWC.png?width=1200)
+
+*マンモ (Manmo) fights Ryu, ニーナ (Nina) and モモ (Momo) in the 死せる砂漠 (Desert of Death).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-manmo -->
 
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -358,6 +598,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html).
 <!-- /illustration:bof3-boss-chimera -->
 
+<!-- illustration:bof3-botaoka-boss-chimera -->
+![ヘテロキメラ (Chimera) fights Ryu, モモ (Momo) and ニーナ (Nina) behind the broken glass in Myria Station.](https://assets.st-note.com/img/1771827552-z5XH7PIh4oZtEWATK3NQcfi6.png?width=1200)
+
+*ヘテロキメラ (Chimera) fights Ryu, モモ (Momo) and ニーナ (Nina) behind the broken glass in Myria Station.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-chimera -->
+
 <!-- illustration:bof3-boss-arwan -->
 ![Arwan, a skeleton on a two-headed beast, meets Ryu alone in his dream.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrOiMLWcgTHjeNTQVvwiOzjV5nfTCEIS8WDrjEY-wKAi7oaQwTbzm9AfVRqWZCMsEeb-ImTFmcf8tFCykZSD5KuZmLi57rMMzrkXqvNPYTC1DRHWelXqjeNKMA87wB1YjS-_hiuH1NeNUPGtmA-eJFRAFLxfZ2URok0ADGfb5HfFrsYKRGCbXI-5Cz/s1440/ULES00193_00978.jpg)
 
@@ -365,6 +613,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html).
 <!-- /illustration:bof3-boss-arwan -->
+
+<!-- illustration:bof3-botaoka-boss-arwan -->
+![ヘルライダー (Arwan) meets Ryu alone in his dream.](https://assets.st-note.com/img/1771827553-LchD76wOCtFZTXi8gzByGm41.png?width=1200)
+
+*ヘルライダー (Arwan) meets Ryu alone in his dream.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-arwan -->
 
 <!-- illustration:bof3-boss-dragon-lord -->
 ![Teepo has turned into the Dragon Lord in Eden and faces Peco, Ryu and Rei.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZnIEnqX6-xdgE94q9p_XsOogGlgafQ56Mxw4s2vmAYCvyK20lkSUaq7X9bsMdRDfRZ8_zkOj55J628F1p_rsuph6TQzxAXIIhWZFrOai_0AqnqLuaNl7eyEqw80LVOguz6K-_3uhgd0ffTLol0-1qztTDq2ulTlQd85zBqPSX4HQnIdZrOxSkZOsI/s1440/ULES00193_00982.jpg)
@@ -374,11 +630,19 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html).
 <!-- /illustration:bof3-boss-dragon-lord -->
 
+<!-- illustration:bof3-botaoka-boss-dragon-lord -->
+![ティーポ (Teepo) has turned into the ドラゴンロード (Dragon Lord) in Eden and faces モモ (Momo), Ryu and ニーナ (Nina).](https://assets.st-note.com/img/1771827553-5wjJUPBvHKduAqry8ZRkL1za.png?width=1200)
+
+*ティーポ (Teepo) has turned into the ドラゴンロード (Dragon Lord) in Eden and faces モモ (Momo), Ryu and ニーナ (Nina).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-dragon-lord -->
+
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chimera | Myria Station | 7,500 | 9,000 | 2,000 | Firecracker | Icicle |  | [part 40](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html) |
-| Arwan | Ryu's dream | 2,250 | 5,000 | 0 |  |  |  | [part 41](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html) |
-| Dragon Lord | Eden, Myria Station | 13,000 | 15,000 | 3,000 | Dragon Blade | Dragon Armor | Triple Blow | [part 41](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html) |
+| Chimera (ヘテロキメラ) | Myria Station | 7,500 | 9,000 | 2,000 | Firecracker | Icicle |  | [part 40](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html) |
+| Arwan (ヘルライダー) | Ryu's dream | 2,250 | 5,000 | 0 |  |  |  | [part 41](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html) |
+| Dragon Lord (ドラゴンロード) | Eden, Myria Station | 13,000 | 15,000 | 3,000 | Dragon Blade | Dragon Armor | Triple Blow | [part 41](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html) |
 | Myria (ミリア) | Myria Station | 20,000 |  |  | Napalm |  |  | [part 42](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html) |
 
 - Chimera leaves Card Key B, and the Dragon Lord leaves Card Key A.

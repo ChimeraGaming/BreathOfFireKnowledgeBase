@@ -147,4 +147,16 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-poppo-rod5-find -->
 
+## [11381] The BrokenSD and Chun-Li
+
+The BrokenSD cannot be repaired, but it has a secret in the SNES version. If it is equipped during the fight with Tyr and the conditions for the Good Ending are met, Chun-Li turns up in Drogen at the end of the game. Novalia_Spirit found this in the code of the SNES version. Scintilla equipped it many times against Tyr in the GBA version, and Chun-Li never appeared. Source: [part 53](https://lparchive.org/Breath-of-Fire/Update%2053/) of Scintilla's playthrough, which spells the town Drogan.
+
+<!-- illustration:bof1-gif-chun-li-drogen -->
+![Chun-Li, at the lower left, kicks away at the rubble in Drogen at the end of the game. The picture moves.](https://lparchive.org/Breath-of-Fire/Update%2053/9-brokensd.gif)
+
+*Chun-Li, at the lower left, kicks away at the rubble in Drogen at the end of the game. The picture moves.*
+
+SNES version, shown in a playthrough. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2053/).
+<!-- /illustration:bof1-gif-chun-li-drogen -->
+
 [Weapon effects and attack consumers](../combat/attack-effects.md) | [Combat and rewards](../combat/index.md) | [Maps](../maps/index.md) | [Engine flags](../engine/index.md#10803) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)

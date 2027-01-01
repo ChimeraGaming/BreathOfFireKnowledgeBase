@@ -2,6 +2,13 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.42 - 2027-01-01
+
+- Added 33 Japanese pictures to the boss page of III, each paired with the English picture of the same boss.
+- Added the Japanese names of Chimera, Arwan and Dragon Lord, and corrected the spelling of キノコルゲ in an older caption.
+- Added the secret of the BrokenSD in I, with a moving picture of Chun-Li in Drogen.
+- Added the scene of Tiga and Claris in Evrai to the story page of II, with two moving pictures.
+
 ## 0.3.41 - 2027-01-01
 
 - Added 13 moving pictures of battles in V, with what each skill does.
