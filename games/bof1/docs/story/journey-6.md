@@ -1126,4 +1126,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 After that the people of 風の村 are well again. ニコル (Nicholie) goes off to mend the bridge, and ディース (Bleu) comes back to the party. [diary part 22](https://studiopoppo.jp/poppoblog/game-play/54871/), [playthrough part 29](https://lparchive.org/Breath-of-Fire/Update%2029/), [playthrough part 30](https://lparchive.org/Breath-of-Fire/Update%2030/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 7](journey-7.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

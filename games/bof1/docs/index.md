@@ -108,5 +108,6 @@ The first survey inspected project source, build files, save-layout tables and p
 | [The journey, part 4](story/journey-4.md) | The sea trip, Prima, Gant, Ox and the first fusion |
 | [The journey, part 5](story/journey-5.md) | The fort, Nabal Castle, Wisdon, Bleu and the defense of Prima |
 | [The journey, part 6](story/journey-6.md) | Camlon, Tunlan, Gust, the Lab of Cort and Nicholie |
+| [The journey, part 7](story/journey-7.md) | The bridge, Gramor, the princess of Tunlan and the dream of Mogu |
 
 [Search](search.md) | [Master index](master-index.md)

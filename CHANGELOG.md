@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.54 - 2027-01-01
+
+- Added the seventh part of the journey of I: the bridge, Gramor, the princess of Tunlan and the dream of Mogu.
+- Added 86 pictures to it, 43 scenes in Japanese and English each.
+
 ## 0.3.53 - 2027-01-01
 
 - Added the sixth part of the journey of I: Camlon, Tunlan, Gust, the laboratory of Cort, Nicholie and the frogs.
