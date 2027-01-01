@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.92 - 2027-01-01
+
+- IV now has pages with all 76 skills, all 30 fish with the fishing places, and all 68 pieces of body armor in Japanese and English, with 4 pictures of skills being learned.
+- The monster page of IV has 114 English names now, checked against the second half of the English list.
+
 ## 0.3.91 - 2027-01-01
 
 - IV now has a page with its ordinary monsters: experience, zenny, weak points, items, skills and places in Japanese, 93 English names and 43 pictures.

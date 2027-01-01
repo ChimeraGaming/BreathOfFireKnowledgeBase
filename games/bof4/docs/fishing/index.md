@@ -38,7 +38,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 ## [41703] Japanese fish data
 
-Sigre's table has 30 fish rows, six lure-family columns and eleven fishing-location columns. It separates average length, king size and highest points. Selected entries are:
+Sigre's table has 30 fish rows, six lure-family columns and eleven fishing-location columns. It separates average length, king size and highest points. All of them are on [All fish and fishing places](fish.md). Selected entries are:
 
 | Source name | Average | King size | Highest points |
 | --- | --- | --- | --- |

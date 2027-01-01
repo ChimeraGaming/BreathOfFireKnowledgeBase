@@ -112860,5 +112860,116 @@
       "Shadow"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-skill-muffle",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41205",
+    "title": "Muffle is learned",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/42-Breath_of_Fire_IV_01792.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) learns マスキング (Muffle) from a サルガシラ (Saruga) on the way to シューク (Shikk).",
+    "caption": "リュウ (Ryu) learns マスキング (Muffle) from a サルガシラ (Saruga) on the way to シューク (Shikk).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Muffle",
+      "Saruga"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-skill-knock-out",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41205",
+    "title": "Knock Out is learned",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/43-Breath_of_Fire_IV_02082.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2039/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) learns マスイ (Knock Out) from a スイミングラブ (Krabby) on the beach of 火の山島 (Island of Fire).",
+    "caption": "リュウ (Ryu) learns マスイ (Knock Out) from a スイミングラブ (Krabby) on the beach of 火の山島 (Island of Fire).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "Knock Out",
+      "Krabby"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-skill-triple-blow",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41208",
+    "title": "Triple Blow is learned",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/10-Breath_of_Fire_IV_02337.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "クレイ (Cray) learns 3連撃 (Triple Blow) from the ガーディアン (Guardian) in the emperor's tomb.",
+    "caption": "クレイ (Cray) learns 3連撃 (Triple Blow) from the ガーディアン (Guardian) in the emperor's tomb.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Cray",
+      "Triple Blow",
+      "Guardian"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-skill-skill-list",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41208",
+    "title": "Skill list in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/11-Breath_of_Fire_IV_02338.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "The skill list in battle. 3連撃 (Triple Blow) makes three attacks in a row and belongs to the kind Melee.",
+    "caption": "The skill list in battle. 3連撃 (Triple Blow) makes three attacks in a row and belongs to the kind Melee.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Triple Blow",
+      "Skill list"
+    ],
+    "language": "english"
   }
 ]

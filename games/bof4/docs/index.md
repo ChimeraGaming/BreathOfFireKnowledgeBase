@@ -71,6 +71,9 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Existing extraction and editing tools | [Development tools](tools/index.md) |
 | Evidence and open questions | [Research](research/index.md) |
 | Masters, fish and treasure trades, faerie jobs, dragons and the smith | [Playing the Game](playing/index.md) |
+| All skills with AP, effect, masters and enemies | [Skills](combat/skills.md) |
+| All 30 fish and the fishing places | [Fish](fishing/fish.md) |
+| All body armor with defense, weight and effect | [Body armor](items/armor.md) |
 | Ordinary monsters with experience, zenny, weak points, items and skills | [Monsters](combat/monsters.md) |
 | Bosses in story order, with places and pictures | [Bosses](bosses/index.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |

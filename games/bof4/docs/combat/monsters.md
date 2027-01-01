@@ -4,7 +4,7 @@ The ordinary monsters of Breath of Fire IV, in the order the story of リュウ 
 
 The values come from the Japanese guide [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm). Its writer warns that there may be mistakes. Monsters from the chapters of フォウル (Fou-Lu) stand where リュウ (Ryu) meets them later. Bosses are on [Bosses](../bosses/index.md).
 
-An English name without a mark has the same experience and zenny in [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/). A name with * was matched by its skill, place or behavior in the English playthrough, or because it is the same word. Where nothing proved a match, the English name is left empty. English place names in small letters are plain translations, not names from the game.
+An English name without a mark has the same experience and zenny in [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/) ([second part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-2/)). Where two monsters share the same numbers, the place, the skills or the meaning of the name decided. A name with * has slightly different numbers in the two sources and was matched by its skill or by the meaning of the name. Where nothing proved a match, the English name is left empty. English place names in small letters are plain translations, not names from the game.
 
 Contents: [From the cliff to Synesta](#41271), [From the Causeway to Tarhn](#41272), [From the Ahm Fen to the abandoned village](#41273), [From the temple to the Island of Fire](#41274), [Pabpab, Saldine and the river](#41275), [The canal, the emperor's tomb and the sea cliff](#41276), [Astana, Mt. Yogy and the imperial castle](#41277).
 
@@ -91,21 +91,21 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | めだまグミ | Eye Goo | 8 | 6 |  | しずく, 薬草 | やすむ (Rest). Uses やすむ (Rest) in its sixth turn | がけ (the cliff at the start) |
 | キャップ | Cap | 7 | 8 |  | 木の実, 薬草 | ぼけぼっけ (Distracted) | がけ (the cliff at the start) |
 | メイジグミ | Mage Goo * | 11 | 12 |  | 薬草, 知力の種 | パム (Burn) | がけ (the cliff at the start) |
-| すなサソリ | Scorpion * | 20 | 10 | water | 目薬, 元気玉 | ツキツキ (Blind) | 砂船の谷 (Sandflier Valley) |
+| すなサソリ | Scorpion | 20 | 10 | water | 目薬, 元気玉 | ツキツキ (Blind) | 砂船の谷 (Sandflier Valley) |
 | プチゴースト | Ghost | 20 | 50 | holy | ポッパー, ねむり玉 | Asleep at the start | チャンバの町 (Chamba) |
 | ディープパープル | Gasser | 18 | 13 | wind, holy | 毒消し, 薬草 | 毒撃 (Chlorine). Poisons itself in its second turn | チャンバの町 (Chamba) |
-| あばれゾンビ | Zombie * | 17 | 20 | fire, holy | バンダナ, ガラスのドミノ | Confused at the start | チャンバの町 (Chamba) |
-| レッドキャップ | Red Cap * | 42 | 25 |  | 皮のこしまき, ガラスのドミノ | めいれい (Command) | クロクの谷 (Kurok) |
+| あばれゾンビ | Zombie | 17 | 20 | fire, holy | バンダナ, ガラスのドミノ | Confused at the start | チャンバの町 (Chamba) |
+| レッドキャップ | Red Cap | 42 | 25 |  | 皮のこしまき, ガラスのドミノ | めいれい (Command) | クロクの谷 (Kurok) |
 | ふうせんグミ | Flue Goo | 40 | 16 |  | 薬草, 元気玉 |  | クロクの谷 (Kurok) |
 | キノコイド | Fungoid | 45 | 25 |  | 薬草, ばんのう薬 | ワイルドスイング (Wild Swing) | 西の森 (western forest) |
 | ぐんたいコウモリ | Army Bat | 30 | 20 | wind | 木の実 | シャドウウォーク. Uses シャドウウォーク when it has few HP left | セネスタへの抜け道 (tunnel to Synesta) |
-| ドロロ | Puspool * | 60 | 50 | fire, earth | メタル, ぎんのスピナ | ネバネバ (Molasses). Fire dries it out, then physical attacks hurt it more | セネスタへの抜け道 (tunnel to Synesta) |
-| ボナペティ | Tadpole * | 55 | 35 | fire, earth | かえるちゃん, かえるさん | おやすみなさい (Snooze) | セネスタへの抜け道 (tunnel to Synesta) |
+| ドロロ | Puspool | 60 | 50 | fire, earth | メタル, ぎんのスピナ | ネバネバ (Molasses). Fire dries it out, then physical attacks hurt it more | セネスタへの抜け道 (tunnel to Synesta) |
+| ボナペティ | Tadpole | 55 | 35 | fire, earth | かえるちゃん, かえるさん | おやすみなさい (Snooze) | セネスタへの抜け道 (tunnel to Synesta) |
 | ゾンビマインド | Cadaver | 65 | 32 | holy | くさりかたびら, くさったニク | うそツキ (Feint) | セネスタへの抜け道 (tunnel to Synesta) |
-| ゴキ | Roach * | 70 | 30 | fire | しずく, 薬草 |  | セネスタ地下 (below Synesta) |
-| イエネズミ |  | 55 | 25 | fire, earth | やすにく, サカナのお頭 | かみつき (Snap) | セネスタ地下 (below Synesta) |
-| ツエツエバエ | ToxicFly * | 45 | 15 | fire, wind | ツイスト, 毒消し | 毒撃 (Chlorine) | セネスタ地下 (below Synesta) |
-| ピッキングラット |  | 250 | 200 |  | 木の実, つまようじ | 毒撃 (Chlorine) | アジト (hideout) |
+| ゴキ | Roach | 70 | 30 | fire | しずく, 薬草 |  | セネスタ地下 (below Synesta) |
+| イエネズミ | Mouse | 55 | 25 | fire, earth | やすにく, サカナのお頭 | かみつき (Snap) | セネスタ地下 (below Synesta) |
+| ツエツエバエ | ToxicFly | 45 | 15 | fire, wind | ツイスト, 毒消し | 毒撃 (Chlorine) | セネスタ地下 (below Synesta) |
+| ピッキングラット | Rat | 250 | 200 |  | 木の実, つまようじ | 毒撃 (Chlorine) | アジト (hideout) |
 
 ## [41272] From the Causeway to Tarhn
 
@@ -175,10 +175,10 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | バンデット | Bandit | 60 | 80 |  | えんげつ刀, 薬草 |  | 大帝橋 (Causeway) |
 | ガンヘッド | Gonghead | 75 | 50 | wind | 薬草, 竜のウロコ |  | 大帝橋 (Causeway) |
 | カウントグミ | GooCount | 50 | 30 |  |  | つらら (Icicle) | 水道橋 (aqueduct) |
-| ウド | Wyd * | 140 | 65 | earth | 木の実, とがったえだ | つむじかぜ | パーウッズの森 (forest) |
-| ナッツファイター | NutTroop * | 170 | 60 | fire | スクラマサクス, 木の実 | ダブルヒット (Double Blow) | パーウッズの森 (forest) |
-| ナッツアーチャー |  | 180 | 50 | fire | フルフェイス, 木の実 |  | 黄金平野 (Golden Plains) |
-| ナッツシャーマン | Nut Mage * | 200 | 70 | fire | 火薬玉, 木の実 |  | 黄金平野 (Golden Plains) |
+| ウド | Wyd | 140 | 65 | earth | 木の実, とがったえだ | つむじかぜ | パーウッズの森 (forest) |
+| ナッツファイター | NutTroop | 170 | 60 | fire | スクラマサクス, 木の実 | ダブルヒット (Double Blow) | パーウッズの森 (forest) |
+| ナッツアーチャー | NutArchr | 180 | 50 | fire | フルフェイス, 木の実 |  | 黄金平野 (Golden Plains) |
+| ナッツシャーマン | Nut Mage | 200 | 70 | fire | 火薬玉, 木の実 |  | 黄金平野 (Golden Plains) |
 | ファイアウド | Firewyd | 280 | 65 | water, earth | おこげ, 火の果実 |  | グーの火山 (Mt. Glom) |
 | ファイアドレイク | Drake | 220 | 210 | water, earth | えんげつ刀, 火の果実 | 烈火撃 (Flame Strike) | グーの火山 (Mt. Glom) |
 | キャタピラ | Catrpilr | 90 | 50 | fire, earth | 木の実, ばんのう薬 | うそツキ (Feint) | ターボの神殿 (temple of Tarhn) |
@@ -255,20 +255,20 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| パトロール | Patrol * | 220 | 80 |  | 鉄のむねあて, ロース |  | アムの沼 (Ahm Fen) |
+| パトロール | Patrol | 220 | 80 |  | 鉄のむねあて, ロース |  | アムの沼 (Ahm Fen) |
 | ヘッドクラッカー | Cracker | 240 | 75 | wind | 木の実, つばめのす | のうけずり (Mind Flay) | アムの沼 (Ahm Fen) |
 | ハチ | BeeTroop | 120 | 100 | fire | 薬草, せいどうのたて | ワイルドスイング (Wild Swing), オーガー斬り (Risky Blow) | カスクの森 (forest) |
 | ビルボア | Bilboa | 230 | 80 | fire | ロース, 特攻薬 | はいすいの陣 (Last Resort) | カスクの森 (forest) |
-| ゾンビドクター | ZombieDr * | 260 | 90 | holy | けんぽうぎ, ばんのう薬 | うそツキ (Feint) | 風の塔 (tower of the wind) |
+| ゾンビドクター | ZombieDr | 260 | 90 | holy | けんぽうぎ, ばんのう薬 | うそツキ (Feint) | 風の塔 (tower of the wind) |
 | ゴキゴッキ | GntRoach | 290 | 120 | fire, earth | 薬草, 元気玉 | あぶら | 風の塔 (tower of the wind) |
 | ぬすっとコウモリ | BloodBat | 180 | 80 | wind | ストロー, 命のかけら |  | 風の塔 (tower of the wind) |
 | アイシクルピック | Icebeak | 320 | 160 | fire | みず玉, ひょうがのかけら | つらら (Icicle) | 大雪山 (snowy mountain) |
 | ブルーキャップ | Blue Cap | 190 | 40 | fire | 鳥のフン, みず玉 | めいれい (Command) | 大雪山 (snowy mountain) |
 | ビルブル | Bilbul | 280 | 60 | fire | ロース, プロテイン | ハウリング (Howling) | 捨てられた村への道 (way to the abandoned village) |
-| ヤエン | Yaen * | 360 | 160 |  | 毒薬, 毒消し | 毒撃 (Chlorine), やすむ (Rest) | 捨てられた村への道 (way to the abandoned village) |
+| ヤエン | Yaen | 360 | 160 |  | 毒薬, 毒消し | 毒撃 (Chlorine), やすむ (Rest) | 捨てられた村への道 (way to the abandoned village) |
 | ポップンクローラ | Crawler | 260 | 60 | fire, earth | テール |  | 捨てられた村への道 (way to the abandoned village) |
-| モクヅン |  | 5,000 | 1,000 |  | 木の実, リッチマード |  | 捨てられた村 (abandoned village) |
-| モクジン |  | 8,000 | 1,000 |  | 木の実, あばれんぼう |  | 捨てられた村 (abandoned village) |
+| モクヅン | Trunked | 5,000 | 1,000 |  | 木の実, リッチマード |  | 捨てられた村 (abandoned village) |
+| モクジン | Trean | 8,000 | 1,000 |  | 木の実, あばれんぼう |  | 捨てられた村 (abandoned village) |
 
 ## [41274] From the temple to the Island of Fire
 
@@ -320,18 +320,18 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | バフォメット | Fiend | 300 | 350 | holy | デスおじや, タリスマン |  | アルカイの神殿 (temple) |
 | ポチ | Bot | 330 | 0 | water | 多発銃, メタル |  | アルカイの神殿 (temple) |
-| ポチキャスパル |  | 400 | 0 | water | 多発銃, メタル |  | アルカイの神殿 (temple) |
-| レギオン | Legion * | 500 | 120 |  | 元気玉, プロテイン |  | ギガ山 (mountain) |
+| ポチキャスパル | ProtoBot | 400 | 0 | water | 多発銃, メタル |  | アルカイの神殿 (temple) |
+| レギオン | Legion | 500 | 120 |  | 元気玉, プロテイン |  | ギガ山 (mountain) |
 | みずふうせん | BlueBall | 380 | 60 | fire, wind | 水の果実, しずく | 烈氷撃 | 水神のほこら (shrine of the water god) |
 | バッドコイル | Bad Coil | 310 | 80 | fire | 元気玉, 特攻薬 | めいれい (Command), かみつき (Snap) | 水神のほこら (shrine of the water god) |
-| ドロシー | Mud Pup * | 180 | 65 | fire, earth | ねむり玉, かえるどの | おやすみなさい (Snooze) | 水神のほこら (shrine of the water god) |
-| ヘイケガニ |  | 450 | 180 | fire, earth, holy | オニカブト, 目薬 | ツキツキ (Blind), ダブルヒット (Double Blow), 逆転撃 | 水神のほこら (shrine of the water god) |
+| ドロシー | Mud Pup | 180 | 65 | fire, earth | ねむり玉, かえるどの | おやすみなさい (Snooze) | 水神のほこら (shrine of the water god) |
+| ヘイケガニ | MaskCrab * | 450 | 180 | fire, earth, holy | オニカブト, 目薬 | ツキツキ (Blind), ダブルヒット (Double Blow), 逆転撃 | 水神のほこら (shrine of the water god) |
 | ア | Bollor | 330 | 150 | fire, earth | 神風玉, 風使いの杖 |  | 水神のほこら (shrine of the water god) |
-| ウン | Rollob * | 400 | 200 | fire | ひょうがのかけら, サンダークラッカ |  | 水神のほこら (shrine of the water god) |
-| スイミングラブ | Krabby * | 500 | 800 | fire, earth | ねむり玉, フォーク | マスイ (Knock Out) | 火の山島 (Island of Fire) |
+| ウン | Rollob | 400 | 200 | fire | ひょうがのかけら, サンダークラッカ |  | 水神のほこら (shrine of the water god) |
+| スイミングラブ | Krabby | 500 | 800 | fire, earth | ねむり玉, フォーク | マスイ (Knock Out) | 火の山島 (Island of Fire) |
 | めだまタンク | Istalk | 430 | 230 | wind | 知力の種, 知力の実 | 自爆 | 火の山島 (Island of Fire) |
-| おちむしゃ | Sepoy * | 650 | 280 | fire, holy | オニカブト, しこみドス | ソードブレイカー (Swordbreaker), 気合ため (Focus) | 火の山島 (Island of Fire) |
-| ハッスルじじい |  | 500 | 400 |  | 必勝はちまき, ゴウマ杖 | こしがいたい | 火の山島 (Island of Fire) |
+| おちむしゃ | Sepoy | 650 | 280 | fire, holy | オニカブト, しこみドス | ソードブレイカー (Swordbreaker), 気合ため (Focus) | 火の山島 (Island of Fire) |
+| ハッスルじじい | Wizard | 500 | 400 |  | 必勝はちまき, ゴウマ杖 | こしがいたい | 火の山島 (Island of Fire) |
 
 ## [41275] Pabpab, Saldine and the river
 
@@ -381,22 +381,22 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| エッグクラッカー |  | 400 | 200 | wind | つばめのす, ラプタークロー |  | パブパブの森 (forest of Pabpab) |
-| ソリッドシールド | Mask * | 780 | 250 |  | まもりの果実, バックラー | カウンター (Counter) | パブパブの森 (forest of Pabpab) |
-| マジックシールド | Mirror * | 600 | 350 |  | 賢者の果実, バックラー |  | パブパブの森 (forest of Pabpab) |
-| マッドタール | Tar Baby * | 650 | 120 | fire, water | メタル, よごれたタイヤ | あぶら, ネバネバ (Molasses) | パブパブの森 (forest of Pabpab) |
+| エッグクラッカー | Smasher | 400 | 200 | wind | つばめのす, ラプタークロー |  | パブパブの森 (forest of Pabpab) |
+| ソリッドシールド | Mask | 780 | 250 |  | まもりの果実, バックラー | カウンター (Counter) | パブパブの森 (forest of Pabpab) |
+| マジックシールド | Mirror | 600 | 350 |  | 賢者の果実, バックラー |  | パブパブの森 (forest of Pabpab) |
+| マッドタール | Tar Baby | 650 | 120 | fire, water | メタル, よごれたタイヤ | あぶら, ネバネバ (Molasses) | パブパブの森 (forest of Pabpab) |
 | ファイアクイーン | FireAnt | 840 | 430 | water | 火の果実, バックラー | 烈火撃 (Flame Strike), オーガー斬り (Risky Blow) | パブパブの森 (forest of Pabpab) |
-| サンドスクラッチ | Sandclaw * | 700 | 450 | fire, wind | ガラスのはへん, ガイアクロー | 烈砂撃 | サルディン島パブパブ側 (Saldine, Pabpab side) |
-| スプラッシュ | Squirt * | 500 | 280 | fire, wind | 鉄くず, ひょうがのかけら |  | サルディン島パブパブ側 (Saldine, Pabpab side) |
+| サンドスクラッチ | Sandclaw | 700 | 450 | fire, wind | ガラスのはへん, ガイアクロー | 烈砂撃 | サルディン島パブパブ側 (Saldine, Pabpab side) |
+| スプラッシュ | Squirt | 500 | 280 | fire, wind | 鉄くず, ひょうがのかけら |  | サルディン島パブパブ側 (Saldine, Pabpab side) |
 | フレグランス | Fragrans | 350 | 700 | fire, earth | ねむり玉, リッチマード |  | サルディン島パブパブ側 (Saldine, Pabpab side) |
-| ラフレシア | Rafresia * | 700 | 120 | fire, earth | 元気玉, ばんのう薬 |  | サルディン島コウシア村側 (Saldine, village side) |
-| マンドラゴラ | Mandraga * | 450 | 300 | fire, earth | くちチャック, はなせ草 | ハウリング (Howling) | サルディン島コウシア村側 (Saldine, village side) |
-| どくキノコ | Sporeon * | 600 | 230 |  | 毒消し, ばんのう薬 | ねらいうち (Target) | シヤン川 (river) |
+| ラフレシア | Rafresia | 700 | 120 | fire, earth | 元気玉, ばんのう薬 |  | サルディン島コウシア村側 (Saldine, village side) |
+| マンドラゴラ | Mandraga | 450 | 300 | fire, earth | くちチャック, はなせ草 | ハウリング (Howling) | サルディン島コウシア村側 (Saldine, village side) |
+| どくキノコ | Sporeon | 600 | 230 |  | 毒消し, ばんのう薬 | ねらいうち (Target) | シヤン川 (river) |
 | ジェネレータ | Generatr | 700 | 800 | fire, earth | メタル, サンダークラッカ |  | シヤン川 (river) |
-| リザードマン | LizardMn * | 1,000 | 420 | earth | バックラー, フィランギ | ダブルヒット (Double Blow), 烈風撃 | エン・ジュ |
+| リザードマン | LizardMn | 1,000 | 420 | earth | バックラー, フィランギ | ダブルヒット (Double Blow), 烈風撃 | エン・ジュ |
 | ふうせんバクダン | Ibomb | 1,100 | 300 | wind | 元気玉, ドメガ爆弾 | 自爆 | エン・ジュ |
-| トビケラ |  | 1,300 | 800 | fire, wind | 必殺の炎, 火炎銃 | 烈火撃 (Flame Strike) | エン・ジュ |
-| マリオネッター |  | 1,000 | 200 | wind | ばんのう薬, シャドウミックス | うそツキ (Feint), 毒撃 (Chlorine), マスイ (Knock Out), マスキング | エン・ジュ |
+| トビケラ | Snapfly | 1,300 | 800 | fire, wind | 必殺の炎, 火炎銃 | 烈火撃 (Flame Strike) | エン・ジュ |
+| マリオネッター | Puppeter | 1,000 | 200 | wind | ばんのう薬, シャドウミックス | うそツキ (Feint), 毒撃 (Chlorine), マスイ (Knock Out), マスキング | エン・ジュ |
 | デコイ | Decoy | 880 | 150 | wind | くちチャック, ダンサー | ツキツキ (Blind) | エン・ジュ |
 | ミミック | Mimic * | ? | ? |  | 知力の実, リッチマード | かみつき (Snap) | エン・ジュ |
 
@@ -466,8 +466,8 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ボルトファイター | Bolt Trp | 850 | 180 |  | まがったネジ, フェザーソード | マスイ (Knock Out) | 運河 (canal) |
 | ボルトアーチャー | BoltArch | 850 | 250 |  | まがったネジ, はやてのふく | ダブルヒット (Double Blow), のうけずり (Mind Flay), みだれうち | 運河 (canal) |
-| ザウルス | Zaurus * | 2,000 | 350 | earth | 元気玉, 純元気玉 |  | 皇帝墓所西の？ (? west of the tomb) |
-| クリエイター | Morph * | 680 | 600 |  | parts that vary, おこげ |  | 皇帝墓所西の？ (? west of the tomb) |
+| ザウルス | Zaurus | 2,000 | 350 | earth | 元気玉, 純元気玉 |  | 皇帝墓所西の？ (? west of the tomb) |
+| クリエイター | Morph | 680 | 600 |  | parts that vary, おこげ |  | 皇帝墓所西の？ (? west of the tomb) |
 | エッグカンパニー | Egg Gang | 1,100 | 350 | earth | 知力の種, プロテイン | ダブルヒット (Double Blow), マジックボール (Magic Ball) | 皇帝墓所西の？ (? west of the tomb) |
 | きんのたまご | GoldGang | 800 | 10,000 | earth | 光のうでわ, ディバインヘルム |  | 皇帝墓所西の？ (? west of the tomb) |
 | エリミネーター | DeathBot | 1,800 | 350 |  | メタル, 連発銃 | くうき撃ち (Spirit Blast) | 皇帝墓所内部 (inside the emperor's tomb) |
@@ -476,7 +476,7 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | サイクルグミ | MorphGoo * | 1,000 | 3,000 | changes | 属性ミックス, 属性ミックス＋ | ほむらばしら (Flame Pillar), つむじ風 (Eddy), つらら (Icicle), お立ちだい | 皇帝墓所内部 (inside the emperor's tomb) |
 | チョパムプレート | Chopam | 4,000 | 5,000 |  | マスドライバー, チョパムプレート |  | 皇帝墓所内部 (inside the emperor's tomb) |
 | サイクロプス | Cyclops | 3,500 | 200 |  | 力の果実, ギガンテス | オーガー斬り (Risky Blow), くうき撃ち (Spirit Blast), あばれる (Blitz) | ムクトの岸壁 (sea cliff) |
-| ペイルライダー |  | 10,000 | 10,000 |  | 覇王のよろい, 邪剣ティルヴィング |  | ムクトの岸壁フォウルの墓 (grave of Fou-Lu at the sea cliff) |
+| ペイルライダー | Rider | 10,000 | 10,000 |  | 覇王のよろい, 邪剣ティルヴィング |  | ムクトの岸壁フォウルの墓 (grave of Fou-Lu at the sea cliff) |
 | ボルトアーチャー | BoltArch | 850 | 250 |  | まがったネジ, はやてのふく | ダブルヒット (Double Blow), のうけずり (Mind Flay), みだれうち | ダンの関南の？ (? south of the checkpoint) |
 
 ## [41277] Astana, Mt. Yogy and the imperial castle
@@ -507,34 +507,34 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | ガンガンヘッド | Gonger | 1,100 | 130 | wind | 不死の果実, 命のかけら | あいうち | アスタナ丘の上の基地 (base on the hill in Astana) |
 | ギデオンアーマー | BttlSuit | 1,800 | 280 |  | ブレインスタン, ギデオンスーツ | 気合ため (Focus), ワイルドスイング (Wild Swing) | アスタナ丘の上の基地 (base on the hill in Astana) |
 | キンバエ | Gold Fly | 400 | 1,200 |  | 必殺の果実, 毒消し | かみつき (Snap), 毒撃 (Chlorine) | アスタナ丘の上の基地 (base on the hill in Astana) |
-| しをまねき |  | 2,200 | 350 |  | デスおじや, ファイナルブロー | 逆転撃 | アスタナ丘の上の基地 (base on the hill in Astana) |
+| しをまねき | SaltClaw | 2,200 | 350 |  | デスおじや, ファイナルブロー | 逆転撃 | アスタナ丘の上の基地 (base on the hill in Astana) |
 | ボルトシャーマン | BoltMage | 900 | 230 |  | まがったネジ, さんかくぼうし |  | ダンの関南の? (? south of the checkpoint) |
-| ディムキン |  | 1,600 | 300 |  | けんこうの果実, 知力の種 | 呪縛 | ババデルのいる山小屋への分疑点の？ (? on the way to the mountain hut of Bunyan) |
+| ディムキン | Poppy | 1,600 | 300 |  | けんこうの果実, 知力の種 | 呪縛 | ババデルのいる山小屋への分疑点の？ (? on the way to the mountain hut of Bunyan) |
 | ビルバオ | Bilbao | 2,800 | 230 |  | マンモにく, プロテイン | あばれる (Blitz) | ヨギ火山 (Mt. Yogy) |
 | マントル |  | changes | changes | water | マグマのよろい, 必殺の炎 | パム (Burn) | ヨギ火山 (Mt. Yogy) |
 | カイン |  | changes | changes |  | 地雷玉, 純元気玉 | マジックボール (Magic Ball) | ヨギ火山 (Mt. Yogy) |
 | ブラックグミ | BlackGoo * | 3,200 | 500 |  | シャドウミックス, デスおじや | 黒の炎 | ヨギ火山 (Mt. Yogy) |
-| シャドウ | Shadow * | 1,500 | 400 |  | パリ‐の果実, しこみドス | ねらいうち (Target), 滅殺 (Disembowel) | ほこら (shrine) |
-| スカベンジャー |  | 2,500 | 220 | earth | 元気玉, 純元気玉 |  | 帝都中心部 (middle of Chedo) |
-| ランプキン | Lampkin * | 1,400 | 300 |  | けんこうの果実, 知力の種 | ヤプリフ | 帝都中心部建物内 (inside buildings in Chedo) |
-| ムツバ |  | 2,000 | 450 |  | 属性ミックス＋, スライサー | 烈火撃 (Flame Strike), 烈氷撃, 烈風撃, 烈砂撃 | 皇城 (imperial castle) |
+| シャドウ | Shadow | 1,500 | 400 |  | パリ‐の果実, しこみドス | ねらいうち (Target), 滅殺 (Disembowel) | ほこら (shrine) |
+| スカベンジャー | Scavengr | 2,500 | 220 | earth | 元気玉, 純元気玉 |  | 帝都中心部 (middle of Chedo) |
+| ランプキン | Lampkin | 1,400 | 300 |  | けんこうの果実, 知力の種 | ヤプリフ | 帝都中心部建物内 (inside buildings in Chedo) |
+| ムツバ | Kolpum | 2,000 | 450 |  | 属性ミックス＋, スライサー | 烈火撃 (Flame Strike), 烈氷撃, 烈風撃, 烈砂撃 | 皇城 (imperial castle) |
 | カゲバシリ | Chingol | 2,300 | 380 |  | つまようじ, スニークシューズ | シャドウウォーク | 皇城 (imperial castle) |
-| ホシヨミ |  | 2,200 | 800 |  | 知力の種, シャーマンリング | 魔法ため (Concentrate) | 皇城 (imperial castle) |
+| ホシヨミ | StarGazr | 2,200 | 800 |  | 知力の種, シャーマンリング | 魔法ため (Concentrate) | 皇城 (imperial castle) |
 | カロン | Karon | 3,000 | 800 |  | デスサイズ, スターライト | 呪縛, みだれうち | 皇城 (imperial castle) |
 | アクィ |  | 4,500 | 20 | wind, holy | パワーフード, プロテイン | ネバネバ (Molasses), かみつき (Snap), ソードブレイカー (Swordbreaker) | 皇城 (imperial castle) |
-| オロチ | Orochi * | 2,500 | 380 |  | 純元気玉, イノチノバングル |  | 皇城 (imperial castle) |
+| オロチ | Orochi | 2,500 | 380 |  | 純元気玉, イノチノバングル |  | 皇城 (imperial castle) |
 | バシュラ | Horseman | 3,500 | 400 |  | 斬馬刀, ミストアーマー | 3連撃 (Triple Blow) | 皇城 (imperial castle) |
 | こどもグミ | Baby Goo | 1,700 | 300 |  | リンゴ, とがったえだ | パム (Burn) | 皇城 (imperial castle) |
 | グミナース | GooNurse | 400 | 250 |  | リンゴ, 連元気玉 |  | 皇城 (imperial castle) |
 | グミオウ | Goo King | 3,000 | 1,000 |  | リンゴ, グミ王の剣 |  | 皇城 (imperial castle) |
-| ガシャドクロ |  | 2,800 | 250 |  | 反撃のＫ実, 知力の種 | カウンター (Counter) | 皇城地下 (below the imperial castle) |
+| ガシャドクロ | Skullen | 2,800 | 250 |  | 反撃のＫ実, 知力の種 | カウンター (Counter) | 皇城地下 (below the imperial castle) |
 | ゲッコウ | Gecko | 3,800 | 20 |  | 竜のウロコ, アセンシオン | せんぎり, 3連撃 (Triple Blow), うそツキ (Feint) | 皇城地下 (below the imperial castle) |
 | トウコツ | Beihl | 3,000 | 380 |  | ウロボロス, 魔法のかけら |  | 皇城地下 (below the imperial castle) |
-| タクヒ |  | 1,200 | 90 | wind | ストロー, まどわずのかぶと |  | 皇城地下 (below the imperial castle) |
-| フウインシ |  | 3,000 | 400 |  | 天使のむねあて, スピリットリング | 魔法ため (Concentrate) | 皇城地下 (below the imperial castle) |
-| ミズチ |  | 1,800 | 150 | fire, wind | ひょうがのかけら, ガラスのくつ |  | 皇城地下 (below the imperial castle) |
+| タクヒ | Quisit | 1,200 | 90 | wind | ストロー, まどわずのかぶと |  | 皇城地下 (below the imperial castle) |
+| フウインシ | Warder | 3,000 | 400 |  | 天使のむねあて, スピリットリング | 魔法ため (Concentrate) | 皇城地下 (below the imperial castle) |
+| ミズチ | FireWing | 1,800 | 150 | fire, wind | ひょうがのかけら, ガラスのくつ |  | 皇城地下 (below the imperial castle) |
 | アームストロング |  | 12,000 |  |  | 力の果実, 方天ガゲキ | マスイ (Knock Out), くうきうち (Spirit Blast) | 皇城地下 (below the imperial castle) |
 
-The source gives the numbers 50 and 30 in the item fields of カウントグミ (GooCount), which is the same as its experience and zenny, so its items are left out here. The English list has 550 zenny for the BlackGoo, the Japanese one 500.
+The source gives the numbers 50 and 30 in the item fields of カウントグミ (GooCount), which is the same as its experience and zenny, so its items are left out here. The two lists differ in five places: the Mage Goo has 12 experience and 11 zenny in the English list, the MaskCrab 160 zenny, the MorphGoo 300 zenny, the BlackGoo 550 zenny and the Mimic 1,000 experience and 500 zenny.
 
-[Rewards](rewards.md) | [Learning enemy skills](learning.md) | [Bosses](../bosses/index.md) | [Combat](index.md) | [Master index](../master-index.md)
+[All skills](skills.md) | [Rewards](rewards.md) | [Learning enemy skills](learning.md) | [Bosses](../bosses/index.md) | [Combat](index.md) | [Master index](../master-index.md)

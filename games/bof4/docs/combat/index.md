@@ -1,6 +1,6 @@
 # [41200] Combat
 
-All ordinary monsters are listed on [Monsters](monsters.md). This overview covers existing US PlayStation combo research. Further references cover [Guard and KO recovery](recovery.md), [skill learning](learning.md), [combo state and substitution](combos.md), [healing amounts and dragon state](healing.md), [accuracy, dodge and critical hits](hits-and-criticals.md), [battle state and enemy decisions](decisions.md), and [dragon HP records and selection](../dragons/index.md).
+All ordinary monsters are listed on [Monsters](monsters.md) and all skills on [All skills](skills.md). This overview covers existing US PlayStation combo research. Further references cover [Guard and KO recovery](recovery.md), [skill learning](learning.md), [combo state and substitution](combos.md), [healing amounts and dragon state](healing.md), [accuracy, dodge and critical hits](hits-and-criticals.md), [battle state and enemy decisions](decisions.md), and [dragon HP records and selection](../dragons/index.md).
 
 <!-- illustration:bof4-original-kham-battle -->
 ![Kham is the selected enemy in Fou-Lu's early encounter.](https://www.rpgsoluce.com/soluces/ps1/bof4/images/b-01.jpg)

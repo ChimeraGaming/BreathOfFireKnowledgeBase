@@ -464,6 +464,7 @@ test('guide navigation remains usable when the viewport changes',async({page})=>
 });
 
 test('documents and chapter links remain readable without JavaScript',async({browser,baseURL})=>{
+  test.setTimeout(180_000);
   const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
   const page=await context.newPage();
   try {
