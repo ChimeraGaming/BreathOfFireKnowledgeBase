@@ -155,6 +155,14 @@ European Wii U Virtual Console version, which is the US version of the game. Cap
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ). [Source](https://muuniel.livedoor.blog/archives/24258131.html).
 <!-- /illustration:bof1-diary-m24258131-5-japanese -->
 
+<!-- illustration:bof1-names-p3-2-japanese -->
+![Clear, cold water flows in the castle of カンタベル (Camlon). It restores all HP of リュウ (Ryu).](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kantaberu-kaihuu1.jpg)
+
+*Clear, cold water flows in the castle of カンタベル (Camlon). It restores all HP of リュウ (Ryu).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍かよぉおお!!!】ブレスオブファイア【画像多めのプレイ日記③】). [Source](https://planet0.website/game-diary/breath-of-fire-play3/).
+<!-- /illustration:bof1-names-p3-2-japanese -->
+
 | Place | What it does |
 | --- | --- |
 | 宿屋 (inn) | Restores all HP and AP and heals ailments. |

@@ -56,6 +56,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html).
 <!-- /illustration:bof1-diary-m21840041-3-japanese -->
 
+<!-- illustration:bof1-names-p1-20-japanese -->
+![The weapon shop in ドラグニール (Drogen) sells たんけん, やまがたな, ぼろ, かわのマント, かわのかたあて, きのたて, ヘアーバンド and シルクのふく.](https://planet0.website/wp-content/uploads/2026/02/2026020402433100-80F923768D742848D9C9A08632967120.jpg)
+
+*The weapon shop in ドラグニール (Drogen) sells たんけん, やまがたな, ぼろ, かわのマント, かわのかたあて, きのたて, ヘアーバンド and シルクのふく.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【旅に出た竜の戦士】ブレスオブファイア【画像多めなプレイ日記①】). [Source](https://planet0.website/game-diary/breath-of-fire-play1/).
+<!-- /illustration:bof1-names-p1-20-japanese -->
+
 ### ドラグニール (Drogen)
 
 | Shop | Price | Goods |

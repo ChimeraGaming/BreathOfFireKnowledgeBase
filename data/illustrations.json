@@ -2056,6 +2056,33 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-names-p3-2-japanese",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12306",
+    "title": "A spring in the castle of カンタベル (Camlon)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kantaberu-kaihuu1.jpg",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play3/",
+    "width": 1280,
+    "height": 720,
+    "alt": "Clear, cold water flows in the castle of カンタベル (Camlon). It restores all HP of リュウ (Ryu).",
+    "caption": "Clear, cold water flows in the castle of カンタベル (Camlon). It restores all HP of リュウ (Ryu).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍かよぉおお!!!】ブレスオブファイア【画像多めのプレイ日記③】).",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "カンタベル"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-gif-chun-li-drogen",
     "gameId": "bof1",
     "file": "games/bof1/docs/items/index.md",
@@ -38459,6 +38486,34 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-names-p1-20-japanese",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11370",
+    "title": "The weapon shop in ドラグニール (Drogen)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/2026020402433100-80F923768D742848D9C9A08632967120.jpg",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play1/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The weapon shop in ドラグニール (Drogen) sells たんけん, やまがたな, ぼろ, かわのマント, かわのかたあて, きのたて, ヘアーバンド and シルクのふく.",
+    "caption": "The weapon shop in ドラグニール (Drogen) sells たんけん, やまがたな, ぼろ, かわのマント, かわのかたあて, きのたて, ヘアーバンド and シルクのふく.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【旅に出た竜の戦士】ブレスオブファイア【画像多めなプレイ日記①】).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "リュウ",
+      "たんけん"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-gear-warp-list",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/spells.md",
@@ -38547,16 +38602,44 @@
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
+    "id": "bof1-names-q1-2-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "リーパー (Flea) near カンタベル (Camlon)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-hangeki.jpg",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play2/",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) strikes back (はんげき) at a リーパー (Flea) on the way to カンタベル (Camlon).",
+    "caption": "リュウ (Ryu) strikes back (はんげき) at a リーパー (Flea) on the way to カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【深夜3時のレベル上げ】ブレスオブファイア【画像多めのプレイ日記②】).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "リーパー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
     "id": "bof1-diary-m21840041-5-japanese",
     "file": "games/bof1/docs/combat/monsters.md",
     "section": "11218",
-    "title": "Two Fleas near ドラグニール (Drogen)",
+    "title": "Two リーパー (Flea) near ドラグニール (Drogen)",
     "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/b/5/b5b5fcc6.jpg",
     "sourcePage": "https://muuniel.livedoor.blog/archives/21840041.html",
     "width": 1280,
     "height": 720,
-    "alt": "リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.",
-    "caption": "リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.",
+    "alt": "リュウ (Ryu) fights two リーパー (Flea) near ドラグニール (Drogen). The player named him ムニエル.",
+    "caption": "リュウ (Ryu) fights two リーパー (Flea) near ドラグニール (Drogen). The player named him ムニエル.",
     "version": "Japanese version on Nintendo Switch",
     "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや).",
     "topics": [
@@ -38565,7 +38648,7 @@
     ],
     "subjects": [
       "リュウ",
-      "Flea"
+      "リーパー"
     ],
     "language": "japanese",
     "scene": "bof1-scene-flea"
@@ -38796,6 +38879,34 @@
     ],
     "language": "english",
     "scene": "bof1-scene-creep"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-names-p3-21-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11218",
+    "title": "A Beak below ナナイ王国 (Nanai)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kantaberu-battle.jpg",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play3/",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) meets a Beak on a bridge over the lava below ナナイ王国 (Nanai).",
+    "caption": "リュウ (Ryu) meets a Beak on a bridge over the lava below ナナイ王国 (Nanai).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍かよぉおお!!!】ブレスオブファイア【画像多めのプレイ日記③】).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ナナイ王国"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-monster-beak",
@@ -39975,6 +40086,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-names-55006-03-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "Two クロムデンデ (Nautulis) in the dream of ジグムト (Mote)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a6fed68a067e802b2edd3765cc009c4f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55006/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party lands a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).",
+    "caption": "The party lands a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "クロムデンデ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-monster-nautulis",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -40029,6 +40168,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-names-54973-08-japanese",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "デビルゴースト (BlazeX) in 天の塔 (Spyre)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3ca7ab3938d4db9e778143792b872e32.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54973/",
+    "width": 256,
+    "height": 224,
+    "alt": "The party lands a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).",
+    "caption": "The party lands a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "デビルゴースト"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-blazex"
+  },
+  {
     "id": "bof1-monster-blazex",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -40053,7 +40221,8 @@
     "subjects": [
       "BlazeX"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-blazex"
   },
   {
     "id": "bof1-monster-firehead",
@@ -42066,6 +42235,35 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-names-q4-4-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "さいごのちから (Agni) hits ミリア (Tyr) for 999",
+    "imageUrl": "https://ps4.tokyo/wp-content/uploads/2020/03/2020032009543000-80F923768D742848D9C9A08632967120.jpg",
+    "sourcePage": "https://ps4.tokyo/bof1/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The party as さいごのちから (Agni) hits ミリア (Tyr), who has taken the shape of a girl, for 999 damage.",
+    "caption": "The party as さいごのちから (Agni) hits ミリア (Tyr), who has taken the shape of a girl, for 999 damage.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア　竜の戦士【クリア感想】).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "リュウ",
+      "さいごのちから"
+    ],
+    "language": "japanese",
+    "scene": "bof1-scene-agni-tyr"
+  },
+  {
     "id": "bof1-form-45-078",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/dragons-and-fusions.md",
@@ -42090,7 +42288,8 @@
     "subjects": [
       "Agni"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-scene-agni-tyr"
   },
   {
     "id": "bof1-form-20-110",

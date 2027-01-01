@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.123 - 2027-01-01
+
+- Added the Japanese names of Flea, BlazeX and Nautulis in Breath of Fire, proven by pictures in both languages.
+- Added 7 Japanese pictures and two Japanese articles to Breath of Fire.
+
 ## 0.3.122 - 2027-01-01
 
 - Added 13 Japanese pictures to Breath of Fire I and II from three play diaries.

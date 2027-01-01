@@ -191,5 +191,70 @@
     "evidence": [
       "https://note.com/kei_modanica449/n/nec0878858674"
     ]
+  },
+  {
+    "id": "bof1-planet0-diary",
+    "name": "ブレスオブファイア【画像多めなプレイ日記】",
+    "author": "第0惑星",
+    "originalUrl": "https://planet0.website/game-diary/breath-of-fire-play1/",
+    "canonicalUrl": "https://planet0.website/game-diary/breath-of-fire-play1/",
+    "category": "Player guide",
+    "versions": [
+      "Japanese version on Nintendo Switch"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Japanese play diary from 2026 with many pictures. It starts in the burning village; the eighth part was the newest one we could open.",
+    "verification": "verified",
+    "status": "Accessible article",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://planet0.website/game-diary/breath-of-fire-play1/",
+    "limitations": [
+      "In Japanese.",
+      "We looked at parts 1, 2, 3 and 5. The address we tried for part 4 did not open."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://planet0.website/game-diary/breath-of-fire-play1/",
+      "https://planet0.website/game-diary/breath-of-fire-play2/",
+      "https://planet0.website/game-diary/breath-of-fire-play3/",
+      "https://planet0.website/game-diary/breath-of-fire-play5/"
+    ]
+  },
+  {
+    "id": "bof1-ps4tokyo-review",
+    "name": "【レビュー】ブレスオブファイア　竜の戦士【クリア感想】",
+    "author": "takuto (PS4じゃねーか)",
+    "originalUrl": "https://ps4.tokyo/bof1/",
+    "canonicalUrl": "https://ps4.tokyo/bof1/",
+    "category": "Player guide",
+    "versions": [
+      "Japanese version on Nintendo Switch"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Japanese review after finishing the game with the good ending: the skills of the heroes, the fusions of ダンク (Karn), the dragons, and the last fight with さいごのちから (Agni).",
+    "verification": "verified",
+    "status": "Accessible article",
+    "lastUpdate": null,
+    "license": "No license established for the inspected scope.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ps4.tokyo/bof1/",
+    "limitations": [
+      "In Japanese.",
+      "A review, not a full guide. It tells the ending."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ps4.tokyo/bof1/"
+    ]
   }
 ]

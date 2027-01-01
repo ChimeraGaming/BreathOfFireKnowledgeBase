@@ -203,6 +203,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-form-55590-06 -->
 
+<!-- illustration:bof1-names-q4-4-japanese -->
+![The party as さいごのちから (Agni) hits ミリア (Tyr), who has taken the shape of a girl, for 999 damage.](https://ps4.tokyo/wp-content/uploads/2020/03/2020032009543000-80F923768D742848D9C9A08632967120.jpg)
+
+*The party as さいごのちから (Agni) hits ミリア (Tyr), who has taken the shape of a girl, for 999 damage.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア　竜の戦士【クリア感想】). [Source](https://ps4.tokyo/bof1/).
+<!-- /illustration:bof1-names-q4-4-japanese -->
+
 <!-- illustration:bof1-form-45-078 -->
 ![The party as Agni stands before Tyr, who has taken the shape of a girl.](https://lparchive.org/Breath-of-Fire/Update%2045/44-033.png)
 

@@ -22,10 +22,18 @@ The first enemies are weak, but リュウ (Ryu) starts alone.
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
 <!-- /illustration:bof1-monster-slime -->
 
-<!-- illustration:bof1-diary-m21840041-5-japanese -->
-![リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.](https://livedoor.blogimg.jp/muuniel/imgs/b/5/b5b5fcc6.jpg)
+<!-- illustration:bof1-names-q1-2-japanese -->
+![リュウ (Ryu) strikes back (はんげき) at a リーパー (Flea) on the way to カンタベル (Camlon).](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-hangeki.jpg)
 
-*リュウ (Ryu) fights two Fleas near ドラグニール (Drogen). The player named him ムニエル.*
+*リュウ (Ryu) strikes back (はんげき) at a リーパー (Flea) on the way to カンタベル (Camlon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【深夜3時のレベル上げ】ブレスオブファイア【画像多めのプレイ日記②】). [Source](https://planet0.website/game-diary/breath-of-fire-play2/).
+<!-- /illustration:bof1-names-q1-2-japanese -->
+
+<!-- illustration:bof1-diary-m21840041-5-japanese -->
+![リュウ (Ryu) fights two リーパー (Flea) near ドラグニール (Drogen). The player named him ムニエル.](https://livedoor.blogimg.jp/muuniel/imgs/b/5/b5b5fcc6.jpg)
+
+*リュウ (Ryu) fights two リーパー (Flea) near ドラグニール (Drogen). The player named him ムニエル.*
 
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html).
 <!-- /illustration:bof1-diary-m21840041-5-japanese -->
@@ -94,6 +102,14 @@ Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレ
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
 <!-- /illustration:bof1-monster-creep -->
 
+<!-- illustration:bof1-names-p3-21-japanese -->
+![リュウ (Ryu) meets a Beak on a bridge over the lava below ナナイ王国 (Nanai).](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kantaberu-battle.jpg)
+
+*リュウ (Ryu) meets a Beak on a bridge over the lava below ナナイ王国 (Nanai).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍かよぉおお!!!】ブレスオブファイア【画像多めのプレイ日記③】). [Source](https://planet0.website/game-diary/breath-of-fire-play3/).
+<!-- /illustration:bof1-names-p3-21-japanese -->
+
 <!-- illustration:bof1-monster-beak -->
 ![A Beak in Camlon Castle.](https://lparchive.org/Breath-of-Fire/Update%2002/23-020.png)
 
@@ -145,7 +161,7 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | Japanese | English | HP | Atk | Def | Agi | EXP | GP | Drops | Place | What it does |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | スライム | Slime | 12 | 2 | 1 | 1 | 1 | 3 | Herb | Around Drogen |  |
-|  | Flea | 15 | 5 | 1 | 2 | 3 | 4 | Herb | Around Camlon | Often acts first |
+| リーパー | Flea | 15 | 5 | 1 | 2 | 3 | 4 | Herb | Around Camlon | Often acts first |
 | ビルブル | Bulla | 20 | 8 | 1 | 4 | 3 | 4 | Herb | Around Drogen | More HP than the others around Drogen |
 |  | Gloom | 12 | 18 | 13 | 9 | 5 |  | Herb | Camlon Castle | Casts T.Bolt |
 | マッドマン | Creep | 25 | 8 | 1 | 4 | 8 | 8 | Herb | Camlon Castle | No special attack |
@@ -522,6 +538,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2034/).
 <!-- /illustration:bof1-monster-d-flea-and-m-flea -->
 
+<!-- illustration:bof1-names-55006-03-japanese -->
+![The party lands a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a6fed68a067e802b2edd3765cc009c4f.png)
+
+*The party lands a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
+<!-- /illustration:bof1-names-55006-03-japanese -->
+
 <!-- illustration:bof1-monster-nautulis -->
 ![A Nautulis in the cave on the way to Spring.](https://lparchive.org/Breath-of-Fire/Update%2034/7-004.png)
 
@@ -537,6 +561,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2034/).
 <!-- /illustration:bof1-monster-phoenix -->
+
+<!-- illustration:bof1-names-54973-08-japanese -->
+![The party lands a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3ca7ab3938d4db9e778143792b872e32.png)
+
+*The party lands a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
+<!-- /illustration:bof1-names-54973-08-japanese -->
 
 <!-- illustration:bof1-monster-blazex -->
 ![A BlazeX in Mote's tower.](https://lparchive.org/Breath-of-Fire/Update%2035/45-034.png)
@@ -650,12 +682,12 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | オークマスター | WarHogX | 280 | 140 | 42 | 70 | 340 | 120 |  | Mote's Dream | Casts Burn Out on everybody |
 |  | D.Flea | 200 | 100 | 39 | 50 | 280 | 90 | Acorn | Spring Tower |  |
 |  | M.Flea | 100 | 120 | 1 | 60 | 420 | 100 |  | Around Carmen | Casts Shock, so take it out first |
-|  | Nautulis | 200 | 128 | 1 | 64 | 700 | 300 |  | Around Carmen |  |
+| クロムデンデ | Nautulis | 200 | 128 | 1 | 64 | 700 | 300 |  | Around Carmen |  |
 |  | DogFishX | 300 | 120 | 1 | 60 | 280 | 90 |  | Around Carmen |  |
 |  | Flower | 700 | 140 | 99 | 70 | 600 | 200 | Life2 | Around Spring |  |
 | ゼリーゴーレム | Golem | 3,000 | 160 | 0 | 80 | 430 |  |  | Mote's Dream | 60 to 70 damage with each hit |
 | フェニックス | Phoenix | 240 | 128 | 0 | 60 | 120 | 60 | Herb | Spring Tower | Slow. Its fire ignores defense |
-|  | BlazeX | 2,400 | 120 | 40 | 60 | 420 | 100 |  | Spring Tower | Magic on everybody for around 70 damage |
+| デビルゴースト | BlazeX | 2,400 | 120 | 40 | 60 | 420 | 100 |  | Spring Tower | Magic on everybody for around 70 damage |
 | ファイアヘッド | FireHead | 240 | 140 | 44 | 67 | 700 | 500 |  | Spring Tower | Raises its defense and casts strong fire magic |
 |  | D.Rider | 44 | 65 | 47 | 32 | 50 | 30 |  | Tock | Weak for this place |
 | タランチュラ | Widow | 300 | 164 | 41 | 82 | 280 | 90 |  | Tyr's Tower | A stronger Spider |
@@ -684,7 +716,7 @@ The numbers are the ones that ゲームの里 gives for its codes. 60 and 69 are
 | 02 | まほうつかい | Wizard | 41 | コダイバナ | FlowerX |
 | 03 | まほうつかい | Wizard | 42 | デビマンダー | HornToad |
 | 04 | まほうつかい | Wizard | 43 | ジグムト | Mote |
-| 05 | リーパー |  | 44 | カーラ | Cerl |
+| 05 | リーパー | Flea | 44 | カーラ | Cerl |
 | 06 | セントクイナ | Avian | 45 | ドリーマー | Mothro |
 | 07 | マイコニッド |  | 46 | グラニッド | P.Bug |
 | 08 | サンダークライ |  | 47 | ワシヘビ |  |
@@ -721,9 +753,9 @@ The numbers are the ones that ゲームの里 gives for its codes. 60 and 69 are
 | 27 | サボ |  | 67 | プチオーム |  |
 | 28 | シーボウマン | Archer | 68 | マッスル |  |
 | 29 | ベルゼブ |  | 6A | とびウオ |  |
-| 2A | シーランサー |  | 6B | デビルゴースト |  |
+| 2A | シーランサー |  | 6B | デビルゴースト | BlazeX |
 | 2B | ワーム |  | 6C | シーブロブ |  |
-| 2C | しょうぐん | Knight or General | 6D | クロムデンデ |  |
+| 2C | しょうぐん | Knight or General | 6D | クロムデンデ | Nautulis |
 | 2D | ドリーマー | Mothro | 6E | タランチュラ | Widow |
 | 2E | ジグムト | Mote | 6F | メタルリーパー |  |
 | 2F | しんえいたい |  | 70 | おおふなむし |  |
