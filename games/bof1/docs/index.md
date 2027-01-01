@@ -10,6 +10,14 @@ Breath of Fire I has separate Super Nintendo and Game Boy Advance implementation
 Japanese promotional image published August 13, 2015; pictured platform and revision unidentified. Capcom (game image); Gueed (editor); 4Gamer / Aetas (publication). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150813040/).
 <!-- /illustration:bof1-capcom-portal-005 -->
 
+<!-- illustration:bof1-english-005 -->
+![Jade says that the orders were to eliminate all Light Dragons.](https://lparchive.org/Breath-of-Fire/Update%2001/44-036.png)
+
+*Jade says that the orders were to eliminate all Light Dragons.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2001/).
+<!-- /illustration:bof1-english-005 -->
+
 <!-- illustration:bof1-capcom-scene-earth-key -->
 ![Capcom titles this scene 大地の鍵入手. The message asks whether to take something like a key from the middle.](https://www.4gamer.net/games/227/G022777/20150831057/SS/009.jpg)
 
@@ -17,6 +25,14 @@ Japanese promotional image published August 13, 2015; pictured platform and revi
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof1-capcom-scene-earth-key -->
+
+<!-- illustration:bof1-english-earth-key -->
+![The message says that you find a key and asks if you will take it.](https://lparchive.org/Breath-of-Fire/Update%2003/35-032.png)
+
+*The message says that you find a key and asks if you will take it.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
+<!-- /illustration:bof1-english-earth-key -->
 
 <!-- illustration:bof1-capcom-scene-nina-rescue -->
 ![Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor.](https://www.4gamer.net/games/227/G022777/20150831057/SS/010.jpg)

@@ -84,10 +84,29 @@ themeButton.addEventListener('click',()=>{
   themeLabel();
 });
 const navigation = document.querySelector('#navigation');
-const artworkRegion=document.querySelector('#artwork-region');
-if(artworkRegion){
-  const records=JSON.parse(document.querySelector('#artwork-data').textContent);
-  artworkRegion.disabled=false;
+const pictureChoice=document.querySelector('#picture-language');
+const pictureRegions=[...pictureChoice.options].map(option=>option.value);
+function showPictureLanguage(region){
+  if(!pictureRegions.includes(region))region='japanese';
+  const root=document.documentElement,changed=root.dataset.pictureRegion!==region;
+  root.dataset.pictureRegion=region;
+  root.dataset.pictureLanguage=region==='japanese'?'japanese':'english';
+  pictureChoice.value=region;
+  if(changed)document.dispatchEvent(new Event('picturelanguagechange'));
+}
+function savedPictureLanguage(){try{return localStorage.getItem('bof3-picture-language');}catch{return document.documentElement.dataset.pictureRegion;}}
+pictureChoice.disabled=false;
+showPictureLanguage(document.documentElement.dataset.pictureRegion);
+pictureChoice.addEventListener('change',()=>{
+  try{localStorage.setItem('bof3-picture-language',pictureChoice.value);}catch{ /* The choice still works on this page without storage. */ }
+  showPictureLanguage(pictureChoice.value);
+});
+// Keep other tabs and pages reopened with the Back button on the same choice.
+addEventListener('storage',event=>{if(event.key==='bof3-picture-language'||event.key===null)showPictureLanguage(savedPictureLanguage());});
+addEventListener('pageshow',event=>{if(event.persisted)showPictureLanguage(savedPictureLanguage());});
+const artworkData=document.querySelector('#artwork-data');
+if(artworkData){
+  const records=JSON.parse(artworkData.textContent);
   const names={japanese:'Japanese','north-american':'North American',european:'European'};
   const kinds={'box-front':'cover',promotional:'promotional artwork','title-screen':'title screen',screenshot:'screenshot'};
   const sourceFor=record=>record?.usage==='remote-reference'?(record.previewUrl??record.imageUrl):record?.usage==='source-permitted'?(record.localPath?base+record.localPath:record.imageUrl):null;
@@ -101,20 +120,21 @@ if(artworkRegion){
     }else{
       const note=document.createElement('span');note.className='art-placeholder';note.textContent='Artwork source below.';frame.append(note);
     }
-    card.querySelector('[data-art-caption]').textContent=(fallback?names[artworkRegion.value]+' artwork unavailable. Showing ':'')+caption;
+    card.querySelector('[data-art-caption]').textContent=(fallback?names[pictureChoice.value]+' artwork unavailable. Showing ':'')+caption;
     card.querySelector('[data-art-source]').href=record.sourcePage;
   }
   function updateArtwork(){
-    const region=artworkRegion.value;
+    const region=pictureChoice.value;
     for(const card of document.querySelectorAll('[data-game-card]')){
       const selected=records.find(record=>record.gameId===card.dataset.gameCard&&record.region===region);
       const available=Boolean(sourceFor(selected));
       const record=available?selected:records.find(record=>record.gameId===card.dataset.gameCard&&record.region==='japanese');
       showArtwork(card,record,!available);
     }
-    document.querySelector('[data-art-status]').textContent=names[region]+' artwork. Missing images use Japanese artwork.';
+    document.querySelector('[data-art-status]').textContent=names[region]+' covers. Missing ones use the Japanese cover. Change them with Picture language at the top.';
   }
-  artworkRegion.addEventListener('change',updateArtwork);
+  document.addEventListener('picturelanguagechange',updateArtwork);
+  if(pictureChoice.value!=='japanese')updateArtwork();
   function artworkFailed(img){
     const card=img.closest('[data-game-card]');
     if(!card)return;

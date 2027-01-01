@@ -18,6 +18,14 @@ Character records begin at `0x8011A94C`, stride `0x98`; current master is u8 rec
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-una-apprentice -->
 
+<!-- illustration:bof4-english-una-apprentice -->
+![The English screen asks who will study under Rwolf.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/48-Breath_of_Fire_IV_00478.jpg)
+
+*The English screen asks who will study under Rwolf.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2009/).
+<!-- /illustration:bof4-english-una-apprentice -->
+
 Red Herring's Lyta prerequisite fragment at RAM `0x801F0D28`, `AREAS011.EMI +0xC6D28`, loads a record's master byte and compares it with Gyosil ID 6. The fragment and note identify that check; they do not provide a complete enrollment or party-scanning control flow. [Original prerequisite note][notes]; [record/pupil readers][tracker]; [shared record constants][game].
 
 ## [41602] Meeting bits and next-reward bytes
@@ -39,6 +47,14 @@ The [Fairy Village reference](../fairy-village/index.md) follows crop workers at
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-master-combo-goal -->
+
+<!-- illustration:bof4-english-master-combo-goal -->
+![Rwolf, a master, talks to the party at Kurok.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg)
+
+*Rwolf, a master, talks to the party at Kurok.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2009/).
+<!-- /illustration:bof4-english-master-combo-goal -->
 
 These are the tracker mappings and read widths, not a declaration that every field has the same native update path:
 
@@ -71,6 +87,14 @@ Red Herring locates master milestone/reward data in the corresponding AREA files
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-una-lesson -->
+
+<!-- illustration:bof4-english-una-lesson -->
+![Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.](https://lparchive.org/Breath-of-Fire-IV/Update%2018/32-Breath_of_Fire_IV_00983.jpg)
+
+*Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2018/).
+<!-- /illustration:bof4-english-una-lesson -->
 
 For example, it locates Momo's milestones at `AREAS002.EMI +0x89160` and explicitly credits **Tony H** for that location. That exact upstream credit is retained without expanding the name into an unverified identity. The same note places Momo's reward table at `+0x8A6A8`. Milestone element widths and all trailing address roles are not established by those offsets alone. [Master note and footnote][notes].
 

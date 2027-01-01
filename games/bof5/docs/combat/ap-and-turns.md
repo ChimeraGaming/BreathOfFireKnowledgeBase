@@ -18,6 +18,14 @@ Japanese promotional image published February 17, 2016; capture build unidentifi
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-combo-bonus -->
 
+<!-- illustration:bof5-english-combo-bonus -->
+![The battle display shows Twin Wake with a combo bonus of 20%.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/113-113.png)
+
+*The battle display shows Twin Wake with a combo bonus of 20%.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-english-combo-bonus -->
+
 ## [51241] Current AP is not the only AP value
 
 The source distinguishes these EE locations:

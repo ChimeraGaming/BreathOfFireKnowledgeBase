@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.21 - 2027-01-01
+
+- Added a picture language choice at the top of every page: Japanese, English (North America) or English (Europe). The site remembers it, and it changes both guide pictures and covers.
+- Paired 19 scenes and screens that now have a Japanese and an English picture.
+- Labeled pictures with their language where it is known.
+
 ## 0.3.20 - 2026-12-31
 
 - Added 11 resources: podcasts from Retronauts and RPGFan, written opinions and a Japanese box art comparison for II.

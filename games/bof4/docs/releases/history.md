@@ -12,6 +12,14 @@ The original editions and modern Windows storefront releases have different date
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 14 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-now-printing -->
 
+<!-- illustration:bof4-english-now-printing -->
+![In Marlok's house, Marlok tells the party that they are asking the wrong person.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/33-Breath_of_Fire_IV_00745.jpg)
+
+*In Marlok's house, Marlok tells the party that they are asking the wrong person.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-english-now-printing -->
+
 | Platform | Date |
 | --- | --- |
 | PlayStation | 2000-04-27 |

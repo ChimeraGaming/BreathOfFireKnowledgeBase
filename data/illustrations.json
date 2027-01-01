@@ -27,7 +27,8 @@
       "Ryu",
       "Frog",
       "Camlon"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-capcom-portal-005",
@@ -55,7 +56,38 @@
       "Dialogue and field view",
       "ジュダス",
       "白竜"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof1-capcom-portal-005"
+  },
+  {
+    "id": "bof1-english-005",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/index.md",
+    "section": "10000",
+    "title": "Jade at the burning village",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2001/44-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2001/",
+    "width": 480,
+    "height": 320,
+    "alt": "Jade says that the orders were to eliminate all Light Dragons.",
+    "caption": "Jade says that the orders were to eliminate all Light Dragons.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Jade",
+      "Light Dragons"
+    ],
+    "language": "english",
+    "scene": "bof1-capcom-portal-005"
   },
   {
     "id": "bof1-original-clog-find",
@@ -81,7 +113,8 @@
     ],
     "subjects": [
       "Clog"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-original-rod5-find",
@@ -110,7 +143,8 @@
     "subjects": [
       "Rod5",
       "Tunlan"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-native-automap",
@@ -135,7 +169,8 @@
     ],
     "subjects": [
       "Native Field Guide map"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-original-big-fish-travel",
@@ -162,7 +197,8 @@
     ],
     "subjects": [
       "Big Fish"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-original-bo-forest",
@@ -192,7 +228,8 @@
       "Forest travel",
       "Romero",
       "Agua"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-native-bestiary",
@@ -217,7 +254,8 @@
     ],
     "subjects": [
       "Native Field Guide bestiary"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-shop-list",
@@ -251,7 +289,8 @@
       "GaiaMask",
       "FlameSH",
       "WorldML"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-battle-commands",
@@ -281,7 +320,8 @@
       "Ox",
       "Bleu",
       "Karn"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-warlock-bar",
@@ -308,7 +348,8 @@
     "subjects": [
       "Warlock",
       "Gobi"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-town-inn",
@@ -336,7 +377,8 @@
       "Bleak",
       "Dragon Shrine",
       "Save point"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-vgmaps-world",
@@ -365,7 +407,8 @@
       "Towns",
       "Caves",
       "Fishing spots"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-capcom-scene-earth-key",
@@ -392,7 +435,38 @@
     "subjects": [
       "大地の鍵",
       "Ryu"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof1-capcom-scene-earth-key"
+  },
+  {
+    "id": "bof1-english-earth-key",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/index.md",
+    "section": "10000",
+    "title": "Taking the key",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2003/35-032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2003/",
+    "width": 480,
+    "height": 320,
+    "alt": "The message says that you find a key and asks if you will take it.",
+    "caption": "The message says that you find a key and asks if you will take it.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "Ryu",
+      "E.Key"
+    ],
+    "language": "english",
+    "scene": "bof1-capcom-scene-earth-key"
   },
   {
     "id": "bof1-capcom-scene-nina-rescue",
@@ -419,7 +493,8 @@
     "subjects": [
       "Ryu",
       "Nina"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-capcom-art-print",
@@ -445,7 +520,8 @@
     "subjects": [
       "Official artwork",
       "Nina"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof1-rpgfan-title-screen",
@@ -470,7 +546,8 @@
     ],
     "subjects": [
       "Title screen"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-sea-floor",
@@ -497,7 +574,8 @@
       "Sea floor",
       "Undersea",
       "Gust"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-desert-tents",
@@ -523,7 +601,8 @@
     "subjects": [
       "Desert settlement",
       "Arad"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-town-bell",
@@ -551,7 +630,8 @@
       "Inn",
       "Bell",
       "Camlon"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-music-floor",
@@ -577,7 +657,8 @@
     "subjects": [
       "Music notes",
       "Tunlan"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-forest-shrine",
@@ -606,7 +687,8 @@
       "Ryu",
       "Dragon Shrine",
       "Dragon Training Shrine"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-underwater-battle",
@@ -636,7 +718,8 @@
       "Ox",
       "Bleu",
       "Karn"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-rpgfan-shop-counter",
@@ -663,7 +746,8 @@
     "subjects": [
       "Shop counter",
       "Weapon shop"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof1-capcom25-bo-hunting",
@@ -691,7 +775,8 @@
       "Bo",
       "Hunting",
       "Ryu"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof2-original-baba-battle",
@@ -721,7 +806,8 @@
       "Ryu",
       "Baba",
       "TagWoods"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-capcom-portal-009",
@@ -750,7 +836,8 @@
       "Dialogue and character recruitment",
       "ボッシュ",
       "Bow"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-native-shop-comparison",
@@ -775,7 +862,8 @@
     ],
     "subjects": [
       "Native shop comparison"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-original-cooking-menu",
@@ -806,7 +894,8 @@
       "Cooking",
       "Tuna",
       "Cond.Up"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-original-lovebr-fishing",
@@ -834,7 +923,8 @@
     "subjects": [
       "LoveBR",
       "Treasure fishing"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-original-sten-gap",
@@ -863,7 +953,8 @@
       "Sten",
       "Gap crossing",
       "Windia"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-original-township-buildings",
@@ -889,7 +980,8 @@
     ],
     "subjects": [
       "TownShip"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-native-automap",
@@ -914,7 +1006,8 @@
     ],
     "subjects": [
       "Native map guide"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-town-shops",
@@ -941,7 +1034,8 @@
       "Inn",
       "Shop",
       "HomeTown"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-world-map",
@@ -967,7 +1061,8 @@
     "subjects": [
       "World map",
       "Coursair"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-battle-menu",
@@ -995,7 +1090,8 @@
       "Bow",
       "Sten",
       "Spar"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-dragon-battle",
@@ -1024,7 +1120,8 @@
       "Bugbear",
       "Harpy",
       "Dragon"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-vgmaps-township",
@@ -1050,7 +1147,8 @@
     ],
     "subjects": [
       "TownShip"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof2-capcom-scene-first-fusion",
@@ -1077,7 +1175,8 @@
     "subjects": [
       "合体",
       "Ryu"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-capcom-scene-battle-show",
@@ -1104,7 +1203,8 @@
     "subjects": [
       "バトルショー",
       "コルセア"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-capcom-art-print",
@@ -1129,7 +1229,35 @@
     ],
     "subjects": [
       "Official artwork"
-    ]
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-gamespark-title-screen",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/index.md",
+    "section": "20000",
+    "title": "Japanese title screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gamespark.jp/imgs/zoom/78147.jpg",
+    "sourcePage": "https://www.gamespark.jp/article/2014/10/09/52161.html",
+    "width": 670,
+    "height": 422,
+    "alt": "The Japanese title screen shows the Breath of Fire II logo above PUSH START.",
+    "caption": "The Japanese title screen shows the Breath of Fire II logo above PUSH START.",
+    "version": "Japanese Super Famicom version, pictured in a 2014 article",
+    "credit": "Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ],
+    "language": "japanese",
+    "scene": "bof2-title-screen"
   },
   {
     "id": "bof2-rpgfan-title-screen",
@@ -1154,7 +1282,9 @@
     ],
     "subjects": [
       "Title screen"
-    ]
+    ],
+    "language": "english",
+    "scene": "bof2-title-screen"
   },
   {
     "id": "bof2-rpgfan-town-pub",
@@ -1181,7 +1311,8 @@
       "Pub",
       "Inn",
       "Coursair"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-arena-front",
@@ -1207,7 +1338,8 @@
     "subjects": [
       "Arena",
       "Coursair"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-town-night",
@@ -1236,7 +1368,8 @@
       "Coursair",
       "Church",
       "Save point"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-skull-status",
@@ -1265,7 +1398,8 @@
       "Bow",
       "Sten",
       "Spar"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-bird-battle",
@@ -1293,7 +1427,8 @@
       "Sten",
       "Bow",
       "Spar"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-rpgfan-sten-rip",
@@ -1321,7 +1456,8 @@
     "subjects": [
       "Sten",
       "Rip"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-capcom25-field-battle",
@@ -1351,7 +1487,8 @@
       "Katt",
       "Nina",
       "Gonghead"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof2-gamespark-cartridge",
@@ -1377,7 +1514,8 @@
     "subjects": [
       "Super Famicom",
       "Cartridge"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-gamespark-kaiser-dragon",
@@ -1405,7 +1543,8 @@
       "Ryu",
       "Kaiser Dragon",
       "Ifrit"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-gamespark-katt-union",
@@ -1432,7 +1571,8 @@
     "subjects": [
       "Katt",
       "Shaman union"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-gamespark-fishing",
@@ -1458,7 +1598,8 @@
     "subjects": [
       "Ryu",
       "Fishing"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-gamespark-sten-highfort",
@@ -1486,7 +1627,8 @@
       "Sten",
       "Highfort",
       "Highland"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-party-dialogue",
@@ -1515,7 +1657,8 @@
       "Ryu",
       "Party dialogue on the field",
       "根性だめし"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "gameId": "bof3",
@@ -1545,7 +1688,8 @@
       "Ryu",
       "Momo",
       "Yggdrasil"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-00040",
@@ -1577,7 +1721,8 @@
       "Rei",
       "Ripper",
       "Battle commands"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-00050",
@@ -1607,7 +1752,8 @@
       "Teepo",
       "Ryu",
       "Formations"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-01049",
@@ -1636,7 +1782,8 @@
       "Ryu",
       "Accession",
       "Dragon genes"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-01058",
@@ -1665,7 +1812,8 @@
       "Warrior-family form",
       "Garr",
       "Momo"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-00905",
@@ -1695,7 +1843,8 @@
       "Container Yard",
       "Garr",
       "Momo"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-01027",
@@ -1722,7 +1871,8 @@
     ],
     "subjects": [
       "Myria"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-village-reward",
@@ -1749,7 +1899,8 @@
     "subjects": [
       "Life Shard",
       "Village reward message"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-village-assignment",
@@ -1776,7 +1927,8 @@
     "subjects": [
       "Fairy Village",
       "Assignment board"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-01086",
@@ -1803,7 +1955,8 @@
     "subjects": [
       "Fairy Village",
       "Merchant"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-casting-gauge",
@@ -1828,7 +1981,8 @@
     ],
     "subjects": [
       "Fishing cast gauge"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-fish-record",
@@ -1856,7 +2010,8 @@
       "Octopus",
       "Rodmaster rank",
       "Fish records"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-00935",
@@ -1884,7 +2039,8 @@
     "subjects": [
       "Demonsbane",
       "Myria Station"
-    ]
+    ],
+    "language": "english"
   },
   {
     "gameId": "bof3",
@@ -1914,7 +2070,8 @@
       "Rei",
       "Steel Grave",
       "Ladders"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-field-layers",
@@ -1939,7 +2096,8 @@
     ],
     "subjects": [
       "Field scenery and character sprites"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-gameplay-00099",
@@ -1966,7 +2124,8 @@
     ],
     "subjects": [
       "Mygas"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-00047",
@@ -1992,7 +2151,8 @@
     ],
     "subjects": [
       "Yraall Region"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-00906",
@@ -2019,7 +2179,8 @@
     "subjects": [
       "Caer Xhan",
       "Desert"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-gameplay-00759",
@@ -2050,7 +2211,8 @@
       "Seeds",
       "Vinegar",
       "Horseradish"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-items-menu",
@@ -2078,7 +2240,8 @@
       "Ryu",
       "Rei",
       "Momo"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-manillo-catch",
@@ -2103,7 +2266,8 @@
     ],
     "subjects": [
       "Manillo"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-dragon-egg-gang",
@@ -2132,7 +2296,8 @@
       "Egg Gang",
       "Magic Ball",
       "Ryu"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-tankbot-multibot",
@@ -2162,7 +2327,8 @@
       "Ryu",
       "Nina",
       "Rei"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-skill-learned",
@@ -2191,7 +2357,41 @@
       "Ryu",
       "アサシン",
       "ねらい撃ち"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-skill-learned"
+  },
+  {
+    "id": "bof3-english-skill-learned",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/index.md",
+    "section": "31207",
+    "title": "Teepo learns Influence",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/10-SLUS_004.22_26122012_144923_0473.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "The message says that Teepo learned Influence during a battle with Goblins and a BossGbln.",
+    "caption": "The message says that Teepo learned Influence during a battle with Goblins and a BossGbln.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Teepo",
+      "Influence",
+      "Goblin",
+      "BossGbln"
+    ],
+    "language": "english",
+    "scene": "bof3-rpgfan-skill-learned"
   },
   {
     "id": "bof3-rpgfan-catch-message",
@@ -2216,7 +2416,8 @@
     ],
     "subjects": [
       "Fishing catch message"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-title-2005",
@@ -2241,7 +2442,8 @@
     ],
     "subjects": [
       "Title screen"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-goblins",
@@ -2269,7 +2471,8 @@
       "BossGbln",
       "Goblin",
       "Teepo"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-bombers",
@@ -2298,7 +2501,8 @@
       "Ryu",
       "Garr",
       "Rei"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-insector-dragnfly",
@@ -2325,7 +2529,8 @@
     "subjects": [
       "Insector",
       "Dragnfly"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-gisshan-charyb-scylla",
@@ -2355,7 +2560,8 @@
       "Charyb",
       "Scylla",
       "Mount Zublo"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-coin-lure",
@@ -2381,7 +2587,8 @@
     "subjects": [
       "Coin",
       "Lure"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-bigmouth-catch",
@@ -2406,7 +2613,36 @@
     ],
     "subjects": [
       "ビッグマウス"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-bigmouth-catch"
+  },
+  {
+    "id": "bof3-english-bigmouth-catch",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31700",
+    "title": "Bass catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/68-SLUS_004.22_07012013_112716_0884.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "The English catch record shows Bass at 31 cm and 280 points.",
+    "caption": "The English catch record shows Bass at 31 cm and 280 points.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Bass"
+    ],
+    "language": "english",
+    "scene": "bof3-rpgfan-bigmouth-catch"
   },
   {
     "id": "bof3-rpgfan-camp",
@@ -2435,7 +2671,8 @@
       "Rei",
       "Ryu",
       "Momo"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-dragon-tankbot",
@@ -2464,7 +2701,8 @@
       "Ryu",
       "TankBot",
       "Thrasher"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof3-rpgfan-japanese-equipment",
@@ -2492,7 +2730,39 @@
     "subjects": [
       "Ryu",
       "Equipment"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-japanese-equipment"
+  },
+  {
+    "id": "bof3-english-japanese-equipment",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31103",
+    "title": "English equipment screen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/77-SLUS_004.22_29122012_145757_0832.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "The English equipment screen lists Teepo's Pwr, Def, Int and Agl above the equipped items. This player named Ryu Ken.",
+    "caption": "The English equipment screen lists Teepo's Pwr, Def, Int and Agl above the equipped items. This player named Ryu Ken.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Teepo",
+      "Equipment"
+    ],
+    "language": "english",
+    "scene": "bof3-rpgfan-japanese-equipment"
   },
   {
     "id": "bof3-rpgfan-village-menu",
@@ -2518,7 +2788,38 @@
     ],
     "subjects": [
       "Fairy Village"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof3-rpgfan-village-menu"
+  },
+  {
+    "id": "bof3-english-village-menu",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/index.md",
+    "section": "31800",
+    "title": "English faerie village menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/61-SLUS_004.22_22012013_140145_0812.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "The English faerie village menu shows Culture 0, with Hunt, Clear and Build on the right.",
+    "caption": "The English faerie village menu shows Culture 0, with Hunt, Clear and Build on the right.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "Faerie village",
+      "Culture"
+    ],
+    "language": "english",
+    "scene": "bof3-rpgfan-village-menu"
   },
   {
     "id": "bof3-capcom-scene-mcneil-manor",
@@ -2544,7 +2845,40 @@
     ],
     "subjects": [
       "マクニール邸"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof3-capcom-scene-mcneil-manor"
+  },
+  {
+    "id": "bof3-english-mcneil-manor",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32400",
+    "title": "Facing McNeil in the manor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/56-SLUS_004.22_29122012_130938_0738.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "In McNeil's bedroom, Teepo answers, \"Who cares who we are?\"",
+    "caption": "In McNeil's bedroom, Teepo answers, \"Who cares who we are?\"",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "McNeil",
+      "Teepo",
+      "Rei",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-capcom-scene-mcneil-manor"
   },
   {
     "id": "bof3-capcom-scene-nina-captured",
@@ -2571,7 +2905,39 @@
       "Nina",
       "バリオ",
       "サント"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof3-capcom-scene-nina-captured"
+  },
+  {
+    "id": "bof3-english-nina-captured",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/index.md",
+    "section": "32400",
+    "title": "Balio and Sunder capture Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/45-SLUS_004.22_04012013_150640_0890.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "Sunder praises Balio beside the cell after they catch Nina. Ryu is still locked inside.",
+    "caption": "Sunder praises Balio beside the cell after they catch Nina. Ryu is still locked inside.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Balio",
+      "Sunder",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-capcom-scene-nina-captured"
   },
   {
     "id": "bof3-capcom-art-print",
@@ -2598,7 +2964,8 @@
       "Official artwork",
       "Ryu",
       "Nina"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-world-map",
@@ -2623,7 +2990,8 @@
     ],
     "subjects": [
       "World map"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-ryu",
@@ -2648,7 +3016,8 @@
     ],
     "subjects": [
       "Ryu"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-nina",
@@ -2673,7 +3042,8 @@
     ],
     "subjects": [
       "Nina"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-rei",
@@ -2698,7 +3068,8 @@
     ],
     "subjects": [
       "Rei"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-teepo",
@@ -2723,7 +3094,8 @@
     ],
     "subjects": [
       "Teepo"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-garr",
@@ -2748,7 +3120,8 @@
     ],
     "subjects": [
       "Garr"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-momo",
@@ -2773,7 +3146,8 @@
     ],
     "subjects": [
       "Momo"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-honey",
@@ -2798,7 +3172,8 @@
     ],
     "subjects": [
       "Honey"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-artwork-peco",
@@ -2823,7 +3198,8 @@
     ],
     "subjects": [
       "Peco"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof3-capcom25-camp",
@@ -2854,7 +3230,8 @@
       "Ryu",
       "Momo",
       "Garr"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-original-kham-battle",
@@ -2881,7 +3258,8 @@
     "subjects": [
       "Fou-Lu",
       "Kham"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-original-enemy-skill-learning",
@@ -2911,7 +3289,8 @@
       "Rest",
       "Ryu",
       "Nina"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-original-first-fishing-location",
@@ -2939,7 +3318,8 @@
     "subjects": [
       "South Desert",
       "Fish Spot"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-manillo-stamp-card",
@@ -2965,7 +3345,8 @@
     ],
     "subjects": [
       "Manillo stamp card"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-official-ryu-foulu-art",
@@ -2991,7 +3372,8 @@
     ],
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "language": "none"
   },
   {
     "id": "bof4-original-ammonia-pickup",
@@ -3018,7 +3400,8 @@
     "subjects": [
       "Ammonia",
       "Cliff"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-original-foulu-introduction",
@@ -3047,7 +3430,8 @@
       "Fou-Lu",
       "Tomb",
       "Zhinga Mts."
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-player-world-map",
@@ -3073,7 +3457,8 @@
     ],
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2026-12-31",
+    "language": "english"
   },
   {
     "id": "bof4-yorae-battle-hud",
@@ -3098,7 +3483,8 @@
     ],
     "subjects": [
       "Yorae battle display"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-yorae-camp-menu-bitmap",
@@ -3123,7 +3509,8 @@
     ],
     "subjects": [
       "Camp menu with bitmap lettering"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-rpgfan-pier-compass",
@@ -3151,7 +3538,8 @@
       "Compass",
       "Ershin",
       "Scias"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-rpgfan-tower-compass",
@@ -3180,7 +3568,8 @@
       "Cray",
       "Compass",
       "Wyndia"
-    ]
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-rpgfan-now-printing",
@@ -3207,7 +3596,39 @@
       "Portrait",
       "Dialogue",
       "Marlok's house"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof4-rpgfan-now-printing"
+  },
+  {
+    "id": "bof4-english-now-printing",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/history.md",
+    "section": "40321",
+    "title": "Marlok answers the party",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/33-Breath_of_Fire_IV_00745.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/",
+    "width": 640,
+    "height": 480,
+    "alt": "In Marlok's house, Marlok tells the party that they are asking the wrong person.",
+    "caption": "In Marlok's house, Marlok tells the party that they are asking the wrong person.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Marlok",
+      "Nina",
+      "Ryu",
+      "Cray"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-now-printing"
   },
   {
     "id": "bof4-rpgfan-fire-combo",
@@ -3235,7 +3656,8 @@
       "Combo",
       "Fire",
       "火"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-wind-combo",
@@ -3263,7 +3685,8 @@
       "Combo",
       "Wind",
       "風"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-water-combo",
@@ -3291,7 +3714,8 @@
       "Combo",
       "Water",
       "水"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-earth-combo",
@@ -3319,7 +3743,8 @@
       "Combo",
       "Earth",
       "土"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-foulu-magic",
@@ -3348,7 +3773,8 @@
       "Fou-Lu",
       "地破土",
       "変身かいじょ"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-skill-menu",
@@ -3375,7 +3801,41 @@
     "subjects": [
       "Skills",
       "スーパーコンボ"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof4-rpgfan-skill-menu"
+  },
+  {
+    "id": "bof4-english-skill-menu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/learning.md",
+    "section": "41263",
+    "title": "English skill menu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/33-Breath_of_Fire_IV_00984.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/",
+    "width": 640,
+    "height": 480,
+    "alt": "The English skill screen lists Blind, Rest, Burn, Chlorine and Feint beside the party's HP and AP.",
+    "caption": "The English skill screen lists Blind, Rest, Burn, Chlorine and Feint beside the party's HP and AP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Blind",
+      "Rest",
+      "Burn",
+      "Chlorine",
+      "Feint"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-skill-menu"
   },
   {
     "id": "bof4-rpgfan-scias-learns",
@@ -3402,7 +3862,8 @@
     "subjects": [
       "Scias",
       "みだれ撃ち"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-una-apprentice",
@@ -3431,7 +3892,40 @@
       "Ryu",
       "Cray",
       "Nina"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof4-rpgfan-una-apprentice"
+  },
+  {
+    "id": "bof4-english-una-apprentice",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/masters/index.md",
+    "section": "41601",
+    "title": "Choosing a student for Rwolf",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/48-Breath_of_Fire_IV_00478.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/",
+    "width": 640,
+    "height": 480,
+    "alt": "The English screen asks who will study under Rwolf.",
+    "caption": "The English screen asks who will study under Rwolf.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "menus"
+    ],
+    "subjects": [
+      "Rwolf",
+      "Nina",
+      "Ryu",
+      "Cray"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-una-apprentice"
   },
   {
     "id": "bof4-rpgfan-master-combo-goal",
@@ -3458,7 +3952,38 @@
     "subjects": [
       "Combo",
       "Rwolf"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof4-rpgfan-master-combo-goal"
+  },
+  {
+    "id": "bof4-english-master-combo-goal",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/masters/index.md",
+    "section": "41603",
+    "title": "Rwolf at Kurok",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rwolf, a master, talks to the party at Kurok.",
+    "caption": "Rwolf, a master, talks to the party at Kurok.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "combat"
+    ],
+    "subjects": [
+      "Rwolf",
+      "Kurok"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-master-combo-goal"
   },
   {
     "id": "bof4-rpgfan-una-lesson",
@@ -3486,7 +4011,38 @@
       "Una",
       "Ryu",
       "全力"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof4-rpgfan-una-lesson"
+  },
+  {
+    "id": "bof4-english-una-lesson",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/masters/index.md",
+    "section": "41604",
+    "title": "Una in her house",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/32-Breath_of_Fire_IV_00983.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/",
+    "width": 640,
+    "height": 480,
+    "alt": "Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.",
+    "caption": "Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "abilities"
+    ],
+    "subjects": [
+      "Una",
+      "Kahn"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-una-lesson"
   },
   {
     "id": "bof4-rpgfan-nina-cheer",
@@ -3513,7 +4069,8 @@
     "subjects": [
       "Nina",
       "スイミンクラブ"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-enemy-data",
@@ -3540,7 +4097,38 @@
     "subjects": [
       "めだまグミ",
       "Treasure"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof4-rpgfan-enemy-data"
+  },
+  {
+    "id": "bof4-english-enemy-data",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/rewards.md",
+    "section": "41291",
+    "title": "Eye Goo data",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/3-Breath_of_Fire_IV_00134.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/",
+    "width": 640,
+    "height": 480,
+    "alt": "The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.",
+    "caption": "The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "menus"
+    ],
+    "subjects": [
+      "Eye Goo",
+      "Rest"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-enemy-data"
   },
   {
     "id": "bof4-rpgfan-battle-equip",
@@ -3568,7 +4156,8 @@
     "subjects": [
       "Ershin",
       "ラプタークロー"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-capcom-scene-parts",
@@ -3596,7 +4185,8 @@
       "Ryu",
       "Nina",
       "ラッソ"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-capcom-scene-senesta",
@@ -3623,7 +4213,41 @@
     "subjects": [
       "マーロック",
       "セネスタ"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof4-capcom-scene-senesta"
+  },
+  {
+    "id": "bof4-english-senesta",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40000",
+    "title": "Asking Marlok about Elina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/28-Breath_of_Fire_IV_00741.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/",
+    "width": 640,
+    "height": 480,
+    "alt": "In Marlok's house in Synesta, Marlok begins to remember carrying a passenger.",
+    "caption": "In Marlok's house in Synesta, Marlok begins to remember carrying a passenger.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Marlok",
+      "Synesta",
+      "Nina",
+      "Ryu",
+      "Cray"
+    ],
+    "language": "english",
+    "scene": "bof4-capcom-scene-senesta"
   },
   {
     "id": "bof4-artwork-ryu",
@@ -3648,7 +4272,8 @@
     ],
     "subjects": [
       "Ryu"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-nina",
@@ -3673,7 +4298,8 @@
     ],
     "subjects": [
       "Nina"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-cray",
@@ -3698,7 +4324,8 @@
     ],
     "subjects": [
       "Cray"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-ershin",
@@ -3723,7 +4350,8 @@
     ],
     "subjects": [
       "Ershin"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-scias",
@@ -3748,7 +4376,8 @@
     ],
     "subjects": [
       "Scias"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-ursula",
@@ -3773,7 +4402,8 @@
     ],
     "subjects": [
       "Ursula"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-foulu",
@@ -3799,7 +4429,8 @@
     "subjects": [
       "Fou-Lu",
       "Won-qu"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-rasso",
@@ -3824,7 +4455,8 @@
     ],
     "subjects": [
       "Rasso"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-yohm",
@@ -3850,7 +4482,8 @@
     "subjects": [
       "Yohm",
       "ヨム公"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-won-qu",
@@ -3876,7 +4509,8 @@
     "subjects": [
       "Won-qu",
       "オンクー"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-soldiers",
@@ -3903,7 +4537,8 @@
       "Ursula",
       "Rasso",
       "Soldiers"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-senesta",
@@ -3929,7 +4564,8 @@
     ],
     "subjects": [
       "セネスタ"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-forest",
@@ -3957,7 +4593,8 @@
       "Ryu",
       "Nina",
       "Forest Creature"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-sand",
@@ -3983,7 +4620,8 @@
     "subjects": [
       "Sand artwork",
       "Sand Worm"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-sea",
@@ -4009,7 +4647,8 @@
     "subjects": [
       "Sea artwork",
       "Creature Concept Art"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-ship",
@@ -4034,7 +4673,8 @@
     ],
     "subjects": [
       "Ship artwork"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-cannon",
@@ -4059,7 +4699,8 @@
     ],
     "subjects": [
       "Cannon artwork"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-town-red",
@@ -4084,7 +4725,8 @@
     ],
     "subjects": [
       "Town artwork"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-town-stone",
@@ -4109,7 +4751,8 @@
     ],
     "subjects": [
       "Town artwork"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-town-blue",
@@ -4134,7 +4777,8 @@
     ],
     "subjects": [
       "Town artwork"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-town-green",
@@ -4159,7 +4803,8 @@
     ],
     "subjects": [
       "Town artwork"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-aura-dragon",
@@ -4185,7 +4830,8 @@
     "subjects": [
       "オーラドラゴン",
       "Aura Dragon"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-artwork-grass-dragon",
@@ -4211,7 +4857,8 @@
     "subjects": [
       "草ドラゴン",
       "Grass Dragon"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-capcom25-camp",
@@ -4242,7 +4889,8 @@
       "Ershin",
       "Cray",
       "Ryu"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-ap-command-list",
@@ -4269,7 +4917,8 @@
     "subjects": [
       "Ryu",
       "AP command list"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-rpgfan-bird-enemy",
@@ -4295,7 +4944,8 @@
     "subjects": [
       "Bird-like creature",
       "Mama Nugget"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-battle-hud",
@@ -4323,7 +4973,8 @@
       "Nina",
       "D-Counter",
       "Magic"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-rpgfan-field-bats",
@@ -4353,7 +5004,8 @@
       "Bat-like enemies",
       "Local map",
       "Lil' Lantern Bats"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-original-colony-field",
@@ -4382,7 +5034,8 @@
       "Ant Colony",
       "Ryu",
       "Colony field view"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-rpgfan-nina-mesh",
@@ -4407,7 +5060,8 @@
     ],
     "subjects": [
       "Nina"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-party-corridor",
@@ -4435,7 +5089,8 @@
       "Lin",
       "Nina",
       "EndSector"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-name-entry",
@@ -4463,7 +5118,8 @@
       "Ryu",
       "Name entry",
       "Identity card"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-catwalks",
@@ -4491,7 +5147,8 @@
       "Ryu",
       "Industrial catwalks",
       "EndSector Borough"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-fire-battle",
@@ -4518,7 +5175,8 @@
       "D-Counter",
       "Minimap",
       "Ryu"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-capcom-scene-tutorial-girl",
@@ -4544,7 +5202,38 @@
     ],
     "subjects": [
       "教えたガール"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof5-capcom-scene-tutorial-girl"
+  },
+  {
+    "id": "bof5-english-tutorial-girl",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/index.md",
+    "section": "50000",
+    "title": "The tutorial girl",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/99-099.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The girl with the puppet offers combat tips to Ryu's partner Bosch. The choices match the Japanese picture.",
+    "caption": "The girl with the puppet offers combat tips to Ryu's partner Bosch. The choices match the Japanese picture.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "Bosch",
+      "Combat tips"
+    ],
+    "language": "english",
+    "scene": "bof5-capcom-scene-tutorial-girl"
   },
   {
     "id": "bof5-capcom-scene-dragon",
@@ -4571,7 +5260,8 @@
     ],
     "subjects": [
       "Ryu"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-rpgfan-nina-water",
@@ -4598,7 +5288,8 @@
     "subjects": [
       "Nina",
       "Minimap"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-bomb-alert",
@@ -4625,7 +5316,8 @@
     "subjects": [
       "Bomb",
       "Enemies"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-field-crawlers",
@@ -4652,7 +5344,8 @@
     "subjects": [
       "Ryu",
       "D-Counter"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-lin-shooting",
@@ -4678,7 +5371,8 @@
     ],
     "subjects": [
       "Lin"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-field-strike",
@@ -4705,7 +5399,8 @@
     "subjects": [
       "Ryu",
       "Field attack"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-rpgfan-item-pickup",
@@ -4731,7 +5426,37 @@
     "subjects": [
       "こんらんキノコ",
       "Nina"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof5-rpgfan-item-pickup"
+  },
+  {
+    "id": "bof5-english-item-pickup",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/save-data/inventory.md",
+    "section": "51960",
+    "title": "Picking up Dynamite",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/129-129.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The English message shows that one Dynamite was picked up. Bosch is leading the party.",
+    "caption": "The English message shows that one Dynamite was picked up. Bosch is leading the party.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Bosch",
+      "Dynamite"
+    ],
+    "language": "english",
+    "scene": "bof5-rpgfan-item-pickup"
   },
   {
     "id": "bof5-rpgfan-nina-padama",
@@ -4758,7 +5483,8 @@
     "subjects": [
       "Nina",
       "パダーマ"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-rpgfan-combo-bonus",
@@ -4785,7 +5511,38 @@
     "subjects": [
       "テラ＝ブレイク",
       "Combo"
-    ]
+    ],
+    "language": "japanese",
+    "scene": "bof5-rpgfan-combo-bonus"
+  },
+  {
+    "id": "bof5-english-combo-bonus",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/ap-and-turns.md",
+    "section": "51240",
+    "title": "Twin Wake combo bonus",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/113-113.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The battle display shows Twin Wake with a combo bonus of 20%.",
+    "caption": "The battle display shows Twin Wake with a combo bonus of 20%.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Twin Wake",
+      "Combo"
+    ],
+    "language": "english",
+    "scene": "bof5-rpgfan-combo-bonus"
   },
   {
     "id": "bof5-artwork-ryu",
@@ -4810,7 +5567,8 @@
     ],
     "subjects": [
       "Ryu"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-artwork-nina",
@@ -4835,7 +5593,8 @@
     ],
     "subjects": [
       "Nina"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof5-archives-combo",
@@ -4863,7 +5622,8 @@
       "舞散",
       "テラ＝ブレイク",
       "円舞陣"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-archives-nina-battle",
@@ -4893,7 +5653,8 @@
       "LV2 Attack",
       "LV3 Attack",
       "Death Cow"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-capcom25-trio",
@@ -4920,7 +5681,8 @@
       "Ryu",
       "Nina",
       "Lin"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-test-costume-equipment",
@@ -4949,7 +5711,8 @@
       "Player avatar",
       "Costume slots",
       "Equipment menu"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-test-reward-panels",
@@ -4976,7 +5739,8 @@
     "subjects": [
       "Basic rewards",
       "Additional rewards"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-test-party-enemy",
@@ -5006,7 +5770,8 @@
       "Player leader",
       "Fellows",
       "Selected enemy"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-test-dragon-status",
@@ -5033,7 +5798,8 @@
     "subjects": [
       "Dragon form",
       "Transformation parameters"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-test-class-branches",
@@ -5062,7 +5828,8 @@
       "ノービス",
       "スレイヤー",
       "ハイガード"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-test-patrol-lead-warning",
@@ -5090,7 +5857,8 @@
     "subjects": [
       "パトロールリード",
       "Beam-warning area"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-fishing-cast",
@@ -5115,7 +5883,8 @@
     ],
     "subjects": [
       "Fishing cast interface"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-event-yamame-catch",
@@ -5142,7 +5911,8 @@
     "subjects": [
       "ヤマメ",
       "Catch result"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-test-fellow-panel",
@@ -5169,7 +5939,8 @@
     "subjects": [
       "Fellows",
       "Character presentation"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-building-placement",
@@ -5195,7 +5966,8 @@
     "subjects": [
       "Bench",
       "Village decoration"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-dengeki-attack-area",
@@ -5221,7 +5993,8 @@
     ],
     "subjects": [
       "Attack warning"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-dengeki-healing-area",
@@ -5247,7 +6020,8 @@
     ],
     "subjects": [
       "Healing area"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-dengeki-skill-connect",
@@ -5273,7 +6047,8 @@
     ],
     "subjects": [
       "Skill connect"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-dengeki-peridot-dialogue",
@@ -5300,7 +6075,8 @@
     "subjects": [
       "ペリドット",
       "ドラグニール村"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-dengeki-gilliam-dialogue",
@@ -5327,7 +6103,8 @@
     "subjects": [
       "ギリアム",
       "名もなき遺跡"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-dengeki-weapon-shop",
@@ -5355,7 +6132,8 @@
     "subjects": [
       "クロフェ",
       "武器ショップ"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-promo-fishing-lure",
@@ -5381,7 +6159,8 @@
     "subjects": [
       "Lure",
       "Rod durability"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-promo-fishing-hook",
@@ -5406,7 +6185,8 @@
     ],
     "subjects": [
       "HOOK"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-promo-fishing-catch",
@@ -5432,7 +6212,8 @@
     "subjects": [
       "CATCH",
       "Line tension"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-promo-skill-connect",
@@ -5459,7 +6240,8 @@
     "subjects": [
       "Skill Connect",
       "DP"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-promo-buddy-before",
@@ -5484,7 +6266,8 @@
     ],
     "subjects": [
       "Buddy Change"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-promo-buddy-after",
@@ -5510,7 +6293,8 @@
     ],
     "subjects": [
       "Buddy Change"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-launch-artwork",
@@ -5535,7 +6319,8 @@
     ],
     "subjects": [
       "Launch artwork"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-story-haopu",
@@ -5563,7 +6348,8 @@
     "subjects": [
       "ハオプー",
       "帝国収容所"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-story-gilliam-village",
@@ -5591,7 +6377,8 @@
     "subjects": [
       "ギリアム",
       "ドラグニール村"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-story-jubei-forest",
@@ -5619,7 +6406,8 @@
     "subjects": [
       "ジュウベエ",
       "未明の森"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-story-castle-town",
@@ -5647,7 +6435,8 @@
     "subjects": [
       "ヴィルヘルム",
       "城下町"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-art-masamune",
@@ -5672,7 +6461,8 @@
     ],
     "subjects": [
       "マサムネ"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-fritz",
@@ -5697,7 +6487,8 @@
     ],
     "subjects": [
       "フリッツ"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-wilhelm",
@@ -5722,7 +6513,8 @@
     ],
     "subjects": [
       "ヴィルヘルム"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-klaus",
@@ -5747,7 +6539,8 @@
     ],
     "subjects": [
       "クラウス"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-fishing-ruins",
@@ -5775,7 +6568,8 @@
       "名も無き遺跡",
       "Line tension",
       "CATCH"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-fishing-castle",
@@ -5802,7 +6596,8 @@
     "subjects": [
       "シュタール城",
       "Lure"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-legend-fellow-vargas",
@@ -5829,7 +6624,8 @@
     "subjects": [
       "バルガス",
       "レジェンドフェロー"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-village-contest",
@@ -5854,7 +6650,8 @@
     ],
     "subjects": [
       "共同体"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof6-art-hanbei",
@@ -5880,7 +6677,8 @@
     "subjects": [
       "ハンベエ",
       "カマイタチ族"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-shigezane",
@@ -5906,7 +6704,8 @@
     "subjects": [
       "シゲザネ",
       "カマイタチ族"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-costume-bofi",
@@ -5935,7 +6734,8 @@
       "Nina",
       "リュウの服",
       "ニーナの服"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-costume-bofii",
@@ -5964,7 +6764,8 @@
       "Nina",
       "リュウの服",
       "ニーナの服"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-costume-bofiii",
@@ -5993,7 +6794,8 @@
       "Nina",
       "リュウの服",
       "ニーナの服"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-costume-bofiv",
@@ -6022,7 +6824,8 @@
       "Nina",
       "リュウの服",
       "ニーナの服"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-costume-bofv",
@@ -6051,7 +6854,8 @@
       "Nina",
       "リュウの服",
       "ニーナの服"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-amilia",
@@ -6077,7 +6881,8 @@
     "subjects": [
       "アミリア",
       "アルガル族"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-gilliam",
@@ -6103,7 +6908,8 @@
     "subjects": [
       "ギリアム",
       "ウルバ族"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-jubei",
@@ -6129,7 +6935,8 @@
     "subjects": [
       "ジュウベエ",
       "カマイタチ族"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-leto",
@@ -6155,7 +6962,8 @@
     "subjects": [
       "レト",
       "インシディア帝国"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-meryl",
@@ -6181,7 +6989,8 @@
     "subjects": [
       "メリル",
       "ブレイドアデプト"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-art-peridot",
@@ -6207,7 +7016,8 @@
     "subjects": [
       "ペリドット",
       "魔術師"
-    ]
+    ],
+    "language": "none"
   },
   {
     "id": "mobile-daifugo-cards",
@@ -6233,7 +7043,8 @@
     ],
     "subjects": [
       "Daifugō play screen"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "mobile-daifugo-phase3-dealing",
@@ -6262,7 +7073,8 @@
       "IV cast portraits",
       "Card dealing"
     ],
-    "subsection": "Java edition and rules"
+    "subsection": "Java edition and rules",
+    "language": "japanese"
   },
   {
     "id": "mobile-daifugo-phase3-hand",
@@ -6290,7 +7102,8 @@
       "Daifugō hand",
       "Turn message"
     ],
-    "subsection": "Java edition and rules"
+    "subsection": "Java edition and rules",
+    "language": "japanese"
   },
   {
     "id": "mobile-fishing-systems",
@@ -6319,7 +7132,8 @@
       "Manillo shop",
       "Fishing",
       "Catch results"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "mobile-hono-combat",
@@ -6347,7 +7161,8 @@
       "Ryu",
       "Nina",
       "Field combat"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "mobile-hono-character-closeup",
@@ -6374,7 +7189,8 @@
     "subjects": [
       "Ryu"
     ],
-    "subsection": "Character view"
+    "subsection": "Character view",
+    "language": "japanese"
   },
   {
     "id": "mobile-yosei-village",
@@ -6400,7 +7216,8 @@
     ],
     "subjects": [
       "Yōsei village buildings"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "mobile-yosei-fairy-roster",
@@ -6429,7 +7246,8 @@
       "Fairy roster",
       "Fairies at work"
     ],
-    "subsection": "Controls and village systems"
+    "subsection": "Controls and village systems",
+    "language": "japanese"
   },
   {
     "id": "mobile-yosei-spell-combat",
@@ -6459,7 +7277,8 @@
       "Nina",
       "Field spell effects"
     ],
-    "subsection": "Controls and village systems"
+    "subsection": "Controls and village systems",
+    "language": "japanese"
   },
   {
     "id": "mobile-kioku-equipment",
@@ -6487,7 +7306,8 @@
     "subjects": [
       "Ryu",
       "Equipment rings"
-    ]
+    ],
+    "language": "japanese"
   },
   {
     "id": "mobile-kioku-field-attack",
@@ -6517,7 +7337,8 @@
       "Field attack",
       "Skill and map displays"
     ],
-    "subsection": "Story and combat views"
+    "subsection": "Story and combat views",
+    "language": "japanese"
   },
   {
     "id": "mobile-kioku-great-tree",
@@ -6546,6 +7367,7 @@
       "Story tree",
       "Ryu"
     ],
-    "subsection": "Story and combat views"
+    "subsection": "Story and combat views",
+    "language": "japanese"
   }
 ]

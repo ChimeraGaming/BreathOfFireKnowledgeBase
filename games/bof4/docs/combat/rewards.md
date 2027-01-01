@@ -16,6 +16,14 @@ plaught-armor describes the battle-file entry loaded at `0x801F5800` as `0xA0` b
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-enemy-data -->
 
+<!-- illustration:bof4-english-enemy-data -->
+![The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.](https://lparchive.org/Breath-of-Fire-IV/Update%2003/3-Breath_of_Fire_IV_00134.jpg)
+
+*The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
+<!-- /illustration:bof4-english-enemy-data -->
+
 A won battle leaves u32 EXP at `0x8011DF48` and u32 Zenny at `0x8011DF4C`. Those are totals, rather than the amount already credited to each character or the saved party balance. [Battle rewards and formation loading][battle].
 
 ## [41292] Shared probability table

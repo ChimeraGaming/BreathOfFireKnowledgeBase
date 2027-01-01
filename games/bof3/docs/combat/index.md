@@ -150,6 +150,14 @@ The [learning reference](learning.md) follows the standard/Peco divisors, the si
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-skill-learned -->
 
+<!-- illustration:bof3-english-skill-learned -->
+![The message says that Teepo learned Influence during a battle with Goblins and a BossGbln.](https://lparchive.org/Breath-of-Fire-III/Update%2005/10-SLUS_004.22_26122012_144923_0473.jpg)
+
+*The message says that Teepo learned Influence during a battle with Goblins and a BossGbln.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2005/).
+<!-- /illustration:bof3-english-skill-learned -->
+
 Use Examine deliberately on the enemy that performs the wanted move, leave a free Skill slot, and allow for the learning roll. Examining a different enemy does not satisfy the checked user's condition. The [character skill section](../characters/index.md#31104) explains shared learning flags and list capacity. [Masters](../masters/index.md) offer another route to many skills.
 
 RRPG's [learning reference](https://rrpg.jp/breath_of_fire_3/learn.html) records move-specific enemy conditions and identifies some opportunities restricted to bosses. Its Japanese names need to be matched to the chosen localization before treating a guide row as an exact US enemy identifier.

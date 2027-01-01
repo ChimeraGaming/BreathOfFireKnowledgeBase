@@ -69,6 +69,14 @@ plaught-armor identifies `SKILL_ADD` at RAM `0x80194DA8`. Party ownership is rep
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-skill-menu -->
 
+<!-- illustration:bof4-english-skill-menu -->
+![The English skill screen lists Blind, Rest, Burn, Chlorine and Feint beside the party's HP and AP.](https://lparchive.org/Breath-of-Fire-IV/Update%2018/33-Breath_of_Fire_IV_00984.jpg)
+
+*The English skill screen lists Blind, Rest, Burn, Chlorine and Feint beside the party's HP and AP.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2018/).
+<!-- /illustration:bof4-english-skill-menu -->
+
 The source distinguishes mode 1, used by the original learning path, from mode 0, used by the enhancement. Its commentary says mode 1 requires a free assigned slot, while mode 0 can set the shared bit alone and leave the skill available at camp. A skill being present in the shared pool is therefore different from it occupying one character's eight slots. [Skill ownership and `SKILL_ADD` commentary][battle]; [hook constants and call][hook].
 
 ## [41264] Two source disagreements

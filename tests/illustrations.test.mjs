@@ -7,13 +7,24 @@ import {renderPlainGuide} from '../scripts/guide.mjs';
 import path from 'node:path';
 
 const games=[{id:'bof4',name:'Breath of Fire IV'},{id:'daifugo',name:'Breath of Daifugō'}];
-const record={id:'bof4-fishing',gameId:'bof4',file:'games/bof4/docs/fishing/index.md',section:'41702',title:'Fishing controls',kind:'screenshot',imageUrl:'https://example.test/fishing.jpg',sourcePage:'https://example.test/guide',width:320,height:240,alt:'A lure beside the depth gauge.',caption:'The depth gauge is next to the lure.',credit:'Capcom (game image); Example (source).',version:'PAL PlayStation',rights:'Image retains its original rights.',usage:'remote-reference',verifiedOn:'2026-12-31',topics:['fishing'],subjects:['Casting gauge']};
+const record={id:'bof4-fishing',gameId:'bof4',file:'games/bof4/docs/fishing/index.md',section:'41702',title:'Fishing controls',kind:'screenshot',imageUrl:'https://example.test/fishing.jpg',sourcePage:'https://example.test/guide',width:320,height:240,alt:'A lure beside the depth gauge.',caption:'The depth gauge is next to the lure.',credit:'Capcom (game image); Example (source).',version:'PAL PlayStation',rights:'Image retains its original rights.',usage:'remote-reference',verifiedOn:'2026-12-31',language:'english',topics:['fishing'],subjects:['Casting gauge']};
 
 test('image records reject unsafe links, missing provenance and cross-game placements',()=>{
   assert.deepEqual(validateIllustrations([record],games),[]);
-  for(const update of [{imageUrl:'javascript:alert(1)'},{imageUrl:'https:example.test/image.jpg'},{imageUrl:'https:/example.test/image.jpg'},{imageUrl:new URL(record.imageUrl)},{sourcePage:'https://user:secret@example.test/'},{credit:''},{alt:''},{width:0},{section:'31702'},{file:'games/bof3/docs/fishing/index.md'},{file:'games/bof4/docs/../secret.md'},{usage:'source-permitted'},{verifiedOn:'yesterday'},{topics:[]},{topics:['unknown']},{topics:['fishing','fishing']},{subjects:[]},{subjects:['fish','fish']},{subjects:['<script>']},{kind:'tool-screenshot',topics:['combat']}])assert.ok(validateIllustrations([{...record,...update}],games).length,JSON.stringify(update));
+  for(const update of [{imageUrl:'javascript:alert(1)'},{imageUrl:'https:example.test/image.jpg'},{imageUrl:'https:/example.test/image.jpg'},{imageUrl:new URL(record.imageUrl)},{sourcePage:'https://user:secret@example.test/'},{credit:''},{alt:''},{width:0},{section:'31702'},{file:'games/bof3/docs/fishing/index.md'},{file:'games/bof4/docs/../secret.md'},{usage:'source-permitted'},{verifiedOn:'yesterday'},{topics:[]},{topics:['unknown']},{topics:['fishing','fishing']},{subjects:[]},{subjects:['fish','fish']},{subjects:['<script>']},{kind:'tool-screenshot',topics:['combat']},{language:undefined},{language:'klingon'},{scene:'Bad Scene'}])assert.ok(validateIllustrations([{...record,...update}],games).length,JSON.stringify(update));
   assert.ok(validateIllustrations([record,record],games).some(error=>error.includes('unique identifier')));
   assert.ok(validateIllustrations([{...record,gameId:'unknown'}],games).some(error=>error.includes('unknown game')));
+});
+
+test('a scene needs one Japanese and one English picture in the same place',()=>{
+  const japanese={...record,id:'fishing-ja',language:'japanese',scene:'fishing'},english={...record,id:'fishing-en',scene:'fishing'};
+  assert.deepEqual(validateIllustrations([japanese,english],games),[]);
+  for(const rows of [[japanese],[japanese,{...english,language:'none'}],[japanese,{...english,language:'japanese'}],[japanese,{...english,section:'41703'}]])assert.ok(validateIllustrations(rows,games).some(error=>error.startsWith('scene/fishing')));
+  const paired=renderIllustrations(illustrationMarkdown(japanese),[japanese]),single=renderIllustrations(illustrationMarkdown(record),[record]);
+  assert.match(paired,/data-language="japanese" data-scene="fishing"/);
+  assert.match(paired,/Japanese picture\.<\/span>/);
+  assert.match(single,/English picture\. <span class="figure-language-missing">No Japanese picture of this yet\.<\/span>/);
+  assert.doesNotMatch(renderIllustrations(illustrationMarkdown(record),[{...record,language:'none'}]),/figure-language/);
 });
 
 test('portrait artwork keeps its proportions without becoming a page-sized poster',()=>{

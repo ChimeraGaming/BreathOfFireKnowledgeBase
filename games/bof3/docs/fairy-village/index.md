@@ -18,6 +18,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom (game imag
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-village-menu -->
 
+<!-- illustration:bof3-english-village-menu -->
+![The English faerie village menu shows Culture 0, with Hunt, Clear and Build on the right.](https://lparchive.org/Breath-of-Fire-III/Update%2014/61-SLUS_004.22_22012013_140145_0812.png)
+
+*The English faerie village menu shows Culture 0, with Hunt, Clear and Build on the right.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
+<!-- /illustration:bof3-english-village-menu -->
+
 ## [31801] Existing implementation
 
 The decompilation exposes `include/game/fairy.h` and `src/overlays/commu/commu00/00/` files named `fairy_village.c`, `fairy_jobs.c`, and `fairy_events.c`. Review those sources alongside the upstream wiki. Exact pinned references and scope are in the [technical audit](../research/technical-audit.md).

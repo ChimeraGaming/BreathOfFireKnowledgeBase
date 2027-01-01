@@ -77,6 +77,14 @@ The US level-up routine supports levels through 99. It reads a separate growth r
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-japanese-equipment -->
 
+<!-- illustration:bof3-english-japanese-equipment -->
+![The English equipment screen lists Teepo's Pwr, Def, Int and Agl above the equipped items. This player named Ryu Ken.](https://lparchive.org/Breath-of-Fire-III/Update%2006/77-SLUS_004.22_29122012_145757_0832.png)
+
+*The English equipment screen lists Teepo's Pwr, Def, Int and Agl above the equipped items. This player named Ryu Ken.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
+<!-- /illustration:bof3-english-japanese-equipment -->
+
 Each level's adjusted gain bottoms out at zero, and each resulting base statistic caps at 999. The [master table](../masters/index.md#31602) gives the modifiers. Joining a master does not retroactively change levels already gained.
 
 The current stat block is rebuilt from the permanent base, then weapon, armor, accessories and active master effects are applied. Weapon weight subtracts from Agility before weapon-specific bonuses. An equipment change can therefore alter [turn order and EX eligibility](../combat/index.md#31201) as well as attack power. See [31300 Equipment and Items](../master-index.md#31300). Sources: [`Char_RebuildStats`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_master.c), [`Char_ApplyWeapon`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c).

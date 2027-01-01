@@ -26,6 +26,14 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-bigmouth-catch -->
 
+<!-- illustration:bof3-english-bigmouth-catch -->
+![The English catch record shows Bass at 31 cm and 280 points.](https://lparchive.org/Breath-of-Fire-III/Update%2008/68-SLUS_004.22_07012013_112716_0884.png)
+
+*The English catch record shows Bass at 31 cm and 280 points.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
+<!-- /illustration:bof3-english-bigmouth-catch -->
+
 The [source mechanics](mechanics.md) cover rods, casting, lure techniques, bite checks, stamina, failures and spawning.
 
 ## [31701] Getting started

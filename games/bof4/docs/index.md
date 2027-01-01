@@ -26,6 +26,14 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof4-capcom-scene-senesta -->
 
+<!-- illustration:bof4-english-senesta -->
+![In Marlok's house in Synesta, Marlok begins to remember carrying a passenger.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/28-Breath_of_Fire_IV_00741.jpg)
+
+*In Marlok's house in Synesta, Marlok begins to remember carrying a passenger.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
+<!-- /illustration:bof4-english-senesta -->
+
 <!-- illustration:bof4-capcom25-camp -->
 ![Ursula, Nina, Scias, Ershin, Cray and Ryu rest around the campfire beside the tent. The picture moves.](https://cdn.capcom-unity.com/capcom-unity.com/user/nukacola/breath_of_fire/8212bc53ae2069b104af16190a3910f4.gif)
 

@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {root,readJSON,walk,escapeHTML as e} from './lib.mjs';
+import {PICTURE_LANGUAGES} from './picture-language.mjs';
 
 const blockPattern=/<!-- illustration:([a-z0-9-]+) -->[\s\S]*?<!-- \/illustration:\1 -->/g;
 const escapePattern=value=>value.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
@@ -25,6 +26,8 @@ export function validateIllustrations(records,games){
     if(!Number.isInteger(record.width)||record.width<1||record.width>12000||!Number.isInteger(record.height)||record.height<1||record.height>12000)errors.push(`${label}: native pixel dimensions required`);
     if(record.usage!=='remote-reference')errors.push(`${label}: use the source-hosted image`);
     if(!['screenshot','tool-screenshot','diagram','official-artwork','guide-map','photograph'].includes(record.kind))errors.push(`${label}: unknown image kind`);
+    if(!Object.hasOwn(PICTURE_LANGUAGES,record.language??''))errors.push(`${label}: language must be japanese, english or none`);
+    if(record.scene!==undefined&&(typeof record.scene!=='string'||!/^[a-z][a-z0-9-]+$/.test(record.scene)))errors.push(`${label}: invalid scene name`);
     if(!Array.isArray(record.topics)||!record.topics.length||new Set(record.topics).size!==record.topics.length||record.topics.some(topic=>!Object.hasOwn(ILLUSTRATION_TOPICS,topic)))errors.push(`${label}: known, distinct image topics required`);
     if(!Array.isArray(record.subjects)||!record.subjects.length||new Set(record.subjects).size!==record.subjects.length||record.subjects.some(subject=>typeof subject!=='string'||!subject.trim()||/[\r\n<>]/.test(subject)))errors.push(`${label}: distinct pictured subjects required`);
     if(record.kind==='tool-screenshot'&&(!Array.isArray(record.topics)||record.topics.length!==1||record.topics[0]!=='community-tools'))errors.push(`${label}: community interfaces must stay separate from original-game coverage`);
@@ -34,6 +37,11 @@ export function validateIllustrations(records,games){
     if(main&&!(new RegExp(`^${record.gameId.slice(-1)}[0-9]{4}$`)).test(record.section??''))errors.push(`${label}: section belongs to another game`);
     if(!main&&game&&record.section!==game.name)errors.push(`${label}: mobile section must identify its game`);
     if(record.subsection!==undefined&&(main||typeof record.subsection!=='string'||!record.subsection.trim()||/[\r\n<>]/.test(record.subsection)))errors.push(`${label}: a mobile subsection must be a single heading within its game`);
+  }
+  const scenes=Map.groupBy(records.filter(record=>record?.scene!==undefined),record=>record.scene);
+  for(const [scene,rows] of scenes){
+    if(rows.length!==2||!rows.some(row=>row.language==='japanese')||!rows.some(row=>row.language==='english'))errors.push(`scene/${scene}: one Japanese and one English picture required`);
+    if(new Set(rows.map(row=>JSON.stringify([row.gameId,row.file,row.section,row.subsection]))).size!==1)errors.push(`scene/${scene}: both pictures must be in the same place`);
   }
   return errors;
 }
@@ -59,7 +67,9 @@ export function renderIllustrations(source,records,file){
     if(file&&record.file!==file)throw Error(`Illustration ${id} belongs to ${record.file}`);
     seen.add(id);
     const width=Math.min(record.width*(record.width<400?2:1),720,640*record.width/record.height);
-    return `<figure class="guide-figure" id="figure-${e(id)}"><a class="guide-image" href="${e(record.imageUrl)}" style="max-width:${width}px" aria-label="Enlarge image: ${e(record.title)}"><img src="${e(record.imageUrl)}" width="${record.width}" height="${record.height}" style="aspect-ratio:${record.width}/${record.height}" alt="${e(record.alt)}" title="${e(record.alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="figure-caption">${e(record.caption)}</span><span class="figure-credit">${e(record.version)}. ${e(record.credit)} <a href="${e(record.sourcePage)}">Source</a>.</span></figcaption></figure>`;
+    const language=PICTURE_LANGUAGES[record.language],other=record.language==='japanese'?'English':'Japanese';
+    const languageNote=language?`<span class="figure-language">${language} picture.${record.scene?'':` <span class="figure-language-missing">No ${other} picture of this yet.</span>`}</span> `:'';
+    return `<figure class="guide-figure" id="figure-${e(id)}"${language?` data-language="${e(record.language)}"`:''}${record.scene?` data-scene="${e(record.scene)}"`:''}><a class="guide-image" href="${e(record.imageUrl)}" style="max-width:${width}px" aria-label="Enlarge image: ${e(record.title)}"><img src="${e(record.imageUrl)}" width="${record.width}" height="${record.height}" style="aspect-ratio:${record.width}/${record.height}" alt="${e(record.alt)}" title="${e(record.alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="figure-caption">${e(record.caption)}</span><span class="figure-credit">${languageNote}${e(record.version)}. ${e(record.credit)} <a href="${e(record.sourcePage)}">Source</a>.</span></figcaption></figure>`;
   });
   if(/<!--\s*\/?illustration:/.test(result))throw Error('Unbalanced illustration markers.');
   return result;

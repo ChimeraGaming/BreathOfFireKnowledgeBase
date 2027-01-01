@@ -34,6 +34,14 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof2-capcom-art-print -->
 
+<!-- illustration:bof2-gamespark-title-screen -->
+![The Japanese title screen shows the Breath of Fire II logo above PUSH START.](https://www.gamespark.jp/imgs/zoom/78147.jpg)
+
+*The Japanese title screen shows the Breath of Fire II logo above PUSH START.*
+
+Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
+<!-- /illustration:bof2-gamespark-title-screen -->
+
 <!-- illustration:bof2-rpgfan-title-screen -->
 ![The title screen shows the Breath of Fire II logo above PRESS START.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-020.gif)
 

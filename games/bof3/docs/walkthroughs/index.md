@@ -10,6 +10,14 @@ Use the local reference chapters for specific systems and the reviewed external 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof3-capcom-scene-mcneil-manor -->
 
+<!-- illustration:bof3-english-mcneil-manor -->
+![In McNeil's bedroom, Teepo answers, "Who cares who we are?"](https://lparchive.org/Breath-of-Fire-III/Update%2006/56-SLUS_004.22_29122012_130938_0738.png)
+
+*In McNeil's bedroom, Teepo answers, "Who cares who we are?"*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
+<!-- /illustration:bof3-english-mcneil-manor -->
+
 <!-- illustration:bof3-capcom-scene-nina-captured -->
 ![Capcom titles this scene ニーナ捕まる. The speaker says that the princess is worth more money.](https://www.4gamer.net/games/227/G022777/20150831057/SS/004.jpg)
 
@@ -17,6 +25,14 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof3-capcom-scene-nina-captured -->
+
+<!-- illustration:bof3-english-nina-captured -->
+![Sunder praises Balio beside the cell after they catch Nina. Ryu is still locked inside.](https://lparchive.org/Breath-of-Fire-III/Update%2007/45-SLUS_004.22_04012013_150640_0890.png)
+
+*Sunder praises Balio beside the cell after they catch Nina. Ryu is still locked inside.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2007/).
+<!-- /illustration:bof3-english-nina-captured -->
 
 ## [32401] Finding a guide
 

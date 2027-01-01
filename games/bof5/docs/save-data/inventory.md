@@ -10,6 +10,14 @@ The Bozos' USA `SLUS-20499 v1.00` inventory reader at `d96abd4` exposes live bag
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-item-pickup -->
 
+<!-- illustration:bof5-english-item-pickup -->
+![The English message shows that one Dynamite was picked up. Bosch is leading the party.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/129-129.png)
+
+*The English message shows that one Dynamite was picked up. Bosch is leading the party.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-english-item-pickup -->
+
 ## [51961] Live bag slots and key IDs
 
 | USA EE location | Meaning in the inspected reader |

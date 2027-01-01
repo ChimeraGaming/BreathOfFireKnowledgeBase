@@ -20,7 +20,7 @@ export function otherGameCards(games,cards,artwork,base){
 }
 export function gameCards(games,cards,artwork,base){
   const entries=renderCards(games,cards,artwork,base);
-  return `<div class="game-selection-heading"><h2 id="games">Browse the games</h2><div class="artwork-control"><label for="artwork-region">Artwork</label><select id="artwork-region" disabled><option value="japanese">Japanese</option><option value="north-american">North American</option><option value="european">European</option></select></div></div><p id="artwork-status" class="key" role="status"><span data-art-status>Japanese artwork by default.</span> <a href="${base}artwork.html">Sources and credits</a>.</p><ul id="game-index" class="game-grid">${entries}</ul><script type="application/json" id="artwork-data">${JSON.stringify(artwork).replaceAll('<','\\u003c')}</script>`;
+  return `<div class="game-selection-heading"><h2 id="games">Browse the games</h2></div><p id="artwork-status" class="key" role="status"><span data-art-status>Japanese covers. Change them with Picture language at the top.</span> <a href="${base}artwork.html">Sources and credits</a>.</p><ul id="game-index" class="game-grid">${entries}</ul><script type="application/json" id="artwork-data">${JSON.stringify(artwork).replaceAll('<','\\u003c')}</script>`;
 }
 
 export function resourceNavigation(groups,base){

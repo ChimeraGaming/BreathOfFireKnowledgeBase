@@ -185,7 +185,7 @@ test.afterEach(async({page})=>expect(pageErrors.get(page)).toEqual([]));
 
 test('artwork selector preserves real regional references and falls back to Japanese',async({page,baseURL})=>{
   await page.goto(new URL('../index.html',baseURL).href);
-  const selector=page.getByLabel('Artwork',{exact:true});
+  const selector=page.getByLabel('Picture language',{exact:true});
   await expect(selector).toHaveValue('japanese');
   for(const region of ['north-american','european','japanese']){
     await selector.selectOption(region);
@@ -225,6 +225,32 @@ test('artwork selector preserves real regional references and falls back to Japa
     const href=await link.getAttribute('href');
     const response=await page.request.get(new URL(href,page.url()).href);expect(response.ok()).toBe(true);
   }
+});
+
+test('picture language swaps paired pictures, persists across the site and keeps linked pictures visible',async({page,context,baseURL})=>{
+  const pair=scene=>illustrations.filter(record=>record.scene===scene),figure=record=>page.locator('#figure-'+record.id);
+  const [first,second]=pair('bof2-title-screen'),japanese=first.language==='japanese'?first:second,english=first===japanese?second:first;
+  const open=path=>page.goto(new URL('../'+path,baseURL).href,{waitUntil:'domcontentloaded'});
+  const choice=page.getByLabel('Picture language',{exact:true});
+  await open('bof2/index.html');
+  await expect(choice).toHaveValue('japanese');
+  await expect(figure(japanese)).toBeVisible();await expect(figure(english)).toBeHidden();
+  const box=await choice.boundingBox();expect(box.y).toBeLessThan(200);expect(box.height).toBeGreaterThanOrEqual(44);
+  await choice.selectOption('north-american');
+  await expect(figure(english)).toBeVisible();await expect(figure(japanese)).toBeHidden();
+  const single=illustrations.find(record=>record.gameId==='bof2'&&record.section==='20000'&&record.language==='japanese'&&!record.scene);
+  await expect(figure(single)).toBeVisible();
+  await expect(figure(single).locator('.figure-language-missing')).toBeVisible();
+  for(const path of ['bof2/guide.html','bof4/masters/index.html','search.html','index.html']){await open(path);await expect(choice).toHaveValue('north-american');expect(await page.evaluate(()=>document.documentElement.dataset.pictureLanguage)).toBe('english');}
+  await expect(page.locator('[data-game-card=bof1] [data-art-frame] img')).toHaveAttribute('data-artwork-region','north-american');
+  const other=await context.newPage();await other.goto(new URL('../bof3/index.html',baseURL).href,{waitUntil:'domcontentloaded'});
+  await other.getByLabel('Picture language',{exact:true}).selectOption('european');
+  await expect(choice).toHaveValue('european');await other.close();
+  await expect(page.locator('[data-game-card=bof1] [data-art-frame] img')).toHaveAttribute('data-artwork-region','european');
+  await open('bof2/index.html#figure-'+japanese.id);
+  await expect(figure(japanese)).toBeVisible();
+  await page.setViewportSize({width:320,height:700});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
 
 test('main and spinoff card grids adapt without page overflow',async({page,baseURL})=>{
