@@ -91,8 +91,84 @@ The character-making.com article, hosted by スターメイカー, is dated Marc
 
 These are the site's descriptions, without an identified client revision or individual article byline. They do not establish a 12-byte storage field or options in every platform/build. The article's PC-browser label conflicts with the [developer's EXE explanation](../technical/client-and-requirements.md#60611); it is not adopted here. [Character-creation article][creation].
 
+## [61225] ゼロの使い魔 event equipment
+
+Two missions supplied the equipment for the [ゼロの使い魔 event](../information/index.md#60105). [Announcement][zero].
+
+<!-- illustration:bof6-zero-saito-costume -->
+![サイトの「ウィッグ＆パーカー」, a costume with a wig and hoodie.](https://www.4gamer.net/games/227/G022777/20160329037/SS/005.jpg)
+
+*サイトの「ウィッグ＆パーカー」, a costume with a wig and hoodie.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-saito-costume -->
+
+<!-- illustration:bof6-zero-louise-saint -->
+![ルイズの「ベール＆聖女装束」, a costume with a veil and white dress.](https://www.4gamer.net/games/227/G022777/20160329037/SS/008.jpg)
+
+*ルイズの「ベール＆聖女装束」, a costume with a veil and white dress.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-louise-saint -->
+
+<!-- illustration:bof6-zero-louise-uniform-male -->
+![ルイズの「ウィッグ＆学院制服【男子】」, the school uniform for male characters.](https://www.4gamer.net/games/227/G022777/20160329037/SS/007.jpg)
+
+*ルイズの「ウィッグ＆学院制服【男子】」, the school uniform for male characters.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-louise-uniform-male -->
+
+<!-- illustration:bof6-zero-louise-uniform-female -->
+![ルイズの「ウィッグ＆学院制服【女子】」, the school uniform for female characters.](https://www.4gamer.net/games/227/G022777/20160329037/SS/006.jpg)
+
+*ルイズの「ウィッグ＆学院制服【女子】」, the school uniform for female characters.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-louise-uniform-female -->
+
+<!-- illustration:bof6-zero-derflinger -->
+![デルフリンガー, a weapon made with ゼロのアーキテクト.](https://www.4gamer.net/games/227/G022777/20160329037/SS/022.jpg)
+
+*デルフリンガー, a weapon made with ゼロのアーキテクト.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-derflinger -->
+
+<!-- illustration:bof6-zero-derflinger-katana -->
+![デルフリンガー・刀, the katana version of the weapon.](https://www.4gamer.net/games/227/G022777/20160329037/SS/023.jpg)
+
+*デルフリンガー・刀, the katana version of the weapon.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-derflinger-katana -->
+
+<!-- illustration:bof6-zero-tabasa-staff -->
+![タバサの杖, a staff from the same event.](https://www.4gamer.net/games/227/G022777/20160329037/SS/021.jpg)
+
+*タバサの杖, a staff from the same event.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-tabasa-staff -->
+
+<!-- illustration:bof6-zero-prayer-book -->
+![始祖の祈祷書, an accessory. Clearing 使い魔の大暴走！ ten times also gave one.](https://www.4gamer.net/games/227/G022777/20160329037/SS/003.jpg)
+
+*始祖の祈祷書, an accessory. Clearing 使い魔の大暴走！ ten times also gave one.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-prayer-book -->
+
+| Mission | Reward | Used for |
+| --- | --- | --- |
+| 使い魔のプチ暴走！ (single) | ゼロのアーキテクト | Making デルフリンガー, デルフリンガー・刀, タバサの杖, 始祖の祈祷書 and 魔法学院のループタイ |
+| 使い魔の大暴走！ (multiplayer) | ゼロのアーキテクト・共闘 | Trading for the event costumes |
+
+Costume parameters were random.
+
 [Combat and missions](index.md) | [Selected updates](../versions/updates.md) | [Village](../village/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 
 [play]: https://www.4gamer.net/games/227/G022777/20160224048/
 [july]: https://games.app-liv.jp/archives/153084/
 [creation]: https://www.character-making.com/article/bof6/
+[zero]: https://www.4gamer.net/games/227/G022777/20160329037/

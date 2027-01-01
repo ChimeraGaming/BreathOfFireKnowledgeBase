@@ -22,6 +22,14 @@ Japanese February 2016 prelaunch test; exact client and capture platform unident
 Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
 <!-- /illustration:bof6-legend-fellow-vargas -->
 
+<!-- illustration:bof6-art-vargas -->
+![バルガス is a レジェンドフェロー. He joins after the player collects summoning items from his mission.](https://www.4gamer.net/games/227/G022777/20160715102/SS/011.jpg)
+
+*バルガス is a レジェンドフェロー. He joins after the player collects summoning items from his mission.*
+
+Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
+<!-- /illustration:bof6-art-vargas -->
+
 | Operation | Reported requirement or result |
 | --- | --- |
 | 昇級, rank up | Consume items such as training stones, Zenny and Fellows |

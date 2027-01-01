@@ -74,6 +74,14 @@ Japanese promotional image published July 15, 2016. Capcom (game imagery and ann
 Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
 <!-- /illustration:bof6-fishing-castle -->
 
+<!-- illustration:bof6-fishing-cave -->
+![Capcom names this fishing spot 安らぎの洞窟. The HOOK button is at the lower right.](https://www.4gamer.net/games/227/G022777/20160715102/SS/007.jpg)
+
+*Capcom names this fishing spot 安らぎの洞窟. The HOOK button is at the lower right.*
+
+Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
+<!-- /illustration:bof6-fishing-cave -->
+
 | Stage | Reported input |
 | --- | --- |
 | Cast | Hold the cast button as the gauge rises; release at the chosen moment. |

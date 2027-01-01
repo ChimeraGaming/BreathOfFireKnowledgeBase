@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.29 - 2027-01-01
+
+- Added 19 pictures for 6, including Fellows, skills, a fishing spot, the web comic and web novel covers and the ゼロの使い魔 event.
+- Added sections on the web comic, the web novel and the ゼロの使い魔 event with its equipment.
+
 ## 0.3.28 - 2027-01-01
 
 - Added 16 Japanese walkthroughs, play diaries and data pages for the first four games.

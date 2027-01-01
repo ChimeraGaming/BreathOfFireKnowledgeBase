@@ -8345,6 +8345,63 @@
     "language": "japanese"
   },
   {
+    "id": "bof6-leto-elegant-purge",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/skills-and-transformation.md",
+    "section": "61214",
+    "title": "エレガント・パージ",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160729060/SS/014.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "width": 763,
+    "height": 410,
+    "alt": "レト uses エレガント・パージ, her wind magic active skill.",
+    "caption": "レト uses エレガント・パージ, her wind magic active skill.",
+    "version": "Japanese promotional image published July 29, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "レト",
+      "エレガント・パージ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-leto-critical",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/skills-and-transformation.md",
+    "section": "61214",
+    "title": "レト lands a Critical",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160729060/SS/017.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "width": 763,
+    "height": 410,
+    "alt": "レト lands a Critical for 80550. Capcom uses this picture for 素晴らしきレト様の集中力, her auto skill that raises the critical rate of those nearby.",
+    "caption": "レト lands a Critical for 80550. Capcom uses this picture for 素晴らしきレト様の集中力, her auto skill that raises the critical rate of those nearby.",
+    "version": "Japanese promotional image published July 29, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "レト",
+      "素晴らしきレト様の集中力",
+      "Critical"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof6-test-patrol-lead-warning",
     "gameId": "bof6",
     "file": "games/bof6/docs/combat/targeting-and-enemies.md",
@@ -9113,6 +9170,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof6-fishing-cave",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/fishing/index.md",
+    "section": "61703",
+    "title": "安らぎの洞窟",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160715102/SS/007.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "width": 700,
+    "height": 394,
+    "alt": "Capcom names this fishing spot 安らぎの洞窟. The HOOK button is at the lower right.",
+    "caption": "Capcom names this fishing spot 安らぎの洞窟. The HOOK button is at the lower right.",
+    "version": "Japanese promotional image published July 15, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "安らぎの洞窟",
+      "HOOK"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof6-legend-fellow-vargas",
     "gameId": "bof6",
     "file": "games/bof6/docs/village/growth-and-exchange.md",
@@ -9139,6 +9224,33 @@
       "レジェンドフェロー"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof6-art-vargas",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/village/growth-and-exchange.md",
+    "section": "61821",
+    "title": "バルガス",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160715102/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "width": 498,
+    "height": 493,
+    "alt": "バルガス is a レジェンドフェロー. He joins after the player collects summoning items from his mission.",
+    "caption": "バルガス is a レジェンドフェロー. He joins after the player collects summoning items from his mission.",
+    "version": "Japanese promotional image published July 15, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "バルガス",
+      "レジェンドフェロー"
+    ],
+    "language": "none"
   },
   {
     "id": "bof6-village-contest",
@@ -9529,6 +9641,409 @@
     "subjects": [
       "ペリドット",
       "魔術師"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-art-masamune-fellow",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "★5 フェロー「マサムネ」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160729060/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160729060/",
+    "width": 640,
+    "height": 440,
+    "alt": "マサムネ is a ★5 フェロー, shown here as a ヨウジンボウ.",
+    "caption": "マサムネ is a ★5 フェロー, shown here as a ヨウジンボウ.",
+    "version": "Japanese promotional image published July 29, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "マサムネ",
+      "ヨウジンボウ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-webcomic-cover",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60104",
+    "title": "ブレス オブ ファイア 6 受け継がれし力",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160715102/SS/013.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "width": 437,
+    "height": 617,
+    "alt": "Cover picture of the web comic ブレス オブ ファイア 6 受け継がれし力.",
+    "caption": "Cover picture of the web comic ブレス オブ ファイア 6 受け継がれし力.",
+    "version": "Japanese promotional image published July 15, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "受け継がれし力",
+      "Web comic"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-webnovel-cover",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60104",
+    "title": "ブレス オブ ファイア 6 The Empire SIDE",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160715102/SS/014.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160715102/",
+    "width": 580,
+    "height": 854,
+    "alt": "Cover picture of the web novel ブレス オブ ファイア 6 The Empire SIDE.",
+    "caption": "Cover picture of the web novel ブレス オブ ファイア 6 The Empire SIDE.",
+    "version": "Japanese promotional image published July 15, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "The Empire SIDE",
+      "Web novel"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-zero-louise-talk",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60105",
+    "title": "ルイズ in ドラグニール村",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/015.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 1600,
+    "height": 900,
+    "alt": "ルイズ talks in ドラグニール村. シュシュ is on the left and タバサ on the right.",
+    "caption": "ルイズ talks in ドラグニール村. シュシュ is on the left and タバサ on the right.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ルイズ",
+      "タバサ",
+      "シュシュ",
+      "ドラグニール村"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-zero-louise",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60105",
+    "title": "ルイズ fights ミノタウロス",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス.",
+    "caption": "ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "ルイズ",
+      "ミノタウロス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-zero-tabasa",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60105",
+    "title": "タバサ fights ボスオオカミ",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 1280,
+    "height": 720,
+    "alt": "タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ.",
+    "caption": "タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "combat"
+    ],
+    "subjects": [
+      "タバサ",
+      "ボスオオカミ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-zero-windy-icicle",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60105",
+    "title": "ウィンディ・アイシクル",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/012.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The skill ウィンディ・アイシクル in use.",
+    "caption": "The skill ウィンディ・アイシクル in use.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "ウィンディ・アイシクル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-zero-saito-costume",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "サイトの「ウィッグ＆パーカー」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "サイトの「ウィッグ＆パーカー」, a costume with a wig and hoodie.",
+    "caption": "サイトの「ウィッグ＆パーカー」, a costume with a wig and hoodie.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "サイトの「ウィッグ＆パーカー」"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-zero-louise-saint",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "ルイズの「ベール＆聖女装束」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "ルイズの「ベール＆聖女装束」, a costume with a veil and white dress.",
+    "caption": "ルイズの「ベール＆聖女装束」, a costume with a veil and white dress.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ルイズの「ベール＆聖女装束」"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-zero-louise-uniform-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "ルイズの「ウィッグ＆学院制服【男子】」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/007.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "ルイズの「ウィッグ＆学院制服【男子】」, the school uniform for male characters.",
+    "caption": "ルイズの「ウィッグ＆学院制服【男子】」, the school uniform for male characters.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ルイズの「ウィッグ＆学院制服【男子】」"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-zero-louise-uniform-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "ルイズの「ウィッグ＆学院制服【女子】」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "ルイズの「ウィッグ＆学院制服【女子】」, the school uniform for female characters.",
+    "caption": "ルイズの「ウィッグ＆学院制服【女子】」, the school uniform for female characters.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ルイズの「ウィッグ＆学院制服【女子】」"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-zero-derflinger",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "デルフリンガー",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/022.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "デルフリンガー, a weapon made with ゼロのアーキテクト.",
+    "caption": "デルフリンガー, a weapon made with ゼロのアーキテクト.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "デルフリンガー",
+      "ゼロのアーキテクト"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-zero-derflinger-katana",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "デルフリンガー・刀",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/023.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "デルフリンガー・刀, the katana version of the weapon.",
+    "caption": "デルフリンガー・刀, the katana version of the weapon.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "デルフリンガー・刀"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-zero-tabasa-staff",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "タバサの杖",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/021.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "タバサの杖, a staff from the same event.",
+    "caption": "タバサの杖, a staff from the same event.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "タバサの杖"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-zero-prayer-book",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61225",
+    "title": "始祖の祈祷書",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160329037/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160329037/",
+    "width": 200,
+    "height": 240,
+    "alt": "始祖の祈祷書, an accessory. Clearing 使い魔の大暴走！ ten times also gave one.",
+    "caption": "始祖の祈祷書, an accessory. Clearing 使い魔の大暴走！ ten times also gave one.",
+    "version": "Japanese promotional image published March 29, 2016",
+    "credit": "Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "始祖の祈祷書",
+      "使い魔の大暴走！"
     ],
     "language": "none"
   },

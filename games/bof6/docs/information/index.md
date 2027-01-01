@@ -118,6 +118,14 @@ Japanese promotional image published July 29, 2016. Capcom (game imagery and ann
 Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
 <!-- /illustration:bof6-art-peridot -->
 
+<!-- illustration:bof6-art-masamune-fellow -->
+![マサムネ is a ★5 フェロー, shown here as a ヨウジンボウ.](https://www.4gamer.net/games/227/G022777/20160729060/SS/006.jpg)
+
+*マサムネ is a ★5 フェロー, shown here as a ヨウジンボウ.*
+
+Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
+<!-- /illustration:bof6-art-masamune-fellow -->
+
 | Name | Published role |
 | --- | --- |
 | ニーナ, Nina | Winged-clan girl whose song connects to the dragon story |
@@ -166,5 +174,66 @@ Japanese promotional image published February 24, 2016. Capcom (game imagery and
 ## [60103] Early descriptions changed
 
 July 2014 material describes Nina searching for her missing sister. March 2015 material instead emphasizes lost memories except her name. Keep both dated descriptions; their relationship to the final scenario is not resolved here. [2014 announcement](https://www.4gamer.net/games/227/G022777/20140730005/), [2015 description](https://www.4gamer.net/games/227/G022777/20150320016/).
+
+## [60104] Web comic and web novel
+
+Capcom published two stories on its series portal site and described them in July 2016. [Announcement](https://www.4gamer.net/games/227/G022777/20160715102/).
+
+<!-- illustration:bof6-webcomic-cover -->
+![Cover picture of the web comic ブレス オブ ファイア 6 受け継がれし力.](https://www.4gamer.net/games/227/G022777/20160715102/SS/013.jpg)
+
+*Cover picture of the web comic ブレス オブ ファイア 6 受け継がれし力.*
+
+Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
+<!-- /illustration:bof6-webcomic-cover -->
+
+<!-- illustration:bof6-webnovel-cover -->
+![Cover picture of the web novel ブレス オブ ファイア 6 The Empire SIDE.](https://www.4gamer.net/games/227/G022777/20160715102/SS/014.jpg)
+
+*Cover picture of the web novel ブレス オブ ファイア 6 The Empire SIDE.*
+
+Japanese promotional image published July 15, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160715102/).
+<!-- /illustration:bof6-webnovel-cover -->
+
+| Title | Form | Story |
+| --- | --- | --- |
+| ブレス オブ ファイア 6 受け継がれし力 | Web comic | Leads into the game. The インシディア帝国 army closes in on ドラグニール村, a small village beside 未明の森. |
+| ブレス オブ ファイア 6 The Empire SIDE | Web novel | Runs at the same time as the game. ロイ, a new second lieutenant of インシディア帝国, must bring a mysterious girl named アウラ to the front line with バロウズ, フレイア and チャドラ. |
+
+## [60105] ゼロの使い魔 event
+
+An event with the light novel series ゼロの使い魔 ran from March 29 to April 12, 2016. ルイズ and タバサ could be summoned as ★5 フェロー with their own voices. シュシュ appeared in ドラグニール村 for the event and collects costumes. The event also had [weapons, accessories and costumes](../combat/equipment-and-rewards.md#61225). [Announcement](https://www.4gamer.net/games/227/G022777/20160329037/).
+
+<!-- illustration:bof6-zero-louise-talk -->
+![ルイズ talks in ドラグニール村. シュシュ is on the left and タバサ on the right.](https://www.4gamer.net/games/227/G022777/20160329037/SS/015.jpg)
+
+*ルイズ talks in ドラグニール村. シュシュ is on the left and タバサ on the right.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-louise-talk -->
+
+<!-- illustration:bof6-zero-louise -->
+![ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス.](https://www.4gamer.net/games/227/G022777/20160329037/SS/010.jpg)
+
+*ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-louise -->
+
+<!-- illustration:bof6-zero-tabasa -->
+![タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ.](https://www.4gamer.net/games/227/G022777/20160329037/SS/011.jpg)
+
+*タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-tabasa -->
+
+<!-- illustration:bof6-zero-windy-icicle -->
+![The skill ウィンディ・アイシクル in use.](https://www.4gamer.net/games/227/G022777/20160329037/SS/012.jpg)
+
+*The skill ウィンディ・アイシクル in use.*
+
+Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
+<!-- /illustration:bof6-zero-windy-icicle -->
 
 [Combat and missions](../combat/index.md) | [Village rebuilding](../village/index.md) | [Master index](../master-index.md)

@@ -65,6 +65,22 @@ Japanese February 2016 prelaunch test; exact client and capture platform unident
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-test-class-branches -->
 
+<!-- illustration:bof6-leto-elegant-purge -->
+![レト uses エレガント・パージ, her wind magic active skill.](https://www.4gamer.net/games/227/G022777/20160729060/SS/014.jpg)
+
+*レト uses エレガント・パージ, her wind magic active skill.*
+
+Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
+<!-- /illustration:bof6-leto-elegant-purge -->
+
+<!-- illustration:bof6-leto-critical -->
+![レト lands a Critical for 80550. Capcom uses this picture for 素晴らしきレト様の集中力, her auto skill that raises the critical rate of those nearby.](https://www.4gamer.net/games/227/G022777/20160729060/SS/017.jpg)
+
+*レト lands a Critical for 80550. Capcom uses this picture for 素晴らしきレト様の集中力, her auto skill that raises the critical rate of those nearby.*
+
+Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
+<!-- /illustration:bof6-leto-critical -->
+
 | February example | Weapon |
 | --- | --- |
 | ノービス | One-handed sword |
