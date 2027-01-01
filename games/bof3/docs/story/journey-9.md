@@ -417,4 +417,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 With all of them モモ (Momo) gets the ship going. On the way to ラパラ (Rhapala) the sailors tell of a black ship, and then it passes by. ジグ (Zig) offers to be the captain. [diary day 17](https://labyrinthwalk.no-mania.com/Entry/809/), [playthrough part 18](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Part 10](journey-10.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

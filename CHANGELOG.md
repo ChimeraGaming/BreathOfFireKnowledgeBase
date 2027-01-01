@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.77 - 2027-01-01
+
+- Added the tenth part of the journey of III: the outer sea, Parch, the recipe for Shisu, Kukuys, the Black Ship and Kombinat.
+- It has 48 pictures, 24 scenes in Japanese and English each.
+
 ## 0.3.76 - 2027-01-01
 
 - Added the ninth part of the journey of III: the Tidal Caves, Gaist, Deis, Junk Town, Steel Beach and the ship.
