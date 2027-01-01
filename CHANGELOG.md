@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.138 - 2027-01-01
+
+- Added the spots of FISHING MODE and the pictures of GALLERY MODE in the PSP version of Breath of Fire III.
+- Added figures for all numbered samples below Station Myria, and corrected which of them are new enemies.
+- Added seven posts of a Japanese playthrough of Breath of Fire III.
+
 ## 0.3.137 - 2027-01-01
 
 - Added 21 pictures of the Japanese Game Boy Advance version to Breath of Fire II, most of them from the opening and the talks in TownShip.

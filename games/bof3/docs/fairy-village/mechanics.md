@@ -98,6 +98,8 @@ Keep source interpretation separate from retail validation. Useful comparison ca
 
 The `FAIRY_DRAW` macro also adds a native-port fallback for stalled rejection draws. That branch is selected through `PORT_EXPR`; it must not silently become a claim about original PlayStation RNG behavior. [Source: port-aware draw helper](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/include/game/fairy.h#L8-L10).
 
+One full run on a PSP is written down step by step by the player [ッォｎ](https://ameblo.jp/tulonnote/entry-12593167115.html). Starting with three fairies, clearing, building and culture were complete after 125 battles, and all jobs after 134. Some culture levels came sooner than the player's own sums said.
+
 See the [state layout and unresolved fields](state.md), [finding register](../research/index.md#32502) and [coverage notes](index.md#31820). No original-game runtime or save was used to verify these source observations.
 
 ## [31832] Clearing land and construction

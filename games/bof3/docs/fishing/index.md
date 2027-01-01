@@ -168,6 +168,45 @@ Manillo accepts fish in exchange for items. The inspected US data contains 55 tr
 
 At 2,000 points, check [Giotto's recruitment](../masters/index.md#31604). The [trade and reward reference](trades-and-rewards.md) follows fish payment, quantity limits, stored rank and the Ding Frog, Master's Rod and Fountain Pen branches. The complete postgame unlock flow and regional equivalence remain open.
 
+## [31707] FISHING MODE of the PSP version
+
+FISHING MODE is an extra of the [PSP version](../releases/history.md#30320), on the title menu below LOAD GAME. Only シーダの森の西 is open at first. Good scores earn stars and open more spots. This is the order in which they opened for the player [ッォｎ](https://ameblo.jp/tulonnote/entry-12593173274.html), who won the gold star at all 17:
+
+| Spot | Opened by | Opens |
+| --- | --- | --- |
+| シーダの森の西 | from the start | ラパラ海岸, 牧場の水飲み場 (gold) |
+| ラパラ海岸 | シーダの森の西 | 外海のいりぐち, メーカース川下流 (gold) |
+| 牧場の水飲み場 | シーダの森の西 | 橋のたもと |
+| 外海のいりぐち | ラパラ海岸 | シオタのふるさと, ラパラ北岬 |
+| メーカース川下流 | ラパラ海岸 | 川上のいこいば |
+| シオタのふるさと | 外海のいりぐち | ダイナ湖 |
+| ラパラ北岬 | 外海のいりぐち | タコの海 |
+| 橋のたもと | 牧場の水飲み場 | とびうお岬 |
+| 川上のいこいば | メーカース川下流 | モーランジ山すそ |
+| ダイナ湖 | シオタのふるさと | 王者のすみか |
+| タコの海 | ラパラ北岬 | ウルカンの名所 |
+| 王者のすみか | ダイナ湖 | オウガーポイント |
+| オウガーポイント | 王者のすみか | 幻の釣りポイント |
+| とびうお岬 | 橋のたもと | nothing new |
+| モーランジ山すそ | 川上のいこいば | nothing new |
+| ウルカンの名所 | タコの海 | nothing new |
+| 幻の釣りポイント | オウガーポイント | nothing new |
+
+- The first two spots were finished with a gold star before the next ones opened, and all others with a silver star. The player did not test if less is enough.
+- From the level Hard on, the first fish already has to be a big one. The player started over after most first catches.
+
+Fishing opens 36 pictures in GALLERY MODE. ラフ means rough sketch, 線画 line drawing and 新作 new work:
+
+| Pictures | Titles the player gives |
+| --- | --- |
+| 1 to 8 | リュウ, 子供リュウ, ニーナ, 子供ニーナ, ティーポ, レイ, モモ, ペコロス |
+| 9 to 16 | ガーランド, リュウ　ラフ, ニーナ　ラフ, 子供ニーナ　ラフ, レイ　ラフ, モモ　ラフ, ディース　線画, ハイパーハニー |
+| 17 to 24 | ミリア　線画, 馬兄弟　ラフ, ドラゴンヘッド, モグ, 共同体, 集合イラスト１, 集合イラスト２, ドラゴン |
+| 25 to 32 | ドラゴンヘンナー, ティアマト, レイドラゴン, レイのすみか, ぽんぽん船, 天使の塔, オアシス, リュウ　新作 |
+| 33 to 36 | ニーナ　新作, ブレスⅠ　メイン, ブレスⅡ　メイン, ブレスⅢ　メイン |
+
+The player could not get ブレスⅠ　メイン and ブレスⅡ　メイン. They need a wireless link with another PSP through ゲームシェアリング (Game Sharing).
+
 ## [31706] Technical scope
 
 | Subject | Entry point |

@@ -3727,5 +3727,226 @@
     "evidence": [
       "https://jap-live.hateblo.jp/entry/2018/09/06/%E3%80%8E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%80%8F%E3%82%92%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99"
     ]
+  },
+  {
+    "id": "bof3-tulonnote-fishing-mode",
+    "name": "FISHING MODE",
+    "author": "ッォｎ (blog author); ッォｎのドラグニール手記",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593173274.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593173274.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "The FISHING MODE of the PSP version, played until every spot had a gold star. It lists which spot opens which, and the pictures of GALLERY MODE in their order.",
+    "verification": "partial",
+    "status": "Accessible web page; its pictures no longer load",
+    "lastUpdate": "2019-10-28",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593173274.html",
+    "limitations": [
+      "In Japanese. Notes of one player that were not tested here.",
+      "The author says that the pictures of posts before April 2020 are gone."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593173274.html"
+    ]
+  },
+  {
+    "id": "bof3-tulonnote-faerie-village",
+    "name": "【10.1】妖精の村　発展の軌跡",
+    "author": "ッォｎ (blog author); ッォｎのドラグニール手記",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593167115.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593167115.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "The 妖精の村 (Faerie Village) built up step by step, with every assignment, the count of battles and the formulas the player used. Clearing, building, culture and jobs were complete after 134 battles.",
+    "verification": "partial",
+    "status": "Accessible web page; its pictures no longer load",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593167115.html",
+    "limitations": [
+      "In Japanese. Notes of one player that were not tested here.",
+      "The author says that the pictures of posts before April 2020 are gone.",
+      "Some steps finished earlier than the formulas said, and the author says so."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593167115.html"
+    ]
+  },
+  {
+    "id": "bof3-tulonnote-samples",
+    "name": "【18】２大モンスター・サンプルなぎ倒し",
+    "author": "ッォｎ (blog author); ッォｎのドラグニール手記",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593172385.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593172385.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "Ways to beat バーサーカー (Berserkr) and マジックマスター (ArchMage), and figures for all twelve kinds of サンプル (Sample) below Station Myria.",
+    "verification": "partial",
+    "status": "Accessible web page; its pictures no longer load",
+    "lastUpdate": "2019-09-25",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593172385.html",
+    "limitations": [
+      "In Japanese. Notes of one player that were not tested here.",
+      "The author says that the pictures of posts before April 2020 are gone.",
+      "The author leaves out the changes of the PSP version in the figures."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593172385.html"
+    ]
+  },
+  {
+    "id": "bof3-tulonnote-rare-items",
+    "name": "【18.1】レアアイテム拾得　完",
+    "author": "ッォｎ (blog author); ッォｎのドラグニール手記",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593173090.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593173090.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "The hunt for the rarest drops near the end of the game, with the chance of each item and the number of enemies beaten, such as 215 グミオウ (Goo King).",
+    "verification": "partial",
+    "status": "Accessible web page; its pictures no longer load",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593173090.html",
+    "limitations": [
+      "In Japanese. Notes of one player that were not tested here.",
+      "The author says that the pictures of posts before April 2020 are gone.",
+      "The number of enemies other than グミオウ and the ドラコ is an estimate."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593173090.html"
+    ]
+  },
+  {
+    "id": "bof3-tulonnote-masters-timeline",
+    "name": "拘り育成の注意点【共通】",
+    "author": "ッォｎ (blog author); ッォｎのドラグニール手記",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593172737.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593172737.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "The game in twenty stretches, each with the party, the masters that open there, and the places you cannot go back to for a while.",
+    "verification": "partial",
+    "status": "Accessible web page; its pictures no longer load",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593172737.html",
+    "limitations": [
+      "In Japanese. Notes of one player that were not tested here.",
+      "The author says that the pictures of posts before April 2020 are gone."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593172737.html"
+    ]
+  },
+  {
+    "id": "bof3-tulonnote-goddess-hunt",
+    "name": "【20】女神狩り　Lv.60・70・80・90・99",
+    "author": "ッォｎ (blog author); ッォｎのドラグニール手記",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593175109.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593175109.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "ミリア (Myria) beaten again at level 60, 70, 80, 90 and 99, with the values of リュウ (Ryu), レイ (Rei) and モモ (Momo), their gear and the number of turns.",
+    "verification": "partial",
+    "status": "Accessible web page; its pictures no longer load",
+    "lastUpdate": "2019-10-28",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593175109.html",
+    "limitations": [
+      "In Japanese. Notes of one player that were not tested here.",
+      "The author says that the pictures of posts before April 2020 are gone."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593175109.html"
+    ]
+  },
+  {
+    "id": "bof3-tulonnote-play-diary",
+    "name": "【4】闘都へ連れていかれ～釣り場４まで最大ポイント達成",
+    "author": "ッォｎ (blog author); ッォｎのドラグニール手記",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593165198.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593165198.html",
+    "category": "Player retrospective",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "Part 4 of a playthrough in 16 parts with tables of items, prices and boss figures. It pays close attention to fishing. Each part links to the next.",
+    "verification": "partial",
+    "status": "Accessible web page; its pictures no longer load",
+    "lastUpdate": "2019-08-06",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593165198.html",
+    "limitations": [
+      "In Japanese. Notes of one player that were not tested here.",
+      "The author says that the pictures of posts before April 2020 are gone.",
+      "Parts 1 to 3 were not opened here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593165198.html"
+    ]
   }
 ]

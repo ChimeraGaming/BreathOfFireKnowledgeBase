@@ -79,7 +79,7 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…
 
 The photos of a blue PSP here and on other pages are from the player 千早, who named the hero チハヤ. They come from two posts, at the [start](https://ameblo.jp/chihayafuru0402/entry-12682154171.html) and the [end](https://ameblo.jp/chihayafuru0402/entry-12684661809.html) of the game.
 
-FISHING MODE has timed challenges and is opened from the start menu. ([RPGFan](https://www.rpgfan.com/review/breath-of-fire-iii-3/)) One player reports that it unlocks when you save after the last battle, and that the challenges open pictures in GALLERY MODE. ([Chapter Cheats](https://www.chaptercheats.com/cheats/psp/19300/breath-of-fire-3-cheat-codes)) A [Japanese player](https://ameblo.jp/ryointothesky/entry-12734067838.html) also describes the two modes this way: fishing opens the gallery.
+FISHING MODE has timed challenges and is opened from the start menu. ([RPGFan](https://www.rpgfan.com/review/breath-of-fire-iii-3/)) One player reports that it unlocks when you save after the last battle, and that the challenges open pictures in GALLERY MODE. ([Chapter Cheats](https://www.chaptercheats.com/cheats/psp/19300/breath-of-fire-3-cheat-codes)) A [Japanese player](https://ameblo.jp/ryointothesky/entry-12734067838.html) also describes the two modes this way: fishing opens the gallery. The spots and pictures are listed under [FISHING MODE](../fishing/index.md#31707).
 
 The same RPGFan review says that the seven playable characters are unchanged. It also found the loading times worse on PSP, above all at the end of battles. XNEO does not say which enemies changed. For the display itself, see the [PSP comparison](../technical/psp.md).
 
