@@ -6,13 +6,17 @@ Limited events in 2016 brought characters from other games and seasonal outfits 
 
 | Event | Dates in 2016 | How to get the costumes or Fellow |
 | --- | --- | --- |
+| 桜祭り | March 24 to April 5 | Costumes from a multiplayer mission. [Announcement](https://www.4gamer.net/games/227/G022777/20160324084/) |
 | [ゼロの使い魔](../information/index.md#60105) | March 29 to April 12 | Summoning and missions. [Announcement](https://www.4gamer.net/games/227/G022777/20160329037/) |
 | かんぱに☆ガールズ | April 5 to April 19 | Orders. [Announcement](https://www.4gamer.net/games/227/G022777/20160405054/) |
 | モンスターハンター エクスプロア | April 19 to May 10, August 16 to August 30 | アルゴー by summoning, costumes from a multiplayer mission. [April](https://www.4gamer.net/games/227/G022777/20160419052/), [August](https://www.4gamer.net/games/227/G022777/20160816047/) |
+| 端午の節句 | April 27 to May 10 | Costumes from a multiplayer mission. [Announcement](https://www.4gamer.net/games/227/G022777/20160428021/) |
 | 母の日 | May 2 to May 17 | Costumes from a multiplayer mission. [Announcement](https://www.4gamer.net/games/227/G022777/20160502054/) |
 | 梅雨 | June 7 to June 21 | Costumes from a multiplayer mission. [Announcement](https://www.4gamer.net/games/227/G022777/20160607038/) |
+| 父の日 | June 14 to June 28 | Costumes from a multiplayer mission. [Announcement](https://www.4gamer.net/games/227/G022777/20160614108/) |
 | 七夕 | July 5 to July 19 | Costumes from a multiplayer mission. [Announcement](https://www.4gamer.net/games/227/G022777/20160705057/) |
-| 劇場版 魔法少女まどか☆マギカ | July 12 to July 26 | 鹿目まどか and 暁美ほむら were announced as Fellows, with costumes of other characters. [Announcement](https://www.4gamer.net/games/227/G022777/20160705057/) |
+| 劇場版 魔法少女まどか☆マギカ | July 12 to July 26 | 鹿目まどか and 暁美ほむら by summoning, costumes by summon, exchange or order. [Announcement](https://www.4gamer.net/games/227/G022777/20160712059/) |
+| モンスターハンター フロンティアＧ | August 9 to August 23 | パートニャー by summoning, costume summon, weapons from a mission. [Announcement](https://www.4gamer.net/games/227/G022777/20160809064/) |
 | ロックマン | August 30 to September 13 | Costume summon. [Announcement](https://www.4gamer.net/games/227/G022777/20160830036/) |
 | バイオハザード | September 6 to September 20 | Costume summon. [Announcement](https://www.4gamer.net/games/227/G022777/20160906047/) |
 | DEVIL MAY CRY 4 Special Edition | September 13 to September 27 | Costume summon. [Announcement](https://www.4gamer.net/games/227/G022777/20160913064/) |
@@ -322,7 +326,7 @@ Japanese promotional image published April 5, 2016. Capcom (game imagery and ann
 
 ## [61255] Seasonal costumes
 
-These outfits marked Mother's Day, the rainy season, the star festival and moon viewing. The [event dates](#61251) give each source.
+These outfits marked cherry blossom season, Children's Day, Mother's Day, the rainy season, Father's Day, the star festival and moon viewing. The [event dates](#61251) give each source.
 
 <!-- illustration:bof6-event-mother-male -->
 ![母のコスチューム for male characters.](https://www.4gamer.net/games/227/G022777/20160502054/SS/003.jpg)
@@ -387,5 +391,220 @@ Japanese promotional image published September 13, 2016. Capcom (game imagery an
 
 Japanese promotional image published September 13, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160913064/).
 <!-- /illustration:bof6-event-moon-female -->
+
+<!-- illustration:bof6-event-sakura -->
+![「桜祭り」 costumes for male and female characters.](https://www.4gamer.net/games/227/G022777/20160324084/SS/006.jpg)
+
+*「桜祭り」 costumes for male and female characters.*
+
+Japanese promotional image published March 24, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160324084/).
+<!-- /illustration:bof6-event-sakura -->
+
+<!-- illustration:bof6-event-sakura-sword -->
+![繚乱刀サクラフブキ, the weapon of the 「桜祭り」 event.](https://www.4gamer.net/games/227/G022777/20160324084/SS/011.jpg)
+
+*繚乱刀サクラフブキ, the weapon of the 「桜祭り」 event.*
+
+Japanese promotional image published March 24, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160324084/).
+<!-- /illustration:bof6-event-sakura-sword -->
+
+<!-- illustration:bof6-event-kintaro -->
+![金太郎のコスチューム for male characters, from 「端午の節句」.](https://www.4gamer.net/games/227/G022777/20160428021/SS/022.jpg)
+
+*金太郎のコスチューム for male characters, from 「端午の節句」.*
+
+Japanese promotional image published April 28, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160428021/).
+<!-- /illustration:bof6-event-kintaro -->
+
+<!-- illustration:bof6-event-bear -->
+![熊のコスチューム for female characters, from 「端午の節句」.](https://www.4gamer.net/games/227/G022777/20160428021/SS/020.jpg)
+
+*熊のコスチューム for female characters, from 「端午の節句」.*
+
+Japanese promotional image published April 28, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160428021/).
+<!-- /illustration:bof6-event-bear -->
+
+<!-- illustration:bof6-event-koinobori -->
+![鯉のぼりセット, a village decoration from 「端午の節句」.](https://www.4gamer.net/games/227/G022777/20160428021/SS/023.jpg)
+
+*鯉のぼりセット, a village decoration from 「端午の節句」.*
+
+Japanese promotional image published April 28, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160428021/).
+<!-- /illustration:bof6-event-koinobori -->
+
+<!-- illustration:bof6-event-father-male -->
+![「父の日」 costume for male characters.](https://www.4gamer.net/games/227/G022777/20160614108/SS/030.jpg)
+
+*「父の日」 costume for male characters.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-event-father-male -->
+
+<!-- illustration:bof6-event-father-female -->
+![「父の日」 costume for female characters.](https://www.4gamer.net/games/227/G022777/20160614108/SS/036.jpg)
+
+*「父の日」 costume for female characters.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-event-father-female -->
+
+## [61256] 劇場版 魔法少女まどか☆マギカ
+
+The event opened with the iOS version on July 12, 2016. [Announcement](https://www.4gamer.net/games/227/G022777/20160712059/).
+
+<!-- illustration:bof6-madoka -->
+![鹿目まどか as a ★5 フェロー.](https://www.4gamer.net/games/227/G022777/20160712059/SS/014.jpg)
+
+*鹿目まどか as a ★5 フェロー.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-madoka -->
+
+<!-- illustration:bof6-homura -->
+![暁美ほむら as a ★5 フェロー.](https://www.4gamer.net/games/227/G022777/20160712059/SS/013.jpg)
+
+*暁美ほむら as a ★5 フェロー.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-homura -->
+
+<!-- illustration:bof6-madoka-costume -->
+![魔法少女装束【まどか】, a costume for female characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/024.jpg)
+
+*魔法少女装束【まどか】, a costume for female characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-madoka-costume -->
+
+<!-- illustration:bof6-homura-costume -->
+![魔法少女装束【ほむら】, a costume for female characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/023.jpg)
+
+*魔法少女装束【ほむら】, a costume for female characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-homura-costume -->
+
+<!-- illustration:bof6-mami-costume -->
+![魔法少女装束【マミ】, a costume for female characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/025.jpg)
+
+*魔法少女装束【マミ】, a costume for female characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-mami-costume -->
+
+<!-- illustration:bof6-kyoko-costume -->
+![魔法少女装束【杏子】, a costume for female characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/026.jpg)
+
+*魔法少女装束【杏子】, a costume for female characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-kyoko-costume -->
+
+<!-- illustration:bof6-sayaka-costume -->
+![魔法少女装束【さやか】, a costume for female characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/022.jpg)
+
+*魔法少女装束【さやか】, a costume for female characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-sayaka-costume -->
+
+<!-- illustration:bof6-kyubey-costume -->
+![キュゥべえ装束, a costume for male characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/016.jpg)
+
+*キュゥべえ装束, a costume for male characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-kyubey-costume -->
+
+<!-- illustration:bof6-mermaid-costume -->
+![人魚の魔女装束, a costume for male characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/018.jpg)
+
+*人魚の魔女装束, a costume for male characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-mermaid-costume -->
+
+<!-- illustration:bof6-rose-garden-costume -->
+![薔薇園の魔女の手下装束, a costume for male characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/019.jpg)
+
+*薔薇園の魔女の手下装束, a costume for male characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-rose-garden-costume -->
+
+<!-- illustration:bof6-mitakihara-female -->
+![見滝原中学校制服【女子】, a costume for female characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/020.jpg)
+
+*見滝原中学校制服【女子】, a costume for female characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-mitakihara-female -->
+
+<!-- illustration:bof6-mitakihara-male -->
+![見滝原中学校制服【男子】, a costume for male characters.](https://www.4gamer.net/games/227/G022777/20160712059/SS/021.jpg)
+
+*見滝原中学校制服【男子】, a costume for male characters.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); Magica Quartet / Aniplex and Madoka Movie Project (まどか☆マギカ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-mitakihara-male -->
+
+| Reward | How to get it |
+| --- | --- |
+| 鹿目まどか, 暁美ほむら as ★5 フェロー | Dragon crystal summon |
+| Costumes of まどか, ほむら, キュゥべえ and 人魚の魔女 | Costume summon |
+| Costumes of マミ, 杏子, さやか and 薔薇園の魔女の手下 | Exchange グリーフシード from the mission 「大鎌の魔女」 |
+| 見滝原中学校 uniform | Clear 「大鎌の魔女」 ten times |
+
+## [61257] モンスターハンター フロンティアＧ
+
+舞雷竜ベルキュロス appears in the single-player mission 「荒野を這う稲妻」. Its materials make the 舞雷 weapons. アスール and メラン costumes came from the costume summon, at rarity 7 and 10. [Announcement](https://www.4gamer.net/games/227/G022777/20160809064/).
+
+<!-- illustration:bof6-event-berukyurosu -->
+![舞雷竜ベルキュロス, the boss of the mission 「荒野を這う稲妻」.](https://www.4gamer.net/games/227/G022777/20160809064/SS/024.jpg)
+
+*舞雷竜ベルキュロス, the boss of the mission 「荒野を這う稲妻」.*
+
+Japanese promotional image published August 9, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160809064/).
+<!-- /illustration:bof6-event-berukyurosu -->
+
+<!-- illustration:bof6-event-partnya -->
+![パートニャー as a ★5 フェロー.](https://www.4gamer.net/games/227/G022777/20160809064/SS/015.jpg)
+
+*パートニャー as a ★5 フェロー.*
+
+Japanese promotional image published August 9, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160809064/).
+<!-- /illustration:bof6-event-partnya -->
+
+<!-- illustration:bof6-event-burai-greatsword -->
+![真舞雷大剣【金鷲】, a weapon for スレイヤー.](https://www.4gamer.net/games/227/G022777/20160809064/SS/026.jpg)
+
+*真舞雷大剣【金鷲】, a weapon for スレイヤー.*
+
+Japanese promotional image published August 9, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160809064/).
+<!-- /illustration:bof6-event-burai-greatsword -->
+
+<!-- illustration:bof6-event-burai-sword -->
+![真舞雷剣【鳳凰】, a sword and shield for ハイガード.](https://www.4gamer.net/games/227/G022777/20160809064/SS/025.jpg)
+
+*真舞雷剣【鳳凰】, a sword and shield for ハイガード.*
+
+Japanese promotional image published August 9, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160809064/).
+<!-- /illustration:bof6-event-burai-sword -->
+
+<!-- illustration:bof6-event-melan-female -->
+![メラン【ガンナー装備】, a costume for female characters.](https://www.4gamer.net/games/227/G022777/20160809064/SS/018.jpg)
+
+*メラン【ガンナー装備】, a costume for female characters.*
+
+Japanese promotional image published August 9, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160809064/).
+<!-- /illustration:bof6-event-melan-female -->
+
+<!-- illustration:bof6-event-melan-male -->
+![メラン【剣士装備】, a costume for male characters.](https://www.4gamer.net/games/227/G022777/20160809064/SS/019.jpg)
+
+*メラン【剣士装備】, a costume for male characters.*
+
+Japanese promotional image published August 9, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160809064/).
+<!-- /illustration:bof6-event-melan-male -->
 
 [Combat and missions](index.md) | [Equipment and rewards](equipment-and-rewards.md) | [Game information](../information/index.md) | [Master index](../master-index.md)

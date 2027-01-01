@@ -81,6 +81,14 @@ Japanese promotional image published July 29, 2016. Capcom (game imagery and ann
 Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
 <!-- /illustration:bof6-leto-critical -->
 
+<!-- illustration:bof6-vargas-battle -->
+![バルガス attacks for 8045. The mission goal at the top left is to defeat パトロールリード.](https://www.4gamer.net/games/227/G022777/20160614108/SS/012.jpg)
+
+*バルガス attacks for 8045. The mission goal at the top left is to defeat パトロールリード.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-vargas-battle -->
+
 | February example | Weapon |
 | --- | --- |
 | ノービス | One-handed sword |

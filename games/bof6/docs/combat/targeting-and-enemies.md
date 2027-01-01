@@ -62,9 +62,9 @@ Japanese service image published March 3, 2016; capture platform not stated. Cap
 
 Using another skill while the count is showing raises it. Past a certain count, the player earns more DP, which is needed to transform into a dragon. The number blinks and turns red just before the chain ends. The guide suggests spacing skills out instead of using them all at once. It does not give the exact time limit. [Dengeki Online guide](https://dengekionline.com/elem/000/001/228/1228366/).
 
-## [61244] ウォー・メイガ
+## [61244] ウォー bosses and ヴォイド weapons
 
-ウォー・メイガ appears in the mission 「古より吹き荒れる絶命の吹雪」, offered from July 26 to August 9, 2016. It is a water-element machine monster with high defense and heavy attacks. Capcom suggests the earth-element フェロー ポー, and skills that cause status effects or ignore defense. [Announcement](https://www.4gamer.net/games/227/G022777/20160726046/).
+Three limited missions in 2016 each had a strong boss. Their materials make a ヴォイド weapon of the same element.
 
 <!-- illustration:bof6-enemy-war-meiga -->
 ![ウォー・メイガ, a machine monster of an ancient civilization.](https://www.4gamer.net/games/227/G022777/20160726046/SS/005.jpg)
@@ -73,5 +73,53 @@ Using another skill while the count is showing raises it. Past a certain count, 
 
 Japanese promotional image published July 26, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160726046/).
 <!-- /illustration:bof6-enemy-war-meiga -->
+
+<!-- illustration:bof6-enemy-war-mereda -->
+![ウォー・メレダ, the earth-element boss of 「古より蘇るは不浄の吐息」.](https://www.4gamer.net/games/227/G022777/20160428021/SS/016.jpg)
+
+*ウォー・メレダ, the earth-element boss of 「古より蘇るは不浄の吐息」.*
+
+Japanese promotional image published April 28, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160428021/).
+<!-- /illustration:bof6-enemy-war-mereda -->
+
+<!-- illustration:bof6-enemy-war-mebaru -->
+![ウォー・メバル, the wind-element boss of 「古より轟きし破壊の雷」.](https://www.4gamer.net/games/227/G022777/20160517030/SS/011.jpg)
+
+*ウォー・メバル, the wind-element boss of 「古より轟きし破壊の雷」.*
+
+Japanese promotional image published May 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160517030/).
+<!-- /illustration:bof6-enemy-war-mebaru -->
+
+<!-- illustration:bof6-weapon-void-glitter -->
+![ヴォイド・グリッタ, a weapon for スレイヤー.](https://www.4gamer.net/games/227/G022777/20160428021/SS/017.jpg)
+
+*ヴォイド・グリッタ, a weapon for スレイヤー.*
+
+Japanese promotional image published April 28, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160428021/).
+<!-- /illustration:bof6-weapon-void-glitter -->
+
+<!-- illustration:bof6-weapon-void-gust -->
+![ヴォイド・ガスト, a weapon for ローグ.](https://www.4gamer.net/games/227/G022777/20160517030/SS/010.jpg)
+
+*ヴォイド・ガスト, a weapon for ローグ.*
+
+Japanese promotional image published May 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160517030/).
+<!-- /illustration:bof6-weapon-void-gust -->
+
+<!-- illustration:bof6-weapon-void-clod -->
+![ヴォイド・クロッド, a sword and shield for ハイガード.](https://www.4gamer.net/games/227/G022777/20160726046/SS/004.jpg)
+
+*ヴォイド・クロッド, a sword and shield for ハイガード.*
+
+Japanese promotional image published July 26, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160726046/).
+<!-- /illustration:bof6-weapon-void-clod -->
+
+| Boss | Element | Mission | Dates in 2016 | Weapon | Class | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| ウォー・メレダ | Earth | 「古より蘇るは不浄の吐息」 | April 27 to May 17 | ヴォイド・グリッタ | スレイヤー | [Announcement](https://www.4gamer.net/games/227/G022777/20160428021/) |
+| ウォー・メバル | Wind | 「古より轟きし破壊の雷」 | May 17 to June 7 | ヴォイド・ガスト | ローグ | [Announcement](https://www.4gamer.net/games/227/G022777/20160517030/) |
+| ウォー・メイガ | Water | 「古より吹き荒れる絶命の吹雪」 | July 26 to August 9 | ヴォイド・クロッド | ハイガード | [Announcement](https://www.4gamer.net/games/227/G022777/20160726046/) |
+
+Capcom describes ウォー・メイガ as a machine monster with high defense and heavy attacks. It suggests the earth-element フェロー ポー, and skills that cause status effects or ignore defense. Against ウォー・メレダ it suggests ペリドット, and against ウォー・メバル the fire-element マサムネ and スンリー.
 
 [Combat and missions](index.md) | [Skills and transformation](skills-and-transformation.md) | [Research](../research/index.md) | [Master index](../master-index.md)

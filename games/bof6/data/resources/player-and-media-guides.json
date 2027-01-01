@@ -1841,5 +1841,71 @@
       "https://www.creativeuncut.com/art_breath-of-fire-6_a.html",
       "https://www.creativeuncut.com/art_breath-of-fire-6_b.html"
     ]
+  },
+  {
+    "id": "bof6-4gamer-ios-madoka",
+    "name": "iOS版「ブレス オブ ファイア 6」のサービスが本日スタート＆新PVが公開。「劇場版 魔法少女まどか☆マギカ[前編][後編]」とのコラボは7月26日まで",
+    "author": "Chihiro; 4Gamer",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "category": "Service history",
+    "versions": [
+      "Japanese service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The iOS version opens. The まどか☆マギカ event adds two Fellows and a set of costumes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-07-12",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160712059/",
+    "limitations": [
+      "These are announced details. They were not checked in the game, which closed in 2017.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160712059/"
+    ]
+  },
+  {
+    "id": "bof6-4gamer-cog-mhfg",
+    "name": "「ブレス オブ ファイア 6」，カプコンオンラインゲームズ版がサービス開始。MHF-Gとのコラボも",
+    "author": "Capcom (announcement); 4Gamer",
+    "originalUrl": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "canonicalUrl": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "category": "Service history",
+    "versions": [
+      "Japanese service"
+    ],
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "description": "The カプコンオンラインゲームズ version opens. The モンスターハンター フロンティアＧ event brings a boss, a Fellow, weapons and costumes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": "2016-08-09",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.4gamer.net/games/227/G022777/20160809064/",
+    "limitations": [
+      "These are announced details. They were not checked in the game, which closed in 2017.",
+      "lastUpdate is the publication date."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.4gamer.net/games/227/G022777/20160809064/"
+    ]
   }
 ]

@@ -158,6 +158,70 @@ Japanese promotional image published September 27, 2016. Capcom (game imagery an
 Japanese promotional image published July 26, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160726046/).
 <!-- /illustration:bof6-art-po -->
 
+<!-- illustration:bof6-art-rangel -->
+![ランゲル is the chancellor of グランツ王国. He betrays King フリッツ.](https://www.4gamer.net/games/227/G022777/20160324084/SS/004.jpg)
+
+*ランゲル is the chancellor of グランツ王国. He betrays King フリッツ.*
+
+Japanese promotional image published March 24, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160324084/).
+<!-- /illustration:bof6-art-rangel -->
+
+<!-- illustration:bof6-art-hanzo -->
+![ハンゾウ is an old man of the カマイタチ族 who serves King フリッツ. He and ジュウベエ come from the same place.](https://www.4gamer.net/games/227/G022777/20160324084/SS/003.jpg)
+
+*ハンゾウ is an old man of the カマイタチ族 who serves King フリッツ. He and ジュウベエ come from the same place.*
+
+Japanese promotional image published March 24, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160324084/).
+<!-- /illustration:bof6-art-hanzo -->
+
+<!-- illustration:bof6-art-elena -->
+![エレナ is the 竜の歌姫, who lives under the protection of インシディア帝国.](https://www.4gamer.net/games/227/G022777/20160614108/SS/002.jpg)
+
+*エレナ is the 竜の歌姫, who lives under the protection of インシディア帝国.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-art-elena -->
+
+<!-- illustration:bof6-art-elise -->
+![エリーゼ is a knight of the アルガル族 in the 黒竜騎士団 of インシディア帝国.](https://www.4gamer.net/games/227/G022777/20160614108/SS/003.jpg)
+
+*エリーゼ is a knight of the アルガル族 in the 黒竜騎士団 of インシディア帝国.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-art-elise -->
+
+<!-- illustration:bof6-art-sunli -->
+![スンリー is a ★5 フェロー, shown here as a 銃士.](https://www.4gamer.net/games/227/G022777/20160517030/SS/006.jpg)
+
+*スンリー is a ★5 フェロー, shown here as a 銃士.*
+
+Japanese promotional image published May 17, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160517030/).
+<!-- /illustration:bof6-art-sunli -->
+
+<!-- illustration:bof6-art-maximilian -->
+![マクシミリアン is a ★5 フェロー, shown here as a 銃士.](https://www.4gamer.net/games/227/G022777/20160428021/SS/014.jpg)
+
+*マクシミリアン is a ★5 フェロー, shown here as a 銃士.*
+
+Japanese promotional image published April 28, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160428021/).
+<!-- /illustration:bof6-art-maximilian -->
+
+<!-- illustration:bof6-art-neresso -->
+![ネレッソ is a ★4 フェロー who heals, shown here as a 魔術師.](https://www.4gamer.net/games/227/G022777/20160428021/SS/024.jpg)
+
+*ネレッソ is a ★4 フェロー who heals, shown here as a 魔術師.*
+
+Japanese promotional image published April 28, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160428021/).
+<!-- /illustration:bof6-art-neresso -->
+
+<!-- illustration:bof6-art-maira -->
+![マイラ as a ★6 フェロー, a サマナー.](https://www.4gamer.net/games/227/G022777/20160614108/SS/009.jpg)
+
+*マイラ as a ★6 フェロー, a サマナー.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-art-maira -->
+
 | Name | Published role |
 | --- | --- |
 | ニーナ, Nina | Winged-clan girl whose song connects to the dragon story |
@@ -218,6 +282,62 @@ Japanese promotional image published October 18, 2016. Capcom (game imagery and 
 
 Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
 <!-- /illustration:bof6-story-riesen-elena -->
+
+<!-- illustration:bof6-story-stahl-rangel -->
+![ランゲル speaks in シュタール城, chapter 6.](https://www.4gamer.net/games/227/G022777/20160324084/SS/010.jpg)
+
+*ランゲル speaks in シュタール城, chapter 6.*
+
+Japanese promotional image published March 24, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160324084/).
+<!-- /illustration:bof6-story-stahl-rangel -->
+
+<!-- illustration:bof6-story-hanzo-village -->
+![ハンゾウ greets ジュウベエ in ドラグニール村 during chapter 6.](https://www.4gamer.net/games/227/G022777/20160324084/SS/008.jpg)
+
+*ハンゾウ greets ジュウベエ in ドラグニール村 during chapter 6.*
+
+Japanese promotional image published March 24, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160324084/).
+<!-- /illustration:bof6-story-hanzo-village -->
+
+<!-- illustration:bof6-story-fritz-town -->
+![フリッツ tells the party to follow him to the square in 城下町, chapter 6.](https://www.4gamer.net/games/227/G022777/20160324084/SS/009.jpg)
+
+*フリッツ tells the party to follow him to the square in 城下町, chapter 6.*
+
+Japanese promotional image published March 24, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160324084/).
+<!-- /illustration:bof6-story-fritz-town -->
+
+<!-- illustration:bof6-story-azeira-elena -->
+![エレナ speaks of 「６人目のニーナ」 (the sixth Nina) at 軍事要塞イル＝アゼイラ, chapter 7.](https://www.4gamer.net/games/227/G022777/20160614108/SS/004.jpg)
+
+*エレナ speaks of 「６人目のニーナ」 (the sixth Nina) at 軍事要塞イル＝アゼイラ, chapter 7.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-story-azeira-elena -->
+
+<!-- illustration:bof6-story-azeira-dragon -->
+![翠翼の竜 roars at 軍事要塞イル＝アゼイラ, chapter 7. Only its name is shown.](https://www.4gamer.net/games/227/G022777/20160614108/SS/005.jpg)
+
+*翠翼の竜 roars at 軍事要塞イル＝アゼイラ, chapter 7. Only its name is shown.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-story-azeira-dragon -->
+
+<!-- illustration:bof6-story-azeira-elise -->
+![エリーゼ greets someone she calls リディ at 軍事要塞イル＝アゼイラ, chapter 7.](https://www.4gamer.net/games/227/G022777/20160614108/SS/006.jpg)
+
+*エリーゼ greets someone she calls リディ at 軍事要塞イル＝アゼイラ, chapter 7.*
+
+Japanese promotional image published June 14, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160614108/).
+<!-- /illustration:bof6-story-azeira-elise -->
+
+<!-- illustration:bof6-town-multi-mission -->
+![Players gather in front of the Multi Mission board in 城下町 to find partners. The text says 100 people can be there at once.](https://www.4gamer.net/games/227/G022777/20160712059/SS/011.jpg)
+
+*Players gather in front of the Multi Mission board in 城下町 to find partners. The text says 100 people can be there at once.*
+
+Japanese promotional image published July 12, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160712059/).
+<!-- /illustration:bof6-town-multi-mission -->
 
 ## [60103] Early descriptions changed
 

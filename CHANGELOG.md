@@ -2,6 +2,13 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.31 - 2027-01-01
+
+- Added 46 pictures for 6: story scenes from chapters 6 and 7, more characters and Fellows, bosses, weapons and events.
+- Added five events to the event page, with sections on まどか☆マギカ and モンスターハンター フロンティアＧ.
+- Added a table of the ウォー bosses and the ヴォイド weapons.
+- Added 2 resources for 6.
+
 ## 0.3.30 - 2027-01-01
 
 - Added a page on the 2016 events of 6, with dates, costumes, weapons and the guest Fellow アルゴー.
