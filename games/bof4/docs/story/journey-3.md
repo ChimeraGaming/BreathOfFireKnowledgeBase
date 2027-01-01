@@ -507,7 +507,7 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に�
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
 <!-- /illustration:bof4-journey-trean -->
 
-They get their HP back every round. For the numbers and the way to beat them see [Resource directory](../resources/index.md). [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 39](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
+They get their HP back every round. For their numbers see [Monsters](../combat/monsters.md), and for a way to beat them see [Combos](../combat/combos.md#41286). [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 39](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
 
 ## [42438] ベイト (Beyd) and his family
 

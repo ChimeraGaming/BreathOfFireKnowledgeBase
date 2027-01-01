@@ -143773,5 +143773,499 @@
       "ブレス オブ ファイアII"
     ],
     "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-22389-02-japanese",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41431",
+    "title": "千人斬り (Slayer) in the weapon list",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170108/00/pu2014/e1/68/j/o0620041313840399906.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12236022389.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.",
+    "caption": "The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_12_クリア後_千人斬り).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "千人斬り"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-22389-00-japanese",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41431",
+    "title": "サビた刀 (Rusted Sword) changes into 千人斬り (Slayer)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170108/00/pu2014/4d/d6/j/o0620041313840399887.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12236022389.html",
+    "width": 620,
+    "height": 413,
+    "alt": "A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front.",
+    "caption": "A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_12_クリア後_千人斬り).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "サビた刀"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-16686-00-japanese",
+    "file": "games/bof4/docs/items/armor.md",
+    "section": "41423",
+    "title": "ファントムドレス (PhantomDress) and デスサイズ (Skull Staff) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
+    "width": 620,
+    "height": 413,
+    "alt": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).",
+    "caption": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "ファントムドレス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-16667-00-japanese",
+    "file": "games/bof4/docs/items/armor.md",
+    "section": "41424",
+    "title": "チョパムプレート (Chopam Plate) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170101/00/pu2014/25/33/j/o0620041313834933431.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233816667.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.",
+    "caption": "The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_06_第三章_2/3).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "チョパムプレート"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-94115-05-japanese",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41481",
+    "title": "The bell among the key items of フォウル (Fou-Lu)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/22/pu2014/f1/6f/j/o0620041313833755327.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233394115.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.",
+    "caption": "The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_05_第三章_1/3).",
+    "topics": [
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "すず"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-88856-01-japanese",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "Fishing at 川の釣り場2 (River Spot 2)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/11/pu2014/5d/79/j/o0620041313833319160.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233188856.html",
+    "width": 620,
+    "height": 413,
+    "alt": "リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.",
+    "caption": "リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_04_第二章).",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "川の釣り場2"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-94115-03-japanese",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "Fishing at 湖の釣り場2 (Lake Spot 2)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/22/pu2014/4c/28/j/o0620041313833753230.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233394115.html",
+    "width": 620,
+    "height": 413,
+    "alt": "リュウ (Ryu) has cast 16.7 m from the pier at 湖の釣り場2 (Lake Spot 2), between リプ (Lyp) and the wood of パブパブ (Pabpab).",
+    "caption": "リュウ (Ryu) has cast 16.7 m from the pier at 湖の釣り場2 (Lake Spot 2), between リプ (Lyp) and the wood of パブパブ (Pabpab).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_05_第三章_1/3).",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "湖の釣り場2"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-94115-04-japanese",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "Fishing at 海の釣り場2 (Ocean Spot 2)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/22/pu2014/3b/a6/j/o0620041313833754363.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233394115.html",
+    "width": 620,
+    "height": 413,
+    "alt": "リュウ (Ryu) has cast 33.3 m out to sea at 海の釣り場2 (Ocean Spot 2), which is found while sailing from リプ (Lyp).",
+    "caption": "リュウ (Ryu) has cast 33.3 m out to sea at 海の釣り場2 (Ocean Spot 2), which is found while sailing from リプ (Lyp).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_05_第三章_1/3).",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "海の釣り場2"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-16686-02-japanese",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41723",
+    "title": "A fish goes back into the water",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/20/pu2014/c7/8b/j/o0620041313837096730.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
+    "width": 620,
+    "height": 413,
+    "alt": "At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go.",
+    "caption": "At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "サルディン島"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-59022-00-japanese",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "カイザー (Kaiser) breathes",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/17/pu2014/08/03/j/o0620041313836944495.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12234159022.html",
+    "width": 620,
+    "height": 413,
+    "alt": "カイザー (Kaiser), a dragon form of リュウ (Ryu), breathes in the fight against ドラゴニュート (Dragonne).",
+    "caption": "カイザー (Kaiser), a dragon form of リュウ (Ryu), breathes in the fight against ドラゴニュート (Dragonne).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_08_第四章).",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "カイザー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-59022-02-japanese",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41281",
+    "title": "A combo on スピリチュアル (Astral)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/15/pu2014/70/df/j/o1280072013836898152.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12234159022.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "A combo of 9 hits on スピリチュアル (Astral), the last boss, does 12,730 damage. リュウ (Ryu) has 1 HP.",
+    "caption": "A combo of 9 hits on スピリチュアル (Astral), the last boss, does 12,730 damage. リュウ (Ryu) has 1 HP.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_08_第四章).",
+    "topics": [
+      "combat",
+      "bosses"
+    ],
+    "subjects": [
+      "リュウ",
+      "スピリチュアル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-40550-00-japanese",
+    "file": "games/bof4/docs/combat/characters.md",
+    "section": "41238",
+    "title": "サイアス (Scias) at level 70",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170109/02/pu2014/4a/1e/j/o0620041313841236860.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12236340550.html",
+    "width": 620,
+    "height": 413,
+    "alt": "サイアス (Scias) at level 70 with ババデル (Bunyan) as his master, after 800 battles. His will is しんがん.",
+    "caption": "サイアス (Scias) at level 70 with ババデル (Bunyan) as his master, after 800 battles. His will is しんがん.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_13_クリア後_羅刹覇王剣と散烈拳).",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "サイアス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-94115-02-japanese",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41286",
+    "title": "Six モクヅン (Trunked) hit for over 12,000",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/21/pu2014/9c/69/j/o0620041313833748349.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233394115.html",
+    "width": 620,
+    "height": 413,
+    "alt": "アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.",
+    "caption": "アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_05_第三章_1/3).",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "モクヅン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-14538-00-japanese",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41286",
+    "title": "The party before the fight",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170107/12/pu2014/7b/b1/j/o0620041313839854458.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12235814538.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The party that beat モクヅン (Trunked) and モクジン (Trean). Most members are at level 37.",
+    "caption": "The party that beat モクヅン (Trunked) and モクジン (Trean). Most members are at level 37.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_11_クリア後_モクヅンとモクジン).",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "モクジン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-14538-01-japanese",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41286",
+    "title": "30,720 experience points from モクジン (Trean)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170107/12/pu2014/36/ac/j/o1080072013839852035.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12235814538.html",
+    "width": 1080,
+    "height": 720,
+    "alt": "The fight against モクジン (Trean) gives 30,720 experience points, and the game shows what each member still needs.",
+    "caption": "The fight against モクジン (Trean) gives 30,720 experience points, and the game shows what each member still needs.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_11_クリア後_モクヅンとモクジン).",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "モクジン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-22389-03-japanese",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41286",
+    "title": "アースラ (Ursula) at level 50",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170108/01/pu2014/8a/d7/j/o0620041313840418104.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12236022389.html",
+    "width": 620,
+    "height": 413,
+    "alt": "アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.",
+    "caption": "アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_12_クリア後_千人斬り).",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "アースラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-94115-00-japanese",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42475",
+    "title": "サイアス (Scias) frees アースラ (Ursula)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/12/pu2014/0e/89/g/o0625041613833357245.gif",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233394115.html",
+    "width": 625,
+    "height": 416,
+    "alt": "サイアス (Scias) frees アースラ (Ursula), who was tied up, in 捨てられた村 (the abandoned village). ニーナ (Nina) and クレイ (Cray) stand beside them.",
+    "caption": "サイアス (Scias) frees アースラ (Ursula), who was tied up, in 捨てられた村 (the abandoned village). ニーナ (Nina) and クレイ (Cray) stand beside them.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_05_第三章_1/3).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アースラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-16686-01-japanese",
+    "file": "games/bof4/docs/story/journey-4.md",
+    "section": "42452",
+    "title": "The house in アスタナ (Astana)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/20/pu2014/f9/70/j/o0620041313837107086.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
+    "width": 620,
+    "height": 413,
+    "alt": "At the house in アスタナ (Astana) the game says that going back now would only hurt. リュウ (Ryu), アースラ (Ursula) and サイアス (Scias) stand at the door.",
+    "caption": "At the house in アスタナ (Astana) the game says that going back now would only hurt. リュウ (Ryu), アースラ (Ursula) and サイアス (Scias) stand at the door.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "アスタナ"
+    ],
+    "language": "japanese"
   }
 ]

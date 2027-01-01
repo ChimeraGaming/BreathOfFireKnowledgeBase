@@ -66,6 +66,14 @@ Pictures from playthrough part [23](https://lparchive.org/Breath-of-Fire-IV/Upda
 
 Only ニーナ (Nina) and アースラ (Ursula) can wear these, and some are for ニーナ (Nina) alone.
 
+<!-- illustration:bof4-pu2014-16686-00-japanese -->
+![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
+
+*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
+<!-- /illustration:bof4-pu2014-16686-00-japanese -->
+
 | Japanese | English | Defense | Weight | Effect | Who can wear it |
 | --- | --- | --- | --- | --- | --- |
 | おでかけふく | Fancy Dress | 5 | 2 |  | Nina, Ursula |
@@ -84,6 +92,14 @@ Only ニーナ (Nina) and アースラ (Ursula) can wear these, and some are for
 ## [41424] Armor for Ershin
 
 マスター (Ershin) cannot wear normal armor. Except for the first two, a smith makes it from three parts.
+
+<!-- illustration:bof4-pu2014-16667-00-japanese -->
+![The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.](https://stat.ameba.jp/user_images/20170101/00/pu2014/25/33/j/o0620041313834933431.jpg)
+
+*The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_06\_第三章\_2/3). [Source](https://ameblo.jp/pu2014/entry-12233816667.html).
+<!-- /illustration:bof4-pu2014-16667-00-japanese -->
 
 | Japanese | English | Defense | Weight | Effect | Parts for the smith |
 | --- | --- | --- | --- | --- | --- |

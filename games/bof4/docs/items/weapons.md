@@ -20,6 +20,22 @@ Swords are for リュウ (Ryu) and サイアス (Scias).
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
 <!-- /illustration:bof4-gear-dragon-blade -->
 
+<!-- illustration:bof4-pu2014-22389-02-japanese -->
+![The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.](https://stat.ameba.jp/user_images/20170108/00/pu2014/e1/68/j/o0620041313840399906.jpg)
+
+*The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
+<!-- /illustration:bof4-pu2014-22389-02-japanese -->
+
+<!-- illustration:bof4-pu2014-22389-00-japanese -->
+![A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front.](https://stat.ameba.jp/user_images/20170108/00/pu2014/4d/d6/j/o0620041313840399887.jpg)
+
+*A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
+<!-- /illustration:bof4-pu2014-22389-00-japanese -->
+
 Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
 
 | Japanese | English | Attack | Weight | Effect | Who can use it | Where to get it |
@@ -37,7 +53,7 @@ Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Upda
 | 火炎剣 | Flame Sword | 35 | 2 | Fire, +1 hit | Ryu | Left by アイトー |
 | 太刀 | Taegum | 36 | 4 | +1 hit | Scias | Faerie village, arms shop with a normal faerie |
 | ブロードソード | Broad Sword | 38 | 8 | Defense +5 | Ryu, Scias | Fish trade in シェド (Shyde) |
-| サビた刀 | Rusted Sword | 40 | 2 | Turns into 千人斬り (Slayer) after 1,000 beaten enemies | Ryu, Scias | Shop of レイ (Rei) in the abandoned village |
+| サビた刀 | Rusted Sword | 40 | 2 | Turns into 千人斬り (Slayer) after 1,000 beaten enemies. [One player](https://ameblo.jp/pu2014/entry-12236022389.html) needed about 200 battles | Ryu, Scias | Shop of レイ (Rei) in the abandoned village |
 | バスタードソード | BastardSword | 42 |  |  |  | Shop in ウインディア (Wyndia) |
 | しこみドス | HiddenDagger | 42 | 2 | Can cause sudden death | Ryu, Scias | Faerie village, arms shop with a lazy faerie |
 | 夢氷剣 | Ice Blade | 50 | 8 | Water, can put to sleep | Scias | Faerie village, arms shop with a serious faerie |

@@ -5021,6 +5021,24 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire II: THE END with パティ (Patty) | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html) |
 | Breath of Fire II: The third ending | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html) |
 | Breath of Fire II: The title screen on Game Boy Advance | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記01\_始める前に). [Source](https://ameblo.jp/pu2014/entry-11928931531.html) |
+| Breath of Fire IV: 千人斬り (Slayer) in the weapon list | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html) |
+| Breath of Fire IV: サビた刀 (Rusted Sword) changes into 千人斬り (Slayer) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html) |
+| Breath of Fire IV: ファントムドレス (PhantomDress) and デスサイズ (Skull Staff) after a battle | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html) |
+| Breath of Fire IV: チョパムプレート (Chopam Plate) after a battle | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_06\_第三章\_2/3). [Source](https://ameblo.jp/pu2014/entry-12233816667.html) |
+| Breath of Fire IV: The bell among the key items of フォウル (Fou-Lu) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
+| Breath of Fire IV: Fishing at 川の釣り場2 (River Spot 2) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_04\_第二章). [Source](https://ameblo.jp/pu2014/entry-12233188856.html) |
+| Breath of Fire IV: Fishing at 湖の釣り場2 (Lake Spot 2) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
+| Breath of Fire IV: Fishing at 海の釣り場2 (Ocean Spot 2) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
+| Breath of Fire IV: A fish goes back into the water | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html) |
+| Breath of Fire IV: カイザー (Kaiser) breathes | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html) |
+| Breath of Fire IV: A combo on スピリチュアル (Astral) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html) |
+| Breath of Fire IV: サイアス (Scias) at level 70 | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_13\_クリア後\_羅刹覇王剣と散烈拳). [Source](https://ameblo.jp/pu2014/entry-12236340550.html) |
+| Breath of Fire IV: Six モクヅン (Trunked) hit for over 12,000 | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
+| Breath of Fire IV: The party before the fight | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_11\_クリア後\_モクヅンとモクジン). [Source](https://ameblo.jp/pu2014/entry-12235814538.html) |
+| Breath of Fire IV: 30,720 experience points from モクジン (Trean) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_11\_クリア後\_モクヅンとモクジン). [Source](https://ameblo.jp/pu2014/entry-12235814538.html) |
+| Breath of Fire IV: アースラ (Ursula) at level 50 | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html) |
+| Breath of Fire IV: サイアス (Scias) frees アースラ (Ursula) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
+| Breath of Fire IV: The house in アスタナ (Astana) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html) |
 <!-- illustrations:end -->
 
 ## Record details

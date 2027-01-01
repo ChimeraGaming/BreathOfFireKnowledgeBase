@@ -175,6 +175,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
 <!-- /illustration:bof4-journey-cray-cries -->
 
+<!-- illustration:bof4-pu2014-16686-01-japanese -->
+![At the house in アスタナ (Astana) the game says that going back now would only hurt. リュウ (Ryu), アースラ (Ursula) and サイアス (Scias) stand at the door.](https://stat.ameba.jp/user_images/20170103/20/pu2014/f9/70/j/o0620041313837107086.jpg)
+
+*At the house in アスタナ (Astana) the game says that going back now would only hurt. リュウ (Ryu), アースラ (Ursula) and サイアス (Scias) stand at the door.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
+<!-- /illustration:bof4-pu2014-16686-01-japanese -->
+
 ユンナ (Yuna) has changed her body so that she cannot die. She asks クレイ (Cray) to end it, and the others wait outside. [CAITO GAME INCEPTION](https://www.caito-game-inception.com/bof4/), [sfc-2020, part 4](https://ameblo.jp/sfc-2020/entry-12811490222.html), [playthrough part 46](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
 
 ## [42453] The last chapter

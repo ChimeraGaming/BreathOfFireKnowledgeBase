@@ -6,6 +6,14 @@ This reference extends the [connection-roll overview](index.md#41201) with Red H
 
 plaught-armor locates round combo state at RAM `0x8011DF30`: hit count is u8 at `+0x08`, damage is u32 at `+0x0C`, and sixteen u8 counters begin at `+0x54`. The counter array therefore begins at `0x8011DF84`, agreeing with Red Herring's in-a-row note.
 
+<!-- illustration:bof4-pu2014-59022-02-japanese -->
+![A combo of 9 hits on スピリチュアル (Astral), the last boss, does 12,730 damage. リュウ (Ryu) has 1 HP.](https://stat.ameba.jp/user_images/20170103/15/pu2014/70/df/j/o1280072013836898152.jpg)
+
+*A combo of 9 hits on スピリチュアル (Astral), the last boss, does 12,730 damage. リュウ (Ryu) has 1 HP.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html).
+<!-- /illustration:bof4-pu2014-59022-02-japanese -->
+
 The documented `0x801CE208` routine increments counters for the bits set in the skill's u16 combo/type mask at skill-record `+8`. This is not interchangeable with the separate primary element byte `+6`. `0x801D802C` chooses a combo level from the relevant counters minus one, and the documented power path at `0x801D4620` scales by `(100 + 20 * level)` percent. A repeated-type effect need not substitute a different spell ID. [Battle notes, Magic combos][battle]; [in-a-row note][row]; [skill-record distinctions][skills].
 
 When the chain breaks, `0x801CE2B0` resets combo state. Round end at `0x801D11C8` clears counters and updates the master records for most hits at `0x8011B694` and most damage at `0x8011B734`. Those records use different widths, u8 and u32 respectively. [Original routine locators in the US notes][battle].
@@ -111,6 +119,63 @@ The counter, connection and substitution routines therefore need their own condi
 ## [41285] Added port menus and mastery
 
 `combos.odin` records seen results for the port's reference panel. `combo_menu.odin` adds planning menus, optional shared costs and mastery bonuses; its mastery counters and guarantees are port features. The original game's counters and table entries above do not establish those features in retail IV. [Seen-result tracker][tracker]; [optional menu/mastery source][menu].
+
+## [41286] Beating six モクヅン (Trunked) and モクジン (Trean)
+
+pu2014 wrote down the turns that beat the enemies of 捨てられた村 (the abandoned village) after the end of the game. These are one player's ways, and we have not tried them. サイアス (Scias) has ババデル (Bunyan) as his master, and アースラ (Ursula) has 1 HP, because 逆転撃 (Reversal) does the most damage then.
+
+<!-- illustration:bof4-pu2014-94115-02-japanese -->
+![アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.](https://stat.ameba.jp/user_images/20161230/21/pu2014/9c/69/j/o0620041313833748349.jpg)
+
+*アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-02-japanese -->
+
+<!-- illustration:bof4-pu2014-14538-00-japanese -->
+![The party that beat モクヅン (Trunked) and モクジン (Trean). Most members are at level 37.](https://stat.ameba.jp/user_images/20170107/12/pu2014/7b/b1/j/o0620041313839854458.jpg)
+
+*The party that beat モクヅン (Trunked) and モクジン (Trean). Most members are at level 37.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_11\_クリア後\_モクヅンとモクジン). [Source](https://ameblo.jp/pu2014/entry-12235814538.html).
+<!-- /illustration:bof4-pu2014-14538-00-japanese -->
+
+<!-- illustration:bof4-pu2014-14538-01-japanese -->
+![The fight against モクジン (Trean) gives 30,720 experience points, and the game shows what each member still needs.](https://stat.ameba.jp/user_images/20170107/12/pu2014/36/ac/j/o1080072013839852035.jpg)
+
+*The fight against モクジン (Trean) gives 30,720 experience points, and the game shows what each member still needs.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_11\_クリア後\_モクヅンとモクジン). [Source](https://ameblo.jp/pu2014/entry-12235814538.html).
+<!-- /illustration:bof4-pu2014-14538-01-japanese -->
+
+<!-- illustration:bof4-pu2014-22389-03-japanese -->
+![アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.](https://stat.ameba.jp/user_images/20170108/01/pu2014/8a/d7/j/o0620041313840418104.jpg)
+
+*アースラ (Ursula) at level 50 with カーン (Kahn) as her master. The highest damage so far is 388,278.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
+<!-- /illustration:bof4-pu2014-22389-03-japanese -->
+
+| Enemy | Turn | ニーナ (Nina) | アースラ (Ursula) | サイアス (Scias) |
+| --- | --- | --- | --- | --- |
+| モクヅン | 1 | バトルソング (War Shout) | はいすいの陣 (Last Resort) | Uses 王家の剣 (King's Sword) on himself |
+| モクヅン | 2 | メガホン (Megaphone) | 逆転撃 (Reversal) | 散烈拳 |
+| モクジン | 1 | バトルソング (War Shout) | Uses 王家の剣 (King's Sword) on サイアス | からぶり (Feign Swing), so that his will 羅刹 starts |
+| モクジン | 2 | 魔法ため (Concentrate) | はいすいの陣 (Last Resort) | 気合ため (Focus) |
+| モクジン | 3 | メガホン (Megaphone) | 逆転撃 (Reversal) | 散烈拳 |
+
+羅刹 counts as an action. If it starts after 気合ため (Focus), the effect of 気合ため is lost, so 羅刹 has to come first. The モクジン were not beaten every time at level 37. ([diary part 5](https://ameblo.jp/pu2014/entry-12233394115.html), [diary part 11](https://ameblo.jp/pu2014/entry-12235814538.html), [diary part 12](https://ameblo.jp/pu2014/entry-12236022389.html))
+
+## [41287] What one player measured with 羅刹覇王剣 (Render) and 散烈拳
+
+pu2014 tested both on モクジン (Trean) with サイアス (Scias) at level 70, after 800 battles and with attack raised to 999.
+
+- 羅刹覇王剣 (Render) did about 365 more damage with each hit than the 太刀 (Taegum). The writer takes this to be a bonus from the number of battles.
+- 散烈拳 hits three times with a weapon of one hit and six times with a weapon of two hits. As the second skill of a combo it hits eight times, and as the third ten times.
+- With ババデル (Bunyan) as master, all 60 hits on six モクジン landed: 267,402 damage on average with the 太刀, and 289,287 with the 羅刹覇王剣.
+- With another master, 39.5 of 60 hits landed on average at speed 178, and about 45 at speed 300, 378 and 756. The writer guesses that speed above about 300 no longer helps.
+
+Source: [diary part 13](https://ameblo.jp/pu2014/entry-12236340550.html).
 
 [Combat](index.md) | [Skill learning](learning.md) | [Status effects](status.md) | [Master index](../master-index.md)
 

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.132 - 2027-01-01
+
+- Added 18 Japanese pictures to Breath of Fire IV: weapons, armor, key items, fishing spots, combos and two scenes.
+- Added how a Japanese player beat the Treans, and what that player measured with Render.
+
 ## 0.3.131 - 2027-01-01
 
 - Added 36 Japanese pictures to Breath of Fire II: rare weapons and armor, spell lists, shamans, the play records of TownShip, all three endings and the title screen of the Game Boy Advance version.

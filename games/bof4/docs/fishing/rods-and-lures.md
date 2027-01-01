@@ -202,6 +202,38 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
 <!-- /illustration:bof4-rods-47-64 -->
 
+<!-- illustration:bof4-pu2014-88856-01-japanese -->
+![リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.](https://stat.ameba.jp/user_images/20161230/11/pu2014/5d/79/j/o0620041313833319160.jpg)
+
+*リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_04\_第二章). [Source](https://ameblo.jp/pu2014/entry-12233188856.html).
+<!-- /illustration:bof4-pu2014-88856-01-japanese -->
+
+<!-- illustration:bof4-pu2014-94115-03-japanese -->
+![リュウ (Ryu) has cast 16.7 m from the pier at 湖の釣り場2 (Lake Spot 2), between リプ (Lyp) and the wood of パブパブ (Pabpab).](https://stat.ameba.jp/user_images/20161230/22/pu2014/4c/28/j/o0620041313833753230.jpg)
+
+*リュウ (Ryu) has cast 16.7 m from the pier at 湖の釣り場2 (Lake Spot 2), between リプ (Lyp) and the wood of パブパブ (Pabpab).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-03-japanese -->
+
+<!-- illustration:bof4-pu2014-94115-04-japanese -->
+![リュウ (Ryu) has cast 33.3 m out to sea at 海の釣り場2 (Ocean Spot 2), which is found while sailing from リプ (Lyp).](https://stat.ameba.jp/user_images/20161230/22/pu2014/3b/a6/j/o0620041313833754363.jpg)
+
+*リュウ (Ryu) has cast 33.3 m out to sea at 海の釣り場2 (Ocean Spot 2), which is found while sailing from リプ (Lyp).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-04-japanese -->
+
+<!-- illustration:bof4-pu2014-16686-02-japanese -->
+![At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go.](https://stat.ameba.jp/user_images/20170103/20/pu2014/c7/8b/j/o0620041313837096730.jpg)
+
+*At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
+<!-- /illustration:bof4-pu2014-16686-02-japanese -->
+
 1. Press X (○ in the Japanese version) to get ready, and again when the bar shows the distance you want. bof4.kouryaku.red adds that pressing the button quickly and repeatedly makes the cast longer.
 2. Let the lure go down to the depth of the fish. The gauge at the lower right shows the depth. The small blinking marks on it are the fish, and one goes out when a fish is hooked.
 3. Move the lure with the button or with left and right. Left and right are good in tight places such as the pool below a waterfall.

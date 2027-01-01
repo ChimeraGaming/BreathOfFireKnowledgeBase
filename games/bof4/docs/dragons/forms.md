@@ -74,6 +74,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
 <!-- /illustration:bof4-dragon-punk -->
 
+<!-- illustration:bof4-pu2014-59022-00-japanese -->
+![カイザー (Kaiser), a dragon form of リュウ (Ryu), breathes in the fight against ドラゴニュート (Dragonne).](https://stat.ameba.jp/user_images/20170103/17/pu2014/08/03/j/o0620041313836944495.jpg)
+
+*カイザー (Kaiser), a dragon form of リュウ (Ryu), breathes in the fight against ドラゴニュート (Dragonne).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html).
+<!-- /illustration:bof4-pu2014-59022-00-japanese -->
+
 Pictures from playthrough parts [34](https://lparchive.org/Breath-of-Fire-IV/Update%2034/), [43](https://lparchive.org/Breath-of-Fire-IV/Update%2043/), [45](https://lparchive.org/Breath-of-Fire-IV/Update%2045/) and [48](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
 
 | Form | Stronger form | User | Crystal | How to get it |

@@ -32,6 +32,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2023/).
 <!-- /illustration:bof4-key-23-33 -->
 
+<!-- illustration:bof4-pu2014-94115-05-japanese -->
+![The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.](https://stat.ameba.jp/user_images/20161230/22/pu2014/f1/6f/j/o0620041313833755327.jpg)
+
+*The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-05-japanese -->
+
 | English | Japanese | What it is for | Where it comes from |
 | --- | --- | --- | --- |
 | Sluice Key | 水門の鍵 | Opens the sluice control room at the dam | ロペ (Rhoppe), the man with the swim ring below the dam. The foreman wants it back after the crossing |

@@ -751,6 +751,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
 <!-- /illustration:bof4-journey-rasso-village -->
 
+<!-- illustration:bof4-pu2014-94115-00-japanese -->
+![サイアス (Scias) frees アースラ (Ursula), who was tied up, in 捨てられた村 (the abandoned village). ニーナ (Nina) and クレイ (Cray) stand beside them.](https://stat.ameba.jp/user_images/20161230/12/pu2014/0e/89/g/o0625041613833357245.gif)
+
+*サイアス (Scias) frees アースラ (Ursula), who was tied up, in 捨てられた村 (the abandoned village). ニーナ (Nina) and クレイ (Cray) stand beside them.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-00-japanese -->
+
 In 捨てられた村 (the abandoned village) they find that ラッソ (Rasso) has killed them. [そるらっぴー, part 16](https://sol-rappy.blogspot.com/2016/06/4-16.html), [playthrough part 30](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
 
 ## [42476] リュウ (Ryu) loses control

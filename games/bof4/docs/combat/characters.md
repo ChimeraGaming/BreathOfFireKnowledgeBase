@@ -36,6 +36,14 @@ What each of them does outside battle:
 
 A Will is something that a member does without an order.
 
+<!-- illustration:bof4-pu2014-40550-00-japanese -->
+![サイアス (Scias) at level 70 with ババデル (Bunyan) as his master, after 800 battles. His will is しんがん.](https://stat.ameba.jp/user_images/20170109/02/pu2014/4a/1e/j/o0620041313841236860.jpg)
+
+*サイアス (Scias) at level 70 with ババデル (Bunyan) as his master, after 800 battles. His will is しんがん.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_13\_クリア後\_羅刹覇王剣と散烈拳). [Source](https://ameblo.jp/pu2014/entry-12236340550.html).
+<!-- /illustration:bof4-pu2014-40550-00-japanese -->
+
 | Name | Level | HP | AP | CP | Attack | Defense | Speed | Wisdom |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | リュウ (Ryu) | 12 | 230 | 6 | 3 | 22 | 14 | 4 | 7 |
