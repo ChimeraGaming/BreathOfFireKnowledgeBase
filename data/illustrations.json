@@ -112971,5 +112971,357 @@
       "Skill list"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-gear-dragon-blade",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41431",
+    "title": "Dragon Blade",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/46-Breath_of_Fire_IV_02695.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) is about to change スライサー (Slicer) for ドラゴンブレード (Dragon Blade), which has attack 128 and weight 8.",
+    "caption": "リュウ (Ryu) is about to change スライサー (Slicer) for ドラゴンブレード (Dragon Blade), which has attack 128 and weight 8.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragon Blade"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-sages-staff",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41432",
+    "title": "Sage's Staff",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/48-Breath_of_Fire_IV_00326.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "ニーナ (Nina) is about to change バトン (Baton) for トネリコの杖 (Sage's Staff), which has attack 12 and adds 5 wisdom.",
+    "caption": "ニーナ (Nina) is about to change バトン (Baton) for トネリコの杖 (Sage's Staff), which has attack 12 and adds 5 wisdom.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Nina",
+      "Sage's Staff"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-scattershot",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41434",
+    "title": "Scattershot",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/34-Breath_of_Fire_IV_01674.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/",
+    "width": 640,
+    "height": 480,
+    "alt": "アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.",
+    "caption": "アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Ursula",
+      "Scattershot"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-ghostbuster",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41435",
+    "title": "Weapons of Ershin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/12-Breath_of_Fire_IV_02437.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "マスター (Ershin) carries Rocket Punch, Toxic Claws and Ghostbuster and uses Atomic Punch.",
+    "caption": "マスター (Ershin) carries Rocket Punch, Toxic Claws and Ghostbuster and uses Atomic Punch.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Ershin",
+      "Ghostbuster"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-dragon-helm-chest",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41441",
+    "title": "Chest with the Dragon Helm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/6-Breath_of_Fire_IV_02656.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), アースラ (Ursula) and マスター (Ershin) find ドラゴンヘルム (Dragon Helm) in a chest behind a blue seal in 皇城 (the imperial castle).",
+    "caption": "リュウ (Ryu), アースラ (Ursula) and マスター (Ershin) find ドラゴンヘルム (Dragon Helm) in a chest behind a blue seal in 皇城 (the imperial castle).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Dragon Helm",
+      "Imperial castle"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-dragon-helm",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41441",
+    "title": "Dragon Helm",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/7-Breath_of_Fire_IV_02657.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2050/",
+    "width": 640,
+    "height": 480,
+    "alt": "ドラゴンヘルム (Dragon Helm) gives リュウ (Ryu) 22 defense in place of シャーマンリング (Shaman's Ring).",
+    "caption": "ドラゴンヘルム (Dragon Helm) gives リュウ (Ryu) 22 defense in place of シャーマンリング (Shaman's Ring).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragon Helm"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-life-sandals-chest",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41444",
+    "title": "Chest with the Life Sandals",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2007/12-Breath_of_Fire_IV_00351.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2007/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) and ニーナ (Nina) find ダイアのうでわ (Life Sandals) in a house full of machines in チャンバ (Chamba).",
+    "caption": "リュウ (Ryu) and ニーナ (Nina) find ダイアのうでわ (Life Sandals) in a house full of machines in チャンバ (Chamba).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Life Sandals",
+      "Chamba"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-fire-ward",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41444",
+    "title": "Chest with the Fire Ward",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2019/29-Breath_of_Fire_IV_01038.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2019/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and サイアス (Scias) find 炎のおまもり (Fire Ward) between the lava in グーの火山 (Mt. Glom).",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and サイアス (Scias) find 炎のおまもり (Fire Ward) between the lava in グーの火山 (Mt. Glom).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Fire Ward",
+      "Mt. Glom"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-shamans-ring",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41444",
+    "title": "Shaman's Ring in the faerie shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/26-Breath_of_Fire_IV_02506.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.",
+    "caption": "シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "Shaman's Ring",
+      "Faerie village"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-dragon-tear",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41444",
+    "title": "Chest with the Dragon Tear",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/68-Breath_of_Fire_IV_02900.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) find 竜のなみだ (Dragon Tear) in the ruins at the sea cliff ムクトの岸壁.",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) find 竜のなみだ (Dragon Tear) in the ruins at the sea cliff ムクトの岸壁.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Dragon Tear",
+      "Sea cliff"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-chek-shop",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/shops.md",
+    "section": "41460",
+    "title": "Shop in Chek",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/2-Breath_of_Fire_IV_01321.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2025/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) and the others at the shop in チェクの村 (Chek), where a child asks what they want.",
+    "caption": "リュウ (Ryu) and the others at the shop in チェクの村 (Chek), where a child asks what they want.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "Chek",
+      "Shop"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-rei-shop",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/shops.md",
+    "section": "41469",
+    "title": "Shop of Rei",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/5-Breath_of_Fire_IV_02845.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2053/",
+    "width": 640,
+    "height": 480,
+    "alt": "レイ (Rei) sells アタリヤのよろい (Midas' Armor), メダリオン (Medallion), King Frog, つまようじ (Toothpick) and おハシ (Chopsticks) in the abandoned village.",
+    "caption": "レイ (Rei) sells アタリヤのよろい (Midas' Armor), メダリオン (Medallion), King Frog, つまようじ (Toothpick) and おハシ (Chopsticks) in the abandoned village.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "Rei",
+      "Midas' Armor",
+      "Abandoned village"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-fighting-robe",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/armor.md",
+    "section": "41422",
+    "title": "Chest with the FightingRobe",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2023/51-Breath_of_Fire_IV_01261.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2023/",
+    "width": 640,
+    "height": 480,
+    "alt": "A chest near the top of 風の塔 (the tower of the wind) holds けんぽうぎ (FightingRobe).",
+    "caption": "A chest near the top of 風の塔 (the tower of the wind) holds けんぽうぎ (FightingRobe).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "FightingRobe",
+      "Tower of the wind"
+    ],
+    "language": "english"
   }
 ]

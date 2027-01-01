@@ -38,6 +38,16 @@ Most of these are for リュウ (Ryu), クレイ (Cray) and サイアス (Scias)
 
 Most of these can be worn by everybody but マスター (Ershin).
 
+<!-- illustration:bof4-gear-fighting-robe -->
+![A chest near the top of 風の塔 (the tower of the wind) holds けんぽうぎ (FightingRobe).](https://lparchive.org/Breath-of-Fire-IV/Update%2023/51-Breath_of_Fire_IV_01261.jpg)
+
+*A chest near the top of 風の塔 (the tower of the wind) holds けんぽうぎ (FightingRobe).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2023/).
+<!-- /illustration:bof4-gear-fighting-robe -->
+
+Pictures from playthrough part [23](https://lparchive.org/Breath-of-Fire-IV/Update%2023/).
+
 | Japanese | English | Defense | Weight | Effect | Who can wear it |
 | --- | --- | --- | --- | --- | --- |
 | もめんのふく | Clothing | 4 | 2 |  | Everybody but Ershin |
@@ -104,4 +114,4 @@ Only ニーナ (Nina) and アースラ (Ursula) can wear these, and some are for
 
 The Japanese guide gives the same parts for オリハルコン, アンティマ and クイックシルバー. Which plain parts lead to which armor is on [Items and crafting](index.md#41403).
 
-[Items and crafting](index.md) | [How the effects work](armor-consumers.md) | [Masters, trades and smiths](../playing/index.md) | [Master index](../master-index.md)
+[Weapons](weapons.md) | [Helmets, boots and accessories](accessories.md) | [Shops](shops.md) | [Items and crafting](index.md) | [How the effects work](armor-consumers.md) | [Masters, trades and smiths](../playing/index.md) | [Master index](../master-index.md)

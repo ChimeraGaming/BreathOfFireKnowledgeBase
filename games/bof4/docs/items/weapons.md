@@ -1,0 +1,177 @@
+# [41430] All Weapons
+
+All 87 weapons of Breath of Fire IV with attack, weight, effect and where to get them.
+
+The tables follow GAME大宝庫 ([swords](http://game.daihouko.com/bof/4/bof4.buki.htm), [staffs](http://game.daihouko.com/bof/4/bof4.buki.tue.htm), [clubs](http://game.daihouko.com/bof/4/bof4.buki.bou.htm), [guns](http://game.daihouko.com/bof/4/bof4.buki.zyuu.htm)). The English names come from Almar's Guides ([first part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-1/), [second part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-2/)) and were matched by attack, effect, shop price and fish trade.
+
+The two lists give another attack for スクラマサクス (Scramasax: 113 in the Japanese list, 13 in the English one), クレイモア (Claymore: 58 in the Japanese list, 56 in the English one), 皇帝の剣 (Royal Sword: 86 in the Japanese list, 96 in the English one). The tables use the English numbers there. The Japanese guide writes 刹那覇王剣 for 羅刹覇王剣. The name here is the one the game shows.
+
+Contents: [swords](#41431), [staffs](#41432), [clubs](#41433), [guns](#41434), [fists and others](#41435).
+
+## [41431] Swords
+
+Swords are for リュウ (Ryu) and サイアス (Scias).
+
+<!-- illustration:bof4-gear-dragon-blade -->
+![リュウ (Ryu) is about to change スライサー (Slicer) for ドラゴンブレード (Dragon Blade), which has attack 128 and weight 8.](https://lparchive.org/Breath-of-Fire-IV/Update%2050/46-Breath_of_Fire_IV_02695.jpg)
+
+*リュウ (Ryu) is about to change スライサー (Slicer) for ドラゴンブレード (Dragon Blade), which has attack 128 and weight 8.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
+<!-- /illustration:bof4-gear-dragon-blade -->
+
+Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
+
+| Japanese | English | Attack | Weight | Effect | Who can use it | Where to get it |
+| --- | --- | --- | --- | --- | --- | --- |
+| おハシ | Chopsticks | 2 | 0 | May do more damage to flies | Scias | Fish trade in チクア村 (Chiqua) |
+| おれた王家の剣 | Broken Sword | 4 | 2 |  | Ryu |  |
+| ボウイナイフ | Bowie Knife | 10 | 1 |  | Ryu, Scias | Shop in チャンバ (Chamba) |
+| 王家の剣 | King's Sword | 12 | 2 | Holy. Used as an item it casts カテクト (Protect) | Ryu |  |
+| スクラマサクス | Scramasax | 13 | 2 | +1 hit | Ryu, Scias | Shop in セネスタ (Synesta) |
+| ショートソード | Short Sword | 15 | 3 |  | Ryu, Scias | Shop in キリア村 (Kyria) |
+| わきざし | Jang'do | 22 | 3 | +1 hit | Scias | サイアス (Scias) starts with it |
+| えんげつ刀 | Moon Sword | 28 | 4 |  | Ryu, Scias | Left by バンデット (Bandit) |
+| つらぬきまる | Biter | 30 | 3 | +1 hit, critical hits +3% | Scias | Shop in ウインディア (Wyndia) |
+| カッツバルケル | Katzbalger | 30 | 4 |  | Ryu, Scias | Shop in ルディア (Ludia) |
+| 火炎剣 | Flame Sword | 35 | 2 | Fire, +1 hit | Ryu | Left by アイトー |
+| 太刀 | Taegum | 36 | 4 | +1 hit | Scias | Faerie village, arms shop with a normal faerie |
+| ブロードソード | Broad Sword | 38 | 8 | Defense +5 | Ryu, Scias | Fish trade in シェド (Shyde) |
+| サビた刀 | Rusted Sword | 40 | 2 | Turns into 千人斬り (Slayer) after 1,000 beaten enemies | Ryu, Scias | Shop of レイ (Rei) in the abandoned village |
+| バスタードソード | BastardSword | 42 |  |  |  | Shop in ウインディア (Wyndia) |
+| しこみドス | HiddenDagger | 42 | 2 | Can cause sudden death | Ryu, Scias | Faerie village, arms shop with a lazy faerie |
+| 夢氷剣 | Ice Blade | 50 | 8 | Water, can put to sleep | Scias | Faerie village, arms shop with a serious faerie |
+| 羅刹覇王剣 | Render | 50 | 8 | Water, +1 hit. Stronger the more battles you have fought | Scias | Stamp cards at a マニーロ屋 (Manillo shop) |
+| クレイモア | Claymore | 56 | 8 |  | Ryu, Scias | Shop in シューク (Shikk) |
+| フィランギ | Firangi | 58 | 2 | +1 hit | Ryu, Scias | Fish trade in シェド (Shyde) |
+| 神鉄の剣 | Dragonslayer | 70 | 15 |  | Ryu | In the story |
+| アーマーペイン | PiercingEdge | 72 | 5 | Used as an item it casts デイル (Weaken) | Ryu, Scias | Shop in リプ (Lyp) |
+| スライサー | Slicer | 78 | 4 | +1 hit | Ryu, Scias | Left by ムツバ (Kolpum) |
+| 千人斬り | Slayer | 80 | 4 | +1 hit, takes the damage dealt as HP, sometimes hits allies | Ryu, Scias | Beat 1,000 enemies with サビた刀 (Rusted Sword) |
+| フェザーソード | FeatherSword | 88 | 1 |  | Ryu, Scias | Shop in コウシア村 (Koshka) |
+| 邪剣ティルヴィング | Cursed Sword | 90 | 16 | Damage depends on the HP left. HP fall at the end of each turn | Ryu | Left by ペイルライダー (Rider) |
+| アセンシオン | Ascension | 95 | 6 | Holy, critical hits +5% | Ryu, Scias | Chest in 皇城 (imperial castle) |
+| 皇帝の剣 | Royal Sword | 96 | 6 | Holy, +1 hit. Used as an item it casts レクタ (Drain) | Ryu | Stolen from an enemy the guide does not name |
+| ダマスカスソード | DamascusSwd | 104 | 5 |  | Ryu, Scias | Shop in アスタナ (Astana) in the last chapter |
+| バルバロッサ | Barbarossa | 112 | 8 |  | Ryu, Scias | Shop in 帝都 (Chedo) |
+| 斬馬刀 | Cleaver | 119 | 10 | More damage to dragons | Scias | Left by バシュラ (Horseman) |
+| ドラゴンブレード | Dragon Blade | 128 | 8 | Same effect as Might | Ryu | Chest in 皇城 (imperial castle) |
+| グミ王の剣 | GooKingSword | 152 | 4 |  | Ryu | Left by グミオウ (Goo King) |
+
+The Japanese guide says that ドラゴンブレード (Dragon Blade) does more damage to dragons. The game itself says that it has the same effect as Might.
+
+## [41432] Staffs
+
+Staffs are for ニーナ (Nina) and hit from any distance.
+
+<!-- illustration:bof4-gear-sages-staff -->
+![ニーナ (Nina) is about to change バトン (Baton) for トネリコの杖 (Sage's Staff), which has attack 12 and adds 5 wisdom.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/48-Breath_of_Fire_IV_00326.jpg)
+
+*ニーナ (Nina) is about to change バトン (Baton) for トネリコの杖 (Sage's Staff), which has attack 12 and adds 5 wisdom.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-gear-sages-staff -->
+
+Pictures from playthrough part [6](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+
+| Japanese | English | Attack | Weight | Effect | Where to get it |
+| --- | --- | --- | --- | --- | --- |
+| とがったえだ | PointedStick | 2 | 1 |  | Faerie village, arms shop with a lazy faerie |
+| バトン | Baton | 5 | 1 |  | ニーナ (Nina) starts with it |
+| トネリコの杖 | Sage's Staff | 12 | 2 | Wisdom +5 | Shop in サライの町 (Sarai) |
+| デスサイズ | Skull Staff | 13 | 2 | Can cause sudden death | Fish trade in チクア村 (Chiqua) |
+| 魔法のステッキ | Magic Wand | 18 | 2 | CP +3 | Shop in セネスタ (Synesta) |
+| リードバトン | Reed Baton | 28 | 2 |  | Shop in ルディア (Ludia) |
+| ルビーセプター | Ruby Scepter | 30 | 2 | Fire | Fish trade in シェド (Shyde) |
+| エアブランチ | Wand of Air | 38 | 1 | Wind. Used as an item it casts シーザ (Sever) | Shop in ウインディア (Wyndia) |
+| 風使いの杖 | Weather Wand | 48 | 2 | Wind | Shop in シューク (Shikk) |
+| ゴウマ杖 | WardingStaff | 56 | 3 | Better magic defense, more encounters | Chest in エン・ジュ |
+| バトリングロッド | Battle Rod | 61 | 2 |  | Shop in リプ (Lyp) |
+| ルーンスタッフ | Rune Staff | 72 | 2 | CP +5, wisdom +10 | Shop in コウシア村 (Koshka) |
+| めぐみの杖 | BlessedStaff | 84 | 2 | Holy. Used as an item it casts リリフ (Heal) | Shop in 帝都 (Chedo) |
+| ウロボロス | Ouroboros | 96 | 2 | Used as an item it casts リバル (Raise Dead). Resists death and status | Left by トウコツ (Beihl) |
+
+## [41433] Clubs
+
+Clubs are for クレイ (Cray).
+
+| Japanese | English | Attack | Weight | Effect | Where to get it |
+| --- | --- | --- | --- | --- | --- |
+| おしおきバンブー | Bamboo Stick | 8 | 3 | Cures confusion | Faerie village, arms shop with a serious faerie |
+| まる太 | Log | 13 | 4 | Earth | クレイ (Cray) starts with it |
+| 鉄バット | Steel Bat | 25 | 5 |  | Shop in セネスタ (Synesta) |
+| スパイクロッド | Spiked Rod | 35 | 5 |  | Shop in フーレンの里 (Worent) |
+| メイス | Mace | 43 | 6 |  | Shop in ウインディア (Wyndia) |
+| フレイル | Flail | 45 | 13 | +1 hit | Fish trade in シェド (Shyde) |
+| クォータースタッフ | Quarterstaff | 54 | 7 |  | Shop in シューク (Shikk) |
+| グーテンダーク | Stone Club | 65 | 6 |  | Shop in リプ (Lyp) |
+| ボーンスパッド | Crusher | 86 | 8 |  | Shop in コウシア村 (Koshka) |
+| ギガンテス | Giant Club | 99 | 16 | Can stun | Fish trade in チクア村 (Chiqua) |
+| デスペラード | Cudgel | 115 | 10 |  | Shop in 帝都 (Chedo) |
+| 方天ガゲキ | Earthbreaker | 126 | 12 | Earth. Used as an item it casts ブレダ (Stone Pillar) | Left by アームストロング |
+| にゃんにゃんぼう | Linked Pole | 133 | 8 | Stronger against stronger enemies | Stamp cards at a マニーロ屋 (Manillo shop) |
+| あばれんぼう | Nunchaku | 145 | 8 | Hits 10% less often, critical hits +5% | Left by モクジン (Trean) |
+
+## [41434] Guns
+
+Guns are for アースラ (Ursula). Some hit all enemies at once.
+
+<!-- illustration:bof4-gear-scattershot -->
+![アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/34-Breath_of_Fire_IV_01674.jpg)
+
+*アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+<!-- /illustration:bof4-gear-scattershot -->
+
+Pictures from playthrough part [32](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+
+| Japanese | English | Attack | Weight | Effect | Where to get it |
+| --- | --- | --- | --- | --- | --- |
+| 散弾銃 | Scattershot | 35 | 4 | Hits all enemies | アースラ (Ursula) starts with it |
+| 多発銃 | MultiGun | 40 | 2 | +1 hit | Stolen from ポチ (Bot) |
+| 馬上筒 | Flintlock | 42 | 2 | +1 hit | Shop in シューク (Shikk) |
+| 石火矢 | Sparkler | 50 | 4 | Fire, hits all enemies | Shop in リプ (Lyp) |
+| 火炎銃 | Flamethrower | 60 | 4 | Fire, hits all enemies. Used as an item it casts パダーマ (Fireblast) | Shop in コウシア村 (Koshka) |
+| 大筒 | Arquebus | 70 | 2 |  | Shop in チクア村 (Chiqua) |
+| 連発銃 | Repeater | 82 | 6 | +1 hit | Fish trade in チクア村 (Chiqua) |
+| 神火飛矢 | Mortar | 102 | 6 | Fire, hits all enemies | Shop in 帝都 (Chedo) |
+| 飛天雷神筒 | Culverin | 108 | 6 | Hits all enemies, hits 20% more often, critical hits +5% | Fish trade in アスタナ (Astana) |
+| 雷神銃 | Electrifier | 110 | 2 |  | Chest in 皇帝墓所 (emperor's tomb) |
+
+## [41435] Fists and others
+
+The Japanese guide has no table for マスター (Ershin), who fights with fists, claws and launchers. An empty Japanese name means that no source with it was found.
+
+<!-- illustration:bof4-gear-ghostbuster -->
+![マスター (Ershin) carries Rocket Punch, Toxic Claws and Ghostbuster and uses Atomic Punch.](https://lparchive.org/Breath-of-Fire-IV/Update%2046/12-Breath_of_Fire_IV_02437.jpg)
+
+*マスター (Ershin) carries Rocket Punch, Toxic Claws and Ghostbuster and uses Atomic Punch.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
+<!-- /illustration:bof4-gear-ghostbuster -->
+
+Pictures from playthrough part [46](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
+
+| Japanese | English | Attack | Effect | Where to get it |
+| --- | --- | --- | --- | --- |
+| リベットナックル | Red Knuckles | 12 |  | マスター (Ershin) starts with it |
+|  | Flame Punch | 20 | Fire |  |
+|  | Ice Punch | 20 | Water |  |
+| ラプタークロー | Raptor Claws | 24 | Wind |  |
+| ガイアクロー | Earth Claws | 26 | Earth | Fish trade in シェド (Shyde) |
+|  | Drill Punch | 32 |  |  |
+|  | Homing Bomb | 40 | Almost always hits |  |
+|  | Rocket Punch | 51 |  |  |
+|  | Toxic Claws | 62 | Can poison |  |
+|  | Stunner | 70 | Can confuse | Faerie village, arms shop |
+|  | Ghostbuster | 85 | More damage to demons |  |
+|  | Atomic Punch | 93 |  |  |
+| ファイナルブロー | Power Glove | 95 | More critical hits when the enemy has a quarter of its HP or less | Fish trade in チクア村 (Chiqua) |
+| マスドライバー | Mass Driver | 104 |  | Stolen from チョパムプレート (Chopam) in the emperor's tomb |
+| フォーク | Fork | 14 | Can blind |  |
+|  | Pole | 66 | +1 hit |  |
+
+The lists do not say who can use Fork and Pole. リベットナックル and Red Knuckles were matched because both are the first and weakest of these weapons.
+
+[Body armor](armor.md) | [Helmets, boots and accessories](accessories.md) | [Shops](shops.md) | [Items and crafting](index.md) | [Master index](../master-index.md)

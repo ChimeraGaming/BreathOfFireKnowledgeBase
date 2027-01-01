@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.93 - 2027-01-01
+
+- IV now has pages with all 87 weapons, with helmets, shields, boots and accessories, and with the goods and prices of 19 towns in Japanese and English, with 13 pictures.
+
 ## 0.3.92 - 2027-01-01
 
 - IV now has pages with all 76 skills, all 30 fish with the fishing places, and all 68 pieces of body armor in Japanese and English, with 4 pictures of skills being learned.

@@ -3475,5 +3475,315 @@
     "evidence": [
       "http://game.daihouko.com/bof/4/bof4.monster.htm"
     ]
+  },
+  {
+    "id": "bof4-daihouko-swords",
+    "name": "武器リスト",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.buki.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.buki.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the swords with attack, weight, users, effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.buki.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.buki.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-staffs",
+    "name": "ブレスオブファイア4 杖",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.buki.tue.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.buki.tue.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the staffs with attack, weight, effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.buki.tue.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.buki.tue.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-clubs",
+    "name": "ブレスオブファイア4 棒",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.buki.bou.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.buki.bou.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the clubs with attack, weight, effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.buki.bou.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.buki.bou.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-guns",
+    "name": "ブレスオブファイア4 銃",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.buki.zyuu.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.buki.zyuu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the guns with attack, weight, effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.buki.zyuu.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.buki.zyuu.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-helmets",
+    "name": "ブレスオブファイア4 兜",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.bougu.kabuto.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.bougu.kabuto.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the helmets and hats.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.bougu.kabuto.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.bougu.kabuto.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-boots",
+    "name": "ブレスオブファイア4 靴",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.bougu.kutu.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.bougu.kutu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the boots and bangles.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.bougu.kutu.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.bougu.kutu.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-accessories",
+    "name": "アクセサリーリスト",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.bougu.akuse.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.bougu.akuse.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the accessories with effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.bougu.akuse.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.bougu.akuse.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-shops",
+    "name": "ブレスオブファイア4 町",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.mati.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.mati.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese list of the goods and prices in each town.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.mati.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.mati.htm"
+    ]
+  },
+  {
+    "id": "bof4-almar-weapons-2",
+    "name": "Breath of Fire IV Weapons List, second part",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-2/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-2/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "The second half of the English weapon list with power and effect.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-2/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/weapons-2/"
+    ]
+  },
+  {
+    "id": "bof4-almar-shops-2",
+    "name": "Breath of Fire IV Shops List, second part",
+    "author": "Almar's Guides",
+    "originalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-2/",
+    "canonicalUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-2/",
+    "category": "Player guides",
+    "versions": [
+      "PlayStation version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "English list of shop goods, prices and fish trades for the later towns.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-2/",
+    "limitations": [
+      "Its details were not tested in the game.",
+      "No publication date is shown."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-2/"
+    ]
   }
 ]
