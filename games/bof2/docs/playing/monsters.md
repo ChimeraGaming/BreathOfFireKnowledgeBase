@@ -24,6 +24,14 @@ Most of these live around モトの町 (HomeTown) and コルセアの町 (Coursa
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2003/).
 <!-- /illustration:bof2-monster-03-006 -->
 
+<!-- illustration:bof2-erio-21-11-japanese -->
+![Two ハッスルじじい (Fastman) attack リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) inside the whale.](https://eriomura.sakura.ne.jp/images/games/burefai2/21/bure532.jpg)
+
+*Two ハッスルじじい (Fastman) attack リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) inside the whale.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第21話). [Source](https://eriomura.com/blog/8673).
+<!-- /illustration:bof2-erio-21-11-japanese -->
+
 <!-- illustration:bof2-monster-42-045 -->
 ![Two Fastmen inside the whale. Their strong attack takes the HP down to 1 or 2.](https://lparchive.org/Breath-of-Fire-II/Update%2042/30-Breath_of_Fire_II_%28USA%29024.png)
 

@@ -44083,6 +44083,33 @@
     "scene": "bof2-original-township-buildings"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-10-09-japanese",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20981",
+    "title": "The carpenter finishes 共同体 (TownShip)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/10/bure223.jpg",
+    "sourcePage": "https://eriomura.com/blog/5433",
+    "width": 435,
+    "height": 323,
+    "alt": "The carpenter stands in front of a new house in 共同体 (TownShip) and says that it is done.",
+    "caption": "The carpenter stands in front of a new house in 共同体 (TownShip) and says that it is done.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第十話).",
+    "topics": [
+      "settlements",
+      "locations"
+    ],
+    "subjects": [
+      "共同体"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-native-automap",
     "gameId": "bof2",
     "file": "games/bof2/docs/native-ports/index.md",
@@ -44667,6 +44694,33 @@
     ],
     "language": "japanese",
     "scene": "bof2-rpgfan-town-night"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-15-04-japanese",
+    "file": "games/bof2/docs/combat/status-progression.md",
+    "section": "21206",
+    "title": "大ミミズ (J-Worm) puts リンプー (Katt) to sleep",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/15/bure347.jpg",
+    "sourcePage": "https://eriomura.com/blog/6712",
+    "width": 435,
+    "height": 323,
+    "alt": "リンプー (Katt) sleeps in the fight with 大ミミズ (J-Worm) under スイマー城 (SimaFort), and a small z replaces her level. ニーナ (Nina) is down with 0 HP.",
+    "caption": "リンプー (Katt) sleeps in the fight with 大ミミズ (J-Worm) under スイマー城 (SimaFort), and a small z replaces her level. ニーナ (Nina) is down with 0 HP.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第15話).",
+    "topics": [
+      "combat",
+      "bosses"
+    ],
+    "subjects": [
+      "大ミミズ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-rpgfan-skull-status",
@@ -47057,6 +47111,35 @@
     "scene": "bof2-boss-wildcat"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-12-18-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22322",
+    "title": "かんごく みはり (Jailer) in スイマー城 (SimaFort)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure274.jpg",
+    "sourcePage": "https://eriomura.com/blog/5450",
+    "width": 435,
+    "height": 323,
+    "alt": "かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina).",
+    "caption": "かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "かんごく みはり"
+    ],
+    "language": "japanese",
+    "scene": "bof2-boss-jailer"
+  },
+  {
     "id": "bof2-boss-jailer",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -47086,7 +47169,8 @@
       "Sten",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-boss-jailer"
   },
   {
     "id": "bof2-boss-jworm",
@@ -61725,6 +61809,34 @@
     "language": "none"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-17-30-in-21311-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21311",
+    "title": "The party gets the ソルブレイド (SoleSD)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg",
+    "sourcePage": "https://eriomura.com/blog/6723",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお.",
+    "caption": "リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話).",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "リュウ",
+      "ソルブレイド"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-gear-starbringer",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/weapons.md",
@@ -61748,6 +61860,33 @@
     ],
     "subjects": [
       "スターブリンガー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-11-01-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21312",
+    "title": "クロスボウ (CrossBW) in the shop of スイマー城 (SimaFort)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/11/bure239.jpg",
+    "sourcePage": "https://eriomura.com/blog/5440",
+    "width": 435,
+    "height": 323,
+    "alt": "The shop in スイマー城 (SimaFort) sells the クロスボウ (CrossBW) for 780 Z, fourth in the list.",
+    "caption": "The shop in スイマー城 (SimaFort) sells the クロスボウ (CrossBW) for 780 Z, fourth in the list.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第11話).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "クロスボウ"
     ],
     "language": "japanese"
   },
@@ -61860,6 +61999,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-09-14-in-21316-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21316",
+    "title": "Two chests in the 魔女の塔 (Witch's Tower)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure204.jpg",
+    "sourcePage": "https://eriomura.com/blog/5426",
+    "width": 435,
+    "height": 323,
+    "alt": "ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina).",
+    "caption": "ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話).",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "けんじゃのローブ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-gear-warlockring"
+  },
+  {
     "id": "bof2-gear-warlockring",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/weapons.md",
@@ -61884,7 +62051,8 @@
     "subjects": [
       "Chests in the Witch's Tower"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-gear-warlockring"
   },
   {
     "id": "bof2-gear-whip",
@@ -62075,6 +62243,34 @@
       "Chest with the Rainbow Robe"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-17-31-japanese",
+    "file": "games/bof2/docs/items/armor.md",
+    "section": "21322",
+    "title": "リュウ (Ryu) with the バックラー (Backlaw) as his shield",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure432.jpg",
+    "sourcePage": "https://eriomura.com/blog/6723",
+    "width": 435,
+    "height": 323,
+    "alt": "The equipment menu of リュウ (Ryu), called えりお here. He carries the バックラー (Backlaw) as his shield (たて), and the ソルブレイド (SoleSD) would raise his attack from 88 to 90 and his wisdom from 49 to 69.",
+    "caption": "The equipment menu of リュウ (Ryu), called えりお here. He carries the バックラー (Backlaw) as his shield (たて), and the ソルブレイド (SoleSD) would raise his attack from 88 to 90 and his wisdom from 49 to 69.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話).",
+    "topics": [
+      "menus",
+      "equipment"
+    ],
+    "subjects": [
+      "リュウ",
+      "バックラー"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-gear-ironband",
@@ -62346,6 +62542,60 @@
     "subjects": [
       "くじらまんじゅう",
       "くじら岬"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-04-01-in-21341-japanese",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21341",
+    "title": "The weapon shop in コルセアの町 (Coursair)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure086.jpg",
+    "sourcePage": "https://eriomura.com/blog/4001",
+    "width": 435,
+    "height": 323,
+    "alt": "The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.",
+    "caption": "The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "コルセアの町"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-11-01-in-21341-japanese",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21341",
+    "title": "The weapon shop in スイマー城 (SimaFort)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/11/bure239.jpg",
+    "sourcePage": "https://eriomura.com/blog/5440",
+    "width": 435,
+    "height": 323,
+    "alt": "The weapon shop in スイマー城 (SimaFort), from the サーベル (LongRP) for 1,200 Z to the バックラー (Backlaw) for 990 Z.",
+    "caption": "The weapon shop in スイマー城 (SimaFort), from the サーベル (LongRP) for 1,200 Z to the バックラー (Backlaw) for 990 Z.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第11話).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "スイマー城"
     ],
     "language": "japanese"
   },
@@ -62811,6 +63061,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-21-11-japanese",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "Two ハッスルじじい (Fastman) inside the whale",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/21/bure532.jpg",
+    "sourcePage": "https://eriomura.com/blog/8673",
+    "width": 435,
+    "height": 323,
+    "alt": "Two ハッスルじじい (Fastman) attack リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) inside the whale.",
+    "caption": "Two ハッスルじじい (Fastman) attack リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) inside the whale.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第21話).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ハッスルじじい"
+    ],
+    "language": "japanese",
+    "scene": "bof2-monster-42-045"
+  },
+  {
     "id": "bof2-monster-42-045",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/monsters.md",
@@ -62835,7 +63114,8 @@
     "subjects": [
       "Fastman"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-monster-42-045"
   },
   {
     "id": "bof2-monster-03-052",
@@ -65987,6 +66267,34 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-18-20-japanese",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "どくけし (Antdt) in the house of トラウト (Trout)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure452.jpg",
+    "sourcePage": "https://eriomura.com/blog/6730",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.",
+    "caption": "リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "どくけし"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-find-01-026",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/treasure.md",
@@ -66041,6 +66349,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-18-22-japanese",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21382",
+    "title": "くじらまんじゅう (Cake) in the house of トラウト (Trout)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure454.jpg",
+    "sourcePage": "https://eriomura.com/blog/6730",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.",
+    "caption": "リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "くじらまんじゅう"
+    ],
+    "language": "japanese",
+    "scene": "bof2-find-37-039"
+  },
+  {
     "id": "bof2-find-37-039",
     "gameId": "bof2",
     "file": "games/bof2/docs/items/treasure.md",
@@ -66065,7 +66402,8 @@
     "subjects": [
       "Bunwhale"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-find-37-039"
   },
   {
     "id": "bof2-find-04-005",
@@ -66199,6 +66537,33 @@
     ],
     "subjects": [
       "タペタ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-09-14-japanese",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21383",
+    "title": "けんじゃのローブ (WiseRB) in the 魔女の塔 (Witch's Tower)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure204.jpg",
+    "sourcePage": "https://eriomura.com/blog/5426",
+    "width": 435,
+    "height": 323,
+    "alt": "ランド (Rand) takes the けんじゃのローブ (WiseRB) from a chest in the 魔女の塔 (Witch's Tower).",
+    "caption": "ランド (Rand) takes the けんじゃのローブ (WiseRB) from a chest in the 魔女の塔 (Witch's Tower).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "けんじゃのローブ"
     ],
     "language": "japanese"
   },
@@ -66390,6 +66755,33 @@
       "Room behind the waterfall"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-17-30-japanese",
+    "file": "games/bof2/docs/items/treasure.md",
+    "section": "21384",
+    "title": "ソルブレイド (SoleSD) under スイマー城 (SimaFort)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg",
+    "sourcePage": "https://eriomura.com/blog/6723",
+    "width": 435,
+    "height": 323,
+    "alt": "The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.",
+    "caption": "The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話).",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "ソルブレイド"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-find-31-039",
@@ -139535,5 +139927,224 @@
       "The last prize of Gyosil"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-04-01-japanese",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21313",
+    "title": "ろっかくぼう (HexadST) in the shop of コルセアの町 (Coursair)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure086.jpg",
+    "sourcePage": "https://eriomura.com/blog/4001",
+    "width": 435,
+    "height": 323,
+    "alt": "The weapon shop in コルセアの町 (Coursair) sells the ろっかくぼう (HexadST) for 250 Z. Only リンプー (Katt) is lit up, because only she can use it.",
+    "caption": "The weapon shop in コルセアの町 (Coursair) sells the ろっかくぼう (HexadST) for 250 Z. Only リンプー (Katt) is lit up, because only she can use it.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "ろっかくぼう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-18-20-in-21331-japanese",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21331",
+    "title": "A どくけし (Antdt) from a shelf",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure452.jpg",
+    "sourcePage": "https://eriomura.com/blog/6730",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu) finds a どくけし (Antdt), which cures poison, on a shelf in the house of トラウト (Trout). Here the hero is called えりお.",
+    "caption": "リュウ (Ryu) finds a どくけし (Antdt), which cures poison, on a shelf in the house of トラウト (Trout). Here the hero is called えりお.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話).",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "どくけし"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-12-13-japanese",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21336",
+    "title": "つけえら (Gills) from ペタペ",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure269.jpg",
+    "sourcePage": "https://eriomura.com/blog/5450",
+    "width": 435,
+    "height": 323,
+    "alt": "ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.",
+    "caption": "ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話).",
+    "topics": [
+      "items",
+      "characters"
+    ],
+    "subjects": [
+      "つけえら"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-13-01-japanese",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21336",
+    "title": "おうけのゆびわ (Royal R.) of タペタ (Jean)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure284.jpg",
+    "sourcePage": "https://eriomura.com/blog/5455",
+    "width": 435,
+    "height": 323,
+    "alt": "タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).",
+    "caption": "タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話).",
+    "topics": [
+      "items",
+      "characters"
+    ],
+    "subjects": [
+      "おうけのゆびわ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-01-31-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22365",
+    "title": "リュウ (Ryu) as a boy against バルバロイ (Barubary)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure031.jpg",
+    "sourcePage": "https://eriomura.com/blog/3513",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu) as a boy stands alone in front of バルバロイ (Barubary), with level 1 and 24 HP. Here the hero is called えりお.",
+    "caption": "リュウ (Ryu) as a boy stands alone in front of バルバロイ (Barubary), with level 1 and 24 HP. Here the hero is called えりお.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "バルバロイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-03-02-japanese",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20985",
+    "title": "The priest in the church of コルセアの町 (Coursair)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/3/bure065.jpg",
+    "sourcePage": "https://eriomura.com/blog/3934",
+    "width": 435,
+    "height": 323,
+    "alt": "The priest in the church of コルセアの町 (Coursair) offers たびのきろく (save), そうだん (advice) and きふをする (give money).",
+    "caption": "The priest in the church of コルセアの町 (Coursair) offers たびのきろく (save), そうだん (advice) and きふをする (give money).",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話).",
+    "topics": [
+      "locations",
+      "menus"
+    ],
+    "subjects": [
+      "コルセアの町"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-07-26-japanese",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22311",
+    "title": "リバル (Renew) in the list of リュウ (Ryu)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure163.jpg",
+    "sourcePage": "https://eriomura.com/blog/5198",
+    "width": 435,
+    "height": 323,
+    "alt": "リュウ (Ryu), called えりお here, knows リリフ and リバル. The line at the top says that リバル revives a fallen member in 7 of 10 tries. It costs 10 AP.",
+    "caption": "リュウ (Ryu), called えりお here, knows リリフ and リバル. The line at the top says that リバル revives a fallen member in 7 of 10 tries. It costs 10 AP.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話).",
+    "topics": [
+      "menus",
+      "abilities"
+    ],
+    "subjects": [
+      "リュウ",
+      "リバル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-erio-08-10-japanese",
+    "file": "games/bof2/docs/combat/shaman-union.md",
+    "section": "21240",
+    "title": "オババ explains 合体 (fusion)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/8/bure173.jpg",
+    "sourcePage": "https://eriomura.com/blog/5212",
+    "width": 435,
+    "height": 323,
+    "alt": "オババ explains 合体 (fusion) to リュウ (Ryu): a シャーマン joins her powers with the abilities of another person.",
+    "caption": "オババ explains 合体 (fusion) to リュウ (Ryu): a シャーマン joins her powers with the abilities of another person.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第八話).",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "オババ"
+    ],
+    "language": "japanese"
   }
 ]

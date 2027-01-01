@@ -2967,5 +2967,37 @@
     "evidence": [
       "https://metasky762.hatenablog.com/entry/2019/03/03/213442"
     ]
+  },
+  {
+    "id": "bof2-eriomura-diary",
+    "name": "ニンテンドースイッチオンライン　ブレスオブファイア2",
+    "author": "eriomura.com",
+    "originalUrl": "https://eriomura.com/blog/3513",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version on Nintendo Switch Online"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Japanese play diary in 21 parts with 545 pictures, from the village of Gate to the ride on the whale グランパ (Grandpa).",
+    "lastUpdate": "2025-12-19",
+    "limitations": [
+      "In Japanese. It had not reached the end of the game when we looked."
+    ],
+    "evidence": [
+      "https://eriomura.com/blog/3513",
+      "https://eriomura.com/blog/category/playlog/breathoffire2",
+      "https://eriomura.com/blog/8673"
+    ],
+    "canonicalUrl": "https://eriomura.com/blog/3513",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://eriomura.com/blog/3513",
+    "related": [],
+    "verifiedOn": "2027-01-01"
   }
 ]

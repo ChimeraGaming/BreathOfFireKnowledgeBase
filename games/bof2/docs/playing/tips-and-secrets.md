@@ -252,6 +252,14 @@ Source: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html).
 
 Several fights end by themselves. ゲームの里 used cheats to win them all the same. The story goes on as if nothing had happened.
 
+<!-- illustration:bof2-erio-01-31-japanese -->
+![リュウ (Ryu) as a boy stands alone in front of バルバロイ (Barubary), with level 1 and 24 HP. Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure031.jpg)
+
+*リュウ (Ryu) as a boy stands alone in front of バルバロイ (Barubary), with level 1 and 24 HP. Here the hero is called えりお.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
+<!-- /illustration:bof2-erio-01-31-japanese -->
+
 | Fight | How it normally ends | What the cheat showed |
 | --- | --- | --- |
 | Gunhead (ガンヘッド) in childhood | The father arrives and defeats it | It has 50 HP, but normal attacks never bring it down. Attacks that ignore defense do |

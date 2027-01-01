@@ -186,9 +186,25 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/07/170323).
 <!-- /illustration:bof2-kiroe-township -->
 
+<!-- illustration:bof2-erio-10-09-japanese -->
+![The carpenter stands in front of a new house in 共同体 (TownShip) and says that it is done.](https://eriomura.sakura.ne.jp/images/games/burefai2/10/bure223.jpg)
+
+*The carpenter stands in front of a new house in 共同体 (TownShip) and says that it is done.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第十話). [Source](https://eriomura.com/blog/5433).
+<!-- /illustration:bof2-erio-10-09-japanese -->
+
 ## [20985] Dragon statues, churches and saving
 
 The game can be saved at dragon statues, as in the first game. Face the statue and press A to open the save prompt. [Let's Play Archive, part 2](https://lparchive.org/Breath-of-Fire-II/Update%2002/)
+
+<!-- illustration:bof2-erio-03-02-japanese -->
+![The priest in the church of コルセアの町 (Coursair) offers たびのきろく (save), そうだん (advice) and きふをする (give money).](https://eriomura.sakura.ne.jp/images/games/burefai2/3/bure065.jpg)
+
+*The priest in the church of コルセアの町 (Coursair) offers たびのきろく (save), そうだん (advice) and きふをする (give money).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話). [Source](https://eriomura.com/blog/3934).
+<!-- /illustration:bof2-erio-03-02-japanese -->
 
 Churches can also save the game. The priest talks about the party members and the current goal too. [Let's Play Archive, part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/)
 

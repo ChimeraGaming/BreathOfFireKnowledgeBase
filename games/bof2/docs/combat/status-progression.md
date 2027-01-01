@@ -2,6 +2,14 @@
 
 USA SNES instructions in rages4calm's disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe. This follows one status-pass dispatcher, selected flag producers and recovery callbacks. It does not assign a player-facing name to every raw flag or establish all status durations.
 
+<!-- illustration:bof2-erio-15-04-japanese -->
+![リンプー (Katt) sleeps in the fight with 大ミミズ (J-Worm) under スイマー城 (SimaFort), and a small z replaces her level. ニーナ (Nina) is down with 0 HP.](https://eriomura.sakura.ne.jp/images/games/burefai2/15/bure347.jpg)
+
+*リンプー (Katt) sleeps in the fight with 大ミミズ (J-Worm) under スイマー城 (SimaFort), and a small z replaces her level. ニーナ (Nina) is down with 0 HP.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第15話). [Source](https://eriomura.com/blog/6712).
+<!-- /illustration:bof2-erio-15-04-japanese -->
+
 <!-- illustration:bof2-rpgfan-skull-status -->
 ![Two one-eyed enemies face GDN, Bow, Sten and Spar. A skull replaces the level number beside GDN, who has 0 AP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-019.gif)
 

@@ -14,6 +14,14 @@ Contents: [swords](#21311), [bows](#21312), [staffs](#21313), [knuckles](#21314)
 
 Swords are for リュウ (Ryu), and タペタ (Jean) can use a few of them.
 
+<!-- illustration:bof2-erio-17-30-in-21311-japanese -->
+![リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg)
+
+*リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話). [Source](https://eriomura.com/blog/6723).
+<!-- /illustration:bof2-erio-17-30-in-21311-japanese -->
+
 <!-- illustration:bof2-gear-starbringer -->
 ![リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) at the faces in the wall of the 盗人の墓 (Thieves' Tomb).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155950.jpg)
 
@@ -45,6 +53,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 Only ボッシュ (Bow) uses bows.
 
+<!-- illustration:bof2-erio-11-01-japanese -->
+![The shop in スイマー城 (SimaFort) sells the クロスボウ (CrossBW) for 780 Z, fourth in the list.](https://eriomura.sakura.ne.jp/images/games/burefai2/11/bure239.jpg)
+
+*The shop in スイマー城 (SimaFort) sells the クロスボウ (CrossBW) for 780 Z, fourth in the list.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第11話). [Source](https://eriomura.com/blog/5440).
+<!-- /illustration:bof2-erio-11-01-japanese -->
+
 <!-- illustration:bof2-gear-autobow -->
 ![Spar follows an old man with bad eyes to two chests in the tower in the memory of the tree. They hold the Auto Bow (AutoBW) and the Earth Armor (EarthAR).](https://lparchive.org/Breath-of-Fire-II/Update%2063/11-Breath_of_Fire_II_%28USA%29010.png)
 
@@ -68,6 +84,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 ## [21313] Staffs
 
 Staffs are for リンプー (Katt).
+
+<!-- illustration:bof2-erio-04-01-japanese -->
+![The weapon shop in コルセアの町 (Coursair) sells the ろっかくぼう (HexadST) for 250 Z. Only リンプー (Katt) is lit up, because only she can use it.](https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure086.jpg)
+
+*The weapon shop in コルセアの町 (Coursair) sells the ろっかくぼう (HexadST) for 250 Z. Only リンプー (Katt) is lit up, because only she can use it.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話). [Source](https://eriomura.com/blog/4001).
+<!-- /illustration:bof2-erio-04-01-japanese -->
 
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -146,6 +170,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 ## [21316] Rings
 
 Rings are for ニーナ (Nina) and ディース (Bleu).
+
+<!-- illustration:bof2-erio-09-14-in-21316-japanese -->
+![ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina).](https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure204.jpg)
+
+*ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話). [Source](https://eriomura.com/blog/5426).
+<!-- /illustration:bof2-erio-09-14-in-21316-japanese -->
 
 <!-- illustration:bof2-gear-warlockring -->
 ![Two chests in the Witch's Tower hold a Warlock Ring (WizardRG) and a Sage's Robe (WiseRB) for Nina.](https://lparchive.org/Breath-of-Fire-II/Update%2022/48-Breath_of_Fire_II_%28USA%29042.png)

@@ -12,6 +12,14 @@ Contents: [healing](#21331), [food](#21332), [items that raise a value](#21333),
 
 つきのしずく (MoonDrop) does the most, and no shop sells it.
 
+<!-- illustration:bof2-erio-18-20-in-21331-japanese -->
+![リュウ (Ryu) finds a どくけし (Antdt), which cures poison, on a shelf in the house of トラウト (Trout). Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure452.jpg)
+
+*リュウ (Ryu) finds a どくけし (Antdt), which cures poison, on a shelf in the house of トラウト (Trout). Here the hero is called えりお.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
+<!-- /illustration:bof2-erio-18-20-in-21331-japanese -->
+
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |
 | やくそう | Herb | 8 | 4 | 40 HP for one member | Shop in モトの町 (HomeTown), and elsewhere. Found in ゲイト村 (Gate), and elsewhere |
@@ -132,6 +140,22 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 ## [21336] Key items
 
 These have a list of their own in the menu, とっておき.
+
+<!-- illustration:bof2-erio-12-13-japanese -->
+![ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure269.jpg)
+
+*ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話). [Source](https://eriomura.com/blog/5450).
+<!-- /illustration:bof2-erio-12-13-japanese -->
+
+<!-- illustration:bof2-erio-13-01-japanese -->
+![タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure284.jpg)
+
+*タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話). [Source](https://eriomura.com/blog/5455).
+<!-- /illustration:bof2-erio-13-01-japanese -->
 
 | Japanese | English | What it is for |
 | --- | --- | --- |

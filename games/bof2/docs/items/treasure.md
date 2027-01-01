@@ -18,6 +18,14 @@ The two chests in the cave of フタビ山 (Mt. Fubi) can only be taken at the s
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
 <!-- /illustration:bof2-prologue-savings-in-21382-japanese -->
 
+<!-- illustration:bof2-erio-18-20-japanese -->
+![リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure452.jpg)
+
+*リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
+<!-- /illustration:bof2-erio-18-20-japanese -->
+
 <!-- illustration:bof2-find-01-026 -->
 ![Ryu as a boy finds the Wooden Rod in a dresser of the church in Gate. It is the きのさお (TreePole), a fishing rod.](https://lparchive.org/Breath-of-Fire-II/Update%2001/24-Breath_of_Fire_II_%28USA%29021.png)
 
@@ -33,6 +41,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2002/).
 <!-- /illustration:bof2-find-02-053 -->
+
+<!-- illustration:bof2-erio-18-22-japanese -->
+![リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure454.jpg)
+
+*リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
+<!-- /illustration:bof2-erio-18-22-japanese -->
 
 <!-- illustration:bof2-find-37-039 -->
 ![The chest in the mansion of Trout in HomeTown holds only a Bunwhale, a くじらまんじゅう (Cake).](https://lparchive.org/Breath-of-Fire-II/Update%2037/26-Breath_of_Fire_II_%28USA%29019.png)
@@ -109,6 +125,14 @@ The shelves of the houses in 共同体 (TownShip) depend on which type of buildi
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記06\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11930671062.html).
 <!-- /illustration:bof2-gap-i46-japanese -->
+
+<!-- illustration:bof2-erio-09-14-japanese -->
+![ランド (Rand) takes the けんじゃのローブ (WiseRB) from a chest in the 魔女の塔 (Witch's Tower).](https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure204.jpg)
+
+*ランド (Rand) takes the けんじゃのローブ (WiseRB) from a chest in the 魔女の塔 (Witch's Tower).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話). [Source](https://eriomura.com/blog/5426).
+<!-- /illustration:bof2-erio-09-14-japanese -->
 
 <!-- illustration:bof2-find-17-016 -->
 ![Ryu and Katt at the chest on an island in the dry well of Capitan. It holds a Vitalizer, the リフラルエキス (Van.Ext).](https://lparchive.org/Breath-of-Fire-II/Update%2017/15-Breath_of_Fire_II_%28USA%29010.png)
@@ -193,6 +217,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 ## [21384] SimaFort to Guntz
 
 The armory of スイマー城 (SimaFort) opens after the fight with クワドラ (Kuwadora).
+
+<!-- illustration:bof2-erio-17-30-japanese -->
+![The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg)
+
+*The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話). [Source](https://eriomura.com/blog/6723).
+<!-- /illustration:bof2-erio-17-30-japanese -->
 
 <!-- illustration:bof2-find-31-039 -->
 ![Ryu finds 1000 Zenny in a small room of SimaFort.](https://lparchive.org/Breath-of-Fire-II/Update%2031/23-Breath_of_Fire_II_%28USA%29016.png)

@@ -281,6 +281,14 @@ European Wii U Virtual Console version, which is the US version of the game. Cap
 
 Nintendo's [Wii U manual](https://www.nintendo.co.jp/data/software/manual/WUP-N-JBEJ-JPN.pdf) lists six spells as examples.
 
+<!-- illustration:bof2-erio-07-26-japanese -->
+![リュウ (Ryu), called えりお here, knows リリフ and リバル. The line at the top says that リバル revives a fallen member in 7 of 10 tries. It costs 10 AP.](https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure163.jpg)
+
+*リュウ (Ryu), called えりお here, knows リリフ and リバル. The line at the top says that リバル revives a fallen member in 7 of 10 tries. It costs 10 AP.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話). [Source](https://eriomura.com/blog/5198).
+<!-- /illustration:bof2-erio-07-26-japanese -->
+
 | Magic | Effect |
 | --- | --- |
 | リリフ | Restores some HP of one character. |

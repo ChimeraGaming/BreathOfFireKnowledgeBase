@@ -3508,5 +3508,36 @@
       "https://ameblo.jp/pu2014/entry-11953705270.html",
       "https://ameblo.jp/pu2014/entry-11956558528.html"
     ]
+  },
+  {
+    "id": "bof3-yurecord-yarikomi",
+    "name": "ブレスオブファイア3　やりこみ記録",
+    "author": "YU (読んだ・行った・やった)",
+    "originalUrl": "https://rgp.yurecord.com/console-game/190/",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation",
+      "PSP"
+    ],
+    "description": "Notes of a player who collected every item and 9,999 fishing points: items that can be missed, rare drops, faerie explorers and fishing.",
+    "lastUpdate": "2009-12-31",
+    "limitations": [
+      "In Japanese. The advice was not tested here."
+    ],
+    "evidence": [
+      "https://rgp.yurecord.com/console-game/190/"
+    ],
+    "canonicalUrl": "https://rgp.yurecord.com/console-game/190/",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rgp.yurecord.com/console-game/190/",
+    "related": [],
+    "verifiedOn": "2027-01-01"
   }
 ]

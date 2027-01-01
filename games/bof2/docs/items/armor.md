@@ -98,6 +98,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Everybody can wear a few of these, and the best ones are for the fighters.
 
+<!-- illustration:bof2-erio-17-31-japanese -->
+![The equipment menu of リュウ (Ryu), called えりお here. He carries the バックラー (Backlaw) as his shield (たて), and the ソルブレイド (SoleSD) would raise his attack from 88 to 90 and his wisdom from 49 to 69.](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure432.jpg)
+
+*The equipment menu of リュウ (Ryu), called えりお here. He carries the バックラー (Backlaw) as his shield (たて), and the ソルブレイド (SoleSD) would raise his attack from 88 to 90 and his wisdom from 49 to 69.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話). [Source](https://eriomura.com/blog/6723).
+<!-- /illustration:bof2-erio-17-31-japanese -->
+
 <!-- illustration:bof2-gear-ironband -->
 ![Ryu picks up the Iron Band (SteelAR) inside the whale.](https://lparchive.org/Breath-of-Fire-II/Update%2042/36-Breath_of_Fire_II_%28USA%29030.png)
 

@@ -2,6 +2,14 @@
 
 Selected USA SNES instructions from rages4calm's disassembly at 4fec3a951f750c27b3535f8244c1b8fc6c2f9dfe, compared with Omquark's earlier Lua helper. The table names and recovered assembly belong to those researchers. This is a source trace, not a recreated subsystem or a runtime test.
 
+<!-- illustration:bof2-erio-08-10-japanese -->
+![オババ explains 合体 (fusion) to リュウ (Ryu): a シャーマン joins her powers with the abilities of another person.](https://eriomura.sakura.ne.jp/images/games/burefai2/8/bure173.jpg)
+
+*オババ explains 合体 (fusion) to リュウ (Ryu): a シャーマン joins her powers with the abilities of another person.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第八話). [Source](https://eriomura.com/blog/5212).
+<!-- /illustration:bof2-erio-08-10-japanese -->
+
 Contents: [selection](#21241), [coefficient addresses](#21242), [bonus arithmetic](#21243), [application](#21244), [Lua differences](#21245), [limits](#21246).
 
 ## [21241] Combination lookup

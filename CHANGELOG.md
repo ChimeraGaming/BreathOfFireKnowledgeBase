@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.124 - 2027-01-01
+
+- Added 22 Japanese pictures to Breath of Fire II, most of them in sections that had none: weapons, shields, shops, key items, treasure, saving and status.
+- Added the Japanese names of the Jailer and the G-Roach to the boss list of Breath of Fire II.
+- Added tips from two Japanese players on rare items, missable items and fishing in Breath of Fire III.
+
 ## 0.3.123 - 2027-01-01
 
 - Added the Japanese names of Flea, BlazeX and Nautulis in Breath of Fire, proven by pictures in both languages.

@@ -186,6 +186,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/04/164741).
 <!-- /illustration:bof2-kiroe-boss-wildcat -->
 
+<!-- illustration:bof2-erio-12-18-japanese -->
+![かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina).](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure274.jpg)
+
+*かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina).*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話). [Source](https://eriomura.com/blog/5450).
+<!-- /illustration:bof2-erio-12-18-japanese -->
+
 <!-- illustration:bof2-boss-jailer -->
 ![The Jailer fights Ryu, Katt, Sten and Nina in front of the cells.](https://lparchive.org/Breath-of-Fire-II/Update%2027/45-Breath_of_Fire_II_%28USA%29036.png)
 
@@ -264,8 +272,8 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 | Chiroru | チロル | Tyrol | 60 | 40 | 40 | Hit only the parasite, never the villager below it. ([part 17](https://lparchive.org/Breath-of-Fire-II/Update%2017/)) |
 | Nimufu | ニムフ | Nympho | 550 | 400 | 400 | Puts the party to sleep. Little HP, so attack with everything at once. ([part 23](https://lparchive.org/Breath-of-Fire-II/Update%2023/)) |
 | Wildcat | ヤマネコ | Wildcat | 610 | 700 | 400 | Forks and plates replace the equipment. The stronger dragon forms win at once. ([part 25](https://lparchive.org/Breath-of-Fire-II/Update%2025/)) |
-| Jailer |  | Guard Captain | 460 | 288 | 200 | Strikes back often, but does little damage. ([part 27](https://lparchive.org/Breath-of-Fire-II/Update%2027/)) |
-| G-Roach |  | Giant Cockroach | 1,990 | 500 | 0 | Only plain attacks, but much HP. ([part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/)) |
+| Jailer | かんごく みはり | Guard Captain | 460 | 288 | 200 | Strikes back often, but does little damage. ([part 27](https://lparchive.org/Breath-of-Fire-II/Update%2027/)) |
+| G-Roach | おおごきぶり | Giant Cockroach | 1,990 | 500 | 0 | Only plain attacks, but much HP. ([part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/)) |
 | J-Worm | 大ミミズ | Giant Worm | 1,103 | 440 | 200 | Strikes back at nearly every plain attack and can put the party to sleep. ([part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/)) |
 | GoldFly | 金バエ | Greenbottle | 580 | 520 | 400 | Cannot be beaten in the first fight, so defend for four turns. Easy in the second. ([part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/)) |
 | Kuwadora | クワドラ | Quadra | 1,650 | 1,600 | 800 | His strong shot can take out one member. Keep items ready to revive. ([part 34](https://lparchive.org/Breath-of-Fire-II/Update%2034/)) |

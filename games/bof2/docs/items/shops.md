@@ -26,6 +26,22 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-journey-bunlist-in-21341-japanese -->
 
+<!-- illustration:bof2-erio-04-01-in-21341-japanese -->
+![The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.](https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure086.jpg)
+
+*The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話). [Source](https://eriomura.com/blog/4001).
+<!-- /illustration:bof2-erio-04-01-in-21341-japanese -->
+
+<!-- illustration:bof2-erio-11-01-in-21341-japanese -->
+![The weapon shop in スイマー城 (SimaFort), from the サーベル (LongRP) for 1,200 Z to the バックラー (Backlaw) for 990 Z.](https://eriomura.sakura.ne.jp/images/games/burefai2/11/bure239.jpg)
+
+*The weapon shop in スイマー城 (SimaFort), from the サーベル (LongRP) for 1,200 Z to the バックラー (Backlaw) for 990 Z.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第11話). [Source](https://eriomura.com/blog/5440).
+<!-- /illustration:bof2-erio-11-01-in-21341-japanese -->
+
 <!-- illustration:bof2-gear-memoryshop -->
 ![Spar and the party in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.](https://lparchive.org/Breath-of-Fire-II/Update%2062/18-Breath_of_Fire_II_%28USA%29013.png)
 

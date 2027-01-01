@@ -2,9 +2,9 @@
 
 How to raise the six heroes of Breath of Fire III with the right masters, where to gain levels quickly, and how to get the rarest items.
 
-Everything here comes from the play diary of pu2014, [BOF3_キャラ育成1_大まかな育成方針](https://ameblo.jp/pu2014/entry-11910523198.html) and the entries after it. The author played the Japanese PSP version twice and then went on to level 99. The values at level 99 were worked out from tables by the author, and the menus in the pictures show what was reached in the game. We have not tested any of it.
+Everything up to the last section comes from the play diary of pu2014, [BOF3_キャラ育成1_大まかな育成方針](https://ameblo.jp/pu2014/entry-11910523198.html) and the entries after it. The author played the Japanese PSP version twice and then went on to level 99. The values at level 99 were worked out from tables by the author, and the menus in the pictures show what was reached in the game. We have not tested any of it.
 
-Contents: [How to plan](#32551), [A plan for each hero](#32552), [Quick levels](#32553), [Rare items](#32554), [Counts and small finds](#32555).
+Contents: [How to plan](#32551), [A plan for each hero](#32552), [Quick levels](#32553), [Rare items](#32554), [Counts and small finds](#32555), [Tips from two other players](#32556).
 
 ## [32551] How to plan
 
@@ -353,5 +353,40 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_�
 - **セラピ,** the dream before the end, can be entered only once. It has three chests.
 
 Sources: [プレイ日記13](https://ameblo.jp/pu2014/entry-11924420426.html), [14](https://ameblo.jp/pu2014/entry-11924917095.html), [15](https://ameblo.jp/pu2014/entry-11925427894.html), [16](https://ameblo.jp/pu2014/entry-11926505641.html), [17](https://ameblo.jp/pu2014/entry-11952062531.html).
+
+## [32556] Tips from two other players
+
+YU, who found every item and reached 9,999 fishing points, wrote down what worked in [ブレスオブファイア3　やりこみ記録](https://rgp.yurecord.com/console-game/190/). We have not tested it.
+
+These four items can be missed for good. YU adds that there may be more.
+
+| Item | Where |
+| --- | --- |
+| こげたツメ (Melted Blade) | On the body right at the start of the game |
+| マニーロのチラシ (Flier) | In 闘都 (Genmel), as a child |
+| ビーストスピア (Beast Spear) | On the remains of ガーディアンガイスト (Gaist) |
+| ドラゴンブレイド (Dragon Blade) | Stolen from ティーポ (Teepo) in エデン (Eden) |
+
+How YU beat the enemies with rare items:
+
+| Enemy | Item | Advice |
+| --- | --- | --- |
+| リビングアーマー (Armor) | ギデオンスーツ (Gideon's Garb) | Once its body has cracks, it no longer leaves the item. Use magic or a few very strong blows |
+| ガードソウル (Wraith) | ディバインヘルム (Divine Helm) | Two spells of the same element beat it. おまじない (Charm) first, then パム (Burn) and 炎の壁 |
+| レッドドラコ (RedDrake), ブルードラコ (IceDrake) | ドラゴンファング (Dragonfang) | リュウ (Ryu) with the ドラゴンブレイド (Dragon Blade) needs about one blow. Wear armor against the elements |
+| グミオウ (Goo King) | グミオウの剣 (GooKingSword) | Raise the agility of two members to about 75. One steals, the other strikes with 3連撃 (Triple Blow) or uses おまじない (Charm) |
+| ミストアーマー (Mist Man) | ミストアーマー (Mist Armor) | Beat it in one turn, before it cracks |
+| マジックマスター (ArchMage) | ティルヴィング (Holy Avenger), always | Rare in the コンテナヤード (Container Yard). Three 雷のゆびわ (Thunder Ring) from the copy shop against バルハラー (Myollnir). リュウ (Ryu) alone in front with 大防御 (Resist), while the others use ミカテクト (Shield) and バトルソング (War Shout). Attack when a turn does 1,500 damage or more |
+| バーサーカー (Berserkr) | ラムファダスピア (Rufad'sSpear) | Its agility is 60. With about 70 and one ハサート (Speed) the party gets EX turns. Wear armor that absorbs fire |
+
+Only the explorers of the faerie village bring these, says YU: 女神のぞう (Myria Icon), 竜神のぞう (Ladon Icon), 古のせきばん (Lithograph), 命のうでわ (Ivory Charm), ゴーストバスター (Ghostbuster), きたないぬのきれ (Dirty Rags), かけたちゃわん (Tea Cup) and かびくさいつぼ (Moldy Vase). The 竜のなみだ (Dragon Tear) is easier to get that way too. YU saved before entering the village and loaded again until something new came back.
+
+**Fishing for 9,999 points.** Catch the fish that lives only at that spot first, such as 勇魚 (Whale) or バラムンディ (Barandy). The とのさまがえる (Ding Frog) seemed to draw fish best. YU caught about 500 バラムンディ (Barandy) and 300 ホーンドマリーナ (Spearfish) before both gave full points, and the clock showed about 98 hours at the end.
+
+たくよ finished the PSP version and adds a few more in [ブレスオブファイア3をクリア](https://takuyo.blog.jp/archives/21050385.html):
+
+- Steal the 皮のこしまき (Waistcloth) from the ゴブリンエリート (BossGbln) at the start, and パワーフード (Power Food) from every ホブゴブリン (Hobgobln).
+- Have a まどわずのゆびわ (Balance Ring) for the last boss. ホッパ (Hopper) can leave one.
+- After each catch, leave the fishing spot so that the fish are placed anew. In the end that brought more fish.
 
 [Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Masters](../masters/index.md) | [Steals and drops](../items/steal-and-drops.md) | [Monsters](../enemies/monsters-adult.md) | [Master index](../master-index.md)
