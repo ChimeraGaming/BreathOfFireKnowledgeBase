@@ -10376,6 +10376,201 @@
     "scene": "bof5-archives-nina-battle"
   },
   {
+    "id": "bof5-lp-fresh-meat",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51205",
+    "title": "Throwing Fresh Meat",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/39-039.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.",
+    "caption": "Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fresh Meat",
+      "Duke"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lp-duke",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51206",
+    "title": "Duke",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/21-021.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "A Duke waits in the dark as Bosch comes near.",
+    "caption": "A Duke waits in the dark as Bosch comes near.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Duke",
+      "Bosch"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lp-hermit",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51206",
+    "title": "Hermit",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/136-132.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu hits a Hermit with Vert Slash for 0 damage. The Hermit hides under a shell that looks like trash.",
+    "caption": "Ryu hits a Hermit with Vert Slash for 0 damage. The Hermit hides under a shell that looks like trash.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Hermit",
+      "Vert Slash",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lp-hychees",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51206",
+    "title": "Hychees",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/29-030.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 696,
+    "height": 524,
+    "alt": "Hychees crawl on the floor around Bosch. Each one drops a Heal Kit.",
+    "caption": "Hychees crawl on the floor around Bosch. Each one drops a Heal Kit.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Hychee",
+      "Bosch"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lp-odd-hychee",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51206",
+    "title": "Odd Hychee",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/66-068.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu faces an Odd Hychee, a large Hychee that can be fought in battle.",
+    "caption": "Ryu faces an Odd Hychee, a large Hychee that can be fought in battle.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Odd Hychee",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lp-d-dash",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51207",
+    "title": "D-Dash",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/5-005.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu runs with the D-Dash on the field.",
+    "caption": "Ryu runs with the D-Dash on the field.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Dash"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-lp-item-vacuum",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51207",
+    "title": "Nina gathers items",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/44-044.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina raises her staff and pulls in the items around her.",
+    "caption": "Nina raises her staff and pulls in the items around her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "items"
+    ],
+    "subjects": [
+      "Nina",
+      "Footloose"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof5-capcom25-trio",
     "gameId": "bof5",
     "file": "games/bof5/docs/index.md",

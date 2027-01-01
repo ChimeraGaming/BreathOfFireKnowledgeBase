@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.33 - 2027-01-01
+
+- Added sections for V on the genics shown before release, with Japanese and English names, and on the field actions of Ryu, Lin and Nina.
+- Added 7 English pictures of enemies, bait and field actions in V.
+- Added 3 Japanese reports on V from 2002.
+
 ## 0.3.32 - 2027-01-01
 
 - Added a page of story scenes for each of the first five games, 46 scenes in all, with the titles Capcom gave them in 2015.

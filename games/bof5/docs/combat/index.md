@@ -148,6 +148,86 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 Dragon Quarter gallery image; region and revision not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-screenshots/).
 <!-- /illustration:bof5-rpgfan-lin-shooting -->
 
+<!-- illustration:bof5-lp-fresh-meat -->
+![Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/39-039.png)
+
+*Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-lp-fresh-meat -->
+
+## [51206] Genics shown before release
+
+ディク (デザインド=クリーチャー) are living machines made for work in the underground world. The English game calls them genics. Some go feral and attack people, and the Rangers fight them. GAME Watch described these in August 2002, before the Japanese release.
+
+<!-- illustration:bof5-lp-duke -->
+![A Duke waits in the dark as Bosch comes near.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/21-021.png)
+
+*A Duke waits in the dark as Bosch comes near.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-lp-duke -->
+
+<!-- illustration:bof5-lp-hermit -->
+![Ryu hits a Hermit with Vert Slash for 0 damage. The Hermit hides under a shell that looks like trash.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/136-132.png)
+
+*Ryu hits a Hermit with Vert Slash for 0 damage. The Hermit hides under a shell that looks like trash.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-lp-hermit -->
+
+<!-- illustration:bof5-lp-hychees -->
+![Hychees crawl on the floor around Bosch. Each one drops a Heal Kit.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/29-030.png)
+
+*Hychees crawl on the floor around Bosch. Each one drops a Heal Kit.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/).
+<!-- /illustration:bof5-lp-hychees -->
+
+<!-- illustration:bof5-lp-odd-hychee -->
+![Ryu faces an Odd Hychee, a large Hychee that can be fought in battle.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/66-068.png)
+
+*Ryu faces an Odd Hychee, a large Hychee that can be fought in battle.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2006/).
+<!-- /illustration:bof5-lp-odd-hychee -->
+
+| Japanese name | English name | What the report says |
+| --- | --- | --- |
+| ナゲット, ママナゲット | Nugget, Mama Nugget | Food genics that went feral. The big one is the mother. |
+| ハーミット | Hermit | A feral genic that eats meat. |
+| ハオチー | Hychee | Looks fierce but is a valuable food. Small ones also work as medicine. |
+| 邪公 | Duke | Feral test genics. They are clever enough to use weapons and live in ranks. |
+| グミクリスタル | Not matched yet | A rare genic that bends light. It cannot be seen until it moves. |
+
+The names come from the [2002 report](https://game.watch.impress.co.jp/docs/20020812/drq.htm). The English names were matched by their pictures with the [playthrough](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/) by Scintilla, which also says that a Hermit has strong defense against attacks but is weak to fire.
+
+## [51207] Field actions of Ryu, Lin and Nina
+
+<!-- illustration:bof5-lp-d-dash -->
+![Ryu runs with the D-Dash on the field.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/5-005.png)
+
+*Ryu runs with the D-Dash on the field.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-lp-d-dash -->
+
+<!-- illustration:bof5-lp-item-vacuum -->
+![Nina raises her staff and pulls in the items around her.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/44-044.png)
+
+*Nina raises her staff and pulls in the items around her.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+<!-- /illustration:bof5-lp-item-vacuum -->
+
+| Character | Action | What it does |
+| --- | --- | --- |
+| Ryu | D-ダッシュ (D-Dash) | Uses the power of the dragon to knock enemies aside. |
+| Lin | チャージショット | A shot that gets stronger the longer it is charged. |
+| Nina | アイテムバキューム | Gathers the items on the field. |
+
+The Japanese names and effects come from the [October 2002 report](https://game.watch.impress.co.jp/docs/20021011/dra.htm). In the [playthrough](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/), R2 is the button for the D-Dash and for gathering items. After Ryu first takes dragon form, the D-Dash raises the D-Counter by about 1% each second, as [update 8](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2008/) says.
+
 [table]: https://github.com/Lucasifium/universal-save-editor/blob/adba73b20203911d325c744ca78f91a74d6ffca8/src/fmt/tables/breath_of_fire_dragon_quarter.txt
 [cheats]: https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/d96abd4ff8143547cbe506618095974a11a27bb6/runtime/bofdq_cheats.cpp
 [interview]: https://shmuplations.com/dragonquarter/
